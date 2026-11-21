@@ -11,17 +11,37 @@ confu is a conference agenda and historical archive. It should make upcoming dea
 
 The legacy CGI already caches parsed data. The proposed speed improvement comes from serving prebuilt pages and indexes and doing filtering and plotting in the browser. The local source has about 1,055 records. A managed database could become useful for private moderation, high edit concurrency, or live queries, and static publishing would still be an option.
 
+### Repository layout
+
+Keep the catalog and site in this repository. A single commit can update the YAML, schema, and rendering together, and a single checkout can reproduce the site. Keep the catalog in a root-level `data/` directory so the importer, validator, and future submission function can use it directly. Revisit a separate data repository if the catalog needs independent write access, licensing, or releases.
+
+```text
+data/
+  series/             # One source YAML file per series, e.g. IPEC.yaml
+  topics.yaml         # Topic vocabulary and browse groups
+  legacy-urls.yaml    # Old paths and anchors that need explicit mappings
+src/
+  lib/catalog.civet   # Shared loading, validation, and indexing
+  pages/              # Astro routes and static endpoints
+scripts/
+  import-legacy.civet
+```
+
+Use one Civet loader for CI and Astro's build. It reads and validates the YAML, resolves references, and produces the data used by the routes. Astro content collections are available for YAML, but a shared loader gives the validator and site the same parsing rules and cross-series checks. Astro's static endpoints can write the browser indexes and calendar feeds into the build output from that same catalog. Keep build output and import reports out of Git. Keep raw YAML outside `public/`, which Astro copies directly into the deployment. [Astro content collections](https://docs.astro.build/en/guides/content-collections/) · [Astro static endpoints](https://docs.astro.build/en/guides/endpoints/#static-file-endpoints) · [Astro project structure](https://docs.astro.build/en/basics/project-structure/)
+
 ## Series and editions
 
 Use uppercase series IDs that normally match the current acronym, and edition keys that are unique within a series in a data snapshot. `IPEC` and `2009` identify the historical IWPEC 2009 edition. Derive lowercase URL slugs separately, such as `/series/ipec/2009/`. Use descriptive keys such as `2027-spring` when a year alone is ambiguous. Keep the acronym and title used by each edition, with series defaults where appropriate. An edition key is a URL segment. Store an explicit year where the year is known and the key does not encode it.
 
 Use the edition's historical acronym and year as the usual link text, such as **IWPEC 2009**. Store a relationship as a series ID and edition key, such as `{series: IPEC, edition: 2009}`. Generate its URL from the target record when the edition exists. This also supports one-offs and multiple editions in a year. Derive ordinary previous and next links from the edition history.
 
-Series may change IDs. Update references to that series in the same change and keep `formerIds` for redirects from former paths, including edition paths where the keys still match. Carry forward the CGI's acronym URLs and year anchors through a migration map. Historical acronyms can also be found in search.
+Series may change IDs. Update references to that series in the same change and keep `formerIds` for redirects from former series paths. Resolve historical edition paths by the original acronym and edition key. Carry forward the CGI's acronym URLs and year anchors through a migration map. Historical acronyms can also be found in search.
+
+A renamed conference shares one series with its earlier editions. For example, ITCS contains the editions held as ICS. A conference that ran independently before merging into another can retain its historical series. WAE keeps its five editions and a series-level `notes` entry explaining the merger. A `merged-into` relationship from WAE 2001 links to ESA 2002, when WAE became the Engineering and Applications track. [ESA 2002 proceedings](https://link.springer.com/book/10.1007/3-540-45749-6)
 
 Acronyms can be shared by unrelated series. For a hypothetical collision, `ISSAC (ALGORITHMS)` and `ISSAC (ALGEBRA)` can use `/series/issac-algorithms/` and `/series/issac-algebra/` while both display **ISSAC** normally. `/ISSAC` can show **ISSAC (algorithms)** and **ISSAC (algebra)** with full titles for disambiguation. Use a disambiguation page when an acronym matches several series, and preserve a known historical destination for existing edition links.
 
-Use YAML 1.2 core parsing with string mapping keys. Ordinary year keys and ISO dates can be unquoted. Normalize bare numeric edition references, such as the years in `changelog.editions`, to the same strings used for edition keys. Validate dates, unique keys, references, and canonical paths. Keep the file order and formatting predictable so changing one edition produces a small diff. The example below shows the preferred shape with illustrative values.
+Use YAML 1.2 core parsing with string mapping keys. Write ordinary year keys, numeric edition references, and ISO dates without quotes. Normalize edition references in relationships and changelogs to the same strings used for edition keys. Validate dates, unique keys, references, and canonical paths. Keep the file order and formatting predictable so changing one edition produces a small diff. The example below shows the preferred shape with illustrative values.
 
 ```yaml
 id: IPEC
@@ -57,7 +77,7 @@ editions:
     counts:
       submissions:
         overall: {submitted: 58, accepted: 24}
-        byTrack:
+        by-track:
           theory: {submitted: 42, accepted: 18}
           applied: {submitted: 16, accepted: 6}
       registrations:
@@ -109,11 +129,11 @@ During the build, look up the exact series ID and edition key. If the edition is
 
 ### Richer fields and plots
 
-Support optional sections for proceedings, committees, counts, fees, and notes. Browse cards should prioritize the edition, the relevant date, and the location when known. Show richer sections on the edition page when populated.
+Support optional sections for proceedings, committees, counts, fees, and notes. Store the edition's venue as a single `location` description. For committee members and speakers, record a person's `role`, `track`, and `affiliation` separately where available. A person with multiple affiliations can use a list in `affiliation`. Show richer sections on the edition page when populated.
 
 Keep reported count totals and breakdowns as separate facts. Plot rates only when the numerator and denominator describe the same cohort. Treat a missing value as a gap and preserve a reported zero. A track may have an accepted count with no submitted count, and registration breakdowns can overlap. Avoid deriving a total from parts unless the source establishes that they are exhaustive and disjoint.
 
-Use `submissions.byTrack` for counts explicitly scoped to a track or submission stream. Use `submissions.acceptedAs` for post-review outcomes such as papers accepted as full or short. Keep these outcome categories separate from the tracks papers were submitted to. Use `submissions.notes` for context such as how many papers remained after accepted submissions were merged. Use `submissions.breakdown` for other reported counts, keeping the original label and number. Exclude these from rate calculations unless their meaning is established.
+Use `submissions.by-track` for counts explicitly scoped to a track or submission stream. Use `submissions.acceptedAs` for post-review outcomes such as papers accepted as full or short. Keep these outcome categories separate from the tracks papers were submitted to. Use `submissions.notes` for context such as how many papers remained after accepted submissions were merged. Use `submissions.breakdown` for other reported counts, keeping the original label and number. Exclude these from rate calculations unless their meaning is established.
 
 Group fees with their currency and store decimal amounts as strings. Distinguish audience and tier, with room for optional dimensions such as membership, attendance mode, or inclusions. Compare like prices within a currency. Render plots locally in the browser. Start with paper counts, acceptance rates, and registration counts over time. Fees, time from submission to notification, and deadline extensions are candidates when there is enough comparable data.
 
@@ -147,8 +167,8 @@ Offer two calendar actions. **Download .ics** exports the current selection as a
 
 ## Migration and first release
 
-1. Use the CGI's current indented `data/events` as the migration source. The older YAML and Meteor exports can cross-check tricky records. Write the importer and validator in Civet. Drop personal tags such as `attended`. Preserve dangling links as edition references and list them separately in the import report. Flag ambiguous dates, links, and fields that need a decision.
-2. Review inferred series memberships, especially renames with recurring acronyms or confusing successor links. Test IWPEC/IPEC, the JCDCG variants, multiple deadline extensions, incomplete count breakdowns, and old URLs and anchors.
+1. Use the CGI's current indented `data/events` as the migration source. The older YAML and Meteor exports can cross-check tricky records. Write the importer and validator in Civet. Drop personal tags such as `attended` and apply the reviewed event exclusions in the importer. Preserve dangling links as edition references and list them separately in the import report. Flag ambiguous dates, links, and fields that need a decision.
+2. Keep the reviewed series YAML in `data/series/` and make subsequent edits through PRs to those files. Check inferred memberships, especially renames with recurring acronyms or ambiguous successor links. Test IWPEC/IPEC, the JCDCG variants, multiple deadline extensions, incomplete count breakdowns, and old URLs and anchors.
 3. Build the static agenda, archive, series and edition pages, topic preferences, and initial feeds. Check that generated data excludes personal tags and that mobile browsing, date filtering, and calendar subscriptions work.
 4. Add the hosted form after the core site works. Pending PR summaries can be added independently and can work with direct GitHub PRs.
 
@@ -156,10 +176,10 @@ Offer two calendar actions. **Download .ics** exports the current selection as a
 
 ```sh
 npm ci
-npm run import:legacy -- /path/to/Events/data/events import-preview
+npm run import:legacy -- "/path/to/Events/data/events" "/path/to/new-import-directory"
 ```
 
-Pass a new output directory. The standalone Civet script writes one file per series under `series/` with an uppercase, filesystem-safe name. It also writes an `import-report.json` with source line numbers and old labels mapped to edition IDs. It imports the confirmed acronym changes listed in the converter and preserves unresolved values under `legacy` in the affected edition. Review the report before adopting the generated catalog. The importer carries over legacy topics as slugs for the later taxonomy audit.
+Replace both paths with your source file and a fresh output directory under an existing parent. The standalone Civet script writes one file per series under the output directory's `series/` subdirectory, with an uppercase, filesystem-safe name. It also generates an `import-report.json` alongside `series/` with source line numbers, excluded editions, and old labels mapped to edition IDs. The script applies the confirmed acronym changes and preserves unresolved values under `legacy` in the affected edition. The importer carries over legacy topics as slugs for the later taxonomy audit.
 
 The importer treats explicit standard and daylight abbreviations as fixed offsets. Generic US labels such as ET and PT map to regional time zones and use Temporal to resolve the date's offset. An unfamiliar label or an ambiguous clock change keeps the announced local time, with the original wording in the migration notes for review.
 
