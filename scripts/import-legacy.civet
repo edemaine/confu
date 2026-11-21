@@ -203,12 +203,42 @@ deadlines := (field, text, report) ->
     result.push(deadline)
   result
 
+person := (text) ->
+  qualifiers := []
+  let name = text
+  while match := /\s+\(([^()]*)\)$/.exec(name)
+    qualifiers.unshift(...splitItems(match[1], ';'))
+    name = name.slice(0, match.index)
+  entry := {name}
+  affiliations := []
+  for qualifier of qualifiers
+    // A role can be a separate qualifier, or comma-separated from an affiliation.
+    parts := qualifier.split(/,\s*/)
+    affiliation := parts.filter (part) =>
+      if track := /^(theory|applied)(?:\s+chair)?$/i.exec(part)
+        entry.track = track[1].toLowerCase()
+        if /\bchair$/i.test(part)
+          entry.role = 'chair'
+        return false
+      if /^(?:(?:publicity|local arrangements|conference|treasury) )?(?:co[- ]?chair|vice-chair|chair|secretary)$/i.test(part)
+        entry.role = part.toLowerCase().replace(/\bco[- ]chair\b/, 'cochair')
+        return false
+      if /\bmemorial lectur(?:e|er)\b/i.test(part)
+        (entry.notes ??= []).push(part)
+        return false
+      true
+    if affiliation.length
+      affiliations.push(affiliation.join(', '))
+  if affiliations.length
+    entry.affiliation = affiliations.length === 1 ? affiliations[0] : affiliations
+  entry
+
 people := (text) ->
-  splitItems(text).map (item) =>
-    [name, details] := annotatedItem(item)
-    if details
-      return {name, details}
-    {name}
+  // A few continuation lines put the next person's full name after a closing
+  // parenthesis without a comma. A one-word surname may follow a nickname.
+  splitItems(text).flatMap((item) =>
+    item.split(/(?<=\))\s+(?=\p{Lu}[\p{L}.'’\-]*(?:\s+[\p{L}.'’\-]+)+\s+\()/gu)
+  ).map(person)
 
 submissionCountScope := (annotation) ->
   if outcome := /^accepted as\s+(.+)$/i.exec(annotation)
@@ -258,7 +288,7 @@ submissionCounts := (text, report, acceptedFormats) ->
     cohort := if format
       counts.acceptedAs ??= Object.create(null)
     else if track
-      (counts.byTrack ??= Object.create(null))[track] ??= {}
+      (counts['by-track'] ??= Object.create(null))[track] ??= {}
     else
       counts.overall ??= {}
     metric := format ?? status
@@ -370,7 +400,7 @@ convertFields := (edition, label, fields, reportField) ->
           else
             edition.when = [edition.when, range]
       when 'where'
-        (edition.locations ??= []).push(...splitItems(value, ';'))
+        edition.location = edition.location ? edition.location + '; ' + value : value
       when 'topic', 'category'
         (edition.topics ??= []).push(...splitItems(value).map(slug).filter(Boolean))
       when 'url'
@@ -420,17 +450,34 @@ convertFields := (edition, label, fields, reportField) ->
 
 // Catalog conversion and command
 
+// Reviewed exclusions from the initial public catalog.
+excludedSeries := new Set([
+  'C&O@40', 'DAGSTUHL 10', 'ERDOS', 'KLEE-GRUNBAUM FESTIVAL OF GEOMETRY',
+  'KNUTH', 'LEHMER', 'RTGS', 'SHARIR FEST', 'SOUTHEAST ORIGAMI FESTIVAL', 'TOOLS USA'
+])
+
 // Confirmed from the edition titles, numbering, and legacy cross-links. A
-// successor link alone can also mean a merger into a different series.
+// successor link alone is insufficient to establish series membership.
 seriesAliases := new Map([
+  ['ALGOSENSORS', 'algowin']
+  ['ALGOWIN', 'algowin']
+  ['AWOCA', 'iwoca']
+  ['IWOCA', 'iwoca']
+  ['EQIS', 'aqis']
+  ['AQIS', 'aqis']
+  ['GIS', 'sigspatial']
+  ['SIGSPATIAL', 'sigspatial']
+  ['ICS', 'itcs']
+  ['ITCS', 'itcs']
   ['FWCG', 'fwcg']
   ['CGC', 'fwcg']
   ['IPEC', 'ipec']
   ['IWPEC', 'ipec']
   ['SEA', 'sea']
   ['WEA', 'sea']
-  ['UC', 'uc']
-  ['UMC', 'uc']
+  ['UC', 'ucnc']
+  ['UMC', 'ucnc']
+  ['UCNC', 'ucnc']
   ['SPM', 'spm']
   ['SM', 'spm']
   ['JCDCG', 'jcdcg']
@@ -441,6 +488,20 @@ seriesAliases := new Map([
   ['JCDCG^2', 'jcdcg']
   ['JCDCG^3', 'jcdcg']
   ['TJCDCGGG', 'jcdcg']
+])
+
+// Some current series names postdate all their editions in the legacy data.
+seriesNames := new Map([
+  ['algowin', {acronym: 'ALGOWIN', title: 'International Symposium on Algorithmics of Wireless Networks'}]
+  ['aqis', {acronym: 'AQIS', title: 'Asian Quantum Information Science Conference'}]
+  ['itcs', {acronym: 'ITCS', title: 'Innovations in Theoretical Computer Science'}]
+  ['iwoca', {acronym: 'IWOCA', title: 'International Workshop on Combinatorial Algorithms'}]
+  ['sigspatial', {acronym: 'SIGSPATIAL', title: 'ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems'}]
+  ['ucnc', {acronym: 'UCNC', title: 'International Conference on Unconventional Computation and Natural Computation'}]
+])
+
+seriesNotes := new Map([
+  ['WAE', ['In 2002, WAE merged into the European Symposium on Algorithms (ESA) as its Engineering and Applications track.']]
 ])
 
 fieldNames := new Map([
@@ -486,17 +547,23 @@ editionLabel := (label) ->
   match := /^(.*?)\s+(\d{4})$/.exec(label)
   {acronym: match?.[1] ?? label, year: match?.[2]}
 
+yamlEditionKey := (key) -> /^[1-9]\d{3}$/.test(key) ? +key : key
+
 convertCatalog := (records) ->
   seriesById := new Map()
   sourceByLabel := new Map()
   populated := []
   issues := []
+  excluded := []
   danglingRelationships := []
   for record of records
     [identifier, heading] := record.header.split(/:(.*)/s)
     label := identifier.trim()
     title := heading?.trim() || label
     {acronym, year} := editionLabel(label)
+    if excludedSeries.has(acronym.toUpperCase())
+      excluded.push({label, line: record.line})
+      continue
     presumedId := slug(acronym)
     id := seriesAliases.get(acronym) ?? presumedId
     if !id
@@ -532,21 +599,26 @@ convertCatalog := (records) ->
   catalog := []
   ids := new Set()
   filenames := new Set()
-  for series of seriesById.values()
+  for [groupId, series] of seriesById
     editions := [...series.editions.entries()].sort(([a], [b]) => a.localeCompare(b, 'en', {numeric: true}))
     latest := (editions.findLast(([key]) => /^\d{4}/.test(key)) ?? editions.at(-1))[1]
-    id := latest.acronym.toUpperCase()
+    {acronym, title} := seriesNames.get(groupId) ?? {
+      acronym: latest.acronym
+      title: latest.title.replace(/^\d+(?:st|nd|rd|th)\s+(?:Annual\s+)?/i, '')
+    }
+    id := acronym.toUpperCase()
     filename := seriesFilename(id)
     if ids.has(id) || filenames.has(filename)
       throw new Error(`Series ID or filename collision for ${id}.`)
     ids.add(id)
     filenames.add(filename)
     series.id = id
-    title := latest.title.replace(/^\d+(?:st|nd|rd|th)\s+(?:Annual\s+)?/i, '')
-    entry := {id, acronym: latest.acronym, title}
+    entry := {id, acronym, title}
     formerIds := [...new Set([...series.acronyms].map((acronym) => acronym.toUpperCase()))].filter((oldId) => oldId !== id)
     if formerIds.length
       entry.formerIds = formerIds.sort()
+    if notes := seriesNotes.get(id)
+      entry.notes = notes
     // Keep the most frequent topic set as the default. An edition with no
     // tags must override a tagged default with an explicit empty list.
     topicSets := new Map()
@@ -566,7 +638,7 @@ convertCatalog := (records) ->
       if edition.title === entry.title
         delete edition.title
     entry.editions = new Map(editions.map(([key, edition]) =>
-      [/^[1-9]\d{3}$/.test(key) ? +key : key, edition]
+      [yamlEditionKey(key), edition]
     ))
     catalog.push(entry)
 
@@ -594,7 +666,8 @@ convertCatalog := (records) ->
         let related = targets?.[0]
         if !related
           {acronym, year} := editionLabel(item)
-          groupId := seriesAliases.get(acronym) ?? slug(acronym)
+          // FCRC's missing ICS 1996 predates Innovations in Computer Science.
+          groupId := item === 'ICS 1996' ? undefined : seriesAliases.get(acronym) ?? slug(acronym)
           series := seriesById.get(groupId)?.id ?? acronym.toUpperCase()
           reference := {series, edition: year ?? 'undated'}
           related = targetsByReference.get(referenceKey(reference))
@@ -602,7 +675,7 @@ convertCatalog := (records) ->
             direction := name === 'child' ? {direction: 'incoming'} : {}
             defaultLabel := year ? `${series} ${year}` : series
             linkLabel := fix?.label ?? (item === defaultLabel ? undefined : item)
-            (edition.relationships ??= []).push({type, ...reference, ...direction, ...(linkLabel ? {label: linkLabel} : {})})
+            (edition.relationships ??= []).push({type, series, edition: yamlEditionKey(reference.edition), ...direction, ...(linkLabel ? {label: linkLabel} : {})})
             danglingRelationships.push({label, ...target, name, line, item, ...(item === originalItem ? {} : {originalItem})})
             continue
         [source, destination] := name === 'child' ? [related, target] : [target, related]
@@ -613,13 +686,13 @@ convertCatalog := (records) ->
         if !seenRelationships.has(signature)
           seenRelationships.add(signature)
           sourceEdition := editionsByTarget.get(source)
-          (sourceEdition.relationships ??= []).push({type, ...destination, ...display})
+          (sourceEdition.relationships ??= []).push({type, series: destination.series, edition: yamlEditionKey(destination.edition), ...display})
         if ['predecessor', 'successor'].includes(type) && related.series !== target.series
           report({name, line, item, message: 'Cross-series succession preserved for review'})
 
   catalog.sort((a, b) => a.id.localeCompare(b.id, 'en'))
   issues.sort((a, b) => a.line - b.line)
-  {catalog, issues, danglingRelationships, legacyLabels: Object.fromEntries(sourceByLabel)}
+  {catalog, issues, excluded, danglingRelationships, legacyLabels: Object.fromEntries(sourceByLabel)}
 
 seriesFilename := (id) ->
   stem := slug(id).toUpperCase()
@@ -636,14 +709,14 @@ main := async ->
   records := parseRecords(source)
   if !records.length
     throw new Error('The input contains no legacy events.')
-  {catalog, issues, danglingRelationships, legacyLabels} := convertCatalog(records)
+  {catalog, issues, excluded, danglingRelationships, legacyLabels} := convertCatalog(records)
   // Serialize before creating the destination and refuse to replace files.
   files := catalog.map((series) => ({
     name: seriesFilename(series.id)
     yaml: stringify(series, {lineWidth: 0})
   }))
-  summary := {editions: records.length, series: catalog.length, issues: issues.length, danglingRelationships: danglingRelationships.length}
-  report := {summary, issues, danglingRelationships, legacyLabels}
+  summary := {editions: records.length - excluded.length, series: catalog.length, excluded: excluded.length, issues: issues.length, danglingRelationships: danglingRelationships.length}
+  report := {summary, issues, excluded, danglingRelationships, legacyLabels}
 
   await mkdir(destination)
   seriesDirectory := join(destination, 'series')
@@ -651,7 +724,7 @@ main := async ->
   for {name, yaml} of files
     await writeFile(join(seriesDirectory, name), yaml, {flag: 'wx', mode: 0o644})
   await writeFile(join(destination, 'import-report.json'), JSON.stringify(report, null, 2) + '\n', {flag: 'wx', mode: 0o644})
-  console.log(`Imported ${summary.editions} editions across ${summary.series} series. Preserved ${summary.danglingRelationships} dangling relationships. ${summary.issues} items to review.`)
+  console.log(`Imported ${summary.editions} editions across ${summary.series} series. Excluded ${summary.excluded} editions. Preserved ${summary.danglingRelationships} dangling relationships. ${summary.issues} items to review.`)
 
 main().catch (error) =>
   console.error(error.message)
