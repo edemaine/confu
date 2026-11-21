@@ -1,0 +1,184 @@
+id: IPEC
+acronym: IPEC
+title: International Symposium on Parameterized and Exact Computation
+formerIds:
+  - IWPEC
+topics:
+  - algorithms
+editions:
+  2004:
+    acronym: IWPEC
+    title: International Workshop on Parameterized and Exact Computation
+    deadlines:
+      - milestone: submission
+        at: 2004-05-14
+        previous:
+          - at: 2004-04-30
+            reason: extended
+      - milestone: notification
+        at: 2004-05-30
+      - milestone: camera-ready
+        at: 2004-06-21
+    when:
+      start: 2004-09-14
+      end: 2004-09-17
+    location: Bergen, Norway
+    links:
+      - type: website
+        url: http://www.scs.carleton.ca/iwpec/
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2004
+  2006:
+    acronym: IWPEC
+    title: 2nd International Workshop on Parameterized and Exact Computation
+    deadlines:
+      - milestone: submission
+        at: 2006-04-24
+        previous:
+          - at: 2006-04-19
+            reason: extended
+      - milestone: notification
+        at: 2006-05-26
+      - milestone: registration
+        at: 2006-08-04
+        tier: early
+    when:
+      start: 2006-09-13
+      end: 2006-09-15
+    location: Zürich, Switzerland
+    links:
+      - type: website
+        url: http://algo06.inf.ethz.ch/iwpec
+      - type: website
+        url: http://www.scs.carleton.ca/iwpec/
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2006
+  2008:
+    acronym: IWPEC
+    title: 3rd International Workshop on Parameterized and Exact Computation
+    deadlines:
+      - milestone: submission
+        at: 2008-01-04
+      - milestone: notification
+        at: 2008-02-14
+      - milestone: camera-ready
+        at: 2008-03-03
+    when:
+      start: 2008-05-14
+      end: 2008-05-16
+    location: Victoria, British Columbia, Canada
+    links:
+      - type: website
+        url: http://www.csc.uvic.ca/iwpec2008
+    counts:
+      submissions:
+        overall:
+          submitted: 32
+          accepted: 17
+    committees:
+      program:
+        - name: Yijia Chen
+        - name: Benny Chor
+        - name: Fedor V. Fomin
+        - name: Martin Grohe
+          role: cochair
+        - name: Jiong Guo
+        - name: Gregory Gutin
+        - name: MohammadTaghi Hajiaghayi
+        - name: Peter Jonsson
+        - name: Iyad Kanj
+        - name: Dieter Kratsch
+        - name: Daniel Marx
+        - name: Rolf Niedermeier
+          role: cochair
+        - name: Kenneth W. Regan
+        - name: Ulrike Stege
+        - name: Stefan Szeider
+        - name: Todd Wareham
+        - name: Osamu Watanabe
+      steering:
+        - name: Jianer Chen
+        - name: Frank Dehne
+        - name: Rodney G. Downey
+        - name: Michael R. Fellows
+        - name: Michael A. Langston
+        - name: Rolf Niedermeier
+        - name: Venkatesh Raman
+    plenary:
+      - name: Jianer Chen
+      - name: Erik Demaine
+      - name: Stephan Kreutzer
+    relationships:
+      - type: after
+        series: STOC
+        edition: 2008
+  2009:
+    acronym: IWPEC
+    title: 4th International Workshop on Parameterized and Exact Computation
+    deadlines:
+      - milestone: submission
+        at: 2009-06-07T23:59:00-05:00
+      - milestone: notification
+        at: 2009-07-03
+    when:
+      start: 2009-09-10
+      end: 2009-09-11
+    location: IT University of Copenhagen, Copenhagen, Denmark
+    links:
+      - type: website
+        url: http://algo2009.itu.dk/4th-IWPEC
+    committees:
+      program:
+        - name: Jianer Chen
+          role: cochair
+          affiliation: U. Texas
+        - name: Fedor Fomin
+          role: cochair
+          affiliation: U. Bergen
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2009
+      - type: successor
+        series: IPEC
+        edition: 2010
+  2010:
+    title: 5th International Symposium on Parameterized and Exact Computation
+    deadlines:
+      - milestone: submission
+        at: 2010-07-05
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-07-09
+        deliverable: paper
+      - milestone: notification
+        at: 2010-08-23
+      - milestone: camera-ready
+        at: 2010-09-10
+    when:
+      start: 2010-12-13
+      end: 2010-12-15
+    location: Institute of Mathematical Sciences, Chennai, India
+    links:
+      - type: website
+        url: http://www.imsc.res.in/ipec
+    committees:
+      program:
+        - name: Venkatesh Raman
+          role: cochair
+          affiliation: IMSc, India
+        - name: Saket Saurabh
+          role: cochair
+          affiliation: IMSc, India
+      organizing:
+        - name: Meena Mahajan
+          role: chair
+          affiliation: IMSc
+    relationships:
+      - type: predecessor
+        series: IPEC
+        edition: 2009

@@ -1,0 +1,55 @@
+id: RECOMB
+acronym: RECOMB
+title: International Conference on Computational Molecular Biology
+topics:
+  - biology
+editions:
+  2000:
+    title: 4th Annual International Conference on Computational Molecular Biology
+    deadlines:
+      - milestone: submission
+        at: 1999-09-30T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2000-01-10
+        deliverable: poster
+      - milestone: notification
+        at: 1999-12-05
+        deliverable: paper
+      - milestone: notification
+        at: 2000-01-29
+        deliverable: poster
+      - milestone: camera-ready
+        at: 2000-01-05
+    when:
+      start: 2000-04-08
+      end: 2000-04-11
+    location: Tokyo, Japan
+    links:
+      - type: website
+        url: http://recomb2000.ims.u-tokyo.ac.jp
+      - type: website
+        url: http://sigact.csci.unt.edu/~recomb2k/RECOMB2000.html
+  2001:
+    title: 5th Annual International Conference on Computational Molecular Biology
+    deadlines:
+      - milestone: submission
+        at: 2000-10-05
+        previous:
+          - at: 2000-09-30
+            reason: extended
+        notes:
+          - 23:29pm
+      - milestone: notification
+        at: 2000-12-08
+      - milestone: camera-ready
+        at: 2000-01-05
+    when:
+      start: 2001-04-21
+      end: 2001-04-24
+    location: Montreal, Quebec, Canada
+    links:
+      - type: website
+        url: http://recomb2001.gmd.de/
+      - type: website
+        url: http://sigact.acm.org/~recomb01/RECOMB2001.html

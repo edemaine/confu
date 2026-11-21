@@ -1,0 +1,131 @@
+id: WAE
+acronym: WAE
+title: Workshop on Algorithm Engineering
+notes:
+  - In 2002, WAE merged into the European Symposium on Algorithms (ESA) as its Engineering and Applications track.
+topics:
+  - algorithms
+editions:
+  1997:
+    title: 1st Workshop on Algorithm Engineering
+    when:
+      start: 1997-09-11
+      end: 1997-09-13
+    location: Venice, Italy
+    links:
+      - type: website
+        url: http://www.dsi.unive.it/~wae97/
+    counts:
+      submissions:
+        overall:
+          submitted: 35
+          accepted: 22
+    relationships:
+      - type: after
+        series: ESA
+        edition: 1997
+  1998:
+    title: 2nd Workshop on Algorithm Engineering
+    deadlines:
+      - milestone: submission
+        at: 1998-05-11
+      - milestone: notification
+        at: 1998-06-15
+      - milestone: camera-ready
+        at: 1998-07-10
+      - milestone: registration
+        at: 1998-07-20
+        tier: early
+    when:
+      start: 1998-08-20
+      end: 1998-08-22
+    location: Saarbrücken, Germany
+    links:
+      - type: website
+        url: http://www.mpi-sb.mpg.de/~wae98/
+    counts:
+      submissions:
+        overall:
+          submitted: 32
+          accepted: 18
+    relationships:
+      - type: after
+        series: ESA
+        edition: 1998
+  1999:
+    title: 3rd Workshop on Algorithm Engineering
+    when:
+      start: 1999-07-19
+      end: 1999-07-21
+    location: London, England
+    deadlines:
+      - milestone: registration
+        at: 1999-06-20
+        tier: early
+    links:
+      - type: website
+        url: http://www.dcs.kcl.ac.uk/events/wae99/
+    counts:
+      submissions:
+        overall:
+          submitted: 46
+          accepted: 24
+    relationships:
+      - type: before
+        series: ESA
+        edition: 1999
+  2000:
+    title: 4th Workshop on Algorithm Engineering
+    deadlines:
+      - milestone: submission
+        at: 2000-05-05
+      - milestone: notification
+        at: 2000-06-26
+      - milestone: camera-ready
+        at: 2000-08-01
+      - milestone: registration
+        at: 2000-07-10
+        tier: early
+    when:
+      start: 2000-09-05
+      end: 2000-09-08
+    location: Saarbruecken, Germany
+    links:
+      - type: website
+        url: http://www.mpi-sb.mpg.de/~conf2000/wae2000/
+    counts:
+      submissions:
+        overall:
+          submitted: 30
+          accepted: 16
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2000
+  2001:
+    title: 5th Workshop on Algorithm Engineering
+    deadlines:
+      - milestone: submission
+        at: 2001-04-19
+        notes:
+          - extended
+    when:
+      start: 2001-08-28
+      end: 2001-08-31
+    location: BRICS, University of Aarhus, Denmark
+    links:
+      - type: website
+        url: http://www.brics.dk/wae2001/
+    counts:
+      submissions:
+        overall:
+          submitted: 25
+          accepted: 15
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2001
+      - type: merged-into
+        series: ESA
+        edition: 2002
+        label: Became the Engineering and Applications track

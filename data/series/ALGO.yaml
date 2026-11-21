@@ -1,0 +1,196 @@
+id: ALGO
+acronym: ALGO
+title: ALGO 2010
+topics:
+  - algorithms
+editions:
+  2000:
+    title: CONF 2000
+  2001:
+    title: ALGO 2001
+    when:
+      start: 2001-08-28
+      end: 2001-08-31
+    location: BRICS, University of Aarhus, Denmark
+    links:
+      - type: website
+        url: http://www.brics.dk/algo2001/
+    relationships:
+      - type: before
+        series: ARACNE
+        edition: 2001
+  2002:
+    title: ALGO 2002
+    when:
+      start: 2002-09-16
+      end: 2002-09-21
+    location: Rome, Italy
+    links:
+      - type: website
+        url: http://www.dis.uniroma1.it/~algo02/
+  2003:
+    title: ALGO 2003
+    when:
+      start: 2003-09-15
+      end: 2003-09-20
+    location: Budapest, Hungary
+    links:
+      - type: website
+        url: http://www.conferences.hu/algo2003/algo_2003.htm
+    relationships:
+      - type: part-of
+        series: ATMOS
+        edition: 2003
+        direction: incoming
+  2004:
+    title: ALGO 2004
+    when:
+      start: 2004-09-14
+      end: 2004-09-17
+    location: Radisson SAS Royal Hotel, Bergen, Norway
+    links:
+      - type: website
+        url: http://www.ii.uib.no/algo2004/
+    relationships:
+      - type: part-of
+        series: ATMOS
+        edition: 2004
+        direction: incoming
+  2005:
+    title: ALGO 2005
+    when:
+      start: 2005-10-03
+      end: 2005-10-07
+    location: Mallorca, Balear Islands, Spain (moved from Hotel Torre del Mar, Ibiza, Spain)
+    links:
+      - type: website
+        url: http://www.lsi.upc.es/~algo05/
+    relationships:
+      - type: part-of
+        series: ATMOS
+        edition: 2005
+        direction: incoming
+  2006:
+    title: ALGO 2006
+    when:
+      start: 2006-09-11
+      end: 2006-09-15
+    location: ETH, Zürich, Switzerland
+    deadlines:
+      - milestone: registration
+        at: 2006-08-04
+        tier: early
+    links:
+      - type: website
+        url: http://algo06.inf.ethz.ch/
+    counts:
+      registrations:
+        byAudience:
+          invited: 12
+          student: 128
+          full: 168
+    plenary:
+      - name: László Lovász
+      - name: Kurt Mehlhorn
+      - name: Lisa Fleischer
+      - name: Ron Shamir
+      - name: Erik Demaine
+      - name: Ralf Borndörfer
+      - name: Uwe Schöning
+  2007:
+    title: ALGO 2007
+    when:
+      start: 2007-10-08
+      end: 2007-10-12
+    location: Eilat, Israel
+    deadlines:
+      - milestone: hotel
+        at: 2007-09-10
+    links:
+      - type: website
+        url: http://www.algo07.cs.tau.ac.il
+    counts:
+      registrations:
+        byAudience:
+          regular: 78
+          student: 57
+          invited: 2
+    topics: []
+  2008:
+    title: ALGO 2008
+    when:
+      start: 2008-09-15
+      end: 2008-09-19
+    location: Universität Karlsruhe, Karlsruhe, Germany
+    links:
+      - type: website
+        url: http://algo2008.org/doku.php/algo.2008
+    plenary:
+      - name: Rolf Möhring
+      - name: Mark Overmars
+      - name: Eytan Ruppin
+      - name: David Williamson
+      - name: Leslie Valiant
+    counts:
+      registrations:
+        byAudience:
+          regular: 114
+          student: 86
+          invited: 5
+    topics: []
+    relationships:
+      - type: after
+        series: GD
+        edition: 2008
+  2009:
+    title: ALGO 2009
+    when:
+      start: 2009-09-07
+      end: 2009-09-11
+    location: IT University of Copenhagen, Copenhagen, Denmark
+    links:
+      - type: website
+        url: http://algo2009.itu.dk/Home
+    committees:
+      organizing:
+        - name: Philip Bille
+          affiliation: Technical University of Denmark
+        - name: Thore Husfeldt
+          role: chair
+          affiliation: IT University of Copenhagen and Lund University
+        - name: Bengt J. Nilsson
+          affiliation: Malmö University
+        - name: Rasmus Pagh
+          affiliation: IT University of Copenhagen
+        - name: Nhi Quyen Le
+          affiliation: IT University of Copenhagen
+    counts:
+      registrations:
+        breakdown:
+          - label: early regular
+            count: 104
+          - label: late regular
+            count: 12
+          - label: late student
+            count: 12
+          - label: early student
+            count: 63
+          - label: onsite
+            count: 5
+        byAudience:
+          invited: 7
+    topics: []
+  2010:
+    when:
+      start: 2010-09-06
+      end: 2010-09-10
+    location: University of Liverpool, Liverpool, United Kingdom
+    committees:
+      organizing:
+        - name: Leszek Gąsieniec
+          role: chair
+        - name: Russell Martin
+        - name: Igor Potapov
+        - name: Thelma Williams
+        - name: Prudence Wong
+    topics: []

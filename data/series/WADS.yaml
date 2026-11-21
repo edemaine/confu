@@ -1,0 +1,322 @@
+id: WADS
+acronym: WADS
+title: Algorithms and Data Structures Symposium
+topics:
+  - algorithms
+editions:
+  1997:
+    title: 1997 Workshop on Algorithms and Data Structures
+  1999:
+    title: 1999 Workshop on Algorithms and Data Structures
+    deadlines:
+      - milestone: submission
+        at: 1999-03-01
+      - milestone: notification
+        at: 1999-04-30
+      - milestone: camera-ready
+        at: 1999-05-21
+    when:
+      start: 1999-08-12
+      end: 1999-08-14
+    location: Vancouver, British Columbia, Canada
+    links:
+      - type: website
+        url: http://www.scs.carleton.ca/~wads/
+    relationships:
+      - type: after
+        series: CCCG
+        edition: 1999
+  2001:
+    title: 7th Workshop on Algorithms and Data Structures
+    deadlines:
+      - milestone: submission
+        at: 2001-02-19
+      - milestone: notification
+        at: 2001-04-18
+      - milestone: camera-ready
+        at: 2001-05-09
+      - milestone: registration
+        at: 2001-06-20
+        tier: early
+    when:
+      start: 2001-08-08
+      end: 2001-08-10
+    location: Brown University, Providence, Rhode Island, USA
+    links:
+      - type: website
+        url: http://www.wads.org/
+    plenary:
+      - name: Mihalis Yannakakis
+      - name: Mikhail J. Atallah
+      - name: Thomson F. Leighton
+  2003:
+    title: 8th Workshop on Algorithms and Data Structures
+    deadlines:
+      - milestone: submission
+        at: 2003-02-20
+        previous:
+          - at: 2003-02-10
+            reason: extended
+      - milestone: notification
+        at: 2003-04-14
+    when:
+      start: 2003-07-30
+      end: 2003-08-01
+    location: Carleton University, Ottawa, Ontario, Canada
+    links:
+      - type: website
+        url: http://www.wads.org/
+    plenary:
+      - name: Gilles Brassard
+      - name: Dorothea Wagner
+      - name: Daniel Spielman
+      - name: Michael Fellows
+  2005:
+    title: 9th Workshop on Algorithms and Data Structures
+    deadlines:
+      - milestone: submission
+        at: 2005-02-21T23:59:00-05:00
+      - milestone: notification
+        at: 2005-04-25
+      - milestone: camera-ready
+        at: 2005-05-12
+    when:
+      start: 2005-08-15
+      end: 2005-08-17
+    location: Waterloo, Ontario, Canada
+    links:
+      - type: website
+        url: http://www.wads.org/
+    plenary:
+      - name: Allan Borodin
+      - name: Max J. Egenhofer
+  2007:
+    title: 10th Workshop on Algorithms and Data Structures
+    deadlines:
+      - milestone: submission
+        at: 2007-03-02T11:59:00-05:00
+        previous:
+          - at: 2007-02-23
+            reason: extended
+      - milestone: notification
+        at: 2007-04-23
+      - milestone: camera-ready
+        at: 2007-05-11
+    when:
+      start: 2007-08-15
+      end: 2007-08-17
+    location: Halifax, Nova Scotia, Canada
+    links:
+      - type: website
+        url: http://projects.cs.dal.ca/wads07/
+      - type: website
+        url: http://www.wads.org/
+    specialIssues:
+      - "Computational Geometry: Theory and Applications"
+    plenary:
+      - name: Jeff Erickson
+      - name: Mike Langston
+    committees:
+      organizing:
+        - name: Norbert Zeh
+          role: chair
+      program:
+        - name: Frank Dehne
+          role: cochair
+        - name: Jörg-Rudiger Sack
+          role: cochair
+        - name: Norbert Zeh
+          role: cochair
+        - name: Susanne Albers
+        - name: Alberto Apostolico
+        - name: Tetsuo Asano
+        - name: Mike Atallah
+        - name: Mark de Berg
+        - name: Gerth Brodal
+        - name: Timothy Chan
+        - name: Danny Ziyi Chen
+        - name: Tom Cormen
+        - name: Camil Demetrescu
+        - name: David Eppstein
+        - name: Susanne Hambrusch
+        - name: Rolf Klein
+        - name: Mike Langston
+        - name: Andrzej Lingas
+        - name: Joe Mitchell
+        - name: David Mount
+        - name: Andrew Rau-Chaplin
+        - name: Arnold Rosenberg
+        - name: Roberto Tamassia
+    relationships:
+      - type: after
+        series: CCCG
+        edition: 2007
+      - type: before
+        series: CAAN
+        edition: 2007
+  2009:
+    title: 11th Algorithms and Data Structures Symposium
+    deadlines:
+      - milestone: submission
+        at: 2009-03-04T23:59:00-05:00
+        previous:
+          - at: 2009-03-01
+            reason: extended
+      - milestone: notification
+        at: 2009-04-24
+      - milestone: camera-ready
+        at: 2009-05-11
+    when:
+      start: 2009-08-21
+      end: 2009-08-23
+    location: Banff, Alberta, Canada
+    links:
+      - type: website
+        url: http://www.wads.org/
+    plenary:
+      - name: Erik Demaine
+      - name: Richard Karp
+      - name: Christos Papdimitriou
+    counts:
+      submissions:
+        overall:
+          submitted: 123
+          accepted: 49
+    committees:
+      program:
+        - name: Frank Dehne
+          role: cochair
+          affiliation: Carleton
+        - name: Marina Gavrilova
+          role: cochair
+          affiliation: Calgary
+        - name: Joerg-Ruediger Sack
+          role: cochair
+          affiliation: Carleton
+        - name: Csaba D. Toth
+          role: cochair
+          affiliation: Calgary
+        - name: Sergei Bereg
+          affiliation: Dallas
+        - name: Allan Borodin
+          affiliation: Toronto
+        - name: Gerth Stolting Brodal
+          affiliation: Aarhus
+        - name: Timothy Chan
+          affiliation: Waterloo
+        - name: Mark de Berg
+          affiliation: Eindhoven
+        - name: Frank Devai
+          affiliation: London
+        - name: Matt Duckham
+          affiliation: Melbourne
+        - name: Randolf Franklin
+          affiliation: Rensselaer
+        - name: Joachim Gudmundsson
+          affiliation: NICTA
+        - name: Susanne Hambrusch
+          affiliation: Purdue
+        - name: Rolf Klein
+          affiliation: Bonn
+        - name: Mike Langston
+          affiliation: Tennessee
+        - name: Ming Li
+          affiliation: Waterloo
+        - name: Friedhelm Meyer auf der Heide
+          affiliation: Paderborn
+        - name: Ian Munro
+          affiliation: Waterloo
+        - name: Shashi Shekhar
+          affiliation: Minnesota
+        - name: Bettina Speckmann
+          affiliation: Eindhoven
+        - name: Paul Spirakis
+          affiliation: Patras
+        - name: Gabor Tardos
+          affiliation: Simon Fraser & Renyi Institute
+        - name: Jeff Vitter
+          affiliation: Texas A&M
+        - name: Frances F. Yao
+          affiliation: CityU Hong Kong
+    notes:
+      - celebrates 20 years of WADS
+    relationships:
+      - type: before
+        series: CCCG
+        edition: 2009
+  2011:
+    title: 12th Algorithms and Data Structures Symposium
+    deadlines:
+      - milestone: submission
+        at: 2011-02-22T23:59:00-05:00
+      - milestone: notification
+        at: 2011-04-14
+      - milestone: camera-ready
+        at: 2011-05-04
+    when:
+      start: 2011-08-15
+      end: 2011-08-17
+    location: Polytechnic Institute of New York University, Brooklyn, New York, USA
+    links:
+      - type: website
+        url: http://www.wads.org
+    plenary:
+      - name: Mihai Patrascu
+      - name: Robert E. Tarjan
+    relationships:
+      - type: before
+        series: CCCG
+        edition: 2011
+  2013:
+    title: 13th Algorithms and Data Structures Symposium
+    deadlines:
+      - milestone: submission
+        at: 2013-02-25
+        previous:
+          - at: 2013-02-20
+            reason: extended
+      - milestone: notification
+        at: 2013-04-15
+      - milestone: camera-ready
+        at: 2013-05-06
+    when:
+      start: 2013-08-12
+      end: 2013-08-14
+    location: University of Western Ontario, London, Ontario, Canada
+    links:
+      - type: website
+        url: http://www.wads.org
+    plenary:
+      - name: Anjul Bhambhri
+        affiliation: IBM Silicon Valley Lab
+      - name: Timothy M. Chan
+        affiliation: University of Waterloo
+      - name: Sergei Vassilvitskii
+        affiliation: Google
+    relationships:
+      - type: before
+        series: CCCG
+        edition: 2013
+  2015:
+    title: 14th Algorithms and Data Structures Symposium
+    deadlines:
+      - milestone: submission
+        at: 2015-02-20
+      - milestone: notification
+        at: 2015-04-13
+      - milestone: camera-ready
+        at: 2015-05-04
+    when:
+      start: 2015-08-05
+      end: 2015-08-07
+    location: University of Victoria, Victoria, British Columbia, Canada
+    links:
+      - type: website
+        url: http://www.wads.org
+    plenary:
+      - name: Bernard Chazelle
+        affiliation: Princeton
+      - name: Cyrus Shahabi
+        affiliation: USC
+      - name: Bodo Manthey
+        affiliation: U Twente
