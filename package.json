@@ -1,0 +1,15 @@
+{
+  "name": "confu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import:legacy": "civet scripts/import-legacy.civet"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@danielx/civet": "^0.11.16",
+    "@js-temporal/polyfill": "^0.5.1"
+  }
+}

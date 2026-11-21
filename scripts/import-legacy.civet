@@ -1,0 +1,658 @@
+import {mkdir, readFile, writeFile} from 'node:fs/promises'
+import {join} from 'node:path'
+import {Temporal} from '@js-temporal/polyfill'
+import {stringify} from 'yaml'
+
+// Legacy dates and time zones
+
+months := ['january', 'february', 'march', 'april', 'may', 'june',
+  'july', 'august', 'september', 'october', 'november', 'december']
+
+monthNumber := (name) ->
+  name = name.toLowerCase().replace(/\.$/, '')
+  months.findIndex((month) => name.length >= 3 && month.startsWith(name)) + 1
+
+isoDate := (year, month, day) ->
+  text := [year, month, day].map((part) => String(part).padStart(2, '0')).join('-')
+  date := new Date(text + 'T00:00:00Z')
+  if !Number.isNaN(+date) && date.toISOString().slice(0, 10) === text
+    return text
+
+// A date fragment can borrow its month and year from the other side of a range.
+dateParts := (text) ->
+  if match := /^(\d{4})-(\d{2})-(\d{2})$/.exec(text)
+    return {year: +match[1], month: +match[2], day: +match[3]}
+  text = text.replace(/\b(\d{1,2})(?:st|nd|rd|th)\b/gi, '$1')
+  if match := /^(\d{1,2})(?:[\s,.]+(\d{4}))?$/.exec(text)
+    return {day: +match[1], year: +match[2] || undefined}
+  match := /^(?:([a-z]+\.?)\s+(\d{1,2})|(\d{1,2})\s+([a-z]+\.?))(?:[\s,.]+'?(\d{4}|\d{2}))?$/i.exec(text)
+  if !match
+    return
+  month := monthNumber(match[1] ?? match[4])
+  if !month
+    return
+  year := match[5]?.length === 2
+    ? +match[5] + (+match[5] < 20 ? 2000 : 1900)
+    : +match[5] || undefined
+  {month, day: +(match[2] ?? match[3]), year}
+
+dateRange := (text) ->
+  if parts := dateParts(text)
+    if parts.year && parts.month
+      if start := isoDate(parts.year, parts.month, parts.day)
+        return {start, end: start}
+
+  sides := text.split(/\s*(?:[-–—]+|&+|\b(?:and|to|until|thru|through)\b)\s*/i)
+  if sides.length !== 2
+    return
+  [first, last] := sides.map(dateParts)
+  if !first || !last
+    return
+  start := isoDate(first.year ?? last.year, first.month ?? last.month, first.day)
+  end := isoDate(last.year ?? first.year, last.month ?? first.month, last.day)
+  if start && end && start <= end
+    return {start, end}
+
+dateAndLabel := (text) ->
+  match := /^(.*?)(?:\s*\((.*)\))?$/.exec(text)
+  {range: dateRange(match[1].trim()), label: match[2]?.trim()}
+
+// An explicit standard or daylight label fixes the offset, even out of season.
+legacyOffsets := new Map([
+  ['EST', '-05:00'], ['EDT', '-04:00']
+  ['CST', '-06:00'], ['CDT', '-05:00']
+  ['MST', '-07:00'], ['MDT', '-06:00']
+  ['PST', '-08:00'], ['PDT', '-07:00']
+  ['HST', '-10:00'], ['JST', '+09:00']
+  ['WET', '+00:00'], ['WEST', '+01:00'], ['BST', '+01:00']
+  ['CET', '+01:00'], ['CEST', '+02:00'], ['CEDT', '+02:00']
+  ['EET', '+02:00'], ['EEST', '+03:00']
+])
+
+legacyZones := new Map([
+  ['ET', 'America/New_York']
+  ['CT', 'America/Chicago']
+  ['MT', 'America/Denver']
+  ['PT', 'America/Los_Angeles']
+  ['HONOLULU TIME', 'Pacific/Honolulu']
+  ['JERUSALEM TIME', 'Asia/Jerusalem']
+])
+
+utcOffset := (label) ->
+  if offset := legacyOffsets.get(label)
+    return offset
+  match := /^(?:UTC|GMT)?([+-])(\d{1,2})(?::([0-5]\d))?$/.exec(label)
+  if match && +match[2] < 24
+    return match[1] + match[2].padStart(2, '0') + ':' + (match[3] ?? '00')
+
+deadlineTime := (value, date) ->
+  match := /^(\d{1,2})(?::(\d{2}))?\s*(am|pm)?(?:\s+(.+))?$/i.exec(value)
+  if !match || !(match[2] || match[3])
+    return
+  let hour = +match[1]
+  minute := +(match[2] ?? 0)
+  period := match[3]?.toLowerCase()
+  if minute > 59 || hour > 24 || (hour === 24 && minute !== 0)
+    return
+  if period
+    if hour < 1 || hour > 12
+      return
+    hour = hour % 12 + (period === 'pm' ? 12 : 0)
+  if hour === 24
+    next := new Date(date + 'T00:00:00Z')
+    next.setUTCDate(next.getUTCDate() + 1)
+    date = next.toISOString().slice(0, 10)
+    hour = 0
+  time := [hour, minute].map((part) => String(part).padStart(2, '0')).join(':')
+  zoneLabel := match[4]?.trim()
+  label := zoneLabel?.toUpperCase()
+  local := {date, time}
+  if !zoneLabel
+    return {at: local}
+  if ['GMT', 'UTC', 'Z'].includes(label)
+    return {at: `${date}T${time}:00Z`}
+  if offset := label === 'AOE' ? '-12:00' : utcOffset(label)
+    return {at: `${date}T${time}:00${offset}`}
+  if zone := legacyZones.get(label) ?? (zoneLabel.includes('/') ? zoneLabel : undefined)
+    try
+      zoned := Temporal.PlainDateTime.from(`${date}T${time}`).toZonedDateTime(zone, {disambiguation: 'reject'})
+      at := zoned.toString({timeZoneName: 'never', smallestUnit: 'second'})
+      return {at}
+    catch error
+      if !(error instanceof RangeError)
+        throw error
+      // Gaps and repeated hours require a reviewer to choose an instant.
+  {at: local, unresolvedZone: true}
+
+// Legacy field conversion
+
+splitItems := (text, separators = ',;') ->
+  items := []
+  let depth = 0
+  let start = 0
+  for i of [0...text.length]
+    char := text[i]
+    if char === '('
+      depth++
+    else if char === ')'
+      depth = Math.max(0, depth - 1)
+    else if depth === 0 && separators.includes(char)
+      items.push(text.slice(start, i).trim())
+      start = i + 1
+  items.push(text.slice(start).trim())
+  items.filter(Boolean)
+
+slug := (value) ->
+  value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+
+milestones := {
+  due: 'submission'
+  accept: 'notification'
+  final: 'camera-ready'
+  register: 'registration'
+  hotel: 'hotel'
+}
+
+deadlineFields := Object.keys(milestones)
+
+annotatedItem := (text) ->
+  match := /^(.*?)(?:\s*\((.*)\))?$/.exec(text)
+  [match[1].trim(), match[2]?.trim()]
+
+deadlines := (field, text, report) ->
+  result := []
+  for item of splitItems(text, ';')
+    {range, label} := dateAndLabel(item)
+    if !range || range.start !== range.end
+      report(item, 'Unconverted deadline date or date range')
+      continue
+    deadline := {milestone: milestones[field], at: range.start}
+    notes := []
+    previous := []
+    qualifiers := (label ?? '').replace(/(\b\d{1,2}(?:st|nd|rd|th)?),\s*(?=\d{4}\b)/gi, '$1 ')
+    for qualifier of splitItems(qualifiers)
+      if extended := /^extended from\s+(.+)$/i.exec(qualifier)
+        old := dateRange(extended[1])
+        if old && old.start === old.end
+          previous.push({at: old.start, reason: 'extended'})
+          continue
+      if time := deadlineTime(qualifier, range.start)
+        if deadline.at === range.start
+          deadline.at = time.at
+          if time.unresolvedZone
+            report(item, 'Time zone or local time needs review')
+          continue
+      if /^tentative$/i.test(qualifier)
+        deadline.status = 'tentative'
+        continue
+      if deliverable := /^(?:full |regular )?(paper|abstract|poster|video)s?$/i.exec(qualifier)
+        deadline.deliverable = deliverable[1].toLowerCase()
+        continue
+      if track := /^(?:track\s+([\w-]+)|(theory|applied))$/i.exec(qualifier)
+        deadline.tracks = [slug(track[1] ?? track[2])]
+        continue
+      if field === 'register' && /^(early|late|regular)$/i.test(qualifier)
+        deadline.tier = qualifier.toLowerCase()
+        continue
+      notes.push(qualifier)
+    if previous.length
+      deadline.previous = previous
+    if notes.length
+      deadline.notes = notes
+    result.push(deadline)
+  result
+
+people := (text) ->
+  splitItems(text).map (item) =>
+    [name, details] := annotatedItem(item)
+    if details
+      return {name, details}
+    {name}
+
+submissionCountScope := (annotation) ->
+  if outcome := /^accepted as\s+(.+)$/i.exec(annotation)
+    if format := slug(outcome[1])
+      return {format}
+    return
+  scope := /^(?:(.*?)\s+)?(submitted|accepted|accept|rejected|withdrawn|invited)$/i.exec(annotation)
+  if !scope
+    return
+  // Drop the redundant words in labels like "Track A" and "short papers".
+  track := scope[1] && slug(scope[1].replace(/^track\s+/i, '').replace(/^(regular|short|long) papers?$/i, '$1'))
+  if scope[1] && !track
+    return
+  status := scope[2].toLowerCase()
+  {track, status: status === 'accept' ? 'accepted' : status}
+
+// These editions list selected formats alongside separate submission totals.
+// For example, the GD 2005 preface distinguishes long papers, short papers,
+// demos, and posters. https://link.springer.com/book/10.1007/11618058
+legacyAcceptedFormats := new Map([
+  ['GD', /^(long|short|posters?|demos?)$/i]
+  ['SOCG', /^short$/i]
+])
+
+paperCountCorrections := new Map([
+  // The proceedings preface lists 31 posters in the scientific program.
+  // https://link.springer.com/content/pdf/bfm:978-3-642-18305-8/1
+  ['DNA 2010', {from: /\b23 \(poster\)/, to: '31 (posters presented)'}]
+])
+
+submissionCounts := (text, report, acceptedFormats) ->
+  counts := {}
+  for item of splitItems(text)
+    [value, annotation] := annotatedItem(item)
+    if !/^\d+$/.test(value) || !annotation
+      report(item, 'Unconverted submission count')
+      continue
+    if /^after merges$/i.test(annotation)
+      (counts.notes ??= []).push(`${value} papers after merging accepted submissions`)
+      continue
+    scope := submissionCountScope(annotation) ??
+      (acceptedFormats?.test(annotation) ? {format: slug(annotation).replace(/s$/, '')} : undefined)
+    if !scope
+      (counts.breakdown ??= []).push({label: annotation, count: +value})
+      continue
+    {track, status, format} := scope
+    cohort := if format
+      counts.acceptedAs ??= Object.create(null)
+    else if track
+      (counts.byTrack ??= Object.create(null))[track] ??= {}
+    else
+      counts.overall ??= {}
+    metric := format ?? status
+    if Object.hasOwn(cohort, metric)
+      report(item, 'Duplicate submission count for this cohort')
+      continue
+    cohort[metric] = +value
+  counts
+
+registrationCounts := (text, report) ->
+  counts := {}
+  for item of splitItems(text)
+    [value, annotation] := annotatedItem(item)
+    if !/^\d+$/.test(value)
+      report(item, 'Unconverted registration count')
+      continue
+    if !annotation || /^total$/i.test(annotation)
+      if counts.total != null
+        report(item, 'Duplicate total registration count')
+      else
+        counts.total = +value
+      continue
+    if audience := /^(?:early |late )?(students?|regular|full|faculty|invited|other)(?: (early|late))?$/i.exec(annotation)
+      if !/\b(?:early|late)\b/i.test(annotation)
+        key := audience[1].toLowerCase().replace(/^students$/, 'student')
+        byAudience := counts.byAudience ??= {}
+        if Object.hasOwn(byAudience, key)
+          report(item, 'Duplicate registration count for this audience')
+        else
+          byAudience[key] = +value
+        continue
+    (counts.breakdown ??= []).push({label: annotation, count: +value})
+  counts
+
+registrationFees := (text, report, dollarsAreUSD) ->
+  pricePattern := /^(?:([A-Z]{3})\s+(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)\s+([A-Z]{3}))$/
+  items := splitItems(text).map (item) =>
+    [value, details] := annotatedItem(item)
+    price := pricePattern.exec(value)
+    {item, value, details, currency: price?.[1] ?? price?.[4], amount: price?.[2] ?? price?.[3]}
+  currencies := new Set(items.map(({currency}) => currency).filter(Boolean))
+  [singleCurrency] := currencies.size === 1 ? currencies : []
+  byCurrency := new Map()
+  for {item, value, details, currency: explicitCurrency, amount: explicitAmount} of items
+    free := /^free$/i.test(value)
+    dollarAmount := dollarsAreUSD ? /^\$(\d+(?:\.\d+)?)$/.exec(value)?.[1] : undefined
+    implicitAmount := singleCurrency && /^\d+(?:\.\d+)?$/.test(value) ? value : undefined
+    if !free && !explicitAmount && !implicitAmount && !dollarAmount
+      report(item, 'Unconverted fee or unspecified currency')
+      continue
+    currency := explicitCurrency ?? (dollarAmount ? 'USD' : implicitAmount ? singleCurrency : undefined)
+    amount := explicitAmount ?? implicitAmount ?? dollarAmount ?? '0'
+    if !byCurrency.has(currency)
+      byCurrency.set(currency, {currency, rates: []})
+    rate := {amount}
+    if details
+      label := details.toLowerCase()
+      if tier := /\b(early|late)\b/.exec(label)
+        rate.tier = tier[1]
+      if audience := /\b(student|regular|full)\b/.exec(label)
+        rate.audience = audience[1] === 'full' ? 'regular' : audience[1]
+      if label.replace(/\b(early|late|student|regular|full)\b/g, '').trim()
+        rate.label = details
+    byCurrency.get(currency).rates.push(rate)
+  groups := [...byCurrency.values()]
+  if groups.length
+    return groups.length === 1 ? groups[0] : groups
+
+committeeFields := {pc: 'program', vc: 'video', oc: 'organizing', sc: 'steering'}
+
+relationshipFields := ['parent', 'child', 'sibling', 'predecessor', 'successor', 'during', 'before', 'after']
+
+relationshipCorrections := new Map([
+  // The workshop's CFP confirms the ICCSA edition in Perugia.
+  // https://valis.cs.illinois.edu/research/CG/compgeom/msg01318.html
+  ['CGA 2008', {field: 'during', from: 'ICCSA 2007', to: 'ICCSA 2008'}]
+  // The merger announcement confirms the successor and the name of the track.
+  // https://sarielhp.org/research/CG/compgeom/msg00497.html
+  ['WAE 2001', {field: 'successor', from: 'ESA 2002', to: 'ESA 2002',
+    type: 'merged-into', label: 'Became the Engineering and Applications track'}]
+])
+
+convertFields := (edition, label, fields, reportField) ->
+  seenCounts := new Map()
+  for {name, value, line} of fields
+    report := (item, message) =>
+      reportField({name, line, item, message})
+      (edition.legacy ??= []).push({field: name, text: item})
+    if ['tag', 'tags'].includes(name) || relationshipFields.includes(name)
+      continue
+    if deadlineFields.includes(name)
+      converted := deadlines(name, value, report)
+      if converted.length
+        (edition.deadlines ??= []).push(...converted)
+      continue
+    switch name
+      when 'when'
+        for item of splitItems(value, ';')
+          {range, label} := dateAndLabel(item)
+          if !range
+            report(item, 'Unconverted conference date or date range')
+            continue
+          if label
+            range.label = label
+          if !edition.when
+            edition.when = range
+          else if Array.isArray(edition.when)
+            edition.when.push(range)
+          else
+            edition.when = [edition.when, range]
+      when 'where'
+        (edition.locations ??= []).push(...splitItems(value, ';'))
+      when 'topic', 'category'
+        (edition.topics ??= []).push(...splitItems(value).map(slug).filter(Boolean))
+      when 'url'
+        for item of value.split(/\s*[;,]\s+(?=https?:\/\/|www\.)/i)
+          url := /^www\./i.test(item) ? 'http://' + item : item
+          try
+            parsed := new URL(url)
+            if !['https:', 'http:'].includes(parsed.protocol) || /\s/.test(url)
+              throw new Error('Invalid event website')
+            (edition.links ??= []).push({type: 'website', url})
+          catch
+            report(item, 'Unconverted website URL')
+      when 'note', 'info'
+        (edition.notes ??= []).push(value)
+      when 'plenary'
+        (edition.plenary ??= []).push(...people(value))
+      when 'pc', 'vc', 'oc', 'sc'
+        ((edition.committees ??= {})[committeeFields[name]] ??= []).push(...people(value))
+      when 'paper count', 'video count', 'register count'
+        kind := {'paper count': 'submissions', 'video count': 'videos', 'register count': 'registrations'}[name]
+        if seenCounts.has(kind)
+          if seenCounts.get(kind) !== value
+            report(value, 'Conflicting count field')
+          continue
+        seenCounts.set(kind, value)
+        acceptedFormats := name === 'paper count' ? legacyAcceptedFormats.get(edition.acronym.toUpperCase()) : undefined
+        correction := name === 'paper count' ? paperCountCorrections.get(label) : undefined
+        countText := correction ? value.replace(correction.from, correction.to) : value
+        counts := name === 'register count' ? registrationCounts(value, report) : submissionCounts(countText, report, acceptedFormats)
+        if Object.keys(counts).length
+          (edition.counts ??= {})[kind] = counts
+      when 'fee'
+        if edition.fees
+          report(value, 'Repeated fee field')
+        else
+          dollarsAreUSD := label === 'SoCG 2005' || fields.some(({name, value}) =>
+            name === 'where' && /(?:^|[\s,])(?:U\.?S\.?A\.?|United States(?: of America)?)(?=$|[\s,;)])/i.test(value)
+          )
+          if registration := registrationFees(value, report, dollarsAreUSD)
+            edition.fees = {registration}
+      when 'special issue'
+        (edition.specialIssues ??= []).push(value)
+      else
+        report(value, 'Unmapped legacy field')
+  if edition.topics
+    edition.topics = [...new Set(edition.topics)].sort()
+
+// Catalog conversion and command
+
+// Confirmed from the edition titles, numbering, and legacy cross-links. A
+// successor link alone can also mean a merger into a different series.
+seriesAliases := new Map([
+  ['FWCG', 'fwcg']
+  ['CGC', 'fwcg']
+  ['IPEC', 'ipec']
+  ['IWPEC', 'ipec']
+  ['SEA', 'sea']
+  ['WEA', 'sea']
+  ['UC', 'uc']
+  ['UMC', 'uc']
+  ['SPM', 'spm']
+  ['SM', 'spm']
+  ['JCDCG', 'jcdcg']
+  ['KyotoCGGT', 'jcdcg']
+  ['JCCGG', 'jcdcg']
+  ['CGGA', 'jcdcg']
+  ['TJJCCGG', 'jcdcg']
+  ['JCDCG^2', 'jcdcg']
+  ['JCDCG^3', 'jcdcg']
+  ['TJCDCGGG', 'jcdcg']
+])
+
+fieldNames := new Map([
+  ['topics', 'topic']
+  ['notes', 'note']
+  ['categories', 'category']
+  ['children', 'child']
+  ...['parents', 'siblings', 'predecessors', 'successors'].map((name) => [name, name.slice(0, -1)])
+])
+
+parseRecords := (source) ->
+  records := []
+  let record
+  let field
+  for [index, raw] of source.replace(/^\uFEFF/, '').split(/\r?\n/).entries()
+    if !raw.trim()
+      continue
+    line := index + 1
+    indent := raw.match(/^\s*/)[0].replace(/\t/g, '        ').length
+    text := raw.trim()
+    if !indent
+      if record && !record.fields.length && !text.includes(':')
+        record.header += ' ' + text
+      else
+        record = {header: text, fields: [], line}
+        records.push(record)
+      field = undefined
+      continue
+    if !record
+      throw new Error(`Line ${line} has a field before the first event header.`)
+    if field && indent > field.indent
+      field.value += ' ' + text
+      continue
+    match := /^([^:]+):\s*(.*)$/.exec(text)
+    if !match
+      throw new Error(`Line ${line} has no field separator in ${record.header}.`)
+    name := match[1].trim().toLowerCase()
+    field = {name: fieldNames.get(name) ?? name, value: match[2], indent, line}
+    record.fields.push(field)
+  records
+
+editionLabel := (label) ->
+  match := /^(.*?)\s+(\d{4})$/.exec(label)
+  {acronym: match?.[1] ?? label, year: match?.[2]}
+
+convertCatalog := (records) ->
+  seriesById := new Map()
+  sourceByLabel := new Map()
+  populated := []
+  issues := []
+  danglingRelationships := []
+  for record of records
+    [identifier, heading] := record.header.split(/:(.*)/s)
+    label := identifier.trim()
+    title := heading?.trim() || label
+    {acronym, year} := editionLabel(label)
+    presumedId := slug(acronym)
+    id := seriesAliases.get(acronym) ?? presumedId
+    if !id
+      throw new Error(`Line ${record.line} has no usable series ID.`)
+    if !seriesById.has(id)
+      seriesById.set(id, {editions: new Map(), acronyms: new Set()})
+    series := seriesById.get(id)
+    curatedGroup := seriesAliases.has(acronym) && [...series.acronyms].every((other) => seriesAliases.has(other))
+    if series.acronyms.size && !series.acronyms.has(acronym) && !curatedGroup
+      throw new Error(`Line ${record.line} has an ambiguous series ID ${id} for ${acronym}.`)
+    series.acronyms.add(acronym)
+    let key = year ?? 'undated'
+    if series.editions.has(key)
+      base := key
+      candidate := presumedId === id ? base : `${base}-${presumedId}`
+      key = candidate
+      let suffix = 2
+      while series.editions.has(key)
+        key = `${candidate}-${suffix++}`
+      issues.push({label, line: record.line, message: `Edition key ${base} needs disambiguation. Imported as ${key}.`})
+    edition := {acronym, title}
+    if year && key !== year
+      edition.year = +year
+    series.editions.set(key, edition)
+    target := {series: id, edition: key}
+    report := (issue) => issues.push({label, series: target.series, edition: key, ...issue})
+    convertFields(edition, label, record.fields, report)
+    if !sourceByLabel.has(label)
+      sourceByLabel.set(label, [])
+    sourceByLabel.get(label).push(target)
+    populated.push({edition, record, target, label, report})
+
+  catalog := []
+  ids := new Set()
+  filenames := new Set()
+  for series of seriesById.values()
+    editions := [...series.editions.entries()].sort(([a], [b]) => a.localeCompare(b, 'en', {numeric: true}))
+    latest := (editions.findLast(([key]) => /^\d{4}/.test(key)) ?? editions.at(-1))[1]
+    id := latest.acronym.toUpperCase()
+    filename := seriesFilename(id)
+    if ids.has(id) || filenames.has(filename)
+      throw new Error(`Series ID or filename collision for ${id}.`)
+    ids.add(id)
+    filenames.add(filename)
+    series.id = id
+    title := latest.title.replace(/^\d+(?:st|nd|rd|th)\s+(?:Annual\s+)?/i, '')
+    entry := {id, acronym: latest.acronym, title}
+    formerIds := [...new Set([...series.acronyms].map((acronym) => acronym.toUpperCase()))].filter((oldId) => oldId !== id)
+    if formerIds.length
+      entry.formerIds = formerIds.sort()
+    // Keep the most frequent topic set as the default. An edition with no
+    // tags must override a tagged default with an explicit empty list.
+    topicSets := new Map()
+    for [, edition] of editions
+      signature := JSON.stringify(edition.topics ?? [])
+      topicSets.set(signature, (topicSets.get(signature) ?? 0) + 1)
+    defaultTopics := [...topicSets].sort((a, b) => b[1] - a[1])[0][0]
+    if defaultTopics !== '[]'
+      entry.topics = JSON.parse(defaultTopics)
+    for [, edition] of editions
+      if JSON.stringify(edition.topics ?? []) === defaultTopics
+        delete edition.topics
+      else
+        edition.topics ??= []
+      if edition.acronym === entry.acronym
+        delete edition.acronym
+      if edition.title === entry.title
+        delete edition.title
+    entry.editions = new Map(editions.map(([key, edition]) =>
+      [/^[1-9]\d{3}$/.test(key) ? +key : key, edition]
+    ))
+    catalog.push(entry)
+
+  for issue of issues when issue.series
+    issue.series = seriesById.get(issue.series).id
+  for {target} of populated
+    target.series = seriesById.get(target.series).id
+  editionsByTarget := new Map(populated.map(({target, edition}) => [target, edition]))
+  referenceKey := ({series, edition}) => JSON.stringify([series, edition])
+  targetsByReference := new Map(populated.map(({target}) => [referenceKey(target), target]))
+  seenRelationships := new Set()
+  for {edition, record, target, label, report} of populated
+    correction := relationshipCorrections.get(label)
+    for {name, value, line} of record.fields when relationshipFields.includes(name)
+      for originalItem of splitItems(value)
+        fix := correction?.field === name && correction.from === originalItem ? correction : undefined
+        item := fix?.to ?? originalItem
+        type := fix?.type ?? (name === 'parent' || name === 'child' ? 'part-of' : name === 'during' ? 'concurrent-with' : name)
+        targets := sourceByLabel.get(item)
+        if targets?.length > 1
+          report({name, line, item, message: 'Ambiguous event relationship'})
+          (edition.legacy ??= []).push({field: name, text: originalItem})
+          continue
+        display := fix?.label ? {label: fix.label} : {}
+        let related = targets?.[0]
+        if !related
+          {acronym, year} := editionLabel(item)
+          groupId := seriesAliases.get(acronym) ?? slug(acronym)
+          series := seriesById.get(groupId)?.id ?? acronym.toUpperCase()
+          reference := {series, edition: year ?? 'undated'}
+          related = targetsByReference.get(referenceKey(reference))
+          if !related
+            direction := name === 'child' ? {direction: 'incoming'} : {}
+            defaultLabel := year ? `${series} ${year}` : series
+            linkLabel := fix?.label ?? (item === defaultLabel ? undefined : item)
+            (edition.relationships ??= []).push({type, ...reference, ...direction, ...(linkLabel ? {label: linkLabel} : {})})
+            danglingRelationships.push({label, ...target, name, line, item, ...(item === originalItem ? {} : {originalItem})})
+            continue
+        [source, destination] := name === 'child' ? [related, target] : [target, related]
+        endpoints := [source, destination].map(referenceKey)
+        if type === 'concurrent-with'
+          endpoints.sort()
+        signature := JSON.stringify([type, ...endpoints])
+        if !seenRelationships.has(signature)
+          seenRelationships.add(signature)
+          sourceEdition := editionsByTarget.get(source)
+          (sourceEdition.relationships ??= []).push({type, ...destination, ...display})
+        if ['predecessor', 'successor'].includes(type) && related.series !== target.series
+          report({name, line, item, message: 'Cross-series succession preserved for review'})
+
+  catalog.sort((a, b) => a.id.localeCompare(b.id, 'en'))
+  issues.sort((a, b) => a.line - b.line)
+  {catalog, issues, danglingRelationships, legacyLabels: Object.fromEntries(sourceByLabel)}
+
+seriesFilename := (id) ->
+  stem := slug(id).toUpperCase()
+  // Windows reserves DOS device names even with an extension.
+  prefix := /^(?:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/.test(stem) ? 'SERIES-' : ''
+  `${prefix}${stem}.yaml`
+
+main := async ->
+  [sourcePath, destination, ...extra] := process.argv.slice(2)
+  if !sourcePath || !destination || extra.length
+    throw new Error('Usage: npm run import:legacy -- <legacy-events-file> <new-output-directory>')
+
+  source := await readFile(sourcePath, 'utf8')
+  records := parseRecords(source)
+  if !records.length
+    throw new Error('The input contains no legacy events.')
+  {catalog, issues, danglingRelationships, legacyLabels} := convertCatalog(records)
+  // Serialize before creating the destination and refuse to replace files.
+  files := catalog.map((series) => ({
+    name: seriesFilename(series.id)
+    yaml: stringify(series, {lineWidth: 0})
+  }))
+  summary := {editions: records.length, series: catalog.length, issues: issues.length, danglingRelationships: danglingRelationships.length}
+  report := {summary, issues, danglingRelationships, legacyLabels}
+
+  await mkdir(destination)
+  seriesDirectory := join(destination, 'series')
+  await mkdir(seriesDirectory)
+  for {name, yaml} of files
+    await writeFile(join(seriesDirectory, name), yaml, {flag: 'wx', mode: 0o644})
+  await writeFile(join(destination, 'import-report.json'), JSON.stringify(report, null, 2) + '\n', {flag: 'wx', mode: 0o644})
+  console.log(`Imported ${summary.editions} editions across ${summary.series} series. Preserved ${summary.danglingRelationships} dangling relationships. ${summary.issues} items to review.`)
+
+main().catch (error) =>
+  console.error(error.message)
+  process.exitCode = 1

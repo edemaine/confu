@@ -13,19 +13,21 @@ The legacy CGI already caches parsed data. The proposed speed improvement comes 
 
 ## Series and editions
 
-Use readable series IDs and edition keys that are unique within a data snapshot. `ipec` and `2009` identify the IWPEC 2009 edition. Use descriptive keys such as `2027-spring` when a year alone is ambiguous. Keep the acronym and title used by each edition, with series defaults where appropriate. An edition key is a URL segment. Store an explicit year where the year is known and the key does not encode it.
+Use uppercase series IDs that normally match the current acronym, and edition keys that are unique within a series in a data snapshot. `IPEC` and `2009` identify the historical IWPEC 2009 edition. Derive lowercase URL slugs separately, such as `/series/ipec/2009/`. Use descriptive keys such as `2027-spring` when a year alone is ambiguous. Keep the acronym and title used by each edition, with series defaults where appropriate. An edition key is a URL segment. Store an explicit year where the year is known and the key does not encode it.
 
-Series may change IDs. Keep `formerIds` for generating redirects from former paths, including edition paths where the keys still match. Carry forward the CGI's acronym URLs and year anchors through a migration map. Historical acronyms can also be found in search. Keep explicit relationships for co-location, splits, and other cases where membership in a series does not describe the relationship. Derive ordinary previous and next links from the edition history.
+Use the edition's historical acronym and year as the usual link text, such as **IWPEC 2009**. Store a relationship as a series ID and edition key, such as `{series: IPEC, edition: 2009}`. Generate its URL from the target record when the edition exists. This also supports one-offs and multiple editions in a year. Derive ordinary previous and next links from the edition history.
 
-Acronyms can be shared by unrelated series. For a hypothetical collision, `/series/issac-algorithms/` and `/series/issac-algebra/` can both display **ISSAC** normally. `/ISSAC` can show **ISSAC (algorithms)** and **ISSAC (algebra)** with full titles for disambiguation. Use a disambiguation page when an acronym matches several series, and preserve a known historical destination for existing edition links.
+Series may change IDs. Update references to that series in the same change and keep `formerIds` for redirects from former paths, including edition paths where the keys still match. Carry forward the CGI's acronym URLs and year anchors through a migration map. Historical acronyms can also be found in search.
+
+Acronyms can be shared by unrelated series. For a hypothetical collision, `ISSAC (ALGORITHMS)` and `ISSAC (ALGEBRA)` can use `/series/issac-algorithms/` and `/series/issac-algebra/` while both display **ISSAC** normally. `/ISSAC` can show **ISSAC (algorithms)** and **ISSAC (algebra)** with full titles for disambiguation. Use a disambiguation page when an acronym matches several series, and preserve a known historical destination for existing edition links.
 
 Use YAML 1.2 core parsing with string mapping keys. Ordinary year keys and ISO dates can be unquoted. Normalize bare numeric edition references, such as the years in `changelog.editions`, to the same strings used for edition keys. Validate dates, unique keys, references, and canonical paths. Keep the file order and formatting predictable so changing one edition produces a small diff. The example below shows the preferred shape with illustrative values.
 
 ```yaml
-id: ipec
+id: IPEC
 acronym: IPEC
 title: International Symposium on Parameterized and Exact Computation
-formerIds: [iwpec]
+formerIds: [IWPEC]
 topics: [algorithms]
 
 editions:
@@ -40,7 +42,7 @@ editions:
       - milestone: submission
         deliverable: paper
         tracks: [theory]
-        at: {date: 2027-05-24, time: 23:59, zone: AoE}
+        at: 2027-05-24T23:59:00-12:00
         previous:
           - {at: 2027-05-17, reason: extended}
         reference: https://example.org/2027/extension
@@ -75,9 +77,31 @@ changelog:
     editions: [2027]
 ```
 
+### Umbrella events and other relationships
+
+Keep ALGO and its member conferences in their own series files. Umbrella membership connects specific editions, since the lineup can change from year to year. For example, the ESA 2004 edition can say it was part of ALGO 2004.
+
+```yaml
+relationships:
+  - {type: part-of, series: ALGO, edition: 2004}
+```
+
+Store `part-of` once, on the member edition when it exists. Build a reverse index so that the ALGO page can list its members and every member can link back to ALGO. The same relation can represent a workshop within a member conference. Validate the reference fields and check that resolved membership is acyclic.
+
+Use the same list for other relationships between editions. Reserve machine-readable types for behavior the site understands, with an optional human-readable `label` for explanations or unusual links. Import legacy `during` as an explicit, symmetric `concurrent-with` link. It records a relationship called out in the catalog. Date or location overlap can suggest other events in a separate view. Use a co-location relation only where the source establishes co-location. The importer combines matching `parent` and `child` entries into one membership link.
+
+Keep references to missing editions in the same format. If the missing edition is a member, record the link on the umbrella with its direction reversed.
+
+```yaml
+relationships:
+  - {type: part-of, series: ATMOS, edition: 2003, direction: incoming}
+```
+
+During the build, look up the exact series ID and edition key. If the edition is missing, show a Wikipedia-style red link with the ID and edition key as its default label. Use `undated` for undated editions and omit that key from the default label. An explicit `label` can preserve historic spelling or supply a description. Once submissions are available, a red link can open the new-edition form with the series and edition prefilled. Adding the matching edition makes the existing reference a normal link automatically. List missing targets for editorial review without blocking the build.
+
 ### Dates and deadlines
 
-- Keep conference spans and deadlines separate. Store published all-day dates as calendar dates and use inclusive end dates in the source. Preserve exact instants when the announcement provides an offset, an IANA zone, or AoE (UTC−12).
+- Keep conference spans and deadlines separate. Store published all-day dates as calendar dates and use inclusive end dates in the source. Store exact deadlines as ISO timestamps with the announced local date, time, and offset. Derive UTC from that value for sorting, calendar feeds, and conversion to the reader's time zone. A named zone is useful at entry time to resolve daylight saving. The stored offset is enough for a one-off deadline.
 - Keep deadlines in a list. `milestone` describes what happens, such as `submission`, `notification`, `camera-ready`, or `registration`. `deliverable` is optional and distinguishes abstract, paper, poster, and similar cases. Omit `tracks` for ordinary edition-wide dates. A shared milestone can name several tracks, appear under each on the edition page, and appear once in the agenda.
 - Show current deadlines in the agenda and retain superseded dates in `previous`, including multiple extensions. Label tentative dates. A postponed deadline with no date can appear as TBD on the edition page.
 - Show a time with an unspecified zone as announced, including on new CFPs. For an exact instant, display the reader's local time and make the announced time and zone easy to see. In calendar feeds, represent a deadline with an unknown zone as an all-day entry with the announced time in its description.
@@ -88,6 +112,8 @@ changelog:
 Support optional sections for proceedings, committees, counts, fees, and notes. Browse cards should prioritize the edition, the relevant date, and the location when known. Show richer sections on the edition page when populated.
 
 Keep reported count totals and breakdowns as separate facts. Plot rates only when the numerator and denominator describe the same cohort. Treat a missing value as a gap and preserve a reported zero. A track may have an accepted count with no submitted count, and registration breakdowns can overlap. Avoid deriving a total from parts unless the source establishes that they are exhaustive and disjoint.
+
+Use `submissions.byTrack` for counts explicitly scoped to a track or submission stream. Use `submissions.acceptedAs` for post-review outcomes such as papers accepted as full or short. Keep these outcome categories separate from the tracks papers were submitted to. Use `submissions.notes` for context such as how many papers remained after accepted submissions were merged. Use `submissions.breakdown` for other reported counts, keeping the original label and number. Exclude these from rate calculations unless their meaning is established.
 
 Group fees with their currency and store decimal amounts as strings. Distinguish audience and tier, with room for optional dimensions such as membership, attendance mode, or inclusions. Compare like prices within a currency. Render plots locally in the browser. Start with paper counts, acceptance rates, and registration counts over time. Fees, time from submission to notification, and deadline extensions are candidates when there is enough comparable data.
 
@@ -107,6 +133,8 @@ Use the PR title as the public summary. The suggested title format is `[CCCG] Ex
 
 Keep one **changelog in each series YAML**, with one entry per PR that substantively changes that series. Determine affected editions from the parsed YAML diff, independent of the PR title and formatting changes. Record the list once. A PR touching several series gets one entry in each series file with the same PR number. Omit `editions` for changes confined to shared series metadata. The series page shows the full changelog. Edition pages can link to it or show entries relevant to their edition. CFP references document where a fact comes from. The changelog credits who brought the change to confu.
 
+Include an unchecked `- [ ] Skip series changelogs for this PR` checkbox in the PR template. For bulk reviews, migrations, or mechanical edits, check it to skip changelog entries for every series touched by that PR. The PR still goes through normal validation and review, and its data publishes normally. The publisher applies the checkbox during merge processing and scheduled catch-up so an intentional omission stays out of later changelogs.
+
 Let PRs merge normally and run one changelog writer and publisher at a time. Put merge-triggered and scheduled builds in the same GitHub Actions concurrency group with `queue: max`. Each run reads the current data branch, adds any missing changelog entries for merges since the last published revision, and commits them together. Use PR numbers to skip entries already recorded. If another PR merges before the bot pushes, retry from the new branch tip with a normal push. Publish from the resulting commit so the data and its changelog go live together. [GitHub Actions concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency#example-queueing-multiple-pending-runs)
 
 For pending changes, publish a small `pending.json` by reading open PRs and comparing their proposed YAML with their base. A series or edition page can fetch that index and show labeled proposals with PR links. Refresh on PR open, update, and close, and reconcile on a schedule. Keep proposals out of the approved agenda and calendar feeds. A preview per PR is useful when two proposals make different changes to the same deadline.
@@ -119,10 +147,21 @@ Offer two calendar actions. **Download .ics** exports the current selection as a
 
 ## Migration and first release
 
-1. Use the CGI's current indented `data/events` as the migration source. The older YAML and Meteor exports can cross-check tricky records. Write the importer and validator in Civet. Drop personal tags such as `attended`. Preserve ambiguous source text for review, and report unresolved links, ambiguous dates, and fields that need a decision.
+1. Use the CGI's current indented `data/events` as the migration source. The older YAML and Meteor exports can cross-check tricky records. Write the importer and validator in Civet. Drop personal tags such as `attended`. Preserve dangling links as edition references and list them separately in the import report. Flag ambiguous dates, links, and fields that need a decision.
 2. Review inferred series memberships, especially renames with recurring acronyms or confusing successor links. Test IWPEC/IPEC, the JCDCG variants, multiple deadline extensions, incomplete count breakdowns, and old URLs and anchors.
 3. Build the static agenda, archive, series and edition pages, topic preferences, and initial feeds. Check that generated data excludes personal tags and that mobile browsing, date filtering, and calendar subscriptions work.
 4. Add the hosted form after the core site works. Pending PR summaries can be added independently and can work with direct GitHub PRs.
+
+### Testing the legacy import
+
+```sh
+npm ci
+npm run import:legacy -- /path/to/Events/data/events import-preview
+```
+
+Pass a new output directory. The standalone Civet script writes one file per series under `series/` with an uppercase, filesystem-safe name. It also writes an `import-report.json` with source line numbers and old labels mapped to edition IDs. It imports the confirmed acronym changes listed in the converter and preserves unresolved values under `legacy` in the affected edition. Review the report before adopting the generated catalog. The importer carries over legacy topics as slugs for the later taxonomy audit.
+
+The importer treats explicit standard and daylight abbreviations as fixed offsets. Generic US labels such as ET and PT map to regional time zones and use Temporal to resolve the date's offset. An unfamiliar label or an ambiguous clock change keeps the announced local time, with the original wording in the migration notes for review.
 
 ## Open questions
 
