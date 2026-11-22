@@ -1,0 +1,32 @@
+"civet solid"
+import {For, Show} from 'solid-js'
+import {dateSpan, humanEdition, topicLabel} from '../lib/format.civet'
+
+export default function Series({series})
+  <>
+    <header class="page-heading">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/series/">Series archive</a></nav>
+      <h1>{series.acronym}</h1>
+      <p>{series.title}</p>
+      <Show when={series.formerIds?.length}>
+        <p class="former-names">Former names in the catalog: {series.formerIds.join(', ')}</p>
+      </Show>
+      <Show when={series.topics?.length}>
+        <ul class="topic-list"><For each={series.topics}>{(topic) => <li>{topicLabel(topic)}</li>}</For></ul>
+      </Show>
+    </header>
+    <Show when={series.notes?.length}>
+      <aside class="series-note" aria-label="Series notes"><For each={series.notes}>{(note) => <p>{note}</p>}</For></aside>
+    </Show>
+    <section aria-labelledby="edition-list-heading">
+      <div class="section-heading"><h2 id="edition-list-heading">Editions</h2><span>{series.editions.length} in the catalog</span></div>
+      <ul class="series-editions">
+        <For each={series.editions}>{(edition) =>
+          <li class="series-row">
+            <div><a href={edition.href}>{humanEdition(edition)}</a><div class="muted">{edition.title}</div></div>
+            <div><For each={edition.dates}>{(dates) => <div>{dateSpan(dates)}</div>}</For><div class="muted">{edition.location}</div></div>
+          </li>
+        }</For>
+      </ul>
+    </section>
+  </>

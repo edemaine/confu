@@ -1,0 +1,14 @@
+---
+import Site from '../../../layouts/Site.astro';
+import Series from '../../../components/Series.civet';
+import { series } from '../../../lib/catalog.civet';
+
+export function getStaticPaths() {
+  return series.map(item => ({ params: { series: item.slug }, props: { item } }));
+}
+
+const { item } = Astro.props;
+---
+<Site title={item.acronym}>
+  <Series series={item} />
+</Site>

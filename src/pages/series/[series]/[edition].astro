@@ -1,0 +1,18 @@
+---
+import Site from '../../../layouts/Site.astro';
+import Edition from '../../../components/Edition.civet';
+import { series, relationshipsFor } from '../../../lib/catalog.civet';
+import { humanEdition } from '../../../lib/format.civet';
+
+export function getStaticPaths() {
+  return series.flatMap(item => item.editions.map(edition => ({
+    params: { series: item.slug, edition: edition.key },
+    props: { item, edition },
+  })));
+}
+
+const { item, edition } = Astro.props;
+---
+<Site title={humanEdition(edition)}>
+  <Edition series={item} edition={edition} relationships={relationshipsFor(edition)} />
+</Site>

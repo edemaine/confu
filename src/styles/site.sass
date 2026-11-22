@@ -1,0 +1,636 @@
+@mixin dark-theme
+  color-scheme: dark
+  --background: #171321
+  --surface: #211a30
+  --soft: #2a213c
+  --ink: #f0eafa
+  --muted: #c5b9d3
+  --line: #40344e
+  --accent: #c9abff
+  --accent-soft: #382653
+  --focus: #c9abff
+  --error: #ffabc6
+  --shadow: 0 12px 40px -22px #08051180
+
+:root
+  font-family: 'Inter Variable', system-ui, sans-serif
+  color-scheme: light
+  --background: #f7f6fb
+  --surface: #ffffff
+  --soft: #efedf7
+  --ink: #201936
+  --muted: #625b72
+  --line: #ddd8ea
+  --accent: #6137b3
+  --accent-soft: #eee6fa
+  --focus: #8053cf
+  --error: #a72f58
+  --shadow: 0 12px 40px -22px #30245c40
+  --heading-font: 'Manrope Variable', 'Inter Variable', system-ui, sans-serif
+  background: var(--background)
+  color: var(--ink)
+
+@media (prefers-color-scheme: dark)
+  :root:not([data-theme='light'])
+    @include dark-theme
+
+:root[data-theme='dark']
+  @include dark-theme
+
+*, *::before, *::after
+  box-sizing: border-box
+
+body
+  min-height: 100dvh
+  margin: 0
+  display: flex
+  flex-direction: column
+  line-height: 1.55
+
+main
+  flex: 1
+  padding-block: 2.2rem 4rem
+
+button, input, select
+  font: inherit
+
+button
+  cursor: pointer
+
+a
+  color: var(--accent)
+  text-underline-offset: 0.22em
+
+a:hover
+  text-decoration-thickness: 2px
+
+:focus-visible
+  outline: 3px solid var(--focus)
+  outline-offset: 3px
+
+h1, h2, h3
+  font-family: var(--heading-font)
+  line-height: 1.14
+  margin: 0
+
+h1
+  font-size: clamp(2.55rem, 6vw, 4.1rem)
+  letter-spacing: -0.067em
+  font-weight: 800
+
+h2
+  font-size: 1.72rem
+  letter-spacing: -0.04em
+  font-weight: 790
+
+h3
+  font-size: 1.12rem
+
+p
+  margin: 0
+
+[hidden]
+  display: none !important
+
+.shell
+  width: min(100% - 3rem, 69rem)
+  margin-inline: auto
+
+.muted, .results-count
+  color: var(--muted)
+
+.results-count
+  font-size: .9rem
+
+.skip-link
+  position: absolute
+  z-index: 10
+  top: .5rem
+  left: .5rem
+  padding: .6rem 1rem
+  background: var(--surface)
+  transform: translateY(-150%)
+
+.skip-link:focus
+  transform: none
+
+.site-header
+  background: var(--surface)
+  border-bottom: 1px solid var(--line)
+
+.header-inner
+  display: flex
+  align-items: center
+  gap: clamp(1.1rem, 6vw, 4rem)
+  min-height: 4.55rem
+
+.wordmark
+  display: inline-flex
+  align-items: center
+  gap: .55rem
+  font-family: var(--heading-font)
+  font-size: 1.65rem
+  font-weight: 850
+  letter-spacing: -.075em
+  color: var(--ink)
+  text-decoration: none
+
+.brand-mark
+  display: grid
+  place-items: center
+  width: 1.7rem
+  aspect-ratio: 1
+  border-radius: .53rem
+  background: #7042bd
+
+.brand-mark i
+  display: block
+  width: .73rem
+  height: .73rem
+  border: 1px solid #fff
+  transform: rotate(45deg)
+  box-shadow: inset 0 0 0 2px #7042bd, inset 0 0 0 3px #e3d2ff
+
+.header-inner nav
+  display: flex
+  align-self: stretch
+  gap: clamp(.65rem, 3vw, 1.8rem)
+
+.header-inner nav a
+  display: flex
+  align-items: center
+  position: relative
+  text-decoration: none
+  color: var(--muted)
+  font-weight: 620
+  font-size: .9rem
+
+.header-inner nav a:hover, .header-inner nav a[aria-current]
+  color: var(--accent)
+
+.header-inner nav a[aria-current]::after
+  content: ''
+  position: absolute
+  inset: auto 0 -1px
+  height: 3px
+  background: var(--accent)
+  border-radius: 4px 4px 0 0
+
+.theme-toggle
+  margin-inline-start: auto
+  color: var(--ink)
+  background: var(--surface)
+  border: 1px solid var(--line)
+  padding: .45rem .72rem
+  border-radius: .6rem
+  font-size: .85rem
+  font-weight: 630
+  white-space: nowrap
+
+.theme-toggle:hover
+  background: var(--soft)
+
+.site-footer
+  border-top: 1px solid var(--line)
+
+.site-footer > div
+  display: flex
+  justify-content: space-between
+  padding-block: 1rem
+
+.site-footer a
+  color: var(--muted)
+  font-size: .88rem
+  text-decoration: none
+
+.agenda-banner
+  display: flex
+  align-items: end
+  justify-content: space-between
+  gap: 1.3rem
+  position: relative
+  isolation: isolate
+  overflow: hidden
+  min-height: 14.1rem
+  margin-bottom: 2rem
+  padding: clamp(1.5rem, 5vw, 3.1rem)
+  border-radius: 1.4rem
+  color: #fff
+  box-shadow: var(--shadow)
+  background: radial-gradient(ellipse at 100% 10%, #65409c 0%, transparent 54%), linear-gradient(122deg, #251642 5%, #412367 70%, #432066 100%)
+
+.agenda-banner::after
+  content: ''
+  position: absolute
+  z-index: -1
+  inset: 0 0 0 48%
+  opacity: .63
+  background: repeating-linear-gradient(137deg, transparent 0 24px, #cfa7ff28 24px 25px), repeating-linear-gradient(43deg, transparent 0 24px, #cfa7ff23 24px 25px)
+  mask-image: linear-gradient(100deg, transparent, #000 58%)
+
+.banner-content p
+  margin-top: .75rem
+  color: #eadcf9
+  font-size: clamp(1rem, 1.7vw, 1.1rem)
+
+.banner-archive
+  align-self: center
+  display: grid
+  min-width: 10.1rem
+  padding: .9rem 1.15rem
+  border: 1px solid #e9cfff58
+  border-radius: .85rem
+  background: #24143b8a
+  color: #f2e6ff
+  text-decoration: none
+
+.banner-archive:hover
+  background: #24143be9
+
+.banner-archive strong
+  font: 800 2rem/1.05 var(--heading-font)
+  letter-spacing: -.06em
+
+.banner-archive span
+  font-size: .88rem
+  margin-top: .28rem
+  font-weight: 600
+
+.agenda-toolbar
+  display: flex
+  justify-content: space-between
+  gap: .7rem
+  flex-wrap: wrap
+
+.segmented
+  display: inline-flex
+  padding: .27rem
+  gap: .2rem
+  background: var(--soft)
+  border: 1px solid var(--line)
+  border-radius: .72rem
+
+.segmented > button
+  border: 1px solid transparent
+  border-radius: .47rem
+  padding: .5rem .85rem
+  background: transparent
+  color: var(--muted)
+  font-size: .9rem
+  font-weight: 660
+
+.segmented > button:hover
+  color: var(--accent)
+
+.segmented > button[aria-pressed='true']
+  color: var(--accent)
+  background: var(--surface)
+  border-color: var(--line)
+  box-shadow: 0 1px 3px #1f143e15
+
+.agenda-heading, .section-heading
+  display: flex
+  justify-content: space-between
+  align-items: end
+  gap: 1rem
+  margin: 1.7rem 0 1rem
+
+.agenda-heading p
+  margin-top: .25rem
+
+.filter-label
+  display: flex
+  align-items: center
+  gap: .55rem
+  font-size: .9rem
+  font-weight: 650
+
+.control
+  min-height: 2.55rem
+  color: var(--ink)
+  padding: .49rem .75rem
+  border: 1px solid var(--line)
+  border-radius: .55rem
+  background: var(--surface)
+
+select.control
+  appearance: none
+  max-width: 14rem
+  padding-right: 1.65rem
+  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%)
+  background-position: calc(100% - 14px) 50%, calc(100% - 9px) 50%
+  background-size: 5px 5px
+  background-repeat: no-repeat
+
+.agenda-groups
+  display: grid
+  gap: 1.04rem
+
+.agenda-month, .archive-list, .series-editions, .detail-card
+  background: var(--surface)
+  border: 1px solid var(--line)
+  border-radius: .85rem
+  box-shadow: var(--shadow)
+
+.agenda-month > h3
+  padding: .82rem 1.05rem
+  background: var(--soft)
+  border-radius: .8rem .8rem 0 0
+
+.agenda-list, .archive-list, .series-editions, .resource-list, .relationship-list, .topic-list
+  margin: 0
+  padding: 0
+  list-style: none
+
+.agenda-row
+  display: grid
+  grid-template-columns: 3rem minmax(0, 1fr) minmax(12rem, 30%)
+  align-items: start
+  gap: 1rem
+  padding: .95rem 1.05rem
+  border-top: 1px solid var(--line)
+
+.day-number
+  display: grid
+  place-items: center
+  width: 2.7rem
+  min-height: 2.7rem
+  border-radius: .6rem
+  background: var(--accent-soft)
+  color: var(--accent)
+  font: 800 1.12rem/1 var(--heading-font)
+  font-variant-numeric: tabular-nums
+
+.agenda-name a, .archive-row a, .series-row a, .relationship-list a
+  font: 780 1.08rem/1.3 var(--heading-font)
+  text-decoration: none
+
+.agenda-name a:hover, .archive-row a:hover, .series-row a:hover, .relationship-list a:hover
+  text-decoration: underline
+
+.agenda-name div, .agenda-detail span
+  display: block
+  font-size: .91rem
+  color: var(--muted)
+
+.agenda-detail strong
+  display: block
+  font-size: .93rem
+  font-weight: 680
+
+.agenda-row:hover, .archive-row:hover, .series-row:hover
+  background: color-mix(in srgb, var(--soft) 48%, var(--surface))
+
+.agenda-row:last-child, .archive-row:last-child, .series-row:last-child
+  border-radius: 0 0 .83rem .83rem
+
+.empty-state
+  border: 1px dashed var(--line)
+  border-radius: .85rem
+  background: var(--surface)
+  padding: 2rem
+
+.empty-state p
+  margin-block: .55rem
+  color: var(--muted)
+
+.page-heading
+  padding-block: 1.05rem 1.5rem
+
+.page-heading > p
+  margin-top: .7rem
+  max-width: 45rem
+  color: var(--muted)
+  font-size: clamp(1rem, 2vw, 1.22rem)
+
+.page-heading .former-names
+  font-size: .92rem
+
+.breadcrumbs
+  display: flex
+  gap: .6rem
+  align-items: center
+  margin-bottom: .8rem
+  color: var(--muted)
+  font-size: .9rem
+
+.archive-toolbar
+  display: flex
+  align-items: center
+  gap: .75rem
+  padding-block: 0 1rem
+
+.archive-toolbar label
+  font-weight: 680
+
+.archive-toolbar input
+  flex: 1
+  min-width: 0
+
+.archive-toolbar span
+  white-space: nowrap
+
+.archive-row
+  display: grid
+  grid-template-columns: minmax(8rem, 22%) minmax(0, 1fr) auto
+  gap: 1rem
+  padding: .8rem 1.05rem
+  border-bottom: 1px solid var(--line)
+
+.archive-row:last-child, .series-row:last-child
+  border-bottom: 0
+
+.archive-editions, .section-heading > span
+  font-size: .9rem
+  color: var(--muted)
+
+.series-row
+  display: grid
+  grid-template-columns: 1.6fr 1fr
+  gap: 1rem
+  padding: .9rem 1rem
+  border-bottom: 1px solid var(--line)
+
+.topic-list
+  display: flex
+  gap: .42rem
+  flex-wrap: wrap
+  margin-top: .95rem
+
+.topic-list li
+  padding: .18rem .62rem
+  border-radius: 99px
+  background: var(--accent-soft)
+  color: var(--accent)
+  font-weight: 625
+  font-size: .85rem
+
+.series-note
+  padding: .85rem 1.05rem
+  border-inline-start: 3px solid var(--accent)
+  border-radius: .3rem .7rem .7rem .3rem
+  background: var(--accent-soft)
+
+.edition-layout
+  display: grid
+  grid-template-columns: minmax(0, 1.65fr) minmax(16rem, 1fr)
+  gap: 1.15rem
+
+.detail-stack
+  display: grid
+  gap: 1.15rem
+  align-content: start
+
+.detail-stack:empty
+  display: none
+
+.detail-stack:empty + .detail-stack
+  grid-column: 1 / -1
+
+.detail-card
+  padding: 1.18rem
+
+.detail-card h2
+  font-size: 1.27rem
+  margin-bottom: .78rem
+
+.detail-card > p + p
+  margin-top: .55rem
+
+.details-list, .overview-list
+  margin: 0
+
+.details-list > div
+  display: grid
+  grid-template-columns: 1fr 1.2fr
+  gap: .8rem
+  padding: .58rem 0
+  border-top: 1px solid var(--line)
+
+.details-list dt, .overview-list dt
+  font-weight: 650
+
+.details-list dd, .overview-list dd
+  margin: 0
+
+.details-list span
+  display: block
+  color: var(--muted)
+  font-size: .88rem
+
+.overview-list
+  display: grid
+  grid-template-columns: minmax(5.3rem, auto) 1fr
+  gap: .5rem
+
+.resource-list
+  display: flex
+  flex-wrap: wrap
+  gap: .5rem
+  margin-top: .9rem
+
+.resource-list a
+  display: block
+  padding: .3rem .65rem
+  border: 1px solid var(--line)
+  border-radius: .48rem
+  font-weight: 640
+  font-size: .9rem
+
+.relationship-list li
+  display: grid
+  gap: .15rem
+  margin-top: .65rem
+
+.relationship-list .muted
+  font-size: .88rem
+
+.missing-edition
+  color: var(--error)
+
+.table-scroll
+  overflow-x: auto
+
+table
+  width: 100%
+  border-collapse: collapse
+  font-size: .92rem
+
+th, td
+  padding: .5rem .55rem
+  border-bottom: 1px solid var(--line)
+  text-align: right
+
+th:first-child
+  text-align: left
+
+thead
+  background: var(--soft)
+
+.plain-list
+  padding-inline-start: 1.3rem
+
+.people-details
+  border-top: 1px solid var(--line)
+  padding-block: .55rem
+
+.people-details summary
+  cursor: pointer
+  font-weight: 650
+
+@media (max-width: 42rem)
+  .shell
+    width: calc(100% - 2rem)
+  main
+    padding-top: 1.45rem
+  .agenda-banner
+    min-height: 0
+    flex-direction: column
+    align-items: start
+  .banner-archive
+    align-self: start
+    display: flex
+    align-items: center
+    gap: .55rem
+    min-width: 0
+    padding: .48rem .7rem
+  .banner-archive strong
+    font-size: 1.25rem
+  .banner-archive span
+    margin: 0
+  .agenda-row
+    grid-template-columns: 2.55rem minmax(0, 1fr)
+    gap: .48rem .75rem
+  .day-number
+    grid-row: span 2
+    width: 2.5rem
+    min-height: 2.5rem
+  .agenda-detail
+    grid-column: 2
+  .archive-toolbar
+    flex-wrap: wrap
+  .archive-toolbar label
+    flex-basis: 100%
+  .archive-row, .series-row, .edition-layout
+    grid-template-columns: minmax(0, 1fr)
+    gap: .35rem
+  .edition-layout
+    gap: 1rem
+  .edition-layout > aside
+    order: -1
+
+@media (max-width: 26rem)
+  .header-inner
+    gap: .62rem
+  .wordmark
+    font-size: 1.35rem
+  .brand-mark
+    display: none
+  .header-inner nav
+    gap: .55rem
+  .theme-toggle
+    padding-inline: .43rem
+    font-size: .76rem
+  .agenda-heading
+    align-items: start
+    flex-direction: column

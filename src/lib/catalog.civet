@@ -1,0 +1,70 @@
+import {parse} from 'yaml'
+import {dateOf} from './format.civet'
+
+files := import.meta.glob('../../data/series/*.yaml', {eager: true, query: '?raw', import: 'default'})
+
+slugify := (value) ->
+  value.normalize('NFKD').toLowerCase().replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+
+slugs := new Set()
+editionOrder := new Intl.Collator('en', {numeric: true})
+export series := Object.entries(files).map ([file, source]) =>
+  record := parse(source, {stringKeys: true})
+  slug := record.id && slugify(record.id)
+  if !slug || slugs.has(slug) || !record.title || !record.editions
+    throw new Error(`Invalid or duplicate series in ${file}`)
+  slugs.add(slug)
+  href := `/series/${slug}/`
+  editions := Object.entries(record.editions).map ([key, edition]) =>
+    if !/^[\w-]+$/.test(key)
+      throw new Error(`Invalid edition key ${key} in ${file}`)
+    year := edition.year ?? key.match(/^\d{4}/)?.[0]
+    {
+      ...edition, key, year
+      acronym: edition.acronym ?? record.acronym
+      title: edition.title ?? record.title
+      topics: edition.topics ?? record.topics ?? []
+      href: `${href}${key}/`
+      dates: [edition.when].flat().filter(Boolean)
+    }
+  editions.sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || editionOrder.compare(b.key, a.key))
+  { ...record, slug, href, editions }
+series.sort((a, b) => a.acronym.localeCompare(b.acronym, 'en', {numeric: true}))
+
+export editions := series.flatMap((item) => item.editions)
+byId := new Map(series.map((item) => [item.id, item]))
+
+relatedEdition := ({series: id, edition}) ->
+  byId.get(id)?.editions.find((item) => item.key === String(edition))
+
+relationshipsByEdition := new Map(editions.map((edition) => [edition.href, []]))
+for edition of editions
+  for link of edition.relationships ?? []
+    target := relatedEdition(link)
+    relationshipsByEdition.get(edition.href).push({...link, target})
+    if target && link.type === 'part-of' && link.direction !== 'incoming'
+      relationshipsByEdition.get(target.href).push({type: 'part-of', direction: 'incoming', target: edition})
+    if target && link.type === 'concurrent-with'
+      relationshipsByEdition.get(target.href).push({type: link.type, target: edition})
+
+export relationshipsFor := (edition) -> relationshipsByEdition.get(edition.href) ?? []
+
+export archiveIndex := series.map (item) =>
+  {
+    acronym: item.acronym, title: item.title, href: item.href
+    formerIds: item.formerIds ?? [], editionCount: item.editions.length
+    years: item.editions.map((edition) => edition.year).filter(Boolean)
+    topics: [...new Set(item.editions.flatMap((edition) => edition.topics))].sort()
+  }
+
+export agendaIndex := ->
+  dated := editions.flatMap (edition) =>
+    shared := {acronym: edition.acronym, title: edition.title, year: edition.year, href: edition.href, topics: edition.topics}
+    meetings := edition.dates.map (span) =>
+      {...shared, kind: 'conferences', date: span.start, ends: span.end ?? span.start, span, location: edition.location}
+    deadlines := (edition.deadlines ?? []).filter((item) => item.milestone === 'submission' && dateOf(item.at)).map (deadline) =>
+      date := dateOf(deadline.at)
+      {...shared, kind: 'deadlines', date, ends: date, deadline}
+    [...meetings, ...deadlines]
+  newest := dated.reduce((year, entry) => Math.max(year, +entry.date.slice(0, 4)), 0)
+  dated.filter((entry) => +entry.date.slice(0, 4) >= newest - 2)

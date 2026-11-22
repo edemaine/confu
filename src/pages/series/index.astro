@@ -1,0 +1,12 @@
+---
+import Site from '../../layouts/Site.astro';
+import Archive from '../../components/Archive.civet';
+import { archiveIndex } from '../../lib/catalog.civet';
+---
+<Site title="Series archive" section="archive">
+  <header class="page-heading">
+    <h1>Series archive</h1>
+    <p>Explore the conference catalog by acronym, title, topic, or year.</p>
+  </header>
+  <Archive items={archiveIndex} client:load />
+</Site>

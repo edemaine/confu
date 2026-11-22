@@ -1,0 +1,40 @@
+"civet solid"
+import {createMemo, createSignal, For, Show, onMount} from 'solid-js'
+
+export default function Archive(props)
+  [query, setQuery] := createSignal('')
+  onMount -> setQuery(new URLSearchParams(location.search).get('q') ?? '')
+
+  search := (value) ->
+    setQuery(value)
+    url := new URL(location.href)
+    if value.trim()
+      url.searchParams.set('q', value.trim())
+    else
+      url.searchParams.delete('q')
+    history.replaceState(null, '', url)
+
+  matching := createMemo ->
+    terms := query().toLowerCase().trim().split(/\s+/).filter(Boolean)
+    props.items.filter (item) =>
+      text := [item.acronym, item.title, ...item.formerIds, ...item.years, ...item.topics].join(' ').toLowerCase()
+      terms.every((term) => text.includes(term))
+
+  <section class="archive" aria-label="Search conference series">
+    <div class="archive-toolbar" role="search">
+      <label for="archive-search">Search the archive</label>
+      <input id="archive-search" class="control" type="search" placeholder="Acronym, title, topic, or year" value={query()} onInput={(event) => search(event.currentTarget.value)} />
+      <span class="results-count" aria-live="polite">{matching().length} {matching().length === 1 ? 'series found' : 'series'}</span>
+    </div>
+    <Show when={matching().length} fallback={<p class="empty-state">No series match your search.</p>}>
+      <ul class="archive-list">
+        <For each={matching()}>{(item) =>
+          <li class="archive-row">
+            <a href={item.href}>{item.acronym}</a>
+            <div>{item.title}</div>
+            <span class="archive-editions">{item.editionCount} {item.editionCount === 1 ? 'edition' : 'editions'}</span>
+          </li>
+        }</For>
+      </ul>
+    </Show>
+  </section>

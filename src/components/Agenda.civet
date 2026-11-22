@@ -1,0 +1,120 @@
+"civet solid"
+import {createMemo, createSignal, For, onMount, Show} from 'solid-js'
+import {announcedTime, calendarMonth, dateSpan, deadlineLabel, exactTime, humanEdition, localDateKey, localTime, topicLabel} from '../lib/format.civet'
+
+export default function Agenda(props)
+  [today, setToday] := createSignal(props.today)
+  [now, setNow] := createSignal(props.now)
+  [kind, setKind] := createSignal('deadlines')
+  [topic, setTopic] := createSignal('')
+  [mounted, setMounted] := createSignal(false)
+  upcoming := (entry) ->
+    at := entry.deadline?.at
+    exactTime(at) ? new Date(at).getTime() >= now() : entry.ends >= today()
+  hasUpcoming := (mode) -> props.entries.some((entry) => entry.kind === mode && upcoming(entry))
+  [period, setPeriod] := createSignal(hasUpcoming(kind()) ? 'upcoming' : 'recent')
+
+  onMount ->
+    setToday(localDateKey())
+    setNow(Date.now())
+    params := new URLSearchParams(location.search)
+    if params.get('view') === 'conferences'
+      setKind('conferences')
+    range := params.get('when')
+    setPeriod(range === 'upcoming' || range === 'recent' ? range : hasUpcoming(kind()) ? 'upcoming' : 'recent')
+    topicParam := params.get('topic')
+    if topicParam && topics().includes(topicParam)
+      setTopic(topicParam)
+    setMounted(true)
+
+  update := (view, range, tag) ->
+    setKind(view)
+    setPeriod(range)
+    setTopic(tag)
+    url := new URL(location.href)
+    url.searchParams.set('view', view)
+    url.searchParams.set('when', range)
+    if tag
+      url.searchParams.set('topic', tag)
+    else
+      url.searchParams.delete('topic')
+    history.replaceState(null, '', url)
+
+  topics := createMemo ->
+    [...new Set(props.entries.filter((entry) => entry.kind === kind()).flatMap((entry) => entry.topics))].sort()
+
+  matching := createMemo ->
+    rows := props.entries.filter((entry) => entry.kind === kind() && upcoming(entry) === (period() === 'upcoming') && (!topic() || entry.topics.includes(topic())))
+    order := period() === 'upcoming' ? 1 : -1
+    rows.sort((a, b) => order * a.date.localeCompare(b.date) || a.acronym.localeCompare(b.acronym))
+
+  groups := createMemo ->
+    months := new Map()
+    for entry of matching()
+      month := entry.date.slice(0, 7)
+      if !months.has(month)
+        months.set(month, [])
+      months.get(month).push(entry)
+    [...months.values()]
+
+  <section class="agenda" aria-label="Conference agenda">
+    <div class="agenda-toolbar">
+      <div class="segmented view-toggle" role="group" aria-label="Agenda view">
+        <button type="button" aria-pressed={kind() === 'deadlines'} onClick={() => update('deadlines', period(), kind() === 'deadlines' ? topic() : '')}>Submission deadlines</button>
+        <button type="button" aria-pressed={kind() === 'conferences'} onClick={() => update('conferences', period(), kind() === 'conferences' ? topic() : '')}>Conferences</button>
+      </div>
+      <div class="segmented period-toggle" role="group" aria-label="Date range">
+        <button type="button" aria-pressed={period() === 'upcoming'} onClick={() => update(kind(), 'upcoming', topic())}>Upcoming</button>
+        <button type="button" aria-pressed={period() === 'recent'} onClick={() => update(kind(), 'recent', topic())}>Recent</button>
+      </div>
+    </div>
+    <div class="agenda-heading">
+      <div>
+        <h2>{period() === 'recent' ? 'Recent' : 'Upcoming'} {kind() === 'deadlines' ? 'deadlines' : 'conferences'}</h2>
+        <p class="results-count" aria-live="polite">{matching().length} {matching().length === 1 ? 'entry' : 'entries'}</p>
+      </div>
+      <label class="filter-label">Topic
+        <select class="control" value={topic()} onChange={(event) => update(kind(), period(), event.currentTarget.value)}>
+          <option value="">All topics</option>
+          <For each={topics()}>{(tag) => <option value={tag}>{topicLabel(tag)}</option>}</For>
+        </select>
+      </label>
+    </div>
+    <Show when={groups().length} fallback={
+      <div class="empty-state">
+        <h3>No {period()} {kind() === 'deadlines' ? 'deadlines' : 'conferences'}{topic() ? ' for this topic' : ''}</h3>
+        <p>Browse a different date range or explore the series archive.</p>
+        <a href="/series/">Browse the archive</a>
+      </div>
+    }>
+      <div class="agenda-groups">
+        <For each={groups()}>{(entries) =>
+          <section class="agenda-month" aria-label={calendarMonth(entries[0].date)}>
+            <h3>{calendarMonth(entries[0].date)}</h3>
+            <ul class="agenda-list">
+              <For each={entries}>{(entry) =>
+                <li class="agenda-row">
+                  <time class="day-number" datetime={entry.date}>{+entry.date.slice(8)}</time>
+                  <div class="agenda-name">
+                    <a href={entry.href}>{humanEdition(entry)}</a>
+                    <div>{entry.title}</div>
+                  </div>
+                  <div class="agenda-detail">
+                    <Show when={entry.deadline} fallback={
+                      <><strong>{entry.span && dateSpan(entry.span)}</strong><span>{entry.location}</span></>
+                    }>{(deadline) =>
+                      <>
+                        <strong>{deadlineLabel(deadline())}</strong>
+                        <span>{announcedTime(deadline().at)}</span>
+                        <Show when={mounted() && exactTime(deadline().at)}><span>{localTime(deadline().at)} your time</span></Show>
+                      </>
+                    }</Show>
+                  </div>
+                </li>
+              }</For>
+            </ul>
+          </section>
+        }</For>
+      </div>
+    </Show>
+  </section>

@@ -1,0 +1,52 @@
+export words := (value) -> value.replaceAll('-', ' ')
+
+export topicLabel := (topic) ->
+  text := words(topic)
+  text.charAt(0).toUpperCase() + text.slice(1)
+
+utcDate := (date) -> new Date(date + 'T00:00:00Z')
+calendar := new Intl.DateTimeFormat('en', {dateStyle: 'medium', timeZone: 'UTC'})
+month := new Intl.DateTimeFormat('en', {month: 'long', year: 'numeric', timeZone: 'UTC'})
+local := new Intl.DateTimeFormat('en', {dateStyle: 'medium', timeStyle: 'short'})
+
+export calendarDate := (date) -> calendar.format(utcDate(date))
+export calendarMonth := (date) -> month.format(utcDate(date))
+
+export dateSpan := ({start, end, label}) ->
+  dates := start === end || !end ? calendarDate(start) : calendar.formatRange(utcDate(start), utcDate(end))
+  label ? `${dates} (${label})` : dates
+
+export dateOf := (at) -> typeof at === 'string' ? at.slice(0, 10) : at?.date
+
+export exactTime := (at) -> typeof at === 'string' && at.includes('T')
+
+export announcedTime := (at) ->
+  if !at
+    return 'Date pending'
+  date := calendarDate(dateOf(at))
+  if typeof at !== 'string'
+    return at.time ? `${date}, ${at.time} (time zone unspecified)` : date
+  if !exactTime(at)
+    return date
+  [, time, offset] := /T(\d{2}:\d{2}):\d{2}(Z|[+-]\d{2}:\d{2})$/.exec(at) ?? []
+  if !time
+    return at
+  zone := offset === '-12:00' ? 'AoE' : offset === 'Z' ? 'UTC' : `UTC${offset}`
+  `${date}, ${time} ${zone}`
+
+export localTime := (at) -> local.format(new Date(at))
+
+export localDateKey := (date = new Date()) ->
+  year := date.getFullYear()
+  month := String(date.getMonth() + 1).padStart(2, '0')
+  day := String(date.getDate()).padStart(2, '0')
+  `${year}-${month}-${day}`
+
+export deadlineLabel := ({milestone, deliverable, tier}) ->
+  if milestone === 'submission'
+    return deliverable ? `${topicLabel(deliverable)} submission` : 'Submission deadline'
+  if milestone === 'registration' && tier
+    return `${topicLabel(tier)} registration`
+  topicLabel(milestone)
+
+export humanEdition := (edition) -> edition.acronym + (edition.year ? ` ${edition.year}` : '')
