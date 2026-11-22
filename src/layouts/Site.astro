@@ -2,6 +2,8 @@
 import '@fontsource-variable/inter';
 import '@fontsource-variable/manrope';
 import '../styles/site.sass';
+import BrowseControls from '../components/BrowseControls.civet';
+import { catalogTopics } from '../lib/catalog.civet';
 
 const { title, section } = Astro.props;
 ---
@@ -18,15 +20,11 @@ const { title, section } = Astro.props;
     <header class="site-header">
       <div class="shell header-inner">
         <a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true"><i></i></span>confu</a>
-        <nav aria-label="Main navigation">
-          <a href="/" aria-current={section === 'agenda' ? 'page' : undefined}>Agenda</a>
-          <a href="/series/" aria-current={section === 'archive' ? 'page' : undefined}>Series archive</a>
-        </nav>
-        <button type="button" class="theme-toggle" data-theme-toggle hidden>Dark mode</button>
+        <BrowseControls section={section} topics={catalogTopics} client:load />
+        <button type="button" class="theme-toggle control" data-theme-toggle title="Switch to dark mode" aria-label="Switch to dark mode" hidden><span aria-hidden="true">☾</span></button>
       </div>
     </header>
     <main class="shell" id="main"><slot /></main>
-    <footer class="site-footer"><div class="shell"><a href="/">confu</a><a href="/series/">Series archive</a></div></footer>
     <script>import '../lib/theme.civet';</script>
   </body>
 </html>

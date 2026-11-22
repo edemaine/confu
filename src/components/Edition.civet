@@ -34,17 +34,9 @@ function PaperCounts({counts})
     <For each={counts.notes}>{(note) => <p class="muted">{note}</p>}</For>
   </section>
 
-export default function Edition({series, edition, relationships})
+export default function Edition({edition, relationships})
   committees := Object.entries(edition.committees ?? {})
   <>
-    <header class="page-heading">
-      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/series/">Series archive</a><span aria-hidden="true">/</span><a href={series.href}>{series.acronym}</a></nav>
-      <h1>{humanEdition(edition)}</h1>
-      <p>{edition.title}</p>
-      <Show when={edition.topics.length}>
-        <ul class="topic-list"><For each={edition.topics}>{(topic) => <li>{topicLabel(topic)}</li>}</For></ul>
-      </Show>
-    </header>
     <div class="edition-layout">
       <div class="detail-stack">
         <Show when={edition.deadlines?.length}>

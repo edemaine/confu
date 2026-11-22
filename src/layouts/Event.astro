@@ -1,0 +1,14 @@
+---
+import Site from './Site.astro';
+import EventHeader from '../components/EventHeader.civet';
+import PaperHistory from '../components/PaperHistory.civet';
+import { humanEdition } from '../lib/format.civet';
+
+const {series, edition} = Astro.props;
+---
+<Site title={edition ? humanEdition(edition) : series.acronym}>
+  <EventHeader series={series} edition={edition} />
+  <slot />
+  <PaperHistory series={series} edition={edition} />
+  <script>import '../lib/edition-tabs.civet';</script>
+</Site>

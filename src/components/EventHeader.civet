@@ -1,0 +1,29 @@
+"civet solid"
+import {For, Show} from 'solid-js'
+import {humanEdition} from '../lib/format.civet'
+import {topicHref, topicName} from '../lib/topics.civet'
+
+export default function EventHeader({series, edition})
+  topics := edition?.topics ?? series.topics ?? []
+  <>
+    <header class="event-heading">
+      <div class="event-title"><h1>{series.acronym}</h1><span>{series.title}</span></div>
+      <Show when={edition && (edition.acronym !== series.acronym || edition.title !== series.title)}>
+        <p class="event-edition-title">
+          <Show when={edition.acronym !== series.acronym}>{humanEdition(edition)}{edition.title !== series.title ? ' · ' : ''}</Show>
+          <Show when={edition.title !== series.title}>{edition.title}</Show>
+        </p>
+      </Show>
+      <Show when={topics.length}>
+        <ul class="topic-list" aria-label="Topics">
+          <For each={topics}>{(topic) => <li><a href={topicHref(topic)}>{topicName(topic)}</a></li>}</For>
+        </ul>
+      </Show>
+    </header>
+    <nav class="edition-tabs" aria-label="Editions">
+      <a href={series.href} aria-current={edition ? undefined : 'page'} data-astro-prefetch="hover">Overview</a>
+      <For each={series.editions}>{(item) =>
+        <a href={item.href} title={humanEdition(item)} aria-current={item.key === edition?.key ? 'page' : undefined} data-astro-prefetch="hover">{item.key === 'undated' ? 'Undated' : item.key}</a>
+      }</For>
+    </nav>
+  </>

@@ -1,0 +1,13 @@
+import {topicLabel} from './format.civet'
+
+export theoryTopics := ['theory', 'algorithms', 'complexity', 'geometry']
+
+names := {
+  theory: 'General theory'
+  geometry: 'Computational geometry'
+  ai: 'Artificial intelligence'
+  ir: 'Information retrieval'
+}
+
+export topicName := (topic) -> names[topic] ?? topicLabel(topic)
+export topicHref := (topic) -> `/series/?topics=${encodeURIComponent(topic)}`

@@ -1,5 +1,5 @@
 ---
-import Site from '../../../layouts/Site.astro';
+import Event from '../../../layouts/Event.astro';
 import Series from '../../../components/Series.civet';
 import { series } from '../../../lib/catalog.civet';
 
@@ -9,6 +9,6 @@ export function getStaticPaths() {
 
 const { item } = Astro.props;
 ---
-<Site title={item.acronym}>
+<Event series={item}>
   <Series series={item} />
-</Site>
+</Event>

@@ -1,0 +1,58 @@
+import {createSignal} from 'solid-js'
+
+[query, setQuery] := createSignal('')
+[selectedTopics, setSelectedTopics] := createSignal(null)
+export {query, selectedTopics}
+
+export function readFilters(knownTopics)
+  params := new URLSearchParams(location.search)
+  setQuery(params.get('q') ?? '')
+  if params.has('topics')
+    setSelectedTopics(params.get('topics').split(',').filter((topic) => knownTopics.includes(topic)))
+    return
+  try
+    saved := JSON.parse(localStorage.getItem('confu-topics') ?? 'null')
+    if Array.isArray(saved)
+      setSelectedTopics(saved.filter((topic) => knownTopics.includes(topic)))
+  catch
+    // Keep the default when storage is unavailable.
+
+export function updateUrl(values)
+  url := new URL(location.href)
+  for [key, value] of Object.entries(values)
+    if value == null
+      url.searchParams.delete(key)
+    else
+      url.searchParams.set(key, value)
+  history.replaceState(history.state, '', url)
+
+export function updateQuery(value)
+  setQuery(value)
+  updateUrl({q: value.trim() || null})
+
+export function updateTopics(value)
+  setSelectedTopics(value)
+  updateUrl({topics: value?.join(',') ?? null})
+  try
+    localStorage.setItem('confu-topics', JSON.stringify(value))
+  catch
+    // The selection still applies through the URL.
+
+export function filteredHref(href)
+  params := new URLSearchParams()
+  if query().trim()
+    params.set('q', query().trim())
+  if tags := selectedTopics()
+    params.set('topics', tags.join(','))
+  params.size ? `${href}?${params}` : href
+
+export function matchesTopics(tags)
+  selected := selectedTopics()
+  selected === null || tags.some((tag) => selected.includes(tag))
+
+export function searchTerms()
+  query().toLowerCase().trim().split(/\s+/).filter(Boolean)
+
+export function matchesSearch(terms, values)
+  text := values.join(' ').toLowerCase()
+  terms.every((term) => text.includes(term))

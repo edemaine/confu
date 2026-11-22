@@ -1,0 +1,69 @@
+"civet solid"
+import {createMemo, For, onCleanup, onMount, Show} from 'solid-js'
+import {filteredHref, query, readFilters, selectedTopics, updateQuery, updateTopics} from '../lib/filters.civet'
+import {theoryTopics, topicName} from '../lib/topics.civet'
+
+export default function BrowseControls(props)
+  let picker
+  choices := createMemo(() => selectedTopics() ?? props.topics)
+  theoryCount := createMemo(() => theoryTopics.filter((topic) => choices().includes(topic)).length)
+
+  onMount ->
+    readFilters(props.topics)
+    closeOutside := (event) =>
+      if !picker.contains(event.target)
+        picker.open = false
+    document.addEventListener('pointerdown', closeOutside)
+    onCleanup(() => document.removeEventListener('pointerdown', closeOutside))
+
+  change := (topics, checked) ->
+    next := new Set(choices())
+    for topic of topics
+      if checked
+        next.add(topic)
+      else
+        next.delete(topic)
+    updateTopics(next.size === props.topics.length ? null : props.topics.filter((topic) => next.has(topic)))
+
+  closeOnEscape := (event) ->
+    if event.key === 'Escape' && picker.open
+      event.preventDefault()
+      picker.open = false
+      picker.querySelector('summary').focus()
+
+  submitSearch := (event) ->
+    if props.section
+      event.preventDefault()
+
+  inputSearch := (event) ->
+    if props.section
+      updateQuery(event.currentTarget.value)
+
+  <>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a href={filteredHref('/')} aria-current={props.section === 'timeline' ? 'page' : undefined}>Timeline</a>
+      <a href={filteredHref('/series/')} aria-current={props.section === 'events' ? 'page' : undefined}>Events</a>
+    </nav>
+    <div class="browse-controls">
+      <form class="search-control" role="search" action="/series/" onSubmit={submitSearch}>
+        <input class="control" type="search" name="q" aria-label="Search events" placeholder="Search events" value={props.section ? query() : undefined} onInput={inputSearch} />
+      </form>
+      <details class="topic-picker" ref={picker} onKeyDown={closeOnEscape}>
+        <summary class="control">My topics<Show when={selectedTopics()}>{(topics) => <span>{topics().length}</span>}</Show></summary>
+        <div class="topic-menu">
+          <label class="topic-option"><input type="checkbox" checked={selectedTopics() === null} prop:indeterminate={choices().length > 0 && selectedTopics() !== null} onChange={(event) => updateTopics(event.currentTarget.checked ? null : [])} /> All topics</label>
+          <label class="topic-option theory-group"><input type="checkbox" checked={theoryCount() === theoryTopics.length} prop:indeterminate={theoryCount() > 0 && theoryCount() < theoryTopics.length} onChange={(event) => change(theoryTopics, event.currentTarget.checked)} /> Theory</label>
+          <div class="theory-options">
+            <For each={theoryTopics}>{(topic) =>
+              <label class="topic-option"><input type="checkbox" checked={choices().includes(topic)} onChange={(event) => change([topic], event.currentTarget.checked)} /> {topicName(topic)}</label>
+            }</For>
+          </div>
+          <div class="other-topics">
+            <For each={props.topics.filter((topic) => !theoryTopics.includes(topic))}>{(topic) =>
+              <label class="topic-option"><input type="checkbox" checked={choices().includes(topic)} onChange={(event) => change([topic], event.currentTarget.checked)} /> {topicName(topic)}</label>
+            }</For>
+          </div>
+        </div>
+      </details>
+    </div>
+  </>

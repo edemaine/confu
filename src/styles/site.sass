@@ -10,14 +10,13 @@
   --accent-soft: #382653
   --focus: #c9abff
   --error: #ffabc6
-  --shadow: 0 12px 40px -22px #08051180
 
 :root
   font-family: 'Inter Variable', system-ui, sans-serif
   color-scheme: light
   --background: #f7f6fb
-  --surface: #ffffff
-  --soft: #efedf7
+  --surface: #fff
+  --soft: #eeebf6
   --ink: #201936
   --muted: #625b72
   --line: #ddd8ea
@@ -25,8 +24,6 @@
   --accent-soft: #eee6fa
   --focus: #8053cf
   --error: #a72f58
-  --shadow: 0 12px 40px -22px #30245c40
-  --heading-font: 'Manrope Variable', 'Inter Variable', system-ui, sans-serif
   background: var(--background)
   color: var(--ink)
 
@@ -41,78 +38,59 @@
   box-sizing: border-box
 
 body
-  min-height: 100dvh
   margin: 0
-  display: flex
-  flex-direction: column
-  line-height: 1.55
+  line-height: 1.35
 
-main
-  flex: 1
-  padding-block: 2.2rem 4rem
-
-button, input, select
+button, input, summary
   font: inherit
 
-button
+button, summary, input[type='checkbox']
   cursor: pointer
 
 a
   color: var(--accent)
-  text-underline-offset: 0.22em
-
-a:hover
-  text-decoration-thickness: 2px
+  text-underline-offset: .15em
 
 :focus-visible
-  outline: 3px solid var(--focus)
-  outline-offset: 3px
+  outline: 2px solid var(--focus)
+  outline-offset: 2px
 
-h1, h2, h3
-  font-family: var(--heading-font)
-  line-height: 1.14
+h1, h2, p
   margin: 0
 
 h1
-  font-size: clamp(2.55rem, 6vw, 4.1rem)
-  letter-spacing: -0.067em
-  font-weight: 800
+  font-size: 1.38rem
 
 h2
-  font-size: 1.72rem
-  letter-spacing: -0.04em
-  font-weight: 790
-
-h3
-  font-size: 1.12rem
-
-p
-  margin: 0
+  font-size: 1rem
 
 [hidden]
   display: none !important
 
 .shell
-  width: min(100% - 3rem, 69rem)
+  width: min(100% - 1.5rem, 88rem)
   margin-inline: auto
+
+main
+  padding-block: .7rem 2rem
 
 .muted, .results-count
   color: var(--muted)
 
 .results-count
-  font-size: .9rem
+  font-size: .88rem
 
 .skip-link
   position: absolute
-  z-index: 10
-  top: .5rem
-  left: .5rem
-  padding: .6rem 1rem
+  z-index: 4
+  top: .25rem
+  left: .25rem
+  padding: .4rem .6rem
   background: var(--surface)
   transform: translateY(-150%)
 
-.skip-link:focus
-  transform: none
+  &:focus
+    transform: none
 
 .site-header
   background: var(--surface)
@@ -121,381 +99,358 @@ p
 .header-inner
   display: flex
   align-items: center
-  gap: clamp(1.1rem, 6vw, 4rem)
-  min-height: 4.55rem
+  min-height: 2.8rem
+  gap: .65rem
 
 .wordmark
   display: inline-flex
   align-items: center
-  gap: .55rem
-  font-family: var(--heading-font)
-  font-size: 1.65rem
-  font-weight: 850
-  letter-spacing: -.075em
+  gap: .32rem
   color: var(--ink)
+  font: 850 1.35rem/1 'Manrope Variable', system-ui, sans-serif
+  letter-spacing: -.07em
   text-decoration: none
 
 .brand-mark
-  display: grid
-  place-items: center
-  width: 1.7rem
-  aspect-ratio: 1
-  border-radius: .53rem
-  background: #7042bd
-
-.brand-mark i
-  display: block
-  width: .73rem
-  height: .73rem
-  border: 1px solid #fff
+  width: .8rem
+  height: .8rem
   transform: rotate(45deg)
-  box-shadow: inset 0 0 0 2px #7042bd, inset 0 0 0 3px #e3d2ff
+  border: 2px solid var(--accent)
+  border-radius: .12rem
 
-.header-inner nav
+.primary-nav
   display: flex
   align-self: stretch
-  gap: clamp(.65rem, 3vw, 1.8rem)
+  gap: .06rem
 
-.header-inner nav a
+  a
+    display: flex
+    align-items: center
+    padding: .35rem .7rem
+    border-block: 2px solid transparent
+    text-decoration: none
+    color: var(--muted)
+    font-weight: 650
+    font-size: .92rem
+
+    &:hover, &[aria-current]
+      color: var(--accent)
+
+    &[aria-current]
+      border-bottom-color: var(--accent)
+
+.browse-controls
   display: flex
   align-items: center
-  position: relative
-  text-decoration: none
-  color: var(--muted)
-  font-weight: 620
+  gap: .42rem
+  margin-inline-start: auto
+
+.search-control
+  width: clamp(9rem, 26vw, 25rem)
+
+  input
+    width: 100%
+
+.control
+  min-height: 2rem
+  color: var(--ink)
+  border: 1px solid var(--line)
+  border-radius: .3rem
+  background: var(--surface)
+  padding: .24rem .48rem
   font-size: .9rem
 
-.header-inner nav a:hover, .header-inner nav a[aria-current]
-  color: var(--accent)
+.topic-picker
+  position: relative
 
-.header-inner nav a[aria-current]::after
-  content: ''
+  summary
+    display: flex
+    align-items: center
+    gap: .38rem
+    list-style: none
+    white-space: nowrap
+
+    &::-webkit-details-marker
+      display: none
+
+    &::after
+      content: ''
+      width: .45rem
+      height: .45rem
+      border: solid var(--muted)
+      border-width: 0 1px 1px 0
+      transform: translateY(-.1rem) rotate(45deg)
+
+    span
+      color: var(--accent)
+      font-variant-numeric: tabular-nums
+
+.topic-menu
   position: absolute
-  inset: auto 0 -1px
-  height: 3px
-  background: var(--accent)
-  border-radius: 4px 4px 0 0
-
-.theme-toggle
-  margin-inline-start: auto
+  z-index: 3
+  inset: calc(100% + .25rem) 0 auto auto
+  width: min(21rem, calc(100vw - 1.5rem))
+  max-height: min(27rem, 70vh)
+  overflow: auto
+  padding: .45rem .55rem
   color: var(--ink)
   background: var(--surface)
   border: 1px solid var(--line)
-  padding: .45rem .72rem
-  border-radius: .6rem
-  font-size: .85rem
-  font-weight: 630
-  white-space: nowrap
+  border-radius: .4rem
+  box-shadow: 0 .4rem 1.3rem #21163530
 
-.theme-toggle:hover
-  background: var(--soft)
+.topic-option
+  display: flex
+  align-items: start
+  gap: .42rem
+  padding: .23rem .15rem
+  font-size: .9rem
+  cursor: pointer
 
-.site-footer
+  &:hover
+    background: var(--soft)
+
+  input
+    margin: .17rem 0 0
+    accent-color: var(--accent)
+
+.theory-group
+  font-weight: 650
+  border-top: 1px solid var(--line)
+  margin-top: .2rem
+
+.theory-options
+  padding-inline-start: .9rem
+
+.other-topics
+  display: grid
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+  margin-top: .25rem
+  padding-top: .25rem
   border-top: 1px solid var(--line)
 
-.site-footer > div
-  display: flex
-  justify-content: space-between
-  padding-block: 1rem
-
-.site-footer a
-  color: var(--muted)
-  font-size: .88rem
-  text-decoration: none
-
-.agenda-banner
-  display: flex
-  align-items: end
-  justify-content: space-between
-  gap: 1.3rem
-  position: relative
-  isolation: isolate
-  overflow: hidden
-  min-height: 14.1rem
-  margin-bottom: 2rem
-  padding: clamp(1.5rem, 5vw, 3.1rem)
-  border-radius: 1.4rem
-  color: #fff
-  box-shadow: var(--shadow)
-  background: radial-gradient(ellipse at 100% 10%, #65409c 0%, transparent 54%), linear-gradient(122deg, #251642 5%, #412367 70%, #432066 100%)
-
-.agenda-banner::after
-  content: ''
-  position: absolute
-  z-index: -1
-  inset: 0 0 0 48%
-  opacity: .63
-  background: repeating-linear-gradient(137deg, transparent 0 24px, #cfa7ff28 24px 25px), repeating-linear-gradient(43deg, transparent 0 24px, #cfa7ff23 24px 25px)
-  mask-image: linear-gradient(100deg, transparent, #000 58%)
-
-.banner-content p
-  margin-top: .75rem
-  color: #eadcf9
-  font-size: clamp(1rem, 1.7vw, 1.1rem)
-
-.banner-archive
-  align-self: center
+.theme-toggle
   display: grid
-  min-width: 10.1rem
-  padding: .9rem 1.15rem
-  border: 1px solid #e9cfff58
-  border-radius: .85rem
-  background: #24143b8a
-  color: #f2e6ff
-  text-decoration: none
+  place-items: center
+  width: 2rem
+  padding: 0
+  color: var(--accent)
+  font: 1.16rem/1 system-ui, sans-serif
 
-.banner-archive:hover
-  background: #24143be9
-
-.banner-archive strong
-  font: 800 2rem/1.05 var(--heading-font)
-  letter-spacing: -.06em
-
-.banner-archive span
-  font-size: .88rem
-  margin-top: .28rem
-  font-weight: 600
+  &:hover
+    background: var(--soft)
 
 .agenda-toolbar
   display: flex
-  justify-content: space-between
-  gap: .7rem
+  align-items: center
   flex-wrap: wrap
+  gap: .42rem
+  margin-bottom: .55rem
+
+  .results-count
+    margin-inline-start: auto
 
 .segmented
-  display: inline-flex
-  padding: .27rem
-  gap: .2rem
-  background: var(--soft)
-  border: 1px solid var(--line)
-  border-radius: .72rem
-
-.segmented > button
-  border: 1px solid transparent
-  border-radius: .47rem
-  padding: .5rem .85rem
-  background: transparent
-  color: var(--muted)
-  font-size: .9rem
-  font-weight: 660
-
-.segmented > button:hover
-  color: var(--accent)
-
-.segmented > button[aria-pressed='true']
-  color: var(--accent)
-  background: var(--surface)
-  border-color: var(--line)
-  box-shadow: 0 1px 3px #1f143e15
-
-.agenda-heading, .section-heading
   display: flex
-  justify-content: space-between
-  align-items: end
-  gap: 1rem
-  margin: 1.7rem 0 1rem
-
-.agenda-heading p
-  margin-top: .25rem
-
-.filter-label
-  display: flex
-  align-items: center
-  gap: .55rem
-  font-size: .9rem
-  font-weight: 650
-
-.control
-  min-height: 2.55rem
-  color: var(--ink)
-  padding: .49rem .75rem
   border: 1px solid var(--line)
-  border-radius: .55rem
+  border-radius: .32rem
   background: var(--surface)
 
-select.control
-  appearance: none
-  max-width: 14rem
-  padding-right: 1.65rem
-  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%)
-  background-position: calc(100% - 14px) 50%, calc(100% - 9px) 50%
-  background-size: 5px 5px
-  background-repeat: no-repeat
+  button
+    border: 0
+    background: none
+    color: var(--muted)
+    font-size: .88rem
+    font-weight: 630
+    padding: .25rem .52rem
+
+    & + button
+      border-inline-start: 1px solid var(--line)
+
+    &:hover, &[aria-pressed='true']
+      color: var(--accent)
+      background: var(--accent-soft)
 
 .agenda-groups
-  display: grid
-  gap: 1.04rem
-
-.agenda-month, .archive-list, .series-editions, .detail-card
-  background: var(--surface)
   border: 1px solid var(--line)
-  border-radius: .85rem
-  box-shadow: var(--shadow)
+  background: var(--surface)
 
-.agenda-month > h3
-  padding: .82rem 1.05rem
+.agenda-month > h2
+  padding: .3rem .5rem
+  border-bottom: 1px solid var(--line)
   background: var(--soft)
-  border-radius: .8rem .8rem 0 0
+  font-size: .9rem
+
+.agenda-month + .agenda-month
+  border-top: 1px solid var(--line)
 
 .agenda-list, .archive-list, .series-editions, .resource-list, .relationship-list, .topic-list
   margin: 0
   padding: 0
   list-style: none
 
-.agenda-row
+.agenda-row, .archive-row, .series-row
   display: grid
-  grid-template-columns: 3rem minmax(0, 1fr) minmax(12rem, 30%)
   align-items: start
-  gap: 1rem
-  padding: .95rem 1.05rem
-  border-top: 1px solid var(--line)
+  gap: .55rem
+  padding: .32rem .52rem
+  overflow-wrap: anywhere
+
+  & + &
+    border-top: 1px solid var(--line)
+
+  &:hover
+    background: var(--soft)
+
+.agenda-row
+  grid-template-columns: 1.9rem minmax(0, 1fr) minmax(13rem, 32%)
 
 .day-number
-  display: grid
-  place-items: center
-  width: 2.7rem
-  min-height: 2.7rem
-  border-radius: .6rem
-  background: var(--accent-soft)
-  color: var(--accent)
-  font: 800 1.12rem/1 var(--heading-font)
+  color: var(--muted)
+  font-weight: 650
   font-variant-numeric: tabular-nums
 
 .agenda-name a, .archive-row a, .series-row a, .relationship-list a
-  font: 780 1.08rem/1.3 var(--heading-font)
+  font-weight: 700
   text-decoration: none
 
-.agenda-name a:hover, .archive-row a:hover, .series-row a:hover, .relationship-list a:hover
-  text-decoration: underline
+  &:hover
+    text-decoration: underline
 
 .agenda-name div, .agenda-detail span
   display: block
-  font-size: .91rem
-  color: var(--muted)
-
-.agenda-detail strong
-  display: block
-  font-size: .93rem
-  font-weight: 680
-
-.agenda-row:hover, .archive-row:hover, .series-row:hover
-  background: color-mix(in srgb, var(--soft) 48%, var(--surface))
-
-.agenda-row:last-child, .archive-row:last-child, .series-row:last-child
-  border-radius: 0 0 .83rem .83rem
-
-.empty-state
-  border: 1px dashed var(--line)
-  border-radius: .85rem
-  background: var(--surface)
-  padding: 2rem
-
-.empty-state p
-  margin-block: .55rem
-  color: var(--muted)
-
-.page-heading
-  padding-block: 1.05rem 1.5rem
-
-.page-heading > p
-  margin-top: .7rem
-  max-width: 45rem
-  color: var(--muted)
-  font-size: clamp(1rem, 2vw, 1.22rem)
-
-.page-heading .former-names
-  font-size: .92rem
-
-.breadcrumbs
-  display: flex
-  gap: .6rem
-  align-items: center
-  margin-bottom: .8rem
   color: var(--muted)
   font-size: .9rem
 
-.archive-toolbar
-  display: flex
-  align-items: center
-  gap: .75rem
-  padding-block: 0 1rem
+.agenda-detail strong
+  display: block
+  font-size: .9rem
+  font-weight: 650
 
-.archive-toolbar label
-  font-weight: 680
+.empty-state
+  padding: .65rem .55rem
+  border: 1px solid var(--line)
+  background: var(--surface)
 
-.archive-toolbar input
-  flex: 1
-  min-width: 0
+.events-count, .section-heading
+  margin-bottom: .35rem
 
-.archive-toolbar span
-  white-space: nowrap
+.archive-list, .series-editions, .detail-card
+  background: var(--surface)
+  border: 1px solid var(--line)
 
 .archive-row
-  display: grid
-  grid-template-columns: minmax(8rem, 22%) minmax(0, 1fr) auto
-  gap: 1rem
-  padding: .8rem 1.05rem
-  border-bottom: 1px solid var(--line)
+  grid-template-columns: minmax(8rem, 15%) minmax(0, 1fr) auto
 
-.archive-row:last-child, .series-row:last-child
-  border-bottom: 0
-
-.archive-editions, .section-heading > span
+.archive-editions
   font-size: .9rem
   color: var(--muted)
 
 .series-row
-  display: grid
   grid-template-columns: 1.6fr 1fr
-  gap: 1rem
-  padding: .9rem 1rem
-  border-bottom: 1px solid var(--line)
+
+.event-heading
+  display: grid
+  gap: .3rem
+  margin-bottom: .48rem
+
+.event-title
+  display: flex
+  align-items: baseline
+  flex-wrap: wrap
+  gap: .2rem .55rem
+
+.event-title span, .event-edition-title
+  color: var(--muted)
 
 .topic-list
   display: flex
-  gap: .42rem
+  gap: .3rem
   flex-wrap: wrap
-  margin-top: .95rem
 
-.topic-list li
-  padding: .18rem .62rem
-  border-radius: 99px
-  background: var(--accent-soft)
-  color: var(--accent)
-  font-weight: 625
-  font-size: .85rem
+  a
+    display: inline-block
+    padding: .1rem .38rem
+    border: 1px solid var(--line)
+    border-radius: .23rem
+    background: var(--accent-soft)
+    font-size: .83rem
+    text-decoration: none
+
+    &:hover
+      text-decoration: underline
+
+.edition-tabs
+  position: relative
+  display: flex
+  overflow-x: auto
+  margin-bottom: .62rem
+  border-bottom: 1px solid var(--line)
+  scrollbar-width: thin
+
+  a
+    flex: none
+    padding: .35rem .47rem
+    border-bottom: 2px solid transparent
+    color: var(--muted)
+    text-decoration: none
+    font-size: .9rem
+    font-variant-numeric: tabular-nums
+
+    &:hover, &[aria-current]
+      background: var(--accent-soft)
+      color: var(--accent)
+
+    &[aria-current]
+      border-bottom-color: var(--accent)
+      font-weight: 650
+
+    &:focus-visible
+      outline-offset: -2px
+
+  > a:first-child
+    position: sticky
+    left: 0
+    z-index: 1
+    border-inline-end: 1px solid var(--line)
+    background: var(--background)
+
+    &:hover, &[aria-current]
+      background: var(--accent-soft)
+
+.former-names, .series-note
+  margin-bottom: .5rem
 
 .series-note
-  padding: .85rem 1.05rem
-  border-inline-start: 3px solid var(--accent)
-  border-radius: .3rem .7rem .7rem .3rem
+  padding: .4rem .5rem
+  border-inline-start: 2px solid var(--accent)
   background: var(--accent-soft)
 
 .edition-layout
   display: grid
-  grid-template-columns: minmax(0, 1.65fr) minmax(16rem, 1fr)
-  gap: 1.15rem
+  grid-template-columns: minmax(0, 1.6fr) minmax(16rem, 1fr)
+  gap: .6rem
 
 .detail-stack
   display: grid
-  gap: 1.15rem
+  gap: .6rem
   align-content: start
 
-.detail-stack:empty
-  display: none
+  &:empty
+    display: none
 
-.detail-stack:empty + .detail-stack
-  grid-column: 1 / -1
+  &:empty + &
+    grid-column: 1 / -1
 
 .detail-card
-  padding: 1.18rem
+  padding: .55rem .62rem
+  min-width: 0
 
-.detail-card h2
-  font-size: 1.27rem
-  margin-bottom: .78rem
+  h2
+    margin-bottom: .35rem
 
-.detail-card > p + p
-  margin-top: .55rem
+  > p + p
+    margin-top: .35rem
 
 .details-list, .overview-list
   margin: 0
@@ -503,8 +458,8 @@ select.control
 .details-list > div
   display: grid
   grid-template-columns: 1fr 1.2fr
-  gap: .8rem
-  padding: .58rem 0
+  gap: .45rem
+  padding: .28rem 0
   border-top: 1px solid var(--line)
 
 .details-list dt, .overview-list dt
@@ -513,37 +468,28 @@ select.control
 .details-list dd, .overview-list dd
   margin: 0
 
-.details-list span
+.details-list span, .relationship-list .muted
   display: block
   color: var(--muted)
-  font-size: .88rem
+  font-size: .85rem
 
 .overview-list
   display: grid
-  grid-template-columns: minmax(5.3rem, auto) 1fr
-  gap: .5rem
+  grid-template-columns: minmax(4.2rem, auto) 1fr
+  gap: .3rem
 
 .resource-list
   display: flex
   flex-wrap: wrap
-  gap: .5rem
-  margin-top: .9rem
+  gap: .38rem
+  margin-top: .48rem
 
-.resource-list a
-  display: block
-  padding: .3rem .65rem
-  border: 1px solid var(--line)
-  border-radius: .48rem
-  font-weight: 640
-  font-size: .9rem
+  a
+    font-size: .9rem
+    font-weight: 650
 
 .relationship-list li
-  display: grid
-  gap: .15rem
-  margin-top: .65rem
-
-.relationship-list .muted
-  font-size: .88rem
+  margin-top: .3rem
 
 .missing-edition
   color: var(--error)
@@ -554,10 +500,10 @@ select.control
 table
   width: 100%
   border-collapse: collapse
-  font-size: .92rem
+  font-size: .9rem
 
 th, td
-  padding: .5rem .55rem
+  padding: .25rem .35rem
   border-bottom: 1px solid var(--line)
   text-align: right
 
@@ -568,69 +514,118 @@ thead
   background: var(--soft)
 
 .plain-list
-  padding-inline-start: 1.3rem
+  margin-block: .35rem
+  padding-inline-start: 1.2rem
 
 .people-details
   border-top: 1px solid var(--line)
-  padding-block: .55rem
+  padding-block: .28rem
 
-.people-details summary
-  cursor: pointer
-  font-weight: 650
+  summary
+    font-weight: 650
 
-@media (max-width: 42rem)
-  .shell
-    width: calc(100% - 2rem)
-  main
-    padding-top: 1.45rem
-  .agenda-banner
-    min-height: 0
-    flex-direction: column
-    align-items: start
-  .banner-archive
-    align-self: start
-    display: flex
+.paper-history
+  margin-top: .65rem
+  --submitted: #a9a0bb
+  --accepted: var(--accent)
+
+.history-heading
+  display: flex
+  flex-wrap: wrap
+  align-items: center
+  gap: .45rem
+
+  h2
+    margin: 0 .2rem 0 0
+
+  span
+    display: inline-flex
     align-items: center
-    gap: .55rem
-    min-width: 0
-    padding: .48rem .7rem
-  .banner-archive strong
-    font-size: 1.25rem
-  .banner-archive span
-    margin: 0
+    gap: .25rem
+    font-size: .83rem
+
+    &::before
+      content: ''
+      width: .55rem
+      height: .55rem
+
+.submitted-bar, .submitted-key::before
+  background: var(--submitted)
+
+.accepted-bar, .accepted-key::before
+  background: var(--accepted)
+
+.paper-chart
+  display: flex
+  gap: .08rem
+  overflow-x: auto
+  list-style: none
+  padding: .25rem 0
+  margin: 0
+
+  a
+    display: grid
+    justify-items: center
+    min-width: 2.5rem
+    padding: .12rem .2rem
+    border: 1px solid transparent
+    text-decoration: none
+    color: var(--muted)
+    font-size: .77rem
+    font-variant-numeric: tabular-nums
+
+    &[aria-current], &:hover
+      background: var(--accent-soft)
+      border-color: var(--line)
+      color: var(--ink)
+
+    &:focus-visible
+      outline-offset: -2px
+
+.paper-bars
+  height: 3rem
+  display: flex
+  gap: .12rem
+  align-items: end
+
+  span
+    width: .48rem
+
+@media (max-width: 43rem)
+  .header-inner
+    flex-wrap: wrap
+    gap: .3rem .55rem
+    padding-block: .15rem .4rem
+
+  .browse-controls
+    order: 2
+    flex: 1 1 100%
+
+  .search-control
+    flex: 1
+
+  .theme-toggle
+    margin-inline-start: auto
+
   .agenda-row
-    grid-template-columns: 2.55rem minmax(0, 1fr)
-    gap: .48rem .75rem
+    grid-template-columns: 1.4rem minmax(0, 1fr)
+
   .day-number
     grid-row: span 2
-    width: 2.5rem
-    min-height: 2.5rem
+
   .agenda-detail
     grid-column: 2
-  .archive-toolbar
-    flex-wrap: wrap
-  .archive-toolbar label
-    flex-basis: 100%
-  .archive-row, .series-row, .edition-layout
+
+  .archive-row
+    grid-template-columns: minmax(0, 1fr) auto
+    gap: .12rem .4rem
+
+    div
+      grid-column: 1 / -1
+      grid-row: 2
+
+  .series-row, .edition-layout
     grid-template-columns: minmax(0, 1fr)
-    gap: .35rem
-  .edition-layout
-    gap: 1rem
+
   .edition-layout > aside
     order: -1
-
-@media (max-width: 26rem)
-  .header-inner
-    gap: .62rem
-  .wordmark
-    font-size: 1.35rem
-  .brand-mark
-    display: none
-  .header-inner nav
-    gap: .55rem
-  .theme-toggle
-    padding-inline: .43rem
-    font-size: .76rem
-  .agenda-heading
-    align-items: start
-    flex-direction: column

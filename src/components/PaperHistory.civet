@@ -1,0 +1,37 @@
+"civet solid"
+import {For} from 'solid-js'
+import {humanEdition} from '../lib/format.civet'
+
+export default function PaperHistory({series, edition})
+  rows := series.editions.filter((item) =>
+    counts := item.counts?.submissions?.overall
+    counts?.submitted != null || counts?.accepted != null
+  ).reverse()
+  if rows.length < 2
+    return null
+  maximum := Math.max(1, ...rows.flatMap((item) =>
+    counts := item.counts.submissions.overall
+    [counts.submitted ?? 0, counts.accepted ?? 0]
+  ))
+
+  <section class="detail-card paper-history" aria-label="Paper counts by edition">
+    <div class="history-heading">
+      <h2>Paper counts by edition</h2>
+      <span class="submitted-key">Submitted</span><span class="accepted-key">Accepted</span>
+    </div>
+    <ol class="paper-chart">
+      <For each={rows}>{(item) =>
+        counts := item.counts.submissions.overall
+        description := `${humanEdition(item)}, submitted ${counts.submitted ?? 'unreported'}, accepted ${counts.accepted ?? 'unreported'}`
+        <li>
+          <a href={item.href} title={description} aria-label={description} aria-current={item.key === edition?.key ? 'page' : undefined}>
+            <div class="paper-bars" aria-hidden="true">
+              <span class="submitted-bar" style={{height: `${(counts.submitted ?? 0) / maximum * 100}%`}}></span>
+              <span class="accepted-bar" style={{height: `${(counts.accepted ?? 0) / maximum * 100}%`}}></span>
+            </div>
+            <span>{item.year ?? item.key}</span>
+          </a>
+        </li>
+      }</For>
+    </ol>
+  </section>

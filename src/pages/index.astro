@@ -1,18 +1,11 @@
 ---
 import Site from '../layouts/Site.astro';
 import Agenda from '../components/Agenda.civet';
-import { agendaIndex, editions, series } from '../lib/catalog.civet';
+import { agendaIndex } from '../lib/catalog.civet';
 import { localDateKey } from '../lib/format.civet';
 
 const now = new Date();
 ---
-<Site title="Conference agenda" section="agenda">
-  <div class="agenda-banner">
-    <div class="banner-content">
-      <h1>Conference agenda</h1>
-      <p>Find submission deadlines, conference dates, and past editions.</p>
-    </div>
-    <a href="/series/" class="banner-archive"><strong>{series.length}</strong><span>Conference series</span></a>
-  </div>
+<Site title="Timeline" section="timeline">
   <Agenda entries={agendaIndex()} today={localDateKey(now)} now={+now} client:load />
 </Site>

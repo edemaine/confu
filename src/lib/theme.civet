@@ -11,7 +11,10 @@ catch
 render := ->
   theme := choice === 'light' || choice === 'dark' ? choice : system.matches ? 'dark' : 'light'
   root.dataset.theme = theme
-  button.textContent = theme === 'dark' ? 'Light mode' : 'Dark mode'
+  action := theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'
+  button.title = action
+  button.setAttribute('aria-label', action)
+  button.firstElementChild.textContent = theme === 'dark' ? '☀' : '☾'
 
 if button
   button.addEventListener 'click', ->

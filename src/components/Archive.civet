@@ -1,32 +1,22 @@
 "civet solid"
-import {createMemo, createSignal, For, Show, onMount} from 'solid-js'
+import {createMemo, createSignal, For, onMount, Show} from 'solid-js'
+import {matchesSearch, matchesTopics, searchTerms} from '../lib/filters.civet'
+import {topicName} from '../lib/topics.civet'
 
 export default function Archive(props)
-  [query, setQuery] := createSignal('')
-  onMount -> setQuery(new URLSearchParams(location.search).get('q') ?? '')
-
-  search := (value) ->
-    setQuery(value)
-    url := new URL(location.href)
-    if value.trim()
-      url.searchParams.set('q', value.trim())
-    else
-      url.searchParams.delete('q')
-    history.replaceState(null, '', url)
+  [mounted, setMounted] := createSignal(false)
+  onMount(() => setMounted(true))
 
   matching := createMemo ->
-    terms := query().toLowerCase().trim().split(/\s+/).filter(Boolean)
+    if !mounted()
+      return props.items
+    terms := searchTerms()
     props.items.filter (item) =>
-      text := [item.acronym, item.title, ...item.formerIds, ...item.years, ...item.topics].join(' ').toLowerCase()
-      terms.every((term) => text.includes(term))
+      matchesTopics(item.topics) && matchesSearch(terms, [item.acronym, item.title, ...item.formerIds, ...item.years, ...item.topics, ...item.topics.map(topicName)])
 
-  <section class="archive" aria-label="Search conference series">
-    <div class="archive-toolbar" role="search">
-      <label for="archive-search">Search the archive</label>
-      <input id="archive-search" class="control" type="search" placeholder="Acronym, title, topic, or year" value={query()} onInput={(event) => search(event.currentTarget.value)} />
-      <span class="results-count" aria-live="polite">{matching().length} {matching().length === 1 ? 'series found' : 'series'}</span>
-    </div>
-    <Show when={matching().length} fallback={<p class="empty-state">No series match your search.</p>}>
+  <section aria-label="Events">
+    <p class="results-count events-count" aria-live="polite">{matching().length} series</p>
+    <Show when={matching().length} fallback={<p class="empty-state">No events match these filters.</p>}>
       <ul class="archive-list">
         <For each={matching()}>{(item) =>
           <li class="archive-row">
