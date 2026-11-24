@@ -7,11 +7,8 @@ export default function Series({series})
     <Show when={series.formerIds?.length}>
       <p class="former-names muted">Former acronyms · {series.formerIds.join(', ')}</p>
     </Show>
-    <Show when={series.notes?.length}>
-      <aside class="series-note" aria-label="Series notes"><For each={series.notes}>{(note) => <p>{note}</p>}</For></aside>
-    </Show>
     <section aria-labelledby="edition-list-heading">
-      <h2 id="edition-list-heading" class="section-heading">Editions</h2>
+      <h2 id="edition-list-heading" class="section-heading">Events</h2>
       <ul class="series-editions">
         <For each={series.editions}>{(edition) =>
           <li class="series-row">

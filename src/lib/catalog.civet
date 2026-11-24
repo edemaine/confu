@@ -65,7 +65,7 @@ export agendaIndex := ->
     shared := {acronym: edition.acronym, seriesName: edition.seriesName, title: edition.title, year: edition.year, href: edition.href, topics: edition.topics}
     meetings := edition.dates.map (span) =>
       {...shared, kind: 'conferences', date: span.start, ends: span.end ?? span.start, span, location: edition.location}
-    deadlines := (edition.deadlines ?? []).filter((item) => item.milestone === 'submission' && dateOf(item.at)).map (deadline) =>
+    deadlines := (edition.deadlines ?? []).filter((item) => ['submission', 'submission-registration'].includes(item.milestone) && dateOf(item.at)).map (deadline) =>
       date := dateOf(deadline.at)
       {...shared, kind: 'deadlines', date, ends: date, deadline}
     [...meetings, ...deadlines]

@@ -1,0 +1,24 @@
+"civet solid"
+import {For, Show} from 'solid-js'
+import {announcedTime, deadlineLabel, topicLabel} from '../lib/format.civet'
+import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
+
+export default function EditionDeadlines({deadlines})
+  now := useDeadlineClock()
+  <section class="detail-card" aria-label="Deadlines">
+    <h2>Deadlines</h2>
+    <dl class="details-list">
+      <For each={deadlines}>{(deadline) =>
+        <div>
+          <dt>{deadlineLabel(deadline)}
+            <Show when={deadline.tracks?.length}><span>{deadline.tracks.map(topicLabel).join(', ')}</span></Show>
+          </dt>
+          <dd>
+            {announcedTime(deadline.at)}<i>{deadlineStatus(deadline.at, now())}</i>
+            <Show when={deadline.status}><span>{topicLabel(deadline.status)}</span></Show>
+            <For each={deadline.previous}>{(previous) => <span>Previously {announcedTime(previous.at)}</span>}</For>
+          </dd>
+        </div>
+      }</For>
+    </dl>
+  </section>

@@ -22,7 +22,7 @@ export default function Archive(props)
           <li class="archive-row">
             <a href={item.href}>{item.acronym}</a>
             <div>{item.title}</div>
-            <span class="archive-editions">{item.editionCount} {item.editionCount === 1 ? 'edition' : 'editions'}</span>
+            <span class="archive-editions">{item.editionCount} {item.editionCount === 1 ? 'event' : 'events'}</span>
           </li>
         }</For>
       </ul>

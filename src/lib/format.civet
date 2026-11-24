@@ -43,6 +43,8 @@ export localDateKey := (date = new Date()) ->
   `${year}-${month}-${day}`
 
 export deadlineLabel := ({milestone, deliverable, tier}) ->
+  if milestone === 'submission-registration'
+    return 'Paper registration deadline'
   if milestone === 'submission'
     return deliverable ? `${topicLabel(deliverable)} submission` : 'Submission deadline'
   if milestone === 'registration' && tier

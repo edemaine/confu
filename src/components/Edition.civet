@@ -1,6 +1,7 @@
 "civet solid"
 import {For, Show} from 'solid-js'
-import {announcedTime, dateSpan, deadlineLabel, humanEdition, topicLabel} from '../lib/format.civet'
+import {dateSpan, humanEdition, topicLabel} from '../lib/format.civet'
+import {topicHref, topicName} from '../lib/topics.civet'
 
 relationshipLabel := (link) ->
   if link.type === 'part-of' && link.direction === 'incoming'
@@ -34,56 +35,26 @@ function PaperCounts({counts})
     <For each={counts.notes}>{(note) => <p class="muted">{note}</p>}</For>
   </section>
 
-export default function Edition({edition, relationships})
+export default function Edition({series, edition, relationships, children})
   committees := Object.entries(edition.committees ?? {})
+  title := if edition.title === series.title
+    humanEdition(edition)
+  else if edition.acronym !== series.acronym
+    `${humanEdition(edition)} · ${edition.title}`
+  else
+    edition.title
   <>
     <div class="edition-layout">
       <div class="detail-stack">
-        <Show when={edition.deadlines?.length}>
-          <section class="detail-card" aria-label="Deadlines">
-            <h2>Deadlines</h2>
-            <dl class="details-list">
-              <For each={edition.deadlines}>{(deadline) =>
-                <div>
-                  <dt>{deadlineLabel(deadline)}
-                    <Show when={deadline.tracks?.length}><span>{deadline.tracks.map(topicLabel).join(', ')}</span></Show>
-                  </dt>
-                  <dd>
-                    {announcedTime(deadline.at)}
-                    <Show when={deadline.status}><span>{topicLabel(deadline.status)}</span></Show>
-                    <For each={deadline.previous}>{(previous) => <span>Previously {announcedTime(previous.at)}</span>}</For>
-                  </dd>
-                </div>
-              }</For>
-            </dl>
-          </section>
-        </Show>
-        <Show when={edition.counts?.submissions}>{(counts) => <PaperCounts counts={counts()} />}</Show>
-        <Show when={edition.notes?.length}>
-          <section class="detail-card" aria-label="Notes">
-            <h2>Notes</h2>
-            <For each={edition.notes}>{(note) => <p>{note}</p>}</For>
-          </section>
-        </Show>
-        <Show when={committees.length || edition.plenary?.length}>
-          <section class="detail-card" aria-label="People">
-            <h2>People</h2>
-            <For each={[...committees, ...(edition.plenary?.length ? [['plenary speakers', edition.plenary]] : [])]}>{([kind, people]) =>
-              <details class="people-details">
-                <summary>{topicLabel(kind)}{kind === 'plenary speakers' ? '' : ' committee'}</summary>
-                <ul class="plain-list">
-                  <For each={people}>{(person) =>
-                    <li><strong>{person.name}</strong> <span class="muted">{[person.role, person.track, person.affiliation].flat().filter(Boolean).join(' · ')}</span></li>
-                  }</For>
-                </ul>
-              </details>
-            }</For>
-          </section>
-        </Show>
-      </div>
-      <aside class="detail-stack" aria-label="Conference information">
-        <section class="detail-card overview-card" aria-label="Dates and location">
-          <h2>Conference details</h2>
+        <section class="detail-card overview-card" aria-labelledby="edition-title">
+          <div class="overview-heading">
+            <h2 id="edition-title">{title}</h2>
+            <Show when={edition.topics.length}>
+              <ul class="topic-list" role="list" aria-label="Topics">
+                <For each={edition.topics}>{(topic) => <li><a href={topicHref(topic)}>{topicName(topic)}</a></li>}</For>
+              </ul>
+            </Show>
+          </div>
           <dl class="overview-list">
             <dt>Dates</dt><dd><Show when={edition.dates.length} fallback="Date pending"><For each={edition.dates}>{(span) => <div>{dateSpan(span)}</div>}</For></Show></dd>
             <Show when={edition.location}><dt>Location</dt><dd>{edition.location}</dd></Show>
@@ -93,8 +64,8 @@ export default function Edition({edition, relationships})
           </Show>
         </section>
         <Show when={relationships.length}>
-          <section class="detail-card" aria-label="Related editions">
-            <h2>Related editions</h2>
+          <section class="detail-card" aria-label="Related events">
+            <h2>Related events</h2>
             <ul class="relationship-list">
               <For each={relationships}>{(link) =>
                 <li>
@@ -107,6 +78,33 @@ export default function Edition({edition, relationships})
             </ul>
           </section>
         </Show>
-      </aside>
+      </div>
+      <Show when={edition.deadlines?.length || edition.counts?.submissions || edition.notes?.length || committees.length || edition.plenary?.length}>
+        <div class="detail-stack">
+          {children}
+          <Show when={edition.counts?.submissions}>{(counts) => <PaperCounts counts={counts()} />}</Show>
+          <Show when={edition.notes?.length}>
+            <section class="detail-card" aria-label="Notes">
+              <h2>Notes</h2>
+              <For each={edition.notes}>{(note) => <p>{note}</p>}</For>
+            </section>
+          </Show>
+          <Show when={committees.length || edition.plenary?.length}>
+            <section class="detail-card" aria-label="People">
+              <h2>People</h2>
+              <For each={[...committees, ...(edition.plenary?.length ? [['plenary speakers', edition.plenary]] : [])]}>{([kind, people]) =>
+                <details class="people-details">
+                  <summary>{topicLabel(kind)}{kind === 'plenary speakers' ? '' : ' committee'}</summary>
+                  <ul class="plain-list">
+                    <For each={people}>{(person) =>
+                      <li><strong>{person.name}</strong> <span class="muted">{[person.role, person.track, person.affiliation].flat().filter(Boolean).join(' · ')}</span></li>
+                    }</For>
+                  </ul>
+                </details>
+              }</For>
+            </section>
+          </Show>
+        </div>
+      </Show>
     </div>
   </>

@@ -1,6 +1,7 @@
 ---
 import Event from '../../../layouts/Event.astro';
 import Edition from '../../../components/Edition.civet';
+import EditionDeadlines from '../../../components/EditionDeadlines.civet';
 import { series, relationshipsFor } from '../../../lib/catalog.civet';
 
 export function getStaticPaths() {
@@ -13,5 +14,7 @@ export function getStaticPaths() {
 const { item, edition } = Astro.props;
 ---
 <Event series={item} edition={edition}>
-  <Edition edition={edition} relationships={relationshipsFor(edition)} />
+  <Edition series={item} edition={edition} relationships={relationshipsFor(edition)}>
+    {edition.deadlines?.length > 0 && <EditionDeadlines deadlines={edition.deadlines} client:load />}
+  </Edition>
 </Event>

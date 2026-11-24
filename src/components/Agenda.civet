@@ -3,34 +3,33 @@ import {createMemo, createSignal, For, onMount, Show} from 'solid-js'
 import {announcedTime, calendarMonth, dateSpan, deadlineLabel, exactTime, humanEdition, localDateKey, localTime} from '../lib/format.civet'
 import {matchesSearch, matchesTopics, searchTerms, updateUrl} from '../lib/filters.civet'
 import {topicName} from '../lib/topics.civet'
+import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
 
 export default function Agenda(props)
-  [today, setToday] := createSignal(props.today)
-  [now, setNow] := createSignal(props.now)
+  now := useDeadlineClock(props.now)
   [kind, setKind] := createSignal('deadlines')
   [mounted, setMounted] := createSignal(false)
+  today := createMemo(() => mounted() ? localDateKey(new Date(now())) : props.today)
   upcoming := (entry) ->
     at := entry.deadline?.at
-    exactTime(at) ? new Date(at).getTime() >= now() : entry.ends >= today()
+    exactTime(at) ? new Date(at).getTime() > now() : entry.ends >= today()
   hasUpcoming := (mode) -> props.entries.some((entry) => entry.kind === mode && upcoming(entry))
   [period, setPeriod] := createSignal(hasUpcoming(kind()) ? 'upcoming' : 'recent')
 
   onMount ->
-    setToday(localDateKey())
-    setNow(Date.now())
+    setMounted(true)
     params := new URLSearchParams(location.search)
     if params.get('view') === 'conferences'
       setKind('conferences')
     range := params.get('when')
     setPeriod(range === 'upcoming' || range === 'recent' ? range : hasUpcoming(kind()) ? 'upcoming' : 'recent')
-    setMounted(true)
 
   update := (view, range) ->
     setKind(view)
     setPeriod(range)
     updateUrl({view, when: range})
 
-  matching := createMemo ->
+  matching := createMemo(->
     terms := searchTerms()
     rows := props.entries.filter (entry) =>
       entry.kind === kind() && upcoming(entry) === (period() === 'upcoming') &&
@@ -38,6 +37,7 @@ export default function Agenda(props)
           matchesSearch(terms, [entry.acronym, entry.seriesName, entry.year, entry.title, entry.location, ...entry.topics, ...entry.topics.map(topicName)]))
     order := period() === 'upcoming' ? 1 : -1
     rows.sort((a, b) => order * a.date.localeCompare(b.date) || a.acronym.localeCompare(b.acronym))
+  , undefined, {equals: (previous, next) => previous?.length === next.length && previous.every((row, index) => row === next[index])})
 
   groups := createMemo ->
     months := new Map()
@@ -81,7 +81,7 @@ export default function Agenda(props)
                     }>{(deadline) =>
                       <>
                         <strong>{deadlineLabel(deadline())}</strong>
-                        <span>{announcedTime(deadline().at)}</span>
+                        <span>{announcedTime(deadline().at)}<i>{mounted() ? deadlineStatus(deadline().at, now()) : ''}</i></span>
                         <Show when={mounted() && exactTime(deadline().at)}><span>{localTime(deadline().at)} your time</span></Show>
                       </>
                     }</Show>

@@ -1,0 +1,47 @@
+import {createSignal, onCleanup, onMount} from 'solid-js'
+import {dateOf, exactTime, localDateKey} from './format.civet'
+
+export function useDeadlineClock(initial = null)
+  [now, setNow] := createSignal(initial)
+  onMount ->
+    refresh := -> setNow(Date.now())
+    refresh()
+    timer := setInterval(refresh, 15_000)
+    document.addEventListener('visibilitychange', refresh)
+    onCleanup ->
+      clearInterval(timer)
+      document.removeEventListener('visibilitychange', refresh)
+  now
+
+day := 86_400_000
+hour := 3_600_000
+minute := 60_000
+
+units := (count, unit) -> `${count} ${unit}${count === 1 ? '' : 's'}`
+
+export function deadlineStatus(at, now)
+  if !at || now == null
+    return ''
+  if !exactTime(at)
+    today := localDateKey(new Date(now))
+    days := (Date.parse(dateOf(at)) - Date.parse(today)) / day
+    if days < 0
+      return ' (past)'
+    if days === 0
+      return ' (today)'
+    if days > 0
+      return ` (in ${units(days, 'day')})`
+    return ''
+  remaining := Date.parse(at) - now
+  if !Number.isFinite(remaining)
+    return ''
+  if remaining <= 0
+    return ' (past)'
+  days := Math.floor(remaining / day)
+  hours := Math.floor(remaining % day / hour)
+  if days
+    return ` (in ${units(days, 'day')}${hours ? ` and ${units(hours, 'hour')}` : ''})`
+  if hours
+    return ` (in ${units(hours, 'hour')})`
+  minutes := Math.floor(remaining / minute)
+  minutes ? ` (in ${units(minutes, 'minute')})` : ' (in less than a minute)'
