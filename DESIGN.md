@@ -31,7 +31,7 @@ Use one Civet loader for CI and Astro's build. It reads and validates the YAML, 
 
 ## Series and editions
 
-Use uppercase series IDs that normally match the current acronym, and edition keys that are unique within a series in a data snapshot. `IPEC` and `2009` identify the historical IWPEC 2009 edition. Keep the series segment uppercase in URLs, such as `/series/IPEC/2009/`. Use descriptive keys such as `2027-spring` when a year alone is ambiguous. Keep the acronym and title used by each edition, with series defaults where appropriate. An edition key is a URL segment. Store an explicit year where the year is known and the key does not encode it.
+Use series IDs that normally match the current acronym, including its capitalization. Use the same capitalization in the YAML filename. Edition keys are unique within a series in a data snapshot. `IPEC` and `2009` identify the historical IWPEC 2009 edition. Keep the series segment uppercase in URLs, such as `/series/IPEC/2009/`. Use descriptive keys such as `2027-spring` when a year alone is ambiguous. Keep the acronym and title used by each edition, with series defaults where appropriate. An edition key is a URL segment. Store an explicit year where the year is known and the key does not encode it.
 
 Use the edition's historical acronym and year as the usual link text, such as **IWPEC 2009**. Store a relationship as a series ID and edition key, such as `{series: IPEC, edition: 2009}`. Generate its URL from the target record when the edition exists. This also supports one-offs and multiple editions in a year. Derive ordinary previous and next links from the edition history.
 
@@ -179,7 +179,7 @@ pnpm install --frozen-lockfile
 pnpm run import:legacy "/path/to/Events/data/events" "/path/to/new-import-directory"
 ```
 
-Replace both paths with your source file and a fresh output directory under an existing parent. The standalone Civet script writes one file per series under the output directory's `series/` subdirectory, with an uppercase, filesystem-safe name. It also generates an `import-report.json` alongside `series/` with source line numbers, excluded editions, and old labels mapped to edition IDs. The script applies the confirmed acronym changes and preserves unresolved values under `legacy` in the affected edition. The importer carries over legacy topics as slugs for the later taxonomy audit.
+Replace both paths with your source file and a fresh output directory under an existing parent. The standalone Civet script writes one file per series under the output directory's `series/` subdirectory, with a filesystem-safe name that preserves the series ID's capitalization. It also generates an `import-report.json` alongside `series/` with source line numbers, excluded editions, and old labels mapped to edition IDs. The script applies the confirmed acronym changes and preserves unresolved values under `legacy` in the affected edition. The importer carries over legacy topics as slugs for the later taxonomy audit.
 
 The importer treats explicit standard and daylight abbreviations as fixed offsets. Generic US labels such as ET and PT map to regional time zones and use Temporal to resolve the date's offset. An unfamiliar label or an ambiguous clock change keeps the announced local time, with the original wording in the migration notes for review.
 

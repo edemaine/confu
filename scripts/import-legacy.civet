@@ -606,15 +606,15 @@ convertCatalog := (records) ->
       acronym: latest.acronym
       title: latest.title.replace(/^\d+(?:st|nd|rd|th)\s+(?:Annual\s+)?/i, '')
     }
-    id := acronym.toUpperCase()
-    filename := seriesFilename(id)
+    id := acronym
+    filename := seriesFilename(id).toUpperCase()
     if ids.has(id) || filenames.has(filename)
       throw new Error(`Series ID or filename collision for ${id}.`)
     ids.add(id)
     filenames.add(filename)
     series.id = id
     entry := {id, acronym, title}
-    formerIds := [...new Set([...series.acronyms].map((acronym) => acronym.toUpperCase()))].filter((oldId) => oldId !== id)
+    formerIds := [...series.acronyms].filter((oldId) => oldId.toUpperCase() !== id.toUpperCase())
     if formerIds.length
       entry.formerIds = formerIds.sort()
     if notes := seriesNotes.get(id)
@@ -668,7 +668,7 @@ convertCatalog := (records) ->
           {acronym, year} := editionLabel(item)
           // FCRC's missing ICS 1996 predates Innovations in Computer Science.
           groupId := item === 'ICS 1996' ? undefined : seriesAliases.get(acronym) ?? slug(acronym)
-          series := seriesById.get(groupId)?.id ?? acronym.toUpperCase()
+          series := seriesById.get(groupId)?.id ?? acronym
           reference := {series, edition: year ?? 'undated'}
           related = targetsByReference.get(referenceKey(reference))
           if !related
@@ -695,9 +695,10 @@ convertCatalog := (records) ->
   {catalog, issues, excluded, danglingRelationships, legacyLabels: Object.fromEntries(sourceByLabel)}
 
 seriesFilename := (id) ->
-  stem := slug(id).toUpperCase()
+  stem := id.normalize('NFKD').replace(/\p{M}/gu, '')
+    .replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '')
   // Windows reserves DOS device names even with an extension.
-  prefix := /^(?:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/.test(stem) ? 'SERIES-' : ''
+  prefix := /^(?:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/i.test(stem) ? 'SERIES-' : ''
   `${prefix}${stem}.yaml`
 
 main := async ->
