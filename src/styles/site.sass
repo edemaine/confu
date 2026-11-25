@@ -1,3 +1,5 @@
+@use 'fonts'
+
 @mixin dark-theme
   color-scheme: dark
   --background: #171321
@@ -393,12 +395,12 @@ main
       text-decoration: underline
 
 .edition-tabs
-  position: relative
   display: flex
-  overflow-x: auto
+  flex-wrap: wrap
+  flex-wrap: wrap balance
+  justify-content: center
   margin-bottom: .62rem
   border-bottom: 1px solid var(--line)
-  scrollbar-width: thin
 
   a
     flex: none
@@ -421,14 +423,7 @@ main
       outline-offset: -2px
 
   > a:first-child
-    position: sticky
-    left: 0
-    z-index: 1
     border-inline-end: 1px solid var(--line)
-    background: var(--background)
-
-    &:hover, &[aria-current]
-      background: var(--accent-soft)
 
 .former-names, .series-note
   margin-bottom: .5rem
@@ -461,23 +456,29 @@ main
   > p + p
     margin-top: .35rem
 
+.detail-card > h2, .history-heading h2
+  font-size: .875rem
+  text-transform: uppercase
+  letter-spacing: .04em
+
 .details-list, .overview-list
   margin: 0
 
 .details-list > div
   display: grid
   grid-template-columns: 1fr 1.2fr
+  align-items: baseline
   gap: .45rem
   padding: .28rem 0
   border-top: 1px solid var(--line)
 
-.details-list dt, .overview-list dt
-  font-weight: 650
+.detail-label
+  font-weight: 700
 
 .details-list dd, .overview-list dd
   margin: 0
 
-.details-list span, .relationship-list .muted
+.details-list span
   display: block
   color: var(--muted)
   font-size: .85rem
@@ -485,6 +486,7 @@ main
 .overview-list
   display: grid
   grid-template-columns: minmax(4.2rem, auto) 1fr
+  align-items: baseline
   gap: .3rem
 
 .resource-list
@@ -529,9 +531,6 @@ thead
 .people-details
   border-top: 1px solid var(--line)
   padding-block: .28rem
-
-  summary
-    font-weight: 650
 
 .paper-history
   display: grid

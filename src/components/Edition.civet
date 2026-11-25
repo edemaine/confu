@@ -17,10 +17,10 @@ function PaperCounts({counts})
     <Show when={cohorts.length}>
       <div class="table-scroll">
         <table>
-          <thead><tr><th scope="col">Track</th><th scope="col">Submitted</th><th scope="col">Accepted</th></tr></thead>
+          <thead><tr><th class="detail-label" scope="col">Track</th><th class="detail-label" scope="col">Submitted</th><th class="detail-label" scope="col">Accepted</th></tr></thead>
           <tbody>
             <For each={cohorts}>{([track, value]) =>
-              <tr><th scope="row">{topicLabel(track)}</th><td>{value.submitted ?? '—'}</td><td>{value.accepted ?? '—'}</td></tr>
+              <tr><th class="detail-label" scope="row">{topicLabel(track)}</th><td>{value.submitted ?? '—'}</td><td>{value.accepted ?? '—'}</td></tr>
             }</For>
           </tbody>
         </table>
@@ -56,8 +56,8 @@ export default function Edition({series, edition, relationships, children})
             </Show>
           </div>
           <dl class="overview-list">
-            <dt>Dates</dt><dd><Show when={edition.dates.length} fallback="Date pending"><For each={edition.dates}>{(span) => <div>{dateSpan(span)}</div>}</For></Show></dd>
-            <Show when={edition.location}><dt>Location</dt><dd>{edition.location}</dd></Show>
+            <dt class="detail-label">Dates</dt><dd><Show when={edition.dates.length} fallback="Date pending"><For each={edition.dates}>{(span) => <div>{dateSpan(span)}</div>}</For></Show></dd>
+            <Show when={edition.location}><dt class="detail-label">Location</dt><dd>{edition.location}</dd></Show>
           </dl>
           <Show when={edition.links?.length}>
             <ul class="resource-list"><For each={edition.links}>{(link) => <li><a href={link.url}>{link.label ?? (link.type === 'cfp' ? 'Call for papers' : topicLabel(link.type))}</a></li>}</For></ul>
@@ -69,7 +69,7 @@ export default function Edition({series, edition, relationships, children})
             <ul class="relationship-list">
               <For each={relationships}>{(link) =>
                 <li>
-                  <span class="muted">{link.label ?? relationshipLabel(link)}</span>
+                  <div class="detail-label">{link.label ?? relationshipLabel(link)}</div>
                   <Show when={link.target} fallback={<span class="missing-edition">{link.series} {String(link.edition) === 'undated' ? '' : link.edition} <span class="muted">(missing)</span></span>}>
                     {(target) => <a href={target().href}>{humanEdition(target())}</a>}
                   </Show>
@@ -94,7 +94,7 @@ export default function Edition({series, edition, relationships, children})
               <h2>People</h2>
               <For each={[...committees, ...(edition.plenary?.length ? [['plenary speakers', edition.plenary]] : [])]}>{([kind, people]) =>
                 <details class="people-details">
-                  <summary>{topicLabel(kind)}{kind === 'plenary speakers' ? '' : ' committee'}</summary>
+                  <summary class="detail-label">{topicLabel(kind)}{kind === 'plenary speakers' ? '' : ' committee'}</summary>
                   <ul class="plain-list">
                     <For each={people}>{(person) =>
                       <li><strong>{person.name}</strong> <span class="muted">{[person.role, person.track, person.affiliation].flat().filter(Boolean).join(' · ')}</span></li>

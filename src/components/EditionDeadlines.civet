@@ -10,7 +10,7 @@ export default function EditionDeadlines({deadlines})
     <dl class="details-list">
       <For each={deadlines}>{(deadline) =>
         <div>
-          <dt>{deadlineLabel(deadline)}
+          <dt class="detail-label">{deadlineLabel(deadline)}
             <Show when={deadline.tracks?.length}><span>{deadline.tracks.map(topicLabel).join(', ')}</span></Show>
           </dt>
           <dd>

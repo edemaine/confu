@@ -10,8 +10,5 @@ const {series, edition} = Astro.props;
   <EventHeader series={series} edition={edition} />
   <slot />
   <PaperHistory series={series} edition={edition} />
-  <script>
-    import '../lib/edition-tabs.civet';
-    import '../lib/plot-tooltip.civet';
-  </script>
+  <script>import '../lib/plot-tooltip.civet';</script>
 </Site>

@@ -1,0 +1,18 @@
+@use 'sass:map'
+@use '@fontsource-variable/inter/scss' as inter
+@use '@fontsource-variable/manrope/scss' as manrope
+
+@each $font in inter.$metadata, manrope.$metadata
+  $id: map.get($font, id)
+  $family: map.get($font, family)
+  $axis: map.get($font, axes, wght)
+
+  @each $subset, $range in map.get($font, unicode)
+    @font-face
+      font-family: '#{$family} Variable'
+      font-style: normal
+      font-weight: map.get($axis, min) map.get($axis, max)
+      // Keep fallback text stable when a font misses the initial paint.
+      font-display: optional
+      src: url('@fontsource-variable/#{$id}/files/#{$id}-#{$subset}-wght-normal.woff2') format('woff2')
+      unicode-range: $range

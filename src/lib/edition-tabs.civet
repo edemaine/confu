@@ -1,4 +1,0 @@
-strip := document.querySelector('.edition-tabs')
-active := strip?.querySelector('[aria-current="page"]')
-if active
-  strip.scrollLeft = Math.max(0, active.offsetLeft - (strip.clientWidth - active.offsetWidth) / 2)
