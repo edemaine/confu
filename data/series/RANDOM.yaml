@@ -13,6 +13,8 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1269
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-63248-4
     committees:
       program:
         - name: A. Andreev
@@ -52,6 +54,15 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1518
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-49543-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-49543-7/1
+        label: Proceedings preface and list of regular papers
+    counts:
+      submissions:
+        overall:
+          accepted: 26
     committees:
       program:
         - name: Michael Luby
@@ -89,6 +100,8 @@ editions:
         url: http://cuiwww.unige.ch/~approx-random
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1671
+      - type: proceedings
+        url: https://doi.org/10.1007/b72324
     committees:
       program:
         - name: Alistair Sinclair
@@ -180,6 +193,8 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2129
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-44666-4
     plenary:
       - name: Michel Goemans
       - name: Russell Impagliazzo
@@ -232,6 +247,8 @@ editions:
         url: http://eecs.harvard.edu/~random02/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2483
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-45726-7
     plenary:
       - name: Michael Mitzenmacher
       - name: Dan Spielman
@@ -274,6 +291,8 @@ editions:
         url: http://www.cs.princeton.edu/random-approx/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2764
+      - type: proceedings
+        url: https://doi.org/10.1007/b11961
     committees:
       program:
         - name: Amit Sahai
@@ -317,6 +336,8 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3122
+      - type: proceedings
+        url: https://doi.org/10.1007/b99805
     plenary:
       - name: Madhu Sudan
       - name: Vijay Vazirani
@@ -362,6 +383,8 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx/2005/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3624
+      - type: proceedings
+        url: https://doi.org/10.1007/11538462
     committees:
       program:
         - name: Dorit Aharonov
@@ -403,6 +426,8 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx/2006/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=4110
+      - type: proceedings
+        url: https://doi.org/10.1007/11830924
     plenary:
       - name: Nick Wormald
       - name: Johan Håstad
@@ -450,6 +475,11 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx/
       - type: website
         url: http://www.easychair.org/RANDOM2007/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-74208-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-74208-1/1
+        label: Proceedings front matter
     plenary:
       - name: Sanjeev Khanna
       - name: Rocco Servedio
@@ -484,6 +514,11 @@ editions:
       - type: sibling
         series: APPROX
         edition: 2007
+    counts:
+      submissions:
+        overall:
+          submitted: 50
+          accepted: 23
   2008:
     title: 12th International Workshop on Randomization and Computation
     deadlines:
@@ -503,6 +538,11 @@ editions:
     links:
       - type: website
         url: http://cui.unige.ch/tcs/random-approx/2008/index.php
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-85363-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-85363-3/1
+        label: Proceedings front matter
     committees:
       program:
         - name: Nir Ailon
@@ -525,6 +565,11 @@ editions:
       - type: sibling
         series: APPROX
         edition: 2008
+    counts:
+      submissions:
+        overall:
+          submitted: 50
+          accepted: 27
   2009:
     title: 13th International Workshop on Randomization and Computation
     deadlines:
@@ -541,10 +586,38 @@ editions:
     links:
       - type: website
         url: http://cui.unige.ch/tcs/random-approx/2009/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-03685-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-03685-9/1
+        label: Proceedings front matter
     relationships:
       - type: sibling
         series: APPROX
         edition: 2009
+    counts:
+      submissions:
+        overall:
+          submitted: 57
+          accepted: 28
+    committees:
+      program:
+        - name: Irit Dinur
+          role: chair
+        - name: Vitaly Feldman
+        - name: Parikshit Gopalan
+        - name: Danny Gutfreund
+        - name: Prahladh Harsha
+        - name: Avinatan Hassidim
+        - name: Russell Impagliazzo
+        - name: Mark Jerrum
+        - name: Tali Kaufman
+        - name: Subhash Khot
+        - name: J. Radhakrishnan
+        - name: Dana Randall
+        - name: Michael Saks
+        - name: Adi Shraibman
+        - name: Emanuele Viola
   2010:
     title: 14th International Workshop on Randomization and Computation
     deadlines:
@@ -561,6 +634,11 @@ editions:
     links:
       - type: website
         url: http://cui.unige.ch/tcs/random-approx/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-15369-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-15369-3/1
+        label: Proceedings front matter
     committees:
       program:
         - name: Dimitris Achlioptas
@@ -598,3 +676,1042 @@ editions:
       - type: sibling
         series: APPROX
         edition: 2010
+    counts:
+      submissions:
+        overall:
+          submitted: 61
+          accepted: 29
+  2011:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2011-08-17
+      end: 2011-08-19
+    location: Princeton, NJ, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-22935-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-22935-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 64
+          accepted: 29
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2011
+    committees:
+      program:
+        - name: Per Austrin
+          affiliation: University of Toronto, Canada
+        - name: Nayantara Bhatnagar
+          affiliation: University of California, USA
+        - name: Amin Coja-Oghlan
+          affiliation: University of Warwick, UK
+        - name: Josep Diaz
+          affiliation: Universitat Politecnica de Catalunya, Spain
+        - name: Benjamin Doerr
+          affiliation: Max-Planck-Institut für Informatik, Germany
+        - name: Devdatt Dubhashi
+          affiliation: Chalmers University of Technology, Sweden
+        - name: Martin Dyer
+          affiliation: School of Computing, UK
+        - name: Tom Friedetzky
+          affiliation: Technische Universität München, Germany
+        - name: Leslie Goldberg
+          role: chair
+          affiliation: Carnegie Mellon University
+        - name: Mark Jerrum
+          affiliation: University of Edinburgh, UK
+        - name: Elitza Maneva
+          affiliation: Universitat de Barcelona, Spain
+        - name: Allan Sly
+          affiliation: Microsoft Research, Theory Group, USA
+        - name: Eli Upfal
+          affiliation: Brown University, USA
+        - name: Juan Vera
+          affiliation: Carnegie Mellon University, USA
+        - name: Osamu Watanabe
+          affiliation: Tokyo Institute of Technology, Japan
+        - name: David Zuckerman
+          affiliation: University of Texas at Austin, USA
+  2012:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2012-08-15
+      end: 2012-08-17
+    location: Cambridge, MA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-32512-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-32512-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 67
+          accepted: 28
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2012
+    committees:
+      program:
+        - name: Eli Ben-Sasson
+          affiliation: Technion-Israel Institute of Technology, Israel
+        - name: Andrej Bogdanov
+          affiliation: Chinese University of Hong Kong, Hong Kong
+        - name: Mark Braverman
+          affiliation: University of Toronto, Canada
+        - name: Colin Cooper
+          affiliation: King’s College London, UK
+        - name: Tobias Friedrich
+          affiliation: Saarland University, Germany
+        - name: Tali Kaufman
+          affiliation: Bar Ilan University, Israel
+        - name: Raghu Meka
+          affiliation: Institute for Advanced Study, Princeton, USA
+        - name: Jelani Nelson
+          affiliation: Princeton University, USA
+        - name: Ilan Newman
+          affiliation: University of Haifa, Israel
+        - name: Ryan O’Donnell
+          affiliation: Carnegie Mellon University,USA
+        - name: Konstantinos Panagiotou
+          affiliation: Max-Planck-Institut für informatik, Germany
+        - name: Prasad Raghavendra
+          affiliation: Georgia Institute of Technology, USA
+        - name: Atri Rudra
+          affiliation: University of Buffalo, USA
+        - name: Rocco Servedio
+          role: chair
+          affiliation: Columbia University, USA
+        - name: Alistair Sinclair
+          affiliation: University of California, USA
+        - name: Emanuele Viola
+          affiliation: Northeastern University, USA
+  2013:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2013-08-21
+      end: 2013-08-23
+    location: Berkeley, CA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-40328-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-40328-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 52
+          accepted: 25
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2013
+    committees:
+      program:
+        - name: Amit Chakrabarti
+          affiliation: Dartmouth College, USA
+        - name: Nikolaos Fountalakis
+          affiliation: University of Birmingham, UK
+        - name: Ariel Gabizon
+          affiliation: Technion, Israel
+        - name: Parikshit Gopalan
+          affiliation: Microsoft Research, Silicon Valley, USA
+        - name: Dan Gutfreund
+          affiliation: IBM Research, Haifa, Israel
+        - name: Prahladh Harsha
+          affiliation: Tata Institute of Fundamental Research, India
+        - name: Thomas Hayes
+          affiliation: University of New Mexico, USA
+        - name: Michael Krivelevich
+          affiliation: Tel Aviv University, Israel
+        - name: Shachar Lovett
+          affiliation: University of California at San Diego, USA
+        - name: Russell Martin
+          affiliation: University of Liverpool, UK
+        - name: Dieter van Melkebeek
+          affiliation: University of Wisconsin-Madison, USA
+        - name: Sofya Raskhodnikova
+          role: chair
+          affiliation: Pennsylvania State University, USA
+        - name: Shubhangi Saraf
+          affiliation: Rutgers University, USA
+        - name: Christian Sohler
+          affiliation: TU Dortmund University, Germany
+        - name: David P. Woodruff
+          affiliation: IBM Research, Almaden, USA
+        - name: Amir Yehudayoff
+          affiliation: Technion, Israel
+  2014:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2014-09-04
+      end: 2014-09-06
+    location: Barcelona, Spain
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-28
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2014.i
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 62
+          accepted: 30
+    committees:
+      program:
+        - name: Louigi Addario-Berry
+          affiliation: McGill University, Montreal, Canada
+        - name: Nayantara Bhatnagar
+          affiliation: University of Delaware, Newark, USA
+        - name: Amin Coja-Oghlan
+          affiliation: Goethe University, Frankfurt, Germany
+        - name: David Galvin
+          affiliation: University of Notre Dame, South Bend, USA
+        - name: Valentine Kabanets
+          affiliation: Simon Fraser University, Burnaby, Canada
+        - name: Michael Molloy
+          affiliation: University of Toronto, Canada
+        - name: Cristopher Moore
+          role: chair
+        - name: Assaf Naor
+          affiliation: New York University, USA
+        - name: Krzysztof Onak
+          affiliation: IBM T.J. Watson Research Center, USA
+        - name: Dana Ron
+          affiliation: Tel-Aviv University, Israel
+        - name: Alex Russell
+          affiliation: University of Connecticut, USA
+        - name: Dominik Scheder
+          affiliation: Tsinghua University, Beijing, China
+        - name: Devavrat Shah
+          affiliation: Laboratory for Information and Decision Systems
+        - name: Perla Sousi
+          affiliation: University of Cambridge, USA
+        - name: Mario Szegedy
+          affiliation: University of New Jersey, Piscataway, USA
+        - name: Amnon Ta-Shma
+          affiliation: Tel-Aviv University, Israel
+        - name: Thomas Vidick
+          affiliation: California Institute of Technology, USA
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2014
+  2015:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2015-08-24
+      end: 2015-08-26
+    location: Princeton, NJ, USA
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-40
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2015.i
+        label: Proceedings preface
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-939897-89-7
+    counts:
+      submissions:
+        overall:
+          submitted: 79
+          accepted: 30
+    committees:
+      program:
+        - name: Dimitris Achlioptas
+          affiliation: University of California, USA
+        - name: Alex Andoni
+          affiliation: University of California, USA
+        - name: Ken Clarkson
+          affiliation: IBM Almaden Research Center, USA
+        - name: Anindya De
+          affiliation: University of California, USA
+        - name: Hu Fu
+          affiliation: Microsoft Research, USA
+        - name: Nick Harvey
+          affiliation: University of British Columbia, Canada
+        - name: Xin Li
+          affiliation: University of Illinois at Chicago, USA
+        - name: Aleksander Madry
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Raghu Meka
+          affiliation: Microsoft Research, USA
+        - name: Eric Price
+          affiliation: University of Texas at Austin, USA
+        - name: Anup Rao
+          role: chair
+        - name: Aaron Roth
+          affiliation: University of Pennsylvania, USA
+        - name: Mohit Singh
+          affiliation: Microsoft Research, USA
+        - name: Ali Sinop
+          affiliation: University of California, USA
+        - name: Madur Tulsiani
+          affiliation: Toyota Technological Institute at Chicago, USA
+        - name: David Woodruff
+          affiliation: IBM Research, USA
+        - name: Mary Wootters
+          affiliation: Carnegie Mellon University, USA
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2015
+  2016:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2016-09-07
+      end: 2016-09-09
+    location: Paris, France
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-60
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2016.0
+        label: Proceedings preface
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-018-7
+    counts:
+      submissions:
+        overall:
+          submitted: 45
+          accepted: 27
+    committees:
+      program:
+        - name: Mahdi Cheraghchi
+          affiliation: Imperial College London, United Kingdom
+        - name: Elena Grigorescu
+          affiliation: Purdue University, USA
+        - name: Neeraj Kayal
+          affiliation: Microsoft Research, India
+        - name: Adam Klivans
+          affiliation: University of Texas, USA
+        - name: Swastik Kopparty
+          affiliation: Rutgers University, USA
+        - name: Ravi Kumar
+          affiliation: Google Research, USA
+        - name: Dana Moshkovitz
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Ashwin Nayak
+          affiliation: University of Waterloo, Canada
+        - name: Ryan O’Donnell
+          affiliation: Carnegie Mellon University, USA
+        - name: Asaf Shapira
+          affiliation: Tel-Aviv University, Israel
+        - name: Ronen Shaltiel
+          affiliation: University of Haifa, Israel
+        - name: Alexander Sherstov
+          affiliation: University of California, USA
+        - name: Thomas Thierauf
+          affiliation: Aalen University, Germany
+        - name: Chris Umans
+          role: chair
+        - name: Eric Vigoda
+          affiliation: Georgia Institute of Technology, USA
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2016
+  2017:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2017-08-16
+      end: 2017-08-18
+    location: Berkeley, CA, USA
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-81
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2017.0
+        label: Proceedings preface
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-044-6
+    counts:
+      submissions:
+        overall:
+          submitted: 72
+          accepted: 27
+    committees:
+      program:
+        - name: Shipra Agrawal
+          affiliation: Columbia University, USA
+        - name: Arnab Bhattacharya
+          affiliation: Indian Institute of Science, India
+        - name: Sebastien Bubeck
+          affiliation: Microsoft Research, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Anna C. Gilbert
+          affiliation: University of Michigan, USA
+        - name: Thomas Hansen
+          affiliation: Aarhus University, Denmark
+        - name: Anna R. Karlin
+          affiliation: University of Washington, USA
+        - name: Yin Tat Lee
+          affiliation: University of Washington, USA
+        - name: Adam Marcus
+          affiliation: Princeton University, USA
+        - name: Ankur Moitra
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Richard Peng
+          affiliation: Georgia Institute of Technology, USA
+        - name: Will Perkins
+          affiliation: University of Birmingham, United Kingdom
+        - name: Barna Saha
+          affiliation: University of Massachusetts Amherst, USA
+        - name: Alistair Sinclair
+          affiliation: University of California, USA
+        - name: Santosh Vempala
+          role: chair
+        - name: David Woodruff
+          affiliation: IBM Almaden, USA
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2017
+  2018:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2018-08-20
+      end: 2018-08-22
+    location: Princeton, NJ, USA
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-116
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2018.0
+        label: Proceedings preface
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-085-9
+    counts:
+      submissions:
+        overall:
+          submitted: 73
+          accepted: 30
+    committees:
+      program:
+        - name: Eric Blais
+          role: chair
+        - name: Joshua Brody
+          affiliation: Swarthmore College, USA
+        - name: Xi Chen
+          affiliation: Columbia University, USA
+        - name: Gil Cohen
+          affiliation: Princeton University, USA and Tel Aviv University, Israel
+        - name: Andrew Drucker
+          affiliation: University of Chicago, USA
+        - name: Tom Gur
+          affiliation: University of California, Berkeley, USA
+        - name: Daniel Kane
+          affiliation: University of California, San Diego, USA
+        - name: Pravesh Kothari
+          affiliation: Princeton University, USA and the Institute for Advanced
+        - name: Reut Levi
+          affiliation: Weizmann Institute, Israel
+        - name: Aleksandar Nikolov
+          affiliation: University of Toronto, Canada
+        - name: Lev Reyzin
+          affiliation: University of Illinois at Chicago, USA
+        - name: Noga Ron-Zewi
+          affiliation: University of Haifa, Israel
+        - name: Ron Rosenthal
+          affiliation: Technion, Institute of Technology, Israel
+        - name: Atri Rudra
+          affiliation: University at Buffalo, USA
+        - name: Or Sheffet
+          affiliation: University of Alberta, Canada
+        - name: Thomas Watson
+          affiliation: University of Memphis, USA
+        - name: Yuichi Yoshida
+          affiliation: National Institute of Informatics, Japan
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2018
+  2019:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2019-09-20
+      end: 2019-09-22
+    location: Massachusetts Institute of Technology, Cambridge, MA, USA
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-145
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2019.0
+        label: Proceedings preface
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-125-2
+    counts:
+      submissions:
+        overall:
+          submitted: 66
+          accepted: 39
+    committees:
+      program:
+        - name: Dimitris Achlioptas
+          role: chair
+          affiliation: University of California Santa Cruz/Google
+        - name: Nikhil Bansal
+          affiliation: Eindhoven/Centrum Wiskunde & Informatica
+        - name: Paul Beame
+          affiliation: University of Washington
+        - name: Ivona Bezakova
+          affiliation: Rochester Institute of Technology
+        - name: Klim Efremenko
+          affiliation: Ben Gurion University
+        - name: Uri Feige
+          affiliation: Weizmann Institute of Science
+        - name: Anna Gilbert
+          affiliation: University of Michigan
+        - name: Subhash Khot
+          affiliation: New York University
+        - name: Antonina Kolokova
+          affiliation: Memorial University of Newfoundland
+        - name: Ravi Kumar
+          affiliation: Google
+        - name: Or Meir
+          affiliation: University of Haifa
+        - name: Prasad Raghavendra
+          affiliation: University of California Berkeley
+        - name: Noga Ron-Zewi
+          affiliation: University of Haifa
+        - name: Sofya Raskhodnikova
+          affiliation: Boston University
+        - name: C. Seshadhri
+          affiliation: University of California Santa Cruz
+        - name: Devavrat Shah
+          affiliation: Massachusetts Institute of Technology
+        - name: Christian Sohler
+          affiliation: Technical University of Dortmund/Google
+        - name: Kunal Talwar
+          affiliation: Google
+        - name: Thomas Vidick
+          affiliation: California Institute of Technology
+        - name: Jan Vondrak
+          affiliation: Stanford University
+        - name: David Woodruff
+          affiliation: Carnegie Mellon University
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2019
+  2020:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2020-08-17
+      end: 2020-08-19
+    location: Online
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-176
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2020.0
+        label: Proceedings preface
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-164-1
+      - type: source
+        url: https://randomconference.com/
+        label: Conference history
+    counts:
+      submissions:
+        overall:
+          submitted: 67
+          accepted: 30
+    committees:
+      program:
+        - name: Nima Anari
+          affiliation: Stanford University
+        - name: Eshan Chattopadhyay
+          affiliation: Cornell University
+        - name: Gil Cohen
+          affiliation: Tel Aviv University
+        - name: Parikshit Gopalan
+          affiliation: VmWare Research
+        - name: Prahladh Harsha
+          affiliation: Tata Institute of Fundamental Research
+        - name: Sam Hopkins
+          affiliation: University of California, Berkeley
+        - name: Valentine Kabanets
+          affiliation: Simon Fraser University
+        - name: Gautam Kamath
+          affiliation: University of Waterloo
+        - name: Tali Kaufman
+          affiliation: Bar-Ilan University
+        - name: Yin-Tat Lee
+          affiliation: University of Washington
+        - name: Sepideh Mahabadi
+          affiliation: TTI Chicago
+        - name: Raghu Meka
+          role: chair
+          affiliation: UCLA, PC
+        - name: Jelani Nelson
+          affiliation: University of California, Berkeley
+        - name: Ryan O’Donnell
+          affiliation: Carnegie Mellon University
+        - name: Ilya Razenshteyn
+          affiliation: Microsoft Research
+        - name: Barna Saha
+          affiliation: University of California, Berkeley
+        - name: Tselil Schramm
+          affiliation: Stanford University
+        - name: Madhu Sudan
+          affiliation: Harvard University
+        - name: Avishay Tal
+          affiliation: University of California, Berkeley
+        - name: Eric Vigoda
+          affiliation: Georgia Tech University
+        - name: Mary Wootters
+          affiliation: Stanford University
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2020
+  2021:
+    title: International Workshop on Randomization and Computation
+    deadlines:
+      - milestone: submission
+        at: 2021-05-04T15:00:00-07:00
+      - milestone: notification
+        at: 2021-06-23
+      - milestone: camera-ready
+        at: 2021-07-12
+    when:
+      start: 2021-08-16
+      end: 2021-08-18
+    location: Online
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-207
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2021.0
+        label: Proceedings preface
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-207-5
+      - type: source
+        url: https://randomconference.com/
+        label: Conference history
+      - type: cfp
+        url: https://approxconference.com/wp-content/uploads/2021/03/randomapprox2021cfpn-1.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 84
+          accepted: 35
+    committees:
+      program:
+        - name: Sarah Cannon
+          affiliation: Claremont McKenna College
+        - name: Clément Canonne
+          affiliation: The University of Sydney
+        - name: Amit Chakrabarti
+          affiliation: Dartmouth College
+        - name: Karthekeyan Chandrasekaran
+          affiliation: UIUC
+        - name: Mahdi Cheraghchi
+          affiliation: University of Michigan
+        - name: Irit Dinur
+          affiliation: Weizmann Institute
+        - name: Dean Doron
+          affiliation: Stanford University
+        - name: Sumegha Garg
+          affiliation: Harvard University
+        - name: Badih Ghazi
+          affiliation: Google
+        - name: Elena Grigorescu
+          affiliation: Purdue University
+        - name: Shuichi Hirahara
+          affiliation: National Institute of Informatics
+        - name: Michael Kapralov
+          affiliation: EPFL
+        - name: Yi Li
+          affiliation: Nanyang Technological University
+        - name: Xin Li
+          affiliation: Johns Hopkins University
+        - name: Andrea Lincoln
+          affiliation: UC Berkeley
+        - name: Arya Mazumdar
+          affiliation: UCSD
+        - name: Daniel Reichman
+          affiliation: WPI
+        - name: Ramprasad Saptharishi
+          affiliation: Tata Institute of Fundamental Research, Mumbai
+        - name: Li-Yang Tan
+          affiliation: Stanford University
+        - name: Udi Wieder
+          affiliation: VMware
+        - name: Mary Wootters
+          role: chair
+          affiliation: Stanford University
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2021
+  2022:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2022-09-19
+      end: 2022-09-21
+    location: Online, hosted by the University of Illinois Urbana-Champaign
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-245
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2022.0
+        label: Proceedings preface
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-249-5
+      - type: source
+        url: https://randomconference.com/
+        label: Conference history
+    counts:
+      submissions:
+        overall:
+          submitted: 60
+          accepted: 31
+    committees:
+      program:
+        - name: Sepehr Assadi
+          affiliation: Rutgers University
+        - name: Arnab Bhattacharyya
+          affiliation: National University of Singapore
+        - name: Andrej Bogdanov
+          affiliation: The Chinese University of Hong Kong
+        - name: Amit Chakrabarti
+          role: chair
+          affiliation: Dartmouth College
+        - name: Zongchen Chen
+          affiliation: MIT
+        - name: Talya Eden
+          affiliation: Boston University and MIT
+        - name: Thomas Hayes
+          affiliation: The University of New Mexico
+        - name: William Hoza
+          affiliation: University of California, Berkeley
+        - name: Fotis Iliopoulos
+          affiliation: Google Research
+        - name: Haim Kaplan
+          affiliation: Tel Aviv University
+        - name: Pravesh Kothari
+          affiliation: Carnegie Mellon University
+        - name: Reut Levi
+          affiliation: Reichman University
+        - name: Or Meir
+          affiliation: University of Haifa
+        - name: Dor Minzer
+          affiliation: MIT
+        - name: Debmalya Panigrahi
+          affiliation: Duke University
+        - name: Eric Price
+          affiliation: The University of Texas at Austin
+        - name: Cynthia Rush
+          affiliation: Columbia University
+        - name: Rahul Santhanam
+          affiliation: Oxford University
+        - name: Srikanth Srinivasan
+          affiliation: Aarhus University
+        - name: Justin Thaler
+          affiliation: Georgetown University
+        - name: Samson Zhou
+          affiliation: Carnegie Mellon University
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2022
+  2023:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2023-09-11
+      end: 2023-09-13
+    location: Atlanta, Georgia, USA
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-275
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2023.0
+        label: Proceedings preface
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-296-9
+    counts:
+      submissions:
+        overall:
+          submitted: 67
+          accepted: 38
+    committees:
+      program:
+        - name: Antonio Blanca
+          affiliation: Pennsylvania State University
+        - name: Clément Canonne
+          affiliation: University of Sydney
+        - name: Sitan Chen
+          affiliation: Harvard University
+        - name: Mahdi Cheraghchi
+          affiliation: University of Michigan
+        - name: Dean Doron
+          affiliation: Ben-Gurion University
+        - name: Andreas Galanis
+          affiliation: Oxford University
+        - name: Prahladh Harsha
+          affiliation: Tata Institute of Fundamental Research
+        - name: Hamed Hatami
+          affiliation: McGill University
+        - name: Tali Kaufman
+          affiliation: Bar-Ilan University
+        - name: Esty Kelman
+          affiliation: Boston University and MIT
+        - name: Swastik Kopparty
+          affiliation: University of Toronto
+        - name: Andrew McGregor
+          affiliation: University of Massachusetts
+        - name: Moti Medina
+          affiliation: Bar-Ilan University
+        - name: Will Perkins
+          affiliation: Georgia Institute of Technology
+        - name: Daniel Reichman
+          affiliation: Worcester Polytechnic Institute
+        - name: Noga Ron-Zewi
+          affiliation: University of Haifa
+        - name: Cynthia Rush
+          affiliation: Columbia University
+        - name: Jad Silbak
+          affiliation: Tel Aviv University
+        - name: Adam Smith
+          affiliation: Boston University
+        - name: Madhur Tulsiani
+          affiliation: Toyota Technological Institute at Chicago
+        - name: Chris Umans
+          affiliation: California Institute of Technology
+        - name: Nithin Varma
+          affiliation: Chennai Mathematical Institute
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2023
+  2024:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2024-08-28
+      end: 2024-08-30
+    location: London School of Economics, London, UK
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-317
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2024.0
+        label: Proceedings preface
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-348-5
+    counts:
+      submissions:
+        overall:
+          submitted: 95
+          accepted: 45
+    committees:
+      program:
+        - name: Ioana Bercea
+          affiliation: KTH Royal Institute of Technology
+        - name: Andrej Bogdanov
+          affiliation: University of Ottawa
+        - name: Sarah Cannon
+          affiliation: Claremont McKenna College
+        - name: Lijie Chen
+          affiliation: UC Berkeley
+        - name: Weiming Feng
+          affiliation: ETH Zurich
+        - name: Sumegha Garg
+          affiliation: Rutgers University
+        - name: Zeyu Guo
+          affiliation: Ohio State University
+        - name: Tom Gur
+          affiliation: University of Cambridge
+        - name: William Hoza
+          affiliation: University of Chicago
+        - name: Valentine Kabanets
+          affiliation: Simon Fraser University
+        - name: Reut Levi
+          affiliation: Reichman University
+        - name: Ray Li
+          affiliation: Santa Clara University
+        - name: Inbal Livni-Navon
+          affiliation: Stanford University
+        - name: Dor Minzer
+          affiliation: MIT
+        - name: Ilan Newman
+          affiliation: University of Haifa
+        - name: Pan Peng
+          affiliation: University of Science and Technology of China
+        - name: João Ribeiro
+          affiliation: Universidade Nova de Lisboa
+        - name: Noga Ron-Zewi
+          role: chair
+          affiliation: University of Haifa
+        - name: Piyush Srivastava
+          affiliation: Tata Institute of Fundamental Research
+        - name: Emanuele Viola
+          affiliation: Northeastern University
+        - name: Erik Waingarten
+          affiliation: University of Pennsylvania
+        - name: Ronald de Wolf
+          affiliation: CWI and University of Amsterdam
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2024
+  2025:
+    title: International Workshop on Randomization and Computation
+    when:
+      start: 2025-08-11
+      end: 2025-08-13
+    location: Berkeley, CA, USA
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-353
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2025.0
+        label: Proceedings preface
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-397-3
+    counts:
+      submissions:
+        overall:
+          submitted: 88
+          accepted: 41
+    committees:
+      program:
+        - name: Eshan Chattopadhyay
+          role: chair
+        - name: Gil Cohen
+          affiliation: Tel Aviv University
+        - name: Michael A. Forbes
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Uma Girish
+          affiliation: Columbia University
+        - name: Tom Gur
+          affiliation: University of Cambridge
+        - name: Lianna Hambardzumya
+          affiliation: University of Victoria
+        - name: Shuichi Hirahara
+          affiliation: National Institute of Informatics, Tokyo
+        - name: Max Hopkins
+          affiliation: Princeton University
+        - name: Vishesh Jain
+          affiliation: University of Illinois Chicago
+        - name: Michael Kapralov
+          affiliation: EPFL
+        - name: Mrinal Kumar
+          affiliation: Tata Institute of Fundamental Research
+        - name: Andrea Lincoln
+          affiliation: Boston University
+        - name: Kuikui Liu
+          affiliation: Massachusetts Institute of Technology
+        - name: Shachar Lovett
+          affiliation: University of California San Diego
+        - name: Tamalika Mukherjee
+          affiliation: Columbia University
+        - name: Nicolas Resch
+          affiliation: University of Amsterdam
+        - name: Rocco Servedio
+          affiliation: Columbia University
+        - name: Noah Stephens-Davidowitz
+          affiliation: Cornell University
+        - name: Arsen Vasilyan
+          affiliation: University of Texas at Austin
+        - name: Thuy-Duong Vuong
+          affiliation: University of California Berkeley
+        - name: Samson Zhou
+          affiliation: Texas A&M University
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2025
+  2026:
+    title: International Workshop on Randomization and Computation
+    deadlines:
+      - milestone: submission
+        at: 2026-05-06T23:59:00-12:00
+      - milestone: notification
+        at: 2026-06-25
+      - milestone: camera-ready
+        at: 2026-07-12
+    when:
+      start: 2026-08-19
+      end: 2026-08-21
+    location: Boston University, Boston, Massachusetts, USA
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-392
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2026.0
+        label: Proceedings preface
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-449-9
+      - type: source
+        url: https://randomconference.com/
+        label: Conference history
+      - type: website
+        url: https://cs-people.bu.edu/aene/approxrandom2026/
+    counts:
+      submissions:
+        overall:
+          submitted: 125
+          accepted: 48
+    committees:
+      program:
+        - name: Maryam Aliakbarpour
+          affiliation: Rice University
+        - name: Artur Czumaj
+          affiliation: University of Warwick
+        - name: Yotam Dikstein
+          affiliation: Institute for Advanced Study
+        - name: Talya Eden
+          affiliation: Bar-Ilan University
+        - name: Andreas Galanis
+          affiliation: University of Oxford
+        - name: Fernando Granha Jeronimo
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Tom Gur
+          role: chair
+        - name: Nathan Harms
+          affiliation: University of British Columbia
+        - name: Prahladh Harsha
+          affiliation: Tata Institute of Fundamental Research
+        - name: Tali Kaufman
+          affiliation: Bar-Ilan University
+        - name: Oded Lachish
+          affiliation: Birkbeck, University of London
+        - name: Sophie Laplante
+          affiliation: IRIF (Université Paris Cité / CNRS)
+        - name: Chin Ho Lee
+          affiliation: North Carolina State University
+        - name: Amit Levi
+          affiliation: University of Haifa
+        - name: Siqi Liu
+          affiliation: Duke University
+        - name: Or Meir
+          affiliation: University of Sheffield
+        - name: Dor Minzer
+          affiliation: Massachusetts Institute of Technology
+        - name: Sidhanth Mohanty
+          affiliation: Northwestern University
+        - name: Thomas Sauerwald
+          affiliation: University of Cambridge
+        - name: C. Seshadhri
+          affiliation: University of California, Santa Cruz
+        - name: Santhoshini Velusamy
+          affiliation: University of Waterloo
+        - name: Tal Yankovitz
+          affiliation: The University of Texas at Austin
+        - name: Mary Wootters
+          affiliation: Stanford University
+    relationships:
+      - type: concurrent-with
+        series: APPROX
+        edition: 2026

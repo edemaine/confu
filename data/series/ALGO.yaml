@@ -1,11 +1,19 @@
 id: ALGO
 acronym: ALGO
-title: ALGO 2010
+title: ALGO
 topics:
   - algorithms
 editions:
   2000:
     title: CONF 2000
+    when:
+      start: 2000-09-05
+      end: 2000-09-08
+    location: Saarbrücken, Germany
+    links:
+      - type: source
+        url: https://pure.mpg.de/rest/items/item_1834613_2/component/file_1834612/content
+        label: Contemporaneous event description
   2001:
     title: ALGO 2001
     when:
@@ -15,6 +23,9 @@ editions:
     links:
       - type: website
         url: http://www.brics.dk/algo2001/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
     relationships:
       - type: before
         series: ARACNE
@@ -28,6 +39,9 @@ editions:
     links:
       - type: website
         url: http://www.dis.uniroma1.it/~algo02/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
   2003:
     title: ALGO 2003
     when:
@@ -37,6 +51,9 @@ editions:
     links:
       - type: website
         url: http://www.conferences.hu/algo2003/algo_2003.htm
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
     relationships:
       - type: part-of
         series: ATMOS
@@ -51,6 +68,9 @@ editions:
     links:
       - type: website
         url: http://www.ii.uib.no/algo2004/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
     relationships:
       - type: part-of
         series: ATMOS
@@ -65,6 +85,9 @@ editions:
     links:
       - type: website
         url: http://www.lsi.upc.es/~algo05/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
     relationships:
       - type: part-of
         series: ATMOS
@@ -83,6 +106,9 @@ editions:
     links:
       - type: website
         url: http://algo06.inf.ethz.ch/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
     counts:
       registrations:
         byAudience:
@@ -109,12 +135,29 @@ editions:
     links:
       - type: website
         url: http://www.algo07.cs.tau.ac.il
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+      - type: source
+        url: https://doi.org/10.1007/978-3-540-75520-3
+        label: ESA 2007 proceedings front matter
     counts:
       registrations:
         byAudience:
           regular: 78
           student: 57
           invited: 2
+    committees:
+      organizing:
+        - name: Yossi Azar
+          affiliation: Tel-Aviv University and Microsoft Research
+        - name: Guy Even
+          affiliation: Tel-Aviv University
+        - name: Amos Fiat
+          role: chair
+          affiliation: Tel-Aviv University
+        - name: Seffi Naor
+          affiliation: Technion and Microsoft Research
     topics: []
   2008:
     title: ALGO 2008
@@ -125,6 +168,9 @@ editions:
     links:
       - type: website
         url: http://algo2008.org/doku.php/algo.2008
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
     plenary:
       - name: Rolf Möhring
       - name: Mark Overmars
@@ -151,6 +197,9 @@ editions:
     links:
       - type: website
         url: http://algo2009.itu.dk/Home
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
     committees:
       organizing:
         - name: Philip Bille
@@ -194,3 +243,201 @@ editions:
         - name: Thelma Williams
         - name: Prudence Wong
     topics: []
+    title: ALGO 2010
+    links:
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2011:
+    title: ALGO 2011
+    when:
+      start: 2011-09-05
+      end: 2011-09-09
+    location: Saarbrücken, Germany
+    links:
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+      - type: source
+        url: https://doi.org/10.1007/978-3-642-29116-6
+        label: WAOA proceedings
+      - type: source
+        url: https://tcs.rwth-aachen.de/IPEC2011/cfp.pdf
+        label: Contemporaneous ALGO dates
+  2012:
+    title: ALGO 2012
+    when:
+      start: 2012-09-09
+      end: 2012-09-14
+    location: Ljubljana, Slovenia
+    links:
+      - type: website
+        url: http://algo12.fri.uni-lj.si/?file=about
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2013:
+    title: ALGO 2013
+    when:
+      start: 2013-09-02
+      end: 2013-09-06
+    location: Sophia Antipolis, France
+    links:
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2014:
+    title: ALGO 2014
+    when:
+      start: 2014-09-08
+      end: 2014-09-12
+    location: Wrocław, Poland
+    links:
+      - type: website
+        url: http://algo2014.ii.uni.wroc.pl/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2015:
+    title: ALGO 2015
+    when:
+      start: 2015-09-14
+      end: 2015-09-18
+    location: Patras, Greece
+    links:
+      - type: website
+        url: http://algo2015.upatras.gr/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2016:
+    title: ALGO 2016
+    when:
+      start: 2016-08-22
+      end: 2016-08-26
+    location: Aarhus, Denmark
+    links:
+      - type: website
+        url: https://conferences.au.dk/algo16/algo-frontpage
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2017:
+    title: ALGO 2017
+    when:
+      start: 2017-09-04
+      end: 2017-09-08
+    location: Vienna, Austria
+    links:
+      - type: website
+        url: https://algo2017.ac.tuwien.ac.at/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2018:
+    title: ALGO 2018
+    when:
+      start: 2018-08-20
+      end: 2018-08-24
+    location: Helsinki, Finland
+    links:
+      - type: website
+        url: http://algo2018.hiit.fi/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2019:
+    title: ALGO 2019
+    when:
+      start: 2019-09-09
+      end: 2019-09-13
+    location: Munich, Germany
+    links:
+      - type: website
+        url: https://algo2019.ak.in.tum.de/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2020:
+    title: ALGO 2020
+    when:
+      start: 2020-09-07
+      end: 2020-09-10
+    location: Online, hosted in Pisa, Italy
+    links:
+      - type: website
+        url: http://algo2020.di.unipi.it/
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2021:
+    title: ALGO 2021
+    when:
+      start: 2021-09-06
+      end: 2021-09-10
+    location: Online, hosted in Lisboa, Portugal
+    links:
+      - type: website
+        url: http://algo2021.tecnico.ulisboa.pt/index.html
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2022:
+    title: ALGO 2022
+    when:
+      start: 2022-09-05
+      end: 2022-09-09
+    location: Potsdam, Germany (hybrid)
+    links:
+      - type: website
+        url: http://algo-conference.org/2022
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2023:
+    title: ALGO 2023
+    when:
+      start: 2023-09-04
+      end: 2023-09-08
+    location: Amsterdam, the Netherlands
+    links:
+      - type: website
+        url: http://algo-conference.org/2023
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2024:
+    title: ALGO 2024
+    when:
+      start: 2024-09-02
+      end: 2024-09-06
+    location: Egham, United Kingdom
+    links:
+      - type: website
+        url: http://algo-conference.org/2024
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2025:
+    title: ALGO 2025
+    when:
+      start: 2025-09-15
+      end: 2025-09-19
+    location: Warsaw, Poland
+    links:
+      - type: website
+        url: http://algo-conference.org/2025
+      - type: source
+        url: https://algo-conference.org/2026/
+        label: Series archive
+  2026:
+    title: ALGO 2026
+    when:
+      start: 2026-08-31
+      end: 2026-09-04
+    location: L’Aquila, Italy
+    links:
+      - type: website
+        url: https://algo-conference.org/2026/
+      - type: program
+        url: https://algo-conference.org/2026/program/

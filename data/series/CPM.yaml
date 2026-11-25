@@ -6,10 +6,31 @@ topics:
 editions:
   1990:
     title: 1st Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 1990-07-09
+      end: 1990-07-13
     location: Paris, France
+    links:
+      - type: program
+        url: https://cpm.cs.helsinki.fi/cpm1990.pdf
   1991:
     title: 2nd Annual Symposium on Combinatorial Pattern Matching
-    location: London, England
+    deadlines:
+      - milestone: registration
+        at: 1991-03-20
+    when:
+      start: 1991-04-17
+      end: 1991-04-19
+    location: Royal Holloway and Bedford New College, Egham, England
+    links:
+      - type: program
+        url: https://cpm.cs.helsinki.fi/cpm1991.pdf
+    committees:
+      organizing:
+        - name: A. Davies
+        - name: P. Hoare
+        - name: C. Iliopoulos
+        - name: A. Johnstone
   1992:
     title: 3rd Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -19,11 +40,27 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=644
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-56024-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-47357-2/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 39
           accepted: 22
+    committees:
+      program:
+        - name: A. Apostolico
+        - name: M. Crochemore
+        - name: Z. Galil
+        - name: G. Gonnet
+        - name: D. Gusfield
+        - name: D. Hirschberg
+        - name: E. W. Myers
+        - name: F. Tompa
+        - name: E. Ukkonen
   1993:
     title: 4th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -33,11 +70,27 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=684
+      - type: proceedings
+        url: https://doi.org/10.1007/BFb0029791
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-47732-7/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 34
           accepted: 19
+    committees:
+      program:
+        - name: G. Gonnet
+        - name: M. Crochemore
+        - name: D.S. Hirschberg
+        - name: A. Ehrenfeucht
+        - name: U. Manber
+        - name: A.S. Fraenkel
+        - name: E.W. Myers
+        - name: Z. Galil
+        - name: M.S. Waterman
   1994:
     title: 5th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -47,11 +100,30 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=807
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-58094-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48450-9/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 41
           accepted: 26
+    committees:
+      program:
+        - name: M. Crochemore
+          role: chair
+        - name: A. Ehrenfeucht
+        - name: A. S. Fraenkel
+        - name: Z. Galil
+        - name: D. Gusfield
+          role: chair
+        - name: D. S. Hirschberg
+        - name: E. W. Myers
+        - name: I. Simon
+        - name: E. Ukkonen
+        - name: M. S. Waterman
   1995:
     title: 6th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -61,11 +133,35 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=937
+      - type: website
+        url: http://www.cs.helsinki.fi/events/cpm95/
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-60044-2
+      - type: source
+        url: https://www.cs.helsinki.fi/u/ukkonen/Vitae
+        label: Program chair’s CV
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-49412-6/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 44
           accepted: 29
+    committees:
+      program:
+        - name: A. Ehrenfeucht
+        - name: Z. Galil
+          role: co-chair
+        - name: D. Gusfield
+        - name: U. Manber
+        - name: M. Paterson
+        - name: P. Pevzner
+        - name: I. Simon
+        - name: J. Storer
+        - name: Esko Ukkonen
+          role: chair
+        - name: M. Wegman
   1996:
     title: 7th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -75,11 +171,28 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1075
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-61258-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-68390-2/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 48
           accepted: 28
+    committees:
+      program:
+        - name: Rob Irving
+        - name: Sampath Kannan
+        - name: Rao Kosaraju
+        - name: Gad Landau
+        - name: Arthur Lesk
+        - name: Pavel Pevzner
+        - name: Dennis Shasha
+        - name: Jim Storer
+        - name: Andy Yao
+        - name: Frances Yao
   1997:
     title: 8th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -89,11 +202,32 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1264
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-63220-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-69214-0/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 32
           accepted: 22
+    committees:
+      program:
+        - name: A. Amir
+        - name: A. Apostolico
+          role: co-chair
+        - name: R. Baeza-Yates
+        - name: D. Breslauer
+        - name: J. Hein
+          role: co-chair
+        - name: D. Hirschberg
+        - name: S. Kannan
+        - name: R. Kosaraju
+        - name: R. Shamir
+        - name: S. Skyum
+        - name: E. Ukkonen
+        - name: K. Zhang
   1998:
     title: 9th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -105,10 +239,35 @@ editions:
         url: http://www.dimacs.rutgers.edu/Workshops/ComPM/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1448
+      - type: proceedings
+        url: https://doi.org/10.1007/BFb0030776
+      - type: website
+        url: http://dimacs.rutgers.edu/Workshops/ComPM/index.html
+      - type: source
+        url: https://www.cs.ucr.edu/~stelo/papers/CPM09.pdf
+        label: CPM statistical retrospective, Table 2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-69054-2/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           accepted: 17
+          submitted: 49
+    committees:
+      program:
+        - name: Ricardo Baeza-Yates
+        - name: Brenda Baker
+        - name: Gary Benson
+        - name: Richard Cole
+        - name: Dannie Durand
+        - name: Christos Faloutsos
+        - name: Paolo Ferragina
+        - name: Paola Merlo
+        - name: S. Muthukrishnan
+        - name: Mike Paterson
+        - name: Prabhakar Raghavan
+        - name: Jeanette Schmidt
   1999:
     title: 10th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
@@ -123,11 +282,31 @@ editions:
         url: http://www.dcs.warwick.ac.uk/cpm/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1645
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-48452-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48452-3/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 26
           accepted: 21
+    committees:
+      program:
+        - name: Leszek Gasieniec
+        - name: Cenk Sahinalp
+        - name: Roberto Grossi
+        - name: Dan Spielman
+        - name: Tao Jiang
+        - name: Jim Storer
+        - name: Heikki Mannila
+        - name: Kiem-Phong Vo
+        - name: Rajeev Motwani
+        - name: Moti Yung
+        - name: Gene Myers
+        - name: Jacob Ziv
+        - name: Chris Overton
   2000:
     title: 11th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
@@ -148,6 +327,11 @@ editions:
         url: http://www.CRM.UMontreal.CA/cpm2000/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1848
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-45123-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45123-5/1
+        label: Proceedings front matter
     counts:
       submissions:
         by-track:
@@ -159,6 +343,24 @@ editions:
         breakdown:
           - label: lectures
             count: 2
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Bonnie Berger
+        - name: Byron Dom
+        - name: Raffaele Giancarlo
+          role: co-chair
+        - name: Dan Gusfield
+        - name: Monika Henzinger
+        - name: John Kececioglu
+        - name: Gad Landau
+        - name: Wojciech Rytter
+        - name: Marie-France Sagot
+        - name: Cenk Sahinalp
+        - name: David Sankoff
+          role: co-chair
+        - name: Jim Storer
+        - name: Esko Ukkonen
   2001:
     title: 12th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
@@ -177,6 +379,11 @@ editions:
         url: http://csweb.haifa.ac.il/cpm/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2089
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-48194-X
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48194-2/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
@@ -186,6 +393,49 @@ editions:
       - type: after
         series: STOC
         edition: 2001
+    committees:
+      program:
+        - name: Amihood Amir
+          role: co-chair
+        - name: Thierry Lecroq
+          affiliation: Rouen
+        - name: Moshe Lewenstein
+          affiliation: IBM Yorktown
+        - name: Setsuo Arikawa
+          affiliation: Kyushu
+        - name: Yoelle Maarek
+          affiliation: IBM Haifa
+        - name: Gary Benson
+          affiliation: Mt. Sinai
+        - name: Kunsoo Park
+          affiliation: Seoul National
+        - name: Andrei Broder
+          affiliation: Altavista
+        - name: Hershel Safer
+          affiliation: Compugen
+        - name: Maxime Crochemore
+          affiliation: Marne-la-Vallée
+        - name: David Sankoff
+          affiliation: Montréal
+        - name: Leszek Gasieniec
+          affiliation: Liverpool
+        - name: Jeanette Schmidt
+          affiliation: Incyte
+        - name: Raffaele Giancarlo
+          affiliation: Palermo
+        - name: Dafna Sheinwald
+          affiliation: IBM Haifa
+        - name: Costas S. Iliopoulos
+        - name: Divesh Srivastava
+          affiliation: AT&T
+        - name: Naftali Tishbi
+          affiliation: Hebrew University
+        - name: Tomi Klein
+          affiliation: Bar-Ilan
+        - name: Ian Witten
+          affiliation: Waikato
+        - name: Gad Landau
+          role: co-chair
   2002:
     title: 13th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
@@ -204,11 +454,49 @@ editions:
         url: http://www.i.kyushu-u.ac.jp/cpm2002
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2373
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-45452-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45452-6/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 37
           accepted: 23
+    committees:
+      program:
+        - name: Tatsuya Akutsu
+          affiliation: Kyoto Univ.
+        - name: Amihood Amir
+        - name: Alberto Apostolico
+          role: co-chair
+        - name: Paolo Ferragina
+          affiliation: Univ. of Pisa
+        - name: Hiroshi Imai
+          affiliation: Univ. of Tokyo
+        - name: Tao Jiang
+          affiliation: Univ. of California
+        - name: Rao Kosaraju
+          affiliation: Johns Hopkins Univ.
+        - name: Gonzalo Navarro
+          affiliation: Univ. of Chile
+        - name: Kunsoo Park
+          affiliation: Seoul National Univ.
+        - name: Pavel Pevzner
+          affiliation: Univ. of California
+        - name: Marie-France Sagot
+        - name: Jim Storer
+          affiliation: Brandeis Univ.
+        - name: Masayuki Takeda
+          role: co-chair
+        - name: Uzi Vishkin
+          affiliation: Univ. of Maryland
+        - name: Ian Witten
+          affiliation: Univ. of Waikato
+        - name: Hidetoshi Yokoo
+          affiliation: Gunma Univ.
+        - name: Kaizhong Zhang
   2003:
     title: 14th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -220,29 +508,117 @@ editions:
         url: http://fismat.umich.mx/cpm03/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2676
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-44888-8
+      - type: website
+        url: http://www.fismat.umich.mx/cpm03/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-44888-4/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 57
           accepted: 28
     topics: []
+    committees:
+      program:
+        - name: Ricardo Baeza-Yates
+          role: co-chair
+          affiliation: Univ. of Chile
+        - name: Edgar Chávez
+          affiliation: Univ. of Michoacán, Mexico
+        - name: Richard Cole
+          affiliation: New York University, USA
+        - name: Maxime Crochemore
+          role: co-chair
+          affiliation: Univ. of Marne-la-Vallée, France
+        - name: Rafaelle Giancarlo
+          affiliation: Univ. of Palermo, Italy
+        - name: Roberto Grossi
+          affiliation: Univ. of Pisa, Italy
+        - name: Dan Gusfield
+          affiliation: U.C. Davis, USA
+        - name: Costas Iliopoulos
+          affiliation: King’s College London, UK
+        - name: Joao Paulo Kitajima
+          affiliation: Alellyx Applied Genomics, Brazil
+        - name: Gad Landau
+          affiliation: Univ. of Haifa, Israel
+        - name: Thierry Lecroq
+          affiliation: Univ. of Rouen, France
+        - name: Udi Manber
+          affiliation: Amazon, USA
+        - name: Gonzalo Navarro
+          affiliation: Univ. of Chile
+        - name: Wojciech Plandowski
+          affiliation: Warsaw University, Poland
+        - name: Marie-France Sagot
+          affiliation: INRIA Rhˆone-Alpes, France
+        - name: Cenk Sahinalp
+          affiliation: Case Western Reserve Univ., USA
+        - name: Jeanette Schmidt
+          affiliation: Incyte, USA
+        - name: Ayumi Shinohara
+          affiliation: Kyushu University, Japan
+        - name: Kaizhong Zhang
+          affiliation: Univ. of Western Ontario, Canada
   2004:
     title: 15th Annual Symposium on Combinatorial Pattern Matching
     when:
-      start: 2006-06-05
-      end: 2006-06-07
+      start: 2004-07-05
+      end: 2004-07-07
     location: Istanbul, Turkey
     links:
       - type: website
         url: http://akdeniz.cs.sfu.ca/cpm/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3109
+      - type: proceedings
+        url: https://doi.org/10.1007/b98377
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-27801-6/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 79
           accepted: 36
     topics: []
+    committees:
+      program:
+        - name: Gerth Stølting Brodal
+          affiliation: University of Aarhus, Denmark
+        - name: Jeremy Buhler
+          affiliation: Washington University, USA
+        - name: Ugur Dogrusoz
+          affiliation: Bilkent University, Turkey
+        - name: Zvi Galil
+          affiliation: Columbia University, USA
+        - name: Ramesh Hariharan
+          affiliation: Indian Institute of Science, India
+        - name: Ming Li
+          affiliation: University of Waterloo, Canada
+        - name: Stefano Lonardi
+          affiliation: University of California, Riverside, USA
+        - name: Ian Munro
+          affiliation: University of Waterloo, Canada
+        - name: Craig Neville Manning
+          affiliation: Google Inc., USA
+        - name: S. Muthukrishnan
+          affiliation: Rutgers University and AT&T, USA
+        - name: Joseph Nadeau
+          affiliation: Case Western Reserve University, USA
+        - name: Meral Ozsoyoglu
+          affiliation: Case Western Reserve University, USA
+        - name: Ely Porat
+          affiliation: Bar-Ilan University, Israel
+        - name: Kunihiko Sadakane
+          affiliation: Kyushu University, Japan
+        - name: Suleyman Cenk Sahinalp
+          affiliation: Simon Fraser University, Canada
+        - name: Mona Singh
+          affiliation: Princeton University, USA
   2005:
     title: 16th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -254,12 +630,39 @@ editions:
         url: http://theory.snu.ac.kr/cpm2005/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3537
+      - type: proceedings
+        url: https://doi.org/10.1007/b137128
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-31562-9/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 129
           accepted: 37
     topics: []
+    committees:
+      program:
+        - name: Tatsuya Akutsu
+        - name: Alberto Apostolico
+        - name: Setsuo Arikawa
+        - name: Maxime Crochemore
+        - name: Martin Farach-Colton
+        - name: Costas S. Iliopoulos
+        - name: Juha Kärkkäinen
+        - name: Dong Kyue Kim
+        - name: Tak-Wah Lam
+        - name: Moshe Lewenstein
+        - name: Bin Ma
+        - name: Giovanni Manzini
+        - name: S. Muthukrishnan
+        - name: Kunsoo Park
+        - name: Mathieu Raffinot
+        - name: Rajeev Raman
+        - name: Cenk Sahinalp
+        - name: Andrew C. Yao
+        - name: Frances F. Yao
+        - name: Nivio Ziviani
   2006:
     title: 17th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -271,12 +674,36 @@ editions:
         url: http://www.lsi.upc.edu/~cpm2006/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=4009
+      - type: proceedings
+        url: https://doi.org/10.1007/11780441
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-35461-1/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 88
           accepted: 33
     topics: []
+    committees:
+      program:
+        - name: Ricardo Baeza-Yates
+        - name: Paolo Ferragina
+        - name: Leszek Gąsieniec
+        - name: Raffaele Giancarlo
+        - name: Roberto Grossi
+        - name: Dan Gusfield
+        - name: Tao Jiang
+        - name: Gad M. Landau
+        - name: Thierry Lecroq
+        - name: Ming Li
+        - name: Stefano Lonardi
+        - name: Laxmi Parida
+        - name: Ayumi Shinohara
+        - name: Jens Stoye
+        - name: Esko Ukkonen
+        - name: Kaizhong Zhang
+        - name: Michal Ziv-Ukelson
   2007:
     title: 18th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
@@ -298,6 +725,8 @@ editions:
         url: http://www.csd.uwo.ca/cpm2007/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=4580
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-73437-6
     committees:
       steering:
         - name: Alberto Apostolico
@@ -342,6 +771,11 @@ editions:
           - amount: "400"
             tier: late
             audience: student
+    counts:
+      submissions:
+        overall:
+          submitted: 64
+          accepted: 32
   2008:
     title: 19th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
@@ -360,6 +794,8 @@ editions:
         url: http://www.di.unipi.it/~cpm08
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=5029
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-69068-9
     committees:
       steering:
         - name: Alberto Apostolico
@@ -406,6 +842,11 @@ editions:
         - name: Nadia Pisanti
         - name: Giuseppe Prencipe
         - name: Rossano Venturini
+    counts:
+      submissions:
+        overall:
+          submitted: 78
+          accepted: 25
   2009:
     title: 20th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
@@ -425,6 +866,11 @@ editions:
     links:
       - type: website
         url: http://bioinfo.lifl.fr/cpm09/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-02441-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-02441-2/1
+        label: Proceedings front matter
     committees:
       steering:
         - name: Alberto Apostolico
@@ -515,3 +961,1254 @@ editions:
           affiliation: LIFL, Université Lille 1, INRIA
         - name: Jean-Stéphane Varré
           affiliation: LIFL, Université Lille 1, INRIA
+    counts:
+      submissions:
+        overall:
+          submitted: 63
+          accepted: 27
+  2010:
+    title: 21st Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2010-06-21
+      end: 2010-06-23
+    location: New York, NY, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-13509-5
+      - type: website
+        url: http://cs.nyu.edu/parida/CPM2010/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-13509-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 53
+          accepted: 28
+    committees:
+      program:
+        - name: Amihood Amir
+          role: co-chair
+        - name: Rolf Backofen
+        - name: Ayelet Butman
+        - name: Matteo Comin
+        - name: Miklós Csurös
+        - name: Petros Drineas
+        - name: Leszek Gąsieniec
+        - name: Steffen Heber
+        - name: John Iacono
+        - name: Shunsuke Inenaga
+        - name: Rao Kosaraju
+        - name: Gregory Kucherov
+        - name: Gad Landau
+        - name: Thierry Lecroq
+        - name: Avivit Levy
+        - name: Ion Mandoiu
+        - name: Avi Ma’ayan
+        - name: Gonzalo Navarro
+        - name: Laxmi Parida
+          role: co-chair
+        - name: Heejin Park
+        - name: Nadia Pisanti
+        - name: Ely Porat
+        - name: Naren Ramakrishnan
+        - name: Marie-France Sagot
+        - name: Rahul Shah
+        - name: Dennis Shasha
+        - name: Dina Sokol
+        - name: Torsten Suel
+        - name: Jens Stoye
+        - name: Oren Weimann
+        - name: Yufeng Wu
+        - name: Dekel Tsur
+        - name: Michal Ziv-Ukelson
+  2011:
+    title: 22nd Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2011-06-27
+      end: 2011-06-29
+    location: Palermo, Italy
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-21458-5
+      - type: website
+        url: http://cpm2011.unipa.it/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-21458-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 70
+          accepted: 36
+    committees:
+      program:
+        - name: Alexandr Andoni
+          affiliation: Microsoft Research SVC, USA
+        - name: Mikhail Atallah
+          affiliation: Purdue University, USA
+        - name: Jérémy Barbay
+          affiliation: University of Chile, Chile
+        - name: Frédérique Bassino
+          affiliation: Université Paris 13, France
+        - name: Anne Bergeron
+          affiliation: Université du Québec, Montreal, Quebec
+        - name: Raphaël Clifford
+          affiliation: University of Bristol, UK
+        - name: Aldo de Luca
+          affiliation: University of Naples “Federico II”, Italy
+        - name: Chiara Epifanio
+          affiliation: University of Palermo, Italy
+        - name: Johannes Fischer
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Travis Gagie
+          affiliation: Aalto University, Finland
+        - name: Raffaele Giancarlo
+          role: co-chair
+          affiliation: University of Palermo, Italy
+        - name: Danny Hermelin
+          affiliation: Max Planck Institute for Informatics, Germany
+        - name: Wing-Kai Hon
+          affiliation: National Tsing Hua University, Taiwan
+        - name: Juha Kärkkäinen
+          affiliation: University of Helsinki, Finland
+        - name: Giosué Lo Bosco
+          affiliation: University of Palermo, Italy
+        - name: Stefano Lonardi
+          affiliation: University of California Riverside, USA
+        - name: Sabrina Mantaci
+          affiliation: University of Palermo, Italy
+        - name: Giovanni Manzini
+          role: co-chair
+          affiliation: University of Piemonte Or., Italy
+        - name: Burkhard Morgenstern
+          affiliation: University of Göttingen, Germany
+        - name: J. Ian Munro
+          affiliation: University of Waterloo, Canada
+        - name: Veli Mäkinen
+          affiliation: University of Helsinki, Finland
+        - name: Joong Chae Na
+          affiliation: Sejong University, South Korea
+        - name: Christian Pedersen
+          affiliation: Aarhus University, Denmark
+        - name: Wojciech Plandowski
+          affiliation: University of Warsaw, Poland
+        - name: Simon J. Puglisi
+          affiliation: RMIT, Australia
+        - name: Rajeev Raman
+          affiliation: University of Leicester, UK
+        - name: Mireille Régnier
+          affiliation: INRIA-Saclay, France
+        - name: Kunihiko Sadakane
+          affiliation: National Institute of Informatics, Japan
+        - name: David Sankoff
+          affiliation: University of Ottawa, Canada
+        - name: Giorgio Satta
+          affiliation: University of Padova, Italy
+        - name: Srinivasa Rao Satti
+          affiliation: Seoul National University, South Korea
+        - name: Roded Sharan
+          affiliation: TelAviv University, Israel
+        - name: William F. Smyth
+          affiliation: McMaster University, Canada
+        - name: Peter Stadler
+          affiliation: University of Leipzig, Germany
+        - name: Gabriel Valiente
+          affiliation: Technical University of Catalonia, Spain
+        - name: Susana Vinga
+          affiliation: Inesc-ID, Portugal
+        - name: Siu-Ming Yiu
+          affiliation: University of Hong Kong, Hong Kong
+        - name: Michal Ziv-Ukelson
+          affiliation: Ben-Gurion University of the Negev, Israel
+  2012:
+    title: 23rd Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2012-07-03
+      end: 2012-07-05
+    location: Helsinki, Finland
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-31265-6
+      - type: website
+        url: http://cpm2012.helsinki.fi/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-31265-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 60
+          accepted: 33
+    committees:
+      program:
+        - name: Hiroki Arimura
+          affiliation: Hokkaido University, Japan
+        - name: Diego Arroyuelo
+          affiliation: Universidad Técnica Federico Santa María, Chile
+        - name: Hideo Bannai
+          affiliation: Kyushu University, Japan
+        - name: Nieves R. Brisaboa
+          affiliation: University of A Coruña, Spain
+        - name: Ferdinando Cicalese
+          affiliation: University of Salerno, Italy
+        - name: Martin Farach-Colton
+          affiliation: Rutgers University and Tokutek Inc., USA
+        - name: Simone Faro
+          affiliation: University of Catania, Italy
+        - name: Kimmo Fredriksson
+          affiliation: University of Eastern Finland, Finland
+        - name: Inge Li Gørtz
+          affiliation: Technical University of Denmark, Denmark
+        - name: Shmuel Tomi Klein
+          affiliation: Bar Ilan University, Israel
+        - name: Roman Kolpakov
+          affiliation: Moscow University, Russia
+        - name: Juha Kärkkäinen
+          role: co-chair
+          affiliation: University of Helsinki, Finland
+        - name: Gad M. Landau
+          affiliation: University of Haifa, Israel, and NYU-Poly, USA
+        - name: Thierry Lecroq
+          affiliation: University of Rouen, France
+        - name: Bin Ma
+          affiliation: University of Waterloo, Canada
+        - name: Jan Manuch
+        - name: Mehryar Mohri
+          affiliation: Courant Institute of Mathematical Science, USA, and Google Research, New York, USA
+        - name: Enno Ohlebusch
+          affiliation: University of Ulm, Germany
+        - name: Heejin Park
+          affiliation: Hanyang University, South Korea
+        - name: Mathieu Raffinot
+          affiliation: LIAFA, Université Paris Diderot, France
+        - name: Sven Rahmann
+          affiliation: University of Duisburg-Essen, Germany
+        - name: Wojciech Rytter
+          affiliation: Warsaw University, Poland, and Copernicus
+        - name: Yasmín Ríos-Solís
+          affiliation: Autonomous University of Nuevo León, Mexico
+        - name: Marinella Sciortino
+          affiliation: University of Palermo, Italy
+        - name: Rahul Shah
+          affiliation: Louisiana State University, USA
+        - name: Jens Stoye
+          role: co-chair
+          affiliation: Bielefeld University, Germany
+        - name: Wing-Kin Sung
+          affiliation: National University of Singapore, Singapore
+        - name: Jorma Tarhio
+          affiliation: Aalto University, Finland
+        - name: German Tischler
+          affiliation: The Wellcome Trust Sanger Institute, UK
+        - name: Alexander Tiskin
+          affiliation: University of Warwick, UK
+        - name: Dekel Tsur
+          affiliation: Ben Gurion University of the Negev, Israel
+  2013:
+    title: 24th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2013-06-17
+      end: 2013-06-19
+    location: Bad Herrenalb, Germany
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-38905-4
+      - type: website
+        url: http://algo2.iti.kit.edu/cpm2013/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-38905-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 51
+          accepted: 21
+    committees:
+      program:
+        - name: Rolf Backofen
+          affiliation: University of Freiburg, Germany
+        - name: Philip Bille
+          affiliation: Technical University of Denmark
+        - name: Christina Boucher
+          affiliation: Colorado State University, USA
+        - name: Francisco Claude
+          affiliation: University of Waterloo, Canada
+        - name: Johannes Fischer
+          role: co-chair
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Travis Gagie
+          affiliation: University of Helsinki, Finland
+        - name: Paweł Gawrychowski
+          affiliation: MPI Saarbrücken, Germany
+        - name: Meng He
+          affiliation: Dalhousie University, Canada
+        - name: Jan Holub
+          affiliation: Czech Technical University in Prague
+        - name: Jesper Jansson
+          affiliation: Kyoto University, Japan
+        - name: Juha Kärkkäinen
+          affiliation: University of Helsinki, Finland
+        - name: Tsvi Kopelowitz
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Alejandro López-Ortiz
+          affiliation: University of Waterloo, Canada
+        - name: Gonzalo Navarro
+          affiliation: University of Chile
+        - name: Kunsoo Park
+          affiliation: Seoul National University, South Korea
+        - name: Mike Paterson
+          affiliation: University of Warwick, UK
+        - name: Rajeev Raman
+          affiliation: University of Leicester, UK
+        - name: Benjamin Sach
+          affiliation: University of Warwick, UK
+        - name: Kunihiko Sadakane
+          affiliation: National Institute of Informatics, Japan
+        - name: Peter Sanders
+          role: co-chair
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Jens Stoye
+          affiliation: University of Bielefeld, Germany
+        - name: Rossano Venturini
+          affiliation: University of Pisa, Italy
+        - name: Oren Weimann
+          affiliation: University of Haifa, Israel
+  2014:
+    title: 25th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2014-06-16
+      end: 2014-06-18
+    location: Moscow, Russia
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-07566-2
+      - type: website
+        url: http://cpm2014.hse.ru/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-07566-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 54
+          accepted: 28
+    committees:
+      program:
+        - name: Max Alekseyev
+          affiliation: George Washington University, USA
+        - name: Amihood Amir
+          affiliation: Bar-Ilan University, Israel
+        - name: Maxim Babenko
+          affiliation: Moscow State University, Russia
+        - name: Martin Farach-Colton
+          affiliation: Rutgers University, USA
+        - name: Paolo Ferragina
+          affiliation: University of Pisa, Italy
+        - name: Johannes Fischer
+          affiliation: Technical University of Dortmund, Germany
+        - name: Dan Gusfield
+          affiliation: University of California at Davis, USA
+        - name: Roman Kolpakov
+          affiliation: Moscow State University, Russia
+        - name: Gregory Kucherov
+          affiliation: Université Paris-Est Marne-la-Vallée, France
+        - name: Alexander S. Kulikov
+          affiliation: St. Petersburg Department of Steklov Institute
+        - name: Juha Kärkkäinen
+          affiliation: University of Helsinki, Finland
+        - name: Gad M. Landau
+          affiliation: University of Haifa, Israel
+        - name: Stefano Lonardi
+          affiliation: University of California at Riverside, USA
+        - name: Ian Munro
+          affiliation: University of Waterloo, Canada
+        - name: S. Muthukrishnan
+          affiliation: Rutgers University, USA
+        - name: Gonzalo Navarro
+          affiliation: University of Chile, Chile
+        - name: Kunsoo Park
+          affiliation: Seoul National University, South Korea
+        - name: Pavel Pevzner
+          affiliation: University of California San Diego, USA
+        - name: Nadia Pisanti
+          affiliation: University of Pisa, Italy
+        - name: Mikhail Roytberg
+          affiliation: Higher School of Economics, Russia
+        - name: Tatiana Starikovskaya
+          affiliation: Higher School of Economics, Russia
+        - name: Jim Storer
+          affiliation: Brandeis University, USA
+        - name: Jens Stoye
+          affiliation: University of Bielefeld, Germany
+        - name: Esko Ukkonen
+          affiliation: University of Helsinki, Finland
+  2015:
+    title: 26th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2015-06-29
+      end: 2015-07-01
+    location: Ischia Island, Italy
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-19929-0
+      - type: website
+        url: http://www.cpm2015.di.unisa.it/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-19929-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 83
+          accepted: 34
+    committees:
+      program:
+        - name: Francine Blanchet-Sadri
+          affiliation: University of North Carolina, USA
+        - name: Timothy M. Chan
+          affiliation: University of Waterloo, Canada
+        - name: Ferdinando Cicalese
+          role: co-chair
+          affiliation: University of Verona, Italy
+        - name: Raphael Clifford
+          affiliation: University of Bristol, UK
+        - name: Paolo Ferragina
+          affiliation: University of Pisa, Italy
+        - name: Travis Gagie
+          affiliation: University of Helsinki, Finland
+        - name: Leszek A. Gasieniec
+          affiliation: University of Liverpool, UK
+        - name: Raffaele Giancarlo
+          affiliation: University of Palermo, Italy
+        - name: Roberto Grossi
+          affiliation: University of Pisa, Italy
+        - name: John Iacono
+          affiliation: New York University, USA
+        - name: Tsvi Kopelowitz
+          affiliation: University of Michigan, USA
+        - name: Gregory Kucherov
+          affiliation: Université Paris-Est Marne-la-Vallée, France
+        - name: Eduardo Laber
+          affiliation: PUC-Rio, Brazil
+        - name: Gad M. Landau
+          affiliation: University of Haifa, Israel
+        - name: Jesper Larsson
+          affiliation: Malmö University, Sweden
+        - name: Noa Lewenstein
+          affiliation: Netanya College, Israel
+        - name: Inge Li Gørtz
+          affiliation: Technical University of Denmark, Denmark
+        - name: Stefano Lonardi
+          affiliation: University of California, Riverside, USA
+        - name: Veli Makinen
+          affiliation: University of Helsinki, Finland
+        - name: Ian Munro
+          affiliation: University of Waterloo, Canada
+        - name: Gonzalo Navarro
+          affiliation: University of Chile, Chile
+        - name: Ely Porat
+          role: co-chair
+          affiliation: Bar-Ilan University, Israel
+        - name: Simon Puglisi
+          affiliation: University of Helsinki, Finland
+        - name: Kunihiko Sadakane
+          affiliation: University of Tokyo, Japan
+        - name: Marie-France Sagot
+          affiliation: Inria Grenoble Rhône-Alpes, Lyon, France
+        - name: Tatiana Starikovskaya
+          affiliation: Higher School of Economics, Russia
+        - name: Jens Stoye
+          affiliation: Bielefeld University, Germany
+        - name: Oren Weimann
+          affiliation: University of Haifa, Israel
+  2016:
+    title: 27th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2016-06-27
+      end: 2016-06-29
+    location: Tel Aviv, Israel
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-012-5
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-54
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2016.0
+        label: Proceedings preface
+      - type: website
+        url: https://faculty.biu.ac.il/~cpm2016/
+      - type: source
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/attachments/20160115/c93eaf71/attachment-0001.html
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 52
+          accepted: 29
+    committees:
+      program:
+        - name: Amir Abboud
+        - name: Jérémy Barbay
+        - name: Philip Bille
+        - name: Maxime Crochemore
+        - name: Martin Farach-Colton
+        - name: Paweł Gawrychowski
+        - name: Roberto Grossi
+          role: co-chair
+        - name: Concettina Guerra
+        - name: Tomohiro I
+        - name: Shunsuke Inenaga
+        - name: Giuseppe Italiano
+        - name: Tsvi Kopelowitz
+        - name: Ravi Kumar
+        - name: Avivit Levy
+        - name: Moshe Lewenstein
+          role: co-chair
+        - name: Zsuzsanna Lipták
+        - name: Giovanni Manzini
+        - name: Ian Munro
+        - name: Yakov Nekrich
+        - name: Laxmi Parida
+        - name: Solon Pissis
+        - name: Ely Porat
+        - name: Rajeev Raman
+        - name: Sharma Thankachan
+        - name: Stéphane Vialette
+        - name: Hjalte Vildhøj
+  2017:
+    title: 28th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2017-07-04
+      end: 2017-07-06
+    location: Warsaw, Poland
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-039-2
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-78
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2017.0
+        label: Proceedings preface
+      - type: website
+        url: http://cpm2017.mimuw.edu.pl/
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 28
+    committees:
+      program:
+        - name: Juha Kärkkäinen
+          role: co-chair
+        - name: Jakub Radoszewski
+          role: co-chair
+        - name: Wojciech Rytter
+          role: co-chair
+        - name: Hideo Bannai
+          affiliation: Kyushu University, Japan
+        - name: Philip Bille
+          affiliation: Technical University of Denmark, Denmark
+        - name: Maxime Crochemore
+          affiliation: King’s College London, UK and Université Paris-Est, France
+        - name: Gabriele Fici
+          affiliation: University of Palermo, Italy
+        - name: Johannes Fischer
+          affiliation: TU Dortmund, Germany
+        - name: Jan Holub
+          affiliation: Czech Technical University in Prague, Czech Republic
+        - name: Stepan Holub
+          affiliation: Charles University in Prague, Czech Republic
+        - name: Moshe Lewenstein
+          affiliation: Bar Ilan University, Israel
+        - name: Gonzalo Navarro
+          affiliation: University of Chile, Chile
+        - name: Kunsoo Park
+          affiliation: Seoul National University, South Korea
+        - name: Marcin Piątkowski
+          affiliation: Nicolaus Copernicus University in Toruń, Poland
+        - name: Nadia Pisanti
+          affiliation: University of Pisa, Italy and Erable Team INRIA, France
+        - name: Simon Puglisi
+          affiliation: University of Helsinki, Finland
+        - name: Eric Rivals
+          affiliation: CNRS and Université de Montpellier, France
+        - name: Cenk Sahinalp
+          affiliation: Indiana University, Bloomington, USA
+        - name: Rahul Shah
+          affiliation: Louisiana State University, USA
+        - name: Ayumi Shinohara
+          affiliation: Tohoku University, Japan
+        - name: Arseny Shur
+          affiliation: Ural Federal University, Russia
+        - name: Tatiana Starikovskaya
+          affiliation: Paris Diderot University, France
+        - name: Gabriel Valiente
+          affiliation: Technical University of Catalonia, Spain
+  2018:
+    title: 29th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2018-07-02
+      end: 2018-07-04
+    location: Qingdao, China
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-074-3
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-105
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2018.0
+        label: Proceedings preface
+      - type: website
+        url: http://cpm2018.sdu.edu.cn/
+    counts:
+      submissions:
+        overall:
+          submitted: 38
+          accepted: 24
+    committees:
+      program:
+        - name: Gonzalo Navarro
+          role: co-chair
+        - name: Binhai Zhu
+          role: co-chair
+        - name: Amihood Amir
+          affiliation: Bar Ilan University, Israel
+        - name: Djamal Belazzougui
+          affiliation: DTISI-CERIST, Algeria
+        - name: Maxime Crochemore
+          affiliation: King’s College London, UK and Universite Paris-est, France
+        - name: Travis Gagie
+          affiliation: University of Helsinki, Finland
+        - name: Pawel Gawrychowski
+          affiliation: University of Wroclaw, Poland
+        - name: Raffaele Giancarlo
+          affiliation: Universita degli Studi di Palermo, Italy
+        - name: Roberto Grossi
+          affiliation: University of Pisa, Italy
+        - name: Jiong Guo
+          affiliation: Shandong University, China
+        - name: Wing-Kai Hon
+          affiliation: National Tsinghua University, Taiwan
+        - name: Shunsuke Inenaga
+          affiliation: Kyushu University, Japan
+        - name: Haitao Jiang
+          affiliation: Shandong University, China
+        - name: Gregory Kucherov
+          affiliation: Universite Paris-Est Marne-la-Vallee, France
+        - name: Tak-Wah Lam
+          affiliation: University of Hong Kong, China
+        - name: Gad Landau
+          affiliation: University of Haifa, Israel
+        - name: Moshe Lewenstein
+          affiliation: Bar Ilan University, Israel
+        - name: Inge Li Gortz
+          affiliation: Technical University of Denmark, Denmark
+        - name: Veli Makinen
+          affiliation: University of Helsinki, Finland
+        - name: Sebatian Maneth
+          affiliation: University of Edinburgh, UK
+        - name: Yakov Nekrich
+          affiliation: University of Waterloo, Canada
+        - name: Nicola Prezza
+          affiliation: Technical University of Denmark, Denmark
+        - name: Rahul Shah
+          affiliation: Louisiana State University, USA
+        - name: Ayumi Shinohara
+          affiliation: Tohoku University, Japan
+        - name: Tatiana Starikovskaya
+          affiliation: ENS, PSL Research University, France
+        - name: Esko Ukkonen
+          affiliation: University of Helsinki, Finland
+        - name: Filippo Utro
+          affiliation: IBM T.J. Watson Research Center, USA
+  2019:
+    title: 30th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2019-06-18
+      end: 2019-06-20
+    location: Pisa, Italy
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-103-0
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-128
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2019.0
+        label: Proceedings preface
+      - type: website
+        url: http://cpm2019.di.unipi.it//
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol128-cpm2019/LIPIcs.CPM.2019.0/LIPIcs.CPM.2019.0.pdf
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 50
+          accepted: 29
+    committees:
+      program:
+        - name: Nadia Pisanti
+          role: co-chair
+          affiliation: University of Pisa, Italy
+        - name: Robert Mercas
+          affiliation: Loughborough University, UK
+        - name: Solon P. Pissis
+          role: co-chair
+          affiliation: CWI Amsterdam, the Netherlands
+        - name: Gonzalo Navarro
+          affiliation: University of Chile, Chile
+        - name: Golnaz Badkobeh
+          affiliation: Goldsmiths University of London, UK
+        - name: Yakov Nekrich
+          affiliation: University of Waterloo, Canada
+        - name: Carl Barton
+          affiliation: European Bioinformatics Institute, UK
+        - name: Cyril Nicaud
+          affiliation: Université Paris-Est, France
+        - name: Djamal Belazzougui
+          affiliation: DTISI-CERIST, Algeria
+        - name: Alberto Policriti
+          affiliation: Università degli Studi di Udine, Italy
+        - name: Christina Boucher
+          affiliation: University of Florida, USA
+        - name: Simon J. Puglisi
+          affiliation: University of Helsinki, Finland
+        - name: Gianluca Della Vedova
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Jakub Radoszewski
+          affiliation: University of Warsaw, Poland
+        - name: Gabriele Fici
+          affiliation: University of Palermo Palermo, Italy
+        - name: Giovanna Rosone
+          affiliation: University of Pisa, Italy
+        - name: Szymon Grabowski
+          affiliation: Lodz University of Technology, Poland
+        - name: Eva Rotenberg
+          affiliation: Technical University of Denmark, Denmark
+        - name: Inge Li Gørtz
+          affiliation: Technical University of Denmark, Denmark
+        - name: Marie-France Sagot
+          affiliation: INRIA and Univ. Claude Bernard, France
+        - name: Wing-Kai Hon
+          affiliation: National Tsing Hua University, Taiwan
+        - name: Jamie Simpson
+          affiliation: Curtin University, Australia
+        - name: Tomohiro I
+          affiliation: Kyushu Institute of Technology, Japan
+        - name: Tatiana Starikovskaya
+          affiliation: École Normale Supérieure, France
+        - name: Tomasz Kociumaka
+          affiliation: University of Warsaw, Poland
+        - name: Jens Stoye
+          affiliation: Universität Bielefeld, Germany
+        - name: Christian Komusiewicz
+          affiliation: Philipps-Universität Marburg, Germany
+        - name: Wing-Kin Sung
+          affiliation: National University of Singapore, Singapore
+        - name: Tsvi Kopelowitz
+          affiliation: Bar Ilan University, Israel
+        - name: Sharma V. Thankachan
+          affiliation: University of Central Florida, USA
+        - name: Florin Manea
+          affiliation: Universität Kiel, Germany
+        - name: Oren Weimann
+          affiliation: University of Haifa, Israel
+        - name: Veli Mäkinen
+          affiliation: University of Helsinki, Finland
+  2020:
+    title: 31st Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2020-06-17
+      end: 2020-06-19
+    location: Online, hosted in Copenhagen, Denmark
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-149-8
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-161
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2020.0
+        label: Proceedings preface
+      - type: website
+        url: https://cpm2020.compute.dtu.dk/
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol161-cpm2020/LIPIcs.CPM.2020.0/LIPIcs.CPM.2020.0.pdf
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 28
+    committees:
+      program:
+        - name: Inge Li Gørtz
+          role: co-chair
+        - name: Oren Weimann
+          role: co-chair
+        - name: Amir Abboud
+        - name: Amihood Amir
+        - name: Hideo Bannai
+        - name: Philip Bille
+        - name: Panagiotis Charalampopoulos
+        - name: Debarati Das
+        - name: Rolf Fagerberg
+        - name: Martin Farach-Colton
+        - name: Gabriele Fici
+        - name: Johannes Fischer
+        - name: Elazar Goldenberg
+        - name: Roberto Grossi
+        - name: Danny Hermelin
+        - name: Artur Jeż
+        - name: Dominik Kempa
+        - name: Juha Kärkkäinen
+        - name: Dominik Köppl
+        - name: Avivit Levy
+        - name: Zsuzsanna Lipták
+        - name: Giovanni Manzini
+        - name: Shay Mozes
+        - name: Kunsoo Park
+        - name: Solon Pissis
+        - name: Nicola Prezza
+        - name: Jakub Radoszewski
+        - name: Wojciech Rytter
+        - name: Sharma Thankachan
+        - name: Przemysław Uznański
+        - name: Tomasz Waleń
+  2021:
+    title: 32nd Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2021-07-05
+      end: 2021-07-07
+    location: Online, hosted in Wrocław, Poland
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-186-3
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-191
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2021.0
+        label: Proceedings preface
+      - type: website
+        url: http://cpm2021.ii.uni.wroc.pl/
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol191-cpm2021/LIPIcs.CPM.2021.0/LIPIcs.CPM.2021.0.pdf
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 22
+    committees:
+      program:
+        - name: Golnaz Badkobeh
+        - name: Frédérique Bassino
+        - name: Christina Boucher
+        - name: Laurent Bulteau
+        - name: Raphaël Clifford
+        - name: Fabio Cunial
+        - name: Funda Ergun
+        - name: Paweł Gawrychowski
+          role: co-chair
+        - name: Inge Li Gørtz
+        - name: Štěpán Holub
+        - name: Tomohiro I
+        - name: Shunsuke Inenaga
+        - name: Tomasz Kociumaka
+        - name: Christian Komusiewicz
+        - name: Dmitry Kosolobov
+        - name: Gad M. Landau
+        - name: Florin Manea
+        - name: Pierre Peterlongo
+        - name: Cinzia Pizzi
+        - name: Leena Salmela
+        - name: Srinivasa Rao Satti
+        - name: Marinella Sciortino
+        - name: Braha-Riva Shalom
+        - name: Tatiana Starikovskaya
+          role: co-chair
+        - name: Yasuo Tabei
+        - name: Tomasz Waleń
+  2022:
+    title: 33rd Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2022-06-27
+      end: 2022-06-29
+    location: Prague, Czech Republic
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-234-1
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-223
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2022.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.stringology.org/event/CPM2022/
+    counts:
+      submissions:
+        overall:
+          submitted: 43
+          accepted: 26
+    committees:
+      program:
+        - name: Hideo Bannai
+          role: co-chair
+        - name: Djamal Belazzougui
+          affiliation: Sebastian Maneth
+        - name: Jan Holub
+          role: co-chair
+  2023:
+    title: 34th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2023-06-26
+      end: 2023-06-28
+    location: Marne-la-Vallée, France
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-276-1
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-259
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2023.0
+        label: Proceedings preface
+      - type: website
+        url: https://ligm.univ-eiffel.fr/~juge/cpm2023/
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol259-cpm2023/LIPIcs.CPM.2023.0/LIPIcs.CPM.2023.0.pdf
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 44
+          accepted: 26
+    committees:
+      program:
+        - name: Golnaz Badkobeh
+        - name: Hideo Bannai
+        - name: Marie-Pierre Béal
+        - name: Giulia Bernardini
+        - name: Paola Bonizzoni
+        - name: Laurent Bulteau
+          role: co-chair
+        - name: Johannes Fischer
+        - name: Travis Gagie
+        - name: Paweł Gawrychowski
+        - name: Jan Holub
+        - name: Wing-Kai Hon
+        - name: Dominik Kempa
+        - name: Tomasz Kociumaka
+        - name: Avivit Levy
+        - name: Moshe Lewenstein
+        - name: Zsuzsanna Lipták
+          role: co-chair
+        - name: Yuto Nakashima
+        - name: Gonzalo Navarro
+        - name: Enno Ohlebusch
+        - name: Svetlana Puzynina
+        - name: Jakub Radoszewski
+        - name: Rajeev Raman
+        - name: Giovanna Rosone
+        - name: Leena Salmela
+        - name: Joe Sawada
+        - name: Marinella Sciortino
+        - name: Florian Sikora
+        - name: Teresa Anna Steiner
+        - name: Sharma V. Thankachan
+        - name: Oren Weimann
+        - name: Petra Wolf
+        - name: Wiktor Zuba
+  2024:
+    title: 35th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2024-06-25
+      end: 2024-06-27
+    location: Fukuoka, Japan
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-326-3
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-296
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2024.0
+        label: Proceedings preface
+      - type: website
+        url: https://cpm2024.github.io/index.html
+    counts:
+      submissions:
+        overall:
+          submitted: 48
+          accepted: 28
+    committees:
+      program:
+        - name: Golnaz Badkobeh
+          affiliation: City, University of London
+        - name: Giulia Bernardini
+          affiliation: University of Trieste
+        - name: Philip Bille
+          affiliation: Technical University of Denmark
+        - name: Manuel Cáceres
+          affiliation: University of Helsinki
+        - name: Panagiotis Charalampopoulos
+          affiliation: Birkbeck, University of London
+        - name: Gabriele Fici
+          affiliation: University of Palermo
+        - name: Daniel Gibney
+          affiliation: University of Texas at Dallas
+        - name: Veronica Guerrini
+          affiliation: University of Pisa
+        - name: Jesper Jansson
+          affiliation: Kyoto University
+        - name: Artur Jeż
+          affiliation: University of Wrocław
+        - name: Dominik Köppl
+          affiliation: University of Yamanashi
+        - name: Gregory Kucherov
+          affiliation: Gustave Eiffel University
+        - name: Susana Ladra
+          affiliation: University of A Coruna
+        - name: Avivit Levy
+          affiliation: Shenkar College
+        - name: Gonzalo Navarro
+          affiliation: University of Chile
+        - name: Nicola Prezza
+          affiliation: Ca’ Foscari University of Venice
+        - name: Marinella Sciortino
+          affiliation: Università di Palermo
+        - name: Kana Shimizu
+          affiliation: Waseda University
+        - name: Shunsuke Inenaga
+          role: co-chair
+        - name: Simon J. Puglisi
+          role: co-chair
+  2025:
+    title: 36th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2025-06-17
+      end: 2025-06-19
+    location: Milan, Italy
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-369-0
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-331
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2025.0
+        label: Proceedings preface
+      - type: website
+        url: https://cpm2025.pangenome.eu/
+    counts:
+      submissions:
+        overall:
+          submitted: 70
+          accepted: 28
+    committees:
+      program:
+        - name: Amihood Amir
+          affiliation: Bar Ilan University, Israel
+        - name: Hideo Bannai
+          affiliation: Institute of Science Tokyo, Japan
+        - name: Giulia Bernardini
+          affiliation: University of Trieste, Italy
+        - name: Paola Bonizzoni
+          role: co-chair
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Manuel Cáceres
+          affiliation: Aalto University, Finland
+        - name: Bastien Cazaux
+          affiliation: University of Lille, CNRS, France
+        - name: Panagiotis Charalampopoulos
+          affiliation: Birkbeck, University of London, UK
+        - name: Nadia El-Mabrouk
+          affiliation: University of Montreal, Canada
+        - name: Johannes Fischer
+          affiliation: TU Dortmund, Germany
+        - name: Travis Gagie
+          affiliation: Dalhousie University, Canada
+        - name: Pawel Gawrychowski
+          affiliation: University of Wroclaw, Poland
+        - name: Jan Holub
+          affiliation: Czech Technical University in Prague, Czech Republic
+        - name: Shunsuke Inenaga
+          affiliation: Kyushu University, Japan
+        - name: Dominik Kempa
+          affiliation: Stony Brook University, USA
+        - name: Tomasz Kociumaka
+          affiliation: Max Planck Institute for Informatics, Germany
+        - name: Gregory Kucherov
+          affiliation: CNRS/Gustave Eiffel University, France
+        - name: Avivit Levy
+          affiliation: Shenkar College of Engineering, Design and Art, Israel
+        - name: Veli Mäkinen
+          role: co-chair
+          affiliation: University of Helsinki, Finland
+        - name: Sabrina Mantaci
+          affiliation: Università di Palermo, Italy
+        - name: Gonzalo Navarro
+          affiliation: University of Chile, Chile
+        - name: Solon Pissis
+          affiliation: CWI, Netherlands
+        - name: Cinzia Pizzi
+          affiliation: University of Padova, Italy
+        - name: Giulia Punzi
+          affiliation: University of Pisa, Italy
+        - name: Svetlana Puzynina
+          affiliation: Saint Petersburg State University, Russia
+        - name: Rajeev Raman
+          affiliation: University of Leicester, UK
+        - name: Joe Sawada
+          affiliation: University of Guelph, Canada
+        - name: Teresa Anna Steiner
+          affiliation: Technical University of Denmark, Denmark
+        - name: Jens Stoye
+          affiliation: University of Bielefeld, Germany
+        - name: Philip Wellnitz
+          affiliation: National Institute of Informatics, Japan
+  2026:
+    title: 37th Annual Symposium on Combinatorial Pattern Matching
+    when:
+      start: 2026-06-15
+      end: 2026-06-17
+    location: Copenhagen, Denmark
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-420-8
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-369
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2026.0
+        label: Proceedings preface
+      - type: program
+        url: https://cpm2026.compute.dtu.dk/p/programme#top
+      - type: website
+        url: https://cpm2026.compute.dtu.dk/
+    counts:
+      submissions:
+        overall:
+          submitted: 68
+          accepted: 36
+    committees:
+      program:
+        - name: Philip Bille
+          role: co-chair
+          affiliation: Technical University of Denmark, Denmark
+        - name: Itai Boneh
+          affiliation: University of Wroclaw, Poland
+        - name: Nicola Cotumaccio
+          affiliation: University of Helsinki, Finland
+        - name: Patrick Dinklage
+          affiliation: Technische Universität Dortmund, Germany
+        - name: Rolf Fagerberg
+          affiliation: University of Southern Denmark, Denmark
+        - name: Pawel Gawrychowski
+          affiliation: University of Wrocław, Poland
+        - name: Samah Ghazawi
+          affiliation: Braude College of Engineering, Israel
+        - name: Daniel Gibney
+          affiliation: University of Texas at Dallas, USA
+        - name: Veronica Guerrini
+          affiliation: University of Pisa, Italy
+        - name: Shunsuke Inenaga
+          affiliation: Kyushu University, Japan
+        - name: Sung-Hwan Kim
+          affiliation: Sant’Anna School of Advanced Studies, Italy
+        - name: Susana Ladra
+          affiliation: University of A Coruña, Spain
+        - name: Moshe Lewenstein
+          affiliation: Bar-Ilan University, Israel
+        - name: Sebastian Maneth
+          affiliation: Universität Bremen, Germany
+        - name: Veli Mäkinen
+          affiliation: University of Helsinki, Finland
+        - name: Yakov Nekrich
+          affiliation: Michigan Technological University, USA
+        - name: Nadia Pisanti
+          affiliation: University of Pisa, Italy
+        - name: Nicola Prezza
+          role: co-chair
+          affiliation: Ca’ Foscari University, Italy
+        - name: Jakub Radoszewski
+          affiliation: University of Warsaw, Poland
+        - name: Leena Salmela
+          affiliation: University of Helsinki, Finland
+        - name: Simon Rumle Tarnow
+          affiliation: Technical University of Denmark, Denmark
+  2027:
+    title: 38th Annual Symposium on Combinatorial Pattern Matching
+    deadlines:
+      - milestone: submission
+        at: 2026-11-11T23:59:00-12:00
+        label: First round
+      - milestone: notification
+        at: 2026-12-23
+        label: First round
+      - milestone: submission
+        at: 2027-02-12T23:59:00-12:00
+        label: Second round
+      - milestone: notification
+        at: 2027-04-05
+        label: Second round
+    when:
+      start: 2027-06-16
+      end: 2027-06-18
+    location: London, UK
+    links:
+      - type: website
+        url: https://cpm2027.github.io/
+      - type: source
+        url: https://cpm2027.github.io/p/committees.html
+        label: Program committee
+    committees:
+      program:
+        - name: Golnaz Badkobeh
+          role: co-chair
+          affiliation: City St George's, University of London, UK
+        - name: Ruben Becker
+          affiliation: Università Ca' Foscari Venezia, Italy
+        - name: Giulia Bernardini
+          affiliation: University of Milano, Italy
+        - name: Itai Boneh
+          affiliation: University of Wrocław, Poland
+        - name: Christina Boucher
+          affiliation: University of Florida, USA
+        - name: Panagiotis Charalampopoulos
+          affiliation: King's College London, UK
+        - name: Jonas Ellert
+          affiliation: University of Southern Denmark, Denmark
+        - name: Simone Faro
+          affiliation: University of Catania, Italy
+        - name: Paweł Gawrychowski
+          affiliation: University of Wrocław, Poland
+        - name: Inge Li Gørtz
+          affiliation: Technical University of Denmark, Denmark
+        - name: Peaker Guo
+          affiliation: Institute of Science Tokyo, Japan
+        - name: Tomasz Kociumaka
+          affiliation: Max Planck Institute for Informatics, Germany
+        - name: Dmitry Kosolobov
+          affiliation: Ural Federal University, Russia
+        - name: Zsuzsanna Lipták
+          affiliation: University of Verona, Italy
+        - name: Nadia El-Mabrouk
+          affiliation: Université de Montréal, Canada
+        - name: Veli Makinen
+          affiliation: University of Helsinki, Finland
+        - name: Takuya Mieno
+          affiliation: The University of Electro-Communications, Japan
+        - name: Gonzalo Navarro
+          affiliation: University of Chile, Chile
+        - name: Solon P. Pissis
+          role: co-chair
+          affiliation: The Cyprus Institute, Cyprus
+        - name: Ely Porat
+          affiliation: Bar-Ilan University, Israel
+        - name: Jakub Radoszewski
+          affiliation: University of Warsaw, Poland
+        - name: Tatiana Starikovskaya
+          affiliation: École Normale Supérieure, France
+        - name: Teresa Anna Steiner
+          affiliation: University of Southern Denmark, Denmark
+        - name: Sharma Thankachan
+          affiliation: North Carolina State University, USA
+        - name: Wiktor Zuba
+          affiliation: University of Warsaw, Poland

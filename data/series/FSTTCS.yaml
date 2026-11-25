@@ -20,84 +20,585 @@ editions:
       start: 1981-12-11
       end: 1981-12-12
     location: Bangalore, India
+    links:
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+  1982:
+    title: 2nd Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 1982-12-13
+      end: 1982-12-15
+    location: Bangalore, India
+    links:
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+  1983:
+    title: 3rd Conference on Foundations of Software Technology and Theoretical Computer Science
+    deadlines:
+      - milestone: submission
+        at: 1983-05-31
+      - milestone: notification
+        at: 1983-07-20
+      - milestone: camera-ready
+        at: 1983-09-01
+    when:
+      start: 1983-12-12
+      end: 1983-12-14
+    location: Bangalore, India
+    links:
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://hoanganhduc.github.io/misc/1008908.fm.pdf#page=17
+        label: Call for papers in SIGACT News
+    committees:
+      program:
+        - name: M. Joseph
+          affiliation: NCSDCT, Bombay
+        - name: S. N. Maheshwari
+          affiliation: IIT Delhi
+        - name: S. L. Mehndiratta
+          affiliation: IIT Bombay
+        - name: S. V. Rangaswamy
+          affiliation: IISc Bangalore
+        - name: R. K. Shyamasundar
+          affiliation: NCSDCT, Bombay
+        - name: R. Siromoney
+          affiliation: Madras Christian College
   1984:
     title: 4th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1984-12-13
       end: 1984-12-15
     location: Bangalore, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-13883-8
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-39087-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 58
+    committees:
+      program:
+        - name: M. Joseph
+        - name: S. N. Maheshwari
+        - name: S. L. Mehndiratta
+        - name: K. V. Nori
+        - name: S. V. Rangaswamy
+        - name: R. K. Shyamasundar
+        - name: R. Siromoney
   1985:
     title: 5th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1985-12-16
       end: 1985-12-18
     location: New Delhi, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-16042-6
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-39722-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 90
+          accepted: 25
+    committees:
+      program:
+        - name: M. Joseph
+        - name: K. B. Lakshmanan
+        - name: S. N. Maheshwari
+        - name: S. L. Mehndiratta
+        - name: K. V. Nori
+        - name: S. V. Rangaswamy
+        - name: R. K. Shyamasundar
+        - name: R. Siromoney
+        - name: C. E. Veni Madhavan
   1986:
     title: 6th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1986-12-18
       end: 1986-12-20
     location: New Delhi, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-17179-7
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-47239-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 104
+          accepted: 27
+    committees:
+      program:
+        - name: A. Bagchi
+        - name: A. Kumar
+        - name: K. B. Lakshmanan
+        - name: S. N. Maheshwari
+        - name: K. V. Nori
+        - name: R. Sangal
+        - name: R. Siromoney
+        - name: C. E. Veni Madhavan
   1987:
     title: 7th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1987-12-17
       end: 1987-12-19
     location: Pune, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-18625-5
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48033-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 105
+          accepted: 31
+    committees:
+      program:
+        - name: A Bagchi
+          affiliation: IIM, Calcutta
+        - name: C R Muthukrishnan
+          affiliation: IIT, Madras
+        - name: K V Nori
+          affiliation: TRDDC, PUNE
+        - name: L M Patnaik
+          affiliation: IISc, Bangalore
+        - name: H V Sahasrabuddhe
+          affiliation: Poona University
+        - name: R Sangal
+          affiliation: IIT, Kanpur
+        - name: R Siromoney
+          affiliation: Madras Christian College
+        - name: C E Veni Madhavan
+          affiliation: IISc, Bangalore
   1988:
     title: 8th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1988-12-21
       end: 1988-12-23
     location: Pune, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-50517-2
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-46030-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 129
+          accepted: 30
+    committees:
+      program:
+        - name: A. Bagchi
+        - name: S. Biswas
+        - name: A. Kumar
+        - name: S. Kumar
+        - name: C. R. Muthukrishnan
+        - name: K. V. Nori
+        - name: L. M. Patnaik
+        - name: H. V. Sahasrabuddhe
+        - name: R. Sangal
+        - name: R. K. Shyamasundar
+        - name: R. Siromoney
+        - name: P. S. Thiagarajan
+        - name: C. E. Veni Madhavan
   1989:
     title: 9th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1989-12-19
       end: 1989-12-21
     location: Bangalore, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-52048-1
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-46872-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 116
+          accepted: 25
+    committees:
+      program:
+        - name: G. P. Bhattacharjee
+        - name: S. Biswas
+        - name: A. Kumar
+        - name: S. Kumar
+        - name: C. R. Muthukrishnan
+        - name: K. V. Nori
+        - name: L. M. Patnaik
+        - name: H. V. Sahasrabuddhe
+        - name: R. Sangal
+        - name: R. K. Shyamasundar
+        - name: P. S. Thiagarajan
+        - name: C. E. Veni Madhavan
+        - name: G. Venkatesh
   1990:
     title: 10th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1990-12-17
       end: 1990-12-19
     location: Bangalore, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-53487-3
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-46313-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 116
+          accepted: 26
+    committees:
+      program:
+        - name: G P Bhattacharjee
+          affiliation: IIT Kharagpur
+        - name: S Biswas
+          affiliation: IIT Kanpur
+        - name: K Krithivasan
+          affiliation: IIT Madras
+        - name: S N Maheshwari
+          affiliation: IIT Delhi
+        - name: K V Nori
+          affiliation: TRDDC Pune
+        - name: R K Shyamasundar
+          affiliation: TIFR
+        - name: Y N Srikant
+          affiliation: IISc Bangalore
+        - name: P S Thiagarajan
+          affiliation: SPIC Foundation
+        - name: C E Veni Madhavan
+          affiliation: IISc Bangalore
+        - name: G Venkatesh
+          affiliation: IIT Bombay
   1991:
     title: 11th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1991-12-17
       end: 1991-12-19
     location: New Delhi, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-54967-6
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-46612-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 78
+          accepted: 25
+    committees:
+      program:
+        - name: S Biswas
+          affiliation: IIT Kanpur
+        - name: P Jalote
+          affiliation: IIT Kanpur
+        - name: S Kapoor
+          affiliation: IIT Delhi
+        - name: H Karnick
+          affiliation: IIT Kanpur
+        - name: K Krithivasan
+          affiliation: IIT Madras
+        - name: K Lodaya
+          affiliation: IMSc Madras
+        - name: S N Maheshwari
+          affiliation: IIT Delhi
+        - name: K V Nori
+          affiliation: TRDDC Pune
+        - name: R K Shyamasundar
+          affiliation: TIFR Bombay
+        - name: Y N Srikant
+          affiliation: IISc Bangalore
+        - name: V Vazirani
+          affiliation: IIT Delhi
+        - name: C E Veni Madhavan
+          affiliation: IISc Bangalore
+        - name: G Venkatesh
+          affiliation: IIT Bombay
   1992:
     title: 12th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1992-12-18
       end: 1992-12-20
     location: New Delhi, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-56287-7
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-47507-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 125
+          accepted: 28
+    committees:
+      program:
+        - name: S. Biswas
+          affiliation: IIT Kanpur
+        - name: D.M. Dhamdhere
+          affiliation: IIT Bombay
+        - name: S.K. Ghosh
+          affiliation: TIFR Bombay
+        - name: S. Kapoor
+          affiliation: IIT Delhi
+        - name: K. Lodaya
+          affiliation: IMSc Madras
+        - name: C. Pandurangan
+          affiliation: IIT Madras
+        - name: P. Pandya
+          affiliation: TIFR Bombay
+        - name: S. Ramesh
+          affiliation: IIT Bombay
+        - name: P. Shankar
+          affiliation: IISc Bangalore
+        - name: H. Saran
+          affiliation: IIT Delhi
+        - name: R.K. Shyamasundar
+          affiliation: TIFR Bombay
+        - name: G. Sivakumar
+          affiliation: IIT Bombay
+        - name: A. Subramanian
+          affiliation: IISc Bangalore
+        - name: P.S. Thiagarajan
+          affiliation: SPIC Science Foundation Madras
   1993:
     title: 13th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1993-12-15
       end: 1993-12-17
     location: Bombay, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-57529-4
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48211-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 119
+          accepted: 33
+    committees:
+      program:
+        - name: S. Arun-Kumar
+          affiliation: IIT Delhi
+        - name: S. Biswas
+          affiliation: IIT Kanpur
+        - name: V. Chandru
+          affiliation: IISc Bangalore
+        - name: D.M. Dhamdhere
+          affiliation: IIT Bombay
+        - name: K. Krithivasan
+          affiliation: IIT Madras
+        - name: A. Mukhopadhyay
+          affiliation: IIT Kanpur
+        - name: K.V. Nori
+          affiliation: TRDDC Pune
+        - name: P. Pandya
+          affiliation: TIFR Bombay
+        - name: R. Ramanujam
+          affiliation: IMSc "Madras
+        - name: S. Ramesh
+          affiliation: IIT Bombay
+        - name: H. Saran
+          affiliation: IIT Delhi
+        - name: P. Shankar
+          affiliation: IISc Bangalore
+        - name: R.K. Shyamasundar
+          affiliation: TIFR Bombay
+        - name: A. Subramanian
+          affiliation: IISc Bangalore
+        - name: K.G. Subramanian
+          affiliation: MCC Madras
+        - name: P.S. Subramanian
+          affiliation: TIFR Bombay
+        - name: P.S. Thiagarajan
+          affiliation: SPIC Science Foundation Madras
   1994:
     title: 14th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1994-12-15
       end: 1994-12-17
     location: Madras, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-58715-2
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-49054-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 140
+          accepted: 31
+    committees:
+      program:
+        - name: S. Arun-Kumar
+        - name: V. Arvind
+        - name: V. Chandru
+        - name: H. Karnick
+        - name: K. Krithivasan
+        - name: S. N. Maheshwari
+        - name: A. Mukhopadhyay
+        - name: J. Radhakrishnan
+        - name: R. K. Shyamasundar
+        - name: R. Siromoney
+        - name: G. Sivakumar
+        - name: P. S. Thiagarajan
+          role: chair
   1995:
     title: 15th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1995-12-18
       end: 1995-12-20
     location: Bangalore, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-60692-0
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-49263-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 106
+          accepted: 31
+    committees:
+      program:
+        - name: E. Allender
+        - name: V. Arvind
+        - name: I. Castellani
+        - name: V. Chandru
+        - name: T. K. Dey
+        - name: G. Huet
+        - name: R. Kannan
+        - name: D. Kapur
+        - name: H. Karnick
+        - name: H. Narayanan
+        - name: C. Pandu Rangan
+        - name: A. Pnueli
+        - name: S. Prasad
+        - name: J. Radhakrishnan
+        - name: R. Ramanujam
+        - name: R. K. Shyamasundar
+        - name: P. S. Thiagarajan
+          role: chair
+        - name: V. Vazirani
   1996:
     title: 16th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
       start: 1996-12-18
       end: 1996-12-20
     location: Hyderabad, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-62034-6
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-49631-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 98
+          accepted: 28
+    committees:
+      program:
+        - name: V. Arvind
+          affiliation: IMSc, Madras
+        - name: D. Bjorner
+          affiliation: UNU/IIST, Macau
+        - name: S. Chaudhuri
+          affiliation: MPI, Saarbrucken
+        - name: S-W. Cheng
+          affiliation: HKUST, Hongkong
+        - name: T.K. Dey
+          affiliation: IIT, Kharagpur
+        - name: H. Edelsbrunner
+          affiliation: UIUC, Urbana-Charnpaign
+        - name: J.J.M. Hooman
+          affiliation: EindhovenU, Eindhoven
+        - name: P. Jalote
+          affiliation: IIT, Kanpur
+        - name: S. Kannan
+          affiliation: UPenn, Philadelphia
+        - name: D. Kapur
+          affiliation: SUNY, Albany
+        - name: M. Nielsen
+          affiliation: BRICS, Aarhus
+        - name: S. Prasad
+          affiliation: IIT, Delhi
+        - name: A.K. Pujari
+          affiliation: UHyd, Hyderabad
+        - name: V. Raman
+          affiliation: IMSc, Madras
+        - name: R.K. Shyamasundar
+          affiliation: TIFR, Bombay
+        - name: G. Sivakumar
+          affiliation: IIT, Bombay
+        - name: M. Sohoni
+          affiliation: IIT, Bombay
+        - name: P.S. Thiagarajan
+          affiliation: SPIC Sci. Found., Madras
+        - name: H. Venkateswaran
+          affiliation: GaTech, Atlanta
+        - name: V. Vinay
+          affiliation: IISc, Bangalore
   1997:
     title: 17th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -107,11 +608,72 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1346
+      - type: proceedings
+        url: https://doi.org/10.1007/BFb0058017
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-69659-9/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 68
           accepted: 18
+    committees:
+      program:
+        - name: Manindra Agrawal
+          affiliation: IIT Kanpur
+        - name: Ralph Back
+          affiliation: Abo Akademi, Finland
+        - name: John Case
+          affiliation: U. Delaware
+        - name: Vijay Chandru
+          affiliation: IISc Bangalore
+        - name: Joxan Jaffar
+          affiliation: NUS, Singapore
+        - name: Nachum Dershowitz
+          affiliation: UIUC, Illinois
+        - name: Tamal K. Dey
+          affiliation: IIT Kharagpur
+        - name: Anna Gal
+          affiliation: Princeton
+        - name: Asish Mukhopadhyay
+          affiliation: IIT Kanpur
+        - name: Madhavan Mukund
+          role: chair
+          affiliation: SMI Madras) (Publicity
+        - name: Ketan Mulmuley
+          affiliation: IIT Bombay/U.Chicago
+        - name: C. Pandurangan
+          affiliation: IIT Madras
+        - name: P. K. Pandya
+          affiliation: TIFR Bombay
+        - name: A. K. Pujari
+          affiliation: U. Hyd., Hyderabad
+        - name: Vijaya Ramachandran
+          affiliation: U. Texas
+        - name: Krithi Ramamritham
+          affiliation: U. Mass.
+        - name: Venkatesh Raman
+          affiliation: IMSc Madras
+        - name: S. Ramesh
+          role: co-chair
+          affiliation: IIT Bombay
+        - name: Bala Ravikumar
+          affiliation: U. Rhode Island
+        - name: Willem-Paul de Roever
+          affiliation: Kiel University
+        - name: Sandeep Sen
+          affiliation: IIT Delhi
+        - name: R. K. Shyamasundar
+          affiliation: TIFR Bombay
+        - name: G. Sivakumar
+          role: co-chair
+          affiliation: IIT Bombay
+        - name: Ashok Subramanian
+          affiliation: IISc Bangalore
   1998:
     title: 18th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -121,11 +683,71 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1530
+      - type: proceedings
+        url: https://doi.org/10.1007/b71635
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-49382-2/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 93
           accepted: 28
+    committees:
+      program:
+        - name: Manindra Agrawal
+          affiliation: IIT, Kanpur
+        - name: V Arvind
+          role: co-chair
+          affiliation: IMSc, Chennai
+        - name: Jin-Yi Cai
+          affiliation: SUNY, Buffalo
+        - name: Ramesh Hariharan
+          affiliation: IISc, Bangalore
+        - name: Kamala Krithivasan
+          affiliation: IIT, Chennai
+        - name: Meena Mahajan
+          affiliation: IMSc, Chennai
+        - name: Madhavan Mukund
+          affiliation: SMI, Chennai
+        - name: Mogens Nielsen
+          affiliation: BRICS, Aarhus
+        - name: Tobias Nipkow
+          affiliation: TU, Muenchen
+        - name: C Pandurangan
+          affiliation: IIT, Chennai
+        - name: Rohit Parikh
+          affiliation: CUNY, New York
+        - name: Sanjiva Prasad
+          affiliation: IIT, Delhi
+        - name: Jaikumar Radhakrishnan
+          affiliation: TIFR, Mumbai
+        - name: R Ramanujam
+          role: co-chair
+          affiliation: IMSc, Chennai
+        - name: S Ramesh
+          affiliation: IIT, Mumbai
+        - name: Abhiram Ranade
+          affiliation: IIT, Mumbai
+        - name: Sandeep Sen
+          affiliation: IIT, Delhi
+        - name: Natarajan Shankar
+          affiliation: SRI, California
+        - name: G Sivakumar
+          affiliation: IIT, Mumbai
+        - name: Aravind Srinivasan
+          affiliation: NUS, Singapore
+        - name: K V Subrahmanyam
+          affiliation: SMI, Chennai
+        - name: K G Subramanian
+          affiliation: MCC, Chennai
+        - name: Moshe Vardi
+          affiliation: Rice Univ, Texas
+        - name: Pascal Weil
+          affiliation: CNRS, Paris
   1999:
     title: 19th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -146,6 +768,14 @@ editions:
         url: http://www.fsttcs.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1738
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-46691-6
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-46691-8/1
+        label: Proceedings front matter
     notes:
       - "Submit uuencoded gzipped Postscript to fsttcs99@imsc.ernet.in In addition, the following information in ASCII format should be sent to this address in a separate e-mail: Title; authors; communicating author's name, address, and e-mail address and fax number if available; abstract of paper."
     counts:
@@ -153,6 +783,58 @@ editions:
         overall:
           submitted: 84
           accepted: 30
+    committees:
+      program:
+        - name: S. Arun-Kumar
+          affiliation: IIT, Delhi
+        - name: V. Arvind
+          affiliation: IMSc, Chennai
+        - name: Zhou Chaochen
+          affiliation: UNU/IIST, Macau
+        - name: Tamal Dey
+          affiliation: IIT, Kharagpur
+        - name: Devdatt Dubhashi
+          affiliation: IIT, Delhi
+        - name: Melvin Fitting
+          affiliation: CUNY, New York
+        - name: Lance Fortnow
+          affiliation: U. Chicago
+        - name: Ramesh Hariharan
+          affiliation: IISc, Bangalore
+        - name: Kohei Honda
+          affiliation: U. Edinburgh
+        - name: Samir Khuller
+          affiliation: U. Maryland, College Park
+        - name: Kamala Krithivasan
+          affiliation: IIT, Madras
+        - name: K. Narayan Kumar
+          affiliation: SMI, Chennai
+        - name: Ming Li
+          affiliation: U. Waterloo
+        - name: Kamal Lodaya
+          affiliation: IMSc, Chennai
+        - name: Paliath Narendran
+          affiliation: SUNY, Albany
+        - name: Rajeev Raman
+          affiliation: King’s College, London
+        - name: Venkatesh Raman
+          role: co-chair
+          affiliation: IMSc, Chennai
+        - name: R. Ramanujam
+          role: co-chair
+          affiliation: IMSc, Chennai
+        - name: S. Ramesh
+          affiliation: IIT, Bombay
+        - name: Uday S. Reddy
+          affiliation: U. Illinois at Urbana-Champaign
+        - name: Natarajan Shankar
+          affiliation: SRI, Menlo Park
+        - name: Scott Smolka
+          affiliation: SUNY, Stony Brook
+        - name: Milind Sohoni
+          affiliation: IIT, Bombay
+        - name: Wolfgang Thomas
+          affiliation: RWTH, Aachen
   2000:
     title: 20th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -179,12 +861,70 @@ editions:
         url: http://www.fsttcs.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1974
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-44450-5
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-44450-3/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 141
           withdrawn: 5
           accepted: 36
+    committees:
+      program:
+        - name: Pankaj Agarwal
+          affiliation: Duke
+        - name: Manindra Agrawal
+          affiliation: IIT, Kanpur
+        - name: Tetsuo Asano
+          affiliation: JAIST
+        - name: Vijay Chandru
+          affiliation: IISc, Bangalore
+        - name: Rance Cleaveland
+          affiliation: Stony Brook
+        - name: Anuj Dawar
+          affiliation: Cambridge
+        - name: Sampath Kannan
+          affiliation: U Penn
+        - name: Sanjiv Kapoor
+          role: co-chair
+          affiliation: IIT, Delhi
+        - name: Kamal Lodaya
+          affiliation: IMSc, Chennai
+        - name: Madhavan Mukund
+          affiliation: CMI, Chennai
+        - name: Gopalan Nadathur
+          affiliation: Minnesota
+        - name: Tobias Nipkow
+          affiliation: TU Munich
+        - name: Luke Ong
+          affiliation: Oxford
+        - name: C. Pandu Rangan
+          affiliation: IIT, Chennai
+        - name: Paritosh Pandya
+          affiliation: TIFR
+        - name: Benjamin Pierce
+          affiliation: U Penn
+        - name: Sanjiva Prasad
+          role: co-chair
+          affiliation: IIT, Delhi
+        - name: Sridhar Rajagopalan
+          affiliation: IBM, Almaden
+        - name: Abhiram Ranade
+          affiliation: IIT, Bombay
+        - name: Dave Sands
+          affiliation: Chalmers
+        - name: A. Prasad Sistla
+          affiliation: U Illinois, Chicago
+        - name: Michiel Smid
+          affiliation: Magdeburg
+        - name: Mandayam K. Srivas
+          affiliation: SRI
   2001:
     title: 21st Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -203,11 +943,70 @@ editions:
         url: http://www.fsttcs.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2245
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-45294-X
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45294-2/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 73
           accepted: 23
+    committees:
+      program:
+        - name: S. Arun-Kumar
+          affiliation: IIT, Delhi
+        - name: Julian Bradfield
+          affiliation: Edinburgh
+        - name: Harry Buhrman
+          affiliation: CWI
+        - name: Gautam Das
+          affiliation: Microsoft Res
+        - name: Anuj Dawar
+          affiliation: Cambridge
+        - name: Alan Frieze
+          affiliation: CMU
+        - name: Naveen Garg
+          affiliation: IIT, Delhi
+        - name: Ramesh Hariharan
+          role: co-chair
+          affiliation: IISc
+        - name: Oded Maler
+          affiliation: Verimag
+        - name: Peter Bro Miltersen
+          affiliation: BRICS, Aarhus
+        - name: Madhavan Mukund
+          role: co-chair
+          affiliation: CMI
+        - name: Paritosh Pandya
+          affiliation: TIFR
+        - name: Sanjiva Prasad
+          affiliation: IIT, Delhi
+        - name: Jaikumar Radhakrishnan
+          affiliation: TIFR
+        - name: Uday Reddy
+          affiliation: Birmingham
+        - name: Natarajan Shankar
+          affiliation: SRI
+        - name: Aravind Srinivasan
+          affiliation: Bell Labs
+        - name: Madhu Sudan
+          affiliation: MIT
+        - name: Amnon Ta-Shma
+          affiliation: Tel-Aviv
+        - name: V. Vinay
+          role: co-chair
+          affiliation: IISc
+        - name: Pascal Weil
+          affiliation: Bordeaux
+        - name: Thomas Wilke
+          affiliation: Kiel
+        - name: D. Williamson
+          affiliation: IBM, Almaden
   2002:
     title: 22nd Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -226,11 +1025,65 @@ editions:
         url: http://www.fsttcs.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2556
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-36206-1
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-36206-7/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 108
           accepted: 26
+    committees:
+      program:
+        - name: Manindra Agrawal
+          role: co-chair
+          affiliation: IIT, Kanpur
+        - name: Thorsten Altenkirch
+          affiliation: Nottingham, UK
+        - name: Mike Fellows
+          affiliation: Newcastle, Australia
+        - name: Naveen Garg
+          affiliation: IIT, Delhi, India
+        - name: K. Gopinath
+          affiliation: IISc, Bangalore, India
+        - name: Peter O’Hearn
+          affiliation: Queen Mary, London, UK
+        - name: Martin Hofmann
+          affiliation: LMU, Munich, Germany
+        - name: Meena Mahajan
+          affiliation: IMSc, Chennai, India
+        - name: Rajeev Motwani
+          affiliation: Stanford, USA
+        - name: Rajagopal Nagarajan
+          affiliation: Warwick, UK
+        - name: Tobias Nipkow
+          affiliation: TU Munich, Germany
+        - name: Venkatesh Raman
+          affiliation: IMSc, Chennai, India
+        - name: R. Ramanujam
+          affiliation: IMSc, Chennai, India
+        - name: R. Ravi
+          affiliation: CMU, US
+        - name: Davide Sangiorgi
+          affiliation: INRIA, France
+        - name: Anil Seth
+          role: co-chair
+          affiliation: IIT, Kanpur, India
+        - name: G. Sivakumar
+          affiliation: IIT, Mumbai, India
+        - name: Colin Stirling
+          affiliation: Edinburgh, UK
+        - name: V. Vinay
+          affiliation: IISc, Bangalore, India
+        - name: Igor Walukiewicz
+          affiliation: Bordeaux, France
+        - name: Nobuko Yoshida
+          affiliation: Imperial College, London, UK
   2003:
     title: 23rd Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -249,11 +1102,55 @@ editions:
         url: http://www.fsttcs.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2914
+      - type: proceedings
+        url: https://doi.org/10.1007/b94618
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-24597-1/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 160
           accepted: 33
+    committees:
+      program:
+        - name: R. Alur
+          affiliation: University of Pennsylvania
+        - name: V. Arvind
+          affiliation: IMSc, Chennai
+        - name: M. Charikar
+          affiliation: Princeton University
+        - name: T. Dey
+          affiliation: Ohio State University
+        - name: J. Esparza
+          affiliation: University of Stuttgart
+        - name: S. Ghosh
+          affiliation: TIFR, Mumbai
+        - name: M. Halldórsson
+          affiliation: University of Iceland
+        - name: K. Lodaya
+          affiliation: IMSc, Chennai
+        - name: P.B. Miltersen
+          affiliation: BRICS, Aarhus
+        - name: J. Mitchell
+          affiliation: Stanford
+        - name: P. O’Hearn
+          affiliation: Queen Mary, London
+        - name: S. Prasad
+          affiliation: IIT Delhi
+        - name: S. Sen
+          affiliation: IIT Delhi
+        - name: D. Sivakumar
+          affiliation: IBM Almaden
+        - name: G. Sivakumar
+          affiliation: IIT Bombay
+        - name: Th. Wilke
+          affiliation: University of Kiel
+        - name: U. Zwick
+          affiliation: Tel Aviv University
   2004:
     title: 24th Conference on Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -277,11 +1174,71 @@ editions:
         url: http://www.fsttcs.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3328
+      - type: proceedings
+        url: https://doi.org/10.1007/b104325
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-30538-5/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 176
           accepted: 38
+    committees:
+      program:
+        - name: S. Arun-Kumar
+          affiliation: IIT Delhi
+        - name: Gérard Boudol
+          affiliation: INRIA Sophia
+        - name: Gerth S. Brodal
+          affiliation: Univ. Aarhus
+        - name: Harry Buhrman
+          affiliation: CWI
+        - name: Chandra Chekuri
+          affiliation: Bell Labs MH
+        - name: E. Allen Emerson
+          affiliation: UT Austin
+        - name: Valentin Goranko
+          affiliation: RAU
+        - name: Deepak Kapur
+          affiliation: UNM
+        - name: Nils Klarlund
+          affiliation: Bell Labs MH
+        - name: K. Narayan Kumar
+          affiliation: CMI
+        - name: Kamal Lodaya
+          role: co-chair
+          affiliation: IMSc
+        - name: Meena Mahajan
+          role: co-chair
+          affiliation: IMSc
+        - name: S. Muthukrishnan
+          affiliation: Rutgers
+        - name: S.P. Pal
+          affiliation: IIT Kharagpur
+        - name: R. Ramanujam
+          affiliation: IMSc
+        - name: Uday Reddy
+          affiliation: Univ. Birmingham
+        - name: Ashok Sreenivas
+          affiliation: TRDDC Pune
+        - name: Venkatesh Srinivasan
+          affiliation: Univ. Victoria
+        - name: C.R. Subramanian
+          affiliation: IMSc
+        - name: Amnon Ta-Shma
+          affiliation: TAU
+        - name: K. Varadarajan
+          affiliation: Univ. Iowa
+        - name: Sundar Vishwanathan
+          affiliation: IIT Bombay
+        - name: Heribert Vollmer
+          affiliation: Univ. Hannover
+        - name: Pascal Weil
+          affiliation: LaBRI
   2005:
     title: 25th Conference on Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -308,11 +1265,71 @@ editions:
         url: http://www.fsttcs.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3821
+      - type: proceedings
+        url: https://doi.org/10.1007/11590156
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-32419-5/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 167
           accepted: 38
+    committees:
+      program:
+        - name: Luca Aceto
+          affiliation: Aalborg/Reykjavik University
+        - name: Mikhail Atallah
+          affiliation: Purdue University
+        - name: Anuj Dawar
+          affiliation: Cambridge University
+        - name: Paul Gastin
+          affiliation: École Normale Supérieure de Cachan
+        - name: Dimitra Giannakopoulou
+          affiliation: NASA Ames Research Center
+        - name: Sudipto Guha
+          affiliation: University of Pennsylvania
+        - name: Venkatesan Guruswami
+          affiliation: University of Washington
+        - name: Sariel Har Peled
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Samir Khuller
+          affiliation: University of Maryland
+        - name: Amit Kumar
+          affiliation: Indian Institute of Technology Delhi
+        - name: Kamal Lodaya
+          affiliation: Institute of Mathematical Sciences, Chennai
+        - name: P. Madhusudan
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Yossi Matias
+          affiliation: Tel Aviv University
+        - name: Anca Muscholl
+          affiliation: Université Paris 7
+        - name: Tobias Nipkow
+          affiliation: Technische Universität München
+        - name: Greg Plaxton
+          affiliation: University of Texas at Austin
+        - name: Sanjiva Prasad
+          affiliation: Indian Institute of Technology Delhi
+        - name: Jaikumar Radhakrishnan
+          affiliation: TIFR, Mumbai and TTI, Chicago
+        - name: G. Ramalingam
+          affiliation: IBM Research
+        - name: Rajeev Raman
+          affiliation: University of Leicester
+        - name: R. Ramanujam
+          role: co-chair
+          affiliation: Institute of Mathematical Sciences, Chennai
+        - name: Mark Reynolds
+          affiliation: University Western Australia, Perth
+        - name: Sandeep Sen
+          role: co-chair
+          affiliation: Indian Institute of Technology Kharagpur
+        - name: Santosh Vempala
+          affiliation: Massachusetts Institute of Technology
   2006:
     title: 26th Conference on Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -335,6 +1352,404 @@ editions:
         url: http://www.cse.iitd.ernet.in/~fsttcs26/
       - type: website
         url: http://www.fsttcs.org/
+      - type: proceedings
+        url: https://doi.org/10.1007/11944836
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-49995-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 155
+          accepted: 34
+    committees:
+      program:
+        - name: Amit Kumar
+          affiliation: IIT Delhi, India
+        - name: Anil Seth
+          affiliation: IIT Kanpur, India
+        - name: Anuj Dawar
+          affiliation: Cambridge University, UK
+        - name: Anupam Gupta
+          affiliation: CMU, USA
+        - name: Ashish Tiwari
+          affiliation: SRI, USA
+        - name: Astrid Kiehn
+          affiliation: IIT Delhi, India
+        - name: Dale Miller
+          affiliation: INRIA-Futurs, France
+        - name: Deepak D’Souza
+          affiliation: IISc, India
+        - name: Edgar Ramos
+          affiliation: UIUC, USA
+        - name: Giuseppe Italiano
+          affiliation: Universitá di Roma, Italy
+        - name: Helmut Veith
+          affiliation: TU München, Germany
+        - name: Javier Esparza
+          affiliation: University of Stuttgart, Germany
+        - name: Joost-Pieter Katoen
+          affiliation: RWTH, Germany
+        - name: Kavitha Telikepalli
+          affiliation: IISc, India
+        - name: Madhavan Mukund
+          affiliation: CMI, India
+        - name: Manindra Agrawal
+          affiliation: IIT Kanpur, India
+        - name: Marco Pistore
+          affiliation: DIT Trento, Italy
+        - name: Marina Papatriantafilou
+          affiliation: Chalmers UT, Sweden
+        - name: Naveen Garg
+          role: co-chair
+          affiliation: (IIT Delhi, India)
+        - name: Neal Young
+          affiliation: UC Riverside, USA
+        - name: Nobuko Yoshida
+          affiliation: Imperial College, UK
+        - name: Prakash Panangaden
+          affiliation: McGill University, Canada
+        - name: Radha Jagadeesan
+          affiliation: DePaul University, USA
+        - name: Rohit Khandekar
+          affiliation: University Waterloo, Canada
+        - name: S. Arun-Kumar
+          role: co-chair
+          affiliation: (IIT Delhi, India)
+        - name: Sriram K. Rajamani
+          affiliation: Microsoft Research, USA
+        - name: Subhas C. Nandy
+          affiliation: ISI Kolkata, India
+        - name: Supratik Chakraborty
+          affiliation: IIT Bombay, India
+        - name: Susanne Albers
+          affiliation: University of Freiburg, Germany
+        - name: Yuval Rabani
+          affiliation: Technion, Israel
+  2007:
+    title: 27th Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2007-12-12
+      end: 2007-12-14
+    location: New Delhi, India
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-77050-3
+      - type: source
+        url: https://www.fsttcs.org.in/archives/
+        label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-77050-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 135
+          accepted: 40
+    committees:
+      program:
+        - name: Roberto Amadio
+          affiliation: Univ. Paris 7
+        - name: V. Arvind
+          role: co-chair
+          affiliation: IMSc, Chennai
+        - name: Iliano Cervesato
+          affiliation: CMU, Qatar
+        - name: Supratik Chakraborty
+          affiliation: IIT Bombay
+        - name: Sunil Chandran
+          affiliation: IISc, Bangalore
+        - name: Samir Datta
+          affiliation: CMI, Chennai
+        - name: Deepak D’Souza
+          affiliation: IISc, Bangalore
+        - name: Sumit Ganguly
+          affiliation: IIT Kanpur
+        - name: Rajeev Goré
+          affiliation: ANU and NICTA
+        - name: Aarti Gupta
+          affiliation: NEC Labs, Princeton
+        - name: Vineet Gupta
+          affiliation: Google, Bangalore
+        - name: Prasad Jayanti
+          affiliation: Dartmouth College
+        - name: Ranjit Jhala
+          affiliation: UC San Diego
+        - name: Deepak Kapur
+          affiliation: New Mexico, Albuquerque
+        - name: Subhash Khot
+          affiliation: Georgia Tech., Atlanta
+        - name: Johannes Köbler
+          affiliation: Humboldt U., Berlin
+        - name: K. Narayan Kumar
+          affiliation: CMI, Chennai
+        - name: Kim G. Larsen
+          affiliation: Aalborg U.
+        - name: Satya Lokam
+          affiliation: Microsoft Research
+        - name: Greg Morrissett
+          affiliation: Harvard U., Cambridge
+        - name: Sanjiva Prasad
+          role: co-chair
+          affiliation: IIT Delhi
+        - name: Shaz Qadeer
+          affiliation: Microsoft Research
+        - name: S. Srinivasa Rao
+          affiliation: ITU, Copenhagen
+        - name: Pranab Sen
+          affiliation: TIFR, Mumbai
+        - name: Helmut Seidl
+          affiliation: TU München
+        - name: Aravind Srinivasan
+          affiliation: U. Maryland
+        - name: C.R. Subramanian
+          affiliation: IMSc, Chennai
+        - name: Denis Thérien
+          affiliation: McGill U., Montréal
+        - name: Ashish Tiwari
+          affiliation: SRI, Palo Alto
+        - name: Vinodchandran Variyam
+          affiliation: U. Nebraska
+        - name: Heribert Vollmer
+          affiliation: U. Hannover
+        - name: Hongseok Yang
+          affiliation: QMU, London
+  2008:
+    title: 28th Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2008-12-09
+      end: 2008-12-11
+    location: Bangalore, India
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-2
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2008/
+      - type: source
+        url: https://doi.org/10.4230/LIPIcs.FSTTCS.2008.1771
+        label: Proceedings preface
+      - type: source
+        url: https://www.fsttcs.org.in/archives/2008/program_committee.php
+        label: Program committee
+      - type: source
+        url: https://www.fsttcs.org.in/archives/2008/accepted_papers.php
+        label: Accepted papers
+    counts:
+      submissions:
+        overall:
+          submitted: 117
+          accepted: 30
+    committees:
+      program:
+        - name: Manindra Agrawal
+          affiliation: IIT Kanpur
+        - name: Supratik Chakraborty
+          affiliation: IIT Bombay
+        - name: Anuj Dawar
+          affiliation: Cambridge
+        - name: Deepak D'Souza
+          affiliation: IISc
+        - name: Sumit Ganguly
+          affiliation: IIT Kanpur
+        - name: Sudipto Guha
+          affiliation: UPenn
+        - name: Venkatesan Guruswami
+          affiliation: Washington
+        - name: Ramesh Hariharan
+          role: co-chair
+          affiliation: Strand
+        - name: T. Kavitha
+          affiliation: IISc
+        - name: Kamal Lodaya
+          affiliation: IMSc
+        - name: Salvador Lucas
+          affiliation: Valencia
+        - name: Oded Maler
+          affiliation: Verimag
+        - name: Peter Bro Miltersen
+          affiliation: Aarhus
+        - name: Madhavan Mukund
+          role: co-chair
+          affiliation: CMI
+        - name: Kamesh Munagala
+          affiliation: Duke
+        - name: Ashwin Nayak
+          affiliation: Waterloo
+        - name: Sanjiva Prasad
+          affiliation: IIT Delhi
+        - name: Sriram Rajamani
+          affiliation: Microsoft Research India
+        - name: R. Ravi
+          affiliation: CMU
+        - name: Davide Sangiorgi
+          affiliation: Bologna
+        - name: Thomas Schwentick
+          affiliation: TU Dortmund
+        - name: Stefan Schwoon
+          affiliation: TU Munich
+        - name: S P Suresh
+          affiliation: CMI
+        - name: Santosh Vempala
+          affiliation: Gatech
+        - name: V Vinay
+          role: co-chair
+          affiliation: Geodesic
+  2009:
+    title: 29th Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2009-12-15
+      end: 2009-12-17
+    location: Kanpur, India
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-4
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2009/
+      - type: source
+        url: https://doi.org/10.4230/LIPIcs.FSTTCS.2009.2341
+        label: Proceedings preface
+      - type: source
+        url: https://www.fsttcs.org.in/archives/2009/accepted_papers.php
+        label: Accepted papers
+    counts:
+      submissions:
+        overall:
+          submitted: 117
+          accepted: 34
+    committees:
+      program:
+        - name: Christel Baier
+          affiliation: TU Dresden
+        - name: Nikhil Bansal
+          affiliation: IBM
+        - name: Hubert Comon
+          affiliation: AIST/ENS-Cachan
+        - name: Deepak D’Souza
+          affiliation: IISc
+        - name: Uri Feige
+          affiliation: Weizmann
+        - name: Alan Frieze
+          affiliation: CMU
+        - name: Navin Goyal
+          affiliation: MSR
+        - name: Erich Grädel
+          affiliation: RWTH Aachen
+        - name: Anupam Gupta
+          affiliation: CMU
+        - name: Peter Habermehl
+          affiliation: U. of Paris 7
+        - name: Ravi Kannan
+          role: co-chair
+          affiliation: MSR
+        - name: Amit Kumar
+          affiliation: IIT Delhi
+        - name: Piyush Kurur
+          affiliation: IIT Kanpur
+        - name: Dietrich Kuske
+          affiliation: U. of Leipzig
+        - name: Satya Lokam
+          affiliation: MSR
+        - name: Meena Mahajan
+          affiliation: IMSc
+        - name: Rupak Majumdar
+          affiliation: UCLA
+        - name: Anca Muscholl
+          affiliation: U. of Bordeaux
+        - name: K Narayan Kumar
+          role: co-chair
+          affiliation: CMI
+        - name: Aditya Nori
+          affiliation: MSR
+        - name: Jaikumar Radhakrishnan
+          affiliation: TIFR
+        - name: Uday S Reddy
+          affiliation: Birmingham
+        - name: Luc Segoufin
+          affiliation: INRIA/ENS-Cachan
+        - name: S P Suresh
+          affiliation: CMI
+        - name: Shanghua Teng
+          affiliation: USC
+        - name: Nisheeth Vishnoi
+          affiliation: MSR/CNRS
+        - name: Mahesh Viswanathan
+          affiliation: UIUC
+        - name: Thomas Wilke
+          affiliation: U. of Kiel
+        - name: James Worrell
+          affiliation: Oxford
+        - name: Andrew C Yao
+          affiliation: Tsinghua
+  2010:
+    title: IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2010-12-15
+      end: 2010-12-18
+    location: Chennai, India
+    links:
+      - type: proceedings
+        url: http://drops.dagstuhl.de/opus/portals/extern/index.php?semnr=10007
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-8
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2010.i
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2010/
+    counts:
+      submissions:
+        overall:
+          submitted: 128
+          accepted: 38
+    committees:
+      program:
+        - name: Sanjeev Arora
+          affiliation: Princeton U
+        - name: Naveen Garg
+          affiliation: IIT Delhi
+        - name: Eike Best
+          affiliation: U Oldenburg
+        - name: Joachim von zur Gathen
+          affiliation: U Bonn
+        - name: Ahmed Bouajjani
+          affiliation: LIAFA Paris
+        - name: Valentine Kabanets
+          affiliation: SFU Vancouver
+        - name: Amit Chakrabarti
+          affiliation: Dartmouth
+        - name: T Kavitha
+          affiliation: TIFR Mumbai
+        - name: Véronique Cortier
+          affiliation: LORIA-CNRS
+        - name: P Madhusudan
+          affiliation: UIUC
+        - name: Luca de Alfaro
+          affiliation: Google/UCSC
+        - name: Damian Niwiński
+          affiliation: U Warsaw
+        - name: Xiaotie Deng
+          affiliation: CU Hong Kong
+        - name: Prakash Panangaden
+          affiliation: McGill Montréal
+        - name: Khaled Elbassioni
+          affiliation: MPII Saarbrücken
+        - name: Paritosh Pandya
+          affiliation: TIFR Mumbai
+        - name: Zoltán Ésik
+          affiliation: U Szeged
+        - name: Günter Rote
+          affiliation: FU Berlin
+        - name: Fedor Fomin
+          affiliation: U Bergen
+        - name: Anil Seth
+          affiliation: IIT Kanpur
+        - name: Martin Fürer
+          affiliation: Penn State U
+        - name: Wolfgang Thomas
+          affiliation: RWTH Aachen
   2011:
     title: 31st Conference on Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -352,7 +1767,1785 @@ editions:
     links:
       - type: website
         url: http://www.fsttcs.org
+      - type: proceedings
+        url: http://drops.dagstuhl.de/portals/extern/index.php?semnr=110010
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-13
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2011.i
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2011/
     topics:
       - algorithms
       - complexity
       - semantics
+    counts:
+      submissions:
+        overall:
+          submitted: 116
+          accepted: 37
+    committees:
+      program:
+        - name: Luca Aceto
+          affiliation: Reykjavik U., Iceland
+        - name: Radha Jagadeesan
+          affiliation: DePaul U., USA
+        - name: Yossi Azar
+          affiliation: Tel-Aviv U., Israel
+        - name: Ragesh Jaiswal
+          affiliation: Columbia U., USA
+        - name: Mikołaj Bojańczyk
+          affiliation: Warsaw U., Poland
+        - name: Sanjeev Khanna
+          affiliation: U. of Pennsylvania, USA
+        - name: Krishnendu Chatterjee
+          affiliation: IST, Austria
+        - name: K. Narayan Kumar
+          affiliation: CMI, India
+        - name: Shuchi Chawla
+          affiliation: U. Wisconsin-Madison, USA
+        - name: Kim G. Larsen
+          affiliation: Aalborg U., Denmark
+        - name: Anuj Dawar
+          affiliation: U. of Cambridge, UK
+        - name: Ashwin Nayak
+          affiliation: U. of Waterloo, Canada
+        - name: Stephanie Delaune
+          affiliation: LSV-ENS Cachan, France
+        - name: Madhusudan Parthasarathy
+          affiliation: UIUC, USA
+        - name: Benjamin Doerr
+          affiliation: MPII, Saarbrücken, Germany
+        - name: Seth Pettie
+          affiliation: U. Michigan, Ann Arbor, USA
+        - name: Zoltań Ésik
+          affiliation: U. of Szeged, Hungary
+        - name: S. Ramesh
+          affiliation: GM ISL, India
+        - name: Friedrich Eisenbrand
+          affiliation: EPFL, Switzerland
+        - name: Saket Saurabh
+          affiliation: IMSc, India
+        - name: Javier Esparza
+          affiliation: TU München, Germany
+        - name: Anil Seth
+          affiliation: IIT Kanpur, India
+        - name: Martin Fränzle
+          affiliation: U. Oldenburg, Germany
+        - name: Aravind Srinivasan
+          affiliation: UMCP, USA
+        - name: Sariel Har-Peled
+          affiliation: UIUC, USA
+        - name: Martin Strauss
+          affiliation: U. Michigan, Ann Arbor, USA
+        - name: Prahladh Harsha
+          affiliation: TIFR, India
+        - name: Ashish Tiwari
+          affiliation: SRI International, USA
+        - name: Holger Hermanns
+          affiliation: Saarland U., Germany
+        - name: Nisheeth K. Vishnoi
+          affiliation: Microsoft Research, India
+  2012:
+    title: IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2012-12-15
+      end: 2012-12-17
+    location: Hyderabad, India
+    links:
+      - type: proceedings
+        url: http://drops.dagstuhl.de/portals/extern/index.php?semnr=12014
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-18
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2012.i
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2012/
+    counts:
+      submissions:
+        overall:
+          submitted: 121
+          accepted: 43
+    committees:
+      program:
+        - name: Nikhil Bansal
+          affiliation: TU Eindhoven, The Netherlands
+        - name: Surender Baswana
+          affiliation: IIT Kanpur, India
+        - name: Sourav Chakraborty
+          affiliation: CMI, Chennai, India
+        - name: Thomas Colcombet
+          affiliation: LIAFA, France
+        - name: Amit Deshpande
+          affiliation: MSR, Bangalore, India
+        - name: Volker Diekert
+          affiliation: U. of Stuttgart, Germany
+        - name: Chien-Chung Huang
+          affiliation: Humboldt-U., Germany
+        - name: Rahul Jain
+          affiliation: NUS, Singapore
+        - name: Kishore Kothapalli
+          affiliation: IIIT Hyderabad, India
+        - name: Stefan Kratsch
+          affiliation: U. of Utrecht, The Netherlands
+        - name: Steve Kremer
+          affiliation: INRIA Nancy, LORIA, France
+        - name: Marta Kwiatkowska
+          affiliation: University of Oxford, UK
+        - name: Christof Loeding
+          affiliation: RWTH, Aachen, Germany
+        - name: Rupak Majumdar
+          affiliation: MPI-SWS, Germany
+        - name: Oded Maler
+          affiliation: VERIMAG, Grenoble, France
+        - name: Nicolas Markey
+          affiliation: LSV, Cachan, France
+        - name: Aranyak Mehta
+          affiliation: Google Research, USA
+        - name: Madhavan Mukund
+          affiliation: CMI, Chennai, India
+        - name: Anca Muscholl
+          affiliation: LABRI, Bordeaux, France
+        - name: Sanjiva Prasad
+          affiliation: IIT Delhi, India
+        - name: Harald Raecke
+          affiliation: TU Munich, Germany
+        - name: G. Ramalingam
+          affiliation: MSR, Bangalore, India
+        - name: Saurabh Ray
+          affiliation: MPI, Saarbruecken, Germany
+        - name: Rahul Santhanam
+          affiliation: U. of Edinburgh, UK
+        - name: Shubhangi Saraf
+          affiliation: Rutgers University, USA
+        - name: Anil Seth
+          affiliation: IIT Kanpur, India
+        - name: Nikhil Srivastava
+          affiliation: MSR, Bangalore, India
+        - name: Wolfgang Thomas
+          affiliation: RWTH, Aachen, Germany
+        - name: Mahesh Viswanathan
+          affiliation: UIUC, USA
+  2013:
+    title: IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2013-12-12
+      end: 2013-12-14
+    location: Guwahati, India
+    links:
+      - type: proceedings
+        url: http://drops.dagstuhl.de/portals/extern/index.php?semnr=13018
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-24
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2013.i
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2013/
+    counts:
+      submissions:
+        overall:
+          submitted: 111
+          accepted: 40
+    committees:
+      program:
+        - name: Manindra Agrawal
+          affiliation: IIT Kanpur, India
+        - name: Arnab Bhattacharyya
+          affiliation: DIMACS, Rutgers and IISc, Bangalore
+        - name: Elisa Celis
+          affiliation: Xerox Research Centre, India
+        - name: Prahladh Harsha
+          affiliation: TIFR, Mumbai
+        - name: Swastik Kopparty
+          affiliation: Rutgers
+        - name: Meena Mahajan
+          affiliation: IMSc, Chennai
+        - name: Raghu Meka
+          affiliation: IAS, Princeton and DIMACS, Rutgers
+        - name: Yogish Sabharwal
+          affiliation: IBM Research, India
+        - name: C. Seshadhri
+          affiliation: Sandia National Lab, CA
+        - name: Ola Svensson
+          affiliation: EPFL
+        - name: Madhur Tulsiani
+          affiliation: TTI, Chicago
+        - name: Laszlo Vegh
+          affiliation: London School of Economics
+        - name: Thomas Vidick
+          affiliation: MIT
+        - name: David Williamson
+          affiliation: Cornell
+        - name: Mohamed Faouzi Atig
+          affiliation: Uppsala, Sweden
+        - name: Roberto Bruni
+          affiliation: Pisa, Italy
+        - name: Arnaud Carayol
+          affiliation: Institut Gaspard-Monge, France
+        - name: Anuj Dawar
+          affiliation: Cambridge, UK
+        - name: Laurent Doyen
+          affiliation: ENS Cachan
+        - name: Deepak D’Souza
+          affiliation: IISc, Bangalore
+        - name: Deepak Garg
+          affiliation: Max Planck, Germany
+        - name: Dan Ghica
+          affiliation: Birmingham, UK
+        - name: Hugo Gimbert
+          affiliation: LaBRI
+        - name: Ugo Dal Lago
+          affiliation: Bologna, Italy
+        - name: Ranko Lazic
+          affiliation: Warwick, UK
+        - name: Gopalan Nadathur
+          affiliation: Minnesota, USA
+        - name: K. Narayan Kumar
+          affiliation: CMI, Chennai
+        - name: R. Ramanujam
+          affiliation: IMSc, Chennai
+        - name: Szymon Torunczyk
+          affiliation: Warsaw, Poland
+  2014:
+    title: 34th International Conference on Foundation of Software Technology and Theoretical Computer Science
+    when:
+      start: 2014-12-15
+      end: 2014-12-17
+    location: New Delhi, India
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-939897-77-4
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-29
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2014.i
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2014/
+    counts:
+      submissions:
+        overall:
+          submitted: 162
+          accepted: 47
+    committees:
+      program:
+        - name: Deeparnab Chakrabarty
+          affiliation: MSR, India
+        - name: Timothy Chan
+          affiliation: Univ. Waterloo
+        - name: Anirban Dasgupta
+          affiliation: IIT Gandhinagar
+        - name: Amit Kumar
+          affiliation: IIT Delhi
+        - name: Neeldhara Misra
+          affiliation: IISc, Bangalore
+        - name: Subhas Nandy
+          affiliation: ISI Kolkata
+        - name: Patrick Nicholson
+          affiliation: MPI Saarbrücken
+        - name: Michał Pilipczuk
+          affiliation: Univ. Bergen
+        - name: Jaikumar Radhakrishnan
+          affiliation: TIFR, Mumbai
+        - name: Rajmohan Rajaraman
+          affiliation: Northeastern Univ.
+        - name: Rahul Santhanam
+          affiliation: Univ. Edinburgh
+        - name: Jayalal Sarma
+          affiliation: IIT Madras
+        - name: Srikanth Srinivasan
+          affiliation: IIT Bombay
+        - name: Kavitha Telikepalli
+          affiliation: TIFR, Mumbai
+        - name: Suresh Venkatasubramanian
+          affiliation: Univ. Utah
+        - name: Dietmar Berwanger
+          affiliation: LSV, ENS Cachan
+        - name: Ahmed Bouajjani
+          affiliation: LIAFA Paris
+        - name: Supratik Chakraborty
+          affiliation: IIT Bombay
+        - name: Radha Jagadeesan
+          affiliation: DePaul University
+        - name: Aditya Kanade
+          affiliation: IISc, Bangalore
+        - name: Dietrich Kuske
+          affiliation: TU Ilmenau
+        - name: Ralf Küsters
+          affiliation: Univ. Trier
+        - name: Kamal Lodaya
+          affiliation: IMSc, Chennai
+        - name: Madhavan Mukund
+          affiliation: CMI, Chennai
+        - name: Shaz Qadeer
+          affiliation: MSR, Redmond
+        - name: Arnaud Sangnier
+          affiliation: LIAFA Paris
+        - name: Alexis Saurin
+          affiliation: CNRS, Univ. Paris-Diderot
+        - name: Sunil Simon
+          affiliation: IIT Kanpur
+        - name: Ashutosh Trivedi
+          affiliation: IIT Bombay
+        - name: Mahesh Viswanathan
+          affiliation: Univ. Illinois
+  2015:
+    title: 35th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2015-12-16
+      end: 2015-12-18
+    location: Bangalore, India
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-939897-97-2
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-45
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2015.i
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2015/
+    counts:
+      submissions:
+        overall:
+          submitted: 117
+          accepted: 42
+    committees:
+      program:
+        - name: Andrej Bogdanov
+          affiliation: The Chinese University of Hong Kong
+        - name: Amit Deshpande
+          affiliation: Microsoft Research
+        - name: Fedor Fomin
+          affiliation: Univ. Bergen
+        - name: Naveen Garg
+          affiliation: IIT Delhi
+        - name: Sariel Har-Peled
+          affiliation: Univ. Illinois, Urbana-Champaign
+        - name: Nutan Limaye
+          affiliation: IIT Bombay
+        - name: Meena Mahajan
+          affiliation: IMSc
+        - name: Ruta Mehta
+          affiliation: Georgia Tech.
+        - name: Alantha Newman
+          affiliation: CNRS-Univ. Grenoble Alpes & G-SCOP
+        - name: Debmalya Panigrahi
+          affiliation: Duke University
+        - name: Prasad Raghavendra
+          affiliation: Univ. California, Berkeley
+        - name: Ramprasad Saptharishi
+          affiliation: Tel Aviv University
+        - name: Pranab Sen
+          affiliation: TIFR
+        - name: Suresh Venkatasubramanian
+          affiliation: Univ. Utah
+        - name: Magnus Wahlstrom
+          affiliation: Royal Holloway, Univ. London
+        - name: S. Akshay
+          affiliation: IIT Bombay
+        - name: Parosh Abdulla
+          affiliation: Uppsala University
+        - name: Erika Abraham
+          affiliation: RWTH Aachen University
+        - name: Franck Cassez
+          affiliation: Macquarie University
+        - name: Avik Chaudhuri
+          affiliation: Facebook
+        - name: Thomas Colcombet
+          affiliation: LIAFA, CNRS & Univ. Paris Diderot
+        - name: Stephanie Delaune
+          affiliation: LSV, CNRS & ENS Cachan
+        - name: Javier Esparza
+          affiliation: TU Munich
+        - name: Ashutosh Gupta
+          affiliation: TIFR
+        - name: Ranjit Jhala
+          affiliation: Univ. California, San Diego
+        - name: Roland Meyer
+          affiliation: Univ. Kaiserslautern
+        - name: V. Krishna Nandivada
+          affiliation: IIT Madras
+        - name: R. Ramanujam
+          affiliation: IMSc
+        - name: Sriram Sankaranarayanan
+          affiliation: Univ. Colorado Boulder
+        - name: Nishant Sinha
+          affiliation: IBM Research
+        - name: S. P. Suresh
+          affiliation: Chennai Mathematical Institute
+  2016:
+    title: 36th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2016-12-13
+      end: 2016-12-15
+    location: Chennai, India
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-027-9
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-65
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2016.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2016/
+    counts:
+      submissions:
+        overall:
+          submitted: 112
+          accepted: 44
+    committees:
+      program:
+        - name: Umang Bhaskar
+          affiliation: TIFR
+        - name: Parinya Chalermsook
+          affiliation: MPI
+        - name: Arkadev Chattopadhyay
+          affiliation: TIFR
+        - name: Ajit Diwan
+          affiliation: IIT Bombay
+        - name: Fabrizio Grandoni
+          affiliation: IDSIA
+        - name: Daniel Lokshtanov
+          affiliation: University of Bergen
+        - name: M. S. Ramanujan
+          affiliation: TU Wien
+        - name: Chandan Saha
+          affiliation: IISc Bangalore
+        - name: Mohit Singh
+          affiliation: MSR, Redmond
+        - name: Chaitanya Swamy
+          affiliation: University of Waterloo
+        - name: Kasturi R. Varadarajan
+          affiliation: University of Iowa
+        - name: Neal Young
+          affiliation: University of California, Riverside
+        - name: Patricia Bouyer
+          affiliation: LSV Cachan
+        - name: Krishnendu Chatterjee
+          affiliation: IST Austria
+        - name: Pedro D’Argenio
+          affiliation: Universidad Nacional de Córdoba
+        - name: Alastair Donaldson
+          affiliation: Imperial College, London
+        - name: Pranav Garg
+          affiliation: Amazon India
+        - name: Aditya Kanade
+          affiliation: IISc Bangalore
+        - name: Steve Kremer
+          affiliation: LORIA, Nancy
+        - name: Slawomir Lasota
+          affiliation: University of Warsaw
+        - name: Sophie Pinchinat
+          affiliation: University of Rennes 1
+        - name: James Worrell
+          affiliation: University of Oxford
+  2017:
+    title: 37th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2017-12-11
+      end: 2017-12-15
+    location: Kanpur, India
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-055-2
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-93
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2017.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2017/
+      - type: source
+        url: https://www.fsttcs.org.in/archives/2017/#pc
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 143
+          accepted: 41
+    committees:
+      program:
+        - name: Alexandr Andoni
+          affiliation: Columbia University
+        - name: Arnab Bhattacharyya
+          affiliation: IISc Bangalore
+        - name: Eshan Chattopadhyay
+          affiliation: IAS Princeton
+        - name: Nicola Galesi
+          affiliation: Sapienza Universitá Roma, Italy
+        - name: Sumit Ganguly
+          affiliation: IIT Kanpur
+        - name: Prateek Jain
+          affiliation: MSR Bangalore
+        - name: Rahul Jain
+          affiliation: NUS, Singapore
+        - name: Neeraj Kayal
+          affiliation: MSR Bangalore
+        - name: Satya Lokam
+          role: co-chair
+          affiliation: MSR Bangalore
+        - name: Daniel Lokshtanov
+          affiliation: University of Bergen, Norway
+        - name: Ruta Mehta
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Manoj Prabhakaran
+          affiliation: IIT Bombay
+        - name: Alon Rosen
+          affiliation: IDC Herzliya, Israel
+        - name: Alex Samorodnitsky
+          affiliation: HUJI, Israel
+        - name: Srikanth Srinivasan
+          affiliation: IIT Bombay
+        - name: Nikhil Srivastava
+          affiliation: University of California, Berkeley
+        - name: Justin Thaler
+          affiliation: Georgetown University
+        - name: Kasturi Varadarajan
+          affiliation: University of Iowa
+        - name: S Akshay
+          affiliation: IIT Bombay
+        - name: Christel Baier
+          affiliation: TU Dresden
+        - name: Stephanie Delaune
+          affiliation: IRISA & CNRS Rennes
+        - name: Tim French
+          affiliation: UWA, Perth
+        - name: Prasad Jayanti
+          affiliation: Dartmouth College
+        - name: Daniel Kroening
+          affiliation: University of Oxford
+        - name: Ranko Lazic
+          affiliation: University of Warwick
+        - name: Rupak Majumdar
+          affiliation: MPI
+        - name: Stephan Merz
+          affiliation: INRIA Nancy & LORIA
+        - name: Paritosh K. Pandya
+          affiliation: TIFR, Mumbai
+        - name: Pavithra Prabhakar
+          affiliation: Kansas State University
+        - name: R Ramanujam
+          role: co-chair
+          affiliation: IMSc Chennai
+        - name: Simona Ronchi Della Rocca
+          affiliation: Università di Torino
+        - name: Sunil Simon
+          affiliation: IIT Kanpur
+        - name: Sonja Smets
+          affiliation: University of Amsterdam
+        - name: B Srivathsan
+          affiliation: CMI, Chennai
+        - name: Lidia Tendera
+          affiliation: Uniwersytet Opolski
+        - name: Nobuko Yoshida
+          affiliation: Imperial College
+  2018:
+    title: 38th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2018-12-11
+      end: 2018-12-13
+    location: Ahmedabad, India
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-093-4
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-122
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2018.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2018/
+      - type: source
+        url: https://www.fsttcs.org.in/archives/2018/#pc
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 123
+          accepted: 44
+    committees:
+      program:
+        - name: Ahmed Bouajjani
+          affiliation: Paris Diderot University, France
+        - name: Alessandro Cimatti
+          affiliation: Fondazione Bruno Kessler, Trento, Italy
+        - name: Alexander Rabinovich
+          affiliation: Tel-Aviv University, Israel
+        - name: Amit Deshpande
+          affiliation: Microsoft Research, Bangalore, India
+        - name: Anand Louis
+          affiliation: Indian Institute of Science, Bangalore, India
+        - name: Anirban Dasgupta
+          affiliation: Indian Institute of Technology, Gandhinagar, India
+        - name: Anupam Gupta
+          affiliation: Carnegie Mellon University, USA
+        - name: Chaitanya Swamy
+          affiliation: University of Waterloo, Canada
+        - name: Chandra Chekuri
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: Jean-Francois Raskin
+          affiliation: ULB, Belgium
+        - name: Jugal Garg
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: K Narayan Kumar
+          affiliation: CMI, Chennai, India
+        - name: Krishnendu Chatterjee
+          affiliation: IST, Austria
+        - name: Krzysztof Onak
+          affiliation: IBM Research, NY, USA
+        - name: Mahesh Viswanathan
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: Meena Mahajan
+          affiliation: Institute of Mathematical Sciences, Chennai, India
+        - name: Michael Kapralov
+          affiliation: École Polytechnique Fédérale de Lausanne, Switzerland
+        - name: Naveen Garg
+          affiliation: Indian Institute of Technology, Delhi, India
+        - name: Neeldhara Misra
+          affiliation: Indian Institute of Technology, Gandhinagar, India
+        - name: Neeraj Kayal
+          affiliation: Microsoft Research, Bangalore, India
+        - name: Nisheeth Vishnoi
+          affiliation: École Polytechnique Fédérale de Lausanne, Switzerland
+        - name: Nitin Saxena
+          affiliation: Indian Institute of Technology, Kanpur, India
+        - name: Nutan Limaye
+          affiliation: Indian Institute of Technology, Bombay, India
+        - name: Paul Gastin
+          affiliation: LSV Cachan, France
+        - name: Piyush Srivastava
+          affiliation: Tata Institute of Fundamental Research, Bombay, India
+        - name: Prahladh Harsha
+          affiliation: Tata Institute of Fundamental Research, Bombay, India
+        - name: R Ramanujam
+          affiliation: Institute of Mathematical Sciences, Chennai, India
+        - name: Raghunath Tewari
+          affiliation: Indian Institute of Technology, Kanpur, India
+        - name: Saket Saurabh
+          affiliation: Institute of Mathematical Sciences, Chennai, India
+        - name: Sandeep Shukla
+          affiliation: Indian Institute of Technology, Kanpur, India
+        - name: Sanjiva Prasad
+          affiliation: Indian Institute of Technology, Delhi, India
+        - name: Seeun Umboh
+          affiliation: University of Sydney, Australia
+        - name: Siddharth Barman
+          affiliation: Indian Institute of Science, Bangalore, India
+        - name: Subodh Sharma
+          affiliation: Indian Institute of Technology, Delhi, India
+        - name: Sumit Ganguly
+          role: co-chair
+          affiliation: Indian Institute of Technology, Kanpur, India
+        - name: Sunil Simon
+          affiliation: Indian Institute of Technology, Kanpur, India
+        - name: Supratik Chakraborty
+          affiliation: Indian Institute of Technology, Bombay, India
+        - name: Thomas Thierauf
+          affiliation: Ulm University, Germany
+        - name: Yossi Azar
+          affiliation: Tel-Aviv University, Israel
+  2019:
+    title: 39th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2019-12-11
+      end: 2019-12-13
+    location: Mumbai, India
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-131-3
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-150
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2019.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2019/
+      - type: source
+        url: https://www.fsttcs.org.in/archives/2019/#pc
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 93
+          accepted: 45
+        by-track:
+          A:
+            submitted: 51
+            accepted: 22
+          B:
+            submitted: 42
+            accepted: 23
+    committees:
+      program:
+        - name: Arkadev Chattopadhyay
+          role: co-chair
+          track: A
+          affiliation: Tata Institute of Fundamental Research, Mumbai
+        - name: Xi Chen
+          track: A
+          affiliation: Columbia University
+        - name: Yuval Filmus
+          track: A
+          affiliation: Technion Israel Institute of Technology
+        - name: François Le Gall
+          track: A
+          affiliation: Kyoto University
+        - name: Amit Kumar
+          track: A
+          affiliation: Indian Institute of Technology Delhi
+        - name: Mrinal Kumar
+          track: A
+          affiliation: University of Toronto
+        - name: Satya Lokam
+          track: A
+          affiliation: Microsoft Research, Bangalore
+        - name: Brendan Lucier
+          track: A
+          affiliation: MSR, New England
+        - name: Andrew McGregor
+          track: A
+          affiliation: University of Massachusetts Amherst
+        - name: Or Meir
+          track: A
+          affiliation: University of Haifa
+        - name: Neeldhara Misra
+          track: A
+          affiliation: Indian Institute of Technology Gandhinagar
+        - name: Jaikumar Radhakrishnan
+          track: A
+          affiliation: Tata Institute of Fundamental Research, Mumbai
+        - name: Sridharan Ramanujan
+          track: A
+          affiliation: University of Warwick
+        - name: Atri Rudra
+          track: A
+          affiliation: University at Buffalo, The State University of New York
+        - name: Barna Saha
+          track: A
+          affiliation: University of California, Berkeley
+        - name: Anastasios Sidiropoulos
+          track: A
+          affiliation: University of Illinois at Chicago
+        - name: Kavitha Telikepalli
+          track: A
+          affiliation: Tata Institute of Fundamental Research, Mumbai
+        - name: C. Aiswarya
+          track: B
+          affiliation: Chennai Mathematical Institute
+        - name: Udi Boker
+          track: B
+          affiliation: Interdisciplinary Center (IDC), Herzliya
+        - name: Véronique Bruyère
+          track: B
+          affiliation: University of Mons
+        - name: Pierre Clairambault
+          track: B
+          affiliation: CNRS and ENS Lyon
+        - name: Paul Gastin
+          role: co-chair
+          track: B
+          affiliation: LSV, CNRS and ENS Paris-Saclay
+        - name: Marcin Jurdzinski
+          track: B
+          affiliation: University of Warwick
+        - name: Stefan Kiefer
+          track: B
+          affiliation: University of Oxford
+        - name: Steve Kremer
+          track: B
+          affiliation: INRIA Nancy-Grand Est and LORIA
+        - name: S Krishna
+          track: B
+          affiliation: Indian Institute of Technology Bombay
+        - name: Christof Löding
+          track: B
+          affiliation: RWTH Aachen University
+        - name: K. Narayan Kumar
+          track: B
+          affiliation: Chennai Mathematical Institute
+        - name: Catuscia Palamidessi
+          track: B
+          affiliation: INRIA Saclay and LIX
+        - name: Sanjiva Prasad
+          track: B
+          affiliation: Indian Institute of Technology Delhi
+        - name: Karin Quaas
+          track: B
+          affiliation: University of Leipzig
+        - name: R. Ramanujam
+          track: B
+          affiliation: Institute of Mathematical Sciences, Chennai
+  2020:
+    title: 40th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2020-12-14
+      end: 2020-12-18
+    location: Online, hosted in Goa, India
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-174-0
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-182
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2020.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2020/
+    counts:
+      submissions:
+        overall:
+          submitted: 138
+          accepted: 52
+        by-track:
+          A:
+            submitted: 75
+            accepted: 27
+          B:
+            submitted: 63
+            accepted: 25
+    committees:
+      program:
+        - name: Siddharth Barman
+          track: A
+          affiliation: Indian Institute of Science, Bangalore
+        - name: Markus Blaeser
+          track: A
+          affiliation: Saarland University
+        - name: Chandra Chekuri
+          track: A
+          affiliation: University of Illinois, Urbana-Champaign
+        - name: Zeev Dvir
+          track: A
+          affiliation: Princeton University
+        - name: Ankit Garg
+          track: A
+          affiliation: Microsoft Research India
+        - name: Rohit Gurjar
+          track: A
+          affiliation: Indian Institute of Technology Bombay
+        - name: Rahul Jain
+          track: A
+          affiliation: National University of Singapore
+        - name: Ravindran Kannan
+          track: A
+          affiliation: Microsoft Research India
+        - name: Soumen Maity
+          track: A
+          affiliation: IISER Pune
+        - name: Denis Pankratov
+          track: A
+          affiliation: Concordia University
+        - name: Rahul Santhanam
+          track: A
+          affiliation: University of Oxford
+        - name: C Seshadhri
+          track: A
+          affiliation: University of California, Santa Cruz
+        - name: Jiri Sgall
+          track: A
+          affiliation: Charles University, Prague
+        - name: Raghunath Tewari
+          track: A
+          affiliation: Indian Institute of Technology Kanpur
+        - name: Ramarathnam Venkatesan
+          track: A
+          affiliation: Microsoft Research India
+        - name: Ronald de Wolf
+          track: A
+          affiliation: CWI & University of Amsterdam, The Netherlands
+        - name: Dietmar Berwanger
+          track: B
+          affiliation: LSV, CNRS and ENS Paris-Saclay
+        - name: Mikołaj Bojanczyk
+          track: B
+          affiliation: University of Warsaw
+        - name: Benedikt Bollig
+          track: B
+          affiliation: LSV, CNRS and ENS Paris-Saclay
+        - name: Rohit Chadha
+          track: B
+          affiliation: University of Missouri
+        - name: Supratik Chakraborty
+          track: B
+          affiliation: Indian Institute of Technology Bombay
+        - name: Ranko Lazic
+          track: B
+          affiliation: University of Warwick
+        - name: Amaldev Manuel
+          track: B
+          affiliation: Indian Institute of Technology Goa
+        - name: Roland Meyer
+          track: B
+          affiliation: TU Braunschweig
+        - name: Angelo Montanari
+          track: B
+          affiliation: University of Udine
+        - name: Andrzej Murawski
+          track: B
+          affiliation: University of Oxford
+        - name: Anca Muscholl
+          track: B
+          affiliation: LaBRI, Université Bordeaux
+        - name: Daniel Neider
+          track: B
+          affiliation: MPI for Software Systems, Kaiserslautern
+        - name: Komondoor V Raghavan
+          track: B
+          affiliation: Indian Institute of Science Bangalore
+        - name: Aseem Rastogi
+          track: B
+          affiliation: Microsoft Research India
+        - name: S P Suresh
+          track: B
+          affiliation: Chennai Mathematical Institute
+        - name: Aditya Thakur
+          track: B
+          affiliation: University of California, Davis
+  2021:
+    title: 41st IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2021-12-15
+      end: 2021-12-17
+    location: Online, hosted in Goa, India
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-215-0
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-213
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2021.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2021/
+    counts:
+      submissions:
+        overall:
+          submitted: 122
+          accepted: 47
+        by-track:
+          A:
+            submitted: 73
+            accepted: 27
+          B:
+            submitted: 49
+            accepted: 20
+    committees:
+      program:
+        - name: Amey Bhangale
+          track: A
+          affiliation: University of California, Riverside
+        - name: Ashish Chiplunkar
+          track: A
+          affiliation: Indian Institute of Technology, Delhi
+        - name: Keerti Choudhary
+          track: A
+          affiliation: Indian Institute of Technology, Delhi
+        - name: Omar Fawzi
+          track: A
+          affiliation: INRIA, Lyon
+        - name: Uriel Feige
+          track: A
+          affiliation: Weizmann Institute of Science
+        - name: Anna Gál
+          track: A
+          affiliation: University of Texas, Austin
+        - name: Sushmita Gupta
+          track: A
+          affiliation: Institute of Mathematical Sciences, Chennai
+        - name: Valentine Kabanets
+          track: A
+          affiliation: Simon Fraser University
+        - name: Sanjeev Khanna
+          track: A
+          affiliation: University of Pennsylvania
+        - name: Sudeshna Kolay
+          track: A
+          affiliation: Indian Institute of Technology, Kharagpur
+        - name: Ravishankar Krishnaswamy
+          track: A
+          affiliation: Microsoft Research India
+        - name: Kamesh Munagala
+          track: A
+          affiliation: Duke University
+        - name: Sriram Pemmaraju
+          track: A
+          affiliation: University of Iowa
+        - name: Rahul Saladi
+          track: A
+          affiliation: Indian Institute of Science, Bengaluru
+        - name: Swagato Sanyal
+          track: A
+          affiliation: Indian Institute of Technology, Kharagpur
+        - name: S Akshay
+          track: B
+          affiliation: IIT Bombay
+        - name: Dmitry Chistikov
+          track: B
+          affiliation: University of Warwick
+        - name: Thomas Colcombet
+          track: B
+          affiliation: IRIF, Paris
+        - name: Anuj Dawar
+          track: B
+          affiliation: University of Cambridge
+        - name: Manfred Droste
+          track: B
+          affiliation: University of Leipzig
+        - name: Barbara König
+          track: B
+          affiliation: University of Duisburg-Essen
+        - name: Rupak Majumdar
+          track: B
+          affiliation: MPI-SWS
+        - name: Filip Mazowiecki
+          track: B
+          affiliation: MPI-SWS
+        - name: Andrzej Murawski
+          track: B
+          affiliation: University of Oxford
+        - name: Joanna Ochremiak
+          track: B
+          affiliation: CNRS, Bordeaux
+        - name: M Praveen
+          track: B
+          affiliation: Chennai Mathematical Institute
+        - name: Karin Quaas
+          track: B
+          affiliation: University of Leipzig
+        - name: Ocan Sankur
+          track: B
+          affiliation: IRISA, Rennes
+        - name: Helmut Seidl
+          track: B
+          affiliation: Technical University Munich
+        - name: Georg Zetzsche
+          track: B
+          affiliation: MPI-SWS
+  2022:
+    title: 42nd IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2022-12-18
+      end: 2022-12-20
+    location: Chennai, India
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-261-7
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-250
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2022.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2022/
+    counts:
+      submissions:
+        overall:
+          accepted: 40
+        by-track:
+          A:
+            accepted: 24
+          B:
+            accepted: 16
+    committees:
+      program:
+        - name: V. Arvind
+          track: A
+          affiliation: The Institute of Mathematical Sciences
+        - name: Divesh Aggarwal
+          track: A
+          affiliation: National University of Singapore
+        - name: Diptarka Chakraborty
+          track: A
+          affiliation: National University of Singapore
+        - name: Radu Curticapean
+          track: A
+          affiliation: IT University of Copenhagen
+        - name: Sumegha Garg
+          track: A
+          affiliation: Harvard University
+        - name: Badih Ghazi
+          track: A
+          affiliation: Google Research
+        - name: Tom Gur
+          track: A
+          affiliation: University of Warwick
+        - name: Euiwoong Lee
+          track: A
+          affiliation: University of Michigan
+        - name: Debmalya Panigrahi
+          track: A
+          affiliation: Duke University
+        - name: Pravesh Kothari
+          track: A
+          affiliation: Carnegie Mellon University
+        - name: Nicole Megow
+          track: A
+          affiliation: Universität Bremen
+        - name: Prajakta Nimbhorkar
+          track: A
+          affiliation: Chennai Mathematical Institute
+        - name: Rishi Saket
+          track: A
+          affiliation: Google Research, India
+        - name: Ramprasad Saptharishi
+          track: A
+          affiliation: Tata Institute of Fundamental Research
+        - name: Rakesh Venkat
+          track: A
+          affiliation: Indian Institute of Technology, Hyderabad
+        - name: David Wajc
+          track: A
+          affiliation: Stanford University
+        - name: Amir Yehudayoff
+          track: A
+          affiliation: Technion, Israel
+        - name: Meirav Zahavi
+          track: A
+          affiliation: Ben-Gurion University, Israel
+        - name: Ashutosh Trivedi
+          track: B
+          affiliation: University of Colorado Boulder
+        - name: Deepak D’Souza
+          track: B
+          affiliation: Indian Institute of Science
+        - name: Igor Walukiewicz
+          track: B
+          affiliation: Université de Bordeaux, France
+        - name: Jonni Virtema
+          track: B
+          affiliation: University of Sheffield, UK
+        - name: Laura Bozzelli
+          track: B
+          affiliation: University of Naples, Italy
+        - name: Laure Daviaud
+          track: B
+          affiliation: City University of London
+        - name: Maribel Fernandez
+          track: B
+          affiliation: King’s College London
+        - name: Mohamed Faouzi Atig
+          track: B
+          affiliation: Uppsala University, Sweden
+        - name: Natasha Alechina
+          track: B
+          affiliation: Utrecht University, Netherlands
+        - name: Nathan Lhote
+          track: B
+          affiliation: Aix-Marseille University, France
+        - name: Olaf Beyersdorff
+          track: B
+          affiliation: Friedrich Schiller University Jena, Germany
+        - name: Radha Jagadeesan
+          track: B
+          affiliation: DePaul University
+        - name: Shaull Almagor
+          track: B
+          affiliation: Technion, Israel
+        - name: Shibashis Guha
+          track: B
+          affiliation: Tata Institute of Fundamental Research
+        - name: Supratik Chakraborty
+          track: B
+          affiliation: Indian Institute of Technology, Bombay
+  2023:
+    title: 43rd IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2023-12-18
+      end: 2023-12-20
+    location: Hyderabad, India
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-304-1
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-284
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2023.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2023/
+    counts:
+      submissions:
+        overall:
+          accepted: 38
+        by-track:
+          A:
+            accepted: 21
+          B:
+            accepted: 17
+    committees:
+      program:
+        - name: Siddharth Barman
+          track: A
+          affiliation: The Indian Institute of Science, Bengaluru, India
+        - name: Arnab Bhattacharyya
+          track: A
+          affiliation: National University of Singapore, Singapore
+        - name: Parinya Chalermsook
+          track: A
+          affiliation: Aalto University, Finland
+        - name: Sivakanth Gopi
+          track: A
+          affiliation: Microsoft Research Redmond, USA
+        - name: Karthik C.S.
+          track: A
+          affiliation: Rutgers University, USA
+        - name: Venkata Koppula
+          track: A
+          affiliation: IIT Delhi, India
+        - name: Rucha Kulkarni
+          track: A
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: Mrinal Kumar
+          track: A
+          affiliation: TIFR, Mumbai, India
+        - name: Paloma Lima
+          track: A
+          affiliation: IT University of Copenhagen, Denmark
+        - name: Meena Mahajan
+          track: A
+          affiliation: The Institute of Mathematical Sciences, Chennai, India
+        - name: Nikhil Mande
+          track: A
+          affiliation: University of Liverpool, UK
+        - name: Neeldhara Misra
+          track: A
+          affiliation: IIT Gandhinagar, India
+        - name: Sagnik Mukhopadhyay
+          track: A
+          affiliation: University of Sheffield, UK
+        - name: Meghana Nasre
+          track: A
+          affiliation: IIT Madras, India
+        - name: Noga Ron-Zewi
+          track: A
+          affiliation: University of Haifa, Israel
+        - name: Chris Schwiegelshohn
+          track: A
+          affiliation: Aarhus University, Denmark
+        - name: Aiswarya C.
+          track: B
+          affiliation: Chennai Mathematical Institute, India
+        - name: Guy Avni
+          track: B
+          affiliation: University of Haifa, Israel
+        - name: Francesco Belardinelli
+          track: B
+          affiliation: Imperial College, UK
+        - name: Dietmar Berwanger
+          track: B
+          affiliation: CNRS, LMF, France
+        - name: Arnaud Carayol
+          track: B
+          affiliation: Université Gustave Eiffel, LIGM, France
+        - name: Supratik Chakraborty
+          track: B
+          affiliation: IIT Bombay, India
+        - name: Lorenzo Clemente
+          track: B
+          affiliation: University of Warsaw, Poland
+        - name: Ugo Dal Lago
+          track: B
+          affiliation: Università di Bologna, Italy
+        - name: P. Madhusudan
+          track: B
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: Pavithra Prabhakar
+          track: B
+          affiliation: Kansas State University, USA
+        - name: Prakash Saivasan
+          track: B
+          affiliation: The Institute of Mathematical Science, Chennai, India
+        - name: Abhisekh Sankaran
+          track: B
+          affiliation: Tata Consultancy Services Research, Pune, India
+        - name: B. Srivathsan
+          track: B
+          affiliation: Chennai Mathematical Institute, India
+        - name: Nathalie Sznajder
+          track: B
+          affiliation: Sorbonne Université, LIP6, France
+        - name: Tony Tan
+          track: B
+          affiliation: University of Liverpool, UK
+  2024:
+    title: 44th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2024-12-16
+      end: 2024-12-18
+    location: Gandhinagar, India
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-355-3
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-323
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2024.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2024/
+    counts:
+      submissions:
+        overall:
+          accepted: 32
+        by-track:
+          A:
+            accepted: 21
+          B:
+            accepted: 11
+    committees:
+      program:
+        - name: Aritra Banik
+          track: A
+          affiliation: National Institute of Science Education and Research
+        - name: Umang Bhaskar
+          track: A
+          affiliation: Tata Institute of Fundamental Research
+        - name: Diptarka Chakraborty
+          track: A
+          affiliation: National University of Singapore
+        - name: Debarati Das
+          track: A
+          affiliation: Pennsylvania State University
+        - name: Klim Efremenko
+          track: A
+          affiliation: Ben-Gurion University
+        - name: Sushmita Gupta
+          track: A
+          affiliation: The Institute of Mathematical Sciences
+        - name: Rohit Gurjar
+          track: A
+          affiliation: Indian Institute of Technology Bombay
+        - name: Arindam Khan
+          track: A
+          affiliation: Indian Institute of Science
+        - name: Neeldhara Misra
+          track: A
+          affiliation: Indian Institute of Technology, Gandhinagar
+        - name: Rajat Mittal
+          track: A
+          affiliation: Indian Institute of Technology, Kanpur
+        - name: Kamesh Munagala
+          track: A
+          affiliation: Duke University
+        - name: Prajakta Nimbhorkar
+          track: A
+          affiliation: Chennai Mathematical Institute
+        - name: Manisha Padala
+          track: A
+          affiliation: Indian Institute of Technology, Gandhinagar
+        - name: Jaikumar Radhakrishnan
+          track: A
+          affiliation: Tata Institute of Fundamental Research
+        - name: Nidhi Rathi
+          track: A
+          affiliation: Max Planck Institute for Informatics, University of Saarland
+        - name: Ramprasad Saptharishi
+          track: A
+          affiliation: Tata Institute of Fundamental Research
+        - name: Sahil Singla
+          track: A
+          affiliation: Georgia Tech
+        - name: Makrand Sinha
+          track: A
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Seeun William Umboh
+          track: A
+          affiliation: The University of Melbourne
+        - name: Santhoshini Velusamy
+          track: A
+          affiliation: Toyota Technological Institute at Chicago
+        - name: Michał Włodarczyk
+          track: A
+          affiliation: University of Warsaw
+        - name: Meirav Zehavi
+          track: A
+          affiliation: Ben-Gurion University
+        - name: Parosh Aziz Abdulla
+          track: B
+          affiliation: Uppsala University
+        - name: C. Aiswarya
+          track: B
+          affiliation: Chennai Mathematical Institute
+        - name: S. Akshay
+          track: B
+          affiliation: Indian Institute of Technology Bombay
+        - name: Christel Baier
+          track: B
+          affiliation: Technical University Dresden
+        - name: Laure Daviaud
+          track: B
+          affiliation: University of East Anglia
+        - name: Sibylle Fröschle
+          track: B
+          affiliation: Technical University Hamburg
+        - name: Blaise Genest
+          track: B
+          affiliation: CNRS
+        - name: Stefan Haar
+          track: B
+          affiliation: INRIA, France
+        - name: Christoph Haase
+          track: B
+          affiliation: University of Oxford
+        - name: Petr Jančar
+          track: B
+          affiliation: Palacky University, Olomouc
+        - name: Ismaël Jecker
+          track: B
+          affiliation: University of Franche-Comté
+        - name: Edon Kelmendi
+          track: B
+          affiliation: Queen Mary University of London
+        - name: Ranko Lazic
+          track: B
+          affiliation: University of Warwick
+        - name: Christof Löding
+          track: B
+          affiliation: RWTH Aachen
+        - name: Meena Mahajan
+          track: B
+          affiliation: The Institute of Mathematical Sciences
+        - name: Jean-Francois Raskin
+          track: B
+          affiliation: Université Libre de Bruxelles
+        - name: Nathalie Sznajder
+          track: B
+          affiliation: Sorbonne University
+  2025:
+    title: 45th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
+    when:
+      start: 2025-12-17
+      end: 2025-12-19
+    location: Goa, India
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-406-2
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-360
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSTTCS.2025.0
+        label: Proceedings preface
+      - type: website
+        url: https://www.fsttcs.org.in/archives/2025/
+    counts:
+      submissions:
+        overall:
+          accepted: 50
+        by-track:
+          A:
+            accepted: 29
+          B:
+            accepted: 21
+    committees:
+      program:
+        - name: Divesh Aggarwal
+          track: A
+          affiliation: National University of Singapore
+        - name: Arpit Agrawal
+          track: A
+          affiliation: Indian Institute of Technology Bombay
+        - name: John Augustine
+          track: A
+          affiliation: Indian Institute of Technology Madras
+        - name: Siddharth Barman
+          track: A
+          affiliation: Indian Institute of Science
+        - name: Greg Bodwin
+          track: A
+          affiliation: University of Michigan
+        - name: Ashish Chiplunkar
+          track: A
+          affiliation: Indian Institute of Technology Delhi
+        - name: Sayak Ray Chowdhury
+          track: A
+          affiliation: Indian Institute of Technology Kanpur
+        - name: Alex Hollender
+          track: A
+          affiliation: University of Oxford
+        - name: Dakshita Khurana
+          track: A
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Pravesh Kothari
+          track: A
+          affiliation: Princeton University
+        - name: Vasilis Livanos
+          track: A
+          affiliation: EPFL, Lausanne
+        - name: Nikhil Mande
+          track: A
+          affiliation: University of Liverpool
+        - name: Kurt Mehlhorn
+          track: A
+          affiliation: Max Planck Institute for Informatics
+        - name: Divyarthi Mohan
+          track: A
+          affiliation: Boston University
+        - name: Prajakta Nimbhorkar
+          track: A
+          affiliation: Chennai Mathematical Institute
+        - name: Ioannis Panageas
+          track: A
+          affiliation: University of California, Irvine
+        - name: Ramprasad Saptharishi
+          track: A
+          affiliation: Tata Institute of Fundamental Research Mumbai
+        - name: Saket Saurabh
+          track: A
+          affiliation: The Institute of Mathematical Sciences
+        - name: Laci Vegh
+          track: A
+          affiliation: University of Bonn
+        - name: Jiaheng Wang
+          track: A
+          affiliation: University of Regensburg
+        - name: Ahmed Bouajjani
+          track: B
+          affiliation: IRIF, Université Paris Cité
+        - name: Julie Cailler
+          track: B
+          affiliation: University of Lorraine
+        - name: Supratik Chakraborty
+          track: B
+          affiliation: Indian Institute of Technology Bombay
+        - name: Krishnendu Chatterjee
+          track: B
+          affiliation: Institute of Science and Technology Austria
+        - name: Lorenzo Clemente
+          track: B
+          affiliation: University of Warsaw
+        - name: Ugo Dal Lago
+          track: B
+          affiliation: University of Bologna
+        - name: Stéphane Demri
+          track: B
+          affiliation: LMF, CNRS & ENS Paris-Saclay
+        - name: Manfred Droste
+          track: B
+          affiliation: Leipzig University
+        - name: Stefan Göller
+          track: B
+          affiliation: University of Kassel
+        - name: Giulio Guerrieri
+          track: B
+          affiliation: university of Sussex
+        - name: Ashutosh Gupta
+          track: B
+          affiliation: Indian Institute of Technology Bombay
+        - name: Sandra Kiefer
+          track: B
+          affiliation: University of Oxford
+        - name: Dietrich Kuske
+          track: B
+          affiliation: Technische Universität Ilmenau
+        - name: Roman Kuznets
+          track: B
+          affiliation: Czech Academy of Sciences
+        - name: Benjamin Monmege
+          track: B
+          affiliation: Aix-Marseille University
+        - name: Guillermo A. Pérez
+          track: B
+          affiliation: University of Antwerp
+        - name: Sophie Pinchinat
+          track: B
+          affiliation: University of Rennes
+        - name: Prakash Saivasan
+          track: B
+          affiliation: The Institute of Mathematical Sciences
+        - name: Ocan Sankur
+          track: B
+          affiliation: Mitsubishi Electric R&D Centre Europe
+        - name: Alexis Saurin
+          track: B
+          affiliation: IRIF, CNRS
+        - name: Sunil Simon
+          track: B
+          affiliation: Indian Institute of Technology Kanpur
+        - name: A V Sreejith
+          track: B
+          affiliation: Indian Institute of Technology Goa
+        - name: S P Suresh
+          track: B
+          affiliation: Chennai Mathematical Institute
+  2026:
+    title: 46th Conference on Foundations of Software Technology and Theoretical Computer Science
+    deadlines:
+      - milestone: submission
+        at: 2026-07-04T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2026-07-11T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2026-09-15
+    when:
+      start: 2026-12-16
+      end: 2026-12-18
+    location: IIT Delhi, New Delhi, India
+    links:
+      - type: website
+        url: https://www.fsttcs.org.in/2026/
+      - type: source
+        url: https://www.fsttcs.org.in/2026/papers.php
+        label: Accepted papers
+    committees:
+      program:
+        - name: Jatin Batra
+          track: A
+          affiliation: Tata Institute of Fundamental Research Mumbai
+        - name: Prerona Chatterjee
+          track: A
+          affiliation: NISER, Bhubaneswar
+        - name: Sushmita Gupta
+          track: A
+          affiliation: The Institute of Mathematical Sciences (IMSc)
+        - name: Ishay Haviv
+          track: A
+          affiliation: The Academic College of Tel Aviv-Yaffo
+        - name: Rahul Jain
+          track: A
+          affiliation: National University of Singapore
+        - name: Karthik C. S.
+          track: A
+          affiliation: Rutgers University
+        - name: Ravishankar Krishnaswamy
+          track: A
+          affiliation: Microsoft Research India
+        - name: Akash Kumar
+          track: A
+          affiliation: IIT Bombay
+        - name: Gunjan Kumar
+          track: A
+          affiliation: IIT Kanpur
+        - name: Anand Louis
+          track: A
+          affiliation: IISc, Bengaluru
+        - name: Neeldhara Misra
+          track: A
+          affiliation: IIT Gandhinagar
+        - name: Siddharth Pritam
+          track: A
+          affiliation: Chennai Mathematical Institute
+        - name: Sanjukta Roy
+          track: A
+          affiliation: Indian Statistical Institute, Kolkata
+        - name: Swagato Sanyal
+          track: A
+          affiliation: University of Sheffield
+        - name: Ramprasad Saptharishi
+          role: chair
+          track: A
+          affiliation: Tata Institute of Fundamental Research Mumbai
+        - name: Rohit Vaish
+          track: A
+          affiliation: IIT Delhi
+        - name: Vinodchandran Variyam
+          track: A
+          affiliation: University of Nebraska-Lincoln
+        - name: Marc Vinyals
+          track: A
+          affiliation: University of Auckland
+        - name: Pei Wu
+          track: A
+          affiliation: The Pennsylvania State University
+        - name: S. Akshay
+          track: B
+          affiliation: IIT Bombay
+        - name: N. Balaji
+          track: B
+          affiliation: IIT Delhi
+        - name: Udi Boker
+          track: B
+          affiliation: Reichman University
+        - name: Mingshuai Chen
+          track: B
+          affiliation: Zhejiang University
+        - name: Deepak D'Souza
+          track: B
+          affiliation: Indian Institute of Science
+        - name: Mo Foughali
+          track: B
+          affiliation: IRIF
+        - name: Samir Genaim
+          track: B
+          affiliation: Complutense University of Madrid
+        - name: Amir Goharshady
+          track: B
+          affiliation: Gran Sasso Science Institute
+        - name: Ranjit Jhala
+          track: B
+          affiliation: University of California, San Diego
+        - name: Edon Kelmendi
+          track: B
+          affiliation: Queen Mary University London
+        - name: Z. Kincaid
+          track: B
+          affiliation: Princeton University
+        - name: Raghavan Komondoor
+          role: chair
+          track: B
+          affiliation: Indian Institute of Science
+        - name: S. Krishna
+          track: B
+          affiliation: IIT Bombay
+        - name: Kumar Madhukar
+          track: B
+          affiliation: IIT Delhi
+        - name: P. Madhusudan
+          track: B
+          affiliation: University of Illinois
+        - name: Alessio Mansutti
+          track: B
+          affiliation: IMDEA Software Institute
+        - name: Sayan Mukherjee
+          track: B
+          affiliation: IIT Bombay
+        - name: Pavithra Prabhakar
+          track: B
+          affiliation: Univ. of New Mexico
+        - name: Sumanth Prabhu
+          track: B
+          affiliation: Relyance AI
+        - name: Doron Peled
+          track: B
+          affiliation: Bar Ilan Univ
+        - name: Guillermo Perez
+          track: B
+          affiliation: University of Antwerp
+        - name: Srinivas Pinisetty
+          track: B
+          affiliation: IIT Bhubaneswar
+        - name: Cecilia Pradic
+          track: B
+          affiliation: Swansea University
+        - name: David Purser
+          track: B
+          affiliation: University of Liverpool
+        - name: Govind R
+          track: B
+          affiliation: Institute of Mathematical Sciences, Chennai
+        - name: Ocan Sankur
+          track: B
+          affiliation: ENS Rennes
+        - name: B. Srivathsan
+          track: B
+          affiliation: Chennai Mathematical Institute
+        - name: Kohei Suenaga
+          track: B
+          affiliation: Kyoto University
+        - name: Ashutosh Trivedi
+          track: B
+          affiliation: University of Colorado, Boulder
+        - name: James Worrell
+          role: chair
+          track: B
+          affiliation: University of Oxford
+    counts:
+      submissions:
+        overall:
+          accepted: 45

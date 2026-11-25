@@ -4,6 +4,36 @@ title: Workshop on Algorithm Engineering and Experiments
 topics:
   - algorithms
 editions:
+  1999:
+    title: 1st Workshop on Algorithm Engineering and Experiments
+    when:
+      start: 1999-01-15
+      end: 1999-01-16
+    location: Baltimore, Maryland, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-48518-X
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48518-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 42
+          accepted: 20
+    committees:
+      program:
+        - name: Richard Anderson
+        - name: Roberto Battiti
+        - name: Michael Goodrich
+          role: co-chair
+        - name: Giuseppe F. Italiano
+        - name: David S. Johnson
+        - name: David R. Karger
+        - name: Catherine C. McGeoch
+          role: co-chair
+        - name: Steven Skiena
+        - name: Roberto Tamassia
   2000:
     title: 2nd Workshop on Algorithm Engineering and Experiments
     deadlines:
@@ -42,10 +72,37 @@ editions:
         url: http://www.research.att.com/~alb/ALENEX01
       - type: website
         url: http://sigact.acm.org/~alenex01/ALENEX01.html
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-44808-X
     relationships:
       - type: after
         series: SODA
         edition: 2001
+    counts:
+      submissions:
+        overall:
+          submitted: 31
+          accepted: 15
+    committees:
+      program:
+        - name: Nina Amenta
+          affiliation: University of Texas, Austin
+        - name: Adam Buchsbaum
+          role: co-chair
+          affiliation: AT&T Labs – Research
+        - name: Rudolf Fleischer
+          affiliation: Hong Kong University of Science & Technology
+        - name: Lyle McGeoch
+          affiliation: Amherst College
+        - name: S. Muthukrishnan
+          affiliation: AT&T Labs – Research
+        - name: Jack Snoeyink
+          role: co-chair
+          affiliation: University of North Carolina, Chapel Hill
+        - name: Matt Stallmann
+          affiliation: North Carolina State University
+        - name: Dorothea Wagner
+          affiliation: Universität Konstanz
   2002:
     title: 4th Workshop on Algorithm Engineering and Experiments
     deadlines:
@@ -65,10 +122,42 @@ editions:
     links:
       - type: website
         url: http://cs.umd.edu/~mount/ALENEX02
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-45643-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45643-8/1
+        label: Proceedings front matter
     relationships:
       - type: after
         series: SODA
         edition: 2002
+    counts:
+      submissions:
+        overall:
+          submitted: 34
+          accepted: 15
+    committees:
+      program:
+        - name: Nancy Amato
+          affiliation: Texas A&M University
+        - name: Marshall Bern
+          affiliation: Xerox PARC
+        - name: Michael Goodrich
+          affiliation: University of California, Irvine
+        - name: Tom McCormick
+          affiliation: University of British Columbia
+        - name: Michael Mitzenmacher
+          affiliation: Harvard University
+        - name: David Mount
+          role: co-chair
+          affiliation: University of Maryland;
+        - name: Giri Narasimhan
+          affiliation: Florida International University
+        - name: Rajeev Raman
+          affiliation: University of Leicester
+        - name: Clifford Stein
+          role: co-chair
+          affiliation: Columbia University;
   2003:
     title: 5th Workshop on Algorithm Engineering and Experiments
     deadlines:
@@ -83,6 +172,8 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex03/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/alenex/2003
     relationships:
       - type: after
         series: SODA
@@ -103,6 +194,15 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex04
+      - type: proceedings
+        url: https://dblp.org/rec/conf/alenex/2004
+      - type: source
+        url: https://www.computational-geometry.org/old/mailing-lists/compgeom-announce/2003-December/000850.html
+        label: Accepted papers announced by the organizers
+    counts:
+      submissions:
+        overall:
+          accepted: 14
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -122,6 +222,35 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex05/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/alenex/2005
+      - type: source
+        url: https://home.cs.colorado.edu/~hal/alenex.pdf
+        label: Call for papers and program committee
+    committees:
+      program:
+        - name: David Applegate
+          affiliation: AT&T Labs – Research
+        - name: Ulrik Brandes
+          affiliation: University of Konstanz, Germany
+        - name: Camil Demetrescu
+          role: co-chair
+          affiliation: University of Rome “La Sapienza”, Italy
+        - name: Harold Gabow
+          affiliation: University of Colorado, Boulder
+        - name: Anil Maheshwari
+          affiliation: Carleton University, Canada
+        - name: Seth Pettie
+          affiliation: Max Planck Institute for Informatics, Germany
+        - name: Kirk Pruhs
+          affiliation: University of Pittsburgh
+        - name: Roberto Tamassia
+          role: co-chair
+          affiliation: Brown University
+        - name: Monique Teillaud
+          affiliation: INRIA, Sophia Antipolis, France
+        - name: Tandy Warnow
+          affiliation: University of Texas, Austin
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -141,6 +270,8 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex06/
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972863
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -165,6 +296,8 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex07/
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972870
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -188,6 +321,8 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex08/
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972887
     committees:
       program:
         - name: Ian Munro
@@ -233,6 +368,8 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex09/
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972894
     committees:
       program:
         - name: Susanne Albers
@@ -283,6 +420,8 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/analco10/
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972900
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -307,6 +446,8 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex11/
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972917
     topics: []
     relationships:
       - type: concurrent-with
@@ -315,3 +456,605 @@ editions:
       - type: before
         series: SODA
         edition: 2011
+  2012:
+    title: 14th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2012-01-16
+    location: The Westin Miyako, Kyoto, Japan
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972924
+      - type: source
+        url: https://doi.org/10.1145/2721893
+        label: Special issue introduction by the program chairs
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 15
+    committees:
+      program:
+        - name: David A. Bader
+          role: co-chair
+          affiliation: Georgia Institute of Technology, USA
+        - name: Petra Mutzel
+          role: co-chair
+          affiliation: Technische Universität Dortmund, Germany
+  2013:
+    title: 15th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2013-01-07
+    location: New Orleans, Louisiana, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972931
+  2014:
+    title: 16th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2014-01-05
+    location: Portland, Oregon, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611973198
+  2015:
+    title: 17th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2015-01-05
+    location: San Diego, CA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611973754
+  2016:
+    title: 18th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2016-01-10
+    location: Arlington, Virginia, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611974317
+  2017:
+    title: 19th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2017-01-17
+      end: 2017-01-18
+    location: Barcelona, Spain, Hotel Porta Fira
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611974768
+  2018:
+    title: 20th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2018-01-07
+      end: 2018-01-08
+    location: New Orleans, LA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611975055
+      - type: source
+        url: https://rasmuspagh.net/
+        label: Rasmus Pagh’s program committee service
+      - type: source
+        url: https://users.cs.utah.edu/~suresh/service.html
+        label: Suresh Venkatasubramanian’s program committee service
+    committees:
+      program:
+        - name: Rasmus Pagh
+          role: co-chair
+          affiliation: IT University of Copenhagen, Denmark
+        - name: Suresh Venkatasubramanian
+          role: co-chair
+          affiliation: University of Utah, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 19
+  2019:
+    title: 21st SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2019-01-07
+      end: 2019-01-08
+    location: San Diego, CA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611975499
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/alenex19/
+    committees:
+      program:
+        - name: Stephen Kobourov
+          role: co-chair
+          affiliation: University of Arizona, U.S.
+        - name: Henning Meyerhenke
+          role: co-chair
+          affiliation: Humboldt-Universität zu Berlin, Germany
+        - name: Aaron Archer
+          affiliation: Google, U.S.
+        - name: Maike Buchin
+          affiliation: Ruhr Universität Bochum, Germany
+        - name: Aydin Buluc
+          affiliation: Lawrence Berkeley National Laboratory, U.S.
+        - name: Markus Chimani
+          affiliation: Osnabrück University, Germany
+        - name: Pierluigi Crescenzi
+          affiliation: Università degli Studi di Firenze, Italy
+        - name: Yifan Hu
+          affiliation: Yahoo!, U.S.
+        - name: Yoichi Iwata
+          affiliation: National Institute of Informatics, Japan
+        - name: Juha Kärkkäinen
+          affiliation: University of Helsinki, Finland
+        - name: Ken-Ichi Kawarabayashi
+          affiliation: National Institute of Informatics, Japan
+        - name: Stefan Kratsch
+          affiliation: Humboldt-Universität zu Berlin, Germany
+        - name: Fredrik Manne
+          affiliation: University of Bergen, Norway
+        - name: Nicole Megow
+          affiliation: Universität Bremen, Germany
+        - name: Ulrich Meyer
+          affiliation: Goethe University Frankfurt, Germany
+        - name: Matthias Müller-Hannemann
+          affiliation: Martin-Luther-University Halle-Wittenberg, Germany
+        - name: Matthias Petri
+          affiliation: The University of Melbourne, Australia
+        - name: Sergey Pupyrev
+          affiliation: Facebook, U.S.
+        - name: Barna Saha
+          affiliation: University of Massachusetts, Amherst, U.S.
+        - name: Renato Werneck
+          affiliation: Amazon, U.S.
+  2020:
+    title: 22nd SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2020-01-05
+      end: 2020-01-06
+    location: Salt Lake City, UT, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611976007
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/alenex20/
+    committees:
+      program:
+        - name: Guy Blelloch
+          role: co-chair
+          affiliation: Carnegie Mellon University, U.S.
+        - name: Irene Finocchi
+          role: co-chair
+          affiliation: Sapienza University of Rome, Italy
+        - name: Rudolf Fleischer
+          affiliation: German University of Technology in Oman, Oman
+        - name: Loukas Georgiadis
+          affiliation: University of Ioannina, Greece
+        - name: Jakub Łącki
+          affiliation: Google, U.S.
+        - name: Hyeontaek Lim
+          affiliation: Google, U.S.
+        - name: Kamesh Madduri
+          affiliation: Pennsylvania State University, U.S.
+        - name: Andrea Marino
+          affiliation: University of Florence, Italy
+        - name: Petra Mutzel
+          affiliation: Technical University of Dortmund, Germany
+        - name: Gonzalo Navarro
+          affiliation: University of Chile, Chile
+        - name: Cynthia Phillips
+          affiliation: Sandia National Laboratories, U.S.
+        - name: Christian Schulz
+          affiliation: University of Vienna, Austria
+        - name: Nodari Sitchinava
+          affiliation: University of Hawaii at Manoa, U.S.
+        - name: Yihan Sun
+          affiliation: Carnegie Mellon University, U.S.
+        - name: Alexander van der Grinten
+          affiliation: Humboldt University of Berlin, Germany
+  2021:
+    title: 23rd SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2021-01-10
+      end: 2021-01-11
+    location: Online, hosted in Alexandria, Virginia, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611976472
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/alenex21/
+    committees:
+      program:
+        - name: Martin Farach-Colton
+          role: co-chair
+          affiliation: Rutgers University, U.S.
+        - name: Sabine Storandt
+          role: co-chair
+          affiliation: University of Konstanz, Germany
+        - name: Deepak Ajwani
+          affiliation: University College Dublin, Ireland
+        - name: Lars Arge
+          affiliation: Aarhus University, Denmark
+        - name: Aamir Cheema
+          affiliation: Monash University, Australia
+        - name: Alex Conway
+          affiliation: VMWare Research, U.S.
+        - name: Anne Driemel
+          affiliation: Universität Bonn, Germany
+        - name: Travis Gagie
+          affiliation: Dalhousie University, Canada
+        - name: Simon Gog
+          affiliation: Ebay, U.S.
+        - name: Inge Li Gørtz
+          affiliation: Technical University of Demark, Denmark
+        - name: Jyrki Katajainen
+          affiliation: University of Copenhagen, Denmark
+        - name: Frauke Liers
+          affiliation: University of Erlangen, Germany
+        - name: Ivanca Ljubic
+          affiliation: ESSEC Business School of Paris, France
+        - name: Samuel McCauley
+          affiliation: Williams College, U.S.
+        - name: André Nusser
+          affiliation: Max-Planck-Institut für Informatik, Germany
+        - name: Prashant Pandey
+          affiliation: Lawrence Livermore National Laboratory and University of California, Berkeley, U.S.
+        - name: Nadia Pisanti
+          affiliation: University of Pisa, Italy
+        - name: Solon Pissis
+          affiliation: Centrum Wiskunde & Informatica, Netherlands
+        - name: Simon Puglisi
+          affiliation: Academy of Finland, Finland
+        - name: Dennis Schieferdecker
+          affiliation: Apple Inc., U.S.
+        - name: Sinkha Singh
+          affiliation: Williams College, U.S.
+        - name: Markus Steinberger
+          affiliation: Graz University of Technology, Austria
+        - name: Tony Wirth
+          affiliation: University of Melbourne, Australia
+  2022:
+    title: 24th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2022-01-09
+      end: 2022-01-10
+    location: Online, hosted in Alexandria, Virginia, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611977042
+      - type: source
+        url: https://epubs.siam.org/doi/pdf/10.1137/1.9781611977042.fm
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 39
+          accepted: 17
+    committees:
+      program:
+        - name: Sanjukta Bhowmick
+        - name: David Bunde
+        - name: Danny Chen
+        - name: David Eppstein
+        - name: Stefan Funke
+        - name: Gramoz Goranci
+        - name: Christine Klymko
+        - name: Catherine McGeoch
+        - name: Nikos Parotsidis
+        - name: Sebastian Schlag
+        - name: Julian Shun
+        - name: Cliff Stein
+        - name: Gerth Stølting Brodal
+        - name: Darren Strash
+        - name: Marjan van den Akker
+        - name: Thomas van Dijk
+        - name: Bei Wang
+        - name: Prudence W. H. Wong
+        - name: Helen Xu
+        - name: Cynthia A. Phillips
+          role: co-chair
+        - name: Bettina Speckmann
+          role: co-chair
+  2023:
+    title: 25th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2023-01-22
+      end: 2023-01-23
+    location: Florence, Italy
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611977561
+      - type: source
+        url: https://epubs.siam.org/doi/pdf/10.1137/1.9781611977561.fm
+        label: Proceedings preface
+      - type: source
+        url: https://www.siam.org/conferences-events/past-event-archive/alenex23/
+        label: Conference archive and program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 47
+          accepted: 17
+    committees:
+      program:
+        - name: Ariful Azad
+        - name: Timo Bingmann
+        - name: Laxman Dhulipala
+        - name: Guilherme Dias da Fonseca
+        - name: Susana Ladra Gonzalez
+        - name: Michael Goodrich
+        - name: Juha Karkkainen
+        - name: Dominik Krupke
+        - name: Changwan Hong
+        - name: Jakub Lacki
+        - name: Quanquan Liu
+        - name: Giovanni Manzini
+        - name: Ulrich Meyer
+        - name: Christian Schulz
+        - name: Edgar Solomonik
+        - name: Kanat Tangwongsan
+        - name: Helen Xu
+        - name: Gonzalo Navarro
+          role: co-chair
+          affiliation: University of Chile, Chile
+        - name: Julian Shun
+          role: co-chair
+          affiliation: Massachusetts Institute of Technology, USA
+  2024:
+    title: 26th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2024-01-07
+      end: 2024-01-08
+    location: Alexandria, VA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611977929
+      - type: source
+        url: https://epubs.siam.org/doi/pdf/10.1137/1.9781611977929.fm
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 63
+          accepted: 17
+    committees:
+      program:
+        - name: Rezaul Chowdhury
+          role: co-chair
+        - name: Solon P. Pissis
+          role: co-chair
+        - name: Gerth Stølting Brodal
+          affiliation: Aarhus University, Denmark
+        - name: Alex Conway
+          affiliation: VMware Research Group, U.S.
+        - name: Matteo Frigo
+          affiliation: Google, U.S.
+        - name: Yan Gu
+          affiliation: University of California, Riverside, U.S.
+        - name: Tobias Heuer
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Dominik Kempa
+          affiliation: Stony Brook University, U.S.
+        - name: Florian Kurpicz
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Grigorios Loukides
+          affiliation: King's College, London, United Kingdom
+        - name: Kunsoo Park
+          affiliation: Seoul National University, South Korea
+        - name: Simon J. Puglisi
+          affiliation: University of Helsinki, Finland
+        - name: Jakub Radoszewski
+          affiliation: University of Warsaw and Samsung R&D Warsaw, Poland
+        - name: Harsha Simhadri
+          affiliation: Microsoft Research, India
+        - name: Yihan Sun
+          affiliation: University of California, Riverside, U.S.
+        - name: Jesmin Jahan Tithi
+          affiliation: Intel Labs, U.S.
+        - name: Renato Werneck
+          affiliation: Amazon, U.S.
+  2025:
+    title: 27th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2025-01-12
+      end: 2025-01-13
+    location: New Orleans, LA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611978339
+      - type: source
+        url: https://epubs.siam.org/doi/pdf/10.1137/1.9781611978339.fm
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 50
+          accepted: 17
+    committees:
+      program:
+        - name: Jonathan Berry
+          role: co-chair
+        - name: Kathrin Hanauer
+          role: co-chair
+        - name: Anne Benoit
+          affiliation: ENS Lyon - LIP, France
+        - name: Christina Boucher
+          affiliation: University of Florida, USA
+        - name: Maike Buchin
+          affiliation: Ruhr Universität Bochum, Germany
+        - name: David Bunde
+          affiliation: Knox College, USA
+        - name: Donatella Firmani
+          affiliation: Sapienza University, Italy
+        - name: Kasimir Gabert
+          affiliation: Sandia National Laboratories, USA
+        - name: Mahantesh Halappanavar
+          affiliation: Pacific Northwest National Laboratory, USA
+        - name: Stephen Kobourov
+          affiliation: University of Arizona, USA
+        - name: Jakub Łącki
+          affiliation: Google Research, USA
+        - name: Johannes Langguth
+          affiliation: Simula Research Laboratory, Norway
+        - name: Richard Peng
+          affiliation: Carnegie Mellon University, USA
+        - name: A. Erdem Sarıyüce
+          affiliation: University at Buffalo, USA
+        - name: Christian Schulz
+          affiliation: Heidelberg University, Germany
+        - name: Martin P. Seybold
+          affiliation: University of Vienna, Austria
+        - name: Sivan Toledo
+          affiliation: Tel Aviv University, Israel
+  2026:
+    title: 28th SIAM Symposium on Algorithm Engineering and Experiments
+    when:
+      start: 2026-01-11
+      end: 2026-01-12
+    location: Vancouver, BC, Canada
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611978957
+      - type: source
+        url: https://epubs.siam.org/doi/pdf/10.1137/1.9781611978957.fm
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 60
+          accepted: 18
+    committees:
+      program:
+        - name: Simon J. Puglisi
+          role: co-chair
+        - name: Nate Veldt
+          role: co-chair
+        - name: Aydin Buluc
+          affiliation: Lawrence Berkeley National Laboratory, U.S.
+        - name: Sarah Cannon
+          affiliation: Claremont McKenna College, U.S.
+        - name: Laxman Dhulipala
+          affiliation: University of Maryland, U.S.
+        - name: Jonas Ellert
+          affiliation: École Normale Supérieure Paris, France
+        - name: S. M. Ferdous
+          affiliation: Pacific Northwest National Laboratory, U.S.
+        - name: Assefaw Gebremedhin
+          affiliation: Washington State University, U.S.
+        - name: Yan Gu
+          affiliation: University of California, Riverside, U.S.
+        - name: Christian Komusiewicz
+          affiliation: University of Jena, Germany
+        - name: Quanquan C. Liu
+          affiliation: Princeton University, U.S.
+        - name: Joel Mackenzie
+          affiliation: University of Queensland, Australia
+        - name: Francesco Masillo
+          affiliation: Technical University Dortmund, Germany
+        - name: Prashant Pandey
+          affiliation: Northeastern University, U.S.
+        - name: Frank Sommer
+          affiliation: Technische Universität Wien, Austria
+        - name: Sabine Storandt
+          affiliation: University of Konstanz, Germany
+        - name: David Tench
+          affiliation: Lawrence Berkeley National Laboratory, U.S.
+        - name: Helen Xu
+          affiliation: Georgia Institute of Technology, U.S.
+  2027:
+    title: 29th SIAM Symposium on Algorithm Engineering and Experiments
+    deadlines:
+      - milestone: submission
+        at: 2026-07-20
+      - milestone: registration
+        at: 2026-12-21
+        tier: early
+    when:
+      start: 2027-01-24
+      end: 2027-01-25
+    location: Philadelphia, Pennsylvania, USA
+    links:
+      - type: website
+        url: https://www.siam.org/conferences-events/siam-conferences/alenex27/
+      - type: cfp
+        url: https://www.siam.org/conferences-events/siam-conferences/alenex27/submissions/
+      - type: source
+        url: https://alenex2027.hotcrp.com/users/pc
+        label: Program committee
+    committees:
+      program:
+        - name: Alberto Policriti
+          affiliation: University of Udine
+        - name: Alex Conway
+          affiliation: Cornell Tech
+        - name: Anthony Wirth
+          affiliation: The University of Sydney
+        - name: Christian Komusiewicz
+          affiliation: University of Jena
+        - name: Dominik Kempa
+          affiliation: Stony Brook University, USA
+        - name: Edgar Solomonik
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Ferdinando Cicalese
+          affiliation: University of Verona
+        - name: Florian Kurpicz
+          affiliation: University of Münster
+        - name: Frank Sommer
+          affiliation: Friedrich Schiller University Jena
+        - name: Giulio Ermanno Pibiri
+          affiliation: Università Ca' Foscari Venezia
+        - name: Gonzalo Navarro
+          affiliation: University of Chile
+        - name: Grigorios Loukides
+          affiliation: King's College London
+        - name: Hanna Komlós
+          affiliation: Max Planck Institute for Informatics
+        - name: Irene Finocchi
+          affiliation: Luiss University
+        - name: Jakub Łącki
+          affiliation: Google Research, New York
+        - name: Jeff Phillips
+          affiliation: University of Utah
+        - name: Joachim Gudmundsson
+          affiliation: The University of Sydney
+        - name: Johannes Fischer
+          affiliation: Technische Universität Dortmund
+        - name: Jouni Sirén
+          affiliation: UC Santa Cruz
+        - name: Kathrin Hanauer
+          affiliation: University of Vienna
+        - name: Kevin Buchin
+          affiliation: TU Dortmund, Department of Computer Science
+        - name: Kunihiko Sadakane
+          affiliation: University of Tokyo
+        - name: Martin Aumüller
+          affiliation: IT University of Copenhagen
+        - name: Matti Karppa
+          affiliation: University of Gothenburg / Chalmers University of Technology
+        - name: Meng He
+          affiliation: Dalhousie University
+        - name: Michael Dinitz
+          affiliation: Johns Hopkins University
+        - name: Nicola Prezza
+          affiliation: Ca' Foscari University, Venice, Italy
+        - name: Paweł Gawrychowski
+          affiliation: University of Wrocław
+        - name: Philip Bille
+          role: co-chair
+          affiliation: DTU Compute
+        - name: Quanquan Liu
+          role: co-chair
+          affiliation: Yale University
+        - name: Rossano Venturini
+          affiliation: University Of Pisa
+        - name: S M Ferdous
+          affiliation: University of North Carolina at Charlotte
+        - name: Sabine Storandt
+          affiliation: University of Konstanz
+        - name: Shikha Singh
+          affiliation: Williams College
+        - name: Solon Pissis
+          affiliation: CWI
+        - name: Wolfgang Mulzer
+          affiliation: Freie Universität Berlin
+        - name: Xiaojun Dong
+          affiliation: Category Labs
+        - name: Zsuzsanna Liptak
+          affiliation: University of Verona

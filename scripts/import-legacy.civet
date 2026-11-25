@@ -311,9 +311,9 @@ registrationCounts := (text, report) ->
       else
         counts.total = +value
       continue
-    if audience := /^(?:early |late )?(students?|regular|full|faculty|invited|other)(?: (early|late))?$/i.exec(annotation)
+    if audience := /^(?:early |late )?(students?|regular|normal|full|faculty|invited|other)(?: (early|late))?$/i.exec(annotation)
       if !/\b(?:early|late)\b/i.test(annotation)
-        key := audience[1].toLowerCase().replace(/^students$/, 'student')
+        key := audience[1].toLowerCase().replace(/^students$/, 'student').replace(/^normal$/, 'regular')
         byAudience := counts.byAudience ??= {}
         if Object.hasOwn(byAudience, key)
           report(item, 'Duplicate registration count for this audience')

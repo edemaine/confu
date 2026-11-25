@@ -13,6 +13,8 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1444
+      - type: proceedings
+        url: https://doi.org/10.1007/BFb0053958
     committees:
       program:
         - name: Ed Coffman
@@ -56,6 +58,8 @@ editions:
         url: http://cuiwww.unige.ch/~approx-random
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1671
+      - type: proceedings
+        url: https://doi.org/10.1007/b72324
     committees:
       program:
         - name: Dorit Hochbaum
@@ -103,6 +107,8 @@ editions:
         url: http://www.mpi-sb.mpg.de/~conf2000/approx2000/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1913
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-44436-X
     committees:
       program:
         - name: Klaus Jansen
@@ -149,6 +155,8 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2129
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-44666-4
     plenary:
       - name: Michel Goemans
       - name: Russell Impagliazzo
@@ -198,6 +206,8 @@ editions:
         url: http://sigact.acm.org/~approx02/APPROX2002.html
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2462
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-45753-4
     committees:
       program:
         - name: Giorgio Ausiello
@@ -244,6 +254,8 @@ editions:
         url: http://www.cs.princeton.edu/random-approx/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2764
+      - type: proceedings
+        url: https://doi.org/10.1007/b11961
     committees:
       program:
         - name: Sanjeev Arora
@@ -286,6 +298,8 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3122
+      - type: proceedings
+        url: https://doi.org/10.1007/b99805
     plenary:
       - name: Madhu Sudan
       - name: Vijay Vazirani
@@ -331,6 +345,8 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx/2005/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3624
+      - type: proceedings
+        url: https://doi.org/10.1007/11538462
     committees:
       program:
         - name: Matthew Andrews
@@ -373,6 +389,8 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx/2006/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=4110
+      - type: proceedings
+        url: https://doi.org/10.1007/11830924
     plenary:
       - name: Nick Wormald
       - name: Johan Håstad
@@ -418,6 +436,11 @@ editions:
         url: http://cui.unige.ch/tcs/random-approx/
       - type: website
         url: http://www.easychair.org/APPROX2007/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-74208-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-74208-1/1
+        label: Proceedings front matter
     plenary:
       - name: Sanjeev Khanna
       - name: Rocco Servedio
@@ -448,6 +471,11 @@ editions:
       - type: sibling
         series: RANDOM
         edition: 2007
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 21
   2008:
     title: 11th International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
     deadlines:
@@ -467,6 +495,11 @@ editions:
     links:
       - type: website
         url: http://cui.unige.ch/tcs/random-approx/2008/index.php
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-85363-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-85363-3/1
+        label: Proceedings front matter
     committees:
       program:
         - name: Matthew Andrews
@@ -489,6 +522,11 @@ editions:
       - type: sibling
         series: RANDOM
         edition: 2008
+    counts:
+      submissions:
+        overall:
+          submitted: 42
+          accepted: 20
   2009:
     title: 12th International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
     deadlines:
@@ -505,10 +543,50 @@ editions:
     links:
       - type: website
         url: http://cui.unige.ch/tcs/random-approx/2009/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-03685-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-03685-9/1
+        label: Proceedings front matter
     relationships:
       - type: sibling
         series: RANDOM
         edition: 2009
+    counts:
+      submissions:
+        overall:
+          submitted: 56
+          accepted: 25
+    committees:
+      program:
+        - name: Nikhil Bansal
+          affiliation: IBM T. J. Watson Research Center
+        - name: Ziv Bar-Yossef
+          affiliation: Google
+        - name: Artur Czumaj
+          affiliation: University of Warwick
+        - name: Michel Goemans
+          affiliation: MIT
+        - name: Sudipto Guha
+          affiliation: University of Pennsylvania
+        - name: Magnus Halldorsson
+          affiliation: Reykjavik University
+        - name: Dorit Hochbaum
+          affiliation: University of California, Berkeley
+        - name: Elias Koutsoupias
+          affiliation: University of Athens
+        - name: Robert Krauthgamer
+          affiliation: Weizmann Institute of Science
+        - name: Ravi Kumar
+          affiliation: Yahoo! Research
+        - name: Lap Chi Lau
+          affiliation: Chinese University of Hong Kong
+        - name: Tim Roughgarden
+          affiliation: Stanford University
+        - name: Bruce Shepherd
+          affiliation: McGill University
+        - name: Tami Tamir
+          affiliation: The Interdisciplinary Center, Herzliya
   2010:
     title: 13th International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
     deadlines:
@@ -525,6 +603,11 @@ editions:
     links:
       - type: website
         url: http://cui.unige.ch/tcs/random-approx/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-15369-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-15369-3/1
+        label: Proceedings front matter
     committees:
       program:
         - name: Chandra Chekuri
@@ -564,3 +647,882 @@ editions:
       - type: sibling
         series: RANDOM
         edition: 2010
+    counts:
+      submissions:
+        overall:
+          submitted: 66
+          accepted: 28
+  2011:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2011-08-17
+      end: 2011-08-19
+    location: Princeton, NJ, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-22935-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-22935-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 66
+          accepted: 29
+    committees:
+      program:
+        - name: Julia Chuzhoy
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Naveen Garg
+          affiliation: Indian Institute of Technology, India
+        - name: Michel Goemans
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Fabrizio Grandoni
+          affiliation: Università di Roma Tor Vergata, Italy
+        - name: Anupam Gupta
+          affiliation: Carnegie Mellon University, USA
+        - name: Prahladh Harsha
+          affiliation: Tata Institute of Fundamental Research, India
+        - name: Satoru Iwata
+          affiliation: Kyoto University, Japan
+        - name: Philip Klein
+          affiliation: Brown University, USA
+        - name: Robert Krauthgamer
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Kamesh Munagala
+          affiliation: The University of Pennsylvania, USA
+        - name: Zeev Nutov
+          affiliation: The Open University of Israel
+        - name: R. Ravi
+          role: chair
+          affiliation: Carnegie Mellon University
+        - name: Guido Schaefer
+          affiliation: Centrum Wiskunde & Informatica
+        - name: Chaitanya Swamy
+          affiliation: University of Waterloo, Canada
+        - name: Kunal Talwar
+          affiliation: Microsoft Research Silicon Valley, USA
+        - name: Gerhard Woeginger
+          affiliation: Eindhoven University of Technology
+  2012:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2012-08-15
+      end: 2012-08-17
+    location: Cambridge, MA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-32512-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-32512-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 70
+          accepted: 28
+    committees:
+      program:
+        - name: Alexandr Andoni
+          affiliation: Microsoft Research Silicon Valley, USA
+        - name: Yossi Azar
+          affiliation: Blavatnik School of Computer Science, Israel
+        - name: Shuchi Chawla
+          affiliation: University of Wisconsin, Madison
+        - name: Anupam Gupta
+          role: chair
+          affiliation: Carnegie Mellon University
+        - name: Sariel Har-Peled
+          affiliation: University of Illinois, USA
+        - name: Jochen Koenemann
+          affiliation: University of Waterloo, Canada
+        - name: Amit Kumar
+          affiliation: Indian Institute of Technology, India
+        - name: Lap Chi Lau
+          affiliation: Chinese University of Hong Kong, Hong Kong
+        - name: Konstantin Makarychev
+          affiliation: Microsoft Research, USA
+        - name: Monaldo Mastrolilli
+          affiliation: IDSIA, Switzerland
+        - name: Dana Moshkovitz
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Rene Sitters
+          affiliation: Vrije Universiteit, The Netherlands
+        - name: David Steurer
+          affiliation: Microsoft Research, USA
+        - name: Kunal Talwar
+          affiliation: Microsoft Research Silicon Valley, USA
+        - name: Jan Vondrak
+          affiliation: IBM Almadan Research Center, USA
+        - name: Lisa Zhang
+          affiliation: Bell Laboratories, USA
+  2013:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2013-08-21
+      end: 2013-08-23
+    location: Berkeley, CA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-40328-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-40328-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 46
+          accepted: 23
+    committees:
+      program:
+        - name: Nikhil Bansal
+          affiliation: Eindhoven University, The Netherlands
+        - name: Chandra Chekuri
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: Eden Chlamtáč
+          affiliation: Ben-Gurion University, Israel
+        - name: Nikhil Devanur
+          affiliation: Microsoft Research Redmond, USA
+        - name: Uriel Feige
+          affiliation: Weizmann Institute, Israel
+        - name: Claire Mathieu
+          affiliation: Brown University, USA
+        - name: Ankur Moitra
+          affiliation: Institute of Advanced Study, Princeton, USA
+        - name: Yuval Rabani
+          affiliation: Hebrew University, Israel
+        - name: Prasad Raghavendra
+          role: chair
+          affiliation: University of California, Berkeley, USA
+        - name: Roy Schwartz
+          affiliation: Microsoft Research Redmond, USA
+        - name: Mohit Singh
+          affiliation: Microsoft Research Redmond, USA
+        - name: Ola Svensson
+          affiliation: École Polytechnique Fédéral de
+        - name: MohammadTaghi Hajiaghayi
+          affiliation: University of Maryland, College Park, USA
+        - name: Madhur Tulsiani
+          affiliation: Toyota Technical Institute Chicago, USA
+        - name: Rico Zenklusen
+          affiliation: John Hopkins University, USA
+  2014:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2014-09-04
+      end: 2014-09-06
+    location: Barcelona, Spain
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-28
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2014.i
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 64
+          accepted: 31
+    committees:
+      program:
+        - name: Niv Buchbinder
+          affiliation: Tel Aviv University, Israel
+        - name: Deeparnab Chakrabarty
+          affiliation: Microsoft Research, India
+        - name: Siu On Chan
+          affiliation: Microsoft Research UC, Berkeley, USA
+        - name: Shuchi Chawla
+          affiliation: University of Washington, USA
+        - name: Eden Chlamtac
+          affiliation: Princeton University, USA
+        - name: Nikhil R. Devanur
+          role: chair
+        - name: Alina Ene
+          affiliation: Princeton University, USA
+        - name: Konstantinos Georgiu
+          affiliation: University of Waterloo, Canada
+        - name: Telikepalli Kavitha
+          affiliation: Indian Institute of Science, Bangalore, India
+        - name: Ken Ichi Kawarabayashi
+          affiliation: National Institute of Informatics, Tokyo, Japan
+        - name: Jochen Koenemann
+          affiliation: University of Waterloo, Canada
+        - name: Amit Kumar
+          affiliation: Indian Institute of Technology, New Delhi, India
+        - name: Konstantin Makarychev
+          affiliation: Microsoft Research, Redmond, USA
+        - name: Debmalya Panigrahi
+          affiliation: Duke University, USA
+        - name: Thomas Rothvoss
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Barna Saha
+          affiliation: AT&T Shannon Research Laboratory, New Jersey
+        - name: Bruce Shepherd
+          affiliation: McGill University Montreal, Canada
+        - name: Aravind Srinvasan
+          affiliation: University of Maryland, USA
+        - name: David Williamson
+          affiliation: Cornell University, USA
+  2015:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2015-08-24
+      end: 2015-08-26
+    location: Princeton, USA
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-939897-89-7
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-40
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2015.i
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 61
+          accepted: 26
+    committees:
+      program:
+        - name: Parinya Chalermsook
+          affiliation: Max-Planck Institute for Informatics, Germany
+        - name: Michael Dinitz
+          affiliation: Johns Hopkins University, USA
+        - name: Naveen Garg
+          role: chair
+        - name: Fabrizio Grandoni
+          affiliation: IDSIA, Switzerland
+        - name: Sungjin Im
+          affiliation: University of California at Merced, USA
+        - name: Amit Kumar
+          affiliation: Indian Institute of Technology, India
+        - name: Lap Chi Lau
+          affiliation: The Chinese University of Hong Kong, Hong Kong
+        - name: Nicole Megow
+          affiliation: TU Berlin, Germany
+        - name: Harald Raecke
+          affiliation: Technische Universität München, Germany
+        - name: Rishi Saket
+          affiliation: IBM Research, USA
+        - name: Piotr Sankowski
+          affiliation: Warsaw University, Poland
+        - name: Roy Schwarz
+          affiliation: Princeton University, USA
+        - name: René Sitters
+          affiliation: University Amsterdam, The Netherlands
+        - name: David Steurer
+          affiliation: Cornell University, USA
+        - name: Chaitanya Swamy
+          affiliation: University of Waterloo, Canada
+        - name: Andreas Wiese
+          affiliation: Max-Planck Institute for Informatics, Germany
+  2016:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2016-09-07
+      end: 2016-09-09
+    location: Paris, France
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-018-7
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-60
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2016.0
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 40
+          accepted: 20
+    committees:
+      program:
+        - name: Anna Adamaszek
+          affiliation: University of Copenhagen, Denmark
+        - name: Anne Driemel
+          affiliation: TU Eindhoven, The Netherlands
+        - name: Lee-Ad Gottlieb
+          affiliation: Ariel University, USA
+        - name: Varun Kanade
+          affiliation: University of Oxford, United Kingdom
+        - name: Nitish Korula
+          affiliation: Google Research, USA
+        - name: Stefano Leonardi
+          affiliation: Sapienza University of Rome, Italy
+        - name: Daniel Lokshtanov
+          affiliation: University of Bergen, Norway
+        - name: Nicole Megow
+          affiliation: Technische Universität München, Germany
+        - name: Tobias Moemke
+          affiliation: Universität des Saarlandes, Germany
+        - name: Shayan Oveis Gharan
+          affiliation: University of Washington, USA
+        - name: Debmalya Panigrahi
+          affiliation: Duke University, USA
+        - name: Richard Peng
+          affiliation: Georgia Institute of Technology, USA
+        - name: Ely Porat
+          affiliation: Bar-Ilan University, Israel
+        - name: Adi Rosén
+          affiliation: Université Paris Diderot - Paris 7, France
+        - name: Adrian Vetta
+          affiliation: McGill University, Canada
+        - name: Rico Zenklusen
+          affiliation: ETH Zurich, Switzerland
+  2017:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2017-08-16
+      end: 2017-08-18
+    location: Berkeley, CA, USA
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-044-6
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-81
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2017.0
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 60
+          accepted: 22
+    committees:
+      program:
+        - name: Nikhil Bansal
+          affiliation: Technische Universiteit Eindhoven, The Netherlands
+        - name: Siu On Chan
+          affiliation: The Chinese University of Hong Kong, Hong Kong
+        - name: Moses Charikar
+          affiliation: Stanford University, USA
+        - name: Michel Goemans
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Venkatesan Guruswami
+          affiliation: Carnegie Mellon University, USA
+        - name: Sungjin Im
+          affiliation: University of California at Merced, USA
+        - name: Sanjeev Khanna
+          affiliation: University of Pennsylvania, USA
+        - name: Jochen Koenemann
+          affiliation: University of Waterloo, Canada
+        - name: Shi Li
+          affiliation: University at Buffalo, USA
+        - name: Nicole Megow
+          affiliation: Universität Bremen, Germany
+        - name: Viswanath Nagarajan
+          affiliation: University of Michigan, USA
+        - name: Laura Sanità
+          affiliation: University of Waterloo, Canada
+        - name: Ola Svensson
+          affiliation: École Polytechnique Fédérale de Lausanne, Switzerland
+        - name: Seeun William Umboh
+          affiliation: Eindhoven University of Technology, The Netherlands
+        - name: David Williamson
+          role: chair
+        - name: Anke van Zuylen
+          affiliation: College of William & Mary, USA
+  2018:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2018-08-20
+      end: 2018-08-22
+    location: Princeton, NJ, USA
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-085-9
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-116
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2018.0
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 50
+          accepted: 28
+    committees:
+      program:
+        - name: Alina Ene
+          affiliation: Boston University, USA
+        - name: Fabrizio Grandoni
+          affiliation: IDSIA, Swiss
+        - name: Anupam Gupta
+          affiliation: Carnegie Mellon University, USA
+        - name: Pravesh Kothari
+          affiliation: Princeton University, USA and the Institute for Advanced
+        - name: Lap Chi Lau
+          affiliation: University of Waterloo, Canada
+        - name: Euiwoong Lee
+          affiliation: Simons Institute, USA
+        - name: James Lee
+          affiliation: University of Washington, USA
+        - name: Yury Makarychev
+          affiliation: Toyota Technological Institute at Chicago, USA
+        - name: Neil Olver
+          affiliation: Vrije Universiteit Amsterdam, The Netherlands
+        - name: Yuval Rabani
+          affiliation: the Hebrew University of Jerusalem, Israel
+        - name: Roy Schwartz
+          affiliation: Institute of Technology, Israel
+        - name: Noah Stephens-Davidowitz
+          affiliation: Princeton University, USA
+        - name: David Steurer
+          role: chair
+        - name: Inbal Talgam-Cohen
+          affiliation: Institute of Technology, Israel
+        - name: Aravindan Vijayaraghavan
+          affiliation: Northwestern University, USA
+        - name: Justin Ward
+          affiliation: Queen Mary University of London, United Kingdom
+        - name: Tony Wirth
+          affiliation: University of Melbourne, Australia
+        - name: Grigory Yaroslavtsev
+          affiliation: Indiana University Bloomington, USA
+  2019:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2019-09-20
+      end: 2019-09-22
+    location: Massachusetts Institute of Technology, Cambridge, MA, USA
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-125-2
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-145
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX-RANDOM.2019.0
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 66
+          accepted: 33
+    committees:
+      program:
+        - name: Nima Anari
+          affiliation: Stanford University
+        - name: Kristóf Bérczi
+          affiliation: Eötvös University, Budapest
+        - name: Deeparnab Chakrabarty
+          affiliation: Dartmouth College
+        - name: Karthekeyan Chandrasekaran
+          affiliation: University of Illinois, Urbana-Champaign
+        - name: Michael Dinitz
+          affiliation: Johns Hopkins University
+        - name: Leah Epstein
+          affiliation: University of Haifa
+        - name: Samuel Fiorini
+          affiliation: Université libre de Bruxelles
+        - name: Swati Gupta
+          affiliation: Georgia Institute of Technology
+        - name: Bundit Laekhanukit
+          affiliation: Shanghai University of Finance and Economics
+        - name: Joseph SeffiNaor
+          affiliation: Technion
+        - name: Huy Lê Nguỹên
+          affiliation: Northeastern University
+        - name: Kanstantsin Pashkovich
+          affiliation: University of Ottawa
+        - name: Barna Saha
+          affiliation: University of Massachusetts Amherst
+        - name: Bruce Shepherd
+          affiliation: University of British Columbia
+        - name: David B. Shmoys
+          affiliation: Cornell University
+        - name: He Sun
+          affiliation: University of Edinburgh
+        - name: László A. Végh
+          role: chair
+          affiliation: London School of Economics and Political Science
+  2020:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2020-08-17
+      end: 2020-08-19
+    location: Online
+    links:
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-164-1
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-176
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2020.0
+        label: Proceedings preface
+      - type: source
+        url: https://randomconference.com/
+        label: Conference history
+    counts:
+      submissions:
+        overall:
+          submitted: 67
+          accepted: 34
+    committees:
+      program:
+        - name: Nikhil Bansal
+          affiliation: CWI & TU Eindhoven
+        - name: Jarosław Byrka
+          role: chair
+          affiliation: University of Wrocław
+        - name: Andreas Emil Feldmann
+          affiliation: Charles University in Prague
+        - name: Naveen Garg
+          affiliation: IIT Delhi
+        - name: Anupam Gupta
+          affiliation: Carnegie Mellon
+        - name: Pasin Manurangsi
+          affiliation: Google Research
+        - name: Evangelos Markakis
+          affiliation: AUEB, Athens
+        - name: Nicole Megow
+          affiliation: University of Bremen
+        - name: Marcin Mucha
+          affiliation: University of Warsaw
+        - name: Harald Räcke
+          affiliation: TU Munich
+        - name: Laura Sanità
+          affiliation: TU Eindhoven & University of Waterloo
+        - name: Chaitanya Swamy
+          affiliation: University of Waterloo
+        - name: Jakub Tarnawski
+          affiliation: Microsoft Research
+        - name: Anke van Zuylen
+          affiliation: William and Mary
+        - name: David Williamson
+          affiliation: Cornell University
+  2021:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    deadlines:
+      - milestone: submission
+        at: 2021-05-04T15:00:00-07:00
+      - milestone: notification
+        at: 2021-06-23
+      - milestone: camera-ready
+        at: 2021-07-12
+    when:
+      start: 2021-08-16
+      end: 2021-08-18
+    location: Online
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-207-5
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-207
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2021.0
+        label: Proceedings preface
+      - type: source
+        url: https://randomconference.com/
+        label: Conference history
+      - type: cfp
+        url: https://approxconference.com/wp-content/uploads/2021/03/randomapprox2021cfpn-1.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 62
+          accepted: 27
+    committees:
+      program:
+        - name: Umang Bhaskar
+          affiliation: Tata Institute of Fundamental research
+        - name: Gwenaël Joret
+          affiliation: Université libre de Bruxelles
+        - name: Naonori Kakimura
+          affiliation: Keio University
+        - name: Jochen Könemann
+          affiliation: University of Waterloo
+        - name: Michael Lampis
+          affiliation: University of Paris Dauphine
+        - name: Shi Li
+          affiliation: University at Buffalo
+        - name: Tobias Mömke
+          affiliation: University of Augsburg
+        - name: Viswanath Nagarajan
+          affiliation: University of Michigan
+        - name: Jesper Nederlof
+          affiliation: Utrecht University
+        - name: Alantha Newman
+          affiliation: University of Grenoble
+        - name: Debmalya Panigrahi
+          affiliation: Duke University
+        - name: Marcin Pilipczuk
+          affiliation: University of Warsaw
+        - name: Laura Sanità
+          role: chair
+          affiliation: TU Eindhoven
+        - name: Guido Schäfer
+          affiliation: CWI & University of Amsterdam
+        - name: Martin Skutella
+          affiliation: TU Berlin
+        - name: Andreas Wiese
+          affiliation: University of Chile
+  2022:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2022-09-19
+      end: 2022-09-21
+    location: Online, hosted by the University of Illinois Urbana-Champaign
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-249-5
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-245
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2022.0
+        label: Proceedings preface
+      - type: source
+        url: https://randomconference.com/
+        label: Conference history
+    counts:
+      submissions:
+        overall:
+          submitted: 46
+          accepted: 24
+    committees:
+      program:
+        - name: Nikhil Bansal
+          affiliation: University of Michigan
+        - name: Deeparnab Chakrabarty
+          affiliation: Dartmouth College
+        - name: Parinya Chalermsook
+          affiliation: Aalto University
+        - name: Karthekeyan Chandrasekaran
+          affiliation: UIUC
+        - name: Moses Charikar
+          affiliation: Stanford University
+        - name: Zachary Friggstad
+          affiliation: University of Alberta
+        - name: Sungjin Im
+          affiliation: UC, Merced
+        - name: Thomas Kesselheim
+          affiliation: University of Bonn
+        - name: Ravishankar Krishnaswamy
+          affiliation: Microsoft Research India
+        - name: Pasin Manurangsi
+          affiliation: Google Research
+        - name: Neil Olver
+          affiliation: London School of Economics and Political Science
+        - name: Vera Traub
+          affiliation: ETH Zurich
+        - name: Seeun William Umboh
+          affiliation: The University of Sydney
+        - name: Jan Vondrak
+          affiliation: Stanford University
+        - name: Rico Zenklusen
+          affiliation: ETH Zurich
+  2023:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2023-09-11
+      end: 2023-09-13
+    location: Atlanta, Georgia, USA
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-296-9
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-275
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2023.0
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 62
+          accepted: 28
+    committees:
+      program:
+        - name: Marcin Bieńkowski
+          affiliation: University of Wrocław
+        - name: Yuri Faenza
+          affiliation: Columbia University
+        - name: Chien-Chung Huang
+          affiliation: École Normale Supérieure
+        - name: Sami Davies
+          affiliation: Northwestern University
+        - name: Naveen Garg
+          affiliation: Indian Institute of Technology Delhi
+        - name: Anupam Gupta
+          affiliation: Carnegie Mellon University
+        - name: Arindam Khan
+          affiliation: Indian Institute of Science
+        - name: Nicole Megow
+          affiliation: University of Bremen
+        - name: Seffi Naor
+          affiliation: Technion
+        - name: Britta Peis
+          affiliation: RWTH Aachen University
+        - name: Lars Rohwedder
+          affiliation: Maastricht University
+        - name: Melanie Schmidt
+          affiliation: Heinrich Heine University Düsseldorf
+        - name: David Shmoys
+          affiliation: Cornell University
+        - name: Mohit Singh
+          affiliation: Georgia Institute of Technology
+        - name: Tami Tamir
+          affiliation: Reichman University
+  2024:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2024-08-28
+      end: 2024-08-30
+    location: London School of Economics, London, UK
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-348-5
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-317
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2024.0
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 58
+          accepted: 30
+    committees:
+      program:
+        - name: Susanne Albers
+          affiliation: Technical University of Munich
+        - name: Keerti Choudhary
+          affiliation: Indian Institute of Technology Delhi
+        - name: Debarati Das
+          affiliation: Pennsylvania State University
+        - name: Thomas Erlebach
+          affiliation: Durham University
+        - name: Zhiyi Huang
+          affiliation: University of Hong Kong
+        - name: Sanjeev Khanna
+          affiliation: University of Pennsylvania
+        - name: Amit Kumar
+          affiliation: Indian Institute of Technology Delhi
+        - name: Euiwoong Lee
+          affiliation: University of Michigan
+        - name: Roie Levin
+          affiliation: Rutgers University
+        - name: Anand Louis
+          affiliation: Indian Institute of Science Bangalore
+        - name: Julián Mestre
+          affiliation: University of Sydney
+        - name: Sahil Singla
+          affiliation: Georgia Institute of Technology
+        - name: Thomas Rothvoss
+          affiliation: University of Washington
+        - name: José Verschae
+          affiliation: Pontificia Universidad Católica de Chile
+        - name: Erik Waingarten
+          affiliation: University of Pennsylvania
+        - name: David Wajc
+          affiliation: Technion–Israel Institute of Technology
+  2025:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    when:
+      start: 2025-08-11
+      end: 2025-08-13
+    location: Berkeley, CA, USA
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-397-3
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-353
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2025.0
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 46
+          accepted: 27
+    committees:
+      program:
+        - name: Yotam Dikstein
+          affiliation: Institute for Advanced Study
+        - name: Michael Dinitz
+          affiliation: Johns Hopkins University
+        - name: Alina Ene
+          role: chair
+        - name: D Ellis Hershkowitz
+          affiliation: Brown University
+        - name: Billy Jin
+          affiliation: University of Chicago
+        - name: Nathan Klein
+          affiliation: Boston University
+        - name: Jochen Koenemann
+          affiliation: University of Waterloo
+        - name: Jason Li
+          affiliation: Carnegie Mellon University
+        - name: Quanquan Liu
+          affiliation: Yale University
+        - name: Viswanath Nagarajan
+          affiliation: University of Michigan
+        - name: Martin Naegele
+          affiliation: ETH Zurich
+        - name: Zihan Tan
+          affiliation: Rutgers University
+        - name: Vera Traub
+          affiliation: ETH Zurich
+        - name: Laura Vargas Koch
+          affiliation: RWTH Aachen University
+        - name: Samson Zhou
+          affiliation: Texas A&M University
+  2026:
+    title: International Workshop on Approximation Algorithms for Combinatorial Optimization Problems
+    deadlines:
+      - milestone: submission
+        at: 2026-05-06T23:59:00-12:00
+      - milestone: notification
+        at: 2026-06-25
+      - milestone: camera-ready
+        at: 2026-07-12
+    when:
+      start: 2026-08-19
+      end: 2026-08-21
+    location: Boston University, Boston, Massachusetts, USA
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-449-9
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-392
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2026.0
+        label: Proceedings preface
+      - type: source
+        url: https://randomconference.com/
+        label: Conference history
+      - type: website
+        url: https://cs-people.bu.edu/aene/approxrandom2026/
+    counts:
+      submissions:
+        overall:
+          submitted: 75
+          accepted: 30
+    committees:
+      program:
+        - name: Kristóf Bérczi
+          affiliation: Eötvös Loránd University
+        - name: Karthekeyan Chandrasekaran
+          affiliation: University of Illinois, Urbana–Champaign
+        - name: Leah Epstein
+          affiliation: University of Haifa
+        - name: Arindam Khan
+          affiliation: Indian Institute of Science
+        - name: Euiwoong Lee
+          affiliation: University of Michigan
+        - name: Shi Li
+          affiliation: Nanjing University
+        - name: Konstantin Makarychev
+          affiliation: Northwestern University
+        - name: Ben Moseley
+          affiliation: Carnegie Mellon University
+        - name: Alantha Newman
+          affiliation: University of Grenoble Alpes
+        - name: Neil Olver
+          affiliation: London School of Economics
+        - name: Mohammad Salavatipour
+          affiliation: University of Alberta
+        - name: Guido Schäfer
+          affiliation: CWI, Amsterdam
+        - name: Roy Schwartz
+          affiliation: Technion – Israel Institute of Technology
+        - name: Mohit Singh
+          role: chair
