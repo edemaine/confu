@@ -4,8 +4,71 @@ title: Algorithms and Data Structures Symposium
 topics:
   - algorithms
 editions:
+  1989:
+    title: 1st Algorithms and Data Structures Symposium
+    when:
+      start: 1989-08-17
+      end: 1989-08-19
+    location: Ottawa, Canada
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-51542-9
+  1991:
+    title: 2nd Algorithms and Data Structures Symposium
+    when:
+      start: 1991-08-14
+      end: 1991-08-16
+    location: Ottawa, Canada
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/BFb0028243
+    counts:
+      submissions:
+        overall:
+          submitted: 107
+          accepted: 37
+  1993:
+    title: 3rd Algorithms and Data Structures Symposium
+    when:
+      start: 1993-08-11
+      end: 1993-08-13
+    location: Montréal, Canada
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-57155-8
+    counts:
+      submissions:
+        overall:
+          submitted: 165
+          accepted: 52
+  1995:
+    title: 4th Algorithms and Data Structures Symposium
+    when:
+      start: 1995-08-16
+      end: 1995-08-18
+    location: Kingston, Ontario, Canada
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-60220-8
+    counts:
+      submissions:
+        overall:
+          submitted: 121
+          accepted: 40
   1997:
     title: 1997 Workshop on Algorithms and Data Structures
+    when:
+      start: 1997-08-06
+      end: 1997-08-08
+    location: Halifax, Nova Scotia, Canada
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-63307-3
+    counts:
+      submissions:
+        overall:
+          submitted: 81
+          accepted: 37
   1999:
     title: 1999 Workshop on Algorithms and Data Structures
     deadlines:
@@ -22,10 +85,17 @@ editions:
     links:
       - type: website
         url: http://www.scs.carleton.ca/~wads/
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-48447-7
     relationships:
       - type: after
         series: CCCG
         edition: 1999
+    counts:
+      submissions:
+        overall:
+          submitted: 71
+          accepted: 32
   2001:
     title: 7th Workshop on Algorithms and Data Structures
     deadlines:
@@ -45,6 +115,8 @@ editions:
     links:
       - type: website
         url: http://www.wads.org/
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-44634-6
     plenary:
       - name: Mihalis Yannakakis
       - name: Mikhail J. Atallah
@@ -66,6 +138,8 @@ editions:
     links:
       - type: website
         url: http://www.wads.org/
+      - type: proceedings
+        url: https://doi.org/10.1007/b11837
     plenary:
       - name: Gilles Brassard
       - name: Dorothea Wagner
@@ -87,6 +161,8 @@ editions:
     links:
       - type: website
         url: http://www.wads.org/
+      - type: proceedings
+        url: https://doi.org/10.1007/11534273
     plenary:
       - name: Allan Borodin
       - name: Max J. Egenhofer
@@ -111,6 +187,8 @@ editions:
         url: http://projects.cs.dal.ca/wads07/
       - type: website
         url: http://www.wads.org/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-73951-7
     specialIssues:
       - "Computational Geometry: Theory and Applications"
     plenary:
@@ -154,6 +232,11 @@ editions:
       - type: before
         series: CAAN
         edition: 2007
+    counts:
+      submissions:
+        overall:
+          submitted: 142
+          accepted: 54
   2009:
     title: 11th Algorithms and Data Structures Symposium
     deadlines:
@@ -173,6 +256,8 @@ editions:
     links:
       - type: website
         url: http://www.wads.org/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-03367-4
     plenary:
       - name: Erik Demaine
       - name: Richard Karp
@@ -260,6 +345,8 @@ editions:
     links:
       - type: website
         url: http://www.wads.org
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-22300-6
     plenary:
       - name: Mihai Patrascu
       - name: Robert E. Tarjan
@@ -267,6 +354,11 @@ editions:
       - type: before
         series: CCCG
         edition: 2011
+    counts:
+      submissions:
+        overall:
+          submitted: 141
+          accepted: 59
   2013:
     title: 13th Algorithms and Data Structures Symposium
     deadlines:
@@ -286,6 +378,8 @@ editions:
     links:
       - type: website
         url: http://www.wads.org
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-40104-6
     plenary:
       - name: Anjul Bhambhri
         affiliation: IBM Silicon Valley Lab
@@ -297,6 +391,11 @@ editions:
       - type: before
         series: CCCG
         edition: 2013
+    counts:
+      submissions:
+        overall:
+          submitted: 139
+          accepted: 44
   2015:
     title: 14th Algorithms and Data Structures Symposium
     deadlines:
@@ -313,6 +412,10 @@ editions:
     links:
       - type: website
         url: http://www.wads.org
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-21840-3
+      - type: website
+        url: https://wads2015.cs.uvic.ca/
     plenary:
       - name: Bernard Chazelle
         affiliation: Princeton
@@ -320,3 +423,226 @@ editions:
         affiliation: USC
       - name: Bodo Manthey
         affiliation: U Twente
+    counts:
+      submissions:
+        overall:
+          submitted: 148
+          accepted: 54
+  2017:
+    title: 15th Algorithms and Data Structures Symposium
+    when:
+      start: 2017-07-31
+      end: 2017-08-02
+    location: St. John's, NL, Canada
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-62127-2
+      - type: website
+        url: https://www.wads.org/2017/Home/index.html
+    counts:
+      submissions:
+        overall:
+          submitted: 109
+          accepted: 49
+  2019:
+    title: 16th Algorithms and Data Structures Symposium
+    when:
+      start: 2019-08-05
+      end: 2019-08-07
+    location: Edmonton, AB, Canada
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-030-24766-9
+      - type: website
+        url: https://www.wads.org/2019/Home/index.html
+    counts:
+      submissions:
+        overall:
+          submitted: 88
+          accepted: 42
+  2021:
+    title: 17th Algorithms and Data Structures Symposium
+    when:
+      start: 2021-08-09
+      end: 2021-08-11
+    location: Virtual Event
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-030-83508-8
+      - type: website
+        url: https://projects.cs.dal.ca/wads2021/
+      - type: source
+        url: https://link.springer.com/book/10.1007/978-3-030-83508-8
+        label: Source for paper counts
+    counts:
+      submissions:
+        overall:
+          submitted: 123
+          accepted: 47
+    committees:
+      program:
+        - name: Meng He
+          affiliation: Dalhousie University, Canada (local arrangements)
+        - name: Anna Lubiw
+          affiliation: University of Waterloo, Canada
+        - name: Mohammad Salavatipour
+          affiliation: University of Alberta, Canada
+        - name: Mohammad Ali Abam
+          affiliation: Sharif University of Technology, Iran
+        - name: Ahmad Biniaz
+          affiliation: University of Windsor, Canada
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Parinya Chalermsook
+          affiliation: Aalto University, Finland
+        - name: Steven Chaplick
+          affiliation: Maastricht University, Netherlands
+        - name: Giordano Da Lozzo
+          affiliation: Roma Tre University, Italy
+        - name: Khaled Elbassioni
+          affiliation: Khalifa University, Abu Dhabi, United Arab Emirates
+        - name: Ruy Fabila-Monro y
+          affiliation: CINVESTAV, Mexico
+        - name: Moran Feldman
+          affiliation: University of Haifa, Israel
+        - name: Travis Gagie
+          affiliation: Dalhousie University, Canada
+        - name: Pinar Heggernes
+          affiliation: University of Bergen, Norway
+        - name: Zhiyi Huang
+          affiliation: University of Hong Kong, Hong Kong
+        - name: John Iacono
+          affiliation: Université Libre de Bruxelles, Belgium
+        - name: Shahin Kamali
+          affiliation: University of Manitoba, Canada
+        - name: Matya Katz
+          affiliation: Ben-Gurion University of the Negev, Israel
+        - name: Guohui Lin
+          affiliation: University of Alberta, Canada
+        - name: Brendan Lucier
+          affiliation: Microsoft Research, USA
+        - name: Pat Morin
+          affiliation: Carleton University, Canada
+        - name: Yakov Nekrich
+          affiliation: Michigan Technological University, USA
+        - name: Yoshio Okamoto
+          affiliation: University of Electro-Communications, Japan
+        - name: Denis Pankratov
+          affiliation: Concordia University, Canada
+        - name: Venkatesh Raman
+          affiliation: Institute of Mathematical Sciences, Chennai, India
+        - name: Laura Sanita
+          affiliation: Eindhoven University of Technology, Netherlands
+        - name: Jose Soto
+          affiliation: University of Chile, Chile
+        - name: He Sun
+          affiliation: University of Edinburgh, Scotland, UK
+        - name: Dimitrios Thilikos
+          affiliation: Université de Montpellier, France
+        - name: Aravindan Vijayaraghavan
+          affiliation: Northwestern University, USA
+        - name: Carola Wenk
+          affiliation: Tulane University, USA
+  2023:
+    title: 18th Algorithms and Data Structures Symposium
+    when:
+      start: 2023-07-31
+      end: 2023-08-02
+    location: Montreal, QC, Canada
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-031-38906-1
+      - type: website
+        url: https://wadscccg2023.encs.concordia.ca/
+    counts:
+      submissions:
+        overall:
+          submitted: 92
+          accepted: 47
+  2025:
+    title: 19th International Symposium on Algorithms and Data Structures (WADS 2025)
+    deadlines:
+      - milestone: submission-registration
+        at: 2025-02-21
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-02-21
+        deliverable: paper
+      - milestone: notification
+        at: 2025-04-15
+    when:
+      start: 2025-08-11
+      end: 2025-08-13
+    location: York University, Toronto, Ontario, Canada
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-398-0
+      - type: website
+        url: https://cccg-wads-2025.eecs.yorku.ca/Home.html
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-349
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.WADS.2025.0
+        label: Proceedings preface
+      - type: website
+        url: https://cccg-wads-2025.eecs.yorku.ca/
+      - type: source
+        url: https://cccg-wads-2025.eecs.yorku.ca/Dates_1.html
+        label: Important dates
+      - type: program
+        url: https://cccg-wads-2025.eecs.yorku.ca/CCCG_WADS_2025_Program.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 94
+          accepted: 47
+    committees:
+      program:
+        - name: Davide Bilo
+          affiliation: University of L’Aquila
+        - name: Ahmad Biniaz
+          affiliation: University of Windsor
+        - name: Gerth Stølting Brodal
+          affiliation: Aarhus University
+        - name: Yixin Cao
+          affiliation: The Hong Kong Polytechnic University
+        - name: Jean Cardinal
+          affiliation: Universite Libre de Bruxelles
+        - name: Leah Epstein
+          affiliation: University of Haifa
+        - name: Zachary Friggstad
+          affiliation: University of Alberta
+        - name: Pawel Gawrychowski
+          affiliation: University of Wroclaw
+        - name: Sándor Kisfaludi-Bak
+          affiliation: Aalto University
+        - name: Pranabendu Misra
+          affiliation: Chennai Mathematical Institute
+        - name: Joseph Mitchell
+          affiliation: Stony Brook University
+        - name: Pat Morin
+          affiliation: Carleton University
+        - name: André Nusser
+          affiliation: CNRS, France
+        - name: Martin Nöllenburg
+          affiliation: TU Wien
+        - name: Eunjin Oh
+          affiliation: POSTECH
+        - name: Denis Pankratov
+          affiliation: Concordia University
+        - name: Eric Ruppert
+          affiliation: York University
+        - name: Kunihiko Sadakane
+          affiliation: The University of Tokyo
+        - name: Michiel Smid
+          affiliation: Carleton University
+        - name: Frank Staals
+          affiliation: Utrecht University
+        - name: Leonidas Theocharous
+          affiliation: Eindhoven University of Technology
+        - name: Csaba Toth
+          affiliation: California State University Northridge
+        - name: Sebastian Wiederrecht
+          affiliation: KAIST
+        - name: Lena Yuditsky
+          affiliation: Université libre de Bruxelles

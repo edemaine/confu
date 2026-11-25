@@ -46,6 +46,8 @@ editions:
         url: http://www.cs.brown.edu/people/rt/gd-94.html
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=894
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-58950-3
     counts:
       submissions:
         by-track:
@@ -88,6 +90,8 @@ editions:
         url: http://www.fmi.uni-passau.de/gd95.html
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1027
+      - type: proceedings
+        url: https://doi.org/10.1007/BFb0021783
     counts:
       submissions:
         overall:
@@ -99,6 +103,13 @@ editions:
             accepted: 12
         acceptedAs:
           poster: 8
+        breakdown:
+          - label: Submissions across categories reported in proceedings
+            count: 88
+          - label: Papers in proceedings
+            count: 40
+          - label: Demonstrations in proceedings
+            count: 12
       registrations:
         total: 127
     committees:
@@ -130,6 +141,8 @@ editions:
         url: http://www.research.att.com/conf/gd96/gd96.html
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1190
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-62495-3
     counts:
       submissions:
         by-track:
@@ -139,6 +152,9 @@ editions:
           demos:
             submitted: 21
             accepted: 8
+        overall:
+          submitted: 50
+          accepted: 24
       registrations:
         breakdown:
           - label: approximate
@@ -166,6 +182,10 @@ editions:
         url: http://www.dia.uniroma3.it/calendar/gd97/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1353
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-62495-3
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-63938-1
     counts:
       submissions:
         overall:
@@ -175,6 +195,13 @@ editions:
             accepted: 33
           demos:
             accepted: 10
+        breakdown:
+          - label: Submissions across categories reported in proceedings
+            count: 80
+          - label: Papers in proceedings
+            count: 33
+          - label: Demonstrations in proceedings
+            count: 10
       registrations:
         breakdown:
           - label: approximate
@@ -323,6 +350,8 @@ editions:
         url: http://www.cs.virginia.edu/~gd2000/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1984
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-44541-2
     counts:
       submissions:
         by-track:
@@ -332,6 +361,9 @@ editions:
           short:
             submitted: 15
             accepted: 5
+        overall:
+          submitted: 68
+          accepted: 35
     committees:
       program:
         - name: Therese Biedl
@@ -376,6 +408,8 @@ editions:
         url: http://www.ads.tuwien.ac.at/gd2001/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2265
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-45848-4
     counts:
       submissions:
         by-track:
@@ -443,6 +477,8 @@ editions:
         url: http://sigact.csci.unt.edu/~gd2002/gd2002.html
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2528
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-36151-0
     counts:
       submissions:
         by-track:
@@ -492,10 +528,13 @@ editions:
         url: http://www.gd2003.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2912
+      - type: proceedings
+        url: https://doi.org/10.1007/b94919
     counts:
       submissions:
         overall:
           submitted: 88
+          accepted: 45
         acceptedAs:
           long: 34
           short: 11
@@ -553,6 +592,8 @@ editions:
         url: http://www.gd2004.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3383
+      - type: proceedings
+        url: https://doi.org/10.1007/b105810
     counts:
       submissions:
         overall:
@@ -610,15 +651,20 @@ editions:
         url: http://www.gd2005.org/
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3843
+      - type: proceedings
+        url: https://doi.org/10.1007/11618058
     counts:
       submissions:
         overall:
           submitted: 101
+          accepted: 41
         acceptedAs:
           long: 38
           short: 3
           demo: 3
           poster: 8
+        notes:
+          - The submission total includes system demonstrations. The program included three accepted demonstrations in addition to the long and short papers.
       registrations:
         total: 115
     committees:
@@ -680,6 +726,8 @@ editions:
     links:
       - type: website
         url: http://gd2006.org/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-70904-6
     committees:
       program:
         - name: Walter Didimo
@@ -742,6 +790,8 @@ editions:
     links:
       - type: website
         url: http://www.cs.usyd.edu.au/~visual/gd2007/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-77537-9
     committees:
       program:
         - name: Giuseppe Di Battista
@@ -801,6 +851,8 @@ editions:
         url: http://www.gd2008.org/
       - type: website
         url: http://www.ics.forth.gr/gd2008/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-00219-9
     committees:
       program:
         - name: Ulrik Brandes
@@ -841,6 +893,13 @@ editions:
       - type: before
         series: ALGO
         edition: 2008
+    counts:
+      submissions:
+        overall:
+          submitted: 83
+          accepted: 39
+      registrations:
+        total: 91
   2009:
     title: 17th International Symposium on Graph Drawing
     deadlines:
@@ -860,6 +919,8 @@ editions:
     links:
       - type: website
         url: http://www.cdm.depaul.edu/gd2009
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-11805-0
     plenary:
       - name: Janos Pach
         affiliation: City College and Courant Institute, New York, USA
@@ -942,6 +1003,8 @@ editions:
     links:
       - type: website
         url: http://www.graphdrawing.org/gd2010/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-18469-7
     committees:
       program:
         - name: David Auber
@@ -1001,6 +1064,15 @@ editions:
           role: cochair
         - name: Martin Mader
         - name: Barbara Pampel
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions across categories reported in proceedings
+            count: 77
+          - label: Papers in proceedings
+            count: 35
+          - label: Posters in proceedings
+            count: 8
   2011:
     title: 19th International Symposium on Graph Drawing
     deadlines:
@@ -1032,6 +1104,8 @@ editions:
     links:
       - type: website
         url: http://www.win.tue.nl/GD2011/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-25878-7
     plenary:
       - name: Jarke van Wijk
         affiliation: Technische Universiteit Eindhoven
@@ -1045,6 +1119,15 @@ editions:
           role: cochair
         - name: Kevin Buchin
         - name: Dirk Gerrits
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions across categories reported in proceedings
+            count: 88
+          - label: Papers in proceedings
+            count: 37
+          - label: Posters in proceedings
+            count: 6
   2012:
     title: 20th International Symposium on Graph Drawing
     deadlines:
@@ -1061,11 +1144,54 @@ editions:
     links:
       - type: website
         url: http://www.gd2012.org/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-642-36763-2
     plenary:
       - name: Prosenjit K. Bose
         affiliation: Carleton University
       - name: Ben Shneiderman
         affiliation: University of Maryland
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions across categories reported in proceedings
+            count: 92
+          - label: Papers in proceedings
+            count: 46
+          - label: Posters in proceedings
+            count: 8
+  2013:
+    title: 21st International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2013-09-23
+      end: 2013-09-25
+    location: Bordeaux, France
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-03841-4
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions across categories reported in proceedings
+            count: 110
+          - label: Papers in proceedings
+            count: 54
+          - label: Posters in proceedings
+            count: 1
+  2014:
+    title: 22nd International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2014-09-24
+      end: 2014-09-26
+    location: Würzburg, Germany
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-662-45803-7
+    counts:
+      submissions:
+        overall:
+          submitted: 72
+          accepted: 41
   2015:
     title: 23rd International Symposium on Graph Drawing and Network Visualization
     deadlines:
@@ -1094,11 +1220,50 @@ editions:
     links:
       - type: website
         url: http://www.csun.edu/gd2015/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-27261-0
     plenary:
       - name: Herbert Edelsbrunner
         affiliation: Institute of Science and Technology Austria
       - name: Kwan-Liu Ma
         affiliation: University of California at Davis
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions across categories reported in proceedings
+            count: 77
+          - label: Papers in proceedings
+            count: 42
+          - label: Posters in proceedings
+            count: 8
+  2016:
+    title: 24th International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2016-09-19
+      end: 2016-09-21
+    location: Athens, Greece
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-50106-2
+    counts:
+      submissions:
+        overall:
+          submitted: 99
+          accepted: 45
+  2017:
+    title: 25th International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2017-09-25
+      end: 2017-09-27
+    location: Boston, MA, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-73915-1
+    counts:
+      submissions:
+        overall:
+          submitted: 87
+          accepted: 43
   2018:
     title: 26th International Symposium on Graph Drawing and Network Visualization
     deadlines:
@@ -1131,3 +1296,399 @@ editions:
     links:
       - type: website
         url: http://dccg.upc.edu/gd2018/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-030-04414-5
+    counts:
+      submissions:
+        overall:
+          submitted: 85
+          accepted: 41
+  2019:
+    title: 27th International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2019-09-17
+      end: 2019-09-20
+    location: Prague, Czech Republic
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-030-35802-0
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions across categories reported in proceedings
+            count: 113
+          - label: Papers in proceedings
+            count: 42
+          - label: Posters in proceedings
+            count: 12
+  2020:
+    title: 28th International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2020-09-16
+      end: 2020-09-18
+    location: Online
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-030-68766-3
+      - type: website
+        url: https://gd2020.cs.ubc.ca/
+    counts:
+      submissions:
+        overall:
+          submitted: 82
+          accepted: 38
+  2021:
+    title: 29th International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2021-09-14
+      end: 2021-09-17
+    location: Tübingen, Germany
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-030-92931-2
+    counts:
+      submissions:
+        overall:
+          submitted: 74
+          accepted: 28
+  2022:
+    title: 30th International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2022-09-13
+      end: 2022-09-16
+    location: Tokyo, Japan
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-031-22203-0
+    counts:
+      submissions:
+        overall:
+          submitted: 70
+          accepted: 32
+  2023:
+    title: 31st International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2023-09-20
+      end: 2023-09-22
+    location: Isola delle Femmine, Palermo, Italy
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-031-49275-4
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-031-49272-3
+    counts:
+      submissions:
+        overall:
+          submitted: 100
+          accepted: 38
+  2024:
+    title: 32nd International Symposium on Graph Drawing and Network Visualization (GD 2024)
+    when:
+      start: 2024-09-18
+      end: 2024-09-20
+    location: Vienna, Austria
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-343-0
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-320
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.GD.2024.0
+        label: Proceedings preface
+      - type: source
+        url: https://graphdrawing.github.io/gd2024/pages/committee/
+        label: Program committee
+      - type: website
+        url: https://graphdrawing.github.io/gd2024/
+    counts:
+      submissions:
+        overall:
+          submitted: 94
+          accepted: 38
+        breakdown:
+          - label: Posters submitted
+            count: 14
+          - label: Posters accepted
+            count: 13
+      registrations:
+        total: 125
+    committees:
+      program:
+        - name: Daniel Archambault
+          affiliation: Newcastle University
+        - name: David Auber
+          affiliation: University of Bordeaux
+        - name: Benjamin Bach
+          affiliation: University of Edinburgh
+        - name: Martin Balko
+          affiliation: Charles University in Prague
+        - name: Carla Binucci
+          affiliation: University of Perugia
+        - name: Giuseppe Di Battista
+          affiliation: Third University of Rome
+        - name: Vida Dujmovic
+          affiliation: University of Ottawa
+        - name: Tim Dwyer
+          affiliation: Monash University
+        - name: David Eppstein
+          affiliation: University of California, Irvine
+        - name: Stefan Felsner
+          role: co-chair
+          affiliation: Technical University Berlin
+        - name: Michael Hoffmann
+          affiliation: ETH Zurich
+        - name: Seok-Hee Hong
+          affiliation: University of Sydney
+        - name: Yifan Hu
+          affiliation: Amazon
+        - name: Tony Huang
+          affiliation: University of Technology Sydney
+        - name: Jonathan Klawitter
+          affiliation: University of Auckland
+        - name: Karsten Klein
+          role: co-chair
+          affiliation: Konstanz University
+        - name: Linda Kleist
+          affiliation: Technische Universität Braunschweig
+        - name: Boris Klemz
+          affiliation: University of Würzburg
+        - name: Maarten Löffler
+          affiliation: Utrecht University
+        - name: Maurizio Patrignani
+          affiliation: Third University of Rome
+        - name: Arnaud Sallaberry
+          affiliation: University of Montpellier
+        - name: Manfred Scheucher
+          affiliation: Technical University Berlin
+        - name: Alessandra Tappini
+          affiliation: University of Perugia
+        - name: Géza Tóth
+          affiliation: Rényi Institute, Budapest
+        - name: Birgit Vogtenhuber
+          affiliation: Graz University of Technology
+        - name: Hsiang-Yun Wu
+          affiliation: St. Pölten University of Applied Sciences
+  2025:
+    title: 33rd International Symposium on Graph Drawing and Network Visualization (GD 2025)
+    when:
+      start: 2025-09-24
+      end: 2025-09-26
+    location: Norrköping, Sweden
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-403-1
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-357
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.GD.2025.0
+        label: Proceedings preface
+      - type: source
+        url: https://graphdrawing.github.io/gd2025/pages/committee/
+        label: Program committee
+      - type: website
+        url: https://graphdrawing.github.io/gd2025/
+    counts:
+      submissions:
+        overall:
+          submitted: 96
+          accepted: 38
+        breakdown:
+          - label: Posters submitted
+            count: 15
+          - label: Posters accepted
+            count: 13
+      registrations:
+        total: 94
+    committees:
+      program:
+        - name: Alessio Arleo
+          affiliation: TU Eindhoven, Netherlands
+        - name: Michael Bekos
+          affiliation: University of Ioannina, Greece
+        - name: Markus Chimani
+          affiliation: University of Osnabrück, Germany
+        - name: Éric Colin de Verdière
+          affiliation: CNRS, LIGM, Marne-la-Vallée, France
+        - name: Giordano Da Lozzo
+          affiliation: Roma Tre University, Italy
+        - name: Sara Di Bartolomeo
+          affiliation: TU Wien, Austria
+        - name: Vida Dujmovic
+          role: co-chair
+          affiliation: University of Ottawa, Canada (program
+        - name: Henry Förster
+          affiliation: TU Munich, Germany
+        - name: Fabrizio Frati
+          affiliation: Roma Tre University, Italy
+        - name: Robert Ganian
+          affiliation: TU Wien, Austria
+        - name: Daniel Gonçalves
+          affiliation: CNRS & University of Montpellier, France
+        - name: Siddharth Gupta
+          affiliation: BITS Pilani, K K Birla Goa Campus, India
+        - name: Thekla Hamm
+          affiliation: TU Eindhoven, Netherlands
+        - name: Takayuki Itoh
+          affiliation: Ochanomizu University, Japan
+        - name: Philipp Kindermann
+          affiliation: Trier University, Germany
+        - name: Stephen Kobourov
+          affiliation: TU Munich, Germany
+        - name: Kostiantyn Kucher
+          affiliation: Linköping University, Sweden
+        - name: Silvia Miksch
+          affiliation: TU Wien, Austria
+        - name: Fabrizio Montecchiani
+          role: co-chair
+          affiliation: University of Perugia, Italy (program
+        - name: Pat Morin
+          affiliation: Carleton University, Canada
+        - name: Tamara Mchedlidze
+          affiliation: Utrecht University, Netherlands
+        - name: Giacomo Ortali
+          affiliation: University of Perugia, Italy
+        - name: Sergey Pupyrev
+          affiliation: Meta, USA
+        - name: Marcus Schaefer
+          affiliation: DePaul University, USA
+        - name: Raphael Steiner
+          affiliation: ETH Zurich, Switzerland
+        - name: Andrew Suk
+          affiliation: University of California San Diego, USA
+        - name: Antonios Symvonis
+          affiliation: National Technical University of Athens, Greece
+        - name: Csaba D. Tóth
+          affiliation: CSU Northridge, USA
+        - name: Torsten Ueckerdt
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Pavel Valtr
+          affiliation: Charles University, Czech Republic
+        - name: Tatiana von Landesberger
+          affiliation: University of Cologne, Germany
+        - name: Meirav Zehavi
+          affiliation: Ben-Gurion University, Israel
+  2026:
+    title: 34th International Symposium on Graph Drawing and Network Visualization (GD 2026)
+    when:
+      start: 2026-08-19
+      end: 2026-08-21
+    location: St. Catharines, Ontario, Canada
+    links:
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-452-9
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-396
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.GD.2026.0
+        label: Proceedings preface
+      - type: source
+        url: https://graphdrawing.github.io/gd2026/pages/committee/
+        label: Program committee
+      - type: website
+        url: https://graphdrawing.github.io/gd2026/
+    counts:
+      submissions:
+        overall:
+          submitted: 88
+          accepted: 35
+        breakdown:
+          - label: Posters submitted
+            count: 10
+          - label: Posters accepted
+            count: 9
+      registrations:
+        total: 67
+    committees:
+      program:
+        - name: Marco Angelini
+          affiliation: Sapienza University of Rome
+        - name: Jürgen Bernard
+          affiliation: University of Zurich
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: Nadia Boukhelifa
+          affiliation: INRAE
+        - name: Paolo Buono
+          affiliation: University of Bari Aldo Moro
+        - name: Timothy Chan
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Steven Chaplick
+          affiliation: Maastricht University
+        - name: Sabine Cornelsen
+          affiliation: University of Konstanz
+        - name: Sara Di Bartolomeo
+          affiliation: TU Wien
+        - name: Stephane Durocher
+          affiliation: University of Manitoba
+        - name: Henry Ehlers
+          affiliation: yWorks
+        - name: Velitchko Filipov
+          affiliation: TU Wien
+        - name: Fabrizio Frati
+          affiliation: Roma Tre University
+        - name: Mohammad Ghoniem
+          affiliation: Luxembourg Institute of Science and Technology
+        - name: Michael Goodrich
+          affiliation: University of California, Irvine
+        - name: Jan Kratochvil
+          affiliation: Charles University
+        - name: Michael Krone
+          affiliation: Stuttgart University of Applied Sciences
+        - name: Kostiantyn Kucher
+          affiliation: Linköping University
+        - name: Maarten Löffler
+          role: co-chair
+          affiliation: Utrecht University (program
+        - name: Silvia Miksch
+          role: co-chair
+          affiliation: Vienna University of Technology (program
+        - name: Kazuo Misue
+          affiliation: University of Tsukuba
+        - name: Yoshio Okamoto
+          affiliation: University of Electro-Communications
+        - name: Daniel Pahr
+          affiliation: Universität Wien
+        - name: Irene Parada
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Daniel Perz
+          affiliation: Charles University
+        - name: Ignaz Rutter
+          affiliation: Universität Passau
+        - name: Gerik Scheuermann
+          affiliation: University of Leipzig
+        - name: Tobias Schreck
+          affiliation: Graz University of Technology
+        - name: Darren Strash
+          affiliation: Hamilton College
+        - name: Alessandra Tappini
+          affiliation: University of Perugia
+        - name: Soeren Terziadis
+          affiliation: TU Munich
+        - name: Alexandra Weinberger
+          affiliation: FernUniversität in Hagen
+        - name: Alexander Wolff
+          affiliation: Universität Würzburg
+        - name: Jules Wulms
+          affiliation: TU Eindhoven
+        - name: Michael Wybrow
+          affiliation: Monash University
+        - name: Stef van den Elzen
+          affiliation: TU Eindhoven
+        - name: Tatiana von Landesberger
+          affiliation: Universität zu Köln
+  2027:
+    title: 35th International Symposium on Graph Drawing and Network Visualization
+    when:
+      start: 2027-09-15
+      end: 2027-09-17
+    location: Rényi Institute, Budapest, Hungary
+    links:
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.GD.2026.0
+        label: Host announcement in 2026 proceedings
+    committees:
+      program:
+        - name: Torsten Ueckerdt
+          role: co-chair
+        - name: Tamara Mchedlidze
+          role: co-chair

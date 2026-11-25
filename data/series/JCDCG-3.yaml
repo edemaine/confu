@@ -12,6 +12,17 @@ formerIds:
 topics:
   - geometry
 editions:
+  1997:
+    title: Discrete and Computational Geometry Workshop ’97
+    acronym: JCDCG
+    when:
+      start: 1997-11-20
+      end: 1997-11-22
+    location: Tokai University, Tokyo, Japan
+    links:
+      - type: source
+        url: https://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+        label: Series archive
   1998:
     acronym: JCDCG
     title: Japan Conference on Discrete and Computational Geometry 1998
@@ -24,6 +35,20 @@ editions:
         url: http://ranran.cis.ibaraki.ac.jp/jcdcg98/jcdcg98.html
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: https://doi.org/10.1007/b75044
+        label: Revised selected papers
+  1999:
+    title: Japan Conference on Discrete and Computational Geometry ’99
+    acronym: JCDCG
+    when:
+      start: 1999-11-26
+      end: 1999-11-27
+    location: Tokai University, Tokyo, Japan
+    links:
+      - type: source
+        url: https://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+        label: Series archive
   2000:
     acronym: JCDCG
     title: Japan Conference on Discrete and Computational Geometry 2000
@@ -46,6 +71,20 @@ editions:
         url: http://gorogoro.cis.ibaraki.ac.jp/jcdcg2000/
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: https://doi.org/10.1007/3-540-47738-1
+        label: Revised selected papers
+  2001:
+    title: Graph Theory and Discrete Geometry
+    acronym: GTDG
+    when:
+      start: 2001-10-15
+      end: 2001-10-17
+    location: Ateneo de Manila University, Quezon City, Philippines
+    links:
+      - type: source
+        url: https://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+        label: Series archive
   2002:
     acronym: JCDCG
     title: Japan Conference on Discrete and Computational Geometry 2002
@@ -67,6 +106,9 @@ editions:
         url: http://gorogoro.cis.ibaraki.ac.jp/web/jcdcg2002/
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: https://doi.org/10.1007/b11261
+        label: Revised selected papers
   2003:
     acronym: JCDCG
     title: The Indonesian-Japan Joint Conference on Combinatorial Geometry and Graph Theory
@@ -82,6 +124,9 @@ editions:
     links:
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: https://doi.org/10.1007/b105263
+        label: Revised selected papers
     topics:
       - geometry
       - graphs
@@ -104,10 +149,35 @@ editions:
         url: http://www.ried.tokai.ac.jp/JCDCG/
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: https://doi.org/10.1007/11589440
+        label: Revised selected papers
     relationships:
       - type: successor
         series: JCDCG^3
         edition: 2007
+  2005:
+    title: China-Japan Joint Conference on Discrete Geometry, Combinatorics and Graph Theory
+    acronym: DGCGT
+    when:
+      start: 2005-11-18
+      end: 2005-11-24
+    location: Tianjin and Xi’an, China
+    links:
+      - type: source
+        url: https://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+        label: Series archive
+  2006:
+    title: Japan Conference on Discrete and Computational Geometry 2006
+    acronym: JCDCG
+    when:
+      start: 2006-09-17
+      end: 2006-09-19
+    location: Abashiri, Hokkaido, Japan
+    links:
+      - type: source
+        url: https://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+        label: Series archive
   2007:
     acronym: KyotoCGGT
     title: Kyoto International Conference on Computational Geometry and Graph Theory
@@ -126,6 +196,9 @@ editions:
         url: http://gorogoro.cis.ibaraki.ac.jp/web/cggt2007/
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-89550-3
+        label: Revised selected papers
     notes:
       - Celebration of Jin Akiyama's birthday.
       - In honor of Jin Akiyama and Vašek Chvátal on their 60th birthdays.
@@ -264,6 +337,17 @@ editions:
       - type: successor
         series: JCDCG^3
         edition: 2012
+  2011:
+    title: Japan Conference on Discrete and Computational Geometry 2011
+    acronym: JCDCG
+    when:
+      start: 2011-11-28
+      end: 2011-11-29
+    location: Tokai University, Tokyo, Japan
+    links:
+      - type: source
+        url: https://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+        label: Series archive
   2012:
     acronym: TJJCCGG
     title: Thailand-Japan Joint Conference on Computational Geometry and Graphs
@@ -293,10 +377,25 @@ editions:
     links:
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-13287-7
+        label: Revised selected papers
     relationships:
       - type: predecessor
         series: JCDCG^3
         edition: 2012
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions to the revised proceedings
+            count: 58
+          - label: Full papers in the revised proceedings
+            count: 16
+    committees:
+      program:
+        - name: Hiro Ito
+          role: chair
+          affiliation: University of Electro-Communications
   2014:
     acronym: JCDCG^2
     title: 17th Japan Conference on Discrete and Computational Geometry and Graphs
@@ -314,6 +413,11 @@ editions:
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
     notes:
       - This is a domestic (but English) conference.  Any proceedings (e.g., from Springer) won't be published.
+    committees:
+      program:
+        - name: Hiro Ito
+          role: chair
+          affiliation: University of Electro-Communications
   2015:
     acronym: JCDCG^2
     title: 18th Japan Conference on Discrete and Computational Geometry and Graphs
@@ -339,10 +443,25 @@ editions:
         url: http://www.kurims.kyoto-u.ac.jp/~takazawa/JCDCGG2015/
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-319-48532-4
+        label: Revised selected papers
     relationships:
       - type: successor
         series: JCDCG^3
         edition: 2016
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions to the revised proceedings
+            count: 64
+          - label: Full papers in the revised proceedings
+            count: 25
+    committees:
+      program:
+        - name: Hiro Ito
+          role: chair
+          affiliation: University of Electro-Communications
   2016:
     title: 19th Japan Conference on Discrete and Computational Geometry, Graphs, and Games
     when:
@@ -373,6 +492,11 @@ editions:
       - type: predecessor
         series: JCDCG^3
         edition: 2015
+    committees:
+      program:
+        - name: Hiro Ito
+          role: chair
+          affiliation: University of Electro-Communications
   2017:
     title: 20th Japan Conference on Discrete and Computational Geometry, Graphs, and Games
     deadlines:
@@ -392,6 +516,11 @@ editions:
       - games
       - geometry
       - graphs
+    committees:
+      program:
+        - name: Hiro Ito
+          role: chair
+          affiliation: University of Electro-Communications
   2018:
     title: 21st Japan Conference on Discrete and Computational Geometry, Graphs, and Games
     deadlines:
@@ -408,10 +537,20 @@ editions:
         url: http://ateneo.edu/ls/sose/mathematics/jcdcggg2018
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-030-90048-9
+        label: Revised selected papers
     topics:
       - games
       - geometry
       - graphs
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions to the revised proceedings
+            count: 25
+          - label: Full papers in the revised proceedings
+            count: 14
   2019:
     title: 22nd Japan Conference on Discrete and Computational Geometry, Graphs, and Games
     when:
@@ -421,6 +560,8 @@ editions:
     links:
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: website
+        url: http://www.jcdcgg.u-tokai.ac.jp
     topics:
       - games
       - geometry
@@ -442,12 +583,15 @@ editions:
       - milestone: camera-ready
         at: 2020-10-26
     when:
-      start: 2020-12-05
-      end: 2020-12-07
-    location: Chiang Mai University, Chiang Mai, Thailand
+      start: 2021-09-03
+      end: 2021-09-05
+    location: Online, hosted in Chiang Mai, Thailand
     links:
       - type: website
         url: http://www.math.science.cmu.ac.th/tjcdcggg/
+      - type: source
+        url: https://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+        label: Series archive and rescheduled dates
     topics:
       - games
       - geometry
@@ -456,6 +600,8 @@ editions:
       - type: predecessor
         series: JCDCG^3
         edition: 2019
+    notes:
+      - The 2020 edition was postponed to September 2021 and held online under the name TJCDCG³ 2020+1. It was originally scheduled for December 5–7, 2020 in Chiang Mai.
   2022:
     title: 24th Japan Conference on Discrete and Computational Geometry, Graphs, and Games
     deadlines:
@@ -477,6 +623,11 @@ editions:
         url: https://www.rs.tus.ac.jp/jcdcggg/
       - type: website
         url: http://www.alg.cei.uec.ac.jp/itohiro/JCDCGG/
+      - type: proceedings
+        url: http://link.springer.com/openurl.asp?genre=issue&issn=0302-9743&volume=14364
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-032-00281-5
+        label: Revised selected papers
     topics:
       - geometry
       - graphs
@@ -493,3 +644,136 @@ editions:
         affiliation: Rényi Institute, Hungary and EPFL, Switzerland
       - name: Carol T. Zamfirescu
         affiliation: Ghent University, Belgium
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions to the revised proceedings
+            count: 35
+          - label: Full papers in the revised proceedings
+            count: 22
+  2023:
+    title: 25th Indonesia-Japan Conference on Discrete and Computational Geometry, Graphs, and Games
+    acronym: IJCDCG^3
+    when:
+      start: 2023-09-22
+      end: 2023-09-24
+    location: Nusa Dua Resort, Bali, Indonesia
+    links:
+      - type: website
+        url: https://ijcdcg2023.wordpress.com
+  2024:
+    title: 26th Japan Conference on Discrete and Computational Geometry, Graphs, and Games
+    when:
+      start: 2024-09-10
+      end: 2024-09-12
+    location: Tokyo University of Science, Kagurazaka, Tokyo, Japan
+    links:
+      - type: website
+        url: https://sites.google.com/view/jcdcg2024
+      - type: proceedings
+        url: https://www.jstage.jst.go.jp/browse/ipsjjip/33/0/_contents/-char/en
+  2025:
+    title: 27th China-Japan Conference on Discrete and Computational Geometry, Graphs, and Games
+    acronym: CJCDCG^3
+    when:
+      start: 2025-09-12
+      end: 2025-09-14
+    location: Guangdong University of Foreign Studies, Guangzhou, China
+    links:
+      - type: website
+        url: https://sokoban.cn/yang/cjcdcggg2025/
+      - type: proceedings
+        url: https://link.springer.com/book/9789819264834
+        label: Revised selected papers
+    counts:
+      submissions:
+        breakdown:
+          - label: Submissions to the revised proceedings
+            count: 50
+          - label: Full papers in the revised proceedings
+            count: 10
+  2026:
+    title: 28th Japan Conference on Discrete and Computational Geometry, Graphs, and Games
+    deadlines:
+      - milestone: submission
+        at: 2026-06-12
+        deliverable: presentation
+      - milestone: notification
+        at: 2026-07-03
+        status: tentative
+      - milestone: camera-ready
+        at: 2026-07-24
+    when:
+      start: 2026-09-07
+      end: 2026-09-10
+    location: Tokyo University of Science, Kagurazaka, Tokyo, Japan
+    links:
+      - type: website
+        url: https://sites.google.com/view/jcdcggg2026
+      - type: source
+        url: https://sites.google.com/view/jcdcggg2026/important-dates
+        label: Important dates
+      - type: source
+        url: https://sites.google.com/view/jcdcggg2026/committees
+        label: Committees
+    committees:
+      program:
+        - name: Supanut Chaidee
+          affiliation: Chiang Mai Univ., Thailand
+        - name: Shinya Fujita
+          affiliation: Yokohama City Univ., Japan
+        - name: Michitaka Furuya
+          affiliation: Kwansei Gakuin Univ., Japan
+        - name: Hiro Ito
+          role: chair
+          affiliation: UEC, Japan;
+        - name: Michael Lampis
+          affiliation: Univ. Paris Dauphine, France
+        - name: Jayson Lynch
+          affiliation: MIT, USA
+        - name: Yasuko Matsui
+          affiliation: Tokai Univ., Japan
+        - name: Daiki Miyahara
+          affiliation: UEC, Japan
+        - name: Atsuki NAGAO
+          affiliation: Ochanomizu Univ., Japan
+        - name: Hirotaka Ono
+          affiliation: Nagoya Univ., Japan
+        - name: Kenta Ozeki
+          affiliation: Yokohama National Univ., Japan
+        - name: Toshinori Sakai
+          affiliation: Tokai Univ., Japan
+        - name: Koki Suetsugu
+          affiliation: Waseda Univ., Japan
+        - name: Shin-ichi Tanigawa
+          affiliation: Tokyo Univ. of Science, Japan
+        - name: Ryuhei Uehara
+          affiliation: JAIST, Japan
+        - name: Yushi Uno
+          affiliation: Osaka Metropolitan Univ., Japan
+        - name: Chao YANG
+          affiliation: Guangdong Univ. of Foreign Studies, China
+      organizing:
+        - name: Shinya Fujita
+          affiliation: Yokohama City University, Japan) Hiro Ito (UEC, Japan) Gen Kawatani (Sophia University, Japan) Takako Kodate (Tokyo Woman's Christian University, Japan) Yasuko Matsui (Tokai University, Japan) Atsuki Nagao (Ochanomizu University, Japan) Natsumi Oyamaguchi (Tokyo University of Science, Japan) Toshinori Sakai (Tokai University, Japan; Chair) Xuehou Tan (Tokai University, Japan) Shin-ichi Tokunaga (Institute of Science Tokyo, Japan) Yushi Uno (Osaka Metropolitan University, Japan
+        - name: Hiro Ito
+          affiliation: UEC, Japan
+        - name: Gen Kawatani
+          affiliation: Sophia University, Japan
+        - name: Takako Kodate
+          affiliation: Tokyo Woman's Christian University, Japan
+        - name: Yasuko Matsui
+          affiliation: Tokai University, Japan
+        - name: Atsuki Nagao
+          affiliation: Ochanomizu University, Japan
+        - name: Natsumi Oyamaguchi
+          affiliation: Tokyo University of Science, Japan
+        - name: Toshinori Sakai
+          role: chair
+          affiliation: Tokai University, Japan;
+        - name: Xuehou Tan
+          affiliation: Tokai University, Japan
+        - name: Shin-ichi Tokunaga
+          affiliation: Institute of Science Tokyo, Japan
+        - name: Yushi Uno
+          affiliation: Osaka Metropolitan University, Japan

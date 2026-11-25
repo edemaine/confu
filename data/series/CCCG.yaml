@@ -7,15 +7,51 @@ editions:
   1989:
     title: 1st Canadian Conference on Computational Geometry
     location: Montreal, Quebec, Canada
+    when:
+      start: 1989-08-21
+      end: 1989-08-25
+    links:
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1989/
+      - type: source
+        url: https://www.isc.meiji.ac.jp/~kokichis/personal/sugilist.html
+        label: Source for conference dates
   1990:
     title: 2nd Canadian Conference on Computational Geometry
     location: Ottawa, Ontario, Canada
+    when:
+      start: 1990-08-06
+      end: 1990-08-10
+    links:
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1990/
+      - type: source
+        url: https://jeff.cs.mcgill.ca/~godfried/cv/professional.html
+        label: Source for conference dates
   1991:
     title: 3rd Canadian Conference on Computational Geometry
     location: Burnaby, British Columbia, Canada
+    when:
+      start: 1991-08-06
+      end: 1991-08-10
+    links:
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1991/
+      - type: source
+        url: https://www.cs.miami.edu/home/vjm/vita.pdf
+        label: Source for conference dates
   1992:
     title: 4th Canadian Conference on Computational Geometry
     location: St. John's, Newfoundland, Canada
+    when:
+      start: 1992-08-10
+      end: 1992-08-14
+    links:
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1992/
+      - type: source
+        url: https://www.isc.meiji.ac.jp/~kokichis/personal/sugilist.html
+        label: Source for conference dates
   1993:
     title: 5th Canadian Conference on Computational Geometry
     location: Waterloo, Ontario, Canada
@@ -23,6 +59,15 @@ editions:
       submissions:
         overall:
           accepted: 78
+    when:
+      start: 1993-08-05
+      end: 1993-08-09
+    links:
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1993/
+      - type: source
+        url: https://www.gbv.de/dms/tib-ub-hannover/18441332X.pdf
+        label: Source for conference dates
   1994:
     title: 6th Canadian Conference on Computational Geometry
     location: Saskatoon, Saskatchewan, Canada
@@ -31,26 +76,67 @@ editions:
         overall:
           submitted: 61
           accepted: 55
+    when:
+      start: 1994-08-02
+      end: 1994-08-06
+    links:
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1994/
+      - type: source
+        url: https://groups.google.com/g/info.theorynt/c/spRdjDyMThI
+        label: Source for conference dates
+    committees:
+      program:
+        - name: Binay Bhattacharya
+          affiliation: Simon Fraser University
+        - name: Mark Keil
+          role: chair
+          affiliation: University of Saskatchewan
+        - name: Kathleen Romanik
+          affiliation: McGill University
+        - name: Thomas Shermer
+          affiliation: Simon Fraser University
+        - name: Jack Snoeyink
+          affiliation: University of British Columbia
+        - name: Godfried Toussaint
+          affiliation: McGill University
+        - name: Stephen Wismath
+          affiliation: University of Lethbridge
   1995:
     title: 7th Canadian Conference on Computational Geometry
     location: Quebec City, Quebec, Canada
     links:
       - type: website
         url: http://www.cccg.ca/proceedings/1995/
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1995/
+      - type: source
+        url: https://cgm.cs.mcgill.ca/~godfried/cv/proceedings.html
+        label: Source for conference dates
     counts:
       submissions:
         overall:
           accepted: 30
+    when:
+      start: 1995-08-10
+      end: 1995-08-14
   1996:
     title: 8th Canadian Conference on Computational Geometry
     location: Ottawa, Ontario, Canada
     links:
       - type: website
         url: http://www.cccg.ca/proceedings/1996/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/1996
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1996/
     counts:
       submissions:
         overall:
           accepted: 57
+    when:
+      start: 1996-08-12
+      end: 1996-08-15
   1997:
     title: 9th Canadian Conference on Computational Geometry
     location: Kingston, Ontario, Canada
@@ -59,10 +145,17 @@ editions:
         url: http://www.cs.queensu.ca/cccg97/
       - type: website
         url: http://www.cccg.ca/proceedings/1997/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/1997
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1997/
     counts:
       submissions:
         overall:
           accepted: 46
+    when:
+      start: 1997-08-11
+      end: 1997-08-14
   1998:
     title: 10th Canadian Conference on Computational Geometry
     when:
@@ -74,6 +167,10 @@ editions:
         url: http://cgm.cs.mcgill.ca/cccg98/
       - type: website
         url: http://www.cccg.ca/proceedings/1998/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/1998
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1998/
     counts:
       submissions:
         overall:
@@ -96,6 +193,10 @@ editions:
         url: http://www.cs.ubc.ca/conferences/CCCG
       - type: website
         url: http://www.cccg.ca/proceedings/1999/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/1999
+      - type: proceedings
+        url: https://cccg.ca/proceedings/1999/
     counts:
       submissions:
         overall:
@@ -139,6 +240,10 @@ editions:
         url: http://www.cs.unb.ca/conf/cccg
       - type: website
         url: http://www.cccg.ca/proceedings/2000/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2000
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2000/
     specialIssues:
       - "Computational Geometry: Theory and Applications"
     counts:
@@ -177,6 +282,10 @@ editions:
         url: http://compgeo.math.uwaterloo.ca/~cccg01
       - type: website
         url: http://www.cccg.ca/proceedings/2001/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2001
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2001/
     counts:
       submissions:
         overall:
@@ -205,6 +314,10 @@ editions:
         url: http://www.cs.uleth.ca/cccg
       - type: website
         url: http://www.cccg.ca/proceedings/2002/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2002
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2002/
     counts:
       submissions:
         overall:
@@ -227,6 +340,10 @@ editions:
         url: http://www.cs.dal.ca/~cccg
       - type: website
         url: http://www.cccg.ca/proceedings/2003/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2003
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2003/
     counts:
       submissions:
         overall:
@@ -249,6 +366,10 @@ editions:
         url: http://www.cs.concordia.ca/cccg/
       - type: website
         url: http://www.cccg.ca/proceedings/2004/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2004
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2004/
     counts:
       submissions:
         overall:
@@ -271,6 +392,10 @@ editions:
         url: http://cccg.cs.uwindsor.ca/
       - type: website
         url: http://www.cccg.ca/proceedings/2005/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2005
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2005/
     counts:
       submissions:
         overall:
@@ -294,6 +419,10 @@ editions:
     links:
       - type: website
         url: http://www.cs.queensu.ca/cccg/index.htm
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2006
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2006/
     counts:
       registrations:
         total: 76
@@ -333,6 +462,10 @@ editions:
     links:
       - type: website
         url: http://2007.cccg.ca
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2007
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2007/
     specialIssues:
       - "Computational Geometry: Theory and Applications"
     committees:
@@ -423,6 +556,10 @@ editions:
         url: http://www.cs.mcgill.ca/~cccg2008
       - type: website
         url: http://cccg.ca
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2008
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2008/
     fees:
       registration:
         rates:
@@ -512,6 +649,10 @@ editions:
     links:
       - type: website
         url: http://www.cs.ubc.ca/conferences/CCCG09/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2009
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2009/
     counts:
       submissions:
         overall:
@@ -602,6 +743,10 @@ editions:
     links:
       - type: website
         url: http://www.cs.umanitoba.ca/~cccg2010/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2010
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2010/
     counts:
       submissions:
         overall:
@@ -820,6 +965,11 @@ editions:
       - type: after
         series: WADS
         edition: 2011
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2011
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2011/
   2012:
     title: 24th Canadian Conference on Computational Geometry
     deadlines:
@@ -839,6 +989,10 @@ editions:
     links:
       - type: website
         url: http://2012.cccg.ca/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2012
+      - type: proceedings
+        url: http://2012.cccg.ca/program.html
     counts:
       submissions:
         overall:
@@ -923,6 +1077,10 @@ editions:
     links:
       - type: website
         url: https://cs.uwaterloo.ca/conferences/cccg2013/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2013
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2013/
     counts:
       submissions:
         overall:
@@ -1035,6 +1193,8 @@ editions:
     links:
       - type: website
         url: https://projects.cs.dal.ca/cccg2014/
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2014/
     counts:
       submissions:
         overall:
@@ -1132,6 +1292,10 @@ editions:
     links:
       - type: website
         url: http://research.cs.queensu.ca/cccg2015/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2015
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2015/
     counts:
       submissions:
         overall:
@@ -1155,6 +1319,10 @@ editions:
     links:
       - type: website
         url: http://www.sfu.ca/~shermer/CCCG2016
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2016
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2016/proceedings2016.pdf
     counts:
       submissions:
         overall:
@@ -1180,11 +1348,75 @@ editions:
     links:
       - type: website
         url: http://2017.cccg.ca
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2017
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2017/CCCG2017.pdf
     counts:
       submissions:
         overall:
           accepted: 39
           submitted: 56
+    committees:
+      program:
+        - name: Luis Barba
+          affiliation: ETH Z̈urich
+        - name: Ahmad Biniaz
+          affiliation: Carleton University
+        - name: Paz Carmi
+          affiliation: Ben-Gurion University of the Negev
+        - name: Mohammad Farshi
+          affiliation: Yazd University
+        - name: Robin Flatland
+          affiliation: Siena College
+        - name: Joachim Gudmundsson
+          role: co-chair
+        - name: Mark Keil
+          affiliation: University of Saskatchewan
+        - name: Elena Khramtcova
+          affiliation: Universit́e Libre de Bruxelles
+        - name: Christian Knauer
+          affiliation: University of Bayreuth
+        - name: Matias Korman
+          affiliation: Tohoku University
+        - name: Irina Kostitsyna
+          affiliation: Universit́e Libre de Bruxelles
+        - name: Marc van Kreveld
+          affiliation: Utrecht University
+        - name: Anna Lubiw
+          affiliation: University of Waterloo
+        - name: Wolfgang Mulzer
+          affiliation: Freie Universiẗat Berlin
+        - name: Yoshio Okamoto
+          affiliation: The University of Electro-Communications
+        - name: Vera Sacristan
+          affiliation: Universitat Politecnica de Catalunya
+        - name: Stefan Schirra
+          affiliation: University of Magdeburg
+        - name: Michiel Smid
+          role: co-chair
+        - name: Csaba T́oth
+          affiliation: California State University Northridge
+        - name: Jan Vahrenhold
+          affiliation: Universiẗat M̈unster
+        - name: Sander Verdonschot
+          affiliation: Carleton University
+        - name: Birgit Vogtenhuber
+          affiliation: Graz University of Technology
+        - name: Yusu Wang
+          affiliation: The Ohio State University
+        - name: Norbert Zeh
+          affiliation: Dalhousie University
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: Jean-Lou De Carufel
+          affiliation: University of Ottawa
+        - name: Vida Dujmovíc
+          affiliation: University of Ottawa
+        - name: Anil Maheshwari
+          affiliation: Carleton University
+        - name: Pat Morin
+          affiliation: Carleton University
   2018:
     title: 30th Canadian Conference on Computational Geometry
     deadlines:
@@ -1206,11 +1438,63 @@ editions:
     links:
       - type: website
         url: http://www.cs.umanitoba.ca/~cccg2018/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2018
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2018/proceedings.pdf
     counts:
       submissions:
         overall:
           submitted: 65
           accepted: 47
+    committees:
+      program:
+        - name: David Bremner
+          affiliation: University of New Brunswick
+        - name: Jean-Lou De-Carufel
+          affiliation: University of Ottawa
+        - name: Stephane Durocher
+          role: co-chair
+        - name: David Eppstein
+          affiliation: University of California, Irvine
+        - name: Will Evans
+          affiliation: The University of British Columbia
+        - name: Zachary Friggstad
+          affiliation: University of Alberta
+        - name: Konstantinos Georgiou
+          affiliation: Ryerson University
+        - name: Ellen Gethner
+          affiliation: University of Colorado Boulder
+        - name: Shahin Kamali
+          role: co-chair
+        - name: Akitoshi Kawamura
+          affiliation: Kyushu University
+        - name: Erik Krohn
+          affiliation: University of Wisconsin Oshkosh
+        - name: Jason S. Ku
+          affiliation: Massachusetts Institute of Technology
+        - name: Maarten Loffler
+          affiliation: Utrecht University
+        - name: Anna Lubiw
+          affiliation: University of Waterloo
+        - name: Tamara Mchedlidze
+          affiliation: Karlsruhe Institute of Technology
+        - name: Saeed Mehrabi
+          affiliation: Carleton University
+        - name: Debajyoti Mondal
+          affiliation: University of Saskatchewan
+        - name: Lata Narayanan
+          affiliation: Concordia University
+        - name: Michael Payne
+          affiliation: Monash University
+        - name: Zahed Rahmati
+          affiliation: Amirkabir University of Technology
+        - name: Don Sheehy
+          affiliation: University of Connecticut
+        - name: Bettina Speckmann
+          affiliation: Eindhoven University of Technology
+        - name: Andrew Winslow
+          affiliation: University of Texas Rio Grande Valley
   2019:
     title: 31st Canadian Conference on Computational Geometry
     deadlines:
@@ -1235,11 +1519,59 @@ editions:
     links:
       - type: website
         url: https://sites.ualberta.ca/~cccg2019/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2019
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2019/proceedings.pdf
     counts:
       submissions:
         overall:
           submitted: 51
           accepted: 40
+    committees:
+      program:
+        - name: Elena Arseneva
+          affiliation: St. Petersburg University
+        - name: Ahmad Biniaz
+          affiliation: University of Windsor
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: Paz Carmi
+          affiliation: Ben-Gurion University of the Negev
+        - name: Timothy M. Chan
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Jean-Lou De Carufel
+          affiliation: University of Ottawa
+        - name: Zachary Friggstad
+          affiliation: University of Alberta
+        - name: Konstantinos Georgiou
+          affiliation: Ryerson University
+        - name: Joachim Gudmundsson
+          affiliation: The University of Sydney
+        - name: Michael Hoffmann
+          affiliation: ETH Zurich
+        - name: Matias Korman
+          affiliation: Tufts University
+        - name: Irina Kostitsyna
+          affiliation: Eindhoven University of Technology
+        - name: Nirman Kumar
+          affiliation: University of Memphis
+        - name: Anil Maheshwari
+          affiliation: Carleton University
+        - name: Saeed Mehrabi
+          affiliation: Carleton University
+        - name: Wolfgang Mulzer
+          affiliation: Freie Universiẗat Berlin
+        - name: David Rappaport
+          affiliation: Queen’s University
+        - name: Thomas Shermer
+          affiliation: Simon Fraser University
+        - name: Shakhar Smorodinsky
+          affiliation: Ben-Gurion University of the Negev
+        - name: Andŕe van Renssen
+          affiliation: The University of Sydney
+        - name: Carola Wenk
+          affiliation: Tulane University
   2020:
     title: 32nd Canadian Conference on Computational Geometry
     deadlines:
@@ -1270,6 +1602,10 @@ editions:
     links:
       - type: website
         url: http://vga.usask.ca/cccg2020/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2020
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2020/proceedings.pdf
     plenary:
       - name: Erik Demaine
         affiliation: Massachusetts Institute of Technology, USA
@@ -1286,6 +1622,56 @@ editions:
         total: 162
         byAudience:
           student: 42
+    committees:
+      program:
+        - name: Esther M. Arkin
+          affiliation: Stony Brook University, USA
+        - name: Therese Biedl
+          affiliation: University of Waterloo, Canada
+        - name: Ahmad Biniaz
+          affiliation: University of Windsor, Canada
+        - name: Sergio Cabello
+          affiliation: University of Ljubljana, Slovenia
+        - name: Jean Cardinal
+          affiliation: University Libre de Bruxelles, Belgium
+        - name: Erin W. Chambers
+          affiliation: Saint Louis University, USA
+        - name: Guilherme D. da Fonseca
+          affiliation: Aix-Marseille University, France
+        - name: Mirela Damian
+          affiliation: Villanova University, USA
+        - name: Vida Dujmovíc
+          affiliation: University of Ottawa, Canada
+        - name: Stephane Durocher
+          affiliation: University of Manitoba, Canada
+        - name: William Evans
+          affiliation: University of British Columbia, Canada
+        - name: Mark Keil
+          role: co-chair
+        - name: Irina Kostitsyna
+          affiliation: Eindhoven University of Technology, Netherlands
+        - name: Anna Lubiw
+          affiliation: University of Waterloo, Canada
+        - name: Victor Milenkovic
+          affiliation: University of Miami, USA
+        - name: Tillmann Miltzow
+          affiliation: Utrecht University, Netherlands
+        - name: Debajyoti Mondal
+          role: co-chair
+        - name: Pat Morin
+          affiliation: Carleton University, Canada
+        - name: Amir Nayyeri
+          affiliation: Oregon State University, USA
+        - name: Joseph O’Rourke
+          affiliation: Smith College, USA
+        - name: Rodrigo I. Silveira
+          affiliation: University Polit`ecnica de Catalunya, Spain
+        - name: Csaba D. T́oth
+          affiliation: California State University Northridge, USA
+        - name: Ryuhei Uehara
+          affiliation: JAIST, Japan
+        - name: Norbert Zeh
+          affiliation: Dalhousie University, Canada
   2021:
     title: 33rd Canadian Conference on Computational Geometry
     deadlines:
@@ -1305,6 +1691,10 @@ editions:
     links:
       - type: website
         url: https://projects.cs.dal.ca/cccg2021/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2021
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2021/CCCG2021.pdf
     counts:
       submissions:
         overall:
@@ -1317,3 +1707,448 @@ editions:
             count: 211
           - label: CCCG only
             count: 46
+    committees:
+      program:
+        - name: Oswin Aichholzer
+          affiliation: Graz University of Technology
+        - name: Hugo Akitaya
+          affiliation: Tufts University
+        - name: Binay Bhattacharya
+          affiliation: Simon Fraser University
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: David Bremner
+          affiliation: University of New Brunswick
+        - name: Hsien-Chih Chang
+          affiliation: Dartmouth College
+        - name: Jean-Lou De Carufel
+          affiliation: University of Ottawa
+        - name: David Eppstein
+          affiliation: University of California, Irvine
+        - name: Brittany Terese Fasy
+          affiliation: Montana State University
+        - name: Marina Gavrilova
+          affiliation: University of Calgary
+        - name: Meng He
+          role: co-chair
+        - name: Akitoshi Kawamura
+          affiliation: Kyoto University
+        - name: Jason Morrison
+          affiliation: University of Manitoba
+        - name: Suneeta Ramaswami
+          affiliation: Rutgers University
+        - name: Maria Saumell
+          affiliation: The Czech Academy of Sciences &
+        - name: Don Sheehy
+          role: co-chair
+        - name: Michiel Smid
+          affiliation: Carleton University
+        - name: Bettina Speckmann
+          affiliation: Eindhoven University of Technology
+        - name: Katharine Turner
+          affiliation: Australian National University
+        - name: Yusu Wang
+          affiliation: University of California, San Diego
+  2022:
+    title: 34th Canadian Conference on Computational Geometry
+    when:
+      start: 2022-08-25
+      end: 2022-08-27
+    location: Toronto Metropolitan University, Toronto, Ontario, Canada
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2022
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2022/CCCG2022.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 65
+          accepted: 45
+    committees:
+      program:
+        - name: Hugo Akitaya
+          affiliation: Tufts University
+        - name: Yeganeh Bahoo
+          affiliation: Ryerson University
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: Giordano Da Lozzo
+          affiliation: Roma Tre University
+        - name: David Eppstein
+          affiliation: University of California, Irvine
+        - name: William Evans
+          affiliation: The University of British Columbia
+        - name: Konstantinos Georgiou
+          affiliation: Ryerson University
+        - name: Shahin Kamali
+          affiliation: York University
+        - name: Akitoshi Kawamura
+          affiliation: Kyoto University
+        - name: Anil Maheshwari
+          affiliation: Carleton University
+        - name: Debajyoti Mondal
+          affiliation: University of Saskatchewan
+        - name: Pat Morin
+          affiliation: Carleton University
+        - name: Lucia Moura
+          affiliation: University of Ottawa
+        - name: Wolfgang Mulzer
+          affiliation: Freie Universiẗat Berlin
+        - name: Ian Munro
+          affiliation: University of Waterloo
+        - name: Joseph O’Rourke
+          affiliation: Smith College
+        - name: Denis Pankratov
+          affiliation: Concordia University
+        - name: Maria Saumell
+          affiliation: The Czech Academy of Sciences
+        - name: Thomas Shermer
+          affiliation: Simon Fraser University
+        - name: Shakhar Smorodinsky
+          affiliation: Ben Gurion University
+        - name: Bettina Speckmann
+          affiliation: Eindhoven University of Technology
+        - name: Csaba Toth
+          affiliation: California State University Northridge
+        - name: Ryuhei Uehara
+          affiliation: Japan Advanced Institute of Science and Technology
+        - name: Haitao Wang
+          affiliation: University of Utah
+        - name: Sue Whitesides
+          affiliation: University of Victoria
+  2023:
+    title: 35th Canadian Conference on Computational Geometry
+    when:
+      start: 2023-08-02
+      end: 2023-08-04
+    location: Concordia University, Montreal, Quebec, Canada
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2023
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2023/CCCG2023.pdf
+      - type: website
+        url: https://wadscccg2023.encs.concordia.ca/
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 36
+        breakdown:
+          - label: Withdrawn
+            count: 1
+    committees:
+      program:
+        - name: Mohammad Ali Abam
+          affiliation: Sharif University
+        - name: Yeganeh Bahoo
+          affiliation: Toronto Metropolitan University
+        - name: Binay Bhattacharya
+          affiliation: Simon Fraser University
+        - name: Therese Biedl
+          affiliation: University of Waterloo
+        - name: Ahmad Biniaz
+          affiliation: University of Windsor
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: Mirela Damian
+          affiliation: Villanova University
+        - name: Mark De Berg
+          affiliation: Eindhoven University of Technology
+        - name: Stephane Durocher
+          affiliation: University of Manitoba
+        - name: David Eppstein
+          affiliation: University of California, Irvine
+        - name: Hovhannes Harutyunyan
+          affiliation: University of Concordia
+        - name: Meng He
+          affiliation: Dalhousie University
+        - name: Shahin Kamali
+          affiliation: York University
+        - name: Akitoshi Kawamura
+          affiliation: Kyoto University
+        - name: Evangelos Kranakis
+          affiliation: Carleton University
+        - name: Daniel Krizanc
+          affiliation: Wesleyan University
+        - name: Yaqiao Li
+          affiliation: Concordia University
+        - name: Anil Maheshwari
+          affiliation: Carleton University
+        - name: Yoshio Okamoto
+          affiliation: The University of Electro-Communications
+        - name: Denis Pankratov
+          role: chair
+        - name: Katharine Turner
+          affiliation: Australian National University
+        - name: Ryuhei Uehara
+          affiliation: Japan Advanced Institute of Science and Technology
+    relationships:
+      - type: concurrent-with
+        series: WADS
+        edition: 2023
+  2024:
+    title: 36th Canadian Conference on Computational Geometry
+    when:
+      start: 2024-07-17
+      end: 2024-07-19
+    location: Brock University, St. Catharines, Canada
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2024
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2024/CCCG_2024_proceedings.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 39
+    committees:
+      program:
+        - name: Oswin Aichholzer
+          affiliation: Graz University of Technology
+        - name: Hugo Akitaya
+          affiliation: University of Massachusetts Lowell
+        - name: Binay Bhattacharya
+          affiliation: Simon Fraser University
+        - name: Therese Biedl
+          affiliation: University of Waterloo
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: David Bremner
+          affiliation: University of New Brunswick
+        - name: Hsien-Chih Chang
+          affiliation: Dartmouth College
+        - name: Jean-Lou De Carufel
+          affiliation: University of Ottawa
+        - name: Stephane Durocher
+          affiliation: University of Manitoba
+        - name: David Eppstein
+          affiliation: University of California, Irvine
+        - name: Will Evans
+          affiliation: University of British Columbia
+        - name: Meng He
+          affiliation: Dalhousie University
+        - name: Sheridan Houghten
+          affiliation: Brock University
+        - name: Shahin Kamali
+          affiliation: York University
+        - name: Anil Maheshwari
+          affiliation: Carleton University
+        - name: Debajyoti Mondal
+          affiliation: University of Saskatchewan
+        - name: Pat Morin
+          affiliation: Carleton University
+        - name: Rahnuma Islam Nishat
+          role: chair
+          affiliation: Brock University
+        - name: Joseph O’Rourke
+          affiliation: Smith College
+        - name: Denis Pankratov
+          affiliation: Concordia University
+        - name: Michiel Smid
+          affiliation: Carleton University
+        - name: Venkatesh Srinivasan
+          affiliation: Santa Clara University
+        - name: Sue Whitesides
+          affiliation: University of Victoria
+  2025:
+    title: 37th Canadian Conference on Computational Geometry
+    deadlines:
+      - milestone: submission
+        at: 2025-05-02
+        deliverable: paper
+      - milestone: notification
+        at: 2025-06-13
+      - milestone: camera-ready
+        at: 2025-07-08
+    when:
+      start: 2025-08-13
+      end: 2025-08-15
+    location: York University, Toronto, Ontario, Canada
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/cccg/2025
+      - type: proceedings
+        url: https://cccg.ca/proceedings/2025/CCCG2025-Proceedings.pdf
+      - type: website
+        url: https://cccg-wads-2025.eecs.yorku.ca/
+      - type: source
+        url: https://cccg-wads-2025.eecs.yorku.ca/Dates.html
+        label: Important dates
+      - type: program
+        url: https://cccg-wads-2025.eecs.yorku.ca/CCCG_WADS_2025_Program.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 69
+          accepted: 44
+    committees:
+      program:
+        - name: Peyman Afshani
+          affiliation: Aarhus University, Denmark
+        - name: Hee-Kap Ahn
+          affiliation: Pohang University of Science and Technology, South Korea
+        - name: Yeganeh Bahoo
+          affiliation: Toronto Metropolitan University, Canada
+        - name: Therese Biedl
+          affiliation: University of Waterloo, Canada
+        - name: Ahmad Biniaz
+          affiliation: University of Windsor, Canada
+        - name: Sujoy Bhore
+          affiliation: IIT Bombay, India
+        - name: Jean-Lou De Carufel
+          affiliation: University of Ottawa, Canada
+        - name: Stephane Durocher
+          affiliation: University of Manitoba, Canada
+        - name: Bin Han
+          affiliation: University of Alberta, Canada
+        - name: Hiro Ito
+          affiliation: The University of Electro-Communications, Japan
+        - name: Shahin Kamali
+          role: chair
+          affiliation: York University, Canada
+        - name: Myroslav Kryven
+          affiliation: University of Manitoba, Canada
+        - name: Maarten Loffler
+          affiliation: Utrecht University, Netherlands
+        - name: Amir Nayyeri
+          affiliation: Oregon State University, USA
+        - name: Rahnuma Islam Nishat
+          affiliation: Brock University, Canada
+        - name: Andre Nusser
+          affiliation: CNRS, Inria Center at Universit́e Cˆote d’Azur, France
+        - name: Denis Pankratov
+          affiliation: Concordia University, Canada
+        - name: Aditya Potukuchi
+          affiliation: York University, Canada
+        - name: Christiane Schmidt
+          affiliation: Link̈oping University, Sweden
+        - name: Isabelle Sivignon
+          affiliation: CNRS, France
+        - name: Michiel Smid
+          affiliation: Carleton University, Canada
+        - name: Frank Staals
+          affiliation: Utrecht University, Netherlands
+        - name: Tamon Stephen
+          affiliation: Simon Fraser University, Canada
+        - name: Tim Wylie
+          affiliation: University of Texas Rio Grande Valley, USA
+        - name: Hamid Zarrabi-Zadeh
+          affiliation: Sharif University of Technology, Iran
+    relationships:
+      - type: concurrent-with
+        series: WADS
+        edition: 2025
+  2026:
+    title: 38th Canadian Conference on Computational Geometry
+    deadlines:
+      - milestone: submission
+        at: 2026-05-12T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2026-04-30
+            reason: extended
+      - milestone: notification
+        at: 2026-06-12
+        previous:
+          - at: 2026-06-06
+            reason: extended
+      - milestone: camera-ready
+        at: 2026-07-06
+    when:
+      start: 2026-08-12
+      end: 2026-08-14
+    location: Lakehead University, Orillia, Ontario, Canada
+    links:
+      - type: website
+        url: https://sites.google.com/view/cccg-2026/home
+      - type: cfp
+        url: https://sites.google.com/view/cccg-2026/call-for-papers
+      - type: source
+        url: https://sites.google.com/view/cccg-2026/important-dates
+        label: Important dates
+      - type: source
+        url: https://sites.google.com/view/cccg-2026/committees
+        label: Committees
+      - type: accepted-papers
+        url: https://sites.google.com/view/cccg-2026/accepted-papers
+      - type: proceedings
+        url: https://drive.google.com/file/d/1M9pgpm5fKLCY0QVYJPiVnQM--ReVsrVV/view
+        label: Tentative proceedings
+    counts:
+      submissions:
+        overall:
+          accepted: 50
+          submitted: 65
+        notes:
+          - The tentative proceedings report 50 acceptances. The conference website lists 49 accepted papers.
+    committees:
+      program:
+        - name: Hee-Kap Ahn
+          affiliation: Pohang University of Science and Technology, South Korea
+        - name: Hugo Akitaya
+          affiliation: University of Massachusetts Lowell, USA
+        - name: Gill Barequet
+          affiliation: Israel Institute of Technology, Technion , Israel
+        - name: Alexander Baumann
+          affiliation: Free University of Berlin, Germany
+        - name: Sujoy Bhore
+          affiliation: IIT Bombay, India
+        - name: Ahmad Biniaz
+          affiliation: University of Windsor, Canada
+        - name: Taylor Brysiewicz
+          affiliation: Western University, Canada
+        - name: Jean-Lou De Carufel
+          affiliation: University of Ottawa, Canada
+        - name: Rao Fu
+          affiliation: Nanyang Technological University, Singapore
+        - name: Liang Han
+          affiliation: Tsinghua University, China
+        - name: Meng He
+          affiliation: Dalhousie University, Canada
+        - name: Myroslav Kryven
+          affiliation: Amherst College, USA
+        - name: Hiro Ito
+          affiliation: The University of Electro-Communications, Japan
+        - name: Qian Li
+          affiliation: Beijing University of Posts and Telecommunications, China
+        - name: Yu-Shen Liu
+          affiliation: Tsinghua University, China
+        - name: Yanni Ma
+          affiliation: Sun Yat-Sen University, China
+        - name: Moira MacNeil
+          affiliation: Lakehead University, Canada
+        - name: Bradley McCoy
+          affiliation: James Madison University, USA
+        - name: Chihiro Nakajima
+          affiliation: Tohoku Bunkagakuen University, Japan
+        - name: Anurag Naredla
+          affiliation: University of Manitoba, Canada
+        - name: Rahnuma Islam Nishat
+          affiliation: Brock University, Canada
+        - name: Andre Nusser
+          affiliation: CNRS, Inria Center at Université Côte d’Azur, France
+        - name: Denis Pankratov
+          affiliation: Concordia University, Canada
+        - name: Christiane Schmidt
+          affiliation: Linköping University, Sweden
+        - name: Donald Sheehy
+          affiliation: North Carolina State University, USA
+        - name: Zimo Sheng
+          affiliation: Anhui University, China
+        - name: Michiel Smid
+          affiliation: Carleton University, Canada
+        - name: Tamon Stephen
+          affiliation: Simon Fraser University, Canada
+        - name: Elena Xinyi Wang
+          affiliation: University of Fribourg, Switzerland
+        - name: Tim Wylie
+          affiliation: University of Texas Rio Grande Valley, USA
+        - name: Jie Xue
+          affiliation: New York University Shanghai, China
+        - name: Deng Yu
+          affiliation: Shandong University , China
+        - name: Binhai Zhu
+          affiliation: Montana State University, USA
