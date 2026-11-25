@@ -1,0 +1,150 @@
+"civet solid"
+import {For, Show} from 'solid-js'
+import {humanEdition, topicLabel} from '../lib/format.civet'
+
+reviewMetrics := [
+  {style: 'submitted', label: 'Submitted', value: (row) => row.counts?.submitted}
+  {style: 'accepted', label: 'Accepted', value: (row) => row.counts?.accepted}
+]
+fraction := (count, total) -> total > 0 && count != null && count >= 0 && count <= total ? count / total : null
+percentage := new Intl.NumberFormat('en', {style: 'percent', maximumFractionDigits: 1})
+
+// Round up to useful tick intervals on both short and long histories.
+tickStep := (target) ->
+  power := 10 ** Math.floor(Math.log10(target))
+  [1, 2, 5, 10].find((multiple) => multiple * power >= target) * power
+
+left := 78
+right := 460
+top := 10
+bottom := 202
+
+function HistoryPlot({rows, current, title, unit, metrics, percent, legend})
+  values := rows.map((row) => metrics.map((metric) => metric.value(row)))
+  if !values.some((row) => row.some((value) => value != null))
+    return null
+  format := percent ? (value) => percentage.format(value) : String
+  ticks := if percent
+    [0, .25, .5, .75, 1]
+  else
+    maximum := Math.max(1, ...values.flat().filter((value) => value != null))
+    interval := tickStep(Math.max(1, maximum / 4))
+    Array.from({length: Math.ceil(maximum / interval) + 1}, (_, index) => index * interval)
+  visibleMetrics := metrics.map((metric, index) => ({...metric, index}))
+    .filter((metric) => values.some((row) => row[metric.index] != null))
+
+  first := rows[0].year
+  last := rows.at(-1).year
+  step := tickStep(Math.max(1, (last - first) / 5))
+  years := []
+  for let year = Math.ceil(first / step) * step; year <= last; year += step
+    years.push(year)
+  if years[0] - first >= step * .5
+    years.unshift(first)
+  if !years.includes(last) && last - years.at(-1) >= step * .65
+    years.push(last)
+
+  x := (year) -> left + (year - first + .5) / (last - first + 1) * (right - left)
+  y := (value) -> bottom - value / ticks.at(-1) * (bottom - top)
+
+  path := (index) ->
+    let penDown = false
+    commands := []
+    for valueRow, rowIndex of values
+      value := valueRow[index]
+      if value == null
+        penDown = false
+        continue
+      commands.push(`${penDown ? 'L' : 'M'}${x(rows[rowIndex].year)},${y(value)}`)
+      penDown = true
+    commands.join(' ')
+
+  <section class="detail-card history-plot" aria-label={title}>
+    <div class="history-heading">
+      <h2>{title}</h2>
+      <Show when={legend || visibleMetrics.length > 1}>
+        <For each={visibleMetrics}>{(metric) => <span class={`plot-key ${metric.style}`}>{metric.label}</span>}</For>
+      </Show>
+    </div>
+    <svg class="history-svg" viewBox={`0 0 480 ${bottom + 60}`} aria-label={`${title} over time. Points link to event details.`}>
+      <For each={ticks}>{(tick) =>
+        <g aria-hidden="true">
+          <line class="plot-grid" x1={left} x2={right} y1={y(tick)} y2={y(tick)} />
+          <text x={left - 6} y={y(tick)} dy=".33em" text-anchor="end">{format(tick)}</text>
+        </g>
+      }</For>
+      <path class="plot-axis" d={`M${left},${top}V${bottom}H${right}`} aria-hidden="true" />
+      <For each={years}>{(year) =>
+        <g aria-hidden="true">
+          <line class="plot-axis" x1={x(year)} x2={x(year)} y1={bottom} y2={bottom + 4} />
+          <text x={x(year)} y={bottom + 27} text-anchor="middle">{year}</text>
+        </g>
+      }</For>
+      <text class="axis-title" x={(left + right) / 2} y={bottom + 52} text-anchor="middle">Year</text>
+      <text class="axis-title" transform={`translate(20 ${(top + bottom) / 2}) rotate(-90)`} text-anchor="middle">{unit}</text>
+      <Show when={current?.year}>
+        <line class="selected-year" x1={x(current.year)} x2={x(current.year)} y1={top} y2={bottom}>
+          <title>{humanEdition(current)}</title>
+        </line>
+      </Show>
+      <For each={visibleMetrics}>{(metric) =>
+        <g class={`plot-series ${metric.style}`}>
+          <path class="plot-line" d={path(metric.index)} aria-hidden="true" />
+          <For each={rows}>{(row, index) =>
+            count := values[index()][metric.index]
+            if count == null
+              return null
+            name := humanEdition(row.event)
+            value := `${metric.label} ${format(count)}`
+            <a href={row.event.href} aria-current={row.event.key === current?.key ? 'page' : undefined} aria-label={`${name} · ${value}`} data-plot-event={name} data-plot-value={value}>
+              <circle class="plot-hit-area" cx={x(row.year)} cy={y(count)} r="6" />
+              <circle class="plot-point" cx={x(row.year)} cy={y(count)} r={row.event.key === current?.key ? 3.8 : 2.4} />
+            </a>
+          }</For>
+        </g>
+      }</For>
+    </svg>
+    <div class="plot-tooltip" hidden aria-hidden="true"><strong></strong><span></span></div>
+  </section>
+
+function ReviewHistory({events, current, field, unit, countTitle, rateTitle})
+  rows := events.map((row) => ({...row, counts: row.event.counts?.[field]?.overall}))
+  if rows.filter(({counts}) => counts?.submitted != null || counts?.accepted != null).length < 2
+    return null
+
+  rate := {style: 'accepted', label: rateTitle, value: ({counts}) => fraction(counts?.accepted, counts?.submitted)}
+  <>
+    <HistoryPlot rows={rows} current={current} title={countTitle} unit={unit} metrics={reviewMetrics} />
+    <HistoryPlot rows={rows} current={current} title={rateTitle} unit="Acceptance (%)" metrics={[rate]} percent />
+  </>
+
+function RegistrationHistory({events, current})
+  rows := events.map((row) => ({...row, counts: row.event.counts?.registrations}))
+  reported := rows.filter(({counts}) => counts)
+  if reported.length < 2
+    return null
+
+  audiences := [...new Set(reported.flatMap(({counts}) => Object.keys(counts.byAudience ?? {})))].sort()
+  audienceMetrics := audiences.map (audience, index) =>
+    {style: `category-${index % 5}`, label: topicLabel(audience), value: ({counts}) => counts?.byAudience?.[audience]}
+  labels := reported.flatMap(({counts}) => (counts.breakdown ?? []).map(({label}) => label))
+  // Recurring labels can form a series. Keep one-off counts out of the legend.
+  breakdownMetrics := [...new Set(labels)].filter((label) => labels.indexOf(label) !== labels.lastIndexOf(label)).sort()
+    .map (label, index) =>
+      {style: `category-${(index + audiences.length) % 5}`, label: topicLabel(label), value: ({counts}) => counts?.breakdown?.find((item) => item.label === label)?.count}
+
+  total := {style: 'total', label: 'Total', value: ({counts}) => counts?.total}
+  shares := audienceMetrics.map (metric) =>
+    {...metric, value: (row) => fraction(metric.value(row), total.value(row))}
+  <>
+    <HistoryPlot rows={rows} current={current} title="Registration counts" unit="Registrations" metrics={[total, ...audienceMetrics, ...breakdownMetrics]} legend={audienceMetrics.length || breakdownMetrics.length} />
+    <HistoryPlot rows={rows} current={current} title="Registration percentages" unit="Share of total (%)" metrics={shares} percent legend />
+  </>
+
+export default function EventHistory({series, edition})
+  events := series.editions.filter((event) => event.year).map((event) => ({event, year: +event.year})).reverse()
+  <div class="event-history">
+    <ReviewHistory events={events} current={edition} field="submissions" unit="Papers" countTitle="Paper counts" rateTitle="Acceptance rate" />
+    <ReviewHistory events={events} current={edition} field="videos" unit="Videos" countTitle="Video counts" rateTitle="Video acceptance rate" />
+    <RegistrationHistory events={events} current={edition} />
+  </div>

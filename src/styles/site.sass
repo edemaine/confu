@@ -10,6 +10,9 @@
   --line: #40344e
   --accent: #c9abff
   --plot-submitted: #5eead4
+  --plot-yellow: #f3e65b
+  --plot-blue: #8cbaff
+  --plot-red: #ff7c85
   --accent-soft: #382653
   --focus: #c9abff
   --error: #ffabc6
@@ -25,6 +28,9 @@
   --line: #ddd8ea
   --accent: #6137b3
   --plot-submitted: #006c67
+  --plot-yellow: #766200
+  --plot-blue: #235aaa
+  --plot-red: #b52138
   --accent-soft: #eee6fa
   --focus: #8053cf
   --error: #a72f58
@@ -532,7 +538,7 @@ thead
   border-top: 1px solid var(--line)
   padding-block: .28rem
 
-.paper-history
+.event-history
   display: grid
   grid-template-columns: repeat(2, minmax(0, 1fr))
   gap: .6rem
@@ -574,17 +580,33 @@ thead
 
 .plot-series, .plot-key
   --series-color: var(--accent)
+  --series-dash: none
+  --key-style: solid
 
-  &.submitted
+  &.submitted, &.category-0, &.category-4
+    --series-dash: 4 2
+    --key-style: dashed
+
+  &.submitted, &.category-0
     --series-color: var(--plot-submitted)
+
+  &.category-1
+    --series-color: var(--plot-yellow)
+
+  &.category-2
+    --series-color: var(--plot-blue)
+
+  &.category-3
+    --series-color: var(--plot-red)
+
+  &.category-4
+    --series-color: var(--muted)
 
 .plot-line
   fill: none
   stroke: var(--series-color)
   stroke-width: 1.5
-
-  .submitted &
-    stroke-dasharray: 4 2
+  stroke-dasharray: var(--series-dash)
 
 .plot-point
   fill: var(--series-color)
@@ -633,10 +655,7 @@ thead
     &::before
       content: ''
       width: .85rem
-      border-top: 2px solid var(--series-color)
-
-    &.submitted::before
-      border-top-style: dashed
+      border-top: 2px var(--key-style) var(--series-color)
 
 @media (max-width: 43rem)
   .header-inner
@@ -671,7 +690,7 @@ thead
       grid-column: 1 / -1
       grid-row: 2
 
-  .series-row, .edition-layout, .paper-history
+  .series-row, .edition-layout, .event-history
     grid-template-columns: minmax(0, 1fr)
 
   .history-svg text
