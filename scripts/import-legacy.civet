@@ -703,7 +703,7 @@ seriesFilename := (id) ->
 main := async ->
   [sourcePath, destination, ...extra] := process.argv.slice(2)
   if !sourcePath || !destination || extra.length
-    throw new Error('Usage: npm run import:legacy -- <legacy-events-file> <new-output-directory>')
+    throw new Error('Usage: pnpm run import:legacy <legacy-events-file> <new-output-directory>')
 
   source := await readFile(sourcePath, 'utf8')
   records := parseRecords(source)

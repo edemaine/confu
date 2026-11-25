@@ -175,8 +175,8 @@ Offer two calendar actions. **Download .ics** exports the current selection as a
 ### Testing the legacy import
 
 ```sh
-npm ci
-npm run import:legacy -- "/path/to/Events/data/events" "/path/to/new-import-directory"
+pnpm install --frozen-lockfile
+pnpm run import:legacy "/path/to/Events/data/events" "/path/to/new-import-directory"
 ```
 
 Replace both paths with your source file and a fresh output directory under an existing parent. The standalone Civet script writes one file per series under the output directory's `series/` subdirectory, with an uppercase, filesystem-safe name. It also generates an `import-report.json` alongside `series/` with source line numbers, excluded editions, and old labels mapped to edition IDs. The script applies the confirmed acronym changes and preserves unresolved values under `legacy` in the affected edition. The importer carries over legacy topics as slugs for the later taxonomy audit.
