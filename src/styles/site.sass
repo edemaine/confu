@@ -289,10 +289,77 @@ main
   padding: .3rem .5rem
   border-bottom: 1px solid var(--line)
   background: var(--soft)
-  font-size: .9rem
+  font-size: .94rem
+  text-transform: uppercase
 
 .agenda-month + .agenda-month
   border-top: 1px solid var(--line)
+
+.agenda-periods, .agenda-period, .month-calendar
+  display: grid
+  gap: .55rem
+
+.agenda-period > button
+  justify-self: start
+
+.agenda-period-heading
+  display: flex
+  align-items: center
+  flex-wrap: wrap
+  gap: .5rem
+
+.agenda-period > h2, .agenda-period-heading h2
+  font-size: 1rem
+  text-transform: uppercase
+  letter-spacing: .04em
+
+.calendar-navigation
+  display: flex
+  flex-wrap: wrap
+  align-items: center
+  gap: .35rem
+
+.month-grid
+  table-layout: fixed
+  background: var(--surface)
+
+  th, td
+    border: 1px solid var(--line)
+    text-align: left
+
+  td
+    height: 4.8rem
+    padding: .25rem
+    vertical-align: top
+
+  time
+    font-weight: 650
+
+.calendar-today
+  background: var(--accent-soft)
+
+.calendar-dates
+  display: grid
+  gap: .17rem
+  margin: .2rem 0 0
+  padding: 0
+  list-style: none
+
+.calendar-entry
+  display: block
+  padding: .1rem .24rem
+  border-inline-start: 2px solid var(--accent)
+  background: var(--soft)
+  color: var(--ink)
+  font-size: .8rem
+  text-decoration: none
+  overflow-wrap: anywhere
+
+  &.deadlines
+    border-inline-start-color: var(--plot-submitted)
+
+  &:hover
+    text-decoration: underline
 
 .agenda-list, .archive-list, .series-editions, .resource-list, .relationship-list, .topic-list
   margin: 0
@@ -313,27 +380,35 @@ main
     background: var(--soft)
 
 .agenda-row
-  grid-template-columns: 1.9rem minmax(0, 1fr) minmax(13rem, 32%)
+  grid-template-columns: clamp(7rem, 12%, 9rem) clamp(6.5rem, 12%, 9rem) clamp(9rem, 19%, 14rem) minmax(0, 1fr)
 
-.day-number
-  color: var(--muted)
-  font-weight: 650
+  &:nth-child(even):not(:hover)
+    background: color-mix(in srgb, var(--surface), var(--background) 70%)
+
+.agenda-date
+  justify-self: start
   font-variant-numeric: tabular-nums
 
-.agenda-name a, .archive-row a, .series-row a, .relationship-list a
+.agenda-acronym
+  justify-self: start
+
+.agenda-acronym, .archive-row a, .series-event, .relationship-list a
   font-weight: 700
+
+.agenda-month .month-link
+  color: var(--ink)
+
+.agenda-acronym, .archive-row a, .series-event, .relationship-list a, .month-link
   text-decoration: none
 
-  &:hover
+  &:hover, &:focus-visible
     text-decoration: underline
 
-.agenda-name div, .agenda-detail span
-  display: block
+.agenda-detail
   color: var(--muted)
-  font-size: .9rem
+  font-size: .85rem
 
-.agenda-detail strong
-  display: block
+.agenda-kind
   font-size: .9rem
   font-weight: 650
 
@@ -715,6 +790,9 @@ thead
       block-size: .6rem
 
 @media (max-width: 43rem)
+  .primary-nav a
+    padding-inline: .4rem
+
   .header-inner
     flex-wrap: wrap
     gap: .3rem .55rem
@@ -731,13 +809,25 @@ thead
     margin-inline-start: auto
 
   .agenda-row
-    grid-template-columns: 1.4rem minmax(0, 1fr)
+    grid-template-columns: minmax(4.8rem, 22%) minmax(0, .9fr) minmax(0, 1.1fr)
+    row-gap: .15rem
 
-  .day-number
+  .month-grid td
+    padding: .12rem
+    height: 3.4rem
+
+  .calendar-entry
+    padding-inline: .12rem
+    font-size: .7rem
+
+    span
+      display: block
+
+  .agenda-date
     grid-row: span 2
 
   .agenda-detail
-    grid-column: 2
+    grid-column: 2 / -1
 
   .archive-row
     grid-template-columns: minmax(0, 1fr) auto

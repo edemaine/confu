@@ -1,0 +1,51 @@
+"civet solid"
+import {For, Show} from 'solid-js'
+import {monthWeeks, overlaps, shiftMonth} from '../lib/calendar.civet'
+import {announcedTime, calendarDate, calendarMonth, deadlineLabel, humanEdition} from '../lib/format.civet'
+
+weekdays := ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+months := Array.from({length: 12}, (_, i) => String(i + 1).padStart(2, '0'))
+
+export default function MonthCalendar(props)
+  years := Array.from({length: props.lastYear - props.firstYear + 1}, (_, i) => props.firstYear + i)
+  goto := (step) -> props.onMonth(shiftMonth(props.month, step))
+  <div class="month-calendar">
+    <div class="calendar-navigation">
+      <button class="control" type="button" aria-label="Previous month" disabled={props.month === `${props.firstYear}-01`} onClick={() => goto(-1)}>‹</button>
+      <select class="control" aria-label="Month" onChange={(event) => props.onMonth(`${props.month.slice(0, 4)}-${event.currentTarget.value}`)}>
+        <For each={months}>{(month) => <option value={month} selected={month === props.month.slice(5)}>{calendarMonth(`2000-${month}-01`).split(' ')[0]}</option>}</For>
+      </select>
+      <select class="control" aria-label="Year" onChange={(event) => props.onMonth(`${event.currentTarget.value}-${props.month.slice(5)}`)}>
+        <For each={years}>{(year) => <option value={year} selected={year === +props.month.slice(0, 4)}>{year}</option>}</For>
+      </select>
+      <button class="control" type="button" aria-label="Next month" disabled={props.month === `${props.lastYear}-12`} onClick={() => goto(1)}>›</button>
+      <button class="control" type="button" onClick={() => props.onMonth(props.today.slice(0, 7))}>Today</button>
+    </div>
+    <table class="month-grid" aria-label={calendarMonth(props.month + '-01')}>
+      <thead><tr><For each={weekdays}>{(day) => <th scope="col" aria-label={day}>{day.slice(0, 3)}</th>}</For></tr></thead>
+      <tbody>
+        <For each={monthWeeks(props.month)}>{(week) =>
+          <tr>
+            <For each={week}>{(day) =>
+              <td classList={{'calendar-today': day === props.today}}>
+                <Show when={day}>
+                  <time datetime={day} aria-label={calendarDate(day)} aria-current={day === props.today ? 'date' : undefined}>{+day.slice(8)}</time>
+                  <ul class="calendar-dates">
+                    <For each={props.entries.filter((entry) => overlaps(entry, day, day))}>{(entry) =>
+                      label := entry.deadline ? deadlineLabel(entry.deadline, {includeDeadline: false}) : entry.span.label ?? 'Conference'
+                      tooltip := [humanEdition(entry), label, entry.deadline && announcedTime(entry.deadline.at)].filter(Boolean).join(' · ')
+                      <li>
+                        <a class={`calendar-entry ${entry.kind}`} href={entry.href} title={tooltip} aria-label={tooltip}>
+                          <strong>{entry.acronym}</strong> <span>{label}</span>
+                        </a>
+                      </li>
+                    }</For>
+                  </ul>
+                </Show>
+              </td>
+            }</For>
+          </tr>
+        }</For>
+      </tbody>
+    </table>
+  </div>

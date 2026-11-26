@@ -95,14 +95,15 @@ export archiveIndex := series.map (item) =>
     topics: [...new Set(item.editions.flatMap((edition) => edition.topics))].sort()
   }
 
-export agendaIndex := ->
-  dated := editions.flatMap (edition) =>
-    shared := {acronym: edition.acronym, seriesName: edition.seriesName, title: edition.title, year: edition.year, href: edition.href, topics: edition.topics}
+export dateIndex := -> series.flatMap (item) =>
+  item.editions.flatMap (edition) =>
+    shared := {
+      acronym: edition.acronym, seriesName: edition.seriesName, formerIds: item.formerIds
+      title: edition.title, year: edition.year, href: edition.href, topics: edition.topics, location: edition.location
+    }
     meetings := edition.dates.map (span) =>
-      {...shared, kind: 'conferences', date: span.start, ends: span.end ?? span.start, span, location: edition.location}
-    deadlines := (edition.deadlines ?? []).filter((item) => ['submission', 'submission-registration'].includes(item.milestone) && dateOf(item.at)).map (deadline) =>
+      {...shared, kind: 'conferences', date: span.start, ends: span.end ?? span.start, span}
+    deadlines := (edition.deadlines ?? []).flatMap (deadline) =>
       date := dateOf(deadline.at)
-      {...shared, kind: 'deadlines', date, ends: date, deadline}
+      date ? [{...shared, kind: 'deadlines', date, ends: date, deadline}] : []
     [...meetings, ...deadlines]
-  newest := dated.reduce((year, entry) => Math.max(year, +entry.date.slice(0, 4)), 0)
-  dated.filter((entry) => +entry.date.slice(0, 4) >= newest - 2)

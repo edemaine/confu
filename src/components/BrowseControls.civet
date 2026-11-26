@@ -1,6 +1,6 @@
 "civet solid"
 import {createMemo, For, onCleanup, onMount, Show} from 'solid-js'
-import {filteredHref, query, readFilters, selectedTopics, updateQuery, updateTopics} from '../lib/filters.civet'
+import {dateHref, filteredHref, query, readFilters, selectedTopics, updateQuery, updateTopics} from '../lib/filters.civet'
 import {theoryTopics, topicName} from '../lib/topics.civet'
 
 export default function BrowseControls(props)
@@ -41,7 +41,8 @@ export default function BrowseControls(props)
 
   <>
     <nav class="primary-nav" aria-label="Main navigation">
-      <a href={filteredHref('/')} aria-current={props.section === 'timeline' ? 'page' : undefined}>Timeline</a>
+      <a href={dateHref('/')} aria-current={props.section === 'timeline' ? 'page' : undefined}>Timeline</a>
+      <a href={dateHref('/calendar/')} aria-current={props.section === 'calendar' ? 'page' : undefined}>Calendar</a>
       <a href={filteredHref('/series/')} aria-current={props.section === 'events' ? 'page' : undefined}>Events</a>
     </nav>
     <div class="browse-controls">

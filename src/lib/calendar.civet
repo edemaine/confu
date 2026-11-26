@@ -1,0 +1,20 @@
+export shiftMonth := (month, offset) ->
+  date := new Date(`${month}-01T00:00:00Z`)
+  date.setUTCMonth(date.getUTCMonth() + offset)
+  date.toISOString().slice(0, 7)
+
+export monthBounds := (month) ->
+  start := `${month}-01`
+  end := new Date(Date.parse(`${shiftMonth(month, 1)}-01T00:00:00Z`) - 86400000).toISOString().slice(0, 10)
+  {start, end}
+
+export monthWeeks := (month) ->
+  {start, end} := monthBounds(month)
+  firstWeekday := (new Date(start + 'T00:00:00Z').getUTCDay() + 6) % 7
+  days := Array.from({length: +end.slice(-2)}, (_, index) => `${month}-${String(index + 1).padStart(2, '0')}`)
+  cells := [...Array(firstWeekday).fill(null), ...days]
+  while cells.length % 7
+    cells.push(null)
+  Array.from({length: cells.length / 7}, (_, index) => cells.slice(index * 7, index * 7 + 7))
+
+export overlaps := (entry, start, end) -> entry.date <= end && entry.ends >= start

@@ -10,35 +10,51 @@ export fraction := (count, total) -> total > 0 && count != null && count >= 0 &&
 
 utcDate := (date) -> new Date(date + 'T00:00:00Z')
 calendar := new Intl.DateTimeFormat('en', {dateStyle: 'medium', timeZone: 'UTC'})
+shortDate := new Intl.DateTimeFormat('en', {month: 'short', day: 'numeric', timeZone: 'UTC'})
 month := new Intl.DateTimeFormat('en', {month: 'long', year: 'numeric', timeZone: 'UTC'})
 local := new Intl.DateTimeFormat('en', {dateStyle: 'medium', timeStyle: 'short'})
+clock := new Intl.DateTimeFormat('en', {timeStyle: 'short'})
 
 export calendarDate := (date) -> calendar.format(utcDate(date))
 export calendarMonth := (date) -> month.format(utcDate(date))
 
+formatDateRange := (format, start, end) ->
+  range := format.formatRange(utcDate(start), utcDate(end))
+  start.slice(0, 7) === end.slice(0, 7) ? range.replace(/\s*–\s*/, '–') : range
+
 export dateSpan := ({start, end, label}) ->
-  dates := start === end || !end ? calendarDate(start) : calendar.formatRange(utcDate(start), utcDate(end))
+  dates := start === end || !end ? calendarDate(start) : formatDateRange(calendar, start, end)
   label ? `${dates} (${label})` : dates
+
+export compactDateSpan := (start, end) ->
+  if start.slice(0, 4) !== end.slice(0, 4)
+    return dateSpan({start, end})
+  start === end ? shortDate.format(utcDate(start)) : formatDateRange(shortDate, start, end)
 
 export dateOf := (at) -> typeof at === 'string' ? at.slice(0, 10) : at?.date
 
 export exactTime := (at) -> typeof at === 'string' && at.includes('T')
 
+export announcedClock := (at) ->
+  if at && typeof at !== 'string'
+    return at.time ? `${at.time} (time zone unspecified)` : undefined
+  if !exactTime(at)
+    return
+  [, time, offset] := /T(\d{2}:\d{2}):\d{2}(Z|[+-]\d{2}:\d{2})$/.exec(at) ?? []
+  if !time
+    return
+  zone := offset === '-12:00' ? 'AoE' : offset === 'Z' ? 'UTC' : `UTC${offset}`
+  `${time} ${zone}`
+
 export announcedTime := (at) ->
   if !at
     return 'Date pending'
   date := calendarDate(dateOf(at))
-  if typeof at !== 'string'
-    return at.time ? `${date}, ${at.time} (time zone unspecified)` : date
-  if !exactTime(at)
-    return date
-  [, time, offset] := /T(\d{2}:\d{2}):\d{2}(Z|[+-]\d{2}:\d{2})$/.exec(at) ?? []
-  if !time
-    return at
-  zone := offset === '-12:00' ? 'AoE' : offset === 'Z' ? 'UTC' : `UTC${offset}`
-  `${date}, ${time} ${zone}`
+  time := announcedClock(at)
+  time ? `${date}, ${time}` : exactTime(at) ? at : date
 
 export localTime := (at) -> local.format(new Date(at))
+export localClock := (at) -> clock.format(new Date(at))
 
 export localDateKey := (date = new Date()) ->
   year := date.getFullYear()

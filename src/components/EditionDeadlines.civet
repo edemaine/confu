@@ -1,7 +1,13 @@
 "civet solid"
 import {For, Show} from 'solid-js'
-import {announcedTime, deadlineLabel, topicLabel} from '../lib/format.civet'
+import {announcedTime, dateOf, deadlineLabel, topicLabel} from '../lib/format.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
+import MonthLink from './MonthLink.civet'
+
+function DeadlineDate({at})
+  date := dateOf(at)
+  label := announcedTime(at)
+  date ? <MonthLink date={date}>{label}</MonthLink> : label
 
 export default function EditionDeadlines({deadlines})
   now := useDeadlineClock()
@@ -22,9 +28,9 @@ export default function EditionDeadlines({deadlines})
             <Show when={deadline.tracks?.length}><span>{deadline.tracks.map(topicLabel).join(', ')}</span></Show>
           </dt>
           <dd>
-            {announcedTime(deadline.at)}<i>{deadlineStatus(deadline.at, now())}</i>
+            <DeadlineDate at={deadline.at} /><i>{deadlineStatus(deadline.at, now())}</i>
             <Show when={deadline.status}><span>{topicLabel(deadline.status)}</span></Show>
-            <For each={deadline.previous}>{(previous) => <span>Previously {announcedTime(previous.at)}</span>}</For>
+            <For each={deadline.previous}>{(previous) => <span>Previously <DeadlineDate at={previous.at} /></span>}</For>
           </dd>
         </div>
       }</For>

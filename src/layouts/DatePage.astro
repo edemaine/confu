@@ -1,0 +1,18 @@
+---
+import Site from './Site.astro';
+import Agenda from '../components/Agenda.civet';
+import { dateIndex } from '../lib/catalog.civet';
+import { shiftMonth } from '../lib/calendar.civet';
+import { localDateKey } from '../lib/format.civet';
+
+const { calendar = false } = Astro.props;
+const now = new Date();
+const today = localDateKey(now);
+const from = shiftMonth(today.slice(0, 7), -1) + '-01';
+const index = dateIndex();
+const firstYear = index.reduce((first, entry) => Math.min(first, +entry.date.slice(0, 4)), +today.slice(0, 4));
+const lastYear = index.reduce((last, entry) => Math.max(last, +entry.ends.slice(0, 4)), +today.slice(0, 4));
+---
+<Site title={calendar ? 'Calendar' : 'Timeline'} section={calendar ? 'calendar' : 'timeline'}>
+  <Agenda calendar={calendar} entries={index.filter(entry => entry.ends >= from)} hasOlder={index.some(entry => entry.ends < from)} from={from} firstYear={firstYear} lastYear={lastYear} today={today} now={+now} client:load />
+</Site>

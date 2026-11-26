@@ -1,6 +1,7 @@
 "civet solid"
 import {For, Show} from 'solid-js'
 import {dateSpan, humanEdition, legacyEditionAnchors} from '../lib/format.civet'
+import MonthLink from './MonthLink.civet'
 
 export default function Series({series})
   <>
@@ -12,8 +13,8 @@ export default function Series({series})
       <ul class="series-editions">
         <For each={series.editions}>{(edition) =>
           <li class="series-row">
-            <div><a href={edition.href}>{humanEdition(edition)}</a><div class="muted">{edition.title}</div></div>
-            <div><For each={edition.dates}>{(dates) => <div>{dateSpan(dates)}</div>}</For><div class="muted">{edition.location}</div></div>
+            <div><a class="series-event" href={edition.href}>{humanEdition(edition)}</a><div class="muted">{edition.title}</div></div>
+            <div><For each={edition.dates}>{(span) => <div><MonthLink date={span.start}>{dateSpan(span)}</MonthLink></div>}</For><div class="muted">{edition.location}</div></div>
           </li>
         }</For>
       </ul>

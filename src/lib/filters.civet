@@ -2,11 +2,16 @@ import {createSignal} from 'solid-js'
 
 [query, setQuery] := createSignal('')
 [selectedTopics, setSelectedTopics] := createSignal(null)
-export {query, selectedTopics}
+[queryReady, setQueryReady] := createSignal(false)
+[dateKind, setDateKind] := createSignal('all')
+export {dateKind, query, queryReady, selectedTopics}
 
 export function readFilters(knownTopics)
   params := new URLSearchParams(location.search)
+  view := params.get('view')
+  setDateKind(view === 'deadlines' || view === 'conferences' ? view : 'all')
   setQuery(params.get('q') ?? '')
+  setQueryReady(true)
   if params.has('topics')
     setSelectedTopics(params.get('topics').split(',').filter((topic) => knownTopics.includes(topic)))
     return
@@ -30,6 +35,10 @@ export function updateQuery(value)
   setQuery(value)
   updateUrl({q: value.trim() || null})
 
+export function updateDateKind(value)
+  setDateKind(value)
+  updateUrl({view: value === 'all' ? null : value, when: null})
+
 export function updateTopics(value)
   setSelectedTopics(value)
   updateUrl({topics: value?.join(',') ?? null})
@@ -38,13 +47,17 @@ export function updateTopics(value)
   catch
     // The selection still applies through the URL.
 
-export function filteredHref(href)
-  params := new URLSearchParams()
+export function filteredHref(href, values = {})
+  params := new URLSearchParams(values)
   if query().trim()
     params.set('q', query().trim())
   if tags := selectedTopics()
     params.set('topics', tags.join(','))
   params.size ? `${href}?${params}` : href
+
+export function dateHref(href, values = {})
+  view := dateKind()
+  filteredHref(href, view === 'all' ? values : {...values, view})
 
 export function matchesTopics(tags)
   selected := selectedTopics()

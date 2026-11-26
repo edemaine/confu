@@ -1,11 +1,4 @@
 ---
-import Site from '../layouts/Site.astro';
-import Agenda from '../components/Agenda.civet';
-import { agendaIndex } from '../lib/catalog.civet';
-import { localDateKey } from '../lib/format.civet';
-
-const now = new Date();
+import DatePage from '../layouts/DatePage.astro';
 ---
-<Site title="Timeline" section="timeline">
-  <Agenda entries={agendaIndex()} today={localDateKey(now)} now={+now} client:load />
-</Site>
+<DatePage />
