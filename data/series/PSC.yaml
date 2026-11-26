@@ -1,9 +1,75 @@
 id: PSC
 acronym: PSC
 title: Prague Stringology Conference
+formerIds:
+  - PSCW
 topics:
   - strings
 editions:
+  1996:
+    location: Prague, Czech Republic
+    when:
+      start: 1996-08-14
+      end: 1996-08-14
+    acronym: PSCW
+    title: Prague Stringology Club Workshop 1996
+    links:
+      - url: https://psc.fit.cvut.cz/event/1996/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC1996.pdf
+        type: proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: invited talks in the proceedings
+            count: 7
+  1997:
+    location: Prague, Czech Republic
+    when:
+      start: 1997-07-07
+      end: 1997-07-07
+    acronym: PSCW
+    title: Prague Stringology Club Workshop 1997
+    links:
+      - url: https://psc.fit.cvut.cz/event/1997/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC1997.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 7
+  1998:
+    location: Prague, Czech Republic
+    when:
+      start: 1998-09-03
+      end: 1998-09-04
+    acronym: PSCW
+    title: Prague Stringology Club Workshop 1998
+    links:
+      - url: https://psc.fit.cvut.cz/event/1998/
+        type: website
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 14
+  1999:
+    location: Prague, Czech Republic
+    when:
+      start: 1999-07-08
+      end: 1999-07-09
+    acronym: PSCW
+    title: Prague Stringology Club Workshop 1999
+    links:
+      - url: https://psc.fit.cvut.cz/event/1999/
+        type: website
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 5
   2000:
     title: Prague Stringology Club Workshop 2000
     deadlines:
@@ -15,11 +81,23 @@ editions:
         at: 2000-06-09
     when:
       start: 2000-09-02
-      end: 2000-09-03
+      end: 2000-09-02
     location: Bratislava, Slovak Republic
     links:
       - type: website
         url: http://cs.felk.cvut.cz/psc
+      - url: https://psc.fit.cvut.cz/event/2000/
+        type: website
+    acronym: PSCW
+    relationships:
+      - type: part-of
+        series: MFCS
+        edition: 2000
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 7
   2001:
     deadlines:
       - milestone: submission
@@ -35,6 +113,13 @@ editions:
     links:
       - type: website
         url: http://cs.felk.cvut.cz/psc
+      - url: https://psc.fit.cvut.cz/event/2001/
+        type: website
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 5
   2002:
     deadlines:
       - milestone: submission
@@ -50,3 +135,638 @@ editions:
     links:
       - type: website
         url: http://cs.felk.cvut.cz/psc
+      - url: https://psc.fit.cvut.cz/event/2002/
+        type: website
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 11
+  2003:
+    location: Prague, Czech Republic
+    when:
+      start: 2003-09-22
+      end: 2003-09-24
+    links:
+      - url: https://psc.fit.cvut.cz/event/2003/
+        type: website
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 11
+  2004:
+    location: Prague, Czech Republic
+    when:
+      start: 2004-08-30
+      end: 2004-09-01
+    links:
+      - url: https://psc.fit.cvut.cz/event/2004/
+        type: website
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 14
+  2005:
+    location: Prague, Czech Republic
+    when:
+      start: 2005-08-29
+      end: 2005-08-31
+    links:
+      - url: https://psc.fit.cvut.cz/event/2005/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2005.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 18
+  2006:
+    location: Prague, Czech Republic
+    when:
+      start: 2006-08-28
+      end: 2006-08-30
+    links:
+      - url: https://psc.fit.cvut.cz/event/2006/
+        type: website
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 20
+  2008:
+    location: Prague, Czech Republic
+    when:
+      start: 2008-09-01
+      end: 2008-09-03
+    links:
+      - url: https://psc.fit.cvut.cz/event/2008/
+        type: website
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 20
+  2009:
+    location: Prague, Czech Republic
+    when:
+      start: 2009-08-31
+      end: 2009-09-02
+    links:
+      - url: https://psc.fit.cvut.cz/event/2009/
+        type: website
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 23
+  2010:
+    location: Prague, Czech Republic
+    when:
+      start: 2010-08-30
+      end: 2010-09-01
+    links:
+      - url: https://psc.fit.cvut.cz/event/2010/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2010.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 16
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Maxime Crochemore
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Yoan J. Pinzón
+  2011:
+    location: Prague, Czech Republic
+    when:
+      start: 2011-08-29
+      end: 2011-08-31
+    links:
+      - url: https://psc.fit.cvut.cz/event/2011/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2011.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 19
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Maxime Crochemore
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Yoan J. Pinzón
+  2012:
+    location: Prague, Czech Republic
+    when:
+      start: 2012-08-27
+      end: 2012-08-28
+    links:
+      - url: https://psc.fit.cvut.cz/event/2012/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2012.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 10
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Maxime Crochemore
+          role: chair
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: honorary chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Yoan J. Pinzón
+        - name: Jan Žďárek
+  2013:
+    location: Prague, Czech Republic
+    when:
+      start: 2013-09-02
+      end: 2013-09-04
+    links:
+      - url: https://psc.fit.cvut.cz/event/2013/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2013.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 16
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Maxime Crochemore
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: honorary chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+          role: chair
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Yoan J. Pinzón
+        - name: Jan Žďárek
+  2014:
+    location: Prague, Czech Republic
+    when:
+      start: 2014-09-01
+      end: 2014-09-03
+    links:
+      - url: https://psc.fit.cvut.cz/event/2014/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2014.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 18
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Maxime Crochemore
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+          role: chair
+        - name: Bořivoj Melichar
+          role: honorary chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Yoan J. Pinzón
+        - name: Jan Žďárek
+  2015:
+    location: Prague, Czech Republic
+    when:
+      start: 2015-08-24
+      end: 2015-08-26
+    links:
+      - url: https://psc.fit.cvut.cz/event/2015/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2015.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 12
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Maxime Crochemore
+        - name: Simone Faro
+        - name: František Franěk
+          role: chair
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: honorary chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Yoan J. Pinzón
+        - name: Jan Žďárek
+  2016:
+    location: Prague, Czech Republic
+    when:
+      start: 2016-08-29
+      end: 2016-08-31
+    links:
+      - url: https://psc.fit.cvut.cz/event/2016/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2016.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 14
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: honorary chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+          role: chair
+        - name: Gabriela Andrejková
+        - name: Yoan J. Pinzón
+        - name: Jan Žďárek
+  2017:
+    location: Prague, Czech Republic
+    when:
+      start: 2017-08-28
+      end: 2017-08-30
+    links:
+      - url: https://psc.fit.cvut.cz/event/2017/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2017.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 13
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+          role: chair
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: honorary chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Yoan J. Pinzón
+        - name: Jan Žďárek
+  2018:
+    location: Prague, Czech Republic
+    when:
+      start: 2018-08-27
+      end: 2018-08-28
+    links:
+      - url: https://psc.fit.cvut.cz/event/2018/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2018.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 10
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+          role: chair
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: honorary chair
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Yoan J. Pinzón
+        - name: Jan Žďárek
+  2019:
+    location: Prague, Czech Republic
+    when:
+      start: 2019-08-26
+      end: 2019-08-28
+    links:
+      - url: https://psc.fit.cvut.cz/event/2019/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2019.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 11
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: honorary chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+          role: chair
+        - name: Jan Žďárek
+  2020:
+    location: Prague, Czech Republic
+    when:
+      start: 2020-08-31
+      end: 2020-09-02
+    notes:
+      - The conference was held in a hybrid format.
+    links:
+      - url: https://psc.fit.cvut.cz/event/2020/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2020.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 14
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Simone Faro
+          role: chair
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Costas S. Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Bořivoj Melichar
+          role: honorary chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Jan Žďárek
+  2021:
+    location: Prague, Czech Republic
+    when:
+      start: 2021-08-30
+      end: 2021-08-31
+    notes:
+      - The conference was held in a hybrid format.
+    links:
+      - url: https://psc.fit.cvut.cz/event/2021/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2021.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 8
+    committees:
+      program:
+        - name: Amihood Amir
+          role: chair
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Jan Žďárek
+  2023:
+    location: Prague, Czech Republic
+    when:
+      start: 2023-08-28
+      end: 2023-08-29
+    links:
+      - url: https://psc.fit.cvut.cz/event/2023/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2023.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 10
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Shunsuke Inenaga
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Solon Pissis
+          role: chair
+        - name: Marie-France Sagot
+        - name: William F. Smyth
+        - name: Teresa Anna Steiner
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Jan Žďárek
+        - name: Dominik Köppl
+  2024:
+    location: Prague, Czech Republic
+    when:
+      start: 2024-08-26
+      end: 2024-08-27
+    links:
+      - url: https://psc.fit.cvut.cz/event/2024/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2024.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 7
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Robert Mercas
+        - name: Yuto Nakashima
+        - name: Solon Pissis
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Jan Žďárek
+        - name: Dominik Köppl
+          role: chair
+  2025:
+    location: Prague, Czech Republic
+    when:
+      start: 2025-08-25
+      end: 2025-08-26
+    links:
+      - url: https://psc.fit.cvut.cz/event/2025/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2025.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 5
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Ferdinando Cicalese
+        - name: Simone Faro
+        - name: František Franěk
+        - name: Jan Holub
+          role: chair
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Yuto Nakashima
+        - name: Solon Pissis
+        - name: William F. Smyth
+        - name: Bruce W. Watson
+        - name: Gabriela Andrejková
+        - name: Jan Žďárek
+        - name: Dominik Köppl
+  2026:
+    location: Prague, Czech Republic
+    when:
+      start: 2026-08-24
+      end: 2026-08-25
+    links:
+      - url: https://psc.fit.cvut.cz/event/2026/
+        type: website
+      - url: https://psc.fit.cvut.cz/papers/PSC2026.pdf
+        type: proceedings
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 8
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Ferdinando Cicalese
+          role: chair
+        - name: Nicola Cotumaccio
+        - name: Simone Faro
+        - name: Pamela Fleishmann
+        - name: Pawel Gawrychowski
+        - name: Jan Holub
+          role: chair
+        - name: Shmuel T. Klein
+        - name: Thierry Lecroq
+        - name: Robert Mercas
+        - name: Yuto Nakashima
+        - name: Solon Pissis
+        - name: Giulia Punzi
+        - name: Dominik Köppl

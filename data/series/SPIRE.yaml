@@ -1,12 +1,85 @@
 id: SPIRE
 acronym: SPIRE
-title: Symposium on String Processing and Information Retrieval
+title: International Symposium on String Processing and Information Retrieval
+formerIds:
+  - WSP
 topics:
   - algorithms
   - ir
 editions:
+  1993:
+    acronym: WSP
+    title: South American Workshop on String Processing
+    location: Belo Horizonte, Brazil
+    links:
+      - url: https://dblp.org/db/conf/spire/index#1993
+        type: source
+        label: Series bibliography
+      - url: https://spire19.lbd.org.es/index.html
+        type: source
+        label: Series history
+      - url: https://doi.org/10.5555/645921.673006
+        type: source
+        label: Published reference to the workshop
+    notes:
+      - A published reference dates the workshop to September 1993.
+  1995:
+    acronym: WSP
+    title: South American Workshop on String Processing
+    location: Valparaíso, Chile
+    links:
+      - url: https://dblp.org/db/conf/spire/index#1995
+        type: source
+        label: Series bibliography
+      - url: https://spire19.lbd.org.es/index.html
+        type: source
+        label: Series history
+      - url: https://users.dcc.uchile.cl/~rbaeza/cv/cv.html
+        type: source
+        label: Proceedings editor’s bibliography
+    notes:
+      - The proceedings editor lists this workshop in April 1995.
+  1996:
+    acronym: WSP
+    title: South American Workshop on String Processing
+    location: Recife, Brazil
+    links:
+      - url: https://dblp.org/db/conf/spire/index#1996
+        type: source
+        label: Series bibliography
+      - url: https://spire19.lbd.org.es/index.html
+        type: source
+        label: Series history
+  1997:
+    acronym: WSP
+    title: South American Workshop on String Processing
+    location: Valparaíso, Chile
+    links:
+      - url: https://dblp.org/db/conf/spire/index#1997
+        type: source
+        label: Series bibliography
+      - url: https://spire19.lbd.org.es/index.html
+        type: source
+        label: Series history
+      - url: https://www.ieee-security.org/CFP/past-conferences-1997.html
+        type: source
+        label: CLEI 1997 announcement
+    notes:
+      - The workshop was part of the CLEI 1997 meeting, announced for November 12–14.
+  1998:
+    when:
+      start: 1998-09-09
+      end: 1998-09-11
+    location: Santa Cruz de la Sierra, Bolivia
+    links:
+      - url: https://dblp.org/db/conf/spire/spire98.html
+        type: source
+        label: Proceedings bibliography
+      - url: https://dblp.org/rec/conf/spire/1998
+        type: source
+        label: Bibliographic record
   1999:
-    title: 7th Symposium on String Processing and Information Retrieval
+    title: 6th International Symposium on String Processing and Information Retrieval
     deadlines:
       - milestone: submission
         at: 1999-04-16
@@ -17,8 +90,26 @@ editions:
     links:
       - type: website
         url: http://algos.inesc.pt/spire99/
+      - url: https://dblp.org/db/conf/spire/spire99.html
+        type: source
+        label: Proceedings bibliography
+      - url: https://dblp.org/rec/conf/spire/1999
+        type: source
+        label: Bibliographic record
     notes:
       - Proceedings usually published by the IEEE Computer Society Press
+  2000:
+    when:
+      start: 2000-09-27
+      end: 2000-09-29
+    location: A Coruña, Spain
+    links:
+      - url: https://dblp.org/db/conf/spire/spire2000.html
+        type: source
+        label: Proceedings bibliography
+      - url: https://dblp.org/rec/conf/spire/2000
+        type: source
+        label: Bibliographic record
   2001:
     title: 8th International Symposium on String Processing and Information Retrieval
     deadlines:
@@ -35,6 +126,12 @@ editions:
     links:
       - type: website
         url: http://www.sccc.cl/spire2001/
+      - url: https://dblp.org/db/conf/spire/spire2001.html
+        type: source
+        label: Proceedings bibliography
+      - url: https://dblp.org/rec/conf/spire/2001
+        type: source
+        label: Bibliographic record
   2002:
     title: 9th Symposium on String Processing and Information Retrieval
     deadlines:
@@ -51,6 +148,55 @@ editions:
     links:
       - type: website
         url: http://www.inesc-id.pt/spire2002
+      - url: https://doi.org/10.1007/3-540-45735-6
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2002
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-45735-0/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 54
+          accepted: 19
+    committees:
+      program:
+        - name: Alberto H. F. Laender
+          role: chair
+        - name: Alberto Apostolico
+        - name: Ricardo Baeza-Yates
+        - name: Michael Benedikt
+        - name: Elisa Bertino
+        - name: Nieves Brisaboa
+        - name: Edgar Chavez
+        - name: Roger Chiang
+        - name: Fabio Crestani
+        - name: Maxime Crochemore
+        - name: Bruce Croft
+        - name: David W. Embley
+        - name: Daniela Florescu
+        - name: Juliana Freire
+        - name: Edward Fox
+        - name: Pablo de la Fuente
+        - name: Carlos Alberto Heuser
+        - name: Costas S. Iliopoulos
+        - name: Vicente Lopez
+        - name: Ruy Milidiu
+        - name: Alistair Moffat
+        - name: Mario Nascimento
+        - name: Gonzalo Navarro
+        - name: Arlindo L. Oliveira
+        - name: Ee-Peng Lim
+        - name: Berthier Ribeiro-Neto
+        - name: Marie-France Sagot
+        - name: Fabrizio Sebastiani
+        - name: Ayumi Shinohara
+        - name: Veda C. Storey
+        - name: Jorma Tarhio
+        - name: Nivio Ziviani
+        - name: Justin Zobel
   2003:
     title: 10th Symposium on String Processing and Information Retrieval
     deadlines:
@@ -67,6 +213,70 @@ editions:
     links:
       - type: website
         url: http://database.cs.ualberta.ca/spire03/
+      - url: https://doi.org/10.1007/b14038
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2003
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-39984-1/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 54
+          accepted: 27
+        acceptedAs:
+          full: 21
+          short: 6
+    committees:
+      program:
+        - name: Edleno S. de Moura
+          role: chair
+        - name: Mario A. Nascimento
+          role: chair
+        - name: Alberto Apostolico
+        - name: Ricardo Baeza-Yates
+        - name: Michael Benedikt
+        - name: Elisa Bertino
+        - name: Nieves Brisaboa
+        - name: Edgar Chavez
+        - name: Roger Chiang
+        - name: Maxime Crochemore
+        - name: Bruce Croft
+        - name: Edward Fox
+        - name: Juliana Freire
+        - name: Ophir Frieder
+        - name: Pablo de la Fuente
+        - name: Norbert Fuhr
+        - name: David Grossman
+        - name: David Hawking
+        - name: Carlos Alberto Heuser
+        - name: Thomas Roelleke
+        - name: Costas Iliopoulos
+        - name: Alberto Laender
+        - name: Ee-Peng Lim
+        - name: Dekang Lin
+        - name: Joel Martin
+        - name: Massimo Melucci
+        - name: Alistair Moffat
+        - name: Gonzalo Navarro
+        - name: Charles Nicholas
+        - name: Jian-Yun Nie
+        - name: Arlindo L. Oliveira
+        - name: Gabriella Pasi
+        - name: Berthier Ribeiro-Neto
+        - name: Altigran Silva
+        - name: Marie-France Sagot
+        - name: Fabrizio Sebastiani
+        - name: Ayumi Shinohara
+        - name: Amit Singhal
+        - name: Dan Suciu
+        - name: Jorma Tarhio
+        - name: Ulrich Thiel
+        - name: Frank Tompa
+        - name: Nivio Ziviani
+        - name: Justin Zobel
   2004:
     title: 11th Symposium on String Processing and Information Retrieval
     deadlines:
@@ -83,6 +293,18 @@ editions:
     links:
       - type: website
         url: http://thepadovadialogues.dei.unipd.it/spire04/
+      - url: https://doi.org/10.1007/b100941
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2004
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-30213-1/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 123
   2005:
     title: 12th Symposium on String Processing and Information Retrieval
     deadlines:
@@ -103,6 +325,65 @@ editions:
     links:
       - type: website
         url: http://www.la-web.org/spire2005/
+      - url: https://doi.org/10.1007/11575832
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2005
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-32241-2/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 102
+          accepted: 44
+        acceptedAs:
+          full: 27
+          short: 17
+    committees:
+      program:
+        - name: Mariano Consens
+          role: chair
+        - name: Gonzalo Navarro
+          role: chair
+        - name: Amihood Amir
+        - name: Alberto Apostolico
+        - name: Ricardo Baeza-Yates
+        - name: Nieves R. Brisaboa
+        - name: Charles Clarke
+        - name: Bruce Croft
+        - name: Paolo Ferragina
+        - name: Norbert Fuhr
+        - name: Raffaele Giancarlo
+        - name: Roberto Grossi
+        - name: Carlos Heuser
+        - name: Carlos Hurtado
+        - name: Lucian Ilie
+        - name: Panagiotis Ipeirotis
+        - name: Nick Koudas
+        - name: Mounia Lalmas
+        - name: Gad Landau
+        - name: Stefano Lonardi
+        - name: Yoelle Maarek
+        - name: Massimo Melucci
+        - name: Edleno de Moura
+        - name: Ian Munro
+        - name: Arlindo Oliveira
+        - name: Kunsoo Park
+        - name: Prabhakar Raghavan
+        - name: Berthier Ribeiro-Neto
+        - name: Kunihiko Sadakane
+        - name: Marie-France Sagot
+        - name: Virginia Tech
+        - name: Jayavel Shanmugasundaram
+        - name: Ayumi Shinohara
+        - name: Jorma Tarhio
+        - name: Jeffrey Vitter
+        - name: Hugh Williams
+        - name: Hugo Zaragoza
+        - name: Nivio Ziviani
+        - name: Justin Zobel
   2006:
     title: 13th Symposium on String Processing and Information Retrieval
     deadlines:
@@ -119,8 +400,1383 @@ editions:
     links:
       - type: website
         url: http://www.cis.strath.ac.uk/spire06/
+      - url: https://doi.org/10.1007/11880561
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2006
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-45775-6/1
+        type: source
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
+          submitted: 102
+          accepted: 31
+        acceptedAs:
+          full: 26
+          short: 5
+    committees:
+      program:
+        - name: Paolo Ferragina
+          role: chair
+        - name: Mark Sanderson
+          role: chair
+        - name: Gianni Amati
+        - name: Amihood Amir
+        - name: Alberto Apostolico
+        - name: Ricardo Baeza-Yates
+        - name: Michael Bender
+        - name: Mohand Boughanem
+        - name: Giorgio Brajnik
+        - name: Gerth S. Brodal
+        - name: Paul Browne
+        - name: Chris Buckley
+        - name: Mariano Consens
+        - name: Nick Craswell
+        - name: Maxime Crochemore
+        - name: Bruce Croft
+        - name: Erik Demaine
+        - name: Martin Farach-Colton
+        - name: Edward Fox
+        - name: Norbert Fuhr
+        - name: Eric Gaussier
+        - name: Raffaele Giancarlo
+        - name: Mark Girolami
+        - name: Nazli Goharian
+        - name: Enrique Herrera-Viedma
+        - name: Costas Iliopoulos
+        - name: Joemon Jose
+        - name: Jussi Karlgren
+        - name: Mounia Lalmas
+        - name: Gadi Landau
+        - name: Hans-Peter Lenhof
+        - name: Moshe Lewenstein
+        - name: Stefano Lonardi
+        - name: David Losada
+        - name: Andrew MacFarlane
+        - name: Giovanni Manzini
+        - name: Paul McNamee
+        - name: Massimo Melucci
+        - name: Alistair Moffat
+        - name: Gonzalo Navarro
+        - name: Paul Ogilvie
+        - name: Arlindo Oliveira
+        - name: Pietro Pala
+        - name: Gabriella Pasi
+        - name: Mathieu Raffinot
+        - name: Rajeev Raman
+        - name: Andreas Rauber
+        - name: Crawford Revie
+        - name: Keith van Rijsbergen
+        - name: Ian Ruthven
+        - name: Kunihiko Sadakane
+        - name: Marie-France Sagot
+        - name: Falk Scholer
+        - name: Steven Skiena
+        - name: Ian Soboroff
+        - name: Jens Stoye
+        - name: Tassos Tombros
+        - name: Andrew Trotman
+        - name: Andrew Turpin
+        - name: Sebastiano Vigna
+        - name: Arjen P. de Vries
+        - name: Peter Widmayer
+        - name: Yi Zhang
+        - name: Nivio Ziviani
+        - name: Roelof van Zwol
+  2007:
+    when:
+      start: 2007-10-29
+      end: 2007-10-31
+    location: Santiago, Chile
+    links:
+      - url: https://doi.org/10.1007/978-3-540-75530-2
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2007
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-75530-2/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 77
+        acceptedAs:
+          full: 27
+    committees:
+      program:
+        - name: Nivio Ziviani
+          role: chair
+        - name: Fabiano C. Botelho
+          role: chair
+        - name: Christian Middleton
+          role: chair
+        - name: Javier Velasco
+          role: chair
+        - name: James Allan
+        - name: Amihood Amir
+        - name: Alberto Apostolico
+        - name: Chris Buckley
+        - name: Maxime Crochemore
+        - name: Bruce Croft
+        - name: Martin Farach-Colton
+        - name: Edward Fox
+        - name: Virginia Tech
+        - name: Kimmo Fredriksson
+        - name: Raffaele Giancarlo
+        - name: Roberto Grossi
+        - name: Lucian Ilie
+        - name: Costas Iliopoulos
+        - name: Mounia Lalmas
+        - name: Tak-Wah Lam
+        - name: Gad Landau
+        - name: Thierry Lecroq
+        - name: Andrew MacFarlane
+        - name: Giovanni Manzini
+        - name: Massimo Melucci
+        - name: Alistair Moffat
+        - name: Edleno Silva
+        - name: Ian Munro
+        - name: Gonzalo Navarro
+        - name: Arlindo Oliveira
+        - name: Bruno Pˆossas
+        - name: Mathieu Raffinot
+        - name: Kunihiko Sadakane
+        - name: Marie-France Sagot
+        - name: Rahul Shah
+        - name: Altigran Soares
+        - name: da Silva
+        - name: Fabrizio Silvestri
+        - name: Wing-Kin Sung
+        - name: Masayuki Takeda
+        - name: Jorma Tarhio
+        - name: Gabriel Valiente
+        - name: Hugo Zaragoza
+        - name: Justin Zobel
+  2008:
+    when:
+      start: 2008-11-10
+      end: 2008-11-12
+    location: Melbourne, Australia
+    links:
+      - url: https://doi.org/10.1007/978-3-540-89097-3
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2008
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-89097-3/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 54
+          accepted: 25
+    committees:
+      program:
+        - name: Amihood Amir
+          role: chair
+        - name: Andrew Turpin
+          role: chair
+        - name: Mike Atallah
+        - name: Gary Benson
+        - name: Bodo Billerbeck
+        - name: Carlos Castillo
+        - name: Charlie Clarke
+        - name: Bruce Croft
+        - name: J. Shane Culpepper
+        - name: Paolo Ferragina
+        - name: Edward Fox
+        - name: Virginia Tech
+        - name: Jan Holub
+        - name: Shunsuke Inenaga
+        - name: Rao Kosaraju
+        - name: Avivit Levy
+        - name: Moshe Lewenstein
+        - name: Noa Lewenstein
+        - name: Giovanni Manzini
+        - name: Massimo Melucci
+        - name: Laurent Mouchard
+        - name: Gonzalo Navarro
+        - name: Igor Nor
+        - name: Heejin Park
+        - name: Kunsoo Park
+        - name: Ron Y. Pinter
+        - name: Ely Porat
+        - name: Simon Puglisi
+        - name: Mathieu Raffinot
+        - name: Kunihiko Sadakane
+        - name: Falk Scholer
+        - name: Ayumi Shinohara
+        - name: Fabrizio Silvestri
+        - name: Steven Skiena
+        - name: Bill Smyth
+        - name: Dina Sokol
+        - name: Wing-Kin Sung
+        - name: Alexandra Uitdenbogerd
+        - name: Esko Ukkonen
+        - name: Anh Vo
+  2009:
+    when:
+      start: 2009-08-25
+      end: 2009-08-27
+    location: Saariselkä, Finland
+    links:
+      - url: https://doi.org/10.1007/978-3-642-03784-9
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2009
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-642-03784-9/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 84
+          accepted: 34
+    committees:
+      program:
+        - name: Jussi Karlgren
+          role: chair
+        - name: Jorma Tarhio
+          role: chair
+        - name: Tatsuya Akutsu
+        - name: Srinivas Aluru
+        - name: Amihood Amir
+        - name: Alberto Apostolico
+        - name: Ricardo Baeza-Yates
+        - name: Roberto Basili
+        - name: Carlos Castillo
+        - name: Maxime Crochemore
+        - name: Paolo Ferragina
+        - name: Raffaele Giancarlo
+        - name: Costas Iliopoulos
+        - name: Noriko Kando
+        - name: Kimmo Kettunen
+        - name: Dong Kyue Kim
+        - name: Mounia Lalmas
+        - name: Gad M. Landau
+        - name: Edgar Meij
+        - name: Alistair Moffat
+        - name: Gonzalo Navarro
+        - name: Fredrik Olsson
+        - name: Marco Pennacchiotti
+        - name: Mathieu Raffinot
+        - name: Ian Ruthven
+        - name: Wojciech Rytter
+        - name: Marie-France Sagot
+        - name: Tetsuya Sakai
+        - name: Ayumi Shinohara
+        - name: Borkur Sigurbjornsson
+        - name: William F. Smyth
+        - name: Ian Soboroff
+        - name: Wing-Kin Sung
+        - name: Masayuki Takeda
+        - name: Jeffrey Vitter
+        - name: Nivio Ziviani
+  2010:
+    when:
+      start: 2010-10-11
+      end: 2010-10-13
+    location: Los Cabos, Mexico
+    links:
+      - url: https://doi.org/10.1007/978-3-642-16321-0
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2010
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-642-16321-0/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 109
+          accepted: 39
+        acceptedAs:
+          full: 26
+          short: 13
+    committees:
+      program:
+        - name: Stefano Lonardi
+          role: chair
+        - name: Jeremy Barbay
+          role: chair
+        - name: Francisco Claude
+          role: chair
+        - name: Marco Patella
+          role: chair
+        - name: Amihood Amir
+        - name: Alberto Apostolico
+        - name: Mikhail Atallah
+        - name: Ricardo Baeza-Yates
+        - name: Alvaro Barreiro
+        - name: Paolo Boldi
+        - name: Carlos Castillo
+        - name: Edgar Chavez
+        - name: Fabio Crestani
+        - name: Maxime Crochemore
+        - name: Bruce Croft
+        - name: Andrea Esuli
+        - name: Martin Farach-Colton
+        - name: Dan Gusfield
+        - name: Gregory Kucherov
+        - name: Alex Lopez-Ortiz
+        - name: Giovanni Manzini
+        - name: Alistair Moffat
+        - name: Costas Iliopoulos
+        - name: Moshe Lewenstein
+        - name: Massimo Melucci
+        - name: Ian Munro
+        - name: Thierry Lecroq
+        - name: Gonzalo Navarro
+        - name: Vibhu Mittal
+        - name: Tao Jiang
+        - name: Horacio Rodriguez
+        - name: Kunihiko Sadakane
+        - name: Marie-France Sagot
+        - name: Cenk Sahinalp
+        - name: Fabrizio Silvestri
+        - name: Steven Skiena
+        - name: Jens Stoye
+        - name: Gabriel Valiente
+        - name: Nivio Ziviani
+        - name: Michal Ziv-Ukelson
+  2011:
+    when:
+      start: 2011-10-17
+      end: 2011-10-21
+    location: Pisa, Italy
+    links:
+      - url: https://doi.org/10.1007/978-3-642-24583-1
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2011
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-642-24583-1/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 102
+          accepted: 40
+        acceptedAs:
+          full: 30
+          short: 10
+    committees:
+      program:
+        - name: Omar Alonso
+        - name: Gianni Amati
+        - name: Fondazione Ugo Bordoni
+        - name: Amihood Amir
+        - name: Leif Azzopardi
+        - name: Rolf Backofen
+        - name: Ricardo Baeza-Yates
+        - name: Alvaro Barreiro
+        - name: Philip Bille
+        - name: Paolo Boldi
+        - name: Danny Breslauer
+        - name: Edgar Chavez
+        - name: Charles Clarke
+        - name: Maxime Crochemore
+        - name: Brian Davison
+        - name: Nadia El-Mabrouk
+        - name: Paolo Ferragina
+        - name: Frantisek Franek
+        - name: Leszek Gasieniec
+        - name: Dora Giammarresi
+        - name: Nazli Goharian
+        - name: Gregory Grefenstette
+        - name: Roberto Grossi
+        - name: Concettina Guerra
+        - name: Antonio Gulli
+        - name: Jan Holub
+        - name: Lucian Ilie
+        - name: Costas Iliopoulos
+        - name: Shunsuke Inenaga
+        - name: Shen Jialie
+        - name: Jaap Kamps
+        - name: Takuya Kida
+        - name: Marcin Kubica
+        - name: Gregory Kucherov
+        - name: Mounia Lalmas
+        - name: Moshe Lewenstein
+        - name: Alistair Moffat
+        - name: Laurent Mouchard
+        - name: Gonzalo Navarro
+        - name: Wolfgang Nejdl
+        - name: Iadh Ounis
+        - name: Laxmi Parida
+        - name: Kunsoo Park
+        - name: Marco Pellegrini
+        - name: Pierre Peterlongo
+        - name: Andrea Pietracaprina
+        - name: Ely Porat
+        - name: Venkatesh Raman
+        - name: Horacio Rodriguez
+        - name: Marie-France Sagot
+        - name: Cenk Sahinalp
+        - name: Leena Salmela
+        - name: Jeanette Schmidt
+        - name: Fabrizio Sebastiani
+        - name: Fabrizio Silvestri
+        - name: Steven Skiena
+        - name: Dina Sokol
+        - name: Jens Stoye
+        - name: Torsten Suel
+        - name: Fabio Vandin
+        - name: Alain Viari
+        - name: Oren Weimann
+        - name: Le Zhao
+        - name: Nivio Ziviani
+  2012:
+    when:
+      start: 2012-10-21
+      end: 2012-10-25
+    location: Cartagena de Indias, Colombia
+    links:
+      - url: https://doi.org/10.1007/978-3-642-34109-0
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2012
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-642-34109-0/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 81
+          accepted: 39
+        acceptedAs:
+          full: 26
+          short: 13
+    committees:
+      program:
+        - name: Giambattista Amati
+        - name: Fondazione Ugo Bordoni
+        - name: Amihood Amir
+        - name: Ricardo Baeza-Yates
+        - name: Paolo Boldi
+        - name: Jamie Callan
+        - name: Edgar Chavez
+        - name: Francisco Claude
+        - name: Cesar A. Collazos
+        - name: Fabio Crestani
+        - name: Marco Cristo
+        - name: Maxime Crochemore
+        - name: Bruce Croft
+        - name: Edleno Silva De Moura
+        - name: Marcos Goncalves
+        - name: Concettina Guerra
+        - name: Jan Holub
+        - name: Lucian Ilie
+        - name: Costas Iliopoulos
+        - name: Shen Jialie
+        - name: Gregory Kucherov
+        - name: Alberto Laender
+        - name: Mounia Lalmas
+        - name: Moshe Lewenstein
+        - name: Alistair Moffat
+        - name: Gonzalo Navarro
+        - name: Laxmi Parida
+        - name: Kunsoo Park
+        - name: Marco Pellegrini
+        - name: Yoan Pinzon
+        - name: Simon Puglisi
+        - name: Berthier Ribeiro-Neto
+        - name: Luis M. S. Russo
+        - name: Rahul Shah
+        - name: Torsten Suel
+        - name: Esko Ukkonen
+        - name: Adriano Veloso
+        - name: Nivio Ziviani
+  2013:
+    when:
+      start: 2013-10-07
+      end: 2013-10-09
+    location: Jerusalem, Israel
+    links:
+      - url: https://doi.org/10.1007/978-3-319-02432-5
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2013
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-319-02432-5/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 60
+          accepted: 28
+        acceptedAs:
+          full: 18
+          short: 10
+    committees:
+      program:
+        - name: Giambattista Amati
+        - name: Fondazione Ugo Bordoni
+        - name: Amihood Amir
+        - name: Alberto Apostolico
+        - name: Ricardo Baeza-Yates
+        - name: Ayelet Butman
+        - name: Edgar Chavez
+        - name: Raphael Clifford
+        - name: Carsten Eickhoff
+        - name: Johannes Fischer
+        - name: Inge Li Gørtz
+        - name: Shunsuke Inenaga
+        - name: Markus Jalsenius
+        - name: Gareth Jones
+        - name: Jaap Kamps
+        - name: Tsvi Kopelowitz
+        - name: Oren Kurland
+        - name: Gad M. Landau
+        - name: Avivit Levy
+        - name: Moshe Lewenstein
+        - name: Stefano Lonardi
+        - name: Andrew McGregor
+        - name: Alistair Moffat
+        - name: Ian Munro
+        - name: Gonzalo Navarro
+        - name: Yakov Nekrich
+        - name: Krzysztof Onak
+        - name: Ely Porat
+        - name: Berthier Ribeiro-Neto
+        - name: Benjamin Sach
+        - name: Rodrygo L.T. Santos
+        - name: Srinivasa Rao Satti
+        - name: Rahul Shah
+        - name: Chris Thachuk
+        - name: Paul Thomas
+        - name: Dekel Tsur
+        - name: Esko Ukkonen
+        - name: Oren Weimann
+        - name: David Woodruff
+        - name: Nivio Ziviani
+        - name: Guido Zuccon
+  2014:
+    when:
+      start: 2014-10-20
+      end: 2014-10-22
+    location: Ouro Preto, Brazil
+    links:
+      - url: https://doi.org/10.1007/978-3-319-11918-2
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2014
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-319-11918-2/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 45
           accepted: 26
-          submitted: 97
+        acceptedAs:
+          full: 20
+          short: 6
+    committees:
+      program:
+        - name: Maxime Crochemore
+          role: chair
+        - name: Edleno Silva De Moura
+          role: chair
+        - name: Giambattista Amati
+        - name: Fondazione Ugo Bordoni
+        - name: Amihood Amir
+        - name: Alberto Apostolico
+        - name: Ricardo Baeza-Yates
+        - name: Hideo Bannai
+        - name: Nieves R. Brisaboa
+        - name: Ayelet Butman
+        - name: Carlos Castillo
+        - name: Edgar Chavez
+        - name: Ferdinando Cicalese
+        - name: Raphael Clifford
+        - name: Carsten Eickhoff
+        - name: David Fernandes
+        - name: Johannes Fischer
+        - name: Raffaele Giancarlo
+        - name: Marcos Goncalves
+        - name: Roberto Grossi
+        - name: Inge Li Gørtz
+        - name: Shunsuke Inenaga
+        - name: Markus Jalsenius
+        - name: Gareth Jones
+        - name: Jaap Kamps
+        - name: Tsvi Kopelowitz
+        - name: Gregory Kucherov
+        - name: Gad M. Landau
+        - name: Thierry Lecroq
+        - name: Chia-Jung Lee
+        - name: Avivit Levy
+        - name: Mauricio Marin
+        - name: Andrew McGregor
+        - name: Alistair Moffat
+        - name: Viviane P. Moreira
+        - name: Ian Munro
+        - name: Gonzalo Navarro
+        - name: Yakov Nekrich
+        - name: Alexandros Ntoulas
+        - name: Zynga Inc
+        - name: Ely Porat
+        - name: Simon Puglisi
+        - name: Berthier Ribeiro-Neto
+        - name: Benjamin Sach
+        - name: Kunihiko Sadakane
+        - name: Rodrygo L.T. Santos
+        - name: Srinivasa Rao Satti
+        - name: Rahul Shah
+        - name: Fabrizio Silvestri
+        - name: Torsten Suel
+        - name: Chris Thachuk
+        - name: Dekel Tsur
+        - name: Oren Weimann
+        - name: David Woodruff
+        - name: Nivio Ziviani
+        - name: Guido Zuccon
+  2015:
+    when:
+      start: 2015-09-01
+      end: 2015-09-04
+    location: London, UK
+    links:
+      - url: https://doi.org/10.1007/978-3-319-23826-5
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2015
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-319-23826-5/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 90
+          accepted: 34
+        acceptedAs:
+          full: 28
+          short: 6
+    committees:
+      program:
+        - name: Sengor Altingovde
+        - name: Amihood Amir
+        - name: Leif Azzopardi
+        - name: Golnaz Badkobeh
+        - name: Hideo Bannai
+        - name: Philip Bille
+        - name: Christina Boucher
+        - name: Ben Carterette
+        - name: Charles Clarke
+        - name: Gianluca Demartini
+        - name: Johannes Fischer
+        - name: Travis Gagie
+        - name: Paweł Gawrychowski
+        - name: Simon Gog
+        - name: Danny Hermelin
+        - name: Djoerd Hiemstra
+        - name: Katja Hofmann
+        - name: Costas S. Iliopoulos
+        - name: Jaap Kamps
+        - name: Evangelos Kanoulas
+        - name: Gabriella Kazai
+        - name: Juha Kärkkäinen
+        - name: Susana Ladra
+        - name: Gad Landau
+        - name: Zsuzsanna Lipták
+        - name: Gonzalo Navarro
+        - name: Kunsoo Park
+        - name: Nadia Pisanti
+        - name: Solon Pissis
+        - name: Simon J. Puglisi
+        - name: Jakub Radoszewski
+        - name: Falk Scholer
+        - name: Marinella Sciortino
+        - name: Jouni Sirén
+        - name: Tatiana Starikovskaya
+        - name: Torsten Suel
+        - name: Yasuo Tabei
+        - name: Rossano Venturini
+        - name: Grace Yang
+        - name: Emine Yilmaz
+  2016:
+    when:
+      start: 2016-10-18
+      end: 2016-10-20
+    location: Beppu, Japan
+    links:
+      - url: https://doi.org/10.1007/978-3-319-46049-9
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2016
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-319-46049-9/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 46
+          accepted: 25
+    committees:
+      program:
+        - name: Leif Azzopardi
+        - name: Philip Bille
+        - name: Praveen Chandar
+        - name: Raphael Clifford
+        - name: Shane Culpepper
+        - name: Zhicheng Dou
+        - name: Hui Fang
+        - name: Simone Faro
+        - name: Johannes Fischer
+        - name: Sumio Fujita
+        - name: Travis Gagie
+        - name: Pawel Gawrychowski
+        - name: Simon Gog
+        - name: Roberto Grossi
+        - name: Ankur Gupta
+        - name: Wing-Kai Hon
+        - name: Shunsuke Inenaga
+        - name: Makoto P. Kato
+        - name: Gregory Kucherov
+        - name: Moshe Lewenstein
+        - name: Yiqun Liu
+        - name: Mihai Lupu
+        - name: Florin Manea
+        - name: Gonzalo Navarro
+        - name: Yakov Nekrich
+        - name: Tadashi Nomoto
+        - name: Iadh Ounis
+        - name: Simon Puglisi
+        - name: Kunihiko Sadakane
+        - name: Tetsuya Sakai
+        - name: Hiroshi Sakamoto
+        - name: Leena Salmela
+        - name: Srinivasa Rao Satti
+        - name: Ruihua Song
+        - name: Young-In Song
+        - name: Wider Planet
+        - name: Kazunari Sugiyama
+        - name: Aixin Sun
+        - name: Wing-Kin Sung
+        - name: Julián Urbano
+        - name: Sebastiano Vigna
+        - name: Takehiro Yamamoto
+  2017:
+    when:
+      start: 2017-09-26
+      end: 2017-09-29
+    location: Palermo, Italy
+    links:
+      - url: https://doi.org/10.1007/978-3-319-67428-5
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2017
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-319-67428-5/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 71
+          accepted: 26
+    committees:
+      program:
+        - name: Aris Anagnostopoulos
+        - name: Golnaz Badkobeh
+        - name: Djamal Belazzougui
+        - name: Philip Bille
+        - name: Timothy Chan
+        - name: Gianluca Della Vedova
+        - name: Riccardo Dondi
+        - name: Nadia El-Mabrouk
+        - name: Gabriele Fici
+        - name: Travis Gagie
+        - name: Leszek Gasieniec
+        - name: Pawel Gawrychowski
+        - name: Szymon Grabowski
+        - name: Danny Hermelin
+        - name: Jan Holub
+        - name: Tomohiro I
+        - name: Shunsuke Inenaga
+        - name: Giuseppe F. Italiano
+        - name: Artur Jeż
+        - name: Tomasz Kociumaka
+        - name: Daniel Lemire
+        - name: Zsuzsanna Liptak
+        - name: Stefano Lonardi
+        - name: Florin Manea
+        - name: Giovanni Manzini
+        - name: Robert Mercas
+        - name: Laurent Mouchard
+        - name: Gonzalo Navarro
+        - name: Patrick K. Nicholson
+        - name: Bell Labs Ireland
+        - name: Kunsoo Park
+        - name: Solon Pissis
+        - name: Simon Puglisi
+        - name: Jakub Radoszewski
+        - name: Rajeev Raman
+        - name: Eric Rivals
+        - name: Kunihiko Sadakane
+        - name: Marinella Sciortino
+        - name: Fabrizio Silvestri
+        - name: Tatiana Starikovskaya
+        - name: Jens Stoye
+        - name: Alexandru I. Tomescu
+        - name: Rossano Venturini
+  2018:
+    when:
+      start: 2018-10-09
+      end: 2018-10-11
+    location: Lima, Peru
+    links:
+      - url: https://doi.org/10.1007/978-3-030-00479-8
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2018
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-030-00479-8/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 51
+          accepted: 28
+        acceptedAs:
+          full: 22
+          short: 6
+    committees:
+      program:
+        - name: Diego Arroyuelo
+        - name: Ricardo Baeza-Yates
+        - name: Hideo Bannai
+        - name: Ilaria Bordino
+        - name: Christina Boucher
+        - name: Broňa Brejová
+        - name: Nieves R. Brisaboa
+        - name: Ruey-Cheng Chen
+        - name: Shane Culpepper
+        - name: Fabio Cunial
+        - name: Antonio Fariña
+        - name: David Fernández-Baca
+        - name: Allyx Fontaine
+        - name: Travis Gagie
+          role: chair
+        - name: Simon Gog
+        - name: Roberto Grossi
+        - name: Inge Li Gørtz
+        - name: Cecilia Hernandez
+        - name: Wing-Kai Hon
+        - name: Tomohiro I
+        - name: Katharina Jahn
+        - name: Dominik Kempa
+        - name: Roberto Konow
+        - name: Gregory Kucherov
+        - name: Susana Ladra
+        - name: Gad M. Landau
+        - name: Yiqun Liu
+        - name: Veli Mäkinen
+        - name: Alistair Moffat
+          role: chair
+        - name: Gonzalo Navarro
+          role: chair
+        - name: Matthias Petri
+        - name: Cinzia Pizzi
+        - name: Giovanna Rosone
+        - name: Leena Salmela
+        - name: Diego Seco
+        - name: Julian Shun
+        - name: Jouni Sirén
+        - name: Wing-Kin Sung
+        - name: Sharma Thankachan
+        - name: Andrew Trotman
+        - name: Przemysław Uznański
+        - name: Michal Ziv-Ukelson
+        - name: Guido Zuccon
+  2019:
+    when:
+      start: 2019-10-07
+      end: 2019-10-09
+    location: Segovia, Spain
+    links:
+      - url: https://doi.org/10.1007/978-3-030-32686-9
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2019
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-030-32686-9/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 59
+          accepted: 36
+        acceptedAs:
+          full: 28
+          short: 8
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Ricardo Baeza-Yates
+        - name: Hideo Bannai
+        - name: Christina Boucher
+        - name: Nieves Brisaboa
+        - name: Antonio Fariña
+        - name: Johannes Fischer
+        - name: Jose Fuentes
+        - name: Travis Gagie
+        - name: Pawel Gawrychowski
+        - name: Simon Gog
+        - name: Inge Li Gørtz
+        - name: Susana Ladra
+        - name: Zsuzsanna Liptak
+        - name: Miguel A. Martinez-Prieto
+        - name: Jose R. Parama
+        - name: Kunsoo Park
+        - name: Matthias Petri
+        - name: Solon Pissis
+        - name: Simon Puglisi
+        - name: Marinella Sciortino
+        - name: Diego Seco
+        - name: Jouni Sirén
+        - name: Yasuo Tabei
+        - name: Rossano Venturini
+        - name: Nivio Ziviani
+  2020:
+    when:
+      start: 2020-10-13
+      end: 2020-10-15
+    location: Online
+    notes:
+      - Originally planned for Orlando, Florida, USA.
+    links:
+      - url: https://doi.org/10.1007/978-3-030-59212-7
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2020
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-030-59212-7/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 32
+          accepted: 21
+        acceptedAs:
+          full: 17
+          short: 4
+    committees:
+      program:
+        - name: Amihood Amir
+        - name: Lorraine Ayad
+        - name: Golnaz Badkobeh
+        - name: Hideo Bannai
+        - name: Djamal Belazzougui
+        - name: Philip Bille
+        - name: Sankardeep Chakraborty
+        - name: Rayan Chikhi
+        - name: Charles Clarke
+        - name: Simone Faro
+        - name: Gabriele Fici
+        - name: Travis Gagie
+        - name: Arnab Ganguly
+        - name: Pawel Gawrychowski
+        - name: Simon Gog
+        - name: Wing-Kai Hon
+        - name: Tomohiro I
+        - name: Shunsuke Inenaga
+        - name: Giuseppe F. Italiano
+        - name: Dominik Kempa
+        - name: Tomasz Kociumaka
+        - name: Tsvi Kopelowitz
+        - name: Dominik Köppl
+        - name: M. Oguzhan Kulekci
+        - name: Susana Ladra
+        - name: Thierry Lecroq
+        - name: Inbok Lee
+        - name: Moshe Lewenstein
+        - name: Zsuzsanna Lipták
+        - name: Veli Mäkinen
+        - name: Giovanni Manzini
+        - name: Camille Marchet
+        - name: Juan Mendivelso
+        - name: Laurent Mouchard
+        - name: Gonzalo Navarro
+        - name: Yakov Nekrich
+        - name: Kunsoo Park
+        - name: Nadia Pisanti
+        - name: Solon P. Pissis
+        - name: Nicola Prezza
+        - name: Simon J. Puglisi
+        - name: Jakub Radoszewski
+        - name: Leena Salmela
+        - name: Srinivasa Rao Satti
+        - name: Marinella Sciortino
+        - name: Rahul Shah
+        - name: Jouni Sirén
+        - name: Jens Stoye
+        - name: Yasuo Tabei
+        - name: Rossano Venturini
+        - name: Bojian Xu
+        - name: Binhai Zhu
+  2021:
+    when:
+      start: 2021-10-04
+      end: 2021-10-06
+    location: Online
+    notes:
+      - Originally planned for Lille, France.
+    links:
+      - url: https://doi.org/10.1007/978-3-030-86692-1
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2021
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-030-86692-1/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 30
+          accepted: 18
+        acceptedAs:
+          full: 14
+          short: 4
+    committees:
+      program:
+        - name: Thierry Lecroq
+          role: chair
+        - name: Hélène Touzet
+          role: chair
+        - name: Lorraine Ayad
+        - name: Golnaz Badkobeh
+        - name: Ricardo Baeza-Yates
+        - name: Pompeu Fabra
+        - name: Djamal Belazzougui
+        - name: Philip Bille
+        - name: Iovka Boneva
+        - name: Nieves R. Brisaboa
+        - name: Ayelet Butman
+        - name: Nadia El-Mabrouk
+        - name: Simone Faro
+        - name: Gabriele Fici
+        - name: Travis Gagie
+        - name: Arnab Ganguly
+        - name: Cecilia Hernandez
+        - name: Tomohiro I
+        - name: Shunsuke Inenaga
+        - name: Giuseppe F. Italiano
+        - name: Jaap Kamps
+        - name: Dominik Kempa
+        - name: Tomasz Kociumaka
+        - name: Tsvi Kopelowitz
+        - name: M. Oguzhan Kulekci
+        - name: Susana Ladra
+        - name: Moshe Lewenstein
+        - name: Zsuzsanna Liptak
+        - name: Giovanni Manzini
+        - name: Juan Mendivelso
+        - name: Laurent Mouchard
+        - name: Veli Mäkinen
+        - name: Gonzalo Navarro
+        - name: Yakov Nekrich
+        - name: Kunsoo Park
+        - name: Nadia Pisanti
+        - name: Solon Pissis
+        - name: Cinzia Pizzi
+        - name: Jakub Radoszewski
+        - name: Giovanna Rosone
+        - name: Leena Salmela
+        - name: Srinivasa Rao Satti
+        - name: Marinella Sciortino
+        - name: Blerina Sinaimeri
+        - name: Jouni Sirén
+        - name: Jens Stoye
+        - name: Yasuo Tabei
+        - name: Lynda Tamine
+        - name: Bojian Xu
+        - name: Binhai Zhu
+  2022:
+    when:
+      start: 2022-11-08
+      end: 2022-11-10
+    location: Concepción, Chile
+    links:
+      - url: https://doi.org/10.1007/978-3-031-20643-6
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2022
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-031-20643-6/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 43
+          accepted: 23
+    committees:
+      program:
+        - name: Diego Arroyuelo
+          role: chair
+        - name: Barbara Poblete
+          role: chair
+        - name: Amihood Amir
+        - name: Ricardo Baeza-Yates
+        - name: Hideo Bannai
+        - name: Altigran da Silva
+        - name: Antonio Fariña
+        - name: Gabriele Fici
+        - name: Travis Gagie
+        - name: Pawel Gawrychowski
+        - name: Marcos Goncalves
+        - name: Inge Li Gørtz
+        - name: Meng He
+        - name: Wing-Kai Hon
+        - name: Shunsuke Inenaga
+        - name: Dominik Köppl
+        - name: Thierry Lecroq
+        - name: Zsuzsanna Lipták
+        - name: Felipe A. Louza
+        - name: Giovanni Manzini
+        - name: Joao Meidanis
+        - name: Alistair Moffat
+        - name: Viviane P. Moreira
+        - name: Gonzalo Navarro
+        - name: Nadia Pisanti
+        - name: Solon Pissis
+        - name: Nicola Prezza
+        - name: Simon Puglisi
+        - name: Rajeev Raman
+        - name: Kunihiko Sadakane
+        - name: Srinivasa Rao Satti
+        - name: Marinella Sciortino
+        - name: Diego Seco
+        - name: Sharma V. Thankachan
+        - name: Rossano Venturini
+        - name: Nivio Ziviani
+  2023:
+    when:
+      start: 2023-09-26
+      end: 2023-09-28
+    location: Pisa, Italy
+    links:
+      - url: https://doi.org/10.1007/978-3-031-43980-3
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2023
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-031-43980-3/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 47
+          accepted: 31
+    committees:
+      program:
+        - name: Franco Maria Nardini
+          role: chair
+        - name: Nadia Pisanti
+          role: chair
+        - name: Rossano Venturini
+          role: chair
+        - name: Diego Arroyuelo
+        - name: Jasmijn Baaijens
+        - name: Golnaz Badkobeh
+        - name: Ricardo Baeza-Yates
+        - name: Giulia Bernardini
+        - name: Paola Bonizzoni
+        - name: Panagiotis Charalampopoulos
+        - name: Giorgio Maria Di Nunzio
+        - name: Gabriele Fici
+        - name: Travis Gagie
+        - name: Pawel Gawrychowski
+        - name: Filippo Geraci
+        - name: Daniel Gibney
+        - name: Shunsuke Inenaga
+        - name: Dominik Kempa
+        - name: Tomasz Kociumaka
+        - name: Dominik Köppl
+        - name: Susana Ladra
+        - name: Thierry Lecroq
+        - name: Zsuzsanna Liptak
+        - name: Felipe A. Louza
+        - name: Sean MacAvaney
+        - name: Joel Mackenzie
+        - name: Cinzia Pizzi
+        - name: Giovanna Rosone
+        - name: Kunihiko Sadakane
+        - name: Blerina Sinaimeri
+        - name: Jouni Sirén
+        - name: Hélène Touzet
+        - name: Oren Weimann
+        - name: Wiktor Zuba
+  2024:
+    when:
+      start: 2024-09-23
+      end: 2024-09-25
+    location: Puerto Vallarta, Mexico
+    links:
+      - url: https://doi.org/10.1007/978-3-031-72200-4
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2024
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-031-72200-4/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 41
+          accepted: 26
+        acceptedAs:
+          full: 22
+          short: 4
+    committees:
+      program:
+        - name: Zsuzsanna Lipták
+          role: chair
+        - name: Edleno S. de Moura
+          role: chair
+        - name: Omar Alonso
+        - name: Diego Arroyuelo
+        - name: Golnaz Badkobeh
+        - name: Djamal Belazzougui
+        - name: Giulia Bernardini
+        - name: Marilia Braga
+        - name: Laurent Bulteau
+        - name: Edgar Chavez
+        - name: Manuel Cáceres
+        - name: Edleno S. De Moura
+          role: chair
+        - name: Nadia El-Mabrouk
+        - name: Jonas Ellert
+        - name: Antonio Fariña
+        - name: Paweł Gawrychowski
+        - name: Daniel Gibney
+        - name: Inge Li Gørtz
+        - name: Meng He
+        - name: Katharina T. Huber
+        - name: Tomohiro I
+        - name: Tomász Kociumaka
+        - name: M. Oguzhan Kulekci
+        - name: Dominik Köppl
+        - name: Susana Ladra
+        - name: Moshe Lewenstein
+        - name: Felipe A. Louza
+        - name: Camille Marchet
+        - name: Viviane P. Moreira
+        - name: Nadia Pisanti
+        - name: Cinzia Pizzi
+        - name: Svetlana Puzynina
+        - name: Narad Rampersad
+        - name: Kunihiko Sadakane
+        - name: Leena Salmela
+        - name: Blerina Sinaimeri
+        - name: Jouni Sirén
+        - name: Tatiana Starikovskaya
+        - name: École Normale Supérieure
+        - name: Rossano Venturini
+        - name: Aaron Williams
+        - name: Michal Ziv-Ukelson
+  2025:
+    when:
+      start: 2025-09-08
+      end: 2025-09-11
+    location: London, UK
+    links:
+      - url: https://doi.org/10.1007/978-3-032-05228-5
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2025
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-032-05228-5/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 42
+          accepted: 23
+        acceptedAs:
+          full: 17
+          short: 6
+    committees:
+      program:
+        - name: Golnaz Badkobeh
+          role: chair
+        - name: City St George’s
+          role: chair
+        - name: Jakub Radoszewski
+          role: chair
+        - name: Nicola Tonellotto
+          role: chair
+        - name: Christina Boucher
+        - name: Laurent Bulteau
+        - name: Panagiotis Charalampopoulos
+        - name: Jonas Ellert
+        - name: Johannes Fischer
+        - name: Paweł Gawrychowski
+        - name: Daniel Gibney
+        - name: Meng He
+        - name: Stepan Holub
+        - name: Wing-Kai Hon
+        - name: Dominik Kempa
+        - name: Tomasz Kociumaka
+        - name: Dominik Köppl
+        - name: Dmitry Kosolobov
+        - name: Susana Ladra
+        - name: Thierry Lecroq
+        - name: Moshe Lewenstein
+        - name: Zsuzsanna Lipták
+        - name: Felipe A. Louza
+        - name: Takuya Mieno
+        - name: Gonzalo Navarro
+        - name: Giulio Ermanno Pibiri
+        - name: Nadia Pisanti
+        - name: Solon P. Pissis
+        - name: Nicola Prezza
+        - name: Simon J. Puglisi
+        - name: Arseny Shur
+        - name: Blerina Sinaimeri
+        - name: Jouni Sirén
+        - name: Rossano Venturini
+        - name: Oren Weimann
+  2026:
+    when:
+      start: 2026-10-13
+      end: 2026-10-15
+    location: Hamilton, ON, Canada
+    links:
+      - url: https://doi.org/10.1007/978-3-032-42866-0
+        type: proceedings
+      - url: https://dblp.org/rec/conf/spire/2026
+        type: source
+        label: Bibliographic record
+      - url: https://link.springer.com/content/pdf/bfm:978-3-032-42866-0/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 47
+          accepted: 23
+        acceptedAs:
+          full: 19
+          short: 4
