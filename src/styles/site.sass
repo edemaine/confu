@@ -439,18 +439,14 @@ main
   border-inline-start: 2px solid var(--accent)
   background: var(--accent-soft)
 
-.edition-layout
+.edition-layout, .edition-counts
   display: grid
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr)
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+  align-items: start
   gap: .6rem
 
-.detail-stack
-  display: grid
-  gap: .6rem
-  align-content: start
-
-  &:only-child
-    grid-column: 1 / -1
+.edition-layout > :only-child, .edition-counts > :only-child, .edition-counts, .people-card
+  grid-column: 1 / -1
 
 .detail-card
   padding: .55rem .62rem
@@ -559,6 +555,13 @@ thead
 .people-details
   border-top: 1px solid var(--line)
   padding-block: .28rem
+
+.people-list
+  columns: 15rem 3
+  column-gap: 1.5rem
+
+  li
+    break-inside: avoid
 
 .event-history
   margin-top: .65rem
@@ -744,7 +747,7 @@ thead
       grid-column: 1 / -1
       grid-row: 2
 
-  .series-row, .edition-layout, .history-grid
+  .series-row, .edition-layout, .edition-counts, .history-grid
     grid-template-columns: minmax(0, 1fr)
 
   .history-svg text

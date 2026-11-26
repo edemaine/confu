@@ -96,90 +96,86 @@ export default function Edition({series, edition, relationships, children})
     `${humanEdition(edition)} · ${edition.title}`
   else
     edition.title
-  <>
-    <div class="edition-layout">
-      <div class="detail-stack">
-        <section class="detail-card overview-card" aria-labelledby="edition-title">
-          <div class="overview-heading">
-            <h2 id="edition-title">{title}</h2>
-            <Show when={edition.topics.length}>
-              <ul class="topic-list" role="list" aria-label="Topics">
-                <For each={edition.topics}>{(topic) => <li><a href={topicHref(topic)}>{topicName(topic)}</a></li>}</For>
-              </ul>
-            </Show>
-          </div>
-          <dl class="overview-list">
-            <dt class="detail-label">Dates</dt><dd><Show when={edition.dates.length} fallback="Date pending"><For each={edition.dates}>{(span) => <div>{dateSpan(span)}</div>}</For></Show></dd>
-            <Show when={edition.location}>
-              <dt class="detail-label">Location</dt>
-              <dd><LocationLinks location={edition.location} /></dd>
-            </Show>
-            <Show when={edition.links?.length}>
-              <dt class="detail-label">Links</dt>
-              <dd>
-                <ul class="resource-list" role="list">
-                  <For each={edition.links}>{(link, index) =>
-                    <li>
-                      <Show when={index() > 0}><span aria-hidden="true">•</span></Show>
-                      <ResourceLink link={link} />
-                    </li>
-                  }</For>
-                </ul>
-              </dd>
-            </Show>
-          </dl>
-        </section>
-        <Show when={relationships.length}>
-          <section class="detail-card" aria-label="Related events">
-            <h2>Related events</h2>
-            <ul class="relationship-list">
-              <For each={relationships}>{(link) =>
+  <div class="edition-layout">
+    <section class="detail-card overview-card" aria-labelledby="edition-title">
+      <div class="overview-heading">
+        <h2 id="edition-title">{title}</h2>
+        <Show when={edition.topics.length}>
+          <ul class="topic-list" role="list" aria-label="Topics">
+            <For each={edition.topics}>{(topic) => <li><a href={topicHref(topic)}>{topicName(topic)}</a></li>}</For>
+          </ul>
+        </Show>
+      </div>
+      <dl class="overview-list">
+        <dt class="detail-label">Dates</dt><dd><Show when={edition.dates.length} fallback="Date pending"><For each={edition.dates}>{(span) => <div>{dateSpan(span)}</div>}</For></Show></dd>
+        <Show when={edition.location}>
+          <dt class="detail-label">Location</dt>
+          <dd><LocationLinks location={edition.location} /></dd>
+        </Show>
+        <Show when={edition.links?.length}>
+          <dt class="detail-label">Links</dt>
+          <dd>
+            <ul class="resource-list" role="list">
+              <For each={edition.links}>{(link, index) =>
                 <li>
-                  <div class="detail-label">{link.label ?? relationshipLabel(link)}</div>
-                  <Show when={link.target} fallback={<span class="missing-edition">{link.series} {String(link.edition) === 'undated' ? '' : link.edition} <span class="muted">(missing)</span></span>}>
-                    {(target) => <a href={target().href}>{humanEdition(target())}</a>}
-                  </Show>
+                  <Show when={index() > 0}><span aria-hidden="true">•</span></Show>
+                  <ResourceLink link={link} />
                 </li>
               }</For>
             </ul>
-          </section>
+          </dd>
         </Show>
-      </div>
-      <Show when={edition.deadlines?.length || submissions || videos || registrations || registrationFees || edition.specialIssues?.length || edition.notes?.length || committees.length || edition.plenary?.length}>
-        <div class="detail-stack">
-          {children}
-          <Show when={submissions}><ReviewCounts counts={submissions} title="Paper counts" /></Show>
-          <Show when={videos}><ReviewCounts counts={videos} title="Video counts" /></Show>
-          <Show when={registrations}><RegistrationCounts counts={registrations} /></Show>
-          <Show when={registrationFees}><RegistrationFees registration={registrationFees} /></Show>
-          <Show when={edition.specialIssues?.length}>
-            <section class="detail-card" aria-label="Special issues">
-              <h2>Special issues</h2>
-              <For each={edition.specialIssues}>{(issue) => <p>{issue}</p>}</For>
-            </section>
-          </Show>
-          <Show when={edition.notes?.length}>
-            <section class="detail-card" aria-label="Notes">
-              <h2>Notes</h2>
-              <For each={edition.notes}>{(note) => <p>{note}</p>}</For>
-            </section>
-          </Show>
-          <Show when={committees.length || edition.plenary?.length}>
-            <section class="detail-card" aria-label="People">
-              <h2>People</h2>
-              <For each={[...committees, ...(edition.plenary?.length ? [['plenary speakers', edition.plenary]] : [])]}>{([kind, people]) =>
-                <details class="people-details">
-                  <summary class="detail-label">{topicLabel(kind)}{kind === 'plenary speakers' ? '' : ' committee'}</summary>
-                  <ul class="plain-list">
-                    <For each={people}>{(person) =>
-                      <li><strong>{person.name}</strong> <span class="muted">{[person.role, person.track, person.affiliation].flat().filter(Boolean).join(' · ')}</span></li>
-                    }</For>
-                  </ul>
-                </details>
+      </dl>
+    </section>
+    {children}
+    <Show when={relationships.length}>
+      <section class="detail-card" aria-label="Related events">
+        <h2>Related events</h2>
+        <ul class="relationship-list">
+          <For each={relationships}>{(link) =>
+            <li>
+              <div class="detail-label">{link.label ?? relationshipLabel(link)}</div>
+              <Show when={link.target} fallback={<span class="missing-edition">{link.series} {String(link.edition) === 'undated' ? '' : link.edition} <span class="muted">(missing)</span></span>}>
+                {(target) => <a href={target().href}>{humanEdition(target())}</a>}
+              </Show>
+            </li>
+          }</For>
+        </ul>
+      </section>
+    </Show>
+    <Show when={edition.specialIssues?.length}>
+      <section class="detail-card" aria-label="Special issues">
+        <h2>Special issues</h2>
+        <For each={edition.specialIssues}>{(issue) => <p>{issue}</p>}</For>
+      </section>
+    </Show>
+    <Show when={edition.notes?.length}>
+      <section class="detail-card" aria-label="Notes">
+        <h2>Notes</h2>
+        <For each={edition.notes}>{(note) => <p>{note}</p>}</For>
+      </section>
+    </Show>
+    <Show when={committees.length || edition.plenary?.length}>
+      <section class="detail-card people-card" aria-label="People">
+        <h2>People</h2>
+        <For each={[...committees, ...(edition.plenary?.length ? [['plenary speakers', edition.plenary]] : [])]}>{([kind, people]) =>
+          <details class="people-details">
+            <summary class="detail-label">{topicLabel(kind)}{kind === 'plenary speakers' ? '' : ' committee'}</summary>
+            <ul class="plain-list people-list">
+              <For each={people}>{(person) =>
+                <li><strong>{person.name}</strong> <span class="muted">{[person.role, person.track, person.affiliation].flat().filter(Boolean).join(' · ')}</span></li>
               }</For>
-            </section>
-          </Show>
-        </div>
-      </Show>
-    </div>
-  </>
+            </ul>
+          </details>
+        }</For>
+      </section>
+    </Show>
+    <Show when={submissions || videos || registrations || registrationFees}>
+      <div class="edition-counts">
+        <Show when={submissions}><ReviewCounts counts={submissions} title="Paper counts" /></Show>
+        <Show when={videos}><ReviewCounts counts={videos} title="Video counts" /></Show>
+        <Show when={registrations}><RegistrationCounts counts={registrations} /></Show>
+        <Show when={registrationFees}><RegistrationFees registration={registrationFees} /></Show>
+      </div>
+    </Show>
+  </div>

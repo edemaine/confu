@@ -46,14 +46,14 @@ export localDateKey := (date = new Date()) ->
   day := String(date.getDate()).padStart(2, '0')
   `${year}-${month}-${day}`
 
-export deadlineLabel := ({milestone, deliverable, tier}) ->
+export deadlineLabel := ({milestone, deliverable, tier}, {includeDeadline = true} = {}) ->
+  suffix := includeDeadline ? ' deadline' : ''
   if milestone === 'submission-registration'
-    return 'Paper registration deadline'
-  if milestone === 'submission'
-    return deliverable ? `${topicLabel(deliverable)} submission` : 'Submission deadline'
-  if milestone === 'registration' && tier
-    return `${topicLabel(tier)} registration`
-  topicLabel(milestone)
+    return `${topicLabel(deliverable ?? 'submission')} registration${suffix}`
+  if milestone === 'submission' && !deliverable
+    return 'Submission' + suffix
+  qualifiers := [milestone === 'registration' ? tier : undefined, deliverable].filter(Boolean)
+  topicLabel([...qualifiers, milestone].join(' '))
 
 export humanEdition := (edition) -> edition.acronym + (edition.year ? ` ${edition.year}` : '')
 

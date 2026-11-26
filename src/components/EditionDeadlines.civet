@@ -5,12 +5,20 @@ import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
 
 export default function EditionDeadlines({deadlines})
   now := useDeadlineClock()
+  groups := new Map()
+  for deadline of deadlines
+    deliverable := deadline.deliverable
+    if !groups.has(deliverable)
+      groups.set(deliverable, [])
+    groups.get(deliverable).push(deadline)
+  groupedDeadlines := [...groups.values()].flat()
+
   <section class="detail-card" aria-label="Deadlines">
     <h2>Deadlines</h2>
     <dl class="details-list">
-      <For each={deadlines}>{(deadline) =>
+      <For each={groupedDeadlines}>{(deadline) =>
         <div>
-          <dt class="detail-label">{deadlineLabel(deadline)}
+          <dt class="detail-label">{deadlineLabel(deadline, {includeDeadline: false})}
             <Show when={deadline.tracks?.length}><span>{deadline.tracks.map(topicLabel).join(', ')}</span></Show>
           </dt>
           <dd>
