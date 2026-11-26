@@ -5,16 +5,17 @@ import {topicName} from './topics.civet'
 files := import.meta.glob('../../data/series/*.yaml', {eager: true, query: '?raw', import: 'default'})
 
 slugify := (value) ->
-  value.normalize('NFKD').toUpperCase().replace(/\p{M}/gu, '').replace(/[^A-Z0-9]+/g, '-').replace(/^-|-$/g, '')
+  value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 slugs := new Set()
 editionOrder := new Intl.Collator('en', {numeric: true})
 export series := Object.entries(files).map ([file, source]) =>
   record := parse(source, {stringKeys: true})
   slug := record.id && slugify(record.id)
-  if !slug || slugs.has(slug) || !record.title || !record.editions
+  slugKey := slug?.toLowerCase()
+  if !slug || slugs.has(slugKey) || !record.title || !record.editions
     throw new Error(`Invalid or duplicate series in ${file}`)
-  slugs.add(slug)
+  slugs.add(slugKey)
   href := `/series/${slug}/`
   editions := Object.entries(record.editions).map ([key, edition]) =>
     if !/^[\w-]+$/.test(key)

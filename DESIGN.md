@@ -31,7 +31,7 @@ Use one Civet loader for CI and Astro's build. It reads and validates the YAML, 
 
 ## Series and editions
 
-Use series IDs that normally match the current acronym, including its capitalization. Use the same capitalization in the YAML filename. Edition keys are unique within a series in a data snapshot. `IPEC` and `2009` identify the historical IWPEC 2009 edition. Keep the series segment uppercase in URLs, such as `/series/IPEC/2009/`. Use descriptive keys such as `2027-spring` when a year alone is ambiguous. Keep the acronym and title used by each edition, with series defaults where appropriate. An edition key is a URL segment. Store an explicit year where the year is known and the key does not encode it.
+Use series IDs that normally match the current acronym, including its capitalization. Use the same capitalization in YAML filenames and URL segments, such as `EuroCG.yaml` and `/series/EuroCG/2026/`. Edition keys are unique within a series in a data snapshot. `IPEC` and `2009` identify the historical IWPEC 2009 edition. Use descriptive keys such as `2027-spring` when a year alone is ambiguous. Keep the acronym and title used by each edition, with series defaults where appropriate. An edition key is a URL segment. Store an explicit year where the year is known and the key does not encode it.
 
 Use the edition's historical acronym and year as the usual link text, such as **IWPEC 2009**. Store a relationship as a series ID and edition key, such as `{series: IPEC, edition: 2009}`. Generate its URL from the target record when the edition exists. This also supports one-offs and multiple editions in a year. Derive ordinary previous and next links from the edition history.
 
