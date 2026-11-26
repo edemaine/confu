@@ -1,0 +1,23 @@
+import './theme.civet'
+
+redirect := document.querySelector('[data-legacy-destination]')
+anchors := document.querySelector('[data-legacy-editions]')
+
+followLegacyBookmark := ->
+  let target = redirect?.href
+  if location.hash && anchors
+    try
+      anchor := decodeURIComponent(location.hash.slice(1)).trim().toLowerCase()
+      editions := JSON.parse(anchors.dataset.legacyEditions)
+      if Object.hasOwn(editions, anchor)
+        target = editions[anchor]
+    catch
+      // Leave malformed fragments on the overview.
+  if target
+    destination := new URL(target, location.href)
+    destination.search = location.search
+    location.replace(destination)
+
+followLegacyBookmark()
+if anchors
+  window.addEventListener('hashchange', followLegacyBookmark)

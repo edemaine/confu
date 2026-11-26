@@ -16,6 +16,7 @@ const { title, section } = Astro.props;
     <link rel="preload" href={interLatin} as="font" type="font/woff2" crossorigin="anonymous" />
     <link rel="preload" href={manropeLatin} as="font" type="font/woff2" crossorigin="anonymous" />
     <title>{title} · confu</title>
+    <slot name="head" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>

@@ -1,0 +1,16 @@
+---
+import Site from './Site.astro';
+import { humanEdition, legacyEditionAnchors } from '../lib/format.civet';
+
+const { href, item, edition } = Astro.props;
+const title = edition ? humanEdition(edition) : item.acronym;
+const anchors = edition ? undefined : JSON.stringify(legacyEditionAnchors(item));
+---
+<Site title={title}>
+  <Fragment slot="head">
+    <link rel="canonical" href={href} />
+    <noscript><meta http-equiv="refresh" content={`0;url=${href}`} /></noscript>
+  </Fragment>
+  <p>Continue to <a href={href} data-legacy-destination data-legacy-editions={anchors}>{title}</a>.</p>
+  <script>import '../lib/legacy-redirect.civet';</script>
+</Site>

@@ -1,0 +1,22 @@
+---
+import Event from '../../layouts/Event.astro';
+import LegacyRedirect from '../../layouts/LegacyRedirect.astro';
+import Series from '../../components/Series.civet';
+import { legacyRootPaths, series } from '../../lib/catalog.civet';
+
+export function getStaticPaths() {
+  return [
+    ...series.map(item => ({ params: { series: item.slug }, props: { item } })),
+    ...legacyRootPaths().map(({ path, item, edition }) => ({
+      params: { series: path },
+      props: { item, edition, redirect: true },
+    })),
+  ];
+}
+
+const { item, edition, redirect } = Astro.props;
+---
+{redirect ? <LegacyRedirect href={edition?.href ?? item.href} item={item} edition={edition} /> : <Event series={item}>
+  <Series series={item} />
+  <script>import '../../lib/legacy-redirect.civet';</script>
+</Event>}

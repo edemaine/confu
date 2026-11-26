@@ -1,13 +1,11 @@
 "civet solid"
 import {For, Show} from 'solid-js'
-import {humanEdition, topicLabel} from '../lib/format.civet'
+import {formatPercentage, fraction, humanEdition, topicLabel} from '../lib/format.civet'
 
 reviewMetrics := [
   {style: 'submitted', label: 'Submitted', value: (row) => row.counts?.submitted}
   {style: 'accepted', label: 'Accepted', value: (row) => row.counts?.accepted}
 ]
-fraction := (count, total) -> total > 0 && count != null && count >= 0 && count <= total ? count / total : null
-percentage := new Intl.NumberFormat('en', {style: 'percent', maximumFractionDigits: 1})
 
 // Round up to useful tick intervals on both short and long histories.
 tickStep := (target) ->
@@ -23,7 +21,7 @@ function HistoryPlot({rows, current, title, unit, metrics, percent, legend})
   values := rows.map((row) => metrics.map((metric) => metric.value(row)))
   if !values.some((row) => row.some((value) => value != null))
     return null
-  format := percent ? (value) => percentage.format(value) : String
+  format := percent ? formatPercentage : String
   ticks := if percent
     [0, .25, .5, .75, 1]
   else

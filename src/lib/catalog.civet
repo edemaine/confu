@@ -1,5 +1,5 @@
 import {parse} from 'yaml'
-import {dateOf} from './format.civet'
+import {dateOf, humanEdition} from './format.civet'
 import {topicName} from './topics.civet'
 
 files := import.meta.glob('../../data/series/*.yaml', {eager: true, query: '?raw', import: 'default'})
@@ -13,10 +13,12 @@ export series := Object.entries(files).map ([file, source]) =>
   record := parse(source, {stringKeys: true})
   slug := record.id && slugify(record.id)
   slugKey := slug?.toLowerCase()
-  if !slug || slugs.has(slugKey) || !record.title || !record.editions
+  if !/^[A-Z]/.test(slug ?? '')
+    throw new Error(`Series URL segment must start with an uppercase letter in ${file}`)
+  if slugs.has(slugKey) || !record.title || !record.editions
     throw new Error(`Invalid or duplicate series in ${file}`)
   slugs.add(slugKey)
-  href := `/series/${slug}/`
+  href := `/${slug}/`
   editions := Object.entries(record.editions).map ([key, edition]) =>
     if !/^[\w-]+$/.test(key)
       throw new Error(`Invalid edition key ${key} in ${file}`)
@@ -32,6 +34,29 @@ export series := Object.entries(files).map ([file, source]) =>
   editions.sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || editionOrder.compare(b.key, a.key))
   { ...record, slug, href, editions }
 series.sort((a, b) => a.acronym.localeCompare(b.acronym, 'en', {numeric: true}))
+
+export legacyRootPaths := ->
+  paths := new Map()
+  add := (path, item, edition?) ->
+    key := path.toLowerCase()
+    if !/^[A-Z]/.test(path) || slugs.has(key)
+      return
+    if !paths.has(key)
+      paths.set(key, {path, item, edition})
+    else if (paths.get(key)?.edition ?? paths.get(key)?.item) !== (edition ?? item)
+      // A shared legacy name needs disambiguation before it can redirect.
+      paths.set(key, null)
+
+  for item of series
+    add(item.acronym, item)
+    for edition of item.editions
+      add(edition.acronym, item)
+      if edition.year && edition.key === String(edition.year)
+        add(humanEdition(edition), item, edition)
+    for acronym of item.formerIds ?? []
+      add(acronym, item)
+
+  [...paths.values()].filter(Boolean)
 
 export editions := series.flatMap((item) => item.editions)
 export catalogTopics := [...new Set(editions.flatMap((edition) => edition.topics))]
@@ -50,6 +75,15 @@ for edition of editions
       relationshipsByEdition.get(target.href).push({type: 'part-of', direction: 'incoming', target: edition})
     if target && link.type === 'concurrent-with'
       relationshipsByEdition.get(target.href).push({type: link.type, target: edition})
+
+for edition of editions
+  links := relationshipsByEdition.get(edition.href)
+  for parent of links.filter((link) => link.type === 'part-of' && link.direction !== 'incoming' && link.target)
+    for member of relationshipsByEdition.get(parent.target.href)
+      if member.type !== 'part-of' || member.direction !== 'incoming' || !member.target || member.target === edition
+        continue
+      if !links.some((link) => link.type === 'sibling' && link.target === member.target)
+        links.push({type: 'sibling', target: member.target})
 
 export relationshipsFor := (edition) -> relationshipsByEdition.get(edition.href) ?? []
 

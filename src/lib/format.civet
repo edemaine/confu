@@ -4,6 +4,10 @@ export topicLabel := (topic) ->
   text := words(topic)
   text.charAt(0).toUpperCase() + text.slice(1)
 
+percentage := new Intl.NumberFormat('en', {style: 'percent', maximumFractionDigits: 1})
+export formatPercentage := (value) -> percentage.format(value)
+export fraction := (count, total) -> total > 0 && count != null && count >= 0 && count <= total ? count / total : null
+
 utcDate := (date) -> new Date(date + 'T00:00:00Z')
 calendar := new Intl.DateTimeFormat('en', {dateStyle: 'medium', timeZone: 'UTC'})
 month := new Intl.DateTimeFormat('en', {month: 'long', year: 'numeric', timeZone: 'UTC'})
@@ -52,3 +56,8 @@ export deadlineLabel := ({milestone, deliverable, tier}) ->
   topicLabel(milestone)
 
 export humanEdition := (edition) -> edition.acronym + (edition.year ? ` ${edition.year}` : '')
+
+export legacyEditionAnchors := (series) -> Object.fromEntries(series.editions.flatMap((event) => [
+  [event.key.toLowerCase(), event.href]
+  [humanEdition(event).toLowerCase(), event.href]
+]))

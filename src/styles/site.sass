@@ -506,8 +506,25 @@ main
     align-items: baseline
     gap: .38rem
 
-  span
+  li > span
     color: var(--muted)
+
+.wayback-link
+  display: inline-grid
+  place-items: center
+  inline-size: 1.3em
+  block-size: 1em
+  vertical-align: -.1em
+  color: var(--muted)
+
+  &:hover, &:focus-visible
+    color: var(--accent)
+
+.wayback-icon
+  inline-size: 1em
+  block-size: 1em
+  background: currentColor
+  mask: url('/icons/wayback.svg') center / contain no-repeat
 
 .relationship-list li
   margin-top: .3rem

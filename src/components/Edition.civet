@@ -1,6 +1,6 @@
 "civet solid"
 import {For, Show} from 'solid-js'
-import {dateSpan, humanEdition, topicLabel} from '../lib/format.civet'
+import {dateSpan, formatPercentage, fraction, humanEdition, topicLabel} from '../lib/format.civet'
 import {topicHref, topicName} from '../lib/topics.civet'
 import LocationLinks from './LocationLinks.civet'
 
@@ -9,19 +9,29 @@ relationshipLabel := (link) ->
     return 'Includes'
   topicLabel(link.type)
 
-function PaperCounts({counts})
+function ReviewCounts({counts, title})
   cohorts := Object.entries(counts['by-track'] ?? {})
   if counts.overall
     cohorts.unshift(['overall', counts.overall])
-  <section class="detail-card" aria-label="Paper counts">
-    <h2>Paper counts</h2>
+  withdrawals := cohorts.some(([, value]) => value.withdrawn != null)
+  <section class="detail-card" aria-label={title}>
+    <h2>{title}</h2>
     <Show when={cohorts.length}>
       <div class="table-scroll">
         <table>
-          <thead><tr><th class="detail-label" scope="col">Track</th><th class="detail-label" scope="col">Submitted</th><th class="detail-label" scope="col">Accepted</th></tr></thead>
+          <thead><tr>
+            <th class="detail-label" scope="col">Track</th><th class="detail-label" scope="col">Submitted</th>
+            <Show when={withdrawals}><th class="detail-label" scope="col">Withdrawn</th></Show>
+            <th class="detail-label" scope="col">Accepted</th>
+          </tr></thead>
           <tbody>
             <For each={cohorts}>{([track, value]) =>
-              <tr><th class="detail-label" scope="row">{topicLabel(track)}</th><td>{value.submitted ?? '—'}</td><td>{value.accepted ?? '—'}</td></tr>
+              rate := fraction(value.accepted, value.submitted)
+              <tr>
+                <th class="detail-label" scope="row">{topicLabel(track)}</th><td>{value.submitted ?? '—'}</td>
+                <Show when={withdrawals}><td>{value.withdrawn ?? '—'}</td></Show>
+                <td>{value.accepted ?? '—'}<Show when={rate != null}> <span class="muted">({formatPercentage(rate)})</span></Show></td>
+              </tr>
             }</For>
           </tbody>
         </table>
@@ -36,8 +46,50 @@ function PaperCounts({counts})
     <For each={counts.notes}>{(note) => <p class="muted">{note}</p>}</For>
   </section>
 
+function RegistrationCounts({counts})
+  entries := [
+    ...(counts.total == null ? [] : [['Total', counts.total]])
+    ...Object.entries(counts.byAudience ?? {}).map(([audience, count]) => [topicLabel(audience), count])
+    ...(counts.breakdown ?? []).map(({label, count}) => [topicLabel(label), count])
+  ]
+  <section class="detail-card" aria-label="Registration counts">
+    <h2>Registration counts</h2>
+    <table><tbody>
+      <For each={entries}>{([label, count]) =>
+        <tr><th class="detail-label" scope="row">{label}</th><td>{count}</td></tr>
+      }</For>
+    </tbody></table>
+  </section>
+
+function RegistrationFees({registration})
+  fees := [registration].flat().flatMap(({currency, rates}) => rates.map((rate) => ({...rate, currency})))
+  <section class="detail-card" aria-label="Registration fees">
+    <h2>Registration fees</h2>
+    <table><tbody>
+      <For each={fees}>{({amount, audience, currency, label, tier}) =>
+        category := label ?? ([tier, audience].filter(Boolean).join(' ') || 'Registration')
+        price := currency ? `${currency} ${amount}` : +amount === 0 ? 'Free' : amount
+        <tr><th class="detail-label" scope="row">{topicLabel(category)}</th><td>{price}</td></tr>
+      }</For>
+    </tbody></table>
+  </section>
+
+function ResourceLink({link})
+  label := link.label ?? (link.type === 'cfp' ? 'Call for papers' : topicLabel(link.type))
+  archived := /^https?:\/\/(?!web\.archive\.org(?:\/|$))/i.test(link.url)
+  <div class="resource-link">
+    <a href={link.url}>{label}</a>
+    <Show when={archived}>
+      {' '}<a class="wayback-link" href={`https://web.archive.org/web/*/${link.url.replaceAll('#', '%23')}`} title="View archived copies on the Wayback Machine" aria-label={`View archived copies of ${label} on the Wayback Machine`}>
+        <span class="wayback-icon" aria-hidden="true"></span>
+      </a>
+    </Show>
+  </div>
+
 export default function Edition({series, edition, relationships, children})
   committees := Object.entries(edition.committees ?? {})
+  {submissions, videos, registrations} := edition.counts ?? {}
+  registrationFees := edition.fees?.registration
   title := if edition.title === series.title
     humanEdition(edition)
   else if edition.acronym !== series.acronym
@@ -69,7 +121,7 @@ export default function Edition({series, edition, relationships, children})
                   <For each={edition.links}>{(link, index) =>
                     <li>
                       <Show when={index() > 0}><span aria-hidden="true">•</span></Show>
-                      <a href={link.url}>{link.label ?? (link.type === 'cfp' ? 'Call for papers' : topicLabel(link.type))}</a>
+                      <ResourceLink link={link} />
                     </li>
                   }</For>
                 </ul>
@@ -93,10 +145,19 @@ export default function Edition({series, edition, relationships, children})
           </section>
         </Show>
       </div>
-      <Show when={edition.deadlines?.length || edition.counts?.submissions || edition.notes?.length || committees.length || edition.plenary?.length}>
+      <Show when={edition.deadlines?.length || submissions || videos || registrations || registrationFees || edition.specialIssues?.length || edition.notes?.length || committees.length || edition.plenary?.length}>
         <div class="detail-stack">
           {children}
-          <Show when={edition.counts?.submissions}>{(counts) => <PaperCounts counts={counts()} />}</Show>
+          <Show when={submissions}><ReviewCounts counts={submissions} title="Paper counts" /></Show>
+          <Show when={videos}><ReviewCounts counts={videos} title="Video counts" /></Show>
+          <Show when={registrations}><RegistrationCounts counts={registrations} /></Show>
+          <Show when={registrationFees}><RegistrationFees registration={registrationFees} /></Show>
+          <Show when={edition.specialIssues?.length}>
+            <section class="detail-card" aria-label="Special issues">
+              <h2>Special issues</h2>
+              <For each={edition.specialIssues}>{(issue) => <p>{issue}</p>}</For>
+            </section>
+          </Show>
           <Show when={edition.notes?.length}>
             <section class="detail-card" aria-label="Notes">
               <h2>Notes</h2>
