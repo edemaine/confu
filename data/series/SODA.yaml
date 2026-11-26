@@ -921,6 +921,9 @@ editions:
         url: http://www.siam.org/meetings/da11/
       - type: proceedings
         url: https://doi.org/10.1137/1.9781611973082
+      - type: source
+        url: https://doi.org/10.1137/1.9781611973082.fm
+        label: Proceedings front matter
     committees:
       program:
         - name: Glencora Borradaile
@@ -987,6 +990,19 @@ editions:
     counts:
       registrations:
         total: 339
+      submissions:
+        overall:
+          submitted: 452
+          accepted: 136
+        breakdown:
+          - label: full papers received
+            count: 459
+          - label: early withdrawals
+            count: 7
+          - label: published papers
+            count: 133
+        notes:
+          - The preface excludes seven early withdrawals from the submission total.
     relationships:
       - type: after
         series: ALENEX
@@ -1014,12 +1030,91 @@ editions:
     location: The Westin Miyako, Kyoto, Japan
     links:
       - type: website
-        url: http://www.siam.org/meetings/da12/
+        url: https://archive.siam.org/meetings/da12/
       - type: proceedings
         url: https://doi.org/10.1137/1.9781611973099
+      - type: source
+        url: https://doi.org/10.1137/1.9781611973099.fm
+        label: Proceedings front matter
+      - type: program
+        url: https://archive.siam.org/meetings/da12/da12accepted.pdf
+        label: Accepted papers
     counts:
       registrations:
         total: 344
+      submissions:
+        overall:
+          accepted: 138
+        breakdown:
+          - label: published papers
+            count: 137
+    committees:
+      program:
+        - name: Yuval Rabani
+          role: chair
+          affiliation: The Hebrew University of Jerusalem, Israel
+        - name: Nikhil Bansal
+          affiliation: IBM T.J. Watson Research Center, USA
+        - name: Gruia Calinescu
+          affiliation: Illinois Institute of Technology, USA
+        - name: Chandra Chekuri
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: Nikhil Devanur
+          affiliation: Microsoft Research, Redmond, USA
+        - name: Funda Ergun
+          affiliation: Simon Fraser University, Canada
+        - name: Uriel Feige
+          affiliation: The Weizmann Institute, Israel
+        - name: Irene Finocchi
+          affiliation: University of Rome "La Sapienza," Italy
+        - name: Fabrizio Grandoni
+          affiliation: Università di Roma Tor Vergata, Italy
+        - name: Howard Karloff
+          affiliation: AT&T Labs - Research, USA
+        - name: Jonathan Kelner
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Daniel Kral
+          affiliation: Charles University Prague, Czech Republic
+        - name: Daniela Kuhn
+          affiliation: Birmingham University, United Kingdom
+        - name: Nati Linial
+          affiliation: The Hebrew University of Jerusalem, Israel
+        - name: Anna Lubiw
+          affiliation: University of Waterloo, Canada
+        - name: Bojan Mohar
+          affiliation: Simon Fraser University, Canada, and University of Ljubljana, Slovenia
+        - name: Petra Mutzel
+          affiliation: Technische Universität Dortmund, Germany
+        - name: Ryan O'Donnell
+          affiliation: Carnegie Mellon University, USA
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Rina Panigrahy
+          affiliation: Microsoft Research Silicon Valley, USA
+        - name: Satish Rao
+          affiliation: University of California, Berkeley, USA
+        - name: Andrea Richa
+          affiliation: Arizona State University, USA
+        - name: Jared Saia
+          affiliation: University of New Mexico, USA
+        - name: Anastasios Sidiropoulos
+          affiliation: Toyota Technological Institute at Chicago, USA
+        - name: Christian Sohler
+          affiliation: Technische Universität Dortmund, Germany
+        - name: Aravind Srinivasan
+          affiliation: University of Maryland, College Park, USA
+        - name: David Steurer
+          affiliation: Microsoft Research New England, USA
+        - name: Mikkel Thorup
+          affiliation: University of Copenhagen, Denmark and AT&T Labs – Research, USA
+        - name: Sergei Vassilvitskii
+          affiliation: Yahoo! Research, USA
+        - name: Jan Vondrak
+          affiliation: IBM Almaden Research Center, USA
+        - name: Ryan Williams
+          affiliation: IBM Almaden Research Center, USA
+        - name: David Woodruff
+          affiliation: IBM Almaden Research Center, USA
   2013:
     title: 24th Annual ACM-SIAM Symposium on Discrete Algorithms
     deadlines:

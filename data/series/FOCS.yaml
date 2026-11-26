@@ -15,7 +15,18 @@ editions:
       - type: proceedings
         url: https://dblp.org/rec/conf/focs/FOCS1
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=5397267&isYear=1961
+        url: https://ieeexplore.ieee.org/xpl/conhome/5397266/proceeding
+        label: Combined 1960 and 1961 proceedings
+      - type: source
+        url: https://doi.org/10.1109/FOCS.1961.27
+        label: Combined proceedings preface
+    counts:
+      submissions:
+        breakdown:
+          - label: papers included in the 1961 proceedings
+            count: 9
+        notes:
+          - The first symposium had no stand-alone proceedings. The 1961 proceedings reprint nine of its papers and note that other papers appeared elsewhere.
   1961:
     title: 2nd Annual Symposium on Switching Circuit Theory and Logical Design
     when:
@@ -25,6 +36,19 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/focs/FOCS2
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5397266/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/FOCS.1961.32
+        label: Combined proceedings table of contents
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 26
+        notes:
+          - The volume also includes nine papers from the first symposium, listed under 1960.
   1962:
     title: 3rd Annual Symposium on Switching Circuit Theory and Logical Design
     when:
@@ -36,6 +60,21 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS3
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=5397170&isYear=1962
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5397169/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/FOCS.1962.4
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 16
+    committees:
+      program:
+        - name: Warren Semon
+          role: chair
   1963:
     title: 4th Annual Symposium on Switching Circuit Theory and Logical Design
     when:
@@ -47,6 +86,25 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS4
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569779&isYear=1963
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569778/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWCT.1963.6
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 13
+    committees:
+      program:
+        - name: Seymour Ginsburg
+          role: chair
+        - name: Calvin Elgot
+        - name: Don Epley
+        - name: William Kautz
+        - name: Raymond Miller
   1964:
     title: 5th Annual Symposium on Switching Circuit Theory and Logical Design
     when:
@@ -58,6 +116,26 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS5
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569797&isYear=1964
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569796/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWCT.1964.9
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 25
+    committees:
+      program:
+        - name: T. H. Crowley
+          role: chair
+        - name: C. L. Coates
+        - name: Seymour Ginsburg
+        - name: E. J. McCluskey
+        - name: R. E. Miller
+        - name: W. L. Semon
   1965:
     title: 6th Annual Symposium on Switching Circuit Theory and Logical Design
     when:
@@ -69,6 +147,25 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS6
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=5397231&isYear=1965
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5397230/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/FOCS.1965.9
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 32
+    committees:
+      program:
+        - name: Juris Hartmanis
+          role: chair
+        - name: T. H. Crowley
+        - name: C. L. Coates
+        - name: E. J. McCluskey
+        - name: W. L. Semon
   1966:
     title: 7th Annual Symposium on Switching and Automata Theory
     when:
@@ -80,6 +177,26 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS7
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569513&isYear=1966
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569512/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWAT.1966.8
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 29
+    committees:
+      program:
+        - name: David E. Muller
+          role: chair
+        - name: Sheldon B. Akers Jr.
+        - name: Edward B. Eichelberger
+        - name: Juris Hartmanis
+        - name: Eugene L. Lawler
+        - name: Warren Semon
   1967:
     title: 8th Annual Symposium on Switching and Automata Theory
     when:
@@ -91,6 +208,26 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS8
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=5397191&isYear=1967
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5397190/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/FOCS.1967.11
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 35
+    committees:
+      program:
+        - name: Raymond E. Miller
+          role: chair
+        - name: Sheldon B. Akers Jr.
+        - name: Edward B. Eichelberger
+        - name: Patrick C. Fischer
+        - name: Michael A. Harrison
+        - name: Eugene L. Lawler
   1968:
     title: 9th Annual Symposium on Switching and Automata Theory
     when:
@@ -102,6 +239,26 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS9
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569547&isYear=1968
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569546/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWAT.1968.9
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 41
+    committees:
+      program:
+        - name: Sheldon B. Akers
+          role: chair
+        - name: John A. Brzozowski
+        - name: Patrick C. Fischer
+        - name: Michael A. Harrison
+        - name: John E. Hopcroft
+        - name: Raymond E. Miller
   1969:
     title: 10th Annual Symposium on Switching and Automata Theory
     when:
@@ -113,6 +270,26 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS10
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569593&isYear=1969
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569592/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWAT.1969.7
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 26
+    committees:
+      program:
+        - name: John E. Hopcroft
+          role: chair
+        - name: Taylor L. Booth
+        - name: Wayne A. Davis
+        - name: Sheila A. Greibach
+        - name: Robert McNaughton
+        - name: Peter Weiner
   1970:
     title: 11th Annual Symposium on Switching and Automata Theory
     when:
@@ -124,6 +301,26 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS11
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569624&isYear=1970
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569623/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWAT.1970.11
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 25
+    committees:
+      program:
+        - name: Peter Weiner
+          role: chair
+        - name: Frederick C. Hennie
+        - name: Robert McNaughton
+        - name: Arnold Rosenberg
+        - name: Richard E. Stearns
+        - name: Jeffrey D. Ullman
   1971:
     title: 12th Annual Symposium on Switching and Automata Theory
     when:
@@ -137,6 +334,26 @@ editions:
         url: https://ieee-focs.org/focs1971/swat71cfp.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569654&isYear=1971
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569653/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWAT.1971.13
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 27
+    committees:
+      program:
+        - name: Fred C. Hennie
+          role: chair
+        - name: Allan B. Borodin
+        - name: Richard M. Karp
+        - name: Michael S. Paterson
+        - name: Richard E. Stearns
+        - name: Jeffrey D. Ullman
   1972:
     title: 13th Annual Symposium on Switching and Automata Theory
     when:
@@ -148,6 +365,26 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS13
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569686&isYear=1972
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569685/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWAT.1972.6
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 27
+    committees:
+      program:
+        - name: Richard M. Karp
+          role: chair
+        - name: Allan B. Borodin
+        - name: Seymour Ginsburg
+        - name: Amar Mukhopadhyay
+        - name: H. Raymond Strong
+        - name: Jeffrey D. Ullman
   1973:
     title: 14th Annual Symposium on Switching and Automata Theory
     when:
@@ -163,6 +400,27 @@ editions:
         url: https://ieee-focs.org/focs1973/swat73program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569718&isYear=1973
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569717/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWAT.1973.9
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 25
+    committees:
+      program:
+        - name: H. Raymond Strong
+          role: chair
+        - name: Ronald V. Book
+        - name: Allan B. Borodin
+        - name: Forbes D. Lewis
+        - name: Amar Mukhopadhyay
+        - name: Arnold L. Rosenberg
+        - name: Jeffrey D. Ullman
   1974:
     title: 15th Annual Symposium on Switching and Automata Theory
     when:
@@ -178,6 +436,27 @@ editions:
         url: https://ieee-focs.org/focs1974/swat74program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4569748&isYear=1974
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4569747/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SWAT.1974.10
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 26
+    committees:
+      program:
+        - name: Ronald V. Book
+          role: chair
+        - name: Sheldon Akers
+        - name: Ashok Chandra
+        - name: Juris Hartmanis
+        - name: Ian Munro
+        - name: Arnold Rosenberg
+        - name: Daniel Rosenkrantz
   1975:
     title: 16th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -193,6 +472,27 @@ editions:
         url: https://ieee-focs.org/focs1975/focs75program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4567845&isYear=1975
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4567844/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1975.16
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 28
+    committees:
+      program:
+        - name: Daniel J. Rosenkrantz
+          role: chair
+        - name: Alfred V. Aho
+        - name: Sheldon B. Akers
+        - name: Robert L. Constable
+        - name: Patrick C. Fischer
+        - name: Ian Munro
+        - name: James W. Thatcher
   1976:
     title: 17th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -206,6 +506,29 @@ editions:
         url: https://ieee-focs.org/focs1976/focs76cfp.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4567878&isYear=1976
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4567877/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1976.14
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 31
+        overall:
+          submitted: 75
+    committees:
+      program:
+        - name: Michael J. Fischer
+          role: chair
+        - name: Susan L. Graham
+        - name: Sheila A. Greibach
+        - name: Richard M. Karp
+        - name: Nancy A. Lynch
+        - name: Michael S. Paterson
+        - name: Shmuel Winograd
   1977:
     title: 18th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -220,6 +543,29 @@ editions:
         url: https://ieee-focs.org/focs1977/focs77program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4567915&isYear=1977
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4567914/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1977.13
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 31
+        overall:
+          submitted: 92
+    committees:
+      program:
+        - name: Paul Young
+          role: chair
+        - name: Sheila Greibach
+        - name: S. Rao Kosaraju
+        - name: Nancy Lynch
+        - name: Ronald Rivest
+        - name: William Rounds
+        - name: Shmuel Winograd
   1978:
     title: 19th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -235,6 +581,29 @@ editions:
         url: https://ieee-focs.org/focs1978/focs78program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4567952&isYear=1978
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4567951/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1978.15
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 33
+        overall:
+          submitted: 129
+    committees:
+      program:
+        - name: Nancy A. Lynch
+          role: chair
+        - name: Emily P. Friedman
+        - name: Seymour Ginsburg
+        - name: S. Rao Kosaraju
+        - name: Nicholas Pippenger
+        - name: Ronald L. Rivest
+        - name: Daniel J. Rosenkrantz
   1979:
     title: 20th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -250,6 +619,30 @@ editions:
         url: https://ieee-focs.org/focs1979/focs79program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4567991&isYear=1979
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4567990/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1979.18
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 43
+        overall:
+          submitted: 150
+    committees:
+      program:
+        - name: S. Rao Kosaraju
+          role: chair
+        - name: Ronald L. Graham
+        - name: John E. Hopcroft
+        - name: Michael Machtey
+        - name: Albert R. Meyer
+        - name: Walter J. Savitch
+        - name: Richard E. Stearns
+        - name: Andrew C. Yao
   1980:
     title: 21st Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -261,6 +654,30 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS21
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4567794&isYear=1980
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4567793/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1980.20
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 45
+        overall:
+          submitted: 146
+    committees:
+      program:
+        - name: Andrew C. Yao
+          role: chair
+        - name: Emily P. Friedman
+        - name: Michael R. Garey
+        - name: Leonidas J. Guibas
+        - name: Juris Hartmanis
+        - name: Zohar Manna
+        - name: Alan L. Selman
+        - name: Richard E. Stearns
   1981:
     title: 22nd Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -274,6 +691,19 @@ editions:
         url: https://ieee-focs.org/focs1981/focs81cfp.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4568307&isYear=1981
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4568306/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1981.16
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 51
+        overall:
+          submitted: 135
   1982:
     title: 23rd Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -285,6 +715,33 @@ editions:
         url: https://dblp.org/rec/conf/focs/FOCS23
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4568364&isYear=1982
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4568363/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1982.68
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 46
+        overall:
+          submitted: 169
+          accepted: 46
+    committees:
+      program:
+        - name: Nicholas Pippenger
+          role: chair
+        - name: Michael J. Fischer
+        - name: Seymour Ginsburg
+        - name: David G. Kirkpatrick
+        - name: Richard E. Ladner
+        - name: Gary L. Miller
+        - name: Dana Scott
+        - name: Leslie G. Valiant
+        - name: Mihalis Yannakakis
+        - name: F. Frances Yao
   1983:
     title: 24th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -298,6 +755,33 @@ editions:
         url: https://ieee-focs.org/focs1983/focs83cfp.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4568049&isYear=1983
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4568048/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1983.18
+        label: Proceedings foreword
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 60
+        overall:
+          submitted: 160
+          accepted: 60
+    committees:
+      program:
+        - name: Lawrence Snyder
+          role: chair
+        - name: Manuel Blum
+        - name: Zvi Galil
+        - name: Oscar H. Ibarra
+        - name: Dexter Kozen
+        - name: Gary L. Miller
+        - name: J. Ian Munro
+        - name: W. L. Ruzzo
+        - name: Richard Statman
+        - name: Robert E. Tarjan
   1984:
     title: 25th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -313,6 +797,14 @@ editions:
         url: https://ieee-focs.org/focs1984/focs84program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=15500&isYear=1984
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5813/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 59
   1985:
     title: 26th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -328,6 +820,25 @@ editions:
         url: https://ieee-focs.org/focs1985/focs85program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4568116&isYear=1985
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1985.28
+        label: Proceedings foreword
+    counts:
+      submissions:
+        overall:
+          submitted: 204
+          accepted: 61
+    committees:
+      program:
+        - name: Manuel Blum
+        - name: John Hopcroft
+        - name: Jeff Lagarias
+        - name: Tom Leighton
+        - name: Charles Rackoff
+        - name: Larry Ruzzo
+        - name: Larry Stockmeyer
+        - name: Robert Tarjan
+        - name: Frances Yao
   1986:
     title: 27th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -343,6 +854,29 @@ editions:
         url: https://ieee-focs.org/focs1986/focs86program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4568184&isYear=1986
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1986.21
+        label: Proceedings foreword
+    counts:
+      submissions:
+        overall:
+          submitted: 184
+          accepted: 54
+    committees:
+      program:
+        - name: John Hopcroft
+          role: chair
+        - name: Alok Aggarwal
+        - name: Ravi Kannan
+        - name: Charles E. Leiserson
+        - name: Nancy Lynch
+        - name: Gary Miller
+        - name: Joel Seiferas
+        - name: Michael Sipser
+        - name: Ivan Hal Sudborough
+        - name: Moshe Vardi
+        - name: Umesh Vazirani
+        - name: Mihalis Yannakakis
   1987:
     title: 28th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -358,6 +892,29 @@ editions:
         url: https://ieee-focs.org/focs1987/focs87program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4568245&isYear=1987
+      - type: source
+        url: https://doi.org/10.1109/SFCS.1987.27
+        label: Proceedings foreword
+    counts:
+      submissions:
+        overall:
+          submitted: 195
+          accepted: 53
+    committees:
+      program:
+        - name: Tom Leighton
+          role: chair
+        - name: László Babai
+        - name: Michael Ben-Or
+        - name: Michael Fischer
+        - name: Shafi Goldwasser
+        - name: Leonidas Guibas
+        - name: Joseph Halpern
+        - name: Paris Kanellakis
+        - name: Rao Kosaraju
+        - name: Michael Paterson
+        - name: Robert Tarjan
+        - name: Uzi Vishkin
   1988:
     title: 29th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -371,6 +928,14 @@ editions:
         url: https://ieee-focs.org/focs1989/focs88program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=889&isYear=1988
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/219/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 59
   1989:
     title: 30th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -385,6 +950,14 @@ editions:
         url: https://ieee-focs.org/focs1989/program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=2317&isYear=1989
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/260/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 99
   1990:
     title: 31st Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -402,6 +975,14 @@ editions:
         url: https://ieee-focs.org/focs1990/focs90program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=2915&isYear=1990
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/310/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 91
   1991:
     title: 32nd Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -417,6 +998,14 @@ editions:
         url: https://ieee-focs.org/focs1991/brochure.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4746&isYear=1991
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/379/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 85
   1992:
     title: 33rd Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -432,6 +1021,14 @@ editions:
         url: https://ieee-focs.org/focs1992/brochure.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=6693&isYear=1992
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/424/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 77
   1993:
     title: 34th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -447,6 +1044,14 @@ editions:
         url: https://ieee-focs.org/focs1993/brochure.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=8405&isYear=1993
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/2962/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 74
   1994:
     title: 35th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -462,6 +1067,14 @@ editions:
         url: https://ieee-focs.org/focs1994/program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=8384&isYear=1994
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/2955/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 73
   1995:
     title: 36th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -477,6 +1090,14 @@ editions:
         url: https://ieee-focs.org/focs1995/program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=10957&isYear=1995
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/3752/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 73
   1996:
     title: 37th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -492,6 +1113,14 @@ editions:
         url: https://ieee-focs.org/focs1999/program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=11790&isYear=1996
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4141/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 65
   1997:
     title: 38th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -507,6 +1136,14 @@ editions:
         url: https://ieee-focs.org/focs1997/program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=14088&isYear=1997
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5208/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 63
   1998:
     title: 39th Annual Symposium on Foundations of Computer Science
     deadlines:
@@ -531,6 +1168,14 @@ editions:
         url: https://ieee-focs.org/focs1998/program.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=15971&isYear=1998
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5965/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 79
   1999:
     title: 40th Annual Symposium on Foundations of Computer Science
     deadlines:
@@ -560,6 +1205,14 @@ editions:
         url: https://ieee-focs.org/focs1999/brochure.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=17631&isYear=1999
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/6604/proceeding
+        label: IEEE Xplore proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 67
   2000:
     title: 41st Annual Symposium on Foundations of Computer Science
     deadlines:
@@ -589,8 +1242,16 @@ editions:
         url: https://ieee-focs.org/focs2000/brochure.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=19278&isYear=2000
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/7164/proceeding
+        label: IEEE Xplore proceedings
     plenary:
       - name: Jeffrey D. Ullman
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 66
   2001:
     title: 42nd Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -615,10 +1276,37 @@ editions:
         url: https://ieee-focs.org/focs2001/Prel_Program.html
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=20736&isYear=2001
+      - type: source
+        url: https://ieee-focs.org/focs2001/cfp.txt
+        label: Call for papers and program committee
     plenary:
       - name: Christos Papadimitriou
       - name: Piotr Indyk
       - name: Madhu Sudan
+    counts:
+      submissions:
+        breakdown:
+          - label: papers scheduled in the final program
+            count: 62
+    committees:
+      program:
+        - name: Moni Naor
+          role: chair
+        - name: Susanne Albers
+        - name: James Aspnes
+        - name: Moses Charikar
+        - name: Bernard Chazelle
+        - name: Cynthia Dwork
+        - name: David Eppstein
+        - name: Jon Kleinberg
+        - name: Daniele Micciancio
+        - name: Peter Bro Miltersen
+        - name: Ran Raz
+        - name: Dana Ron
+        - name: Alistair Sinclair
+        - name: D. Sivakumar
+        - name: Madhu Sudan
+        - name: Salil Vadhan
   2002:
     title: 43rd Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -645,10 +1333,18 @@ editions:
         url: https://ieee-focs.org/focs2002/program.html
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=26517&isYear=2002
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/8411/proceeding
+        label: IEEE Xplore proceedings
     plenary:
       - name: Oded Goldreich
       - name: Éva Tardos
       - name: Salil Vadhan
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 79
   2003:
     title: 44th Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -676,10 +1372,18 @@ editions:
         url: https://ieee-focs.org/focs2003/program.html
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=27770&isYear=2003
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/8767/proceeding
+        label: IEEE Xplore proceedings
     plenary:
       - name: Avrim Blum
       - name: Dana Randall
       - name: Eli Upfal
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions indexed in IEEE Xplore
+            count: 65
   2004:
     title: 45th Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -704,11 +1408,32 @@ editions:
         url: https://ieee-focs.org/focs2004/focs04schedule.pdf
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=29918&isYear=2004
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2004.18
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 272
           accepted: 64
+    committees:
+      program:
+        - name: Dimitris Achlioptas
+        - name: Micah Adler
+        - name: Eli Ben-Sasson
+        - name: Faith Fich
+        - name: Oded Goldreich
+        - name: Martin Grohe
+        - name: Sean Hallgren
+        - name: Johan Håstad
+        - name: Giuseppe F. Italiano
+        - name: Vladlen Koltun
+        - name: Yuval Rabani
+        - name: Miklos Santha
+        - name: Leonard Schulman
+        - name: Rocco Servedio
+        - name: D. Sivakumar
+        - name: David Williamson
   2005:
     title: 46th Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -741,6 +1466,9 @@ editions:
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=32664&isYear=2005
       - type: cfp
         url: https://ieee-focs.org/focs2005/cfp.htm
+      - type: source
+        url: https://doi.org/10.1109/SFCS.2005.26
+        label: Proceedings front matter
     notes:
       - Preceded by Frieze Fest.
     plenary:
@@ -752,6 +1480,26 @@ editions:
         overall:
           submitted: 276
           accepted: 62
+    committees:
+      program:
+        - name: Ziv Bar-Yossef
+        - name: Paul Beame
+        - name: Ran Canetti
+        - name: Irit Dinur
+        - name: Ashish Goel
+        - name: Venkatesan Guruswami
+        - name: Sariel Har-Peled
+        - name: Michael Kearns
+        - name: Richard Lipton
+        - name: Frank McSherry
+        - name: Satish Rao
+        - name: Omer Reingold
+        - name: Éva Tardos
+        - name: Mikkel Thorup
+        - name: Berthold Vöcking
+        - name: John Watrous
+        - name: Mihalis Yannakakis
+        - name: David Zuckerman
   2006:
     title: 47th Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -908,9 +1656,42 @@ editions:
         url: https://ieee-focs.org/focs2008/program.html
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4690924&isYear=2008
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2008.4
+        label: Proceedings foreword
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2008.5
+        label: Proceedings front matter
     counts:
       registrations:
         total: 270
+      submissions:
+        overall:
+          submitted: 276
+          accepted: 79
+    committees:
+      program:
+        - name: Scott Aaronson
+        - name: Yossi Azar
+        - name: Avrim Blum
+        - name: Artur Czumaj
+        - name: Yevgeniy Dodis
+        - name: David Eppstein
+        - name: Jeff Erickson
+        - name: Naveen Garg
+        - name: Tom Hayes
+        - name: Sampath Kannan
+        - name: Jonathan Katz
+        - name: Valerie King
+        - name: Mohammad Mahdian
+        - name: Yury Makarychev
+        - name: Yishay Mansour
+        - name: Rafail Ostrovsky
+        - name: Toniann Pitassi
+        - name: Harald Raecke
+        - name: R. Ravi
+        - name: Madhu Sudan
+        - name: Emanuele Viola
   2009:
     title: 50th Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -942,6 +1723,15 @@ editions:
         url: https://ieee-focs.org/focs2009/program.htm
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5438528
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5438528/proceeding
+        label: IEEE Xplore proceedings
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2009.4
+        label: Message from the program chair
+      - type: program
+        url: https://ieee-focs.org/focs2009/papers.htm
+        label: Preliminary accepted papers
     committees:
       program:
         - name: Sanjeev Arora
@@ -987,6 +1777,16 @@ editions:
           affiliation: Georgia Institute of Technology
         - name: Berthold Vöcking
           affiliation: RWTH Aachen University
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 73
+        overall:
+          submitted: 249
+          accepted: 75
+        notes:
+          - The program chair reports that 75 papers were selected. The conference’s preliminary accepted-papers list and the proceedings each contain 73 papers.
   2010:
     title: 51st Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -1163,6 +1963,41 @@ editions:
         url: https://ieee-focs.org/focs2012
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6374356
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2012.4
+        label: Proceedings foreword
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2012.6
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 248
+          accepted: 79
+    committees:
+      program:
+        - name: Susanne Albers
+        - name: Nikhil Bansal
+        - name: Mark Braverman
+        - name: Harry Buhrman
+        - name: Moses Charikar
+        - name: Anupam Gupta
+        - name: Adam Klivans
+        - name: Swastik Kopparty
+        - name: Yishay Mansour
+        - name: Rasmus Pagh
+        - name: Rafael Pass
+        - name: Ramamohan Paturi
+        - name: Sofya Raskhodnikova
+        - name: Aaron Roth
+        - name: Tim Roughgarden
+          role: chair
+        - name: Alexander Russell
+        - name: Amit Sahai
+        - name: C. Seshadhri
+        - name: Berthold Vöcking
+        - name: Jan Vondrák
+        - name: David Woodruff
   2013:
     title: 54th Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -1183,11 +2018,40 @@ editions:
       - type: source
         url: https://doi.org/10.1137/16N974115
         label: Source for paper counts
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2013.7
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 281
           accepted: 79
+    committees:
+      program:
+        - name: Alexandr Andoni
+        - name: Maria-Florina Balcan
+        - name: Kenneth L. Clarkson
+        - name: Moritz Hardt
+        - name: Johan Håstad
+        - name: Nicole Immorlica
+        - name: Yuval Ishai
+        - name: Yael Tauman Kalai
+        - name: Tali Kaufman
+        - name: Jonathan Kelner
+        - name: Adam Klivans
+        - name: Amit Kumar
+        - name: Yury Makarychev
+        - name: Raghu Meka
+        - name: Peter Bro Miltersen
+        - name: Seffi Naor
+        - name: Harald Räcke
+        - name: Omer Reingold
+          role: chair
+        - name: Mohit Singh
+        - name: Madhu Sudan
+        - name: Paul Valiant
+        - name: Virginia Vassilevska Williams
+        - name: John Watrous
   2014:
     title: 55th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1204,11 +2068,40 @@ editions:
       - type: source
         url: https://doi.org/10.1137/16N974309
         label: Source for paper counts
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2014.7
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 273
           accepted: 68
+    committees:
+      program:
+        - name: Scott Aaronson
+        - name: Boaz Barak
+          role: chair
+        - name: Nikhil Bansal
+        - name: Timothy Chan
+        - name: Moses Charikar
+        - name: Shuchi Chawla
+        - name: Julia Chuzhoy
+        - name: Andrew Drucker
+        - name: Valerie King
+        - name: Robert Kleinberg
+        - name: Eyal Kushilevitz
+        - name: James R. Lee
+        - name: Aleksander Mądry
+        - name: Raghu Meka
+        - name: Ankur Moitra
+        - name: Aaron Roth
+        - name: Alexander Russell
+        - name: David Steurer
+        - name: Madhu Sudan
+        - name: Kunal Talwar
+        - name: Brent Waters
+        - name: Ryan Williams
+        - name: David Woodruff
   2015:
     title: 56th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1225,11 +2118,41 @@ editions:
       - type: source
         url: https://doi.org/10.1137/18N974698
         label: Source for paper counts
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2015.7
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 314
           accepted: 86
+    committees:
+      program:
+        - name: Arkadev Chattopadhyay
+        - name: Irit Dinur
+        - name: Uriel Feige
+        - name: Yuval Filmus
+        - name: Anupam Gupta
+        - name: Venkatesan Guruswami
+          role: chair
+        - name: Aram Harrow
+        - name: Michael Kapralov
+        - name: Shachar Lovett
+        - name: Pinyan Lu
+        - name: Claire Mathieu
+        - name: Dániel Marx
+        - name: Ruta Mehta
+        - name: Cristopher Moore
+        - name: Huy Le Nguyen
+        - name: Rafael Pass
+        - name: Richard Peng
+        - name: Seth Pettie
+        - name: Thomas Rothvoss
+        - name: Shubhangi Saraf
+        - name: Anastasios Sidiropoulos
+        - name: Santosh S. Vempala
+        - name: Hoeteck Wee
+        - name: Philipp Woelfel
   2016:
     title: 57th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1246,11 +2169,42 @@ editions:
       - type: source
         url: https://doi.org/10.1137/19N974762
         label: Source for paper counts
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2016.7
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 307
           accepted: 85
+    committees:
+      program:
+        - name: Eric Blais
+        - name: Mark Braverman
+        - name: Siu On Chan
+        - name: Moses Charikar
+        - name: Marek Cygan
+        - name: Irit Dinur
+          role: chair
+        - name: Andrew Drucker
+        - name: Faith Ellen
+        - name: Sariel Har-Peled
+        - name: Prahladh Harsha
+        - name: Alexandra Kolla
+        - name: Swastik Kopparty
+        - name: Robert Krauthgamer
+        - name: Brendan Lucier
+        - name: Or Meir
+        - name: Raghu Meka
+        - name: Daniele Micciancio
+        - name: Moni Naor
+        - name: Joe Neeman
+        - name: Rasmus Pagh
+        - name: Rocco Servedio
+        - name: Yaoyun Shi
+        - name: Ola Svensson
+        - name: Thomas Vidick
+        - name: Daniel Wichs
   2017:
     title: 58th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1337,11 +2291,47 @@ editions:
       - type: source
         url: https://doi.org/10.1137/23M1617011
         label: Source for paper counts
+      - type: source
+        url: https://doi.org/10.1109/FOCS.2018.00007
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 320
           accepted: 86
+    committees:
+      program:
+        - name: Amir Abboud
+        - name: Nikhil Bansal
+        - name: Nir Bitansky
+        - name: Elette Boyle
+        - name: Eshan Chattopadhyay
+        - name: Vincent Cohen-Addad
+        - name: Faith Ellen
+        - name: Bernhard Haeupler
+        - name: Yael Kalai
+        - name: Ken-ichi Kawarabayashi
+        - name: Alexandra Kolla
+        - name: Stephan Kreutzer
+        - name: Kasper Green Larsen
+        - name: Yin Tat Lee
+        - name: Aleksander Madry
+        - name: Raghu Meka
+        - name: Ryan O'Donnell
+        - name: Krzysztof Onak
+        - name: Thomas Rothvoss
+        - name: Tim Roughgarden
+        - name: Piotr Sankowski
+        - name: Nikhil Srivastava
+        - name: Ola Svensson
+        - name: Mikkel Thorup
+          role: chair
+        - name: Jonathan Ullman
+        - name: Gregory Valiant
+        - name: Ivan Visconti
+        - name: Nisheeth Vishnoi
+        - name: Ryan Williams
+        - name: Christian Wulff-Nilsen
   2019:
     title: 60th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1533,6 +2523,9 @@ editions:
       - type: source
         url: https://ieee-focs.org/FOCS-2021-Papers/pdfs/FOCS2021-5stbVHiOp5jRHWlSl41FkR/205500z017/205500z017.pdf
         label: Source for paper counts
+      - type: source
+        url: https://doi.org/10.1109/FOCS52979.2021.00007
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
@@ -1542,6 +2535,40 @@ editions:
       program:
         - name: Nisheeth K. Vishnoi
           role: chair
+        - name: Alex Andoni
+        - name: Pranjal Awasthi
+        - name: Yossi Azar
+        - name: Arnab Bhattacharyya
+        - name: Zvika Brakerski
+        - name: Anindya De
+        - name: Uriel Feige
+        - name: Ankit Garg
+        - name: Anna Gilbert
+        - name: David Gosset
+        - name: Joshua Grochow
+        - name: Johan Håstad
+        - name: Daniel Hsu
+        - name: Prateek Jain
+        - name: Russell Impagliazzo
+        - name: Pritish Kamath
+        - name: Anna Karlin
+        - name: Tali Kaufman
+        - name: Ravi Kumar
+        - name: Silvio Lattanzi
+        - name: Yin Tat Lee
+        - name: Lorenzo Orecchia
+        - name: Merav Parter
+        - name: R. Ravi
+        - name: Susanna Rezende
+        - name: Noga Ron-Zewi
+        - name: Aviad Rubinstein
+        - name: Barna Saha
+        - name: Daniel Spielman
+        - name: Piyush Srivastava
+        - name: Daniel Stefankovic
+        - name: László Végh
+        - name: Cynthia Vinzant
+        - name: Amir Yehudayoff
   2022:
     title: 63rd Annual IEEE Symposium on Foundations of Computer Science
     deadlines:

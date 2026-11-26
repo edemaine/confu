@@ -728,6 +728,9 @@ editions:
         url: http://gd2006.org/
       - type: proceedings
         url: https://doi.org/10.1007/978-3-540-70904-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-70904-6/1
+        label: Proceedings preface
     committees:
       program:
         - name: Walter Didimo
@@ -757,6 +760,18 @@ editions:
         - name: Martin Siebenhaller
         - name: Dorothea Wagner
           role: cochair
+    counts:
+      submissions:
+        overall:
+          submitted: 91
+          accepted: 38
+        breakdown:
+          - label: accepted demos
+            count: 1
+          - label: accepted posters
+            count: 3
+        notes:
+          - The preface reports submissions together. The acceptance total counts long and short papers.
   2007:
     title: 15th International Symposium on Graph Drawing
     deadlines:
@@ -792,6 +807,9 @@ editions:
         url: http://www.cs.usyd.edu.au/~visual/gd2007/
       - type: proceedings
         url: https://doi.org/10.1007/978-3-540-77537-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-77537-9/1
+        label: Proceedings preface
     committees:
       program:
         - name: Giuseppe Di Battista
@@ -827,6 +845,11 @@ editions:
     plenary:
       - name: Brendan McKay
       - name: Norishige Chiba
+    counts:
+      submissions:
+        overall:
+          submitted: 74
+          accepted: 36
   2008:
     title: 16th International Symposium on Graph Drawing
     deadlines:
@@ -921,6 +944,9 @@ editions:
         url: http://www.cdm.depaul.edu/gd2009
       - type: proceedings
         url: https://doi.org/10.1007/978-3-642-11805-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-11805-0/1
+        label: Proceedings preface
     plenary:
       - name: Janos Pach
         affiliation: City College and Courant Institute, New York, USA
@@ -975,6 +1001,14 @@ editions:
         - name: Marcus Schaefer
           role: cochair
           affiliation: DePaul, USA
+    counts:
+      submissions:
+        overall:
+          submitted: 79
+          accepted: 35
+        breakdown:
+          - label: accepted posters
+            count: 10
   2010:
     title: 18th International Symposium on Graph Drawing
     deadlines:
@@ -1005,6 +1039,9 @@ editions:
         url: http://www.graphdrawing.org/gd2010/
       - type: proceedings
         url: https://doi.org/10.1007/978-3-642-18469-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-18469-7/1
+        label: Proceedings preface
     committees:
       program:
         - name: David Auber
@@ -1067,12 +1104,11 @@ editions:
     counts:
       submissions:
         breakdown:
-          - label: Submissions across categories reported in proceedings
-            count: 77
-          - label: Papers in proceedings
-            count: 35
-          - label: Posters in proceedings
+          - label: accepted posters
             count: 8
+        overall:
+          submitted: 77
+          accepted: 35
   2011:
     title: 19th International Symposium on Graph Drawing
     deadlines:
@@ -1106,6 +1142,9 @@ editions:
         url: http://www.win.tue.nl/GD2011/
       - type: proceedings
         url: https://doi.org/10.1007/978-3-642-25878-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-25878-7/1
+        label: Proceedings preface
     plenary:
       - name: Jarke van Wijk
         affiliation: Technische Universiteit Eindhoven
@@ -1119,15 +1158,33 @@ editions:
           role: cochair
         - name: Kevin Buchin
         - name: Dirk Gerrits
+      program:
+        - name: Ulrik Brandes
+        - name: Kevin Buchin
+        - name: Sergio Cabello
+        - name: Walter Didimo
+        - name: Vida Dujmović
+        - name: Fabrizio Frati
+        - name: Éric Fusy
+        - name: Michael Goodrich
+        - name: Carsten Gutwenger
+        - name: Marc van Kreveld
+        - name: Takao Nishizeki
+        - name: Bettina Speckmann
+        - name: Roberto Tamassia
+        - name: Alexandru Telea
+        - name: Csaba D. Tóth
+        - name: Dorothea Wagner
     counts:
       submissions:
         breakdown:
-          - label: Submissions across categories reported in proceedings
-            count: 88
-          - label: Papers in proceedings
-            count: 37
-          - label: Posters in proceedings
+          - label: poster abstracts submitted
+            count: 9
+          - label: accepted poster abstracts
             count: 6
+        overall:
+          submitted: 79
+          accepted: 37
   2012:
     title: 20th International Symposium on Graph Drawing
     deadlines:
@@ -1146,6 +1203,9 @@ editions:
         url: http://www.gd2012.org/
       - type: proceedings
         url: https://doi.org/10.1007/978-3-642-36763-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-36763-2/1
+        label: Proceedings preface
     plenary:
       - name: Prosenjit K. Bose
         affiliation: Carleton University
@@ -1160,6 +1220,22 @@ editions:
             count: 46
           - label: Posters in proceedings
             count: 8
+        overall:
+          submitted: 92
+          accepted: 46
+    committees:
+      program:
+        - name: Markus Chimani
+        - name: Sabine Cornelsen
+        - name: David Eppstein
+        - name: Jean-Daniel Fekete
+        - name: Emden R. Gansner
+        - name: Seok-Hee Hong
+        - name: Michael Kaufmann
+        - name: Stephen G. Kobourov
+        - name: Jan Kratochvíl
+        - name: Marc van Kreveld
+        - name: Anna Lubiw
   2013:
     title: 21st International Symposium on Graph Drawing and Network Visualization
     when:
@@ -1169,15 +1245,37 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-319-03841-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-03841-4/1
+        label: Proceedings preface
     counts:
       submissions:
         breakdown:
-          - label: Submissions across categories reported in proceedings
-            count: 110
-          - label: Papers in proceedings
-            count: 54
-          - label: Posters in proceedings
-            count: 1
+          - label: posters submitted
+            count: 16
+          - label: accepted posters
+            count: 12
+        overall:
+          submitted: 94
+          accepted: 42
+    committees:
+      program:
+        - name: Therese Biedl
+        - name: Vida Dujmović
+        - name: William S. Evans
+        - name: Stefan Felsner
+        - name: Fabrizio Frati
+        - name: Yifan Hu
+        - name: Christophe Hurter
+        - name: William J. Lenhart
+        - name: János Pach
+        - name: Helen Purchase
+        - name: Antonios Symvonis
+        - name: Alexandru Telea
+        - name: Csaba D. Tóth
+        - name: Frank van Ham
+        - name: Sue Whitesides
+        - name: Steve Wismath
   2014:
     title: 22nd International Symposium on Graph Drawing and Network Visualization
     when:
@@ -1187,11 +1285,38 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-662-45803-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-662-45803-7/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 72
           accepted: 41
+    committees:
+      program:
+        - name: Patrizio Angelini
+        - name: Daniel Archambault
+        - name: David Auber
+        - name: Michael Bekos
+        - name: Anastasia Bezerianos
+        - name: Franz Brandenburg
+        - name: Erin Chambers
+        - name: Christian Duncan
+        - name: Tim Dwyer
+        - name: David Eppstein
+        - name: Emden Gansner
+        - name: Michael Kaufmann
+        - name: Stephen Kobourov
+        - name: Jan Kratochvil
+        - name: Giuseppe Liotta
+        - name: Anna Lubiw
+        - name: Petra Mutzel
+        - name: Lev Nachmanson
+        - name: Antonios Symvonis
+        - name: Ioannis Tollis
+        - name: Dorothea Wagner
+        - name: Hsu-Chun Yen
   2015:
     title: 23rd International Symposium on Graph Drawing and Network Visualization
     deadlines:
@@ -1222,6 +1347,9 @@ editions:
         url: http://www.csun.edu/gd2015/
       - type: proceedings
         url: https://doi.org/10.1007/978-3-319-27261-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-27261-0/1
+        label: Proceedings preface
     plenary:
       - name: Herbert Edelsbrunner
         affiliation: Institute of Science and Technology Austria
@@ -1230,12 +1358,38 @@ editions:
     counts:
       submissions:
         breakdown:
-          - label: Submissions across categories reported in proceedings
-            count: 77
-          - label: Papers in proceedings
-            count: 42
-          - label: Posters in proceedings
+          - label: posters submitted
+            count: 9
+          - label: accepted posters
             count: 8
+        overall:
+          submitted: 77
+          accepted: 42
+    committees:
+      program:
+        - name: Carla Binucci
+        - name: Prosenjit Bose
+        - name: Giuseppe Di Battista
+        - name: Vida Dujmović
+        - name: Tim Dwyer
+        - name: Fabrizio Frati
+        - name: Michael Goodrich
+        - name: Nathalie Henry Riche
+        - name: Yifan Hu
+        - name: Michael Kaufmann
+        - name: Andreas Kerren
+        - name: Anna Lubiw
+        - name: Tamara Munzner
+        - name: Stephen North
+        - name: Martin Nöllenburg
+        - name: Yoshio Okamoto
+        - name: Ignaz Rutter
+        - name: Maria Saumell
+        - name: Marcus Schaefer
+        - name: Heidrun Schumann
+        - name: Geza Toth
+        - name: Jarke van Wijk
+        - name: Alexander Wolff
   2016:
     title: 24th International Symposium on Graph Drawing and Network Visualization
     when:
@@ -1245,11 +1399,40 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-319-50106-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-50106-2/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 99
           accepted: 45
+    committees:
+      program:
+        - name: Patrizio Angelini
+        - name: Therese Biedl
+        - name: Walter Didimo
+        - name: Cody Dunne
+        - name: David Eppstein
+        - name: Jean-Daniel Fekete
+        - name: Stefan Felsner
+        - name: Radoslav Fulek
+        - name: Emden Gansner
+        - name: Yifan Hu
+        - name: Karsten Klein
+        - name: Stephen Kobourov
+        - name: Marc van Kreveld
+        - name: Jan Kynčl
+        - name: Kwan-Liu Ma
+        - name: Tamara Mchedlidze
+        - name: Stephen North
+        - name: Maurizio Patrignani
+        - name: Helen Purchase
+        - name: Huamin Qu
+        - name: Günter Rote
+        - name: André Schulz
+        - name: Lei Shi
+        - name: Alex Telea
   2017:
     title: 25th International Symposium on Graph Drawing and Network Visualization
     when:
@@ -1259,11 +1442,41 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-319-73915-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-73915-1/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 87
           accepted: 43
+    committees:
+      program:
+        - name: Daniel Archambault
+        - name: Benjamin Bach
+        - name: Fabian Beck
+        - name: Michael Bekos
+        - name: Therese Biedl
+        - name: Giordano Da Lozzo
+        - name: Vida Dujmović
+        - name: Stephane Durocher
+        - name: Tim Dwyer
+        - name: Fabrizio Frati
+        - name: Martin Gronemann
+        - name: John Alexis Guerra Gómez
+        - name: Michael Hoffmann
+        - name: Yifan Hu
+        - name: Takayuki Itoh
+        - name: Anna Lubiw
+        - name: Kwan-Liu Ma
+        - name: Fabrizio Montecchiani
+        - name: Martin Nöllenburg
+        - name: Andrew Suk
+        - name: Antonios Symvonis
+        - name: Ioannis Tollis
+        - name: Csaba Tóth
+        - name: Alexander Wolff
+        - name: Jian Zhao
   2018:
     title: 26th International Symposium on Graph Drawing and Network Visualization
     deadlines:
@@ -1298,11 +1511,42 @@ editions:
         url: http://dccg.upc.edu/gd2018/
       - type: proceedings
         url: https://doi.org/10.1007/978-3-030-04414-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-04414-5/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 85
           accepted: 41
+    committees:
+      program:
+        - name: Patrizio Angelini
+        - name: Daniel Archambault
+        - name: David Auber
+        - name: Therese Biedl
+        - name: Carla Binucci
+        - name: Erin Chambers
+        - name: Steven Chaplick
+        - name: Giuseppe Di Battista
+        - name: Tim Dwyer
+        - name: Radoslav Fulek
+        - name: Christophe Hurter
+        - name: Andreas Kerren
+        - name: Karsten Klein
+        - name: Debajyoti Mondal
+        - name: Petra Mutzel
+        - name: Yoshio Okamoto
+        - name: Sergey Pupyrev
+        - name: Helen Purchase
+        - name: Marcus Schaefer
+        - name: Gerik Scheuermann
+        - name: Darren Strash
+        - name: Shigeo Takahashi
+        - name: Tatiana von Landesberger
+        - name: Sue Whitesides
+        - name: David R. Wood
+        - name: Hsu-Chun Yen
   2019:
     title: 27th International Symposium on Graph Drawing and Network Visualization
     when:
@@ -1312,15 +1556,47 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-030-35802-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-35802-0/1
+        label: Proceedings preface
     counts:
       submissions:
         breakdown:
-          - label: Submissions across categories reported in proceedings
-            count: 113
-          - label: Papers in proceedings
-            count: 42
-          - label: Posters in proceedings
+          - label: posters submitted
+            count: 13
+          - label: accepted posters
             count: 12
+        overall:
+          submitted: 100
+          accepted: 42
+    committees:
+      program:
+        - name: David Auber
+        - name: Benjamin Bach
+        - name: Fabian Beck
+        - name: Michael Bekos
+        - name: Prosenjit Bose
+        - name: Maike Buchin
+        - name: Nan Cao
+        - name: Giordano Da Lozzo
+        - name: Emilio Di Giacomo
+        - name: Tim Dwyer
+        - name: David Eppstein
+        - name: Yifan Hu
+        - name: Irina Kostitsyna
+        - name: Jan Kynčl
+        - name: Anna Lubiw
+        - name: Maarten Löffler
+        - name: Kwan-Liu Ma
+        - name: Silvia Miksch
+        - name: Kazuo Misue
+        - name: Helen Purchase
+        - name: Ignaz Rutter
+        - name: Alexandru Telea
+        - name: Csaba D. Tóth
+        - name: Torsten Ueckerdt
+        - name: Birgit Vogtenhuber
+        - name: Hsiang-Yun Wu
   2020:
     title: 28th International Symposium on Graph Drawing and Network Visualization
     when:
@@ -1332,11 +1608,43 @@ editions:
         url: https://doi.org/10.1007/978-3-030-68766-3
       - type: website
         url: https://gd2020.cs.ubc.ca/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-68766-3/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 82
           accepted: 38
+    committees:
+      program:
+        - name: Daniel Archambault
+        - name: David Auber
+        - name: Benjamin Bach
+        - name: Fabian Beck
+        - name: Romain Bourqui
+        - name: Steve Chaplick
+        - name: Markus Chimani
+        - name: Sabine Cornelsen
+        - name: Walter Didimo
+        - name: Stefan Felsner
+        - name: Radoslav Fulek
+        - name: Fabrizio Frati
+        - name: Seokhee Hong
+        - name: Yifan Hu
+        - name: Katherine Isaacs
+        - name: Philipp Kindermann
+        - name: Kwan-Liu Ma
+        - name: Tamara Mchedlidze
+        - name: Fabrizio Montecchiani
+        - name: Tamara Munzner
+        - name: Martin Nöllenburg
+        - name: Arnaud Sallaberry
+        - name: Alexandru Telea
+        - name: Ioannis Tollis
+        - name: Csaba Tóth
+        - name: Pavel Valtr
+        - name: Alexander Wolff
   2021:
     title: 29th International Symposium on Graph Drawing and Network Visualization
     when:
@@ -1346,11 +1654,42 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-030-92931-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-92931-2/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 74
           accepted: 28
+    committees:
+      program:
+        - name: Amazon Inc.
+        - name: Michael Bekos
+        - name: Carla Binucci
+        - name: Romain Bourqui
+        - name: Vida Dujmovic
+        - name: Cody Dunne
+        - name: Seok-Hee Hong
+        - name: Takayuki Itoh
+        - name: Radu Jianu
+        - name: Michael Kaufmann
+        - name: Andreas Kerren
+        - name: Linda Kleist
+        - name: Giuseppe Liotta
+        - name: Anna Lubiw
+        - name: Guy Melançon
+        - name: Yoshio Okamoto
+        - name: Maurizio Patrignani
+        - name: Helen Purchase
+        - name: Chrysanthi Raftopoulou
+        - name: Ignaz Rutter
+        - name: Marcus Schaefer
+        - name: Geza Toth
+        - name: Arthur van Goethem
+        - name: Tatiana von Landesberger
+        - name: Hsiang-Yun Wu
+        - name: Kai Xu
   2022:
     title: 30th International Symposium on Graph Drawing and Network Visualization
     when:
@@ -1360,11 +1699,43 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-031-22203-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-22203-0/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 70
           accepted: 32
+    committees:
+      program:
+        - name: Patrizio Angelini
+        - name: Therese Biedl
+        - name: Sabine Cornelsen
+        - name: Giordano Da Lozzo
+        - name: Stephan Diehl
+        - name: Henry Förster
+        - name: Martin Gronemann
+        - name: Yasuhiro Hashimoto
+        - name: Michael Hoffmann
+        - name: Hiroshi Hosobe
+        - name: Yifan Hu
+        - name: Takayuki Itoh
+        - name: Philipp Kindermann
+        - name: Karsten Klein
+        - name: Stephen Kobourov
+        - name: Jan Kratochvil
+        - name: Kim Marriott
+        - name: Sergey Pupyrev
+        - name: Helen Purchase
+        - name: Arnaud Sallaberry
+        - name: Ingo Scholtes
+        - name: Falk Schreiber
+        - name: Andrew Suk
+        - name: Antonios Symvonis
+        - name: Alessandra Tappini
+        - name: Tatiana von Landesberger
+        - name: Meirav Zehavi
   2023:
     title: 31st International Symposium on Graph Drawing and Network Visualization
     when:
@@ -1376,11 +1747,43 @@ editions:
         url: https://doi.org/10.1007/978-3-031-49275-4
       - type: proceedings
         url: https://doi.org/10.1007/978-3-031-49272-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-49275-4/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 100
           accepted: 38
+    committees:
+      program:
+        - name: Daniel Archambault
+        - name: Martin Balko
+        - name: Michael A. Bekos
+        - name: Steven Chaplick
+        - name: Markus Chimani
+        - name: Sabine Cornelsen
+        - name: Eva Czabarka
+        - name: Emilio Di Giacomo
+        - name: Christian Duncan
+        - name: Stefan Felsner
+        - name: Fabrizio Frati
+        - name: Petr Hliněný
+        - name: Andreas Kerren
+        - name: Fabian Klute
+        - name: Anna Lubiw
+        - name: Tamara Mchedlidze
+        - name: Debajyoti Mondal
+        - name: Fabrizio Montecchiani
+        - name: Martin Nöllenburg
+        - name: Yoshio Okamoto
+        - name: Chrysanthi Raftopoulou
+        - name: Lena Schlipf
+        - name: Jens M. Schmidt
+        - name: Matthias Stallmann
+        - name: Csaba Toth
+        - name: Torsten Ueckerdt
+        - name: Johannes Zink
   2024:
     title: 32nd International Symposium on Graph Drawing and Network Visualization (GD 2024)
     when:

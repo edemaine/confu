@@ -460,6 +460,8 @@ excludedSeries := new Set([
 // Confirmed from the edition titles, numbering, and legacy cross-links. A
 // successor link alone is insufficient to establish series membership.
 seriesAliases := new Map([
+  ['Complexity', 'ccc']
+  ['CCC', 'ccc']
   ['ALGOSENSORS', 'algowin']
   ['ALGOWIN', 'algowin']
   ['AWOCA', 'iwoca']
@@ -493,6 +495,7 @@ seriesAliases := new Map([
 
 // Some current series names postdate all their editions in the legacy data.
 seriesNames := new Map([
+  ['ccc', {acronym: 'CCC', title: 'Computational Complexity Conference'}]
   ['algowin', {acronym: 'ALGOWIN', title: 'International Symposium on Algorithmics of Wireless Networks'}]
   ['aqis', {acronym: 'AQIS', title: 'Asian Quantum Information Science Conference'}]
   ['itcs', {acronym: 'ITCS', title: 'Innovations in Theoretical Computer Science'}]

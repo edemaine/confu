@@ -1,6 +1,8 @@
-id: Complexity
-acronym: Complexity
+id: CCC
+acronym: CCC
 title: Computational Complexity Conference
+formerIds:
+  - Complexity
 topics:
   - complexity
 editions:
@@ -47,7 +49,7 @@ editions:
           accepted: 25
   1987:
     title: 2nd Structure in Complexity Theory Conference
-    location: Ithaca, New York, USA
+    location: Cornell University, Ithaca, New York, USA
     when:
       start: 1987-06-16
       end: 1987-06-19
@@ -58,13 +60,31 @@ editions:
         label: Conference history
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/10319238/proceeding
+      - type: source
+        url: https://doi.org/10.1109/PSCT.1987.10319243
+        label: Proceedings foreword
     committees:
       program:
         - name: Stephen Mahaney
           role: chair
+          affiliation: AT&T Bell Laboratories
+        - name: Shafi Goldwasser
+        - name: Juris Hartmanis
+        - name: Neil Immerman
+        - name: Deborah Joseph
+        - name: Uwe Schöning
+        - name: Alan Selman
+        - name: Michael Sipser
+        - name: Larry Stockmeyer
+        - name: Peter van Emde Boas
+    counts:
+      submissions:
+        overall:
+          submitted: 48
+          accepted: 23
   1988:
     title: 3rd Structure in Complexity Theory Conference
-    location: Washington, D.C., USA
+    location: Georgetown University, Washington, D.C., USA
     when:
       start: 1988-06-14
       end: 1988-06-17
@@ -74,14 +94,19 @@ editions:
         url: https://computationalcomplexity.org/conferences.html#3rd%20Structures
         label: Conference history
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=209
+        url: https://ieeexplore.ieee.org/xpl/conhome/209/proceeding
     committees:
       program:
         - name: Juris Hartmanis
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 29
   1989:
     title: 4th Structure in Complexity Theory Conference
-    location: Eugene, Oregon, USA
+    location: University of Oregon, Eugene, Oregon, USA
     when:
       start: 1989-06-19
       end: 1989-06-22
@@ -91,14 +116,19 @@ editions:
         url: https://computationalcomplexity.org/conferences.html#4th%20Structures
         label: Conference history
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=250
+        url: https://ieeexplore.ieee.org/xpl/conhome/250/proceeding
     committees:
       program:
         - name: Paul Young
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 30
   1990:
     title: 5th Structure in Complexity Theory Conference
-    location: Barcelona, Spain
+    location: Universitat Politècnica de Catalunya, Barcelona, Spain
     when:
       start: 1990-07-08
       end: 1990-07-11
@@ -108,14 +138,19 @@ editions:
         url: https://computationalcomplexity.org/conferences.html#5th%20Structures
         label: Conference history
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=476
+        url: https://ieeexplore.ieee.org/xpl/conhome/476/proceeding
     committees:
       program:
         - name: Alan Selman
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 32
   1991:
     title: 6th Structure in Complexity Theory Conference
-    location: Chicago, Illinois, USA
+    location: University of Chicago, Chicago, Illinois, USA
     when:
       start: 1991-06-30
       end: 1991-07-03
@@ -125,14 +160,19 @@ editions:
         url: https://computationalcomplexity.org/conferences.html#6th%20Structures
         label: Conference history
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=364
+        url: https://ieeexplore.ieee.org/xpl/conhome/364/proceeding
     committees:
       program:
         - name: Neil Immerman
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 38
   1992:
     title: 7th Structure in Complexity Theory Conference
-    location: Boston, Massachusetts, USA
+    location: Boston University, Boston, Massachusetts, USA
     when:
       start: 1992-06-22
       end: 1992-06-25
@@ -142,11 +182,16 @@ editions:
         url: https://computationalcomplexity.org/conferences.html#7th%20Structures
         label: Conference history
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=430
+        url: https://ieeexplore.ieee.org/xpl/conhome/430/proceeding
     committees:
       program:
         - name: Timothy Long
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 34
   1993:
     title: 8th Structure in Complexity Theory Conference
     location: San Diego, California, USA
@@ -159,11 +204,16 @@ editions:
         url: https://computationalcomplexity.org/conferences.html#8th%20Structures
         label: Conference history
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=920
+        url: https://ieeexplore.ieee.org/xpl/conhome/920/proceeding
     committees:
       program:
         - name: Steven Homer
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 31
   1994:
     title: 9th Structure in Complexity Theory Conference
     location: Amsterdam, The Netherlands
@@ -176,11 +226,16 @@ editions:
         url: https://computationalcomplexity.org/conferences.html#9th%20Structures
         label: Conference history
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=967
+        url: https://ieeexplore.ieee.org/xpl/conhome/967/proceeding
     committees:
       program:
         - name: Uwe Schöning
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 37
   1995:
     title: 10th Structure in Complexity Theory Conference
     location: Minneapolis, Minnesota, USA
@@ -193,11 +248,16 @@ editions:
         url: https://computationalcomplexity.org/conferences.html#10th%20Structures
         label: Conference history
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=3938
+        url: https://ieeexplore.ieee.org/xpl/conhome/3938/proceeding
     committees:
       program:
         - name: Eric Allender
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 30
   1996:
     title: 11th IEEE Conference on Computational Complexity
     location: Philadelphia, Pennsylvania, USA
@@ -210,11 +270,16 @@ editions:
         url: https://computationalcomplexity.org/conferences.html#11th%20CCC
         label: Conference history
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=3765
+        url: https://ieeexplore.ieee.org/xpl/conhome/3765/proceeding
     committees:
       program:
         - name: Jin-Yi Cai
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 30
   1997:
     title: 12th IEEE Conference on Computational Complexity
     location: Ulm, Germany
@@ -231,7 +296,10 @@ editions:
       - type: program
         url: https://computationalcomplexity.org/Archive/1997/program.pdf
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4843
+        url: https://ieeexplore.ieee.org/xpl/conhome/4843/proceeding
+      - type: source
+        url: https://doi.org/10.1109/CCC.1997.612294
+        label: Proceedings foreword
     committees:
       program:
         - name: Harry Buhrman
@@ -257,6 +325,11 @@ editions:
         at: 1997-02-15
       - milestone: camera-ready
         at: 1997-04-04
+    counts:
+      submissions:
+        overall:
+          submitted: 75
+          accepted: 27
   1998:
     title: 13th IEEE Conference on Computational Complexity
     location: Buffalo, New York, USA
@@ -275,16 +348,47 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/1998/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5641
+        url: https://ieeexplore.ieee.org/xpl/conhome/5641/proceeding
     committees:
       program:
         - name: Joan Feigenbaum
           role: chair
+          affiliation: AT&T Labs – Research
+        - name: Richard Beigel
+          affiliation: Lehigh University
+        - name: Stephen Fenner
+          affiliation: University of Southern Maine
+        - name: Judy Goldsmith
+          affiliation: University of Kentucky
+        - name: Martin Kummer
+          affiliation: University of Chemnitz
+        - name: Elvira Mayordomo
+          affiliation: University of Zaragoza
+        - name: Moni Naor
+          affiliation: Weizmann Institute
+        - name: Steven Rudich
+          affiliation: Carnegie Mellon University
+        - name: Dan Spielman
+          affiliation: MIT
+        - name: Alan Selman
+          affiliation: University at Buffalo
+    deadlines:
+      - milestone: submission
+        at: 1997-12-05
+      - milestone: notification
+        at: 1998-02-16
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 27
   1999:
     title: 14th Annual IEEE Conference on Computational Complexity
     deadlines:
       - milestone: submission
         at: 1998-11-13
+      - milestone: notification
+        at: 1999-01-18
     when:
       start: 1999-05-04
       end: 1999-05-06
@@ -300,7 +404,7 @@ editions:
       - type: program
         url: https://computationalcomplexity.org/Archive/1999/program.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6217
+        url: https://ieeexplore.ieee.org/xpl/conhome/6217/proceeding
     relationships:
       - type: part-of
         series: FCRC
@@ -310,6 +414,30 @@ editions:
       program:
         - name: Lance Fortnow
           role: chair
+          affiliation: University of Chicago
+        - name: Manindra Agrawal
+          affiliation: Indian Institute of Technology Kanpur
+        - name: Paul Beame
+          affiliation: University of Washington
+        - name: Richard Chang
+          affiliation: University of Maryland
+        - name: Frederic Green
+          affiliation: Clark University
+        - name: Lane Hemaspaandra
+          affiliation: University of Rochester
+        - name: Pierre McKenzie
+          affiliation: Université de Montréal
+        - name: Ronitt Rubinfeld
+          affiliation: Cornell University
+        - name: Amnon Ta-Shma
+          affiliation: International Computer Science Institute
+        - name: Thomas Thierauf
+          affiliation: University of Ulm
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 30
   2000:
     title: 15th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -335,7 +463,7 @@ editions:
       - type: program
         url: https://computationalcomplexity.org/Archive/2000/program.pdf
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6911
+        url: https://ieeexplore.ieee.org/xpl/conhome/6911/proceeding
     plenary:
       - name: Paul Beame
       - name: Russell Impagliazzo
@@ -345,6 +473,28 @@ editions:
       program:
         - name: Pavel Pudlák
           role: chair
+          affiliation: Academy of Sciences of the Czech Republic
+        - name: Ricard Gavaldà
+          affiliation: Polytechnic University of Catalonia
+        - name: Russell Impagliazzo
+          affiliation: University of California, San Diego
+        - name: Ran Raz
+          affiliation: Weizmann Institute
+        - name: Alexander Razborov
+          affiliation: Steklov Mathematical Institute
+        - name: Uwe Schöning
+          affiliation: University of Ulm
+        - name: Denis Thérien
+          affiliation: McGill University
+        - name: Luca Trevisan
+          affiliation: Columbia University
+        - name: R. Venkatesan
+          affiliation: Microsoft Research
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 29
   2001:
     title: 16th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -370,17 +520,39 @@ editions:
       - type: program
         url: https://computationalcomplexity.org/Archive/2001/program.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7429
+        url: https://ieeexplore.ieee.org/xpl/conhome/7429/proceeding
     acronym: CCC
     committees:
       program:
         - name: Madhu Sudan
           role: chair
+          affiliation: MIT
+        - name: Richard Cleve
+          affiliation: University of Calgary
+        - name: Uriel Feige
+          affiliation: Weizmann Institute
+        - name: Anna Gál
+          affiliation: University of Texas at Austin
+        - name: Peter Bro Miltersen
+          affiliation: Aarhus University
+        - name: Toniann Pitassi
+          affiliation: University of Toronto
+        - name: Rainer Schuler
+          affiliation: University of Ulm
+        - name: D. Sivakumar
+          affiliation: IBM Almaden Research Center
+        - name: Salil Vadhan
+          affiliation: IAS and Harvard University
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 30
   2002:
     title: 17th Annual IEEE Conference on Computational Complexity
     deadlines:
       - milestone: submission
-        at: 2001-11-12
+        at: 2001-11-12T17:00:00-05:00
       - milestone: notification
         at: 2002-01-19
       - milestone: camera-ready
@@ -405,12 +577,34 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2002/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7872
+        url: https://ieeexplore.ieee.org/xpl/conhome/7872/proceeding
     acronym: CCC
     committees:
       program:
         - name: Anne Condon
           role: chair
+          affiliation: University of British Columbia
+        - name: Harry Buhrman
+          affiliation: CWI Amsterdam
+        - name: Sam Buss
+          affiliation: University of California, San Diego
+        - name: Jin-Yi Cai
+          affiliation: University of Wisconsin
+        - name: Sophie Laplante
+          affiliation: Université Paris-Sud
+        - name: Dieter van Melkebeek
+          affiliation: University of Wisconsin
+        - name: Amit Sahai
+          affiliation: Princeton University
+        - name: Michael Saks
+          affiliation: Rutgers University
+        - name: John Watrous
+          affiliation: University of Calgary
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 36
   2003:
     title: 18th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -440,14 +634,14 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2003/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8614
+        url: https://ieeexplore.ieee.org/xpl/conhome/8614/proceeding
       - type: source
         url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2003%20Aarhus/Accepted.html
         label: Accepted papers
     plenary:
       - name: Manindra Agrawal
       - name: Rod Downey
-      - name: Johan Hastad
+      - name: Johan Håstad
     acronym: CCC
     committees:
       program:
@@ -460,7 +654,7 @@ editions:
           affiliation: UPC Barcelona
         - name: Oded Goldreich
           affiliation: Weizmann Institute of Science
-        - name: Johan Hĺstad
+        - name: Johan Håstad
           affiliation: Royal Institute of Technology, Stockholm
         - name: Steve Homer
           affiliation: Boston U.
@@ -501,13 +695,19 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2004/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=9188
+        url: https://ieeexplore.ieee.org/xpl/conhome/9188/proceeding
       - type: source
         url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2004%20Amherst/Accepted.html
         label: Accepted papers
+      - type: source
+        url: https://doi.org/10.1109/CCC.2004.1313748
+        label: Proceedings preface
     acronym: CCC
     committees:
       program:
+        - name: Russell Impagliazzo
+          role: chair
+          affiliation: University of California, San Diego
         - name: Eric Allender
           affiliation: Rutgers U.
         - name: Richard Beigel
@@ -522,9 +722,12 @@ editions:
           affiliation: CMU
         - name: Chris Umans
           affiliation: Caltech
+        - name: Avi Wigderson
+          affiliation: Hebrew University and IAS
     counts:
       submissions:
         overall:
+          submitted: 71
           accepted: 30
   2005:
     title: 20th Annual IEEE Conference on Computational Complexity
@@ -548,10 +751,13 @@ editions:
       - type: cfp
         url: https://computationalcomplexity.org/Archive/2005/cfp.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=9851
+        url: https://ieeexplore.ieee.org/xpl/conhome/9851/proceeding
       - type: source
         url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2005%20San%20Jose/Accepted.html
         label: Accepted papers
+      - type: source
+        url: https://doi.org/10.1109/CCC.2005.23
+        label: Proceedings preface
     plenary:
       - name: Manuel Blum
     acronym: CCC
@@ -580,6 +786,7 @@ editions:
     counts:
       submissions:
         overall:
+          submitted: 79
           accepted: 30
   2006:
     title: 21st Annual IEEE Conference on Computational Complexity
@@ -610,10 +817,13 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2006/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=11039
+        url: https://ieeexplore.ieee.org/xpl/conhome/11039/proceeding
       - type: source
         url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2006%20Prague/Accepted.html
         label: Accepted papers
+      - type: source
+        url: https://doi.org/10.1109/CCC.2006.35
+        label: Proceedings preface
     plenary:
       - name: Pavel Pudlák
       - name: Avi Wigderson
@@ -643,6 +853,7 @@ editions:
     counts:
       submissions:
         overall:
+          submitted: 87
           accepted: 28
   2007:
     title: 22nd Annual IEEE Conference on Computational Complexity
@@ -673,10 +884,13 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2007/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4262736
+        url: https://ieeexplore.ieee.org/xpl/conhome/4262736/proceeding
       - type: source
         url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2007%20San%20Diego/Accepted.html
         label: Accepted papers
+      - type: source
+        url: https://doi.org/10.1109/CCC.2007.25
+        label: Proceedings preface
     committees:
       program:
         - name: Rodney Downey
@@ -708,7 +922,9 @@ editions:
     counts:
       submissions:
         overall:
+          submitted: 90
           accepted: 30
+          withdrawn: 1
   2008:
     title: 23rd Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -738,10 +954,13 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2008/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4558793
+        url: https://ieeexplore.ieee.org/xpl/conhome/4558793/proceeding
       - type: source
         url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2008%20College%20Park/Accepted.html
         label: Accepted papers
+      - type: source
+        url: https://doi.org/10.1109/CCC.2008.41
+        label: Proceedings preface
     acronym: CCC
     committees:
       program:
@@ -770,7 +989,10 @@ editions:
     counts:
       submissions:
         overall:
-          accepted: 33
+          submitted: 87
+          accepted: 32
+        notes:
+          - The proceedings preface reports 32 selected papers. The conference’s earlier accepted-paper list contains 33 entries.
   2009:
     title: 24th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -800,7 +1022,10 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2009/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5231175
+        url: https://ieeexplore.ieee.org/xpl/conhome/5231175/proceeding
+      - type: source
+        url: https://doi.org/10.1109/CCC.2009.4
+        label: Proceedings conference information
     counts:
       submissions:
         overall:
@@ -859,10 +1084,13 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2010/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5497049
+        url: https://ieeexplore.ieee.org/xpl/conhome/5497049/proceeding
       - type: source
         url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2010%20Cambridge/accepted.html
         label: Accepted papers
+      - type: source
+        url: https://doi.org/10.1109/CCC.2010.5
+        label: Proceedings preface
     relationships:
       - type: before
         series: STOC
@@ -899,6 +1127,7 @@ editions:
     counts:
       submissions:
         overall:
+          submitted: 76
           accepted: 25
   2011:
     title: 26th Annual IEEE Conference on Computational Complexity
@@ -926,10 +1155,13 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2011/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5959244
+        url: https://ieeexplore.ieee.org/xpl/conhome/5959244/proceeding
       - type: source
         url: https://computationalcomplexity.org/Archive/2011/accepted.html
         label: Accepted papers
+      - type: source
+        url: https://doi.org/10.1109/CCC.2011.4
+        label: Proceedings preface
     committees:
       program:
         - name: Albert Atserias
@@ -963,6 +1195,7 @@ editions:
     counts:
       submissions:
         overall:
+          submitted: 83
           accepted: 30
   2012:
     title: 27th IEEE Conference on Computational Complexity
@@ -982,10 +1215,13 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2012/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6242817
+        url: https://ieeexplore.ieee.org/xpl/conhome/6242817/proceeding
       - type: source
         url: https://www.cs.cmu.edu/~venkatg/ccc2012/CCC12papers.html
         label: Accepted papers
+      - type: source
+        url: https://doi.org/10.1109/CCC.2012.4
+        label: Proceedings preface
     committees:
       program:
         - name: Eric Allender
@@ -1013,6 +1249,7 @@ editions:
     counts:
       submissions:
         overall:
+          submitted: 119
           accepted: 34
   2013:
     title: 28th IEEE Conference on Computational Complexity
@@ -1032,7 +1269,10 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2013/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6596469
+        url: https://ieeexplore.ieee.org/xpl/conhome/6596469/proceeding
+      - type: source
+        url: https://doi.org/10.1109/CCC.2013.5
+        label: Proceedings preface
     committees:
       program:
         - name: Iftach Haitner
@@ -1059,9 +1299,9 @@ editions:
           affiliation: Northeastern University
     counts:
       submissions:
-        breakdown:
-          - label: proceedings papers listed in the program
-            count: 26
+        overall:
+          submitted: 90
+          accepted: 29
   2014:
     title: 29th IEEE Conference on Computational Complexity
     location: Vancouver, British Columbia, Canada
@@ -1080,7 +1320,10 @@ editions:
       - type: website
         url: https://computationalcomplexity.org/Archive/2014/local.html
       - type: proceedings
-        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6875457
+        url: https://ieeexplore.ieee.org/xpl/conhome/6875457/proceeding
+      - type: source
+        url: https://doi.org/10.1109/CCC.2014.5
+        label: Proceedings preface
     committees:
       program:
         - name: Paul Beame
@@ -1107,9 +1350,12 @@ editions:
           affiliation: CWI and University of Amsterdam
     counts:
       submissions:
+        overall:
+          submitted: 94
+          accepted: 29
         breakdown:
-          - label: proceedings papers listed in the program
-            count: 28
+          - label: invited survey articles
+            count: 2
   2015:
     title: 30th Computational Complexity Conference
     location: Portland, Oregon, USA
