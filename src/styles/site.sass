@@ -462,8 +462,9 @@ main
   > p + p
     margin-top: .35rem
 
-.detail-card > h2, .history-heading h2
+.detail-card > h2, .history-heading h2, .track-toggle
   font-size: .875rem
+  font-weight: 700
   text-transform: uppercase
   letter-spacing: .04em
 
@@ -560,10 +561,31 @@ thead
   padding-block: .28rem
 
 .event-history
+  margin-top: .65rem
+
+.history-grid
   display: grid
   grid-template-columns: repeat(2, minmax(0, 1fr))
   gap: .6rem
-  margin-top: .65rem
+
+.review-history
+  grid-column: 1 / -1
+  display: grid
+  gap: .6rem
+
+  &[data-by-track] .history-overall,
+  &:not([data-by-track]):has(.track-toggle) .history-tracks
+    display: none
+
+.track-toggle
+  display: inline-flex
+  align-items: center
+  gap: .3rem
+  cursor: pointer
+
+  input
+    margin: 0
+    accent-color: var(--accent)
 
 .history-plot
   position: relative
@@ -602,11 +624,9 @@ thead
 .plot-series, .plot-key
   --series-color: var(--accent)
   --series-dash: none
-  --key-style: solid
 
   &.submitted, &.category-0, &.category-4
     --series-dash: 4 2
-    --key-style: dashed
 
   &.submitted, &.category-0
     --series-color: var(--plot-submitted)
@@ -617,7 +637,7 @@ thead
   &.category-2
     --series-color: var(--plot-blue)
 
-  &.category-3
+  &.category-3, &.withdrawn
     --series-color: var(--plot-red)
 
   &.category-4
@@ -667,16 +687,29 @@ thead
   h2
     margin: 0 .2rem 0 0
 
+.plot-legend
+  display: contents
+
+.plot-marker-keys
+  display: flex
+  flex-wrap: wrap
+  align-items: center
+  gap: .25rem .55rem
+  min-width: 0
+
+.plot-legend
   .plot-key
     display: inline-flex
     align-items: center
     gap: .25rem
     font-size: .83rem
 
-    &::before
-      content: ''
-      width: .85rem
-      border-top: 2px var(--key-style) var(--series-color)
+    &.marker-key
+      --series-color: var(--muted)
+
+    svg
+      inline-size: auto
+      block-size: .6rem
 
 @media (max-width: 43rem)
   .header-inner
@@ -711,7 +744,7 @@ thead
       grid-column: 1 / -1
       grid-row: 2
 
-  .series-row, .edition-layout, .event-history
+  .series-row, .edition-layout, .history-grid
     grid-template-columns: minmax(0, 1fr)
 
   .history-svg text

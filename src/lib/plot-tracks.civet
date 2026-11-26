@@ -1,0 +1,19 @@
+for history of document.querySelectorAll('.review-history')
+  toggles := [...history.querySelectorAll('[data-track-toggle]')]
+  if !toggles.length
+    continue
+  for toggle of toggles
+    toggle.checked = false
+    toggle.closest('label').hidden = false
+
+  history.addEventListener 'change', ({target}) ->
+    if !toggles.includes(target)
+      return
+    hadFocus := document.activeElement === target
+    history.toggleAttribute('data-by-track', target.checked)
+    for toggle of toggles
+      toggle.checked = target.checked
+    if hadFocus
+      visible := toggles.filter((toggle) => toggle.getClientRects().length > 0)
+      next := visible.find((toggle) => toggle.dataset.trackToggle === target.dataset.trackToggle) ?? visible[0]
+      next?.focus({preventScroll: true})
