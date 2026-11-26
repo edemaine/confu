@@ -454,7 +454,8 @@ convertFields := (edition, label, fields, reportField) ->
 excludedSeries := new Set([
   'C&O@40', 'DAGSTUHL 10', 'ERDOS', 'KLEE-GRUNBAUM FESTIVAL OF GEOMETRY',
   'KNUTH', 'LEHMER', 'RTGS', 'SHARIR FEST', 'SOUTHEAST ORIGAMI FESTIVAL', 'TOOLS USA',
-  'BIFFF', 'FEYNMAN', 'GAS', 'GTEC', 'HUMA', 'ICHC', 'NYPP', 'ORCA', 'OUSA'
+  'BIFFF', 'FEYNMAN', 'GAS', 'GTEC', 'HUMA', 'ICHC', 'NYPP', 'ORCA', 'OUSA',
+  'AADEBUG', 'CIR', 'RA', 'RIAO', 'ROBOCUP'
 ])
 
 // Confirmed from the edition titles, numbering, and legacy cross-links. A
