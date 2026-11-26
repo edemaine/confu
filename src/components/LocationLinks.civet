@@ -1,0 +1,24 @@
+"civet solid"
+import {For, Show} from 'solid-js'
+
+nonPhysical := /^(?:online|virtual|remote)(?: (?:event|conference|only))?$|^(?:tbd|tba)$/i
+
+export default function LocationLinks({location})
+  // Commas and semicolons inside venue notes are part of the note.
+  places := location.split(/;(?![^()]*\))/).map((place) => place.trim()).filter(Boolean)
+  <For each={places}>{(place, placeIndex) =>
+    [, address, note] := /^(.*?)\s+(\([^()]*\))$/.exec(place) ?? [null, place]
+    parts := address.split(/,(?![^()]*\))/).map((part) => part.trim()).filter(Boolean)
+    placeSeparator := placeIndex() > 0 ? '; ' : ''
+    annotation := note ? ` ${note}` : ''
+    <>{placeSeparator}
+      <For each={parts}>{(part, index) =>
+        separator := index() > 0 ? ', ' : ''
+        query := parts.slice(index()).join(', ').replace(/^hosted (?:in |by (?:the )?)/i, '')
+        <>{separator}<Show when={!nonPhysical.test(part)} fallback={part}>
+          <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`}>{part}</a>
+        </Show></>
+      }</For>
+      {annotation}
+    </>
+  }</For>

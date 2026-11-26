@@ -498,12 +498,16 @@ main
 .resource-list
   display: flex
   flex-wrap: wrap
-  gap: .38rem
-  margin-top: .48rem
+  align-items: baseline
+  gap: .15rem .38rem
 
-  a
-    font-size: .9rem
-    font-weight: 650
+  li
+    display: flex
+    align-items: baseline
+    gap: .38rem
+
+  span
+    color: var(--muted)
 
 .relationship-list li
   margin-top: .3rem

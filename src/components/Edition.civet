@@ -2,6 +2,7 @@
 import {For, Show} from 'solid-js'
 import {dateSpan, humanEdition, topicLabel} from '../lib/format.civet'
 import {topicHref, topicName} from '../lib/topics.civet'
+import LocationLinks from './LocationLinks.civet'
 
 relationshipLabel := (link) ->
   if link.type === 'part-of' && link.direction === 'incoming'
@@ -57,11 +58,24 @@ export default function Edition({series, edition, relationships, children})
           </div>
           <dl class="overview-list">
             <dt class="detail-label">Dates</dt><dd><Show when={edition.dates.length} fallback="Date pending"><For each={edition.dates}>{(span) => <div>{dateSpan(span)}</div>}</For></Show></dd>
-            <Show when={edition.location}><dt class="detail-label">Location</dt><dd>{edition.location}</dd></Show>
+            <Show when={edition.location}>
+              <dt class="detail-label">Location</dt>
+              <dd><LocationLinks location={edition.location} /></dd>
+            </Show>
+            <Show when={edition.links?.length}>
+              <dt class="detail-label">Links</dt>
+              <dd>
+                <ul class="resource-list" role="list">
+                  <For each={edition.links}>{(link, index) =>
+                    <li>
+                      <Show when={index() > 0}><span aria-hidden="true">•</span></Show>
+                      <a href={link.url}>{link.label ?? (link.type === 'cfp' ? 'Call for papers' : topicLabel(link.type))}</a>
+                    </li>
+                  }</For>
+                </ul>
+              </dd>
+            </Show>
           </dl>
-          <Show when={edition.links?.length}>
-            <ul class="resource-list"><For each={edition.links}>{(link) => <li><a href={link.url}>{link.label ?? (link.type === 'cfp' ? 'Call for papers' : topicLabel(link.type))}</a></li>}</For></ul>
-          </Show>
         </section>
         <Show when={relationships.length}>
           <section class="detail-card" aria-label="Related events">
