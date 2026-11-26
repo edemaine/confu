@@ -23,6 +23,12 @@ editions:
     links:
       - type: website
         url: http://conference.itcs.tsinghua.edu.cn/ICS2010/
+      - url: https://conference.iiis.tsinghua.edu.cn/ICS2010/content/papers.html
+        type: source
+        label: Accepted papers
+      - url: https://blog.computationalcomplexity.org/2010/01/?m=1
+        type: source
+        label: Conference report
     committees:
       program:
         - name: Andrew Chi-Chih Yao
@@ -58,6 +64,11 @@ editions:
           affiliation: Tsinghua University
         - name: Xiang Li
           affiliation: Tsinghua University
+    counts:
+      submissions:
+        overall:
+          submitted: 71
+          accepted: 39
   2011:
     acronym: ICS
     title: 2nd Symposium on Innovations in Computer Science
@@ -75,6 +86,9 @@ editions:
     links:
       - type: website
         url: http://conference.itcs.tsinghua.edu.cn/ICS2011/
+      - url: https://conference.iiis.tsinghua.edu.cn/ICS2011/papers.html
+        type: source
+        label: Accepted papers
     committees:
       program:
         - name: Bernard Chazelle
@@ -116,6 +130,10 @@ editions:
           affiliation: Tsinghua University
         - name: Yuying Chang
           affiliation: Tsinghua University
+    counts:
+      submissions:
+        overall:
+          accepted: 38
   2012:
     title: 3rd Innovations in Theoretical Computer Science Conference
     deadlines:
@@ -138,6 +156,11 @@ editions:
         url: https://dblp.org/rec/conf/innovations/2012
       - type: cfp
         url: https://projects.csail.mit.edu/itcs2012/index.pdf
+      - type: proceedings
+        url: https://doi.org/10.1145/2090236
+      - url: https://doi.org/10.1145/2090236.2090260
+        type: source
+        label: ACM acceptance statistics
     committees:
       program:
         - name: Bonnie Berger
@@ -167,6 +190,11 @@ editions:
           affiliation: Microsoft Research New England
         - name: Umesh Vazirani
           affiliation: U. C. Berkeley
+    counts:
+      submissions:
+        overall:
+          submitted: 93
+          accepted: 39
   2013:
     title: 4th Innovations in Theoretical Computer Science Conference
     when:
@@ -179,6 +207,40 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/innovations/2013
+      - type: proceedings
+        url: https://doi.org/10.1145/2422436
+      - url: https://itcs.cs.berkeley.edu/itcs13_accepted.html
+        type: source
+        label: Accepted papers
+      - url: https://itcs.cs.berkeley.edu/cfp.html
+        type: source
+        label: Program committee
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2422436
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 123
+          accepted: 49
+    committees:
+      program:
+        - name: Mark Braverman
+        - name: Shuchi Chawla
+        - name: Julia Chuzhoy
+        - name: Yevgeniy Dodis
+        - name: Andrew Drucker
+        - name: Uriel Feige
+        - name: Ravi Kannan
+        - name: Robert Kleinberg
+          role: chair
+        - name: Eyal Kushilevitz
+        - name: S. Muthukrishnan
+        - name: Ronitt Rubinfeld
+        - name: Atri Rudra
+        - name: Adam Smith
+        - name: Santosh Vempala
+        - name: Andrew Yao
   2014:
     title: 5th Symposium on Innovations in Theoretical Computer Science
     deadlines:
@@ -200,6 +262,49 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/innovations/2014
+      - type: proceedings
+        url: https://doi.org/10.1145/2554797
+      - url: https://itcs2014.wordpress.com/
+        type: source
+        label: Program committee
+      - url: https://itcs2014.wordpress.com/program/
+        type: source
+        label: Conference program
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2554797
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 116
+          accepted: 48
+    committees:
+      program:
+        - name: Deeparnab Chakrabarty
+        - name: Timothy Chan
+        - name: Costis Daskalakis
+        - name: Yuval Emek
+        - name: Kousha Etessami
+        - name: Yuval Filmus
+        - name: Arpita Ghosh
+        - name: Monika Henzinger
+        - name: Sandy Irani
+        - name: Michael Kearns
+        - name: Lap Chi Lau
+        - name: Nati Linial
+        - name: Moni Naor
+        - name: Kobbi Nissim
+        - name: Rasmus Pagh
+        - name: Shubhangi Saraf
+        - name: Ola Svensson
+        - name: Vinod Vaikuntanathan
+        - name: Jan Vondrak
+        - name: Manfred Warmuth
+        - name: Daniel Wichs
+        - name: Udi Wieder
+        - name: Ryan Williams
+        - name: Ronald de Wolf
+        - name: David Xiao
   2015:
     title: 6th Innovations in Theoretical Computer Science Conference
     when:
@@ -212,6 +317,50 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/innovations/2015
+      - type: proceedings
+        url: https://doi.org/10.1145/2688073
+      - url: https://www.wisdom.weizmann.ac.il/~naor/itcs2015_cfp.html
+        type: source
+        label: Program committee
+      - url: https://www.wisdom.weizmann.ac.il/~naor/itcs2015_program.html
+        type: source
+        label: Conference program
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2688073
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 159
+          accepted: 45
+    committees:
+      program:
+        - name: Benny Applebaum
+        - name: Avrim Blum
+        - name: Costis Daskalakis
+        - name: Uriel Feige
+        - name: Vitaly Feldman
+        - name: Parikshit Gopalan
+        - name: Bernhard Haeupler
+        - name: Stefano Leonardi
+        - name: Tal Malkin
+        - name: Nicole Megow
+        - name: Michael Mitzenmacher
+        - name: Noam Nisan
+        - name: Ryan O'Donnell
+        - name: Rafael Pass
+        - name: Dana Ron
+        - name: Guy Rothblum
+        - name: Tim Roughgarden
+          role: chair
+        - name: Michael Saks
+        - name: Leonard Schulman
+        - name: C. Seshadhri
+        - name: Jonathan Ullman
+        - name: Paul Valiant
+        - name: Thomas Vidick
+        - name: Nisheeth Vishnoi
+        - name: Mihalis Yannakakis
   2016:
     title: 7th Innovations in Theoretical Computer Science Conference
     when:
@@ -224,6 +373,46 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/innovations/2016
+      - type: proceedings
+        url: https://doi.org/10.1145/2840728
+      - url: https://projects.csail.mit.edu/itcs/toc.html
+        type: source
+        label: Proceedings contents
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2840728
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 145
+          accepted: 40
+    committees:
+      program:
+        - name: Madhu Sudan
+          role: chair
+        - name: Nikhil Bansal
+        - name: Eli Ben-Sasson
+        - name: Bernard Chazelle
+        - name: Moritz Hardt
+        - name: Yuval Ishai
+        - name: Brendan Juba
+        - name: Adam Kalai
+        - name: Anna Karlin
+        - name: Sanjeev Khanna
+        - name: Valerie King
+        - name: Katrina Ligett
+        - name: Ruta Mehta
+        - name: Rotem Oshman
+        - name: Rafael Pass
+        - name: Anup Rao
+        - name: Omer Reingold
+        - name: Aaron Roth
+        - name: Rocco Servedio
+        - name: Yaron Singer
+        - name: Adam Smith
+        - name: Greg Valiant
+        - name: Thomas Vidick
+        - name: Nisheeth Vishnoi
   2017:
     title: 8th Innovations in Theoretical Computer Science
     deadlines:

@@ -14,6 +14,9 @@ editions:
     links:
       - type: website
         url: http://portal.acm.org/toc.cfm?id=72935
+      - type: proceedings
+        url: http://www.informatik.uni-trier.de/~ley/db/conf/spaa/spaa89.html
+        label: Proceedings bibliography
     topics: []
   1990:
     title: 2nd Annual ACM Symposium on Parallel Algorithms and Architectures
@@ -24,6 +27,8 @@ editions:
     links:
       - type: website
         url: http://portal.acm.org/toc.cfm?id=97444
+      - type: proceedings
+        url: https://doi.org/10.1145/97444
     topics: []
   1991:
     title: 3rd Annual ACM Symposium on Parallel Algorithms and Architectures
@@ -34,6 +39,8 @@ editions:
     links:
       - type: website
         url: http://portal.acm.org/toc.cfm?id=113379
+      - type: proceedings
+        url: https://doi.org/10.1145/113379
     topics: []
   1992:
     title: 4th Annual ACM Symposium on Parallel Algorithms and Architectures
@@ -44,6 +51,8 @@ editions:
     links:
       - type: website
         url: http://portal.acm.org/toc.cfm?id=140901
+      - type: proceedings
+        url: https://doi.org/10.1145/140901
     topics: []
   1993:
     title: 5th Annual ACM Symposium on Parallel Algorithms and Architectures
@@ -54,6 +63,8 @@ editions:
     links:
       - type: website
         url: http://portal.acm.org/toc.cfm?id=165231
+      - type: proceedings
+        url: https://doi.org/10.1145/165231
     topics: []
   1994:
     title: 6th Annual ACM Symposium on Parallel Algorithms and Architectures
@@ -64,6 +75,8 @@ editions:
     links:
       - type: website
         url: http://portal.acm.org/toc.cfm?id=181014
+      - type: proceedings
+        url: https://doi.org/10.1145/181014
     topics: []
   1995:
     title: 7th Annual ACM Symposium on Parallel Algorithms and Architectures
@@ -83,6 +96,8 @@ editions:
         url: http://www.cs.jhu.edu/Conferences/SPAA95/welcome.html
       - type: website
         url: http://portal.acm.org/toc.cfm?id=215399
+      - type: proceedings
+        url: https://doi.org/10.1145/215399
     counts:
       submissions:
         overall:
@@ -107,6 +122,8 @@ editions:
         url: http://www.cs.jhu.edu/Conferences/SPAA96/welcome.html
       - type: website
         url: http://portal.acm.org/toc.cfm?id=237502
+      - type: proceedings
+        url: https://doi.org/10.1145/237502
     counts:
       submissions:
         overall:
@@ -131,6 +148,8 @@ editions:
         url: http://www.cs.jhu.edu/Conferences/SPAA/
       - type: website
         url: http://portal.acm.org/toc.cfm?id=258492
+      - type: proceedings
+        url: https://doi.org/10.1145/258492
     counts:
       submissions:
         overall:
@@ -158,6 +177,27 @@ editions:
         url: http://www.cs.dartmouth.edu/SPAA/1998/
       - type: website
         url: http://portal.acm.org/toc.cfm?id=277651
+      - type: proceedings
+        url: https://doi.org/10.1145/277651
+      - url: https://spaa.acm.org/1998/index.html
+        type: source
+        label: Program committee
+    committees:
+      program:
+        - name: Phillip B. Gibbons
+        - name: Greg Astfalk
+        - name: Thomas H. Cormen
+        - name: Frank Dehne
+        - name: Pierre Fraigniaud
+        - name: Joseph JáJá
+        - name: Daniel Lenoski
+        - name: Kai Li
+        - name: Yossi Matias
+        - name: Meyer auf der Heide
+        - name: Nir Shavit
+        - name: Katherine Yelick
+        - name: Phillip B.
+          role: chair
   1999:
     title: 11th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -176,6 +216,11 @@ editions:
         url: http://www.cs.jhu.edu/~spaa/1999/index.html
       - type: website
         url: http://portal.acm.org/toc.cfm?id=305619
+      - type: proceedings
+        url: https://doi.org/10.1145/305619
+      - url: https://spaa.acm.org/1999/index.html
+        type: source
+        label: Program committee
     counts:
       submissions:
         overall:
@@ -185,6 +230,21 @@ editions:
       - type: part-of
         series: FCRC
         edition: 1999
+    committees:
+      program:
+        - name: Vijaya Ramachandran
+          role: chair
+        - name: Sarita Adve
+        - name: Jean-Loup Baer
+        - name: Robert D. Blumofe
+        - name: S. Lennart Johnsson
+        - name: Yossi Matias
+        - name: Ernst W. Mayr
+        - name: S. Muthukrishnan
+        - name: Larry Rudolph
+        - name: Ramesh K. Sitaraman
+        - name: Dominique Sotteau
+        - name: Shanghua Teng
   2000:
     title: 12th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -203,11 +263,32 @@ editions:
         url: http://www.cs.dartmouth.edu/SPAA/
       - type: website
         url: http://portal.acm.org/toc.cfm?id=341800
+      - type: proceedings
+        url: https://doi.org/10.1145/341800
+      - url: https://spaa.acm.org/2000/index.html
+        type: source
+        label: Program committee
     counts:
       submissions:
         overall:
           submitted: 45
           accepted: 24
+    committees:
+      program:
+        - name: Shang-Hua Teng
+          role: chair
+        - name: Micah Adler
+        - name: Lars Arge
+        - name: Siddhartha Chatterjee
+        - name: Michel Dubois
+        - name: Geoffrey Fox
+        - name: Pierre Fraigniaud
+        - name: Ming-Yang Kao
+        - name: Bradley C. Kuszmaul
+        - name: Cynthia A. Phillips
+        - name: Andrea Richa
+        - name: Daniel Spielman
+        - name: Paul Spirakis
   2001:
     title: 13th ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -226,6 +307,11 @@ editions:
         url: http://www.spaa-conference.org/
       - type: website
         url: http://portal.acm.org/toc.cfm?id=378580
+      - type: proceedings
+        url: https://doi.org/10.1145/378580
+      - url: https://spaa.acm.org/2001/index.html
+        type: source
+        label: Program committee
     notes:
       - Colocated with [STOC 2001] and [ICALP 2001]
     counts:
@@ -233,6 +319,26 @@ editions:
         overall:
           submitted: 93
           accepted: 34
+    committees:
+      program:
+        - name: Pierre Fraigniaud
+          role: chair
+        - name: Nancy Amato
+        - name: Amotz Bar-Noy
+        - name: Guy Blelloch
+        - name: Michel Cosnard
+        - name: Frank Dehne
+        - name: Jack Dongarra
+        - name: Phil Gibbons
+        - name: Mark Hill
+        - name: Christos Kaklamanis
+        - name: Christian Lengauer
+        - name: Friedhelm Meyer auf der Heide
+        - name: Lata Narayanan
+        - name: Linda Pagli
+        - name: Vijaya Ramachandran
+        - name: David Skillicorn
+        - name: Mateo Valero
   2002:
     title: 14th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -254,6 +360,28 @@ editions:
         url: http://www.spaa-conference.org/
       - type: website
         url: http://portal.acm.org/toc.cfm?id=564870
+      - type: proceedings
+        url: https://doi.org/10.1145/564870
+      - url: https://spaa.acm.org/2002/index.html
+        type: source
+        label: Program committee
+    committees:
+      program:
+        - name: Bruce Maggs
+          role: chair
+        - name: Susanne Albers
+        - name: Fred Chong
+        - name: Andre DeHon
+        - name: Babak Falsafi
+        - name: John Kubiatowicz
+        - name: Michael Mitzenmacher
+        - name: Andrea Pietracaprina
+        - name: Rajmohan Rajaraman
+        - name: Pilar de la Torre
+        - name: Denis Trystram
+        - name: Uzi Vishkin
+        - name: Berthold Vöcking
+        - name: David Wood
   2003:
     title: 15th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -275,6 +403,11 @@ editions:
         url: http://www.cs.dartmouth.edu/SPAA/
       - type: website
         url: http://www.spaa-conference.org/
+      - type: proceedings
+        url: https://doi.org/10.1145/777412
+      - url: https://spaa.acm.org/2003/index.html
+        type: source
+        label: Program committee
     counts:
       submissions:
         overall:
@@ -284,6 +417,23 @@ editions:
       - type: part-of
         series: FCRC
         edition: 2003
+    committees:
+      program:
+        - name: Friedhelm Meyer auf der Heide
+          role: chair
+        - name: Micah Adler
+        - name: Gianfranco Bilardi
+        - name: David Culler
+        - name: Matteo Frigo
+        - name: Phil Gibbons
+        - name: Stefano Leonardi
+        - name: Marios Mavronicolas
+        - name: Ulrich Meyer
+        - name: Jose Moreira
+        - name: Wolfgang Paul
+        - name: Andrzej Pelc
+        - name: Cindy Phillips
+        - name: Christian Scheideler
   2004:
     title: 16th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -305,10 +455,32 @@ editions:
         url: http://www.spaa-conference.org/
       - type: website
         url: http://portal.acm.org/toc.cfm?id=1007912
+      - type: proceedings
+        url: https://doi.org/10.1145/1007912
+      - url: https://spaa.acm.org/2004/index.html
+        type: source
+        label: Program committee
     counts:
       submissions:
         overall:
           accepted: 35
+    committees:
+      program:
+        - name: Micah Adler
+          role: chair
+        - name: John Byers
+        - name: Tom Cormen
+        - name: Bruce Hendrickson
+        - name: Maurice Herlihy
+        - name: Christos Kaklamanis
+        - name: Christian Lengauer
+        - name: Geppino Pucci
+        - name: Satish Rao
+        - name: Yves Robert
+        - name: Peter Sanders
+        - name: Daniel Sorin
+        - name: Aravind Srinivasan
+        - name: Berthold Vöcking
   2005:
     title: 17th ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -327,6 +499,11 @@ editions:
         url: http://www.spaa-conference.org/
       - type: website
         url: http://portal.acm.org/toc.cfm?id=1073970
+      - type: proceedings
+        url: https://doi.org/10.1145/1073970
+      - url: https://spaa.acm.org/2005/index.html
+        type: source
+        label: Program committee
     plenary:
       - name: Elias Koutsoupias
     counts:
@@ -338,6 +515,25 @@ editions:
       - type: sibling
         series: PODC
         edition: 2005
+    committees:
+      program:
+        - name: Paul Spirakis
+          role: chair
+        - name: Susanne Albers
+        - name: David A. Bader
+        - name: Azzedine Boukerche
+        - name: Frederic T. Chong
+        - name: Fan Chung Graham
+        - name: Allan Gottlieb
+        - name: Marios Mavronicolas
+        - name: Friedhelm Meyer auf der Heide
+        - name: Pino Persiano
+        - name: Cynthia A. Phillips
+        - name: Andrea Pietracaprina
+        - name: Viktor K. Prasanna
+        - name: Vijaya Ramachandran
+        - name: Adi Rosén
+        - name: Shmuel Zaks
   2006:
     title: 18th ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -364,11 +560,37 @@ editions:
         url: http://www.spaa-conference.org/
       - type: website
         url: http://portal.acm.org/toc.cfm?id=1148109
+      - type: proceedings
+        url: https://doi.org/10.1145/1148109
+      - url: https://spaa.acm.org/2006/index.html
+        type: source
+        label: Program committee
     counts:
       submissions:
         overall:
           submitted: 102
           accepted: 46
+    committees:
+      program:
+        - name: Uzi Vishkin
+          role: chair
+        - name: Michael Bender
+        - name: Babak Falsafi
+        - name: Anja Feldmann
+        - name: Ashish Goel
+        - name: Robert Kleinberg
+        - name: Elias Koutsoupias
+        - name: Geoff Lowney
+        - name: Gary Miller
+        - name: Jaime Moreno
+        - name: Vijaya Ramachandran
+        - name: John Reif
+        - name: Christian Scheideler
+        - name: Baruch Schieber
+        - name: Nir Shavit
+        - name: Mary Vernon
+        - name: Roger Wattenhofer
+        - name: Katherine Yelick
   2007:
     title: 19th ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -395,6 +617,8 @@ editions:
     links:
       - type: website
         url: http://www.spaa-conference.org/
+      - type: proceedings
+        url: https://doi.org/10.1145/1248377
     committees:
       program:
         - name: Christian Scheideler
@@ -446,6 +670,11 @@ editions:
     links:
       - type: website
         url: http://www.spaa-conference.org
+      - type: proceedings
+        url: https://doi.org/10.1145/1378533
+      - url: https://people.csail.mit.edu/idish/sigactNews/DC-col32-Dec08.pdf
+        type: source
+        label: Conference report
     committees:
       program:
         - name: Susanne Albers
@@ -470,6 +699,17 @@ editions:
           role: chair
     notes:
       - Papers submitted to STOC 08 or ISCA 08 can also be submitted to SPAA 08 by January 22, on the condition that they will be withdrawn from SPAA by the authors if accepted to one of the other conferences. Such a dual conditional submission should be clearly noted on the title page. This offer applies only to STOC 08 and ISCA 08 submissions.
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 128
+            accepted: 36
+          brief-announcement:
+            accepted: 13
+        breakdown:
+          - label: posters presented
+            count: 5
   2009:
     title: 21st ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -491,6 +731,11 @@ editions:
     links:
       - type: website
         url: http://www.spaa-conference.org
+      - type: proceedings
+        url: https://doi.org/10.1145/1583991
+      - url: https://www.slideserve.com/ayoka/spaa-2011-program-chair-s-report
+        type: source
+        label: SPAA 2011 program chair’s report
     committees:
       program:
         - name: Michael Bender
@@ -532,6 +777,10 @@ editions:
       - type: concurrent-with
         series: PODC
         edition: 2009
+    counts:
+      submissions:
+        overall:
+          submitted: 114
   2010:
     title: 22nd ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -548,6 +797,11 @@ editions:
     links:
       - type: website
         url: http://www.cs.jhu.edu/~spaa/2010/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/1810479
+      - url: https://www.slideserve.com/ayoka/spaa-2011-program-chair-s-report
+        type: source
+        label: SPAA 2011 program chair’s report
     committees:
       program:
         - name: Cynthia Phillips
@@ -590,6 +844,10 @@ editions:
           affiliation: Intel Labs, USA
         - name: Jennifer Welch
           affiliation: Texas A&M, USA
+    counts:
+      submissions:
+        overall:
+          submitted: 108
   2011:
     title: 23rd ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -611,3 +869,1065 @@ editions:
     links:
       - type: website
         url: http://www.spaa-conference.org
+      - type: proceedings
+        url: https://doi.org/10.1145/1989493
+      - url: https://spaa.acm.org/2011/index.html
+        type: source
+        label: Program committee
+      - url: https://www.slideserve.com/ayoka/spaa-2011-program-chair-s-report
+        type: source
+        label: SPAA 2011 program chair’s report
+    committees:
+      program:
+        - name: Rajmohan Rajaraman
+          role: chair
+        - name: Marcos K. Aguilera
+        - name: Susanne Albers
+        - name: Anne Beniot
+        - name: Konstantin Busch
+        - name: Shimin Chen
+        - name: Frank Dehne
+        - name: Rolf Fagerberg
+        - name: Pierre Fraigniaud
+        - name: Tom Friedetzky
+        - name: MohammadTaghi Hajiaghayi
+        - name: Idit Keidar
+        - name: Rohit Khandekar
+        - name: Hsien-Hsin S. Lee
+        - name: Victor Luchangco
+        - name: Gopal Pandurangan
+        - name: Geppino Pucci
+        - name: Andrea W. Richa
+        - name: Christian Schindelhauer
+        - name: Sivan Toledo
+        - name: Roger Wattenhofer
+        - name: Jennifer Welch
+    counts:
+      submissions:
+        overall:
+          submitted: 126
+        breakdown:
+          - label: regular papers accepted
+            count: 35
+          - label: brief announcements accepted
+            count: 15
+  2012:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2012-06-25
+      end: 2012-06-27
+    location: Pittsburgh, Pennsylvania, USA
+    links:
+      - type: website
+        url: https://spaa.acm.org/2012/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/2312005
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2312005
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Maurice Herlihy
+          role: chair
+        - name: Yehuda Afek
+        - name: Chen Avin
+        - name: Petra Berenbrink
+        - name: Rezaul Chowdhury
+        - name: Benjamin Doerr
+        - name: Jeremy Fineman
+        - name: Michael Goodrich
+        - name: Martin Höfer
+        - name: Eric Koskinen
+        - name: Christoph Lenzen
+        - name: Yossi Lev
+        - name: Avi Mendelson
+        - name: Binoy Ravindran
+        - name: Boaz Patt-Shamir
+        - name: Erez Petrank
+        - name: Giuseppe Persiano
+        - name: Peter Sanders
+        - name: Thomas Sauerwald
+        - name: Jukka Suomela
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 120
+            accepted: 31
+        acceptedAs:
+          brief-announcement: 8
+  2013:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2013-07-23
+      end: 2013-07-25
+    location: Montréal, Québec, Canada
+    links:
+      - type: website
+        url: https://spaa.acm.org/2013/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/2486159
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2486159
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Berthold Vöcking
+          role: chair
+        - name: Matthew Andrews
+        - name: Hagit Attiya
+        - name: Zhaojun Bai
+        - name: Michael Bender
+        - name: George Bosilca
+        - name: Michael Dinitz
+        - name: Robert Elsässer
+        - name: Thomas Erlebach
+        - name: Magnus M. Halldorsson
+        - name: Torsten Hoefler
+        - name: Giuseppe Persiano
+        - name: Cynthia A. Phillips
+        - name: Rajmohan Rajaraman
+        - name: Andréa W. Richa
+        - name: André Schiper
+        - name: Stefan Schmid
+        - name: Ravi Sundaram
+        - name: Peter Varman
+        - name: Jennifer Welch
+        - name: Norbert Zeh
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 130
+            accepted: 31
+        acceptedAs:
+          brief-announcement: 8
+  2014:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2014-06-23
+      end: 2014-06-25
+    location: Prague, Czech Republic
+    links:
+      - type: website
+        url: https://spaa.acm.org/2014/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/2612669
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2612669
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Peter Sanders
+          role: chair
+        - name: Susanne Albers
+        - name: Gianfranco Bilardi
+        - name: Phillip Gibbons
+        - name: Martin Hoefer
+        - name: Dariusz Kowalski
+        - name: Fredrik Manne
+        - name: Ulrich Meyer
+        - name: Friedhelm Meyer auf der Heide
+        - name: Seth Pettie
+        - name: Vijaya Ramachandran
+        - name: Christian Scheideler
+        - name: Oded Schwartz
+        - name: Sandeep Sen
+        - name: Jiri Sgall
+        - name: Nodari Sitchinava
+        - name: Alexander Tiskin
+        - name: Jesper Träff
+        - name: Phiilippas Tsigas
+        - name: Roger Wattenhofer
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 122
+            accepted: 30
+        acceptedAs:
+          brief-announcement: 12
+  2015:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2015-06-13
+      end: 2015-06-15
+    location: Portland, Oregon, USA
+    links:
+      - type: website
+        url: https://spaa.acm.org/2015/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/2755573
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2755573
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Kunal Agrawal
+          role: chair
+        - name: Umut Acar
+        - name: Grey Ballard
+        - name: Petra Berenbrink
+        - name: Dave Dice
+        - name: Jeremy Fineman
+        - name: Pierre Fraigniaud
+        - name: Seth Gilbert
+        - name: Rachid Guerraoui
+        - name: MohammadTaghi HajiAghayi
+        - name: Maurice Herlihy
+        - name: Martin Hoefer
+        - name: Peter Kling
+        - name: Bradley Kuzsmaul
+        - name: Angelina Lee
+        - name: Ryan Newton
+        - name: Gopal Pandurangan
+        - name: Michael Spear
+        - name: Cliff Stein
+        - name: Kanat Tangwongsan
+        - name: Sivan Toledo
+        - name: Uzi Vishkin
+    counts:
+      submissions:
+        overall:
+          submitted: 131
+        acceptedAs:
+          regular: 31
+          brief-announcement: 11
+  2016:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2016-07-11
+      end: 2016-07-13
+    location: Asilomar State Beach, California, USA
+    links:
+      - type: website
+        url: https://spaa.acm.org/2016/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/2935764
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2935764
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Seth Gilbert
+          role: chair
+        - name: Dan Alistarh
+        - name: Yossi Azar
+        - name: Michael Bender
+        - name: Costas Busch
+        - name: Yuval Emek
+        - name: Antonio Fernández Anta
+        - name: Jeremy Fineman
+        - name: Phillip Gibbons
+        - name: Magnús M. Halldórsson
+        - name: Stephan Holzer
+        - name: Fabian Kuhn
+        - name: Yossi Lev
+        - name: Ishai Menache
+        - name: Benjamin Moseley
+        - name: Calvin Newport
+        - name: Merav Parter
+        - name: Boaz Patt-Shamir
+        - name: Seth Pettie
+        - name: Cynthia Phillips
+        - name: Kirk Pruhs
+        - name: Peter Robinson
+        - name: Thomas Sauerwald
+        - name: Stefan Schmid
+        - name: Michael Scott
+        - name: Julian Shun
+        - name: Aravind Srinivasan
+        - name: Maxwell Young
+    counts:
+      submissions:
+        acceptedAs:
+          regular: 38
+          brief-announcement: 14
+  2017:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2017-07-24
+      end: 2017-07-26
+    location: Washington, DC, USA
+    links:
+      - type: website
+        url: https://spaa.acm.org/2017/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/3087556
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3087556
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Mohammad Hajiaghayi
+          role: chair
+        - name: Umut Acar
+        - name: Susanne Albers
+        - name: Hossein Asadi
+        - name: Nikhil Bansal
+        - name: Hossein Bateni
+        - name: Petra Berenbrink
+        - name: Keren Censor-Hillel
+        - name: Hubert Chan
+        - name: Rajesh Chitnis
+        - name: Frank Dehne
+        - name: Martin Farach-Colton
+        - name: Pierre Fraigniaud
+        - name: Mohsen Ghaffari
+        - name: Michael Goodrich
+        - name: Fabrizio Grandoni
+        - name: Martin Hoefer
+        - name: Samir Khuller
+        - name: Ravi Kumar
+        - name: Silvio Lattanzi
+        - name: Aleksander Mądry
+        - name: Friedhelm Meyer auf der Heide
+        - name: Vahab Mirrokni
+        - name: Morteza Monemizadeh
+        - name: Seffi Naor
+        - name: Boaz Patt-Shamir
+        - name: Richard Peng
+        - name: Giuseppe Persiano
+        - name: Cynthia A Phillips
+        - name: Yuval Rabani
+        - name: Rachid Guerraoui
+        - name: Harald Räcke
+        - name: Rajmohan Rajaraman
+        - name: Mauricio Resende
+        - name: Laura Sanità
+        - name: Alex Slivkins
+        - name: Peter Varman
+        - name: Roger Wattenhofer
+        - name: Ryan Williams
+        - name: David Woodruff
+    counts:
+      submissions:
+        overall:
+          submitted: 127
+        acceptedAs:
+          regular: 31
+          brief-announcement: 14
+  2018:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2018-07-16
+      end: 2018-07-18
+    location: Vienna, Austria
+    links:
+      - type: website
+        url: https://spaa.acm.org/2018/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/3210377
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3210377
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Jeremy Fineman
+          role: chair
+        - name: Ittai Abraham
+        - name: Kunal Agrawal
+        - name: Grey Ballard
+        - name: Michael Bender
+        - name: Guy Blelloch
+        - name: Aydın Buluç
+        - name: Rezaul Chowdhury
+        - name: Pierre Fraigniaud
+        - name: Seth Gilbert
+        - name: Sungjin Im
+        - name: Peter Kling
+        - name: I-Ting Angelina Lee
+        - name: Victor Luchangco
+        - name: Ryan Newton
+        - name: Gopal Pandurangan
+        - name: Erez Petrank
+        - name: Vijaya Ramachandran
+        - name: Peter Sanders
+        - name: Thomas Sauerwald
+        - name: Oded Schwartz
+        - name: Julian Shun
+        - name: Nodari Sitchinava
+        - name: Edgar Solomonik
+        - name: Michael Spear
+        - name: Denis Trystram
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 120
+            accepted: 36
+          brief-announcement:
+            submitted: 6
+        acceptedAs:
+          brief-announcement: 11
+  2019:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2019-06-22
+      end: 2019-06-24
+    location: Phoenix, Arizona, USA
+    links:
+      - type: website
+        url: https://spaa.acm.org/2019/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/3323165
+      - url: https://doi.org/10.1145/3323165.3323204
+        type: source
+        label: ACM acceptance statistics
+    committees:
+      program:
+        - name: Petra Berenbrink
+          role: chair
+        - name: Hagit Attiya
+        - name: Chen Avin
+        - name: James Aspnes
+        - name: Olivier Beaumont
+        - name: Andrea Clementi
+        - name: Robert Elsässer
+        - name: Funda Ergun
+        - name: Sándor Fekete
+        - name: Tom Friedetzky
+        - name: Leszek Gąsieniec
+        - name: Rati Gelashvili
+        - name: George Giakkoupis
+        - name: Yan Gu
+        - name: Christos Kaklamanis
+        - name: Darius Kowalski
+        - name: Ulrich Meyer
+        - name: Lars Nagel
+        - name: Emanuele Natale
+        - name: Seffi Naor
+        - name: Kirk Pruhs
+        - name: Tomasz Radzik
+        - name: Rajmohan Rajaraman
+        - name: Tao Schardl
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 109
+            accepted: 34
+  2020:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2020-07-14
+      end: 2020-07-16
+    location: Online
+    links:
+      - type: website
+        url: https://spaa.acm.org/2020/
+      - type: proceedings
+        url: https://doi.org/10.1145/3350755
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3350755
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Michael Spear
+          role: chair
+        - name: Saeed Akhoondian Amiri
+        - name: Ariful Azad
+        - name: Grey Ballard
+        - name: Petra Berenbrink
+        - name: Michael Bender
+        - name: Costas Busch
+        - name: Ho-Lin Chen
+        - name: Damian Dechev
+        - name: Panagiota Fatourou
+        - name: Jeremy Fineman
+        - name: Seth Gilbert
+        - name: Yan Gu
+        - name: Ahmed Hassan
+        - name: Joe Izraelevitz
+        - name: Alex Kogan
+        - name: Evangelos Kranakis
+        - name: Janardhan Kulkarni
+        - name: Ashwin Lall
+        - name: Angelina Lee
+        - name: Victor Luchangco
+        - name: Yannic Maus
+        - name: Erez Petrank
+        - name: Cynthia Phillips
+        - name: Vijaya Ramachandran
+        - name: Pedro Ramalhete
+        - name: Eric Ruppert
+        - name: Elad Schiller
+        - name: Gokarna Sharma
+        - name: Julian Shun
+        - name: Nodari Sitchinava
+        - name: Shay Solomon
+        - name: Yihan Sun
+        - name: He Sun
+        - name: Jukka Suomela
+        - name: Peter Varman
+        - name: Luca Zanetti
+        - name: Chaodong Zheng
+    counts:
+      submissions:
+        overall:
+          submitted: 127
+        acceptedAs:
+          regular: 41
+          brief-announcement: 27
+  2021:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2021-07-06
+      end: 2021-07-08
+    location: Online
+    links:
+      - type: website
+        url: https://spaa.acm.org/2021/
+      - type: proceedings
+        url: https://doi.org/10.1145/3409964
+      - url: https://spaa.acm.org/2021/organization.html
+        type: source
+        label: Program committee
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3409964
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Yossi Azar
+        - name: Hagit Attiya
+        - name: Guy Blelloch
+        - name: Rezaul Chowdhury
+        - name: Martin Farach-Colton
+        - name: Panagiota Fatourou
+        - name: Pierre Fraigniaud
+        - name: Mohsen Ghaffari
+        - name: Wojciech Golab
+        - name: Rachid Guerraoui
+        - name: Sungjin Im
+        - name: Peter Kling
+        - name: Fabian Kuhn
+        - name: Jing Li
+        - name: Friedhelm Meyer auf der Heide
+        - name: Avery Miller
+        - name: Vahab Mirrokni
+        - name: Benjamin Moseley
+        - name: Gopal Pandurangan
+        - name: Boaz Patt-Shamir
+        - name: Rajmohan Rajaraman
+        - name: Tao B. Schardl
+        - name: Julian Shun
+        - name: Yihan Sun
+        - name: Xueyan Tang
+        - name: Kanat Tangwongsan
+    counts:
+      submissions:
+        overall:
+          submitted: 96
+        acceptedAs:
+          regular: 35
+          brief-announcement: 13
+  2022:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2022-07-11
+      end: 2022-07-14
+    location: Philadelphia, Pennsylvania, USA
+    links:
+      - type: website
+        url: https://spaa.acm.org/spaa-2022
+      - type: proceedings
+        url: https://doi.org/10.1145/3490148
+      - url: https://spaa.acm.org/spaa-2022/organization-2022/
+        type: source
+        label: Program committee
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3490148
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: I-Ting Angelina Lee
+        - name: Hagit Attiya
+        - name: Petra Berenbrink
+        - name: Guy Blelloch
+        - name: Trevor Brown
+        - name: Aydin Buluç
+        - name: Rezaul Chowdhury
+        - name: Rathish Das
+        - name: Laxman Dhulipala
+        - name: Dave Dice
+        - name: Jeremy Fineman
+        - name: Pierre Fraigniaud
+        - name: Seth Gilbert
+        - name: Yan Gu
+        - name: Sungjin Im
+        - name: Rob Johnson
+        - name: Tim Kaler
+        - name: Peter Kling
+        - name: Alex Kogan
+        - name: Fabian Kuhn
+        - name: Jesper Larsson
+        - name: Victor Luchangco
+        - name: Ben Moseley
+        - name: Gopal Pandurangan
+        - name: Erez Petrank
+        - name: Rajmohan Rajaraman
+        - name: Peter Sanders
+        - name: Tao Schardl
+        - name: Oded Schwartz
+        - name: Julian Shun
+        - name: Nodari Sitchinava
+        - name: Michael Spear
+        - name: Yihan Sun
+        - name: Kanat Tangwongsan
+        - name: Helen Xu
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 108
+            accepted: 33
+          brief-announcement:
+            submitted: 7
+        acceptedAs:
+          brief-announcement: 12
+  2023:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2023-06-17
+      end: 2023-06-19
+    location: Orlando, Florida, USA
+    links:
+      - type: website
+        url: https://spaa.acm.org/spaa-2023/
+      - type: proceedings
+        url: https://doi.org/10.1145/3558481
+      - url: https://spaa.acm.org/spaa-2023/accepted-papers/
+        type: source
+        label: Accepted papers
+      - url: https://spaa.acm.org/spaa-2023/organization/
+        type: source
+        label: Program committee
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3558481
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 104
+        by-track:
+          regular:
+            submitted: 100
+            accepted: 37
+          brief-announcement:
+            submitted: 4
+        acceptedAs:
+          brief-announcement: 10
+    committees:
+      program:
+        - name: Julian Shun
+        - name: Grey Ballard
+        - name: Guy Blelloch
+        - name: Erin Carson
+        - name: Yi-Jun Chang
+        - name: Rezaul Chowdhury
+        - name: Rathish Das
+        - name: Maryam Dehnavi
+        - name: Laxman Dhulipala
+        - name: Dave Dice
+        - name: Martín Farach-Colton
+        - name: Jeremy Fineman
+        - name: Mohsen Ghaffari
+        - name: Phil Gibbons
+        - name: Seth Gilbert
+        - name: Michael Goodrich
+        - name: Yan Gu
+        - name: Wen-mei Hwu
+        - name: Sungjin Im
+        - name: Rob Johnson
+        - name: Jakub Łącki
+        - name: Quanquan Liu
+        - name: Prashant Pandey
+        - name: Erez Petrank
+        - name: Kirk Pruhs
+        - name: Manish Purohit
+        - name: David Tench
+        - name: Jesper Larsson Traff
+        - name: Peter Sanders
+        - name: Tao Schardl
+        - name: Stefan Schmid
+        - name: Harsha Simhadri
+        - name: Nodari Sitchinava
+        - name: Edgar Solomonik
+        - name: Michael Spear
+        - name: Yihan Sun
+        - name: Helen Xu
+  2024:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2024-06-17
+      end: 2024-06-21
+    location: Nantes, France
+    links:
+      - type: website
+        url: https://spaa.acm.org/spaa-2024-2/
+      - type: proceedings
+        url: https://doi.org/10.1145/3626183
+      - url: https://spaa.acm.org/2024-organization/
+        type: source
+        label: Program committee
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3626183
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Erez Petrank
+        - name: Adam Morrison
+        - name: Alex Kogan
+        - name: Avery Miller
+        - name: Aydin Buluç
+        - name: Danny Hendler
+        - name: Dave Dice
+        - name: Doug Lea
+        - name: Edgar Solomonik
+        - name: Erin Claire
+        - name: Evangelos Kranakis
+        - name: Faith Ellen
+        - name: Gopal Pandurangan
+        - name: Helen Xu
+        - name: Jesper Larsson Traff
+        - name: Julian Shun
+        - name: Kanat Tangwongsan
+        - name: Keren Censor-Hillel
+        - name: Martin Farach-Colton
+        - name: Maryam Dehnavi
+        - name: Michael Spear
+        - name: Michele Scquizzato
+        - name: Naama Ben David
+        - name: Nodari Sitchinava
+        - name: Oded Schwartz
+        - name: Panagiota Fatourou
+        - name: Peter Kling
+        - name: Phillip B. Gibbons
+        - name: Pierre Fraigniaud
+        - name: Rachid Guerraoui
+        - name: Rajmohan Rajaraman
+        - name: Rathish Das
+        - name: Seth Gilbert
+        - name: Sungjin Im
+        - name: Tao B. Schardl
+        - name: Tim Kaler
+        - name: Yan Gu
+        - name: Yi-Jun Chang
+        - name: Yihan Sun
+        - name: Yossi Azar
+        - name: Yuanhao Wei
+    counts:
+      submissions:
+        overall:
+          submitted: 125
+        by-track:
+          regular:
+            submitted: 117
+            accepted: 35
+          brief-announcement:
+            submitted: 8
+        acceptedAs:
+          brief-announcement: 19
+  2025:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2025-07-28
+      end: 2025-08-01
+    location: Portland, Oregon, USA
+    links:
+      - type: website
+        url: https://spaa.acm.org/spaa-2025/
+      - type: proceedings
+        url: https://doi.org/10.1145/3694906
+      - url: https://spaa.acm.org/2025-organizations/
+        type: source
+        label: Program committee
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3694906
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Umut Acar
+        - name: Jatin Arora
+        - name: Ariful Azad
+        - name: Jonathan Baker
+        - name: George Biros
+        - name: Guy Blelloch
+        - name: Aydin Buluc
+        - name: Arthur Chargueraud
+        - name: Rezaul Chowdhury
+        - name: Albert Cohen
+        - name: Laxman Dhulipala
+        - name: Peter Dinda
+        - name: Yongshan Ding
+        - name: Magdalen Dobson Manohar
+        - name: Wu Feng
+        - name: Jeremy Fineman
+        - name: Matthew Fluet
+        - name: Ian Foster
+        - name: Pierre Fraigniaud
+        - name: Phil Gibbons
+        - name: Seth Gilbert
+        - name: Mike Goodrich
+        - name: Giulia Guidi
+        - name: MohammadTaghi Hajiaghayi
+        - name: Mert Hidayetoglu
+        - name: Changwan Hong
+        - name: Sungjin Im
+        - name: Zhihao Jia
+        - name: Rob Johnson
+        - name: Temesghen Kahsai
+        - name: William Kuszmaul
+        - name: Doug Lea
+        - name: Jaejin Lee
+        - name: Angelina Lee
+        - name: Jiajia Li
+        - name: Quanquan Liu
+        - name: Yuan Liu
+        - name: John Martyn
+        - name: Ben Moseley
+        - name: William Moses
+        - name: Eda Oktay
+        - name: Ivy Peng
+        - name: Ali Pinar
+        - name: Vijaya Ramachandran
+        - name: Bin Ren
+        - name: Ponnuswamy Sadayappan
+        - name: Nodari Sitchinava
+        - name: Yihan Sun
+        - name: Sean Treichler
+        - name: Jeffrey Vetter
+        - name: Michael Vollmer
+        - name: Yuanhao Wei
+        - name: Sam Westrick
+        - name: Helen Xu
+        - name: Rohan Yadav
+        - name: Gu Yan
+        - name: Jidong Zhai
+        - name: Hengyun Zhou
+        - name: Julian Bellavita
+        - name: Vivek Bharadwaj
+        - name: Yuxin Chen
+        - name: Quinten De Man
+        - name: Kishen Nagaraj Gowda
+        - name: Peyman Jabbarzade
+        - name: Hongbo Kang
+        - name: Zecheng Li
+        - name: Pengyu Liu
+        - name: Jan Olkowski
+        - name: Tobias Rubel
+        - name: Sayam Sethi
+        - name: Milan Shah
+        - name: Zheqi Shen
+        - name: Alok Tripathy
+        - name: Letong Wang
+        - name: Dong Xiaojun
+        - name: Mingkuan Xu
+        - name: Yanbo Zhao
+        - name: Yiwei Zhao
+    counts:
+      submissions:
+        overall:
+          submitted: 116
+        by-track:
+          regular:
+            submitted: 108
+            accepted: 41
+          brief-announcement:
+            submitted: 8
+        acceptedAs:
+          brief-announcement: 14
+  2026:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2026-07-06
+      end: 2026-07-10
+    location: Egham, United Kingdom
+    links:
+      - type: website
+        url: https://spaa.acm.org/spaa-2026/
+      - type: proceedings
+        url: https://doi.org/10.1145/3816782
+      - url: https://spaa.acm.org/papers-accepted-to-spaa-2026/
+        type: source
+        label: Accepted papers
+      - url: https://spaa.acm.org/2026-organization/
+        type: source
+        label: Program committee
+      - url: https://doi.org/10.1145/3816782.3819203
+        type: source
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 115
+            accepted: 38
+          brief-announcement:
+            accepted: 13
+    committees:
+      program:
+        - name: Kunal Agrawal
+        - name: Vitaly Aksenov
+        - name: Hagit Attiya
+        - name: Yossi Azar
+        - name: Grey Ballard
+        - name: Petra Berenbrink
+        - name: Guy Blelloch
+        - name: Yi-Jun Chang
+        - name: Rathish Das
+        - name: Maryam Mehri Dehnavi
+        - name: Laxman Dhulipala
+        - name: Xiaojun Dong
+        - name: Phillip Gibbons
+        - name: Seth Gilbert
+        - name: Thorsten Götte
+        - name: Christoph Grunau
+        - name: Yan Gu
+        - name: MohammadTaghi Hajiaghayi
+        - name: Ahmed Hassan
+        - name: Sungjin Im
+        - name: Siddhartha Jayanti
+        - name: Rob Johnson
+        - name: Jamshed Khan
+        - name: Peter Kling
+        - name: Alex Kogan
+        - name: Jakub Łącki
+        - name: I-Ting Angelina Lee
+        - name: Quanquan Liu
+        - name: Ulrich Meyer
+        - name: Anisur Rahaman Molla
+        - name: Benjamin Moseley
+        - name: Stefan Muller
+        - name: Prashant Pandey
+        - name: Gopal Pandurangan
+        - name: Boaz Patt-Shamir
+        - name: Erez Petrank
+        - name: Rajmohan Rajaraman
+        - name: Vijaya Ramachandran
+        - name: Bin Ren
+        - name: Peter Sanders
+        - name: Michele Scquizzato
+        - name: Gokarna Sharma
+        - name: Francesco Silvestri
+        - name: Harsha Vardhan Simhadri
+        - name: Kyle Singer
+        - name: Ajay Singh
+        - name: Edgar Solomonik
+        - name: Yihan Sun
+        - name: Xueyan Tang
+        - name: Sivan Toledo
+        - name: Jesper Larsson Träff
+        - name: Letong Wang
+        - name: Helen Xu
+        - name: Prabhat Kumar Chand
+        - name: Daniel DeLayo
+        - name: Ayaz Dzulfikar
+        - name: Kishen Gowda
+        - name: Aaron Gregory
+        - name: Yonggang Jiang
+        - name: Hongbo Kang
+        - name: Jaehyun Koo
+        - name: Mozhengfu Liu
+        - name: Quinten De Man
+        - name: Ziyang Men
+        - name: Zahra Parsaeian
+        - name: Gilead Posluns
+        - name: Matthias Schimek
+        - name: Wen-Horng Sheu
+        - name: Yuval Spiizer
+        - name: Zijin Wan
+        - name: Omer Wasim
+        - name: Marvin Williams
+        - name: Yiwei Zhao
+  2027:
+    title: ACM Symposium on Parallelism in Algorithms and Architectures
+    when:
+      start: 2027-06-05
+      end: 2027-06-11
+    location: Atlanta, Georgia, USA
+    links:
+      - type: website
+        url: https://spaa.acm.org/
+      - url: https://spaa.acm.org/organization/
+        type: source
+        label: Program committee
+    committees:
+      program:
+        - name: Vitaly Aksenov
+        - name: Daniel Anderson
+        - name: Yossi Azar
+        - name: Naama Ben-David
+        - name: Petra Berenbrink
+        - name: Guy Blelloch
+        - name: Yi-Jun Chang
+        - name: Shimin Chen
+        - name: Qingyun Chen
+        - name: Rezaul Chowdhury
+        - name: Rathish Das
+        - name: Maryam Dehnavi
+        - name: Laxman Dhulipala
+        - name: Xiaojun Dong
+        - name: Panagiota Fatourou
+        - name: Jeremy Fineman
+        - name: Pierre Fraigniaud
+        - name: Diana Ghinea
+        - name: Phillip Gibbons
+        - name: Seth Gilbert
+        - name: Christoph Grunau
+        - name: Yan Gu
+        - name: Thorsten Götte
+        - name: MohammadTaghi Hajiaghayi
+        - name: Ahmed Hassan
+        - name: Ellis Hershkowitz
+        - name: Sungjin Im
+        - name: Siddhartha Jayanti
+        - name: Yonggang Jiang
+        - name: Jamshed Khan
+        - name: Peter Kling
+        - name: Alex Kogan
+        - name: Jakub Łącki
+        - name: Jiajia Li
+        - name: Jing Li
+        - name: Quanquan Liu
+        - name: Magdalen Dobson Manohar
+        - name: Anisur Rahaman Molla
+        - name: William Moses
+        - name: Stefan Muller
+        - name: Roberto Palmieri
+        - name: Prashant Pandey
+        - name: Gopal Pandurangan
+        - name: Boaz Patt-Shamir
+        - name: Erez Petrank
+        - name: Rajmohan Rajaraman
+        - name: Vijaya Ramachandran
+        - name: Bin Ren
+        - name: Thomas Sauerwald
+        - name: Christian Scheideler
+        - name: Michele Scquizzato
+        - name: Gokarna Sharma
+        - name: Francesco Silvestri
+        - name: Kyle Singer
+        - name: Ajay Singh
+        - name: Yihan Sun
+        - name: Xueyan Tang
+        - name: Yuanhao Wei
+        - name: Helen Xu
+        - name: Yiwei Zhao
+        - name: Andrew Brady
+        - name: Prabhat Chand
+        - name: Tomer Cory
+        - name: Andre Costa
+        - name: Quinten De Man
+        - name: Daniel DeLayo
+        - name: Xiangyun Ding
+        - name: Marc Dufay
+        - name: Kishen Gowda
+        - name: Olivia Grimes
+        - name: Zak Kent
+        - name: Jaehyun Koo
+        - name: Zecheng Li
+        - name: Mozhengfu Liu
+        - name: Matthias Schimek
+        - name: Niv Sulimany
+        - name: Marvin Williams

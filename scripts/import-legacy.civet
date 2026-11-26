@@ -477,6 +477,8 @@ seriesAliases := new Map([
   ['CGC', 'fwcg']
   ['IPEC', 'ipec']
   ['IWPEC', 'ipec']
+  ['DISC', 'disc']
+  ['WDAG', 'disc']
   ['SEA', 'sea']
   ['WEA', 'sea']
   ['UC', 'ucnc']
@@ -485,12 +487,26 @@ seriesAliases := new Map([
   ['SPM', 'spm']
   ['SM', 'spm']
   ['JCDCG', 'jcdcg']
+  ['JCDCG-2', 'jcdcg']
+  ['JCDCG-3', 'jcdcg']
+  ['JCDCG3', 'jcdcg']
+  ['JCDCGG', 'jcdcg']
+  ['JCDCGGG', 'jcdcg']
+  ['CJCDGCGT', 'jcdcg']
+  ['CJCDCG^3', 'jcdcg']
+  ['CJCDCGGG', 'jcdcg']
+  ['DGCGT', 'jcdcg']
+  ['GTDG', 'jcdcg']
+  ['IJCCGGT', 'jcdcg']
+  ['IJCDCG^3', 'jcdcg']
+  ['IJCDCGGG', 'jcdcg']
   ['KyotoCGGT', 'jcdcg']
   ['JCCGG', 'jcdcg']
   ['CGGA', 'jcdcg']
   ['TJJCCGG', 'jcdcg']
   ['JCDCG^2', 'jcdcg']
   ['JCDCG^3', 'jcdcg']
+  ['TJCDCG^3', 'jcdcg']
   ['TJCDCGGG', 'jcdcg']
 ])
 
@@ -499,8 +515,10 @@ seriesNames := new Map([
   ['ccc', {acronym: 'CCC', title: 'Computational Complexity Conference'}]
   ['algowin', {acronym: 'ALGOWIN', title: 'International Symposium on Algorithmics of Wireless Networks'}]
   ['aqis', {acronym: 'AQIS', title: 'Asian Quantum Information Science Conference'}]
+  ['disc', {acronym: 'DISC', title: 'International Symposium on Distributed Computing'}]
   ['itcs', {acronym: 'ITCS', title: 'Innovations in Theoretical Computer Science'}]
   ['iwoca', {acronym: 'IWOCA', title: 'International Workshop on Combinatorial Algorithms'}]
+  ['jcdcg', {id: 'JCDCGGG', acronym: 'JCDCG^3', title: 'Japan Conference on Discrete and Computational Geometry, Graphs, and Games', formerIds: ['JCDCG-3', 'JCDCG3']}]
   ['sigspatial', {acronym: 'SIGSPATIAL', title: 'ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems'}]
   ['ucnc', {acronym: 'UCNC', title: 'International Conference on Unconventional Computation and Natural Computation'}]
 ])
@@ -607,11 +625,10 @@ convertCatalog := (records) ->
   for [groupId, series] of seriesById
     editions := [...series.editions.entries()].sort(([a], [b]) => a.localeCompare(b, 'en', {numeric: true}))
     latest := (editions.findLast(([key]) => /^\d{4}/.test(key)) ?? editions.at(-1))[1]
-    {acronym, title} := seriesNames.get(groupId) ?? {
+    {acronym, title, id = acronym, formerIds: retainedIds = []} := seriesNames.get(groupId) ?? {
       acronym: latest.acronym
       title: latest.title.replace(/^\d+(?:st|nd|rd|th)\s+(?:Annual\s+)?/i, '')
     }
-    id := acronym
     filename := seriesFilename(id).toUpperCase()
     if ids.has(id) || filenames.has(filename)
       throw new Error(`Series ID or filename collision for ${id}.`)
@@ -619,7 +636,8 @@ convertCatalog := (records) ->
     filenames.add(filename)
     series.id = id
     entry := {id, acronym, title}
-    formerIds := [...series.acronyms].filter((oldId) => oldId.toUpperCase() !== id.toUpperCase())
+    currentIds := new Set([id.toUpperCase(), acronym.toUpperCase()])
+    formerIds := [...new Set([...retainedIds, ...series.acronyms])].filter((oldId) => !currentIds.has(oldId.toUpperCase()))
     if formerIds.length
       entry.formerIds = formerIds.sort()
     if notes := seriesNotes.get(id)

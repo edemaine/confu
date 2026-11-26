@@ -1,10 +1,1241 @@
 id: DISC
 acronym: DISC
 title: International Symposium on Distributed Computing
+formerIds:
+  - WDAG
 topics:
   - algorithms
   - theory
 editions:
+  1985:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms on Graphs
+    location: Ottawa, Canada
+    links:
+      - type: source
+        url: https://www.vldb.org/dblp/db/conf/wdag/index.html
+  1987:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms on Graphs
+    when:
+      start: 1987-07-08
+      end: 1987-07-10
+    location: Amsterdam, The Netherlands
+    links:
+      - type: source
+        url: https://www.vldb.org/dblp/db/conf/wdag/index.html
+      - url: https://link.springer.com/book/10.1007/BFb0019789
+        type: proceedings
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-39239-2/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 29
+  1989:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms
+    when:
+      start: 1989-09-26
+      end: 1989-09-28
+    location: Nice, France
+    links:
+      - type: source
+        url: https://www.vldb.org/dblp/db/conf/wdag/index.html
+      - url: https://link.springer.com/book/10.1007/3-540-51687-5
+        type: proceedings
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-46750-2/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 73
+            accepted: 26
+        notes:
+          - The preface reports more than 80 submissions, of which 73 arrived before the deadline.
+  1990:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms
+    when:
+      start: 1990-09-24
+      end: 1990-09-26
+    location: Serra Alimini, near Otranto, Italy
+    links:
+      - type: source
+        url: https://www.vldb.org/dblp/db/conf/wdag/index.html
+      - url: https://link.springer.com/book/10.1007/3-540-54099-7
+        type: proceedings
+  1991:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms
+    when:
+      start: 1991-10-07
+      end: 1991-10-09
+    location: Delphi, Greece
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wdag1991/index.html
+      - url: https://link.springer.com/book/10.1007/BFb0022433
+        type: proceedings
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-46789-2/1
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: P. Spirakis
+        - name: S. Toueg
+        - name: Y. Afek
+        - name: V. Hadzilacos
+        - name: J. van Leeuwen
+        - name: N. Santoro
+        - name: P.M.B. Vitányi
+        - name: D. Dolev
+        - name: A. Itai
+        - name: F. Mattern
+        - name: M. Yung
+        - name: C. Dwork
+        - name: S. Kutten
+        - name: B. Sanders
+        - name: S. Zaks
+        - name: L. Kirousis
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 23
+        notes:
+          - The preface reports about 50 on-time submissions.
+  1992:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms
+    when:
+      start: 1992-11-02
+      end: 1992-11-04
+    location: Haifa, Israel
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wdag1992/index.html
+      - url: https://link.springer.com/book/10.1007/3-540-56188-9
+        type: proceedings
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-47484-5/1
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: A. Segall
+        - name: S. Zaks
+        - name: L. Bougé
+        - name: D. Dolev
+        - name: S. Kutten
+        - name: M. Merritt
+        - name: N. Santoro
+        - name: A. Schiper
+        - name: P. Spirakis
+        - name: G. Tel
+        - name: S. Toueg
+        - name: J. Welch
+        - name: J. Tamari
+        - name: A. Avior
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 38
+            accepted: 24
+  1993:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms
+    when:
+      start: 1993-09-27
+      end: 1993-09-29
+    location: Lausanne, Switzerland
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wdag1993/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-57271-6
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-48029-7/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 72
+            accepted: 22
+    committees:
+      program:
+        - name: André Schiper
+          role: chair
+        - name: D. Dolev
+        - name: M. Herlihy
+        - name: G. Le Lann
+        - name: K. Marzullo
+        - name: F. Mattern
+        - name: M. Merritt
+        - name: M. Raynal
+        - name: P. Spirakis
+        - name: J. van Leeuwen
+        - name: J. Welch
+        - name: S. Zaks
+  1994:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms
+    when:
+      start: 1994-09-29
+      end: 1994-10-01
+    location: Terschelling, The Netherlands
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wdag1994/mirror/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/BFb0020419
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-48799-9/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 52
+            accepted: 23
+    committees:
+      program:
+        - name: J. Anderson
+        - name: A. Bar-Noy
+        - name: O. Babaoglu
+        - name: F. Chin
+        - name: B. Charron-Bost
+        - name: I. Gopal
+        - name: M. Herlihy
+        - name: A. Israeli
+        - name: S. Kutten
+        - name: S. Mullender
+        - name: G. Neiger
+        - name: G. Tel
+        - name: P. Vitanyi
+        - name: D. Dolev
+        - name: F. Mattern
+        - name: N. Santoro
+        - name: A. Schiper
+        - name: P. Spirakis
+        - name: R. Tan
+        - name: S. Toueg
+        - name: S. Zaks
+  1995:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms
+    when:
+      start: 1995-09-13
+      end: 1995-09-15
+    location: Le Mont-Saint-Michel, France
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wdag1995/mirror/
+      - url: https://link.springer.com/book/10.1007/BFb0022134
+        type: proceedings
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-44783-2/1
+        type: source
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: M. Ahamad
+        - name: J. Beauquier
+        - name: J. Brzezinski
+        - name: I. Cidon
+        - name: D. Dolev
+        - name: J.M. Helary
+          role: chair
+        - name: P. Jayanti
+        - name: G. Le Lann
+        - name: K. Marzullo
+        - name: T. Masuzawa
+        - name: M. Raynal
+          role: chair
+        - name: A. Schiper
+        - name: A. Singh
+        - name: G. Tel
+        - name: S. Zaks
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 48
+            accepted: 18
+  1996:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms
+    when:
+      start: 1996-10-09
+      end: 1996-10-11
+    location: Bologna, Italy
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wdag1996/mirror/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-61769-8
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-70679-3/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 75
+            accepted: 21
+  1997:
+    acronym: WDAG
+    title: International Workshop on Distributed Algorithms
+    when:
+      start: 1997-09-24
+      end: 1997-09-26
+    location: Saarbrücken, Germany
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wdag1997/mirror/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/BFb0030669
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-69600-1/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 59
+            accepted: 20
+  1998:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 1998-09-24
+      end: 1998-09-26
+    location: Andros, Greece
+    links:
+      - type: website
+        url: https://www.disc-conference.org/disc1998/mirror/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/BFb0056467
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-49693-9/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 87
+            accepted: 28
+    committees:
+      program:
+        - name: Yair Amir
+        - name: Tushar Chandra
+        - name: Bernadette Charron-Bost
+        - name: Alfredo de Santis
+        - name: Faith Fich
+        - name: Ajei Gopal
+        - name: Yuh-Jzer Joung
+  1999:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 1999-09-27
+      end: 1999-09-29
+    location: Bratislava, Slovakia
+    links:
+      - type: website
+        url: https://www.disc-conference.org/disc1999/mirror/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-48169-9
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-48169-0/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 60
+            accepted: 23
+          brief-announcement:
+            submitted: 15
+            accepted: 4
+  2000:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2000-10-04
+      end: 2000-10-06
+    location: Toledo, Spain
+    links:
+      - type: website
+        url: https://www.disc-conference.org/disc2000/mirror/
+      - url: https://link.springer.com/book/10.1007/3-540-40026-5
+        type: proceedings
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-40026-4/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 23
+        notes:
+          - The preface reports more than 100 submissions.
+    committees:
+      program:
+        - name: Rida Bazzi
+        - name: Ajoy Datta
+        - name: Peter Dickman
+        - name: Paola Flocchini
+        - name: Maurice Herlihy
+          role: chair
+        - name: Lisa Higham
+        - name: Christos Kaklamanis
+        - name: Idit Keidar
+        - name: Michael Merritt
+        - name: Enrico Nardelli
+        - name: Luis Rodrigues
+        - name: Peter Ruzicka
+        - name: Assaf Schuster
+        - name: Mark Tuttle
+        - name: Roger Wattenhofer
+        - name: Jennifer Welch
+        - name: Peter Widmayer
+        - name: Outside Referees
+        - name: Nancy Amato
+        - name: Tal Anker
+        - name: Hagit Attiya
+        - name: Amotz Bar-Noy
+        - name: Ioannis Caragiannis
+        - name: Srinivas Chari
+        - name: Gregory Chockler
+        - name: Giorgio Delzanno
+        - name: Adriano Di Pasquale
+        - name: Dulce Domingos
+        - name: Wayne Eberly
+        - name: Michael Factor
+        - name: Fabio Fioravanti
+        - name: Michele Flammini
+        - name: Luca Forlizzi
+        - name: Maria Gradinariu
+        - name: Michael Greenwald
+        - name: Rachid Hadid
+        - name: Colette Johnen
+        - name: Yuh-Jzer Joung
+        - name: Shmuel Katz
+        - name: Jalal Kawash
+        - name: Roger Khazan
+        - name: Zhiying Liang
+        - name: Carl Livadas
+        - name: Victor Luchangco
+        - name: Frederic Magniette
+        - name: Giovanna Melideo
+        - name: Mark Moir
+        - name: Henry Muccini
+        - name: Evi Papaioannou
+        - name: Andrzej Pelc
+        - name: Franck Petit
+        - name: Benny Pinkas
+        - name: Guido Proietti
+        - name: Sergio Rajsbaum
+        - name: Michel Raynal
+        - name: Ohad Rodeh
+        - name: Alessandro Roncato
+        - name: Fabrizio Rossi
+        - name: Eric Ruppert
+        - name: Nicola Santoro
+        - name: David Semé
+        - name: Alex Shvartsman
+        - name: Ioannis Stamatiou
+        - name: Jeremy Sussman
+        - name: Sébastien Tixeuil
+        - name: Gil Utard
+        - name: Vincent Villain
+  2001:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2001-10-03
+      end: 2001-10-05
+    location: Lisbon, Portugal
+    links:
+      - type: source
+        url: https://www.vldb.org/dblp/db/conf/wdag/index.html
+      - url: https://link.springer.com/book/10.1007/3-540-45414-4
+        type: proceedings
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-45414-4/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 70
+            accepted: 23
+    committees:
+      program:
+        - name: Marcos K. Aguilera
+        - name: Mark Moir
+        - name: Lorenzo Alvisi
+        - name: Stephane Perennes
+        - name: Hagit Attiya
+        - name: Benny Pinkas
+        - name: Shlomi Dolev
+        - name: Ulrich Schmid
+        - name: Tamar Eilam
+        - name: Philippas Tsigas
+        - name: Amr El-Abbadi
+        - name: Jennifer Welch
+          role: chair
+        - name: Panagiota Fatourou
+        - name: Pierre Wolper
+        - name: John Mellor-Crummey
+        - name: Outside Referees
+        - name: Adnan Agbaria
+        - name: Fred Annexstein
+        - name: Ken Arnold
+        - name: Joshua Auerbach
+        - name: Zvi Avidor
+        - name: Sumeer Bhola
+        - name: Vita Bortnikov
+        - name: B. Charron-Bost
+        - name: Wei Chen
+        - name: Murat Demirbas
+        - name: J. Durand-Lose
+        - name: Shimon Even
+        - name: Alan Fekete
+        - name: Guillaume Fertin
+        - name: Faith Fich
+        - name: Arie Fouren
+        - name: Roy Friedman
+        - name: Eli Gafni
+        - name: Juan Garay
+        - name: Cyril Gavoille
+        - name: German Goldszmidt
+        - name: Abhishek Gupta
+        - name: Indranil Gupta
+        - name: Vassos Hadzilacos
+        - name: Maurice Herlihy
+        - name: S. T. Huang
+        - name: Colette Johnen
+        - name: Michael Kalantar
+        - name: Idit Keidar
+        - name: Roger Khazan
+        - name: Ami Litman
+        - name: Keith Marzullo
+        - name: Marios Mavronicolas
+        - name: Giovanna Melideo
+        - name: Mikhail Nesterenko
+        - name: Ronit Nosenson
+        - name: Rafail Ostrovsky
+        - name: M. Paramasivam
+        - name: Boaz Patt-Shamir
+        - name: Andrzej Pelc
+        - name: Eric Ruppert
+        - name: André Schiper
+        - name: Peter Sewell
+        - name: Nir Shavit
+        - name: Alex Shvartsman
+        - name: Cormac J. Sreenan
+        - name: Rob Strom
+        - name: Tami Tamir
+        - name: Mark Tuttle
+        - name: John Valois
+        - name: Roman Vitenberg
+        - name: Avishai Wool
+  2002:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2002-10-28
+      end: 2002-10-30
+    location: Toulouse, France
+    links:
+      - type: website
+        url: https://www.disc-conference.org/disc2002/mirror/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-36108-1
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-36108-4/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 76
+            accepted: 24
+    committees:
+      program:
+        - name: Gustavo Alonso
+        - name: Roberto Baldoni
+        - name: Dave Bakken
+        - name: Paul Ezhilchelvan
+        - name: Christof Fetzer
+        - name: Faith Fich
+        - name: Roy Friedman
+        - name: Juan A. Garay
+        - name: Yuh-Jzer Joung
+        - name: Nancy Lynch
+        - name: Dahlia Malkhi
+          role: chair
+        - name: Michael Merritt
+        - name: Dan Raz
+        - name: Robbert van Renesse
+        - name: Gadi Taubenfeld
+        - name: Masafumi Yamashita
+  2003:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2003-10-01
+      end: 2003-10-03
+    location: Sorrento, Italy
+    links:
+      - type: website
+        url: https://link.springer.com/book/10.1007/b13831
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-39989-6/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 91
+            accepted: 25
+    committees:
+      program:
+        - name: Hagit Attiya
+        - name: Bernadette Charron-Bost
+        - name: Angela Demke Brown
+        - name: Roberto De Prisco
+        - name: Danny Dolev
+        - name: Faith Ellen Fich
+          role: chair
+        - name: Rachid Guerraoui
+        - name: Lisa Higham
+        - name: Colette Johnen
+        - name: David Peleg
+        - name: Eric Ruppert
+        - name: Nir Shavit
+        - name: Ion Stoica
+        - name: Amin Vahdat
+  2004:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2004-10-04
+      end: 2004-10-07
+    location: Amsterdam, The Netherlands
+    links:
+      - type: website
+        url: http://disc.epfl.ch
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b101206
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-30186-8/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 142
+            accepted: 31
+    committees:
+      program:
+        - name: Mustaque Ahamad
+        - name: Lorenzo Alvisi
+        - name: James Anderson
+        - name: Paul Attie
+        - name: Ozalp Babaoglu
+        - name: Carole Delporte
+        - name: Shlomi Dolev
+        - name: Pierre Fraigniaud
+        - name: Felix Gaertner
+        - name: Maurice Herlihy
+        - name: Nancy Lynch
+        - name: Michael Merritt
+        - name: Achour Mostefaoui
+        - name: Mike Reiter
+        - name: Robbert van Renesse
+        - name: Luis Rodrigues
+        - name: Paul Spirakis
+        - name: Philippas Tsigas
+        - name: Paul Vitányi
+        - name: Roman Vitenberg
+  2005:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2005-09-26
+      end: 2005-09-29
+    location: Kraków, Poland
+    links:
+      - type: website
+        url: https://link.springer.com/book/10.1007/11561927
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-32075-3/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 162
+            accepted: 32
+          brief-announcement:
+            submitted: 30
+            accepted: 14
+    committees:
+      program:
+        - name: Lenore Cowen
+        - name: Panagiota Fatourou
+        - name: Hugues Fauconnier
+        - name: Pierre Fraigniaud
+        - name: Roy Friedman
+        - name: Yuh-Jzer Joung
+        - name: Dariusz Kowalski
+        - name: Victor Luchangco
+        - name: Maged Michael
+        - name: David Peleg
+        - name: Greg Plaxton
+        - name: Sergio Rajsbaum
+        - name: Sylvia Ratnasamy
+        - name: Nicola Santoro
+        - name: Sebastiano Vigna
+        - name: Jennifer Welch
+  2006:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2006-09-18
+      end: 2006-09-20
+    location: Stockholm, Sweden
+    links:
+      - type: website
+        url: https://www.disc-conference.org/disc2006/mirror/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11864219
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-44627-9/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 145
+            accepted: 35
+          brief-announcement:
+            submitted: 26
+            accepted: 13
+    committees:
+      program:
+        - name: Lenka Carr-Motyckova
+        - name: Shlomi Dolev
+        - name: Christof Fetzer
+        - name: Tim Harris
+        - name: Maurice Herlihy
+        - name: Jaap-Henk Hoepman
+        - name: Prasad Jayanti
+        - name: Dariusz Kowalski
+        - name: Danny Krizanc
+        - name: Fabian Kuhn
+        - name: Nancy Lynch
+        - name: Anna Lysyanskaya
+        - name: Petros Maniatis
+        - name: Mark Moir
+        - name: Marina Papatriantafilou
+        - name: Andrzej Pelc
+        - name: Michel Raynal
+        - name: André Schiper
+        - name: Gadi Taubenfeld
+        - name: Sébastien Tixeuil
+        - name: Frits Vaandrager
+  2007:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2007-09-24
+      end: 2007-09-26
+    location: Lemesos, Cyprus
+    links:
+      - type: source
+        url: https://www.vldb.org/dblp/db/conf/wdag/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-75142-7
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-75142-7/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 100
+            accepted: 32
+    committees:
+      program:
+        - name: James Aspnes
+        - name: Reuven Cohen
+        - name: Sajal Das
+        - name: Paola Flocchini
+        - name: Eli Gafni
+        - name: Cyril Gavoille
+        - name: Chryssis Georgiou
+        - name: Amir Herzberg
+        - name: Alex Kesselman
+        - name: Rastislav Královič
+        - name: Zvi Lotker
+        - name: Marios Mavronicolas
+        - name: Michael Merritt
+        - name: Thomas Moscibroda
+        - name: Achour Mostefaoui
+        - name: Andrzej Pelc
+        - name: Michael Reiter
+        - name: Eric Ruppert
+        - name: Arun Somani
+        - name: Paul Spirakis
+        - name: Sam Toueg
+        - name: Jennifer Welch
+        - name: Udi Wieder
+        - name: Masafumi Yamashita
+  2008:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2008-09-22
+      end: 2008-09-24
+    location: Arcachon, France
+    links:
+      - type: website
+        url: https://www.disc-conference.org/disc2008/mirror/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-87779-0
+      - url: https://link.springer.com/content/pdf/bfm:978-3-540-87779-0/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 101
+            accepted: 33
+    committees:
+      program:
+        - name: James Anderson
+        - name: Cyril Gavoille
+        - name: Chryssis Georgiou
+        - name: Phil Gibbons
+        - name: Seth Gilbert
+        - name: Tim Harris
+        - name: Danny Hendler
+        - name: Dariusz Kowalski
+        - name: Amos Korman
+        - name: Shay Kutten
+        - name: Marios Mavronicolas
+        - name: Michel Raynal
+        - name: Luis Rodrigues
+        - name: Tami Tamir
+        - name: Gadi Taubenfeld
+        - name: Sébastien Tixeuil
+        - name: Philippas Tsigas
+        - name: Mark Tuttle
+        - name: Roger Wattenhofer
+        - name: Haifeng Yu
+        - name: Nicolas Hanusse
+        - name: David Ilcinkas
+        - name: Ralf Klasing
+        - name: Michael Montassier
+        - name: Akka Zemmari
+        - name: Sergio Rajsbaum
+  2009:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2009-09-23
+      end: 2009-09-25
+    location: Elche, Spain
+    links:
+      - type: source
+        url: https://www.vldb.org/dblp/db/conf/wdag/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-04355-0
+      - url: https://link.springer.com/content/pdf/bfm:978-3-642-04355-0/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 116
+            accepted: 33
+          brief-announcement:
+            submitted: 5
+        breakdown:
+          - label: brief announcements accepted
+            count: 15
+    committees:
+      program:
+        - name: Ittai Abraham
+        - name: Yehuda Afek
+        - name: Marcos K. Aguilera
+        - name: James Aspnes
+        - name: Christian Cachin
+        - name: Gregory V. Chockler
+        - name: Carole Delporte-Gallet
+        - name: Pascal Felber
+        - name: Seth Gilbert
+        - name: Danny Hendler
+        - name: Ricardo Jiménez-Peris
+        - name: Idit Keidar
+          role: chair
+        - name: Zvi Lotker
+        - name: Thomas Moscibroda
+        - name: David Peleg
+        - name: Eric Ruppert
+        - name: Elad M. Schiller
+        - name: Mark R. Tuttle
+        - name: Robbert van Renesse
+        - name: Jay J. Wylie
+        - name: Lidong Zhou
+  2010:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2010-09-13
+      end: 2010-09-15
+    location: Cambridge, MA, USA
+    links:
+      - type: website
+        url: https://link.springer.com/book/10.1007/978-3-642-15763-9
+      - url: https://link.springer.com/content/pdf/bfm:978-3-642-15763-9/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 135
+            accepted: 32
+    committees:
+      program:
+        - name: Nancy Lynch
+        - name: Alexander Shvartsman
+        - name: Marcos K. Aguilera
+        - name: Soma Chaudhuri
+        - name: Bogdan Chlebus
+        - name: Gregory Chockler
+        - name: Rui Fan
+        - name: Pascal Felber
+        - name: Paola Flocchini
+        - name: Pierre Fraigniaud
+        - name: Petr Kuznetsov
+        - name: Dariusz Kowalski
+        - name: Fabian Kuhn
+        - name: Victor Luchangco
+        - name: Yoram Moses
+        - name: Peter Musial
+        - name: Michel Raynal
+        - name: Andrea Richa
+        - name: Paul Spirakis
+        - name: Robbert van Renesse
+        - name: Jennifer Welch
+        - name: Shmuel Zaks
+  2011:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2011-09-20
+      end: 2011-09-22
+    location: Rome, Italy
+    links:
+      - type: website
+        url: https://link.springer.com/book/10.1007/978-3-642-24100-0
+      - url: https://link.springer.com/content/pdf/bfm:978-3-642-24100-0/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 136
+            accepted: 31
+    committees:
+      program:
+        - name: David Peleg
+        - name: Marcos K. Aguilera
+        - name: Roberto Baldoni
+        - name: Konstantin Busch
+        - name: Keren Censor-Hillel
+        - name: Ioannis Chatzigiannakis
+        - name: Danny Dolev
+        - name: Faith Ellen
+        - name: Yuval Emek
+        - name: Sándor Fekete
+        - name: Luisa Gargano
+        - name: Maurice Herlihy
+        - name: David Ilcinkas
+        - name: Anne-Marie Kermarrec
+        - name: Adrian Kosowski
+        - name: Toshimitsu Masuzawa
+        - name: Gopal Pandurangan
+        - name: Maria Potop-Butucaru
+        - name: Michael Spear
+        - name: Philipp Woelfel
+  2012:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2012-10-16
+      end: 2012-10-18
+    location: Salvador de Bahia, Brazil
+    links:
+      - type: website
+        url: http://www.lasid.ufba.br/disc2012/view/index.php
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-33651-5
+      - url: https://link.springer.com/content/pdf/bfm:978-3-642-33651-5/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 112
+            accepted: 27
+          brief-announcement:
+            submitted: 7
+        breakdown:
+          - label: brief announcements accepted
+            count: 24
+    committees:
+      program:
+        - name: Marcos K. Aguilera
+        - name: Lorenzo Alvisi
+        - name: James Aspnes
+        - name: Hagit Attiya
+        - name: Shlomi Dolev
+        - name: Faith Ellen
+        - name: Yuval Emek
+        - name: Rui Fan
+        - name: Paola Flocchini
+        - name: Felix Freiling
+        - name: Cyril Gavoille
+        - name: Seth Gilbert
+        - name: Fabíola Greve
+        - name: Flavio Junqueira
+        - name: Petr Kuznetsov
+        - name: Christoph Lenzen
+        - name: Toshimitsu Masuzawa
+        - name: Boaz Patt-Shamir
+        - name: Andrzej Pelc
+        - name: Michel Raynal
+        - name: Eric Ruppert
+        - name: André Schiper
+        - name: Nir Shavit
+        - name: Neeraj Suri
+        - name: Philippas Tsigas
+        - name: Jennifer Welch
+        - name: Shmuel Zaks
+        - name: Piotr Zieliński
+  2013:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2013-10-14
+      end: 2013-10-18
+    location: Jerusalem, Israel
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2013/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-41527-2
+      - url: https://link.springer.com/content/pdf/bfm:978-3-642-41527-2/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 142
+            accepted: 37
+    committees:
+      program:
+        - name: Yehuda Afek
+        - name: Ittai Abraham
+        - name: Dan Alistarh
+        - name: Chen Avin
+        - name: Anat Bremler-Barr
+        - name: Xavier Defago
+        - name: Michael Elkin
+        - name: Yuval Emek
+        - name: Pascal Felber
+        - name: Pierre Fraigniaud
+        - name: Juan Garay
+        - name: Maurice Herlihy
+        - name: Adrian Kosowski
+        - name: Victor Luchangco
+        - name: Dahlia Malkhi
+        - name: Rotem Oshman
+        - name: Dmitri Perelman
+        - name: Yvonne Anne Pignolet
+        - name: Michel Raynal
+        - name: Andrea Richa
+        - name: Alexander A. Shvartsman
+        - name: Michael Spear
+        - name: Jukka Suomela
+        - name: Corentin Travers
+        - name: Jennifer Welch
+        - name: Masafumi Yamashita
+  2014:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2014-10-12
+      end: 2014-10-15
+    location: Austin, TX, USA
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2014/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-45174-8
+      - url: https://link.springer.com/content/pdf/bfm:978-3-662-45174-8/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 151
+            accepted: 36
+          brief-announcement:
+            submitted: 9
+        breakdown:
+          - label: brief announcements accepted
+            count: 18
+        notes:
+          - Two accepted regular submissions were merged, yielding 35 regular papers.
+    committees:
+      program:
+        - name: Fabian Kuhn
+        - name: James Aspnes
+        - name: Hagit Attiya
+        - name: Chen Avin
+        - name: Shiri Chechik
+        - name: Faith Ellen
+        - name: Vijay Garg
+        - name: George Giakkoupis
+        - name: Seth Gilbert
+        - name: Rachid Guerraoui
+        - name: Bernhard Haeupler
+        - name: Danny Hendler
+        - name: Majid Khabbazian
+        - name: Christoph Lenzen
+        - name: Victor Luchangco
+        - name: Dahlia Malkhi
+        - name: Thomas Moscibroda
+        - name: Yoram Moses
+        - name: Danupon Nanongkai
+        - name: Andrzej Pelc
+        - name: Jared Saia
+        - name: Thomas Sauerwald
+        - name: Christian Schindelhauer
+        - name: Boaz Patt-Shamir
+        - name: Jukka Suomela
+        - name: Sébastien Tixeuil
+  2015:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2015-10-07
+      end: 2015-10-09
+    location: Tokyo, Japan
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2015/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-48653-5
+      - url: https://link.springer.com/content/pdf/bfm:978-3-662-48653-5/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 136
+            accepted: 42
+          brief-announcement:
+            submitted: 7
+    committees:
+      program:
+        - name: Yoram Moses
+        - name: Marcos K. Aguilera
+        - name: Dan Alistarh
+        - name: Lorenzo Alvisi
+        - name: Francois Bonnet
+        - name: Armando Castañeda
+        - name: Gregory Chockler
+        - name: Royal Holloway
+        - name: Xavier Defago
+        - name: Danny Dolev
+        - name: Michael Elkin
+        - name: Nate Foster
+        - name: Pierre Fraigniaud
+        - name: Juan Garay
+        - name: Cyril Gavoille
+        - name: Maurice Herlihy
+        - name: Taisuke Izumi
+        - name: Prasad Jayanti
+        - name: Amos Korman
+        - name: Petr Kuznetsov
+        - name: Telecom ParisTech
+        - name: Zvi Lotker
+        - name: Nancy Lynch
+        - name: Maged Michael
+        - name: Adam Morrison
+        - name: Achour Mostefaoui
+        - name: Danupon Nanongkai
+        - name: Rotem Oshman
+        - name: Noam Rinetzky
+        - name: Ulrich Schmid
+        - name: Yukiko Yamauchi
+        - name: Haifeng Yu
+        - name: Moti Yung
+  2016:
+    title: International Symposium on Distributed Computing
+    when:
+      start: 2016-09-27
+      end: 2016-09-29
+    location: Paris, France
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2016/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-53426-7
+      - url: https://link.springer.com/content/pdf/bfm:978-3-662-53426-7/1
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 132
+            accepted: 32
+          brief-announcement:
+            submitted: 13
+        breakdown:
+          - label: brief announcements accepted
+            count: 10
+    committees:
+      program:
+        - name: Silvia Bonomi
+        - name: Carole Delporte-Gallet
+        - name: Swan Dubois
+        - name: Michael Elkin
+        - name: Panagiota Fatourou
+        - name: Pascal Felber
+        - name: Paola Flocchini
+        - name: Cyril Gavoille
+        - name: Chryssis Georgiou
+        - name: Seth Gilbert
+        - name: Emmanuel Godard
+        - name: Vincent Gramoli
+        - name: Rachid Guerraoui
+        - name: Magnús M. Halldórsson
+        - name: David Ilcinkas
+        - name: Matthew P. Johnson
+        - name: Christoph Lenzen
+        - name: Toshimitsu Masuzawa
+        - name: Mikhail Nesterenko
+        - name: Paolo Penna
+        - name: Luís Rodrigues
+        - name: Elad Michael Schiller
+        - name: Johannes Schneider
+        - name: Christian Sommer
+        - name: Jennifer L. Welch
+        - name: Philipp Woelfel
   2017:
     title: 31st International Symposium on Distributed Computing
     deadlines:
@@ -29,3 +1260,655 @@ editions:
     links:
       - type: website
         url: http://www.disc-conference.org/2017/
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2017/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-91
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2017.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 160
+            accepted: 39
+          brief-announcement:
+            submitted: 11
+            accepted: 4
+        breakdown:
+          - label: brief announcements accepted
+            count: 19
+        notes:
+          - The committee selected 39 regular submissions for 37 presentations.
+    committees:
+      program:
+        - name: Andréa W. Richa
+        - name: Marcos K. Aguilera
+        - name: Dan Alistarh
+        - name: James Aspnes
+        - name: Rida Bazzi
+        - name: Borzoo Bonakdarpour
+        - name: Christian Cachin
+        - name: Andrea Clementi
+        - name: Andrzej Czygrinow
+        - name: Oksana Denysyuk
+        - name: Pure Storage
+        - name: David Doty
+        - name: Alon Efrat
+        - name: Yuval Emek
+        - name: Sándor Fekete
+        - name: Jeremy Fineman
+        - name: Pierre Fraigniaud
+        - name: Mohsen Ghaffari
+        - name: George Giakkoupis
+        - name: Seth Gilbert
+        - name: Olga Goussevskaia
+        - name: Rachid Guerraoui
+        - name: Fabian Kuhn
+        - name: Dahlia Malkhi
+        - name: Rotem Oshman
+        - name: Boaz Patt-Shamir
+        - name: Maria Potop-Butucaru
+        - name: Rajmohan Rajaraman
+        - name: Nicola Santoro
+        - name: Christian Scheideler
+        - name: Stefan Schmid
+        - name: David Soloveichik
+        - name: Aravind Srinivasan
+        - name: Jukka Suomela
+        - name: Shang-Hua Teng
+        - name: Nitin Vaidya
+        - name: Jennifer Welch
+        - name: Yukiko Yamauchi
+  2018:
+    title: 32nd International Symposium on Distributed Computing
+    when:
+      start: 2018-10-15
+      end: 2018-10-19
+    location: New Orleans, USA
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2018/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-121
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2018.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 161
+            accepted: 38
+          brief-announcement:
+            submitted: 4
+            accepted: 1
+        breakdown:
+          - label: brief announcements accepted
+            count: 11
+    committees:
+      program:
+        - name: Ulrich Schmid
+          role: chair
+        - name: Ittai Abraham
+        - name: Marcos K. Aguilera
+        - name: Dan Alistarh
+        - name: Hagit Attiya
+        - name: Janna Burman
+        - name: U. Paris-Sud
+        - name: Christian Cachin
+        - name: Gregory Chockler
+        - name: Guy Even
+        - name: Tel Aviv U.
+        - name: Pierre Fraigniaud
+        - name: Mohsen Ghaffari
+        - name: Seth Gilbert
+        - name: Robert Gmyr
+        - name: Emmanuel Godard
+        - name: Aix-Marseille U.
+        - name: Bernhard Haeupler
+        - name: Petr Kuznetsov
+        - name: Telecom ParisTech
+        - name: Silvio Lattanzi
+        - name: Christoph Lenzen
+        - name: Marios Mavronicolas
+        - name: Sayan Mitra
+        - name: Yoram Moses
+        - name: Achour Mostefaoui
+        - name: Gopal Pandurangan
+        - name: Rafael Pass
+        - name: Cornell Tech
+        - name: Andrzej Pelc
+        - name: Rajmohan Rajaraman
+        - name: Northeastern U.
+        - name: Sergio Rajsbaum
+        - name: Binoy Ravindran
+        - name: Virginia Tech
+        - name: Andréa W. Richa
+        - name: Arizona State U.
+        - name: Peter Robinson
+        - name: McMaster U.
+        - name: Nicola Santoro
+        - name: Carleton U.
+        - name: Stefan Schmid
+        - name: Pierre Sens
+        - name: Sorbonne U.
+        - name: Gokarna Sharma
+        - name: Kent State U.
+        - name: Jukka Suomela
+        - name: Nitin Vaidya
+        - name: Jennifer Welch
+        - name: Josef Widder
+        - name: Haifeng Yu
+  2019:
+    title: 33rd International Symposium on Distributed Computing
+    when:
+      start: 2019-10-14
+      end: 2019-10-18
+    location: Budapest, Hungary
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2019/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-146
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2019.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 145
+            accepted: 34
+          brief-announcement:
+            submitted: 25
+            accepted: 15
+        notes:
+          - Brief announcement submissions include 12 invited revisions of regular submissions. Four regular submissions were withdrawn.
+    committees:
+      program:
+        - name: Jukka Suomela
+          role: chair
+        - name: Dan Alistarh
+        - name: Leonid Barenboim
+        - name: Petra Berenbrink
+        - name: Janna Burman
+        - name: Keren Censor-Hillel
+        - name: Shiri Chechik
+        - name: Colin Cooper
+        - name: Jurek Czyzowicz
+        - name: Carole Delporte-Gallet
+        - name: Shlomi Dolev
+        - name: Robert Elsaesser
+        - name: Antonio Fernandez Anta
+        - name: Vijay K. Garg
+        - name: George Giakkoupis
+        - name: Seth Gilbert
+        - name: Wojciech Golab
+        - name: Rachid Guerraoui
+        - name: Magnus M. Halldorsson
+        - name: Keijo Heljanko
+        - name: Mark Jelasity
+        - name: Tomasz Jurdzinski
+        - name: Dariusz Kowalski
+        - name: Christoph Lenzen
+        - name: Gopal Pandurangan
+        - name: Merav Parter
+        - name: Sriram V. Pemmaraju
+        - name: Maria Potop-Butucaru
+        - name: Sergio Rajsbaum
+        - name: Binoy Ravindran
+        - name: Virginia Tech
+        - name: Andrea W. Richa
+        - name: Peter Robinson
+        - name: Eric Ruppert
+        - name: Stefan Schmid
+        - name: Michael Spear
+        - name: Alexander Spiegelman
+        - name: Jara Uitto
+        - name: Yukiko Yamauchi
+  2020:
+    title: 34th International Symposium on Distributed Computing
+    when:
+      start: 2020-10-12
+      end: 2020-10-16
+    location: Online
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2020/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-179
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2020.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 170
+            accepted: 39
+          brief-announcement:
+            submitted: 15
+        breakdown:
+          - label: brief announcements accepted
+            count: 15
+    committees:
+      program:
+        - name: Hagit Attiya
+          role: chair
+        - name: James Aspnes
+        - name: Leonid Barenboim
+        - name: Petra Berenbrink
+        - name: Armando Castañeda
+        - name: Keren Censor-Hillel
+        - name: Tudor David
+        - name: Carole Delporte-Gallet
+        - name: David Doty
+        - name: Aleksandar Dragojevic
+        - name: Constantin Enea
+        - name: Matthias Fitzi
+        - name: Paola Flocchini
+        - name: Sebastian Forster
+        - name: Luisa Gargano
+        - name: Eric Goubault
+        - name: Guy Gueta
+        - name: Joe Izraelevitz
+        - name: Anne-Marie Kermarrec
+        - name: Alex Kogan
+        - name: Dariusz R. Kowalski
+        - name: Moti Medina
+        - name: Alessia Milani
+        - name: Adam Morrison
+        - name: Lata Narayanan
+        - name: Thomas Nowak
+        - name: Dominik Pająk
+        - name: Boaz Patt-Shamir
+        - name: Andrzej Pelc
+        - name: Christian Scheideler
+        - name: Jennifer Welch
+        - name: Moti Yung
+  2021:
+    title: 35th International Symposium on Distributed Computing
+    when:
+      start: 2021-10-04
+      end: 2021-10-08
+    location: Online
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2021
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-209
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 135
+        breakdown:
+          - label: regular papers published
+            count: 40
+          - label: brief announcements published
+            count: 21
+    committees:
+      program:
+        - name: Seth Gilbert
+          role: chair
+        - name: Antonio Fernández Anta
+        - name: Ittai Abraham
+        - name: Dan Alistarh
+        - name: Naama Ben David
+        - name: Michael A. Bender
+        - name: Gregory Chockler
+        - name: Michael Dinitz
+        - name: Michal Dory
+        - name: Yuval Emek
+        - name: Rachid Guerraoui
+        - name: Diksha Gupta
+        - name: Maurice Herlihy
+        - name: Prasad Jayanti
+        - name: Alex Kogan
+        - name: Christoph Lenzen
+        - name: Alessia Milani
+        - name: Dennis Olivetti
+        - name: Rotem Oshman
+        - name: Ami Paz
+        - name: Franck Petit
+        - name: Peter Robinson
+        - name: Gregory Schwartzman
+        - name: Michael L. Scott
+        - name: Ilya Sergey
+        - name: Hsin-Hao Su
+        - name: Lili Su
+        - name: Lewis Tseng
+        - name: Jara Uitto
+        - name: Jennifer Welch
+        - name: Maxwell Young
+        - name: Leqi Zhu
+  2022:
+    title: 36th International Symposium on Distributed Computing
+    when:
+      start: 2022-10-25
+      end: 2022-10-27
+    location: Augusta, Georgia, USA
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2022
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-246
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2022.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 117
+            accepted: 34
+          brief-announcement:
+            submitted: 2
+        breakdown:
+          - label: brief announcements accepted
+            count: 15
+    committees:
+      program:
+        - name: Christian Scheideler
+          role: chair
+        - name: John Augustine
+        - name: Naama Ben David
+        - name: Borzoo Bonakdarpour
+        - name: Marthe Bonamy
+        - name: Christian Cachin
+        - name: Artur Czumaj
+        - name: Joshua Daymude
+        - name: Michal Dory
+        - name: Robert Elsässer
+        - name: Laurent Feuilloley
+        - name: Michele Flammini
+        - name: Paola Flocchini
+        - name: Davide Frey
+        - name: Luisa Gargano
+        - name: Magnús M. Halldórsson
+        - name: Mohammad Taghi Hajiaghayi
+        - name: Alex Kogan
+        - name: Shay Kutten
+        - name: Thomas Locher
+        - name: Victor Luchangco
+        - name: Yannic Maus
+        - name: Othon Michail
+        - name: Boaz Patt-Shamir
+        - name: David Peleg
+        - name: Maria Potop-Butucaru
+        - name: Sergio Rajsbaum
+        - name: Peter Robinson
+        - name: Jared Saia
+        - name: Stefan Schmid
+        - name: Gokarna Sharma
+        - name: Jukka Suomela
+        - name: Yukiko Yamauchi
+        - name: Haifeng Yu
+  2023:
+    title: 37th International Symposium on Distributed Computing
+    when:
+      start: 2023-10-10
+      end: 2023-10-12
+    location: L'Aquila, Italy
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2023
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-281
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2023.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 125
+            accepted: 34
+          brief-announcement:
+            submitted: 14
+        breakdown:
+          - label: brief announcements accepted
+            count: 13
+    committees:
+      program:
+        - name: Rotem Oshman
+        - name: Carole Delporte-Gallet
+        - name: Corentin Travers
+        - name: Fabian Kuhn
+        - name: Gillat Kol
+        - name: Gregory Chockler
+        - name: Guy Goren
+        - name: Jara Uitto
+        - name: Jennifer Welch
+        - name: Juho Hirvonen
+        - name: Kunal Agrawal
+        - name: Laurent Feuilloley
+        - name: Manuela Fischer
+        - name: Mark Moir
+        - name: Maurice Herlihy
+        - name: Nicola Santoro
+        - name: Oded Naor
+        - name: Orr Fischer
+        - name: Paul G. Spirakis
+        - name: Pedro Montealegre
+        - name: Petr Kuznetsov
+        - name: Petra Berenbrink
+        - name: Rafael Pass
+        - name: Rati Gelashvili
+        - name: Rob Johnson
+        - name: Siddhartha Visveswara Jayanti
+        - name: Tania Lorido Botran
+        - name: Wojciech Golab
+        - name: Zarko Milosevic
+  2024:
+    title: 38th International Symposium on Distributed Computing
+    when:
+      start: 2024-10-28
+      end: 2024-11-01
+    location: Madrid, Spain
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2024
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-319
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 170
+            accepted: 39
+          brief-announcement:
+            submitted: 9
+            accepted: 2
+        breakdown:
+          - label: brief announcements accepted
+            count: 16
+    committees:
+      program:
+        - name: Dan Alistarh
+        - name: Ittai Abraham
+        - name: Vitaly Aksenov
+        - name: Hagit Attiya
+        - name: Georgia Avarikioti
+        - name: Naama Ben-David
+        - name: Janna Burman
+        - name: Armando Castañeda
+        - name: Yi-Jun Chang
+        - name: Bogdan Chlebus
+        - name: Shir Cohen
+        - name: Varsha Dani
+        - name: Peter Davies-Peck
+        - name: Laxman Dhulipala
+        - name: Michal Dory
+        - name: Faith Ellen
+        - name: Manuela Fischer
+        - name: George Giakkoupis
+        - name: Seth Gilbert
+        - name: Alexey Gotsman
+        - name: Siddhartha Visveswara Jayanti
+        - name: Mohsen Lesani
+        - name: Julian Loss
+        - name: Yannic Maus
+        - name: Darya Melnyk
+        - name: Alessia Milani
+        - name: Giorgi Nadiradze
+        - name: Dennis Olivetti
+        - name: Rotem Oshman
+        - name: Peter Robinson
+        - name: Joel Rybicki
+        - name: Jared Saia
+        - name: Thomas Sauerwald
+        - name: Christian Scheideler
+        - name: Stefan Schmid
+        - name: Lili Su
+        - name: Jukka Suomela
+        - name: Marko Vukolic
+        - name: Leqi Zhu
+  2025:
+    title: 39th International Symposium on Distributed Computing
+    when:
+      start: 2025-10-27
+      end: 2025-10-31
+    location: Berlin, Germany
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2025
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-356
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 141
+            accepted: 43
+          brief-announcement:
+            submitted: 7
+            accepted: 2
+        breakdown:
+          - label: brief announcements accepted
+            count: 23
+    committees:
+      program:
+        - name: Dariusz Kowalski
+        - name: Alkida Balliu
+        - name: Silvia Bonomi
+        - name: Sebastian Brandt
+        - name: Costas Busch
+        - name: Gregory Chockler
+        - name: Gianluca De Marco
+        - name: Shlomi Dolev
+        - name: Yuval Emek
+        - name: Antonio Fernandez Anta
+        - name: Paweł Garncarek
+        - name: Ran Gelles
+        - name: Chryssis Georgiou
+        - name: Alexey Gotsman
+        - name: Rachid Guerraoui
+        - name: Damien Imbs
+        - name: Marek Klonowski
+        - name: Alex Kogan
+        - name: Shay Kutten
+        - name: Jakub Łącki
+        - name: Yannic Maus
+        - name: Othon Michail
+        - name: Avery Miller
+        - name: William K. Moses Jr.
+        - name: Junya Nakamura
+        - name: Ruslan Nikolaev
+        - name: Penn State
+        - name: Harumichi Nishimura
+        - name: Jan Olkowski
+        - name: Dominik Pająk
+        - name: Gopal Pandurangan
+        - name: Boaz Patt-Shamir
+        - name: Matthieu Perrin
+        - name: Maria Potop-Butucaru
+        - name: Tomasz Radzik
+        - name: Joel Rybicki
+        - name: Thomas Sauerwald
+        - name: Gokarna Sharma
+        - name: Igor Walukiewicz
+        - name: Philipp Woelfel
+        - name: Xiaoming Sun
+        - name: Michelle Yeo
+        - name: Luca Zanolini
+  2026:
+    title: 40th International Symposium on Distributed Computing
+    when:
+      start: 2026-11-09
+      end: 2026-11-13
+    location: Rome, Italy
+    links:
+      - type: website
+        url: https://www.disc-conference.org/wp/disc2026/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-397
+      - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.0
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          regular:
+            submitted: 207
+            accepted: 54
+          brief-announcement:
+            submitted: 20
+            accepted: 7
+        breakdown:
+          - label: brief announcements accepted
+            count: 12
+    committees:
+      program:
+        - name: Keren Censor-Hillel
+        - name: James Aspnes
+        - name: Naama Ben-David
+        - name: Christian Cachin
+        - name: Armando Castañeda
+        - name: Peter Davies-Peck
+        - name: Michal Dory
+        - name: Fabien Dufoulon
+        - name: Constantin Enea
+        - name: Jeremy Fineman
+        - name: Leszek Antoni Gąsieniec
+        - name: Ran Gelles
+        - name: George Giakkouipis
+        - name: Seth Gilbert
+        - name: Wojciech Golab
+        - name: Alexey Gotsman
+        - name: Danny Hendler
+        - name: Taisuke Izumi
+        - name: Siddhartha Jayanti
+        - name: Tomasz Jurdzinski
+        - name: Petr Kuznetsov
+        - name: Telecom Paris
+        - name: Quanquan Liu
+        - name: Thomas Locher
+        - name: Giuliano Losa
+        - name: Darya Melnyk
+        - name: Alessia Milani
+        - name: Shreyas Pai
+        - name: Boaz Patt-Shamir
+        - name: Ivan Rapaport
+        - name: Andrea W. Richa
+        - name: Peter Robinson
+        - name: Joel Rybicki
+        - name: Christian Scheideler
+        - name: Lili Su
+        - name: Jukka Suomela
+        - name: François Taïani
+        - name: Andrei Tonkikh
+        - name: Jennifer Welch
+        - name: Philipp Woelfel
+        - name: Michelle Yeo
+        - name: Leqi Zhu
