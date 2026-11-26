@@ -1,9 +1,285 @@
 id: Complexity
 acronym: Complexity
-title: IEEE Conference on Computational Complexity
+title: Computational Complexity Conference
 topics:
   - complexity
 editions:
+  1986:
+    title: 1st Structure in Complexity Theory Conference
+    location: Berkeley, California, USA
+    when:
+      start: 1986-06-02
+      end: 1986-06-05
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#1st%20Structures
+        label: Conference history
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-16486-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-39825-7/1
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Ron Book
+          role: member
+        - name: Juris Hartmanis
+          role: member
+        - name: Harry Lewis
+          role: member
+        - name: Ken McAloon
+          role: member
+        - name: Michael Sipser
+          role: member
+        - name: Peter van Emde Boas
+          role: member
+        - name: Paul Young
+          role: member
+        - name: Alan Selman
+          role: co-chair
+        - name: Stephen Mahaney
+          role: co-chair
+    counts:
+      submissions:
+        overall:
+          submitted: 59
+          accepted: 25
+  1987:
+    title: 2nd Structure in Complexity Theory Conference
+    location: Ithaca, New York, USA
+    when:
+      start: 1987-06-16
+      end: 1987-06-19
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#2nd%20Structures
+        label: Conference history
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/10319238/proceeding
+    committees:
+      program:
+        - name: Stephen Mahaney
+          role: chair
+  1988:
+    title: 3rd Structure in Complexity Theory Conference
+    location: Washington, D.C., USA
+    when:
+      start: 1988-06-14
+      end: 1988-06-17
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#3rd%20Structures
+        label: Conference history
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=209
+    committees:
+      program:
+        - name: Juris Hartmanis
+          role: chair
+  1989:
+    title: 4th Structure in Complexity Theory Conference
+    location: Eugene, Oregon, USA
+    when:
+      start: 1989-06-19
+      end: 1989-06-22
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#4th%20Structures
+        label: Conference history
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=250
+    committees:
+      program:
+        - name: Paul Young
+          role: chair
+  1990:
+    title: 5th Structure in Complexity Theory Conference
+    location: Barcelona, Spain
+    when:
+      start: 1990-07-08
+      end: 1990-07-11
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#5th%20Structures
+        label: Conference history
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=476
+    committees:
+      program:
+        - name: Alan Selman
+          role: chair
+  1991:
+    title: 6th Structure in Complexity Theory Conference
+    location: Chicago, Illinois, USA
+    when:
+      start: 1991-06-30
+      end: 1991-07-03
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#6th%20Structures
+        label: Conference history
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=364
+    committees:
+      program:
+        - name: Neil Immerman
+          role: chair
+  1992:
+    title: 7th Structure in Complexity Theory Conference
+    location: Boston, Massachusetts, USA
+    when:
+      start: 1992-06-22
+      end: 1992-06-25
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#7th%20Structures
+        label: Conference history
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=430
+    committees:
+      program:
+        - name: Timothy Long
+          role: chair
+  1993:
+    title: 8th Structure in Complexity Theory Conference
+    location: San Diego, California, USA
+    when:
+      start: 1993-05-18
+      end: 1993-05-21
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#8th%20Structures
+        label: Conference history
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=920
+    committees:
+      program:
+        - name: Steven Homer
+          role: chair
+  1994:
+    title: 9th Structure in Complexity Theory Conference
+    location: Amsterdam, The Netherlands
+    when:
+      start: 1994-06-28
+      end: 1994-07-01
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#9th%20Structures
+        label: Conference history
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=967
+    committees:
+      program:
+        - name: Uwe Schöning
+          role: chair
+  1995:
+    title: 10th Structure in Complexity Theory Conference
+    location: Minneapolis, Minnesota, USA
+    when:
+      start: 1995-06-19
+      end: 1995-06-22
+    acronym: Structures
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#10th%20Structures
+        label: Conference history
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=3938
+    committees:
+      program:
+        - name: Eric Allender
+          role: chair
+  1996:
+    title: 11th IEEE Conference on Computational Complexity
+    location: Philadelphia, Pennsylvania, USA
+    when:
+      start: 1996-05-24
+      end: 1996-05-27
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#11th%20CCC
+        label: Conference history
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=3765
+    committees:
+      program:
+        - name: Jin-Yi Cai
+          role: chair
+  1997:
+    title: 12th IEEE Conference on Computational Complexity
+    location: Ulm, Germany
+    when:
+      start: 1997-06-24
+      end: 1997-06-27
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#12th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/1997/cfp.pdf
+      - type: program
+        url: https://computationalcomplexity.org/Archive/1997/program.pdf
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4843
+    committees:
+      program:
+        - name: Harry Buhrman
+          role: member
+        - name: Pierluigi Crescenzi
+          role: member
+        - name: Georg Gottlob
+          role: member
+        - name: Toniann Pitassi
+          role: member
+        - name: Ran Raz
+          role: member
+        - name: Miklos Santha
+          role: member
+        - name: Klaus Wagner
+          role: member
+        - name: José Balcázar
+          role: chair
+    deadlines:
+      - milestone: submission
+        at: 1996-12-04
+      - milestone: notification
+        at: 1997-02-15
+      - milestone: camera-ready
+        at: 1997-04-04
+  1998:
+    title: 13th IEEE Conference on Computational Complexity
+    location: Buffalo, New York, USA
+    when:
+      start: 1998-06-15
+      end: 1998-06-18
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#13th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/1998/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/1998/program.pdf
+      - type: website
+        url: https://computationalcomplexity.org/Archive/1998/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5641
+    committees:
+      program:
+        - name: Joan Feigenbaum
+          role: chair
   1999:
     title: 14th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -16,10 +292,24 @@ editions:
     links:
       - type: website
         url: http://sigact.acm.org/~compl99/Complexity99.html
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#14th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/1999/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/1999/program.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6217
     relationships:
       - type: part-of
         series: FCRC
         edition: 1999
+    acronym: CCC
+    committees:
+      program:
+        - name: Lance Fortnow
+          role: chair
   2000:
     title: 15th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -37,10 +327,24 @@ editions:
       - type: website
         url: http://computationalcomplexity.org
         label: Series website
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#15th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2000/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2000/program.pdf
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6911
     plenary:
       - name: Paul Beame
       - name: Russell Impagliazzo
       - name: Luca Trevisan
+    acronym: CCC
+    committees:
+      program:
+        - name: Pavel Pudlák
+          role: chair
   2001:
     title: 16th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -58,6 +362,20 @@ editions:
       - type: website
         url: http://computationalcomplexity.org
         label: Series website
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#16th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2001/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2001/program.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7429
+    acronym: CCC
+    committees:
+      program:
+        - name: Madhu Sudan
+          role: chair
   2002:
     title: 17th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -77,6 +395,22 @@ editions:
       - type: website
         url: http://computationalcomplexity.org
         label: Series website
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#17th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2002/cfp.pdf
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2002/program.pdf
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2002/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7872
+    acronym: CCC
+    committees:
+      program:
+        - name: Anne Condon
+          role: chair
   2003:
     title: 18th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -96,10 +430,52 @@ editions:
       - type: website
         url: http://computationalcomplexity.org
         label: Series website
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#18th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2003/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2003/program.pdf
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2003/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8614
+      - type: source
+        url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2003%20Aarhus/Accepted.html
+        label: Accepted papers
     plenary:
       - name: Manindra Agrawal
       - name: Rod Downey
       - name: Johan Hastad
+    acronym: CCC
+    committees:
+      program:
+        - name: Harry Buhrman
+          role: chair
+          affiliation: CWI and U. of Amsterdam
+        - name: David Barrington
+          affiliation: U. of Massachusetts
+        - name: Maria Luisa Bonet
+          affiliation: UPC Barcelona
+        - name: Oded Goldreich
+          affiliation: Weizmann Institute of Science
+        - name: Johan Hĺstad
+          affiliation: Royal Institute of Technology, Stockholm
+        - name: Steve Homer
+          affiliation: Boston U.
+        - name: Ilan Newman
+          affiliation: Haifa U.
+        - name: Marcus Schaefer
+          affiliation: DePaul U.
+        - name: Gábor Tardos
+          affiliation: Rényi Institute, Budapest
+        - name: Nikolai Vereshchagin
+          affiliation: Moscow State U.
+    counts:
+      submissions:
+        overall:
+          accepted: 29
   2004:
     title: 19th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -115,6 +491,41 @@ editions:
       - type: website
         url: http://computationalcomplexity.org
         label: Series website
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#19th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2004/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2004/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2004/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=9188
+      - type: source
+        url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2004%20Amherst/Accepted.html
+        label: Accepted papers
+    acronym: CCC
+    committees:
+      program:
+        - name: Eric Allender
+          affiliation: Rutgers U.
+        - name: Richard Beigel
+          affiliation: Temple U.
+        - name: Al Borodin
+          affiliation: U. of Toronto
+        - name: Shafi Goldwasser
+          affiliation: MIT
+        - name: Subhash Khot
+          affiliation: Georgia Tech and IAS
+        - name: Steven Rudich
+          affiliation: CMU
+        - name: Chris Umans
+          affiliation: Caltech
+    counts:
+      submissions:
+        overall:
+          accepted: 30
   2005:
     title: 20th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -131,8 +542,45 @@ editions:
         url: http://www.almaden.ibm.com/software/theory/CCC05/
       - type: website
         url: http://facweb.cs.depaul.edu/jrogers/complexity/Archive/2005%20San%20Jose/cfp.htm
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#20th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2005/cfp.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=9851
+      - type: source
+        url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2005%20San%20Jose/Accepted.html
+        label: Accepted papers
     plenary:
       - name: Manuel Blum
+    acronym: CCC
+    committees:
+      program:
+        - name: Scott Aaronson
+          affiliation: IAS
+        - name: Maria Bonet
+          affiliation: Universidad Politécnica de Cataluńa
+        - name: Irit Dinur
+          affiliation: UC Berkeley and Hebrew University
+        - name: Anna Gal
+          affiliation: UT Austin
+        - name: Dieter van Melkebeek
+          affiliation: U. of Wisconsin
+        - name: Peter Bro Miltersen
+          affiliation: U. of Aarhus
+        - name: Ryan O'Donnell
+          affiliation: Microsoft
+        - name: Oded Regev
+          affiliation: Tel Aviv University
+        - name: Ronitt Rubinfeld
+          affiliation: MIT
+        - name: Luca Trevisan
+          affiliation: (chair), UC Berkeley
+    counts:
+      submissions:
+        overall:
+          accepted: 30
   2006:
     title: 21st Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -152,9 +600,50 @@ editions:
       - type: website
         url: http://computationalcomplexity.org
         label: Series website
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#21st%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2006/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2006/program.pdf
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2006/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=11039
+      - type: source
+        url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2006%20Prague/Accepted.html
+        label: Accepted papers
     plenary:
       - name: Pavel Pudlák
       - name: Avi Wigderson
+    acronym: CCC
+    committees:
+      program:
+        - name: Manindra Agarwal
+          affiliation: (chair), IIT Kanpur
+        - name: Andris Ambainis
+          affiliation: U. of Waterloo
+        - name: V. Arvind
+          affiliation: Institute of Math. Sci.
+        - name: Venkatesan Guruswami
+          affiliation: U. of Washington
+        - name: John Hitchcock
+          affiliation: U. of Wyoming
+        - name: Valentine Kabanets
+          affiliation: Simon Fraser U.
+        - name: Pierre McKenzie
+          affiliation: U. of Montréal
+        - name: Jaikumar Radhakrishnan
+          affiliation: TIFR
+        - name: Madhu Sudan
+          affiliation: MIT
+        - name: Jacobo Torán
+          affiliation: U. Ulm
+    counts:
+      submissions:
+        overall:
+          accepted: 28
   2007:
     title: 22nd Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -174,23 +663,52 @@ editions:
       - type: website
         url: http://computationalcomplexity.org
         label: Series website
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#22nd%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2007/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2007/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2007/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4262736
+      - type: source
+        url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2007%20San%20Diego/Accepted.html
+        label: Accepted papers
     committees:
       program:
         - name: Rodney Downey
+          affiliation: Victoria U. of Wellington
         - name: Subhash Khot
+          affiliation: Georgia Tech
         - name: Adam Klivans
+          affiliation: U. of Texas, Austin
         - name: Jack Lutz
+          affiliation: Iowa State U.
         - name: Peter Bro Miltersen
+          affiliation: (chair), U. of Aarhus
           role: chair
         - name: Toniann Pitassi
+          affiliation: U. of Toronto
         - name: Ronen Shaltiel
+          affiliation: U. of Haifa
         - name: Mario Szegedy
+          affiliation: Rutgers
         - name: Thomas Thierauf
+          affiliation: Aalen U.
         - name: Andrew Chi-Chih Yao
+          affiliation: Tsinghua U.
     relationships:
       - type: part-of
         series: FCRC
         edition: 2007
+    acronym: CCC
+    counts:
+      submissions:
+        overall:
+          accepted: 30
   2008:
     title: 23rd Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -210,6 +728,49 @@ editions:
       - type: website
         url: http://computationalcomplexity.org
         label: Series website
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#23rd%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2008/cfp.pdf
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2008/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2008/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=4558793
+      - type: source
+        url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2008%20College%20Park/Accepted.html
+        label: Accepted papers
+    acronym: CCC
+    committees:
+      program:
+        - name: Albert Atserias
+          role: member
+        - name: Amit Chakrabarti
+          role: member
+        - name: Uriel Feige
+          role: member
+        - name: Lance Fortnow
+          role: member
+        - name: Yuval Ishai
+          role: member
+        - name: Yael Tauman Kalai
+          role: member
+        - name: Rocco Servedio
+          role: member
+        - name: Osamu Watanabe
+          role: member
+        - name: Ronald de Wolf
+          role: member
+        - name: David Zuckerman
+          role: member
+        - name: Paul Beame
+          role: chair
+    counts:
+      submissions:
+        overall:
+          accepted: 33
   2009:
     title: 24th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -229,11 +790,46 @@ editions:
       - type: website
         url: http://computationalcomplexity.org
         label: Series website
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#24th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2009/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2009/program.pdf
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2009/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5231175
     counts:
       submissions:
         overall:
           submitted: 113
           accepted: 37
+    acronym: CCC
+    committees:
+      program:
+        - name: Harry Buhrman
+          affiliation: CWI and University of Amsterdam
+        - name: Anna Gál
+          affiliation: University of Texas, Austin
+        - name: Oded Goldreich
+          affiliation: Weizmann Institute
+        - name: Johan Håstad
+          role: chair
+          affiliation: KTH, Stockholm
+        - name: Matthias Krause
+          affiliation: University of Mannheim
+        - name: Ryan O'Donnell
+          affiliation: CMU
+        - name: Alexander Razborov
+          affiliation: University of Chicago
+        - name: Oded Regev
+          affiliation: Tel Aviv University
+        - name: Chris Umans
+          affiliation: Caltech
+        - name: Sergey Yekhanin
+          affiliation: Microsoft, Mountain View
   2010:
     title: 25th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -253,6 +849,20 @@ editions:
     links:
       - type: website
         url: http://ccc2010.seas.harvard.edu/
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#25th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2010/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2010/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2010/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5497049
+      - type: source
+        url: https://facweb.cs.depaul.edu/jrogers/complexity/Archive/2010%20Cambridge/accepted.html
+        label: Accepted papers
     relationships:
       - type: before
         series: STOC
@@ -260,6 +870,36 @@ editions:
       - type: concurrent-with
         series: EC
         edition: 2010
+    acronym: CCC
+    committees:
+      program:
+        - name: Sanjeev Arora
+          affiliation: Princeton University
+        - name: Stephen Cook
+          affiliation: University of Toronto
+        - name: Venkatesan Guruswami
+          affiliation: Carnegie-Mellon University
+        - name: Guy Kindler
+          affiliation: Hebrew University
+        - name: Meena Mahajan
+          affiliation: IMSc, Chennai
+        - name: Dieter van Melkebeek
+          role: chair
+          affiliation: University of Wisconsin
+        - name: Omer Reingold
+          affiliation: MSR and Weizmann Institute
+        - name: Amir Shpilka
+          affiliation: Technion
+        - name: Emanuele Viola
+          affiliation: Northeastern University
+        - name: John Watrous
+          affiliation: University of Waterloo
+        - name: Ronald de Wolf
+          affiliation: CWI, Amsterdam
+    counts:
+      submissions:
+        overall:
+          accepted: 25
   2011:
     title: 26th Annual IEEE Conference on Computational Complexity
     deadlines:
@@ -276,6 +916,20 @@ editions:
     links:
       - type: website
         url: http://facweb.cs.depaul.edu/jrogers/complexity/
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#26th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2011/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2011/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2011/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5959244
+      - type: source
+        url: https://computationalcomplexity.org/Archive/2011/accepted.html
+        label: Accepted papers
     committees:
       program:
         - name: Albert Atserias
@@ -305,3 +959,874 @@ editions:
       - type: part-of
         series: FCRC
         edition: 2011
+    acronym: CCC
+    counts:
+      submissions:
+        overall:
+          accepted: 30
+  2012:
+    title: 27th IEEE Conference on Computational Complexity
+    location: Porto, Portugal
+    when:
+      start: 2012-06-26
+      end: 2012-06-29
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#27th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2012/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2012/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2012/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6242817
+      - type: source
+        url: https://www.cs.cmu.edu/~venkatg/ccc2012/CCC12papers.html
+        label: Accepted papers
+    committees:
+      program:
+        - name: Eric Allender
+          affiliation: Rutgers University
+        - name: Boaz Barak
+          affiliation: Microsoft Research New England
+        - name: Irit Dinur
+          affiliation: Weizmann Institute
+        - name: Nicola Galesi
+          affiliation: University of Rome "La Sapienza"
+        - name: Venkatesan Guruswami
+          affiliation: (chair), Carnegie Mellon University
+        - name: Neeraj Kayal
+          affiliation: Microsoft Research India
+        - name: Julia Kempe
+          affiliation: Univ. of Paris 7 and Tel Aviv University
+        - name: Hartmut Klauck
+          affiliation: Nanyang Technological University
+        - name: Rahul Santhanam
+          affiliation: University of Edinburgh
+        - name: Rocco Servedio
+          affiliation: Columbia University
+        - name: Amir Yehudayoff
+          affiliation: Technion
+    counts:
+      submissions:
+        overall:
+          accepted: 34
+  2013:
+    title: 28th IEEE Conference on Computational Complexity
+    location: Stanford, California, USA
+    when:
+      start: 2013-06-05
+      end: 2013-06-07
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#28th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2013/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2013/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2013/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6596469
+    committees:
+      program:
+        - name: Iftach Haitner
+          affiliation: Tel Aviv University
+        - name: Troy Lee
+          affiliation: Centre for Quantum Technologies, Singapore
+        - name: Dana Moshkovitz
+          affiliation: Massachusetts Institute of Technology
+        - name: Jakob Nordström
+          affiliation: KTH Royal Institute of Technology
+        - name: Ryan O'Donnell
+          affiliation: Carnegie Mellon University
+        - name: Ben Reichardt
+          affiliation: University of Southern California
+        - name: Madhu Sudan
+          affiliation: Microsoft Research New England
+        - name: Amnon Ta-Shma
+          affiliation: Tel Aviv University
+        - name: Jacobo Torán
+          affiliation: University of Ulm
+        - name: Chris Umans
+          affiliation: (chair) California Institute of Technology
+        - name: Emanuele Viola
+          affiliation: Northeastern University
+    counts:
+      submissions:
+        breakdown:
+          - label: proceedings papers listed in the program
+            count: 26
+  2014:
+    title: 29th IEEE Conference on Computational Complexity
+    location: Vancouver, British Columbia, Canada
+    when:
+      start: 2014-06-11
+      end: 2014-06-13
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#29th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2014/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2014/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2014/local.html
+      - type: proceedings
+        url: http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6875457
+    committees:
+      program:
+        - name: Paul Beame
+          affiliation: University of Washington
+        - name: Lance Fortnow
+          affiliation: Georgia Institute of Technology
+        - name: Elena Grigorescu
+          affiliation: Purdue University
+        - name: Yuval Ishai
+          affiliation: Technion
+        - name: Shachar Lovett
+          affiliation: University of California, San Diego
+        - name: Michael Saks
+          affiliation: (chair), Rutgers University
+        - name: Alexander Sherstov
+          affiliation: University of California, Los Angeles
+        - name: Srikanth Srinivasan
+          affiliation: Indian Institute of Technology, Bombay
+        - name: Madhur Tulsiani
+          affiliation: Toyota Technological Institute at Chicago
+        - name: Ryan Williams
+          affiliation: Stanford University
+        - name: Ronald de Wolf
+          affiliation: CWI and University of Amsterdam
+    counts:
+      submissions:
+        breakdown:
+          - label: proceedings papers listed in the program
+            count: 28
+  2015:
+    title: 30th Computational Complexity Conference
+    location: Portland, Oregon, USA
+    when:
+      start: 2015-06-17
+      end: 2015-06-19
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#30th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2015/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2015/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2015/local.html
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-939897-81-1
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-33
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2015.i
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Andris Ambainis
+          affiliation: University of Latvia
+        - name: Andrej Bogdanov
+          affiliation: Chinese University of Hong Kong
+        - name: Andrew Drucker
+          affiliation: University of Edinburgh
+        - name: Zeev Dvir
+          affiliation: Princeton University
+        - name: Parikshit Gopalan
+          affiliation: Microsoft
+        - name: Johan Håstad
+          affiliation: KTH, Stockholm
+        - name: Russell Impagliazzo
+          affiliation: University of California, San Diego
+        - name: Prasad Raghavendra
+          affiliation: University of California, Berkeley
+        - name: Ran Raz
+          affiliation: Weizmann Institute & IAS
+        - name: Shubhangi Saraf
+          affiliation: Rutgers University
+        - name: David Zuckerman
+          affiliation: (chair), University of Texas at Austin
+    counts:
+      submissions:
+        overall:
+          submitted: 110
+          accepted: 30
+  2016:
+    title: 31st Computational Complexity Conference
+    location: Tokyo, Japan
+    when:
+      start: 2016-05-29
+      end: 2016-06-01
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#31st%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2016/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2016/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2016/fullsite/index.html
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-008-8
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-50
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol050-ccc2016/LIPIcs.CCC.2016.0/LIPIcs.CCC.2016.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Anindya De
+          affiliation: Northwestern University
+        - name: Prahladh Harsha
+          affiliation: Tata Institute of Fundamental Research
+        - name: Neeraj Kayal
+          affiliation: Microsoft Research
+        - name: Jakob Nordström
+          affiliation: KTH Royal Institute of Technology
+        - name: Toniann Pitassi
+          affiliation: University of Toronto
+        - name: Anup Rao
+          affiliation: University of Washington
+        - name: Ran Raz
+          affiliation: (chair), Weizmann Institute & Institute for Advanced Study
+        - name: David Steurer
+          affiliation: Cornell University
+        - name: Thomas Vidick
+          affiliation: California Institute of Technology
+        - name: Amir Yehudayoff
+          affiliation: Technion
+        - name: Sergey Yekhanin
+          affiliation: Microsoft Research
+    counts:
+      submissions:
+        overall:
+          submitted: 91
+          accepted: 34
+  2017:
+    title: 32nd Computational Complexity Conference
+    location: Riga, Latvia
+    when:
+      start: 2017-07-06
+      end: 2017-07-09
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#32nd%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2017/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2017/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2017/fullsite/index.html
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-040-8
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-79
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol079-ccc2017/LIPIcs.CCC.2017.0/LIPIcs.CCC.2017.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Ryan O'Donnell
+          role: chair
+          affiliation: Carnegie Mellon University
+        - name: Manindra Agrawal
+          affiliation: IIT Kanpur
+        - name: Eli Ben-Sasson
+          affiliation: Technion
+        - name: Amit Chakrabarti
+          affiliation: Dartmouth College
+        - name: Kai-Min Chung
+          affiliation: Academia Sinica
+        - name: Dmitry Gavinsky
+          affiliation: Czech Academy of Sciences
+        - name: Joshua Grochow
+          affiliation: University of Colorado, Boulder and the Santa Fe Institute
+        - name: Michal Koucký
+          affiliation: Charles University
+        - name: Shachar Lovett
+          affiliation: UC San Diego
+        - name: Dana Ron
+          affiliation: Tel Aviv University
+        - name: Benjamin Rossman
+          affiliation: University of Toronto
+    counts:
+      submissions:
+        overall:
+          submitted: 98
+          accepted: 33
+  2018:
+    title: 33rd Computational Complexity Conference
+    location: San Diego, California, USA
+    when:
+      start: 2018-06-22
+      end: 2018-06-24
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#33rd%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2018/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2018/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2018/fullsite.html
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-069-9
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-102
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol102-ccc2018/LIPIcs.CCC.2018.0/LIPIcs.CCC.2018.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Eric Allender
+          affiliation: Rutgers
+        - name: Paul Beame
+          affiliation: U. Washington
+        - name: Eric Blais
+          affiliation: U. Waterloo
+        - name: Mark Braverman
+          affiliation: Princeton
+        - name: Michael A. Forbes
+          affiliation: UIUC
+        - name: Shafi Goldwasser
+          affiliation: MIT and Weizmann
+        - name: Rocco Servedio
+          role: chair
+          affiliation: Columbia
+        - name: Srikanth Srinivasan
+          affiliation: IIT Bombay
+        - name: Thomas Thierauf
+          affiliation: Aalen University
+        - name: Madhur Tulsiani
+          affiliation: TTI-Chicago
+        - name: Henry Yuen
+          affiliation: UC Berkeley and U. Toronto
+    counts:
+      submissions:
+        overall:
+          submitted: 74
+          accepted: 28
+  2019:
+    title: 34th Computational Complexity Conference
+    location: New Brunswick, New Jersey, USA
+    when:
+      start: 2019-07-18
+      end: 2019-07-20
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#34th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2019/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2019/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2019/fullsite.html
+      - type: proceedings
+        url: http://www.dagstuhl.de/dagpub/978-3-95977-116-0
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-137
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol137-ccc2019/LIPIcs.CCC.2019.0/LIPIcs.CCC.2019.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Andrej Bogdanov
+          affiliation: Chinese University of Hong Kong
+        - name: Irit Dinur
+          affiliation: Weizmann Institute of Science
+        - name: Yuval Filmus
+          affiliation: Technion - Israel Institute of Technology
+        - name: Pavel Hrubeš
+          affiliation: Czech Academy of Sciences
+        - name: Valentine Kabanets
+          affiliation: Simon Fraser University
+        - name: Gillat Kol
+          affiliation: Princeton University
+        - name: Troy Lee
+          affiliation: University of Technology Sydney
+        - name: Raghu Meka
+          affiliation: University of California at Los Angeles
+        - name: Ramprasad Saptharishi
+          affiliation: Tata Institute of Fundamental Research
+        - name: Amir Shpilka
+          role: chair
+          affiliation: Tel-Aviv University
+        - name: Madhu Sudan
+          affiliation: Harvard University
+    counts:
+      submissions:
+        overall:
+          submitted: 99
+          accepted: 32
+  2020:
+    title: 35th Computational Complexity Conference
+    location: Online
+    when:
+      start: 2020-07-28
+      end: 2020-07-30
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#35th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2020/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2020/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2020/fullsite.html
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-156-6
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-169
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol169-ccc2020/LIPIcs.CCC.2020.0/LIPIcs.CCC.2020.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Per Austrin
+          affiliation: KTH Royal Institute of Technology
+        - name: Zeev Dvir
+          affiliation: Princeton University
+        - name: Prahladh Harsha
+          affiliation: Tata Institute of Fundamental Research
+        - name: Toniann Pitassi
+          affiliation: University of Toronto and IAS
+        - name: Noga Ron-Zewi
+          affiliation: Haifa University
+        - name: Shubhangi Saraf
+          role: chair
+          affiliation: Rutgers University
+        - name: Avishay Tal
+          affiliation: University of California at Berkeley
+        - name: Salil Vadhan
+          affiliation: Harvard University
+        - name: Ryan Williams
+          affiliation: Massachusetts Institute of Technology
+        - name: Ronald de Wolf
+          affiliation: CWI and University of Amsterdam
+        - name: Amir Yehudayoff
+          affiliation: Technion – Israel Institute of Technology
+    counts:
+      submissions:
+        overall:
+          submitted: 101
+          accepted: 38
+  2021:
+    title: 36th Computational Complexity Conference
+    location: Online
+    when:
+      start: 2021-07-20
+      end: 2021-07-22
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#36th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2021/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2021/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2021/fullsite.html
+      - type: proceedings
+        url: https://www.dagstuhl.de/dagpub/978-3-95977-193-1
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-200
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol200-ccc2021/LIPIcs.CCC.2021.0/LIPIcs.CCC.2021.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Arkadev Chattopadhyay
+          affiliation: Tata Institute of Fundamental Research Mumbai
+        - name: Irit Dinur
+          affiliation: Weizmann Institute of Science
+        - name: Yuval Ishai
+          affiliation: Technion
+        - name: Valentine Kabanets
+          role: chair
+          affiliation: Simon Fraser University
+        - name: Swastik Kopparty
+          affiliation: Rutgers University
+        - name: Nutan Limaye
+          affiliation: Indian Institute of Technology Bombay
+        - name: Ryan O'Donnell
+          affiliation: Carnegie Mellon University
+        - name: Igor Carboni Oliveira
+          affiliation: University of Warwick
+        - name: Alexander Razborov
+          affiliation: University of Chicago/Steklov Institute
+        - name: Barna Saha
+          affiliation: University of California Berkeley
+        - name: Emanuele Viola
+          affiliation: Northeastern University
+        - name: Henry Yuen
+          affiliation: University of Toronto/Columbia University
+    counts:
+      submissions:
+        overall:
+          submitted: 116
+          accepted: 41
+  2022:
+    title: 37th Computational Complexity Conference
+    location: Philadelphia, Pennsylvania, USA
+    when:
+      start: 2022-07-20
+      end: 2022-07-23
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#37th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2022/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2022/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2022/fullsite.html
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-234
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol234-ccc2022/LIPIcs.CCC.2022.0/LIPIcs.CCC.2022.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Benny Applebaum
+          affiliation: Tel Aviv University
+        - name: Eshan Chattopadhyay
+          affiliation: Cornell University
+        - name: Gil Cohen
+          affiliation: Tel Aviv University
+        - name: Johan Håstad
+          affiliation: KTH
+        - name: Antonina Kolokolova
+          affiliation: Memorial University of Newfoundland
+        - name: Pravesh Kothari
+          affiliation: CMU
+        - name: Mrinal Kumar
+          affiliation: IIT Bombay
+        - name: Marvin Kunnemann
+          affiliation: ETH Zurich
+        - name: Shachar Lovett
+          role: chair
+          affiliation: UC San Diego
+        - name: Nitin Saxena
+          affiliation: IIT Kanpur
+        - name: Osamu Watanabe
+          affiliation: Tokyo Institute of Technology
+        - name: John Wright
+          affiliation: UT Austin
+    counts:
+      submissions:
+        overall:
+          submitted: 89
+          accepted: 38
+  2023:
+    title: 38th Computational Complexity Conference
+    location: Warwick, UK
+    when:
+      start: 2023-07-18
+      end: 2023-07-20
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#38th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2023/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2023/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2023/fullsite.html
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2023
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-264
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol264-ccc2023/LIPIcs.CCC.2023.0/LIPIcs.CCC.2023.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Eli Ben-Sasson
+          affiliation: StarkWare
+        - name: Andrej Bogdanov
+          affiliation: Chinese University of Hong Kong (until Jan 2023) and University of Ottawa (after Jan 2023)
+        - name: Lijie Chen
+          affiliation: UC Berkeley
+        - name: Alex Bredariol Grilo
+          affiliation: LIP6 (CNRS/Sorbonne Université)
+        - name: Mika Göös
+          affiliation: EPFL
+        - name: William Hoza
+          affiliation: Simons Institute for the Theory of Computing
+        - name: Susanna F. de Rezende
+          affiliation: Lund University
+        - name: Neeraj Kayal
+          affiliation: Microsoft Research India
+        - name: Tali Kaufmann
+          affiliation: Bar-Ilan University
+        - name: François Le Gall
+          affiliation: Nagoya University
+        - name: Raghu Meka
+          affiliation: UCLA
+        - name: Amnon Ta-Shma
+          role: chair
+          affiliation: Tel-Aviv University
+    counts:
+      submissions:
+        overall:
+          submitted: 74
+          accepted: 36
+  2024:
+    title: 39th Computational Complexity Conference
+    location: Ann Arbor, Michigan, USA
+    when:
+      start: 2024-07-22
+      end: 2024-07-25
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#39th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2024/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2024/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2024/fullsite.html
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2024
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-300
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol300-ccc2024/LIPIcs.CCC.2024.0/LIPIcs.CCC.2024.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Scott Aaronson
+          affiliation: University of Texas at Austin
+        - name: Marshall Ball
+          affiliation: New York University
+        - name: Mark Bun
+          affiliation: Boston University
+        - name: Dean Doron
+          affiliation: Ben-Gurion University
+        - name: Ankit Garg
+          affiliation: Microsoft Research India
+        - name: Alexander Golovnev
+          affiliation: Georgetown University
+        - name: Troy Lee
+          affiliation: University of Technology Sydney
+        - name: Robert Robere
+          affiliation: McGill University
+        - name: Noga Ron-Zewi
+          affiliation: University of Haifa
+        - name: Rahul Santhanam
+          role: chair
+          affiliation: University of Oxford
+        - name: Srikanth Srinivasan
+          affiliation: Copenhagen University and University of Aarhus and IIT Bombay
+        - name: Madhu Sudan
+          affiliation: Harvard University
+        - name: Iddo Tzameret
+          affiliation: Imperial College London
+    counts:
+      submissions:
+        overall:
+          submitted: 105
+          accepted: 36
+  2025:
+    title: 40th Computational Complexity Conference
+    location: Toronto, Canada
+    when:
+      start: 2025-08-05
+      end: 2025-08-08
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#40th%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2025/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2025/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2025/index.html
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2025
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-339
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol339-ccc2025/LIPIcs.CCC.2025.0/LIPIcs.CCC.2025.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Paul Beame
+          affiliation: University of Washington
+        - name: Anna Gál
+          affiliation: University of Teas at Austin
+        - name: Sumegha Garg
+          affiliation: Rutgers University
+        - name: Joshua Grochow
+          affiliation: University of Colorado Boulder
+        - name: Shuichi Hirahara
+          affiliation: National Institute of Informatics
+        - name: Holger Dell
+          affiliation: Goethe-Universität Frankfurt and IT University of Copenhagen
+        - name: Igor Carboni Oliveira
+          affiliation: University of Warwick
+        - name: Amir Shpilka
+          affiliation: Tel Aviv University
+        - name: Makrand Sinha
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Srikanth Srinivasan
+          role: chair
+          affiliation: University of Copenhagen and IIT Bombay
+        - name: Avishay Tal
+          affiliation: University of California Berkeley
+        - name: Madhur Tulsiani
+          affiliation: Toyota Technological Institute at Chicago
+    counts:
+      submissions:
+        overall:
+          submitted: 91
+          accepted: 36
+  2026:
+    title: 41st Computational Complexity Conference
+    location: Lisbon, Portugal
+    when:
+      start: 2026-08-03
+      end: 2026-08-06
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#41st%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2026/cfp.html
+      - type: program
+        url: https://computationalcomplexity.org/Archive/2026/program.html
+      - type: website
+        url: https://computationalcomplexity.org/Archive/2026/index.html
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-383
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol383-ccc2026/LIPIcs.CCC.2026.0/LIPIcs.CCC.2026.0.pdf
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Scott Aaronson
+          affiliation: The University of Texas at Austin
+        - name: Mitali Bafna
+          affiliation: University of Washington
+        - name: Lijie Chen
+          affiliation: UC Berkeley
+        - name: Karthik C.S.
+          affiliation: Rutgers University
+        - name: Dean Doron
+          affiliation: Ben-Gurion University
+        - name: Mika Göös
+          affiliation: EPFL
+        - name: Tom Gur
+          affiliation: University of Cambridge
+        - name: Pavel Hrubeš
+          affiliation: Institute of Mathematics, Czech Academy of Sciences
+        - name: Dana Moshkovitz
+          role: chair
+          affiliation: The University of Texas at Austin
+        - name: Jakob Nordström
+          affiliation: University of Copenhagen and Lund University
+        - name: Ben Rossman
+          affiliation: Duke University
+        - name: Makrand Sinha
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Nitin Saxena
+          affiliation: IIT Kanpur
+        - name: Ronald de Wolf
+          affiliation: CWI, University of Amsterdam and Google research
+    counts:
+      submissions:
+        overall:
+          submitted: 124
+          accepted: 42
+  2027:
+    title: 42nd Computational Complexity Conference
+    location: Seattle, Washington, USA
+    when:
+      start: 2027-07-19
+      end: 2027-07-22
+    acronym: CCC
+    links:
+      - type: source
+        url: https://computationalcomplexity.org/conferences.html#42nd%20CCC
+        label: Conference history
+      - type: cfp
+        url: https://computationalcomplexity.org/Archive/2027/cfp.html
+    committees:
+      program:
+        - name: Divesh Aggarwal
+          affiliation: National University of Singapore
+        - name: Amey Bhangale
+          affiliation: University of California, Riverside
+        - name: Bruno Cavalar
+          affiliation: University of Warwick
+        - name: Gil Cohen
+          affiliation: Tel Aviv University
+        - name: Anna Gál
+          affiliation: The University of Texas at Austin
+        - name: Sumegha Garg
+          affiliation: Rutgers University
+        - name: Uma Girish
+          affiliation: University of Toronto
+        - name: William Hoza
+          affiliation: University of Chicago
+        - name: Rahul Ilango
+          affiliation: Institute for Advanced Study
+        - name: Gillat Kol
+          affiliation: Princeton University
+        - name: Swastik Kopparty
+          role: chair
+          affiliation: University of Toronto
+        - name: Nutan Limaye
+          affiliation: IT University of Copenhagen
+        - name: Ian Mertz
+          affiliation: Charles University
+        - name: Dor Minzer
+          affiliation: Massachusetts Institute of Technology
+        - name: Sidhanth Mohanty
+          affiliation: Northwestern University
+        - name: Ashwin Nayak
+          affiliation: University of Waterloo
+        - name: Chinmay Nirkhe
+          affiliation: University of Washington
+        - name: Igor Carboni Oliveira
+          affiliation: University of Warwick
+        - name: Robert Robere
+          affiliation: McGill University
+        - name: Till Tantau
+          affiliation: University of Lübeck
+    deadlines:
+      - milestone: submission
+        at: 2027-02-05T23:59:00-12:00
+        deliverable: paper

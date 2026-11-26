@@ -18,8 +18,18 @@ editions:
     links:
       - type: website
         url: http://www.sc.ehu.es/mathema1/ISAMA99
+      - type: cfp
+        url: https://scholarship.claremont.edu/hmnj/vol1/iss18/15/
+      - type: source
+        url: https://link.springer.com/article/10.1007/s00004-998-0023-z
+        label: Conference report
     notes:
       - Origami is one of the suggested topics
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 64
   2000:
     title: Second Annual Conference of the International Society of the Arts, Mathematics, and Architecture
     when:
@@ -29,9 +39,160 @@ editions:
     links:
       - type: website
         url: http://www.math.albany.edu/isama/2000/
+      - type: website
+        url: https://math.albany.edu/isama/2000/conf.html
+      - type: program
+        url: https://math.albany.edu/isama/2000/prog.html
     notes:
-      - Became [MOSAIC 2000]
+      - The Albany conference took place in June. The earlier Seattle plan became MOSAIC 2000.
+  2002:
+    title: 3rd Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
+    location: Freiburg, Germany
+    links:
+      - type: source
+        url: https://ms.mcmaster.ca/lovric/lovric/pdfs/miroslavlovric_cv.pdf
   2003:
     notes:
-      - See [BRIDGES 2003]
+      - Joint meeting with Bridges, titled Meeting Alhambra.
     topics: []
+    title: 4th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
+    location: Granada, Spain
+    when:
+      start: 2003-07-23
+      end: 2003-07-26
+    links:
+      - type: source
+        url: https://people.eecs.berkeley.edu/~sequin/ART/conferences.html
+      - type: proceedings
+        url: https://archive.bridgesmathart.org/2003/
+        label: Joint ISAMA–Bridges proceedings
+    relationships:
+      - type: concurrent-with
+        series: BRIDGES
+        edition: 2003
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions in the joint proceedings archive
+            count: 95
+  2004:
+    title: 5th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
+    location: DePaul University, Chicago, Illinois, USA
+    when:
+      start: 2004-06-15
+      end: 2004-06-19
+    links:
+      - type: source
+        url: https://people.eecs.berkeley.edu/~sequin/ART/conferences.html
+  2007:
+    title: 6th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
+    location: Texas A&M University, College Station, Texas, USA
+    when:
+      start: 2007-05-18
+      end: 2007-05-21
+    links:
+      - type: proceedings
+        url: https://www.yumpu.com/en/document/view/37276652/may-proc-international-society-for-the-arts-mathematics-and-
+    committees:
+      program:
+        - name: Vinod Srinivasan
+          role: co-chair
+          affiliation: Texas A&M University
+        - name: Reza Sarhangi
+          role: co-chair
+          affiliation: Towson University
+        - name: Mark Clayton
+          role: co-chair
+          affiliation: Texas A&M University
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 24
+          - label: published workshop contributions
+            count: 12
+  2008:
+    title: 7th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
+    location: Universitat Politècnica de València, Valencia, Spain
+    when:
+      start: 2008-06-16
+      end: 2008-06-20
+    links:
+      - type: source
+        url: https://www.groupoids.org.uk/pdffiles/hyperseeingfull.pdf
+    deadlines:
+      - milestone: submission
+        at: 2008-03-01
+        deliverable: paper
+      - milestone: notification
+        at: 2008-04-01
+      - milestone: camera-ready
+        at: 2008-05-01
+  2009:
+    title: 8th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
+    location: University at Albany, Albany, New York, USA
+    when:
+      start: 2009-06-22
+      end: 2009-06-25
+    links:
+      - type: proceedings
+        url: https://www.academia.edu/77380605/Proceedings_of_ISAMA_2009_Eighth_Interdisciplinary_Conference_of_The_International_Society_of_the_Arts_Mathematics_and_Architecture_University_at_Albany_Albany_New_York_June_22_25_2009_
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 22
+    committees:
+      organizing:
+        - name: Ergun Akleman
+        - name: Javier Barrallo
+        - name: Nathaniel Friedman
+        - name: Stephen Luecking
+        - name: John Sullivan
+  2010:
+    title: 9th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
+    location: DePaul University, Chicago, Illinois, USA
+    links:
+      - type: proceedings
+        url: https://www.academia.edu/77380563/Proceedings_of_ISAMA_2010_Ninth_Interdisciplinary_Conference_of_the_International_Society_of_the_Arts_Mathematics_and_Architecture
+    when:
+      start: 2010-06-21
+      end: 2010-06-25
+    committees:
+      organizing:
+        - name: Nathaniel Friedman
+          role: co-chair
+          affiliation: University at Albany
+        - name: Steve Luecking
+          role: co-chair
+          affiliation: DePaul University
+    counts:
+      submissions:
+        breakdown:
+          - label: published contributions
+            count: 24
+  2011:
+    title: 10th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
+    location: Columbia College, Chicago, Illinois, USA
+    when:
+      start: 2011-06-13
+      end: 2011-06-17
+    links:
+      - type: source
+        url: https://doczz.net/doc/1075686/summer--proc.-
+      - type: proceedings
+        url: https://www.lulu.com/shop/ergun-akleman/hyperseeing-summer-2011-bw/ebook/product-1yz2z5rm.html
+        label: Hyperseeing conference proceedings
+      - type: source
+        url: https://people.tamu.edu/~ergun/hyperseeing/index.html
+        label: Hyperseeing archive
+    committees:
+      program:
+        - name: Ergun Akleman
+          role: co-chair
+          affiliation: Texas A&M University
+        - name: Nathaniel Friedman
+          role: co-chair
+          affiliation: University at Albany
+    notes:
+      - The ISAMA conference series concluded with this edition. Its organizers continued with FASE at Shape Modeling International in 2012.
