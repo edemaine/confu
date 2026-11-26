@@ -1,9 +1,262 @@
 id: EC
 acronym: EC
-title: ACM Conference on Electronic Commerce
+title: ACM Conference on Economics and Computation
 topics:
   - commerce
 editions:
+  1999:
+    title: 1st ACM Conference on Electronic Commerce
+    when:
+      start: 1999-11-03
+      end: 1999-11-05
+    location: Denver, CO, USA
+    links:
+      - type: website
+        url: https://web.archive.org/web/20121014184033/http://www.research.ibm.com:80/iac/ec99/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/336992
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/1999
+        label: Bibliographic record
+      - type: source
+        url: https://dblp.org/db/conf/sigecom/sigecom1999.html
+        label: Proceedings table of contents
+    counts:
+      submissions:
+        breakdown:
+          - label: entries in the proceedings
+            count: 21
+  2000:
+    title: 2nd ACM Conference on Electronic Commerce
+    when:
+      start: 2000-10-17
+      end: 2000-10-20
+    location: Minneapolis, MN, USA
+    links:
+      - type: website
+        url: https://web.archive.org/web/20120601124922/http://www.research.ibm.com:80/iac/ec00/
+      - type: proceedings
+        url: https://doi.org/10.1145/352871
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2000
+        label: Bibliographic record
+      - type: source
+        url: https://dblp.org/db/conf/sigecom/sigecom2000.html
+        label: Proceedings table of contents
+    counts:
+      submissions:
+        breakdown:
+          - label: entries in the proceedings
+            count: 29
+  2001:
+    title: 3rd ACM Conference on Electronic Commerce
+    when:
+      start: 2001-10-14
+      end: 2001-10-17
+    location: Hyatt Regency, Tampa, Florida, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec01/
+      - type: proceedings
+        url: https://doi.org/10.1145/501158
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2001
+        label: Bibliographic record
+      - type: source
+        url: https://dblp.org/db/conf/sigecom/sigecom2001.html
+        label: Proceedings table of contents
+    counts:
+      submissions:
+        breakdown:
+          - label: entries in the proceedings
+            count: 35
+    committees:
+      program:
+        - name: Martin Abadi
+        - name: Dan Ariely
+        - name: Erik Brynjolfsson
+        - name: Lorrie Cranor
+        - name: Edward Felten
+        - name: Matthew Franklin
+        - name: Amy Greenwald
+        - name: Andrew Goldberg
+        - name: David Heckerman
+        - name: Jeff Kephart
+        - name: Ronny Kohavi
+        - name: Piero La Mura
+        - name: John Ledyard
+        - name: Daniel Lehmann
+        - name: Daniel Menasce
+        - name: Haim Mendelson
+        - name: Christos Papadimitriou
+        - name: Amir Ronen
+        - name: Scott Shenker
+        - name: Yoav Shoham
+          role: chair
+        - name: Dan Suciu
+        - name: Moshe Vardi
+  2003:
+    title: 4th ACM Conference on Electronic Commerce
+    when:
+      start: 2003-06-09
+      end: 2003-06-12
+    location: San Diego, CA, USA
+    links:
+      - type: website
+        url: https://web.archive.org/web/20170312185552/http://cs.gmu.edu/~menasce/ec03/s/ec03.htm
+      - type: proceedings
+        url: https://doi.org/10.1145/779928
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2003
+        label: Bibliographic record
+      - type: source
+        url: https://dblp.org/db/conf/sigecom/sigecom2003.html
+        label: Proceedings table of contents
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the proceedings
+            count: 21
+          - label: poster papers in the proceedings
+            count: 49
+  2004:
+    title: 5th ACM Conference on Electronic Commerce
+    when:
+      start: 2004-05-17
+      end: 2004-05-20
+    location: New York, NY, USA
+    links:
+      - type: website
+        url: https://web.archive.org/web/20170206064228/http://research.microsoft.com:80/en-us/um/siliconvalley/events/acmec04/
+      - type: proceedings
+        url: https://doi.org/10.1145/988772
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2004
+        label: Bibliographic record
+      - type: source
+        url: https://dblp.org/db/conf/sigecom/sigecom2004.html
+        label: Proceedings table of contents
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the proceedings
+            count: 25
+          - label: brief announcements in the proceedings
+            count: 21
+  2005:
+    title: 6th ACM Conference on Electronic Commerce
+    when:
+      start: 2005-06-05
+      end: 2005-06-08
+    location: Vancouver, BC, Canada
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec05/
+      - type: proceedings
+        url: https://doi.org/10.1145/1064009
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2005
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1064009
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 113
+          accepted: 32
+    committees:
+      program:
+        - name: Michael Kearns
+          role: chair
+        - name: Michael Reiter
+          role: chair
+        - name: Dirk Bergemann
+        - name: John Chuang
+        - name: Ingemar Cox
+        - name: Ran El-Yaniv
+        - name: Amy Greenwald
+        - name: Jason Hartline
+        - name: Amir Herzberg
+        - name: Kate Larson
+        - name: Kevin Leyton-Brown
+        - name: Patrick McDaniel
+        - name: Andrew Odlyzko
+        - name: Benny Pinkas
+        - name: Ryan Porter
+        - name: Amin Saberi
+        - name: Satinder Singh
+        - name: Sarah Spiekermann
+        - name: Peter Stone
+        - name: Clark Thomborson
+  2006:
+    title: 7th ACM Conference on Electronic Commerce
+    when:
+      start: 2006-06-11
+      end: 2006-06-15
+    location: Ann Arbor, MI, USA
+    links:
+      - type: website
+        url: https://web.archive.org/web/20130701223051/http://www2.si.umich.edu/stietold/ec06/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/1134707
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2006
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1134707
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 127
+          accepted: 36
+    committees:
+      program:
+        - name: John Chuang
+          role: chair
+        - name: David M. Pennock
+          role: chair
+        - name: Alessandro Acquisti
+        - name: Lada Adamic
+        - name: Ross Anderson
+        - name: Kursad Asdemir
+        - name: Chris Brooks
+        - name: Yan Chen
+        - name: Nicolas Christin
+        - name: Chris Dellarocas
+        - name: Rachna Dhamija
+        - name: Jane Feng
+        - name: Leslie Fine
+        - name: Lance Fortnow
+        - name: Ian Foster
+        - name: Eric Friedman
+        - name: Lee Giles
+        - name: Ashish Goel
+        - name: Andrew Goldberg
+        - name: Joshua Goodman
+        - name: Oliver Gunther
+        - name: Jason Hartline
+        - name: Edith Hemaspaandra
+        - name: Jon Herlocker
+        - name: Teck-Hua Ho
+        - name: Kartik Hosanagar
+        - name: Anna Karlin
+        - name: Kevin Lai
+        - name: Kate Larson
+        - name: Ron Lavi
+        - name: John Ledyard
+        - name: Chris Meek
+        - name: Daniel Menasce
+        - name: Noam Nisan
+        - name: Eugene Nudelman
+        - name: Amir Ronen
+        - name: Amin Saberi
+        - name: Rahul Sami
+        - name: Tuomas Sandholm
+        - name: Rakesh Vohra
+        - name: Alma Whitten
+        - name: Makoto Yokoo
   2007:
     title: 8th ACM Conference on Electronic Commerce
     deadlines:
@@ -28,10 +281,66 @@ editions:
     links:
       - type: website
         url: http://stiet.si.umich.edu/ec07/
+      - type: website
+        url: https://web.archive.org/web/20130701221216/http://www2.si.umich.edu/stietold/ec07/index.html
+      - type: proceedings
+        url: https://doi.org/10.1145/1250910
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2007
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1250910
+        type: source
+        label: Proceedings front matter
     relationships:
       - type: part-of
         series: FCRC
         edition: 2007
+    counts:
+      submissions:
+        overall:
+          submitted: 154
+          accepted: 42
+        breakdown:
+          - label: papers published in the proceedings
+            count: 40
+    committees:
+      program:
+        - name: David Parkes
+          role: chair
+        - name: Paul Resnick
+          role: chair
+        - name: John Ledyard
+        - name: Juhnyoung Lee
+        - name: Kevin Leyton-Brown
+        - name: Mohammad Mahdian
+        - name: Chris Meek
+        - name: Milena Mihail
+        - name: Debasis Mishra
+        - name: Andrew Odlyzko
+        - name: Asu Ozdaglar
+        - name: Christos Papadimitriou
+        - name: Paul Pavlou
+        - name: Prabhakar Raghavan
+        - name: Venugopalan Ramasubramanian
+        - name: John Riedl
+        - name: Jeffrey S. Rosenschein
+        - name: Paat Rusmevichientong
+        - name: Amin Saberi
+        - name: Rahul Sami
+        - name: Michael Schwarz
+        - name: Carles Sierra
+        - name: Adam Smith
+        - name: Lakshminarayanan Subramanian
+        - name: Eva Tardos
+        - name: Moshe Tennenholtz
+        - name: Alex Tuzhilin
+        - name: Marshall Van Alstyne
+        - name: Chris Volinsky
+        - name: Dan Wallach
+        - name: William Walsh
+        - name: Michael Wellman
+        - name: Jie Jennifer Zhang
+        - name: Martin Zinkevich
   2008:
     title: 9th ACM Conference on Electronic Commerce
     deadlines:
@@ -60,8 +369,4658 @@ editions:
     links:
       - type: website
         url: http://www.acm.org/sigs/sigecom/ec08
+      - type: website
+        url: http://www.sigecom.org/ec08/
+      - type: proceedings
+        url: https://doi.org/10.1145/1386790
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2008
+        label: Bibliographic record
+      - type: program
+        url: https://www.sigecom.org/ec08/EC_Program.pdf
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1386790
+        type: source
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
-          submitted: 195
+          submitted: 198
           accepted: 38
+        acceptedAs:
+          full: 33
+          abstract: 5
+    committees:
+      program:
+        - name: John Riedl
+          role: chair
+        - name: Tuomas Sandholm
+          role: chair
+        - name: Nicole Immorlica
+        - name: Adam Juda
+        - name: Radu Jurca
+        - name: Sham Kakade
+        - name: Anna Karlin
+        - name: Robert Kleinberg
+        - name: Jon Kleinberg
+        - name: Sebastian Lahaie
+        - name: Ron Lavi
+        - name: John Ledyard
+        - name: Kevin Leyton-Brown
+        - name: David Liben-Nowell
+        - name: Jeffrey MacKie Mason
+        - name: Mohammad Mahdian
+        - name: Yishay Mansour
+        - name: Evangelos Markakis
+        - name: Aranyak Mehta
+        - name: Andrew Odlyzko
+        - name: Elan Pavlov
+        - name: Jan Pedersen
+        - name: David Pennock
+        - name: Benny Pinkas
+        - name: Pearl Pu
+        - name: Jeffrey Rosenschein
+        - name: Tim Roughgarden
+        - name: Ilya Segal
+        - name: Yoav Shoham
+        - name: Barry Smyth
+        - name: Subhash Suri
+        - name: Moshe Tennenholtz
+        - name: Tim van Zandt
+        - name: Rakesh Vohra
+        - name: William Walsh
+        - name: Michael Wellman
+        - name: Makoto Yokoo
+        - name: Yunhong Zhou
+  2009:
+    title: 10th ACM Conference on Electronic Commerce
+    when:
+      start: 2009-07-06
+      end: 2009-07-10
+    location: Stanford University, Palo Alto, CA, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec09/
+      - type: proceedings
+        url: https://doi.org/10.1145/1566374
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2009
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1566374
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 161
+          accepted: 40
+    committees:
+      program:
+        - name: Lance Fortnow
+          role: chair
+        - name: Pearl Pu
+          role: chair
+        - name: Yiling Chen
+        - name: Li Chen
+        - name: Yan Chen
+        - name: Vincent Conitzer
+        - name: Jacomo Corbo
+        - name: Konstantinos Daskalakis
+        - name: Chris Dellarocas
+        - name: Xiaotie Deng
+        - name: Nikhil R Devanur
+        - name: Shahar Dobzinski
+        - name: David Easley
+        - name: Edith Elkind
+        - name: Ulle Endriss
+        - name: Yagil Engel
+        - name: Michal Feldman
+        - name: Jon Feldman
+        - name: Anindya Ghose
+        - name: Arpita Ghosh
+        - name: Andrew Gilpin
+        - name: Rica Gonen
+        - name: Roch Guerin
+        - name: Alan Holland
+        - name: Johannes Horner
+        - name: Samuel Ieong
+        - name: Nicole Immorlica
+        - name: Nick Jennings
+        - name: Albert Jiang
+        - name: Ramesh Johari
+        - name: Radu Jurca
+        - name: David Kempe
+        - name: Tsvi Kuflik
+        - name: Sebastien Lahaie
+        - name: Nicolas Lambert
+        - name: Ron Lavi
+        - name: Robin Lee
+        - name: Thomas Lee
+        - name: Jure Leskovec
+        - name: David Liben-Nowell
+        - name: Mohammad Mahdian
+        - name: Jason Marden
+        - name: Herve Moulin
+        - name: Rudolf Muller
+        - name: Kamesh Munagala
+        - name: Seffi Naor
+  2010:
+    title: 11th ACM Conference on Electronic Commerce
+    when:
+      start: 2010-06-07
+      end: 2010-06-11
+    location: Cambridge, MA, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec10/
+      - type: proceedings
+        url: https://doi.org/10.1145/1807342
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2010
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1807342
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 136
+          accepted: 45
+    committees:
+      program:
+        - name: Chrysanthos Dellarocas
+          role: chair
+        - name: Moshe Tennenholtz
+          role: chair
+        - name: Lada Adamic
+        - name: Alon Altman
+        - name: Ross Anderson
+        - name: Itattei Ashlagi
+        - name: Moshe Babaioff
+        - name: Yoram Bachrach
+        - name: Sushil Bikhchandani
+        - name: Felix Brandt
+        - name: Eric Budish
+        - name: Ruggiero Cavallo
+        - name: Yiling Chen
+        - name: Nicolas Christin
+        - name: Florin Constantin
+        - name: Jacomo Corbo
+        - name: Shahar Dobzinski
+        - name: David Easley
+        - name: Benjamin Edelman
+        - name: Ulle Endriss
+        - name: Yagil Engel
+        - name: Amir Epstein
+        - name: Shaheen S. Fatima
+        - name: Jon Feldman
+        - name: Dimitris Fotakis
+        - name: Enrico H. Gerding
+        - name: Alex Gershkov
+        - name: Anindya Ghose
+        - name: Arpita Ghosh
+        - name: Andrew Gilpin
+        - name: Paul W. Goldberg
+        - name: Rica Gonen
+        - name: Sanjeev Goyal
+        - name: Ronen Gradwohl
+        - name: Gianluigi Greco
+        - name: Jason Hartline
+        - name: Kartik Hosanagar
+        - name: Zan Huang
+        - name: Nicole Immorlica
+        - name: Panos Ipeirotis
+        - name: Ramesh Johari
+        - name: Radu Jurca
+        - name: Anna Karlin
+        - name: David Kempe
+        - name: Robert Kleinberg
+        - name: Elias Koutsoupias
+        - name: Anthony M. Kwasnica
+        - name: Pierfrancesco La Mura
+        - name: Sébastien Lahaie
+        - name: Jérôme Lang
+        - name: Kate Larson
+        - name: Sam Leong
+        - name: David Liben-Nowell
+        - name: Mohammad Mahdian
+        - name: Vangelis Markakis
+        - name: Preston McAfee
+        - name: Aranyak Mehta
+        - name: Peter Bro Miltersen
+        - name: Vahab Mirrokni
+        - name: Rudolf Müller
+        - name: Kamesh Munagala
+        - name: Uri Nadavl
+        - name: Seffi Naor
+        - name: Evdokia Nikolova
+        - name: Andrew Odlyzko
+        - name: Michael Ostrovsky
+        - name: Balaji Padmanabhan
+        - name: Simon Parsons
+        - name: Parag Pathak
+        - name: Sasa Pekec
+        - name: Maria Polukarov
+        - name: Ariel D. Procaccia
+        - name: Daniel Reeves
+        - name: Amir Ronen
+        - name: Jeffrey S. Rosenschein
+        - name: Tim Roughgarden
+        - name: Amin Saberi
+        - name: Maher Said
+        - name: Rahul Sami
+        - name: Thomas Sandholm
+        - name: Michael Schapira
+        - name: Sergei Severinov
+        - name: Mukund Sundararajan
+        - name: Subhash Suri
+        - name: Gabor Szabo
+        - name: Adam Szeidl
+        - name: Kunal Talwar
+        - name: David Thompson
+        - name: Marc Torrens
+        - name: Timothy Van Zandt
+        - name: Adrian Vetta
+        - name: Berthold Voecking
+        - name: Bernhard Von Stengel
+        - name: Yevgeniy Vorobeychik
+        - name: Michael Wellman
+        - name: Jenn Wortman Vaughan
+        - name: Hui Xiong
+  2011:
+    title: 12th ACM Conference on Electronic Commerce
+    when:
+      start: 2011-06-05
+      end: 2011-06-09
+    location: San Jose, CA, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec11/
+      - type: proceedings
+        url: https://doi.org/10.1145/1993574
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2011
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1993574
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 189
+          accepted: 49
+    committees:
+      program:
+        - name: Yan Chen
+          role: chair
+        - name: Tim Roughgarden
+          role: chair
+        - name: Felix Brandt
+          role: senior member
+        - name: Shuchi Chawla
+          role: senior member
+        - name: Constantinos Daskalakis
+        - name: Xiaotie Deng
+        - name: Nikhil Devanur
+        - name: Shahar Dobzinski
+        - name: Edith Elkind
+        - name: Boi Faltings
+        - name: Jon Feldman
+        - name: Michal Feldman
+        - name: Amos Fiat
+        - name: Felix Fischer
+        - name: Arpita Ghosh
+        - name: Ashish Goel
+        - name: Sharad Goel
+        - name: Paul Goldberg
+        - name: Bin Gu
+        - name: Sangpil Han
+        - name: Tobias Harks
+        - name: Paul Harrenstein
+        - name: P. Jean-Jacques Herings
+        - name: Martin Hoefer
+        - name: Samuel Ieong
+        - name: Nicole Immorlica
+        - name: Aaron Jaggard
+        - name: Jim Jansen
+        - name: Lian Jian
+        - name: Patrick Jordan
+        - name: Karthik Kannan
+        - name: Anna Karlin
+        - name: Piotr Krysta
+        - name: Nicolas Lambert
+        - name: Jérôme Lang
+        - name: Kate Larson
+        - name: Ron Lavi
+        - name: Robin Lee
+        - name: Katrina Ligett
+        - name: Mohammad Mahdian
+        - name: Vangelis Markakis
+        - name: Preston McAfee
+        - name: Aranyak Mehta
+        - name: Moritz Meyer-ter-Vehn
+        - name: Debasis Mishra
+        - name: Herve Moulin
+        - name: Ahuva Mu'alem
+        - name: Hamid Nazerzadeh
+        - name: Henrik Orzen
+        - name: Mallesh Pai
+        - name: David Parkes
+        - name: Georgios Piliouras
+        - name: Maria Polukarov
+        - name: Vijay Ramachandran
+        - name: Justin Rao
+        - name: Heiko Röglin
+        - name: Aaron Roth
+        - name: Amin Saberi
+        - name: Maher Said
+        - name: Tuomas Sandholm
+        - name: Guido Schäfer
+        - name: Michael Schapira
+        - name: Michael Schwarz
+        - name: Param Singh
+        - name: Aleksandrs Slivkins
+        - name: Kunal Talwar
+        - name: Eva Tardos
+        - name: Olivier Tercieux
+        - name: Timothy Van Zandt
+        - name: Jennifer Wortman Vaughan
+        - name: Milan Vojnovic
+        - name: Yevgeniy Vorobeychik
+        - name: Michael Wooldridge
+        - name: Yinyu Ye
+        - name: Ali Yurukoglu
+  2012:
+    title: 13th ACM Conference on Electronic Commerce
+    when:
+      start: 2012-06-04
+      end: 2012-06-08
+    location: Valencia, Spain
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec12/
+      - type: proceedings
+        url: https://doi.org/10.1145/2229012
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2012
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2229012
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 219
+          accepted: 73
+        acceptedAs:
+          full: 57
+          abstract: 16
+    committees:
+      program:
+        - name: Kevin Leyton-Brown
+          role: chair
+        - name: Panos Ipeirotis
+          role: chair
+        - name: Alessandro Acquisti
+        - name: Ashish Agarwal
+        - name: Animesh Animesh
+        - name: Elliot Anshelevich
+        - name: Nikolay Archak
+        - name: Itai Ashlagi
+        - name: Haris Aziz
+        - name: Yoram Backrach
+        - name: Sushil Bikhchandani
+        - name: Lawrence Blume
+        - name: Liad Blumrosen
+        - name: Aaron Bodoh-Creed
+        - name: Tilman Boergers
+        - name: Alessandro Bonatti
+        - name: Michael Bowling
+        - name: Ioannis Caragiannis
+        - name: Tanmoy Chakraborty
+        - name: Ning Chen
+        - name: Xi Chen
+        - name: Richard Cole
+        - name: Sanmay Das
+        - name: Mathijs de Weerdt
+        - name: Rahul Deb
+        - name: Nikhil R. Devanur
+        - name: Shaddin Dughmi
+        - name: Federico Echenique
+        - name: Ben Edelman
+        - name: Matt L. Elliott
+        - name: Oliver Emrich
+        - name: Angelo Fanelli
+        - name: Felix Fischer
+        - name: Lisa Fleischer
+        - name: Eric Friedman
+        - name: Martin Gairing
+        - name: Nicola Gatti
+        - name: Arpita Ghosh
+        - name: Andrew Gilpin
+        - name: Ashish Goel
+        - name: Sharad Goel
+        - name: Paul W. Goldberg
+        - name: Laurent Gourves
+        - name: Bin Gu
+        - name: Roch Guerin
+        - name: Mingyu Guo
+        - name: Sang-Pil Han
+        - name: Martin Hoefer
+        - name: John J. Horton
+        - name: Samuel Leong
+        - name: Shaili Jain
+        - name: Kinshuk Jerath
+        - name: Lian Jian
+        - name: Ramesh Johari
+        - name: Patrick R. Jordan
+        - name: Chinmay Karande
+        - name: Anna Karlin
+        - name: Ian Kash
+        - name: Willemien Kets
+        - name: Peter Key
+        - name: Sanjeev Khanna
+        - name: Wonjoon Kim
+        - name: Scott D. Kominers
+        - name: Sebastien Lahaie
+        - name: Nicolas Lambert
+        - name: Ron Lavi
+        - name: John Ledyard
+        - name: Robin Lee
+        - name: Stefano Leonardi
+        - name: Randall Lewis
+        - name: Benjamin Lubin
+        - name: Brendan Lucier
+        - name: Azarakhsh Malekian
+        - name: Evangelos Markakis
+        - name: Aranyak Mehta
+        - name: Vahab Mirrokni
+        - name: Luca Moscardelli
+        - name: Rudolf Müller
+        - name: Kamesh Mungala
+        - name: Denis Nekipelov
+        - name: Evdokia Nikolova
+        - name: Gal Oestreicher-Singer
+        - name: Mallesh Pai
+        - name: Gautam Pant
+        - name: Christos Papadimitriou
+        - name: Giuseppe Persiano
+        - name: Georgios Piliouras
+        - name: Maria Polukarov
+        - name: Ariel Procaccia
+        - name: William Rand
+        - name: Justin Rao
+        - name: Carlo Reggiani
+        - name: Aaron Roth
+        - name: Nachiketa Sahoo
+        - name: Maher Said
+        - name: Rahul Sami
+        - name: Guido Schaefer
+        - name: Michael Schapira
+        - name: Ilya Segal
+        - name: Arunava Sen
+        - name: Jay Sethuraman
+        - name: Sven Seuken
+        - name: Xianwen Shi
+        - name: Param Vir Singh
+        - name: Arkadii Slinko
+        - name: Aleksandrs Slivkins
+        - name: Troels B. Sørensen
+        - name: Siddharth Suri
+        - name: Steven Tadelis
+        - name: Kunal Talwar
+        - name: Evimaria Terzi
+        - name: Utku Unver
+        - name: Sergei Vassilvitskii
+        - name: Carmine Ventre
+        - name: Paolo Viappiani
+        - name: Siva Viswanathan
+        - name: Berthold Voecking
+        - name: Yevgeniy Vorobeychik
+        - name: Achim Wambach
+        - name: Alexander White
+        - name: Michael Wooldridge
+        - name: Lirong Xia
+        - name: M. Bumin Yenmez
+        - name: Makoto Yokoo
+        - name: Georgios Zervas
+  2013:
+    title: 14th ACM Conference on Electronic Commerce
+    when:
+      start: 2013-06-16
+      end: 2013-06-20
+    location: Philadelphia, PA, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec13/
+      - type: proceedings
+        url: https://doi.org/10.1145/2492002
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2013
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2492002
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 223
+          accepted: 72
+        acceptedAs:
+          full: 49
+          abstract: 23
+        breakdown:
+          - label: submissions retracted
+            count: 2
+    committees:
+      program:
+        - name: Preston McAfee
+          role: chair
+        - name: Éva Tardos
+          role: chair
+        - name: Saeed Alaei
+        - name: Eduardo Azevedo
+        - name: Yakov Babichenko
+        - name: Matt Backus
+        - name: Umang Bhaskar
+        - name: Francis Bloch
+        - name: Larry Blume
+        - name: Liad Blumrosen
+        - name: Felix Brandt
+        - name: John Byers
+        - name: Gabriel Carroll
+        - name: Deeparnab Chakrabarty
+        - name: Tanmoy Chakraborty
+        - name: Arun Chandrasekhar
+        - name: Shuchi Chawla
+        - name: Jing Chen
+        - name: Ning Chen
+        - name: Xi Chen
+        - name: Yiling Chen
+        - name: Richard Cole
+        - name: Vincent Conitzer
+        - name: Alexandre Corniere
+        - name: Giorgos Christodoulou
+        - name: Sanmay Das
+        - name: Rahul Deb
+        - name: Xiaotie Deng
+        - name: Shahar Dobzinski
+        - name: Shaddin Dughmi
+        - name: Paul Dütting
+        - name: Federico Echenique
+        - name: Dean Eckles
+        - name: Edith Elkind
+        - name: Matt Elliott
+        - name: Boi Faltings
+        - name: Nadia Fawaz
+        - name: Amos Fiat
+        - name: Felix Fischer
+        - name: Alexander Fraenkel
+        - name: Gagan Goel
+        - name: Sharad Goel
+        - name: Daniel Goldstein
+        - name: Renato Gomes
+        - name: Ronen Gradwohl
+        - name: Mingyu Guo
+        - name: Sang-Pil Han
+        - name: Monika Henzinger
+        - name: John J. Horton
+        - name: Patrick Hummel
+        - name: Krishnamurthy Iyer
+        - name: Kamal Jain
+        - name: Przemyslaw Jeziorski
+        - name: Albert Xin Jiang
+        - name: Ramesh Johari
+        - name: Justin Johnson
+        - name: Ian Kash
+        - name: David Kempe
+        - name: Thomas Kesselheim
+        - name: Peter Key
+        - name: Scott Kominers
+        - name: Elias Koutsoupias
+        - name: Rachel Kranton
+        - name: John K. Lai
+        - name: Nicolas Lambert
+        - name: Jerome Lang
+        - name: Kate Larson
+        - name: Thomas Lee
+        - name: Stefano Leonardi
+        - name: Jacob Leshno
+        - name: Greg Lewis
+        - name: Brendan Lucier
+        - name: Mohammad Mahdian
+        - name: Evangelos Markakis
+        - name: Cameron Marlow
+        - name: Winter Mason
+        - name: Reshef Meir
+        - name: Silvio Micali
+        - name: Vahab Mirrokni
+        - name: John Morgan
+        - name: Kamesh Munagala
+        - name: Thanh Nguyen
+        - name: Evdokia Nikolova
+        - name: Sigal Oren
+        - name: Renato Paes Leme
+        - name: Sandeep Pandey
+        - name: Georgios Piliouras
+        - name: Maria Polukarov
+        - name: Tao Qin
+        - name: Devesh Raval
+        - name: Aaron Roth
+        - name: Maher Said
+        - name: Rahul Savani
+        - name: Michael Schapira
+        - name: Grant Schoenebeck
+        - name: Jim Schummer
+        - name: Jay Sethuraman
+        - name: Sven Seuken
+        - name: Yaron Singer
+        - name: Balasubramanian Sivan
+        - name: Aleksandrs Slivkins
+        - name: Neel Sundaresan
+        - name: Vasilis Syrgkanis
+        - name: Steven Tadelis
+        - name: Roee Teper
+        - name: Timothy Van Zandt
+        - name: Sergei Vassilvitskii
+        - name: Erik Vee
+        - name: Laszlo Vegh
+        - name: Angelina Vidali
+        - name: Yevgeniy Vorobeychik
+        - name: Jing Wang
+        - name: Adam Wierman
+        - name: Chris Wilkens
+        - name: Alexander Wolitzky
+        - name: Jenn Wortmann Vaughan
+        - name: Lirong Xia
+        - name: M. Bumin Yenmez
+        - name: Aviv Zohar
+  2014:
+    title: 15th ACM Conference on Economics and Computation
+    when:
+      start: 2014-06-08
+      end: 2014-06-12
+    location: Palo Alto, CA, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec14/
+      - type: proceedings
+        url: https://doi.org/10.1145/2600057
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2014
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2600057
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 290
+          accepted: 80
+        acceptedAs:
+          full: 56
+          abstract: 24
+    committees:
+      program:
+        - name: Vincent Conitzer
+          role: chair
+        - name: David Easley
+          role: chair
+        - name: Saeed Alaei
+        - name: Elliot Anshelevich
+        - name: Eduardo Azevedo
+        - name: Haris Aziz
+        - name: Yoram Bachrach
+        - name: Matt Backus
+        - name: Eytan Bakshy
+        - name: Sayan Bhattacharya
+        - name: Thomas Blake
+        - name: Liad Blumrosen
+        - name: Yang Cai
+        - name: Ozan Candogan
+        - name: Ioannis Caragiannis
+        - name: Ruggiero Cavallo
+        - name: Arun Chandrasekhar
+        - name: Yeon-Koo Che
+        - name: Jing Chen
+        - name: Ning Chen
+        - name: Xi Chen
+        - name: Ethan Cohen-Cole
+        - name: Richard Cole
+        - name: Pranav Dandekar
+        - name: Sanmay Das
+        - name: Costis Daskalakis
+        - name: Mathijs de Weerdt
+        - name: Nikhil Devanur
+        - name: Stanko Dimitrov
+        - name: Shahar Dobzinski
+        - name: Paul Duetting
+        - name: Umut Dur
+        - name: Federico Echenique
+        - name: Nicholas Economides
+        - name: Matt Elliott
+        - name: Peter Eso
+        - name: Piotr Faliszewski
+        - name: Boi Faltings
+        - name: Felix Fischer
+        - name: Rafael Frongillo
+        - name: Hu Fu
+        - name: Nicola Gatti
+        - name: Ronen Gradwohl
+        - name: Nick Gravin
+        - name: Mingyu Guo
+        - name: MohammadTaghi HajiAghayi
+        - name: Jason Hartline
+        - name: John Hatfield
+        - name: Brent Hickman
+        - name: Martin Hoefer
+        - name: Moshe Hoffman
+        - name: John Horton
+        - name: Patrick Hummel
+        - name: Samuel Ieong
+        - name: Stratis Ioannidis
+        - name: Krishnamurthy Iyer
+        - name: Albert Xin Jiang
+        - name: Radu Jurca
+        - name: Ian Kash
+        - name: Onur Kesten
+        - name: Peter Key
+        - name: Robert Kleinberg
+        - name: Jochen Koenemann
+        - name: Fuhito Kojima
+        - name: Nitish Korula
+        - name: Sébastien Lahaie
+        - name: Nicolas Lambert
+        - name: Jérôme Lang
+        - name: John Ledyard
+        - name: Stefano Leonardi
+        - name: Jacob Leshno
+        - name: Joshua Letchford
+        - name: Randall Lewis
+        - name: Ben Lubin
+        - name: Brendan Lucier
+        - name: Mohammad Mahdian
+        - name: Hamid Mahini
+        - name: Evangelos Markakis
+        - name: Preston McAfee
+        - name: Reshef Meir
+        - name: Moritz Meyer-ter-Vehn
+        - name: Thayer Morrill
+        - name: Rudolf Müller
+        - name: Kamesh Munagala
+        - name: Ahuva Mu'alem
+        - name: Victor Naroditskiy
+        - name: Hamid Nazerzadeh
+        - name: Thanh Nguyen
+        - name: Alexandru Nichifor
+        - name: Evdokia Nikolova
+        - name: Sigal Oren
+        - name: Michael Ostrovsky
+        - name: Renato Paes Leme
+        - name: Mallesh Pai
+        - name: Sasa Pekec
+        - name: Alexander Peysakhovich
+        - name: Georgios Piliouras
+        - name: Maria Polukarov
+        - name: Justin Rao
+        - name: Heiko Roeglin
+        - name: Amir Ronen
+        - name: Aaron Roth
+        - name: David Rothschild
+        - name: Tim Roughgarden
+        - name: Maher Said
+        - name: Rahul Savani
+        - name: Guido Schaefer
+        - name: Michael Schapira
+        - name: Grant Schoenebeck
+        - name: Jay Sethuraman
+        - name: Sven Seuken
+        - name: Yaron Singer
+        - name: Aleksandrs Slivkins
+        - name: Lones Smith
+        - name: Troels Sørensen
+        - name: Omer Tamuz
+        - name: Taiki Todo
+        - name: Sergei Vassilvitskii
+        - name: Carmine Ventre
+        - name: Adrian Vetta
+        - name: Yevgeniy Vorobeychik
+        - name: Liad Wagman
+        - name: Adam Wierman
+        - name: Chris Wilkens
+        - name: Lirong Xia
+        - name: Qiqi Yan
+        - name: M. Bumin Yenmez
+        - name: Georgios Zervas
+        - name: Aviv Zohar
+  2015:
+    title: 16th ACM Conference on Economics and Computation
+    when:
+      start: 2015-06-15
+      end: 2015-06-19
+    location: Portland, OR, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec15/
+      - type: proceedings
+        url: https://doi.org/10.1145/2764468
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2015
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2764468
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 220
+          accepted: 72
+        acceptedAs:
+          full: 45
+          abstract: 27
+    committees:
+      program:
+        - name: Michal Feldman
+          role: chair
+        - name: Michael Schwarz
+          role: chair
+        - name: Saeed Alaei
+        - name: Bo An
+        - name: Nick Arnosti
+        - name: Itai Ashlagi
+        - name: Yossi Azar
+        - name: Haris Aziz
+        - name: Moshe Babaioff
+        - name: Yakov Babichenko
+        - name: Ashwinkumar Badanidiyuru
+        - name: Brian Balsa
+        - name: Siddharth Barman
+        - name: Umang Bhaskar
+        - name: Kshipra Bhaskar
+        - name: Liad Blumrosen
+        - name: Aaron Bodon-Creed
+        - name: Jorn Boehnke
+        - name: Markus Brill
+        - name: Ioannis Caragiannis
+        - name: Tanmoy Chakraborty
+        - name: Rahul Deb
+        - name: Shahar Dobzinski
+        - name: Paul Duetting
+        - name: Umut Dur
+        - name: Pranav Dandekar
+        - name: Federico Echenique
+        - name: Boi Faltings
+        - name: Vitor Farinha Luz
+        - name: Clayton Featherstone
+        - name: Amos Fiat
+        - name: Felix Fischer
+        - name: Rafael Frongillo
+        - name: Drew Fundenberg
+        - name: Alice Gao
+        - name: Vasilis Gkatzelis
+        - name: Gagan Goel
+        - name: Daniel Goldstein
+        - name: Vitali Gretschko
+        - name: Saikat Guha
+        - name: Samuel Ieong
+        - name: Nicole Immorlica
+        - name: Przemyslaw Jeziorski
+        - name: Ramesh Johari
+        - name: Ian Kash
+        - name: Christopher Kiekintveld
+        - name: Max Klimm
+        - name: Fuhito Kojima
+        - name: Nitish Korula
+        - name: Nicolas Lambert
+        - name: Jerome Lang
+        - name: Kate Larson
+        - name: Ron Lavi
+        - name: Stefano Leonardi
+        - name: Jacob Leshno
+        - name: Tyler Lu
+        - name: Ben Lubin
+        - name: Michael Luca
+        - name: Andrew Mao
+        - name: Reshef Meir
+        - name: Vahab Mirrokni
+        - name: Kanishka Misra
+        - name: Markus Mobius
+        - name: Ahuva Mu'alem
+        - name: Rudolf Muller
+        - name: Thanh Nguyen
+        - name: Mariann Ollar
+        - name: Sigal Oren
+        - name: Michael Ostrovsky
+        - name: Renato Paes Leme
+        - name: Martin Pal
+        - name: Alexander Peysakhovich
+        - name: Georgios Piliouras
+        - name: Maria Polukarov
+        - name: Justin Rao
+        - name: Aaron Roth
+        - name: David Rothschild
+        - name: Maher Said
+        - name: Yuko Sakurai
+        - name: Michael Schapira
+        - name: Grant Schoenebeck
+        - name: Sven Seuken
+        - name: Yaron Singer
+        - name: Balasubramanian Sivan
+        - name: Rann Smorodinsky
+        - name: Neel Sundaresan
+        - name: Kane Sweeney
+        - name: Vasilis Syrgkanis
+        - name: Inbal Talgam-Cohen
+        - name: Omer Tamuz
+        - name: Catherine Tucker
+        - name: Johan Ugander
+        - name: Sergei Vassilvitskii
+        - name: Toby Walsh
+        - name: Matthew Weinberg
+        - name: Adam Wierman
+        - name: Christ Wilken
+        - name: Lirong Xia
+        - name: Albert Xin Jiang
+        - name: Pinar Yildirim
+        - name: Georgios Zervas
+        - name: Aviv Zohar
+  2016:
+    title: 17th ACM Conference on Economics and Computation
+    when:
+      start: 2016-07-24
+      end: 2016-07-28
+    location: Maastricht, The Netherlands
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec16/
+      - type: proceedings
+        url: https://doi.org/10.1145/2940716
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2016
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2940716
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 242
+          accepted: 80
+        acceptedAs:
+          full: 44
+          abstract: 36
+    committees:
+      program:
+        - name: Dirk Bergemann
+          role: chair
+        - name: Yiling Chen
+          role: chair
+        - name: Azza Abouzied
+        - name: Nikhil Agarwal
+        - name: Mohammad Akbarpour
+        - name: Bo An
+        - name: Elliot Anshelevich
+        - name: Eduardo Azevedo
+        - name: Michael Bailey
+        - name: Siddhartha Banerjee
+        - name: Siddharth Barman
+        - name: Kostas Bimpikis
+        - name: Liad Blumrosen
+        - name: Aaron Bodoh-Creed
+        - name: Simina Brânzei
+        - name: Yang Cai
+        - name: Ozan Candogan
+        - name: Ioannis Caragiannis
+        - name: Sofia Ceppi
+        - name: Deeparnab Chakrabarty
+        - name: Jing Chen
+        - name: Xi Chen
+        - name: Bo Cowgill
+        - name: Sanmay Das
+        - name: Rahul Deb
+        - name: Nikhil R. Devanur
+        - name: Stanko Dimitrov
+        - name: Shahar Dobzinski
+        - name: Paul Duetting
+        - name: David Easley
+        - name: Federico Echenique
+        - name: Mehmet Ekmekci
+        - name: Edith Elkind
+        - name: Amos Fiat
+        - name: Felix Fischer
+        - name: Daniel Friedman
+        - name: Hu Fu
+        - name: Alice Xi Gao
+        - name: Yiannis Giannakopoulos
+        - name: Vasilis Gkatzelis
+        - name: Gagan Goel
+        - name: Renato Gomes
+        - name: Yannai Gonczarowski
+        - name: Nick Gravin
+        - name: Mingyu Guo
+        - name: Nima Haghpanah
+        - name: Avinadav Hassidim
+        - name: Chien-Ju Ho
+        - name: Zhiyi Huang
+        - name: Patrick Hummel
+        - name: Nicole Immorlica
+        - name: John Kagel
+        - name: Yuichiro Kamada
+        - name: Yash Kanoria
+        - name: Chinmay Karande
+        - name: Anna Karlin
+        - name: Thomas Kesselheim
+        - name: Onur Kesten
+        - name: Peter Key
+        - name: Marios Kokkodis
+        - name: Nitish Korula
+        - name: Nenad Kos
+        - name: Dorothea Kübler
+        - name: Rohit Lamba
+        - name: Nicolas Lambert
+        - name: Jerome Lang
+        - name: John Lazarev
+        - name: Stefano Leonardi
+        - name: Jacob Leshno
+        - name: Greg Lewis
+        - name: Beibei Li
+        - name: Katrina Ligett
+        - name: Benjamin Lubin
+        - name: Michael Luca
+        - name: Brendan Lucier
+        - name: Andrew Mao
+        - name: Ruta Mehta
+        - name: Reshef Meir
+        - name: Jamie Morgenstern
+        - name: Mohamed Mostagir
+        - name: Hamid Nazerzadeh
+        - name: Thanh Nguyen
+        - name: Sigal Oren
+        - name: Renato Paes Leme
+        - name: Mallesh Pai
+        - name: Gabriele Paolacci
+        - name: David Pennock
+        - name: Ricardo Perez-Truglia
+        - name: Marek Pycia
+        - name: David Rahman
+        - name: Justin Rao
+        - name: Baharak Rastegari
+        - name: Heiko Röglin
+        - name: Aviad Rubinstein
+        - name: Daniela Saban
+        - name: Maher Said
+        - name: David Sarne
+        - name: Grant Schoenebeck
+        - name: James Schummer
+        - name: Jay Sethuraman
+        - name: Sven Seuken
+        - name: Balasubramanian Sivan
+        - name: Alex Slivkins
+        - name: Nicolas Stier-Moses
+        - name: Siddharth Suri
+        - name: Vasilis Syrgkanis
+        - name: Steve Tadelis
+        - name: Alireza Tahbaz-Salehi
+        - name: Inbal Talgam-Cohen
+        - name: Pingzhong Tang
+        - name: Sean Taylor
+        - name: Johan Ugander
+        - name: Jonathan Ullman
+        - name: Utku Ünver
+        - name: Sergei Vassilvitskii
+        - name: Laszlo Vegh
+        - name: Adrian Vetta
+        - name: Yevgeniy Vorobeychik
+        - name: Gabriel Weintraub
+        - name: Jing Wang
+        - name: Matt Weinberg
+  2017:
+    title: 18th ACM Conference on Economics and Computation
+    when:
+      start: 2017-06-26
+      end: 2017-06-30
+    location: Cambridge, MA, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec17/
+      - type: proceedings
+        url: https://doi.org/10.1145/3033274
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2017
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3033274
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 257
+          accepted: 75
+        acceptedAs:
+          full: 35
+          abstract: 40
+    committees:
+      program:
+        - name: Moshe Babaioff
+          role: chair
+        - name: Hervé Moulin
+          role: chair
+        - name: Saeed Alaei
+        - name: Ashton Anderson
+        - name: Elliot Anshelevich
+        - name: Nick Arnosti
+        - name: Itai Ashlagi
+        - name: Yossi Azar
+        - name: Eduardo Azevedo
+        - name: Haris Aziz
+        - name: Yakov Babichenko
+        - name: Matthew Backus
+        - name: Ashwinkumar Badanidiyuru
+        - name: Sid Banerjee
+        - name: Siddharth Barman
+        - name: Umang Bhaskar
+        - name: Peter Biro
+        - name: Francis Bloch
+        - name: Aaron Bodoh-Creed
+        - name: Gary Bolton
+        - name: Simina Branzei
+        - name: Benjamin Brooks
+        - name: Ceren Budak
+        - name: Yang Cai
+        - name: Ioannis Caragiannis
+        - name: Ruggiero Cavallo
+        - name: Jing Chen
+        - name: Giorgos Christodoulou
+        - name: Richard Cole
+        - name: Rachel Cummings
+        - name: Bart de Keijzer
+        - name: Tommaso Denti
+        - name: Nikhil R Devanur
+        - name: John P. Dickerson
+        - name: Shahar Dobzinski
+        - name: Laura Doval
+        - name: Paul Duetting
+        - name: Umut Dur
+        - name: Piotr Dworczak
+        - name: Dean Eckles
+        - name: Piotr Faliszewski
+        - name: Fei Fang
+        - name: Michal Feldman
+        - name: Amos Fiat
+        - name: Felix Fischer
+        - name: Michele Flammini
+        - name: Science Institute
+        - name: Tamas Fleiner
+        - name: Rafael Frongillo
+        - name: Hu Fu
+        - name: Martin Gairing
+        - name: Vasilis Gkatzelis
+        - name: Ashish Goel
+        - name: Renato Gomes
+        - name: Yannai A. Gonczarowski
+        - name: Simon Grant
+        - name: Nick Gravin
+        - name: Massachusetts Institute of Technology
+        - name: Ben Greiner
+        - name: Mingyu Guo
+        - name: Nima Haghpanah
+        - name: Jason Hartline
+        - name: John W Hatfield
+        - name: Chien-Ju Ho
+        - name: Martin Hoefer
+        - name: John Horton
+        - name: Zhiyi Huang
+        - name: Patrick Hummel
+        - name: Krishnamurthy Iyer
+        - name: Sergei Izmalkov
+        - name: Albert Xin Jiang
+        - name: Ramesh Johari
+        - name: Yash Kanoria
+        - name: Thomas Kesselheim
+        - name: Nicolas Lambert
+        - name: Laurent Lamy
+        - name: Jerome Lang
+        - name: Brad Larsen
+        - name: Kate Larson
+        - name: Ron Lavi
+        - name: SangMok Lee
+        - name: Annie Liang
+        - name: Ben Lubin
+        - name: Brendan Lucier
+        - name: Troels B. Lund
+        - name: Mohammad Mahdian
+        - name: Azarakhsh Malekian
+        - name: Andrew Mao
+        - name: Evangelos Markakis
+        - name: Ruta Mehta
+        - name: Reshef Meir
+        - name: Claudio Mezzetti
+        - name: Joshua Mollner
+        - name: Jamie Morgenstern
+        - name: Thayer Morrill
+        - name: Hamid Nazerzadeh
+        - name: Thanh Nguyen
+        - name: Evdokia Nikolova
+        - name: Sigal Oren
+        - name: Renato Paes Leme
+        - name: Alexander Peysakhovich
+        - name: Georgios Piliouras
+        - name: Marek Pycia
+        - name: Justin Rao
+        - name: Assaf Romm
+        - name: Aaron Roth
+        - name: Aviad Rubinstein
+        - name: Daniela Saban
+        - name: Kato Saito
+        - name: Rahul Savani
+        - name: Guido Schaefer
+        - name: Grant R Schoenebeck
+        - name: Jay Sethuraman
+        - name: Sven Seuken
+        - name: Nisarg Shah
+        - name: Peng Shi
+        - name: Yaron Singer
+        - name: Balasubramanian Sivan
+        - name: Rann Smorodinsky
+        - name: Chaitanya Swamy
+        - name: Steven Tadelis
+        - name: Inbal Talgam-Cohen
+        - name: Pingzhong Tang
+        - name: Peter Troyan
+        - name: Christos Tzamos
+        - name: Matt Van Essen
+        - name: Shai Vardi
+        - name: Adrian Vetta
+        - name: Zihe Wang
+        - name: Michael Wellman
+        - name: Alexander Westkamp
+        - name: Chris Wilkens
+        - name: James R. Wright
+        - name: Lirong Xia
+        - name: Andy Zapechelnyuk
+        - name: Yair Zick
+  2018:
+    title: 19th ACM Conference on Economics and Computation
+    when:
+      start: 2018-06-18
+      end: 2018-06-22
+    location: Ithaca, NY, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec18/
+      - type: proceedings
+        url: https://doi.org/10.1145/3219166
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2018
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3219166
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 269
+          accepted: 70
+        acceptedAs:
+          full: 36
+          abstract: 34
+    committees:
+      program:
+        - name: Edith Elkind
+          role: chair
+        - name: Rakesh Vohra
+          role: chair
+        - name: Saeed Alaei
+        - name: Georgios Amanatidis
+        - name: Elliot Anshelevich
+        - name: Nick Arnosti
+        - name: Itai Ashlagi
+        - name: Yossi Azar
+        - name: Yakov Babichenko
+        - name: Ashwinkumar Badanidiyuru
+        - name: Siddhartha Banerjee
+        - name: Oleg Baranov
+        - name: Siddharth Barman
+        - name: Pathikrit Basu
+        - name: Xiaohui Bei
+        - name: Umang Bhaskar
+        - name: Martin Bichler
+        - name: Vittorio Bilò
+        - name: Kostas Bimpikis
+        - name: Peter Biro
+        - name: Tom Blake
+        - name: Liad Blumrosen
+        - name: Simina Branzei
+        - name: Yang Cai
+        - name: Juan Carlos Carbajal
+        - name: Augustin Chaintreau
+        - name: Mithun Chakraborty
+        - name: Shuchi Chawla
+        - name: George Christodoulou
+        - name: Dominic Coey
+        - name: Jose Correa
+        - name: Rachel Cummings
+        - name: Robert Day
+        - name: Nikhil Devanur
+        - name: John P. Dickerson
+        - name: Shahar Dobzinski
+        - name: Laura Doval
+        - name: Kimon Drakopoulos
+        - name: Paul Duetting
+        - name: Piotr Dworczak
+        - name: Marcin Dziubinski
+        - name: Federico Echenique
+        - name: Hülya Eraslan
+        - name: Hossein Esfandiari
+        - name: Piotr Faliszewski
+        - name: Boi Faltings
+        - name: Angelo Fanelli
+        - name: John Fearnley
+        - name: Amos Fiat
+        - name: Aris Filos-Ratsikas
+        - name: Felix Fischer
+        - name: Michele Flammini
+        - name: Dimitris Fotakis
+        - name: Hu Fu
+        - name: Martin Gairing
+        - name: Jie Gao
+        - name: Alice Gao
+        - name: Jugal Garg
+        - name: Vasilis Gkatzelis
+        - name: Negin Golrezaei
+        - name: Nikolai Gravin
+        - name: Gianluigi Greco
+        - name: Nima Haghpanah
+        - name: Tobias Harks
+        - name: Jason Hartline
+        - name: Hoda Heidari
+        - name: Chien-Ju Ho
+        - name: Zhiyi Huang
+        - name: Krishnamurthy Iyer
+        - name: Yash Kanoria
+        - name: Ian Kash
+        - name: Telikepalli Kavitha
+        - name: Bart de Keijzer
+        - name: Thomas Kesselheim
+        - name: Sanjeev Khanna
+        - name: Christopher Kiekintveld
+        - name: Max Klimm
+        - name: Dan Knoepfle
+        - name: Jochen Koenemann
+        - name: Maria Kyropoulou
+        - name: Kate Larson
+        - name: Silvio Lattanzi
+        - name: Ron Lavi
+        - name: Randall Lewis
+        - name: Yunan Li
+        - name: Annie Liang
+        - name: Ilan Lobel
+        - name: Pinyan Lu
+        - name: Benjamin Lubin
+        - name: Vahideh Manshadi
+        - name: Ruta Mehta
+        - name: Reshef Meir
+        - name: Vahab Mirrokni
+        - name: Gianpiero Monaco
+        - name: Jamie Morgenstern
+        - name: Sarah Moshary
+        - name: Kamesh Munagala
+        - name: Swaprava Nath
+        - name: Rad Niazadeh
+        - name: Alexandru Nichifor
+        - name: Evdokia Nikolova
+        - name: Sigal Oren
+        - name: Renato Paes Leme
+        - name: Mallesh Pai
+        - name: Debmalya Panigrahi
+        - name: David Pennock
+        - name: Alexander Peysakhovich
+        - name: Georgios Piliouras
+        - name: Emmanouil Pountourakis
+        - name: Christos-Alexandros Psomas
+        - name: Goran Radanovic
+        - name: Baharak Rastegari
+        - name: Assaf Romm
+        - name: Aaron Roth
+        - name: Aviad Rubinstein
+        - name: Christopher Ryan
+        - name: Daniela Saban
+        - name: Evan Sadler
+        - name: Tuomas Sandholm
+        - name: Marco Scarsini
+        - name: Guido Schaefer
+        - name: Karl Schmedders
+        - name: Lior Seeman
+        - name: Nisarg Shah
+        - name: Ran Shorrer
+        - name: Balasubramanian Sivan
+        - name: Piotr Skowron
+        - name: Rann Smorodinsky
+        - name: Eric Sodomka
+        - name: Bernhard von Stengel
+        - name: Vijay Subramanian
+        - name: Vasilis Syrgkanis
+        - name: Samuel Taggart
+        - name: Inbal Talgam-Cohen
+        - name: Omer Tamuz
+        - name: Pingzhong Tang
+        - name: Christos Tzamos
+        - name: Johan Ugander
+        - name: Shai Vardi
+        - name: Sergei Vassilvitskii
+        - name: Laszlo Vegh
+        - name: Carmine Ventre
+        - name: Yevgeniy Vorobeychik
+        - name: Bo Waggoner
+        - name: S. Matthew Weinberg
+        - name: Udi Weinsberg
+        - name: Alexander Westkamp
+        - name: E. Glen Weyl
+        - name: Christopher Wilkens
+        - name: James Wright
+        - name: Steven Wu
+        - name: Lirong Xia
+        - name: Georgios Zervas
+        - name: Yair Zick
+        - name: Aviv Zohar
+  2019:
+    title: 20th ACM Conference on Economics and Computation
+    when:
+      start: 2019-06-24
+      end: 2019-06-28
+    location: Phoenix, AZ, USA
+    links:
+      - type: website
+        url: http://www.sigecom.org/ec19/
+      - type: proceedings
+        url: https://doi.org/10.1145/3328526
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2019
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3328526
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 382
+          accepted: 106
+        by-track:
+          applied modeling:
+            submitted: 74
+            accepted: 19
+          artificial intelligence:
+            submitted: 62
+            accepted: 20
+          empirics:
+            submitted: 45
+            accepted: 9
+          theory:
+            submitted: 201
+            accepted: 58
+        acceptedAs:
+          full: 40
+          abstract: 66
+    committees:
+      program:
+        - name: Nicole Immorlica
+          role: chair
+        - name: Ramesh Johari
+          role: chair
+        - name: Bo An
+        - name: Elliot Anshelevich
+        - name: Eva Ascarza
+        - name: Itai Ashlagi
+        - name: Haris Aziz
+        - name: Yakov Babichenko
+        - name: Matthew Backus
+        - name: Santiago Balseiro
+        - name: Siddhartha Banerjee
+        - name: Pathikrit Basu
+        - name: Dirk Bergemann
+        - name: Umang Bhaskar
+        - name: Kostas Bimpikis
+        - name: Tom Blake
+        - name: Liad Blumrosen
+        - name: Felix Brandt
+        - name: Ozan Candogan
+        - name: Estelle Cantillon
+        - name: Ioannis Caragiannis
+        - name: Ruggiero Cavallo
+        - name: L. Elisa Celis
+        - name: Augustin Chaintreau
+        - name: Maxime Cohen
+        - name: Jose Correa
+        - name: Rachel Cummings
+        - name: Sanmay Das
+        - name: Robert Day
+        - name: Bart de Keijzer
+        - name: Henrique de Oliveira
+        - name: John P. Dickerson
+        - name: Shahar Dobzinski
+        - name: Kimon Drakopoulos
+        - name: Paul Duetting
+        - name: Federico Echenique
+        - name: Alon Eden
+        - name: Fei Fang
+        - name: John Fearnley
+        - name: Aris Filos-Ratsikas
+        - name: Felix Fischer
+        - name: Tamas Fleiner
+        - name: Andrey Fradkin
+        - name: Rupert Freeman
+        - name: Daniel Freund
+        - name: Jugal Garg
+        - name: Kiran Garimella
+        - name: Kira Goldner
+        - name: Negin Golrezaei
+        - name: Yannai A. Gonczarowski
+        - name: Rica Gonen
+        - name: Ronen Gradwohl
+        - name: Amy Greenwald
+        - name: Nika Haghtalab
+        - name: Hanna Halaburda
+        - name: Tobias Harks
+        - name: John Hatfield
+        - name: Martin Hoefer
+        - name: Zhiyi Huang
+        - name: Patrick Hummel
+        - name: Krishnamurthy Iyer
+        - name: Vijay Kamble
+        - name: Thomas Kesselheim
+        - name: Mohammadreza Khani
+        - name: Kostas Kollias
+        - name: Yuqing Kong
+        - name: Christian Kroer
+        - name: Maria Kyropoulou
+        - name: Jacob Lariviere
+        - name: Ron Lavi
+        - name: Annie Liang
+        - name: Irene Lo
+        - name: Benjamin Lubin
+        - name: Michael Luca
+        - name: Hongyao Ma
+        - name: Ali Makhdoumi
+        - name: Azarakhsh Malekian
+        - name: Evangelos Markakis
+        - name: Dina Mayzlin
+        - name: Business
+        - name: Debasis Mishra
+        - name: Joshua Mollner
+        - name: Thayer Morrill
+        - name: Mohamed Mostagir
+        - name: Xiaosheng Mu
+        - name: Kamesh Munagala
+        - name: Yusuke Narita
+        - name: Thanh Nguyen
+        - name: Rad Niazadeh
+        - name: Afshin Nikzad
+        - name: Renato Paes Leme
+        - name: Ioannis Panageas
+        - name: Romans Pancs
+        - name: Sasa Pekec
+        - name: Alex Peysakhovich
+        - name: Georgios Piliouras
+        - name: Maria Polukarov
+        - name: Luciano Pomatto
+        - name: Davide Proserpio
+        - name: Christos-Alexandros Psomas
+        - name: Manish Raghavan
+        - name: Assaf Romm
+        - name: Aviad Rubinstein
+        - name: Amin Sayedi
+        - name: Marco Scarsini
+        - name: Nisarg Shah
+        - name: Ran Shorrer
+        - name: Sahil Singla
+        - name: Piotr Skowron
+        - name: Rann Smorodinsky
+        - name: Jann Spiess
+        - name: Philipp Strack
+        - name: Warut Suksompong
+        - name: Vasilis Syrgkanis
+        - name: Samuel Taggart
+        - name: Omer Tamuz
+        - name: Sean Taylor
+        - name: Alexander Teytelboym
+        - name: Christos Tzamos
+        - name: Laszlo Vegh
+        - name: Carmine Ventre
+        - name: Adrian Vetta
+        - name: Zihe Wang
+        - name: Gabriel Weintraub
+        - name: Alexander Westkamp
+        - name: Zhiwei Steven Wu
+        - name: Lirong Xia
+        - name: Haifeng Xu
+        - name: Ming Yin
+        - name: Fanyin Zheng
+  2020:
+    title: 21st ACM Conference on Economics and Computation
+    when:
+      start: 2020-07-13
+      end: 2020-07-24
+    location: Online
+    links:
+      - type: website
+        url: http://ec20.sigecom.org/
+      - type: proceedings
+        url: https://doi.org/10.1145/3391403
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2020
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3391403
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 491
+          accepted: 99
+        by-track:
+          applied modeling:
+            submitted: 161
+            accepted: 26
+          artificial intelligence:
+            submitted: 32
+            accepted: 6
+          empirics:
+            submitted: 46
+            accepted: 12
+          theory:
+            submitted: 252
+            accepted: 55
+        acceptedAs:
+          full: 30
+          abstract: 69
+    committees:
+      program:
+        - name: Michael Ostrovsky
+          role: chair
+        - name: Ariel Procaccia
+          role: chair
+        - name: Rediet Abebe
+        - name: Amine Allouah
+        - name: Bo An
+        - name: Elliot Anshelevich
+        - name: Haris Aziz
+        - name: Yakov Babichenko
+        - name: Brian Baisa
+        - name: Santiago Balseiro
+        - name: Siddhartha Banerjee
+        - name: Hamsa Bastani
+        - name: Gerdus Benadè
+        - name: Omar Besbes
+        - name: Hedyeh Beyhaghi
+        - name: Umang Bhaskar
+        - name: Kostas Bimpikis
+        - name: Tom Blake
+        - name: Liad Blumrosen
+        - name: Florian Brandl
+        - name: Simina Brânzei
+        - name: Ioannis Caragiannis
+        - name: Augustin Chaintreau
+        - name: Yun Kuen Cheung
+        - name: Riccardo Colini Baldeschi
+        - name: Giovanni Compiani
+        - name: José Correa
+        - name: Ágnes Cseh
+        - name: Oystein Daljord
+        - name: Sanmay Das
+        - name: Bart de Keijzer
+        - name: Travis Dick
+        - name: Shahar Dobzinski
+        - name: Piotr Dworczak
+        - name: Federico Echenique
+        - name: Alon Eden
+        - name: Adam Elmachtoub
+        - name: Chiara Farronato
+        - name: John Fearnley
+        - name: Diodato Ferraioli
+        - name: Aris Filos-Ratsikas
+        - name: Felix Fischer
+        - name: Andrey Fradkin
+        - name: Daniel Freund
+        - name: Rafael Frongillo
+        - name: Jugal Garg
+        - name: Amit Gandhi
+        - name: Yiannis Giannakopoulos
+        - name: Vasilis Gkatzelis
+        - name: Kira Goldner
+        - name: Negin Golrezaei
+        - name: Yannai Gonczarowski
+        - name: Ronen Gradwohl
+        - name: Nikolai Gravin
+        - name: Husseyin Gurkan
+        - name: Nika Haghtalab
+        - name: Hanna Halaburda
+        - name: Tobias Harks
+        - name: John Hatfied
+        - name: Martin Hoefer
+        - name: Hadi Hosseini
+        - name: Zhiyi Huang
+        - name: Ayumi Igarashi
+        - name: Krishnamurthy Iyer
+        - name: Shahin Jabbari
+        - name: Yizhou Jin
+        - name: Vijay Kamble
+        - name: Panagiotis Kanellopoulos
+        - name: Aadharsh Kannan
+        - name: Aleksandr Kazachkov
+        - name: Thomas Kesselheim
+        - name: Max Klimm
+        - name: Andrew Kloosterman
+        - name: Kostas Kollias
+        - name: Yuqing Kong
+        - name: Christian Kroer
+        - name: Maria Kyropoulou
+        - name: Ron Lavi
+        - name: Jacob Leshno
+        - name: Greg Lewis
+        - name: Annie Liang
+        - name: Benjamin Lubin
+        - name: Thodoris Lykouris
+        - name: Hongyao Ma
+        - name: Ali Makhdoumi
+        - name: Azarakhsh Malekian
+        - name: Debmalya Mandal
+        - name: Jieming Mao
+        - name: Evangelos Markakis
+        - name: Giorgio Martini
+        - name: Debasis Mishra
+        - name: Kanishka Misra
+        - name: Joshua Mollner
+        - name: Ken Moon
+        - name: Thayer Morrill
+        - name: Mohamed Mostagir
+        - name: Xiaosheng Mu
+        - name: Yusuke Narita
+        - name: Swaprava Nath
+        - name: Thanh Nguyen
+        - name: Rad Niazadeh
+        - name: Ioannis Panageas
+        - name: Romans Pancs
+        - name: Dominik Peters
+        - name: Georgios Piliouras
+        - name: Luciano Pomatto
+        - name: Davide Prosperpio
+        - name: Alexandros Psomas
+        - name: Marek Pycia
+        - name: Anita Rao
+        - name: Elissa Redmiles
+        - name: Assaf Romm
+        - name: Aviad Rubinstein
+        - name: Fedor Sandomirskiy
+        - name: Marco Scarsini
+        - name: Guido Schäfer
+        - name: Daniel Schmand
+        - name: Jon Schneider
+        - name: Grant Schoenebeck
+        - name: Okke Schrijvers
+        - name: Shreyas Sekar
+        - name: Ran Shorrer
+        - name: Sahil Singla
+        - name: Balasubramanian Sivan
+        - name: Piotr Skowron
+        - name: Aleksandrs Slivkins
+        - name: Rann Smorodinsky
+        - name: Jann Spiess
+        - name: Warut Suksompong
+        - name: Samuel Taggart
+        - name: Sean Taylor
+        - name: Peter Troyan
+        - name: Christos Tzamos
+        - name: Shai Vardi
+        - name: Shoshana Vasserman
+        - name: Phebe Vayanos
+        - name: Carmine Ventre
+        - name: Adrian Vetta
+        - name: Alexandros Voudouris
+        - name: Caio Waisman
+        - name: Daniel Waldinger
+        - name: Joshua Wang
+        - name: Alexander Westkamp
+        - name: Jens Witkowski
+        - name: Zhiwei Steven Wu
+        - name: Lirong Xia
+        - name: Haifeng Xu
+        - name: Ming Yin
+        - name: Ali Yurukoglu
+        - name: Juba Ziani
+        - name: Yair Zick
+        - name: Bruno Zilotto
+        - name: Song Zuo
+  2021:
+    title: 22nd ACM Conference on Economics and Computation
+    when:
+      start: 2021-07-19
+      end: 2021-07-23
+    location: Online
+    links:
+      - type: website
+        url: http://ec21.sigecom.org/
+      - type: proceedings
+        url: https://doi.org/10.1145/3465456
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2021
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3465456
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 500
+          accepted: 130
+        by-track:
+          applied modeling:
+            submitted: 123
+            accepted: 19
+          artificial intelligence:
+            submitted: 32
+            accepted: 7
+          empirics:
+            submitted: 46
+            accepted: 10
+          theory:
+            submitted: 256
+            accepted: 79
+        acceptedAs:
+          full: 39
+          abstract: 91
+        notes:
+          - The proceedings table lists 457 submissions and 115 acceptances across its four track rows. Its overall row reports 500 submissions and 130 acceptances.
+    committees:
+      program:
+        - name: Shuchi Chawla
+          role: chair
+        - name: Federico Echenique
+          role: chair
+        - name: Adam Elmachtoub
+        - name: Adrian Vetta
+        - name: Afshin Nikzad
+        - name: Alexander Teytelboym
+        - name: Alexander Westkamp
+        - name: Alexandros Psomas
+        - name: Alexandros Voudouris
+        - name: Ali Makhdoumi
+        - name: Alon Eden
+        - name: Amin Rahimian
+        - name: Amine Allouah
+        - name: Angelo Fanelli
+        - name: Anson Kahng
+        - name: Ariel Schvartzman
+        - name: Aris Filos-Ratsikas
+        - name: Assaf Romm
+        - name: Avi Cohen
+        - name: Aviv Zohar
+        - name: Azarakhsh Malekian
+        - name: Balasubramanian Sivan
+        - name: Bart de Keijzer
+        - name: Benjamin Lubin
+        - name: Bo An
+        - name: Bo Waggoner
+        - name: Brendan Lucier
+        - name: Ce Liu
+        - name: Christian Kroer
+        - name: Christos Tzamos
+        - name: Daniel Bjorkegren
+        - name: Daniel Freund
+        - name: Daniel Waldinger
+        - name: David Kempe
+        - name: Deeparnab Chakrabarty
+        - name: Dominik Peters
+        - name: Ellen Muir
+        - name: Elliot Anshelevich
+        - name: Elliot Lipnowski
+        - name: Erel Segal-Halevi
+        - name: Eric Sodomka
+        - name: Evan Sadler
+        - name: Fanyin Zheng
+        - name: Fedor Sandomirskiy
+        - name: Felix Fischer
+        - name: Francisco Marmolejo Cossio
+        - name: Georgios Birmpas
+        - name: Georgios Piliouras
+        - name: Giorgio Martini
+        - name: Giorgos Zervas
+        - name: Giovanni Compiani
+        - name: Grant Schoenebeck
+        - name: Guido Schäfer
+        - name: Hadi Elzayn
+        - name: Haifeng Xu
+        - name: Hanna Halaburda
+        - name: Hedyeh Beyhaghi
+        - name: Hongyao Ma
+        - name: Hu Fu
+        - name: Ian Kash
+        - name: Ilan Lobel
+        - name: Ioannis Caragiannis
+        - name: Ioannis Panageas
+        - name: James Best
+        - name: James Wright
+        - name: Jens Witkowski
+        - name: Jieming Mao
+        - name: John Dickerson
+        - name: John Fearnley
+        - name: John Hatfield
+        - name: Jon Schneider
+        - name: Jose Correa
+        - name: Joshua Mollner
+        - name: Juba Ziani
+        - name: Jugal Garg
+        - name: Kevin He
+        - name: Kira Goldner
+        - name: Kostas Bimpikis
+        - name: Krishnamurthy Iyer
+        - name: Liad Blumrosen
+        - name: Lirong Xia
+        - name: Luciano Pomatto
+        - name: Marco Scarsini
+        - name: Marek Pycia
+        - name: Maria Kyropoulou
+        - name: Martin Bichler
+        - name: Martin Hoefer
+        - name: Matt Backus
+        - name: Michael Wellman
+        - name: Michele Flammini
+        - name: Negin Golrezaei
+        - name: Nick Gravin
+        - name: Nika Haghtalab
+        - name: Nikhil Garg
+        - name: Nima Haghpanah
+        - name: Omer Tamuz
+        - name: Ozan Candogan
+        - name: Paul Duetting
+        - name: Péter Biró
+        - name: Peter Frazier
+        - name: Peter Troyan
+        - name: Piotr Faliszewski
+        - name: Piotr Skowron
+        - name: Preston McAfee
+        - name: Przemyslaw Jeziorski
+        - name: Rachel Cummings
+        - name: Rad Niazadeh
+        - name: Ran Shorrer
+        - name: Raphael Auer
+        - name: Ravi Jagadeesan
+        - name: Rediet Abebe
+        - name: Reshef Meir
+        - name: Riccardo Colini Baldeschi
+        - name: Rohit Vaish
+        - name: Romans Pancs
+        - name: Ron Peretz
+        - name: Rupert Freeman
+        - name: Sahil Singla
+        - name: Samuel Taggart
+        - name: Scott Kominers
+        - name: Sebastien Martin
+        - name: Sepehr Assadi
+        - name: Shahin Jabbari
+        - name: Shai Vardi
+        - name: Shosh Vasserman
+        - name: Shreyas Sekar
+        - name: Siddhartha Banerjee
+        - name: Sigal Oren
+        - name: Simina Brânzei
+        - name: Soheil Ghili
+        - name: Song Zuo
+        - name: Stefano Leonardi
+        - name: Sven Seuken
+        - name: Thánh Nguyen
+        - name: Thayer Morrill
+        - name: Thodoris Lykouris
+        - name: Thomas Kesselheim
+        - name: Tobias Harks
+        - name: Tomer Ezra
+        - name: Umang Bhaskar
+        - name: Vangelis Markakis
+        - name: Vasilis Gkatzelis
+        - name: Vijay Kamble
+        - name: Warut Suksompong
+        - name: Will Ma
+        - name: Xi Chen
+        - name: Xiaohui Bei
+        - name: Xiaosheng Mu
+        - name: Yair Zick
+        - name: Yang Liu
+        - name: Yi-Chun Chen
+        - name: Yiling Chen
+        - name: Yizhou Jin
+        - name: Yuan Deng
+        - name: Yun Kuen Cheung
+        - name: Yuqing Kong
+        - name: Yusuke Narita
+        - name: Zhiyi Huang
+  2022:
+    title: 23rd ACM Conference on Economics and Computation
+    when:
+      start: 2022-07-11
+      end: 2022-07-15
+    location: Boulder, CO, USA
+    links:
+      - type: website
+        url: http://ec22.sigecom.org/
+      - type: proceedings
+        url: https://doi.org/10.1145/3490486
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2022
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3490486
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 549
+          accepted: 150
+        by-track:
+          applied modeling:
+            submitted: 162
+            accepted: 34
+          artificial intelligence:
+            submitted: 64
+            accepted: 14
+          empirics:
+            submitted: 44
+            accepted: 15
+          theory:
+            submitted: 279
+            accepted: 87
+        acceptedAs:
+          full: 40
+          abstract: 110
+    committees:
+      program:
+        - name: Ilya Segal
+          role: chair
+        - name: Sven Seuken
+          role: chair
+        - name: Saeed Alaei
+        - name: Samson Alva
+        - name: Georgios Amanatidis
+        - name: Bo An
+        - name: Pál András Papp
+        - name: Marcelo Ariel Fernandez
+        - name: Itai Ashlagi
+        - name: Sepehr Assadi
+        - name: Matthew Backus
+        - name: Santiago Balseiro
+        - name: Sid Banerjee
+        - name: Oleg Baranov
+        - name: Siddharth Barman
+        - name: Xiaohui Bei
+        - name: Gerdus Benade
+        - name: Dirk Bergemann
+        - name: James Best
+        - name: Hedyeh Beyhaghi
+        - name: Vittorio Bilò
+        - name: Kostas Bimpikis
+        - name: Georgios Birmpas
+        - name: Peter Biro
+        - name: Tom Blake
+        - name: Francis Bloch
+        - name: Inácio Bó
+        - name: Matthieu Bouvard
+        - name: Florian Brandl
+        - name: Simina Branzei
+        - name: Francisco Castro
+        - name: Sofia Ceppi
+        - name: Mithun Chakraborty
+        - name: Yu Cheng
+        - name: Giorgos Christodoulou
+        - name: Dominic Coey
+        - name: Richard Cole
+        - name: Bart de Keijzer
+        - name: Henrique de Oliveira
+        - name: Yuan Deng
+        - name: Tommaso Denti
+        - name: Ludwig Dierks
+        - name: Battal Dogan
+        - name: Kate Donahue
+        - name: Umut Dur
+        - name: Marcin Dziubiński
+        - name: Dean Eckles
+        - name: Edith Elkind
+        - name: Adam Elmachtoub
+        - name: Hulya Eraslan
+        - name: Hossein Esfandiari
+        - name: Tomer Ezra
+        - name: Piotr Faliszewski
+        - name: Chiara Farronato
+        - name: John Fearnley
+        - name: Aris Filos-Ratsikas
+        - name: Felix Fischer
+        - name: Dimitris Fotakis
+        - name: Andrey Fradkin
+        - name: Rupert Freeman
+        - name: Daniel Freund
+        - name: Hu Fu
+        - name: Martin Gairing
+        - name: Jugal Garg
+        - name: Nikhil Garg
+        - name: Vasilis Gkatzelis
+        - name: Negin Golrezaei
+        - name: Paul Gölz
+        - name: Rica Gonen
+        - name: Mingyu Guo
+        - name: Guillaume Haeringer
+        - name: Isa Hafalir
+        - name: Nima Haghpanah
+        - name: Rustamdjan Hakimov
+        - name: Tobias Harks
+        - name: John Hatfield
+        - name: Kevin He
+        - name: John Horton
+        - name: Hadi Hosseini
+        - name: Zhiyi Huang
+        - name: Patrick Hummel
+        - name: Kenzo Imamura
+        - name: Krishnamurthy Iyer
+        - name: Vijay Kamble
+        - name: Yash Kanoria
+        - name: Aleksandr Kazachkov
+        - name: David Kempe
+        - name: Thomas Kesselheim
+        - name: Max Klimm
+        - name: Yuqing Kong
+        - name: Christian Kroer
+        - name: Jérôme Lang
+        - name: Jacob LaRiviere
+        - name: SangMok Lee
+        - name: Stefano Leonardi
+        - name: Omer Lev
+        - name: Elliot Lipnowski
+        - name: Yang Liu
+        - name: Irene Lo
+        - name: Pinyan Lu
+        - name: Benjamin Lubin
+        - name: Hongyao Ma
+        - name: Will Ma
+        - name: Erik Madsen
+        - name: Ali Makhdoumi
+        - name: Vikram Manjunath
+        - name: Jieming Mao
+        - name: Evangelos Markakis
+        - name: Francisco Marmolejo-Cossio
+        - name: Ruta Mehta
+        - name: Debasis Mishra
+        - name: Divyarthi Mohan
+        - name: Joshua Mollner
+        - name: Mohamed Mostagir
+        - name: Xiaosheng Mu
+        - name: Kamesh Munagala
+        - name: Swaprava Nath
+        - name: Heinrich Nax
+        - name: Rad Niazadeh
+        - name: Renato Paes Leme
+        - name: Mallesh Pai
+        - name: Ioannis Panageas
+        - name: Romans Pancs
+        - name: Debmalya Panigrahi
+        - name: Ron Peretz
+        - name: Dominik Peters
+        - name: Maria Polukarov
+        - name: Emmanouil Pountourakis
+        - name: Julien Prat
+        - name: Davide Proserpio
+        - name: Alexandros Psomas
+        - name: Goran Radanovic
+        - name: Manish Raghavan
+        - name: Elissa Redmiles
+        - name: Rebecca Reiffenhäuser
+        - name: Aviad Rubinstein
+        - name: Evan Sadler
+        - name: Fedor Sandomirskiy
+        - name: Marco Scarsini
+        - name: Guido Schäfer
+        - name: Karl Schmedders
+        - name: Jon Schneider
+        - name: Ariel Schvartzman
+        - name: Ran Shorrer
+        - name: Balasubramanian Sivan
+        - name: Piotr Skowron
+        - name: Sam Taggart
+        - name: Omer Tamuz
+        - name: Zhihao Tang
+        - name: Sean Taylor
+        - name: Christos Tzamos
+        - name: Rohit Vaish
+        - name: Shosh Vasserman
+        - name: Sergei Vassilvitskii
+        - name: Nikhil Vellodi
+        - name: Adrian Vetta
+        - name: Matt Weinberg
+        - name: Alexander Westkamp
+        - name: Chris Wilkens
+        - name: Kyle Woodward
+        - name: Haifeng Xu
+        - name: Makoto Yokoo
+        - name: Andy Zapechelnyuk
+        - name: Mingfei Zhao
+        - name: Juba Ziani
+  2023:
+    title: 24th ACM Conference on Economics and Computation
+    when:
+      start: 2023-07-09
+      end: 2023-07-12
+    location: London, UK
+    links:
+      - type: website
+        url: http://ec23.sigecom.org/
+      - type: proceedings
+        url: https://doi.org/10.1145/3580507
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2023
+        label: Bibliographic record
+      - type: source
+        url: https://ec23.sigecom.org/program/accepted-papers/index.html
+        label: Accepted papers
+      - type: source
+        url: https://ec23.sigecom.org/comittees/program-committee/index.html
+        label: Program committee
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3580507
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 162
+    committees:
+      program:
+        - name: Jason Hartline
+          role: chair
+        - name: Larry Samuelson
+          role: chair
+        - name: Felix Brandt
+          role: track chair
+        - name: Shuchi Chawla
+          role: track chair
+        - name: Brendan Lucier
+          role: track chair
+        - name: Denis Nekipelov
+          role: track chair
+        - name: Daniela Saban
+          role: track chair
+        - name: Philipp Strack
+          role: track chair
+        - name: Axel Teytelboym
+          role: track chair
+        - name: Rakesh Vohra
+          role: track chair
+        - name: Nick Arnosti
+          role: area chair
+        - name: Itai Ashlagi
+          role: area chair
+        - name: Haris Aziz
+          role: area chair
+        - name: Dirk Bergemann
+          role: area chair
+        - name: Omar Besbes
+          role: area chair
+        - name: Martin Bichler
+          role: area chair
+        - name: Péter Biro
+          role: area chair
+        - name: Liad Blumrosen
+          role: area chair
+        - name: Florian Brandl
+          role: area chair
+        - name: Mark Braverman
+          role: area chair
+        - name: Benjamin Brooks
+          role: area chair
+        - name: Yang Cai
+          role: area chair
+        - name: Ozan Candogan
+          role: area chair
+        - name: Agostino Capponi
+          role: area chair
+        - name: Ioannis Caragiannis
+          role: area chair
+        - name: Rachel Cummings
+          role: area chair
+        - name: Shahar Dobzinski
+          role: area chair
+        - name: Laura Doval
+          role: area chair
+        - name: Paul Duetting
+          role: area chair
+        - name: Federico Echenique
+          role: area chair
+        - name: Michal Feldman
+          role: area chair
+        - name: Aris Filos-Ratsikas
+          role: area chair
+        - name: Rupert Freeman
+          role: area chair
+        - name: Vasilis Gkatzelis
+          role: area chair
+        - name: Kira Goldner
+          role: area chair
+        - name: Nima Haghpanah
+          role: area chair
+        - name: Martin Hoefer
+          role: area chair
+        - name: Ian Kash
+          role: area chair
+        - name: David Kempe
+          role: area chair
+        - name: Thomas Kesselheim
+          role: area chair
+        - name: Fuhito Kojima
+          role: area chair
+        - name: Rachel Kranton
+          role: area chair
+        - name: Nicolas Lambert
+          role: area chair
+        - name: Jérôme Lang
+          role: area chair
+        - name: Jacob Leshno
+          role: area chair
+        - name: Shengwu Li
+          role: area chair
+        - name: Annie Liang
+          role: area chair
+        - name: Elliot Lipnowski
+          role: area chair
+        - name: Irene Lo
+          role: area chair
+        - name: Benjamin Lubin
+          role: area chair
+        - name: Mohammad Mahdian
+          role: area chair
+        - name: Ali Makhdoumi
+          role: area chair
+        - name: Azarakhsh Malekian
+          role: area chair
+        - name: Vahideh Manshadi
+          role: area chair
+        - name: Ruta Mehta
+          role: area chair
+        - name: Reshef Meir
+          role: area chair
+        - name: Thayer Morrill
+          role: area chair
+        - name: Kamesh Munagala
+          role: area chair
+        - name: Rad Niazadeh
+          role: area chair
+        - name: Sigal Oren
+          role: area chair
+        - name: Renato Paes Leme
+          role: area chair
+        - name: Mallesh Pai
+          role: area chair
+        - name: Dominik Peters
+          role: area chair
+        - name: Luciano Pomatto
+          role: area chair
+        - name: Marek Pycia
+          role: area chair
+        - name: Fedor Sandomirskiy
+          role: area chair
+        - name: Balasubramanian Sivan
+          role: area chair
+        - name: Vasilis Syrgkanis
+          role: area chair
+        - name: Utku Ünver
+          role: area chair
+        - name: Matthew Weinberg
+          role: area chair
+        - name: Jens Witkowski
+          role: area chair
+        - name: Jennifer Wortman Vaughan
+          role: area chair
+        - name: James Wright
+          role: area chair
+        - name: Lirong Xia
+          role: area chair
+        - name: Bumin Yenmez
+          role: area chair
+        - name: Georgios Zervas
+          role: area chair
+        - name: Yair Zick
+          role: area chair
+        - name: Ittai Abraham
+        - name: Anish Agarwal
+        - name: Mete Şeref Ahunbay
+        - name: Saeed Alaei
+        - name: Michael Albert
+        - name: Yeganeh Alimohammadi
+        - name: Amine Allouah
+        - name: Samson Alva
+        - name: Bo An
+        - name: Nemanja Antic
+        - name: Eric Auerbach
+        - name: Yakov Babichenko
+        - name: Ashwinkumar Badanidiyuru
+        - name: Jackie Baek
+        - name: Maryam Bahrani
+        - name: Riccardo Colini Baldeschi
+        - name: Eric Balkanski
+        - name: Ian Ball
+        - name: Siddhartha Banerjee
+        - name: Oleg Baranov
+        - name: Siddharth Barman
+        - name: Xiaohui Bei
+        - name: Gerdus Benade
+        - name: Ben Berger
+        - name: James Best
+        - name: Hedyeh Beyhaghi
+        - name: Umang Bhaskar
+        - name: Vittorio Bilò
+        - name: Georgios Birmpas
+        - name: Arpita Biswas
+        - name: Francis Bloch
+        - name: Alex Bloedel
+        - name: Nina Bobkova
+        - name: Anna Bogomolnaia
+        - name: Johannes Brustle
+        - name: Simina Brânzei
+        - name: Martin Bullinger
+        - name: Inácio Bó
+        - name: Linda Cai
+        - name: Modibo Camara
+        - name: Peter Caradonna
+        - name: Juan Camilo Castillo
+        - name: Deeparnab Chakrabarty
+        - name: Bhaskar Ray Chaudhury
+        - name: Yi-Chun Chen
+        - name: Yun Kuen Cheung
+        - name: Giorgos Christodoulou
+        - name: Julien Combe
+        - name: Giovanni Compiani
+        - name: Krishna Dasaratha
+        - name: Bart De Keijzer
+        - name: David Delacretaz
+        - name: Argyrios Deligkas
+        - name: Yuan Deng
+        - name: Tommaso Denti
+        - name: Nikhil R. Devanur
+        - name: Ludwig Dierks
+        - name: Battal Dogan
+        - name: Kate Donahue
+        - name: Jinshuo Dong
+        - name: Umut Dur
+        - name: Piotr Dworczak
+        - name: Marcin Dziubiński
+        - name: Ran Eilat
+        - name: Adam Elmachtoub
+        - name: Hadi Elzayn
+        - name: Hulya Eraslan
+        - name: Hossein Esfandiari
+        - name: Meryem Essaidi
+        - name: Tomer Ezra
+        - name: Alireza Fallah
+        - name: Jack Fanning
+        - name: Yiding Feng
+        - name: Marcelo Ariel Fernandez
+        - name: Jessie Finocchiaro
+        - name: Alex Frankel
+        - name: Daniel Freund
+        - name: Hu Fu
+        - name: Drew Fudenberg
+        - name: Yotam Gafni
+        - name: Jugal Garg
+        - name: Nikhil Garg
+        - name: Nicola Gatti
+        - name: Soheil Ghili
+        - name: Hugo Gimbert
+        - name: Ronen Gradwohl
+        - name: Nick Gravin
+        - name: Yingni Guo
+        - name: Huseyin Gurkan
+        - name: Paul Gölz
+        - name: Guillaume Haeringer
+        - name: Rustamdjan Hakimov
+        - name: Kristoffer Arnsfelt Hansen
+        - name: John Hatfield
+        - name: Kevin He
+        - name: Klaus Heeger
+        - name: Tibor Heumann
+        - name: Zoe Hitzig
+        - name: Alexandros Hollender
+        - name: John Horton
+        - name: Hadi Hosseini
+        - name: Chamsi Hssaine
+        - name: Zhiyi Huang
+        - name: Shota Ichihashi
+        - name: Kenzo Imamura
+        - name: Yuhta Ishii
+        - name: Krishnamurthy Iyer
+        - name: Sonia Jaffe
+        - name: Ravi Jagadeesan
+        - name: Alex Jakobsen
+        - name: Przemyslaw Jeziorski
+        - name: Yizhou Jin
+        - name: Anson Kahng
+        - name: Vijay Kamble
+        - name: Deniz Kattwinkel
+        - name: Max Klimm
+        - name: Laura Vargas Koch
+        - name: Scott Kominers
+        - name: Yuqing Kong
+        - name: Rucha Kulkarni
+        - name: Maria Kyropoulou
+        - name: Jacob LaRiviere
+        - name: Sébastien Lahaie
+        - name: Rida Laraki
+        - name: SangMok Lee
+        - name: Stefano Leonardi
+        - name: Hannah Li
+        - name: Wanyi Li
+        - name: Yingkai Li
+        - name: Jonathan Libgober
+        - name: Pinyan Lu
+        - name: Thodoris Lykouris
+        - name: Hongyao Ma
+        - name: Will Ma
+        - name: Antonin Mace
+        - name: Lorenzo Magnolfi
+        - name: Suraj Malladi
+        - name: Vikram Manjunath
+        - name: Jieming Mao
+        - name: Francisco Marmolejo-Cossío
+        - name: Sebastien Martin
+        - name: Simon Mauras
+        - name: Teddy Mekonnen
+        - name: Claudio Mezzetti
+        - name: Debasis Mishra
+        - name: Divyarthi Mohan
+        - name: Joshua Mollner
+        - name: Faidra Monachou
+        - name: Lasse Mononen
+        - name: Juan D. Moreno-Ternero
+        - name: Mohamed Mostagir
+        - name: Herve Moulin
+        - name: Ellen Muir
+        - name: Leon Musolff
+        - name: Heinrich Nax
+        - name: Alexander Nesterov
+        - name: Thành Nguyen
+        - name: Matias Nuñez
+        - name: Josue Ortega
+        - name: Ali Ozkes
+        - name: Bobak Pakzad-Hurson
+        - name: Ioannis Panageas
+        - name: Romans Pancs
+        - name: Pál András Papp
+        - name: Harry Pei
+        - name: David Pennock
+        - name: Ron Peretz
+        - name: Georgios Piliouras
+        - name: Maria Polukarov
+        - name: Emmanouil Pountourakis
+        - name: Bary Pradelski
+        - name: Julien Prat
+        - name: Alexandros Psomas
+        - name: Goran Radanovic
+        - name: Amin Rahimian
+        - name: Nidhi Rathi
+        - name: Doron Ravid
+        - name: Alex Rees-Jones
+        - name: Rebecca Reiffenhäuser
+        - name: Jerome Renault
+        - name: Scott Rodilitz
+        - name: Joseph Root
+        - name: Evan Sadler
+        - name: Marco Scarsini
+        - name: Maximilian Schaefer
+        - name: Daniel Schmand
+        - name: Jon Schneider
+        - name: Grant Schoenebeck
+        - name: Daniel Schoepflin
+        - name: Jim Schummer
+        - name: Ariel Schvartzman
+        - name: Shreyas Sekar
+        - name: Ran Shorrer
+        - name: Sahil Singla
+        - name: Marciano Siniscalchi
+        - name: Piotr Skowron
+        - name: Alex Smolin
+        - name: Ana Stoica
+        - name: Samuel Taggart
+        - name: Omer Tamuz
+        - name: Zhihao Gavin Tang
+        - name: Biaoshuai Tao
+        - name: Yifeng Teng
+        - name: Olivier Tercieux
+        - name: Clayton Thomas
+        - name: Bertan Turhan
+        - name: Rohit Vaish
+        - name: Quitzé Valenzuela-Stookey
+        - name: Giovanna Varricchio
+        - name: Nikhil Vellodi
+        - name: Carmine Ventre
+        - name: Ellen Vitercik
+        - name: Alexandros Voudouris
+        - name: Bo Waggoner
+        - name: Kangning Wang
+        - name: Zhaoran Wang
+        - name: Jonathan Weinstein
+        - name: Michael Wellman
+        - name: Alexander Westkamp
+        - name: Mark Wilson
+        - name: Kyle Woodward
+        - name: Pratik Worah
+        - name: Manxi Wu
+        - name: Matheus Venturyne Xavier Ferreira
+        - name: Manolis Zampetakis
+        - name: Andy Zapechelnyuk
+        - name: Assaf Zeevi
+        - name: Dengji Zhao
+        - name: Mingfei Zhao
+        - name: Fanyin Zheng
+        - name: Shuran Zheng
+        - name: Angela Zhou
+        - name: Juba Ziani
+        - name: Song Zuo
+  2024:
+    title: 25th ACM Conference on Economics and Computation
+    when:
+      start: 2024-07-08
+      end: 2024-07-11
+    location: New Haven, CT, USA
+    links:
+      - type: website
+        url: http://ec24.sigecom.org/
+      - type: proceedings
+        url: https://doi.org/10.1145/3670865
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2024
+        label: Bibliographic record
+      - type: source
+        url: https://ec24.sigecom.org/program/accepted-papers/index.html
+        label: Accepted papers
+      - type: source
+        url: https://ec24.sigecom.org/comittees/program-committee/index.html
+        label: Program committee
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3670865
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 204
+    committees:
+      program:
+        - name: Daniela Saban
+          role: chair
+        - name: Robert Kleinberg
+          role: chair
+        - name: David Pennock
+          role: track chair
+        - name: Davide Proserpio
+          role: track chair
+        - name: Inbal Talgam-Cohen
+          role: track chair
+        - name: Laura Doval
+          role: track chair
+        - name: Nageeb Ali
+          role: track chair
+        - name: Omar Besbes
+          role: track chair
+        - name: Ozan Candogan
+          role: track chair
+        - name: Renato Paes Leme
+          role: track chair
+        - name: Adam Elmachtoub
+          role: senior member
+        - name: Adrian Vetta
+          role: senior member
+        - name: Alex Slivkins
+          role: senior member
+        - name: Alexander Teytelboym
+          role: senior member
+        - name: Ali Makhdoumi
+          role: senior member
+        - name: Anne-Katrin Roesler
+          role: senior member
+        - name: Annie Liang
+          role: senior member
+        - name: Ariel Procaccia
+          role: senior member
+        - name: Arpita Biswas
+          role: senior member
+        - name: Azarakhsh Malekian
+          role: senior member
+        - name: Balasubramanian Sivan
+          role: senior member
+        - name: Ben Lubin
+          role: senior member
+        - name: Bo An
+          role: senior member
+        - name: Bo Waggoner
+          role: senior member
+        - name: Brendan Lucier
+          role: senior member
+        - name: Chiara Farronato
+          role: senior member
+        - name: Daniel Freund
+          role: senior member
+        - name: David Kempe
+          role: senior member
+        - name: Eduardo Azevedo
+          role: senior member
+        - name: Elliot Lipnowski
+          role: senior member
+        - name: Eric Budish
+          role: senior member
+        - name: Fanyin Zheng
+          role: senior member
+        - name: Gabriel Weintraub
+          role: senior member
+        - name: Georgios Piliouras
+          role: senior member
+        - name: Giorgos Zervas
+          role: senior member
+        - name: Grant Schoenebeck
+          role: senior member
+        - name: Haifeng Xu
+          role: senior member
+        - name: Hanna Halaburda
+          role: senior member
+        - name: Hema Yoganarasimhan
+          role: senior member
+        - name: Herve Moulin
+          role: senior member
+        - name: Ioannis Caragiannis
+          role: senior member
+        - name: Irene Lo
+          role: senior member
+        - name: Itai Ashlagi
+          role: senior member
+        - name: Jacob Leshno
+          role: senior member
+        - name: James Wright
+          role: senior member
+        - name: Jay Sethuraman
+          role: senior member
+        - name: John Horton
+          role: senior member
+        - name: Jose Correa
+          role: senior member
+        - name: Juba Ziani
+          role: senior member
+        - name: Kira Goldner
+          role: senior member
+        - name: Kostas Bimpikis
+          role: senior member
+        - name: Krishnamurthy Iyer
+          role: senior member
+        - name: Lirong Xia
+          role: senior member
+        - name: Mallesh Pai
+          role: senior member
+        - name: Matt Weinberg
+          role: senior member
+        - name: Mohamed Mostagir
+          role: senior member
+        - name: Mohammad Mahdian
+          role: senior member
+        - name: Moshe Babaioff
+          role: senior member
+        - name: Nick Arnosti
+          role: senior member
+        - name: Nicolas Lambert
+          role: senior member
+        - name: Nicolas Stier-Moses
+          role: senior member
+        - name: Nicole Immorlica
+          role: senior member
+        - name: Nima Haghpanah
+          role: senior member
+        - name: Noam Nisan
+          role: senior member
+        - name: Omer Tamuz
+          role: senior member
+        - name: Patrick Hummel
+          role: senior member
+        - name: Peng Shi
+          role: senior member
+        - name: Rad Niazadeh
+          role: senior member
+        - name: Ran Shorrer
+          role: senior member
+        - name: Reshef Meir
+          role: senior member
+        - name: Ruta Mehta
+          role: senior member
+        - name: Sam Taggart
+          role: senior member
+        - name: Santiago Balseiro
+          role: senior member
+        - name: Scott Duke Kominers
+          role: senior member
+        - name: Sigal Oren
+          role: senior member
+        - name: Simina Branzei
+          role: senior member
+        - name: Stefano Leonardi
+          role: senior member
+        - name: Steve Tadelis
+          role: senior member
+        - name: Uriel Feige
+          role: senior member
+        - name: Vasilis Gkatzelis
+          role: senior member
+        - name: Vasilis Syrgkanis
+          role: senior member
+        - name: Vince Conitzer
+          role: senior member
+        - name: Will Ma
+          role: senior member
+        - name: Yakov Babichenko
+          role: senior member
+        - name: Yash Kanoria
+          role: senior member
+        - name: Yiling Chen
+          role: senior member
+        - name: Aditya Kuvalekar
+        - name: Aleksandr Kazachkov
+        - name: Alex Bloedel
+        - name: Alex Smolin
+        - name: Alexandros Hollender
+        - name: Alexandros Psomas
+        - name: Ali Aouad
+        - name: Alireza Fallah
+        - name: Alon Eden
+        - name: Andres Abeliuk
+        - name: Andrew Rhodes
+        - name: Andrzej Kaczmarczyk
+        - name: Aniko Oery
+        - name: Ankur Mani
+        - name: Anson Kahng
+        - name: Anthony Kim
+        - name: Anton Kolotilin
+        - name: Antonin Macé
+        - name: Antonio Miralles
+        - name: Apostolos Filippas
+        - name: Arash Asadpour
+        - name: Ariel Schvartzman
+        - name: Aris Filos-Ratsikas
+        - name: Aviad Rubinstein
+        - name: Aviv Yaish
+        - name: Axel Niemeyer
+        - name: Bailey Flanigan
+        - name: Barnabé Monnot
+        - name: Bart de Keijzer
+        - name: Bary Pradelski
+        - name: Bertan Turhan
+        - name: Bhaskar Ray Chaudhury
+        - name: Biaoshuai Tao
+        - name: Billy Jin
+        - name: Bo Li
+        - name: Bobby Pakzad-Hurson
+        - name: Bradley Sturt
+        - name: Carmine Ventre
+        - name: Chamsi Hssaine
+        - name: Chara Podimata
+        - name: Chen Chen
+        - name: Christian Kroer
+        - name: Claudio Mezzetti
+        - name: Clayton Thomas
+        - name: Clemens Possnig
+        - name: Daniel Clark
+        - name: Daniel Schmand
+        - name: Daniel Schoepflin
+        - name: David Delacretaz
+        - name: David Holtz
+        - name: Debasis Mishra
+        - name: Dengji Zhao
+        - name: Dima Ivanov
+        - name: Dimitris Fotakis
+        - name: Divya Singhvi
+        - name: Doron Ravid
+        - name: Edwin Lock
+        - name: Elisabeth Paulson
+        - name: Emaad Manzoor
+        - name: Emmanouil Pountourakis
+        - name: Eric Auerbach
+        - name: Eric Balkanski
+        - name: Evi Micha
+        - name: Faidra Monachou
+        - name: Fang-Yi Yu
+        - name: Federico Fusco
+        - name: Fedor Sandomirskiy
+        - name: Francisco Castro
+        - name: Francisco Marmolejo Cossio
+        - name: Gabriele Rovigatti
+        - name: Gali Noti
+        - name: Georgios Amanatidis
+        - name: Georgios Birmpas
+        - name: Gerdus Benade
+        - name: Giacomo Mantegazza
+        - name: Giovanna Varricchio
+        - name: Golnoosh Shahkarami
+        - name: Gregory Kehne
+        - name: Guido Schäfer
+        - name: Guillaume Haeringer
+        - name: Guru Guruganesh
+        - name: Guy Aridor
+        - name: Hadi Elzayn
+        - name: Hannah Li
+        - name: Hanrui Zhang
+        - name: Harry PEI
+        - name: Heinrich Nax
+        - name: Henrique de Oliveira
+        - name: Hongyao Ma
+        - name: Ilan Morgenstern
+        - name: Isa Hafalir
+        - name: Itai Arieli
+        - name: Itay Fainmesser
+        - name: Jackie Baek
+        - name: Jake Feldman
+        - name: James Siderius
+        - name: Jan Knoepfle
+        - name: Jason Gaitonde
+        - name: Jérôme Renault
+        - name: Jiashuo Jiang
+        - name: Jieming Mao
+        - name: John Fearnley
+        - name: Jon Schneider
+        - name: Joseph Root
+        - name: Joshua Wang
+        - name: Josue Ortega
+        - name: Joyee Deb
+        - name: Juan D. Moreno-Ternero
+        - name: Juan Ortner
+        - name: Julien Prat
+        - name: Kai Hao Yang
+        - name: Kamesh Munagala
+        - name: Kangning Wang
+        - name: Karl Schmedders
+        - name: Kenzo Imamura
+        - name: Kevin He
+        - name: Kevin Schewior
+        - name: Krishna Dasaratha
+        - name: Kristoffer Arnsfelt Hansen
+        - name: Kshipra Bhawalkar
+        - name: Lalit Jain
+        - name: Laraki Rida
+        - name: Laura Vargas Koch
+        - name: Lorenzo Magnolfi
+        - name: Mahsa Derakhshan
+        - name: Manolis Zampetakis
+        - name: Manshu Khanna
+        - name: Manxi Wu
+        - name: Marcelo Ariel Fernandez
+        - name: Marcin Dziubiński
+        - name: Marco Scarsini
+        - name: Marek Pycia
+        - name: Mark C. Wilson
+        - name: Martin Bichler
+        - name: Martin Bullinger
+        - name: Martino Banchio
+        - name: Maryam Bahrani
+        - name: Maryam Saeedi
+        - name: Matheus Venturyne Xavier Ferreira
+        - name: Max Klimm
+        - name: Mete Şeref Ahunbay
+        - name: Michael Albert
+        - name: Michael Hamilton
+        - name: Michael J Curry
+        - name: Mingfei Zhao
+        - name: Mingliu Chen
+        - name: Mingyu Guo
+        - name: Modibo Camara
+        - name: Moran Koren
+        - name: Nathan Yoder
+        - name: Nicola Rosaia
+        - name: Nikhil Garg
+        - name: Omar El Housni
+        - name: Omar Mouchtaki
+        - name: Omid Rafieian
+        - name: Oskar Skibski
+        - name: Pál András Papp
+        - name: Park Sinchaisri
+        - name: Paul Duetting
+        - name: Paul Gölz
+        - name: Paula Onuchic
+        - name: Peter Caradonna
+        - name: Philip Lazos
+        - name: Pieter Kleer
+        - name: Pratik Worah
+        - name: Quitze Valenzuela-Stookey
+        - name: Rachitesh Kumar
+        - name: Raghav Singal
+        - name: Rajan Udwani
+        - name: Rasmus Ibsen-Jensen
+        - name: Rebecca Reiffenhäuser
+        - name: Renata Gaineddenova
+        - name: Rica Gonen
+        - name: Riccardo Colini Baldeschi
+        - name: Roberto Corrao
+        - name: Ron Berman
+        - name: Rucha Kulkarni
+        - name: Ruslan Momot,
+        - name: Rustamdjan Hakimov
+        - name: Samson Alva
+        - name: SangMok Lee
+        - name: Scott Rodilitz
+        - name: Sébastien Lahaie
+        - name: Sebastien Martin
+        - name: Serena Wang
+        - name: Shengxin Liu
+        - name: Shixin Wang
+        - name: Shota Ichihashi
+        - name: Shuran Zheng
+        - name: Siddharth Barman
+        - name: Simon Finster
+        - name: Simon Mauras
+        - name: Soheil Ghili
+        - name: Somya Singhvi
+        - name: Song Zuo
+        - name: Sophie Yu
+        - name: Stefanos Leonardos
+        - name: Sujoy Sikdar
+        - name: Süleyman Kerimov
+        - name: Tan Gan
+        - name: Teddy Mekonnen
+        - name: Tesary Lin
+        - name: Thodoris Lykouris
+        - name: Thomas Kesselheim
+        - name: Tianyi Peng
+        - name: Tibor Heumann
+        - name: Tomer Ezra
+        - name: Tommaso Bondi
+        - name: Tommaso Denti
+        - name: Ulrike Schmidt-Kraepelin
+        - name: Umang Bhaskar
+        - name: Vangelis Markakis
+        - name: Vasilis Livanos
+        - name: Venky Shankar
+        - name: Vijay Kamble
+        - name: Vikram Manjunath
+        - name: Vishnu V. Narayan
+        - name: Wei Tang
+        - name: Wioletta Dziuda
+        - name: Xiao Lei
+        - name: Xiaohui Bei
+        - name: Xiaosheng Mu
+        - name: Xiaowei WU
+        - name: Xintong Wang
+        - name: Yair Zick
+        - name: Yasushi Kawase
+        - name: Yiannis Giannakopoulos
+        - name: Yiding Feng
+        - name: Yifeng Teng
+        - name: Yingkai Li
+        - name: Yixin Tao
+        - name: Yoav Kolumbus
+        - name: Yotam Gafni
+        - name: Yuan Deng
+        - name: Yuqing Kong
+        - name: Yuri Faenza
+        - name: Yuri Resende Fonseca
+        - name: Yuyan Wang
+        - name: Zhaohong Sun
+        - name: Zhen Lian
+        - name: Zhihao Tang
+        - name: Zhiyi Huang
+        - name: Zi Yang Kang
+        - name: Ziv Scully
+        - name: Zoe Hitzig
+        - name: Zun Li
+  2025:
+    title: 26th ACM Conference on Economics and Computation
+    when:
+      start: 2025-07-07
+      end: 2025-07-10
+    location: Stanford University, Stanford, California, USA
+    links:
+      - type: website
+        url: http://ec25.sigecom.org/
+      - type: proceedings
+        url: https://doi.org/10.1145/3736252
+      - type: source
+        url: https://dblp.org/rec/conf/sigecom/2025
+        label: Bibliographic record
+      - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3736252
+        type: source
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 984
+          accepted: 206
+    committees:
+      program:
+        - name: Itai Ashlagi
+          role: chair
+        - name: Aaron Roth
+          role: chair
+        - name: Nick Arnosti
+          role: track chair
+        - name: Eduardo Azevedo
+          role: track chair
+        - name: Sigal Oren
+          role: track chair
+        - name: Ruta Mehta
+          role: track chair
+        - name: Mallesh Pai
+          role: track chair
+        - name: Nima Haghpanah
+          role: track chair
+        - name: Grant Schoenebeck
+          role: track chair
+        - name: Nisarg Shah
+          role: track chair
+        - name: Annie Liang
+          role: track chair
+        - name: Chiara Farronato
+          role: track chair
+        - name: Denis Nekipelov
+          role: track chair
+        - name: Adam Kapor
+          role: senior member
+        - name: Adrian Vetta
+          role: senior member
+        - name: Alex Bloedel
+          role: senior member
+        - name: Alexander Teytelboym
+          role: senior member
+        - name: Alexandros Psomas
+          role: senior member
+        - name: Ali Makhdoumi
+          role: senior member
+        - name: Andreas Kleiner
+          role: senior member
+        - name: Andrey Fradkin
+          role: senior member
+        - name: Anton Kolotilin
+          role: senior member
+        - name: Aranyak Mehta
+          role: senior member
+        - name: Arpita Biswas
+          role: senior member
+        - name: Azarakhsh Malekian
+          role: senior member
+        - name: Balasubramanian Sivan
+          role: senior member
+        - name: Bary Pradelski
+          role: senior member
+        - name: Ben Lubin
+          role: senior member
+        - name: Bhaskar Ray Chaudhury
+          role: senior member
+        - name: Bo An
+          role: senior member
+        - name: Bo Waggoner
+          role: senior member
+        - name: Bobby Pakzad-Hurson
+          role: senior member
+        - name: Brendan Lucier
+          role: senior member
+        - name: Carmine Ventre
+          role: senior member
+        - name: Christian Kroer
+          role: senior member
+        - name: Ciamac Moallemi
+          role: senior member
+        - name: Collin Raymond
+          role: senior member
+        - name: Daniel Freund
+          role: senior member
+        - name: David Kempe
+          role: senior member
+        - name: Doron Ravid
+          role: senior member
+        - name: Elliot Lipnowski
+          role: senior member
+        - name: Fanyin Zheng
+          role: senior member
+        - name: Fedor Sandomirskiy
+          role: senior member
+        - name: Gabriel Weintraub
+          role: senior member
+        - name: Georgios Piliouras
+          role: senior member
+        - name: Georgios Zervas
+          role: senior member
+        - name: Haifeng Xu
+          role: senior member
+        - name: Hanna Halaburda
+          role: senior member
+        - name: Hema Yoganarasimhan
+          role: senior member
+        - name: Ioannis Caragiannis
+          role: senior member
+        - name: Ioannis Panageas
+          role: senior member
+        - name: Irene Lo
+          role: senior member
+        - name: Jacob Leshno
+          role: senior member
+        - name: James Wright
+          role: senior member
+        - name: Jay Lu
+          role: senior member
+        - name: Jay Sethuraman
+          role: senior member
+        - name: John Horton
+          role: senior member
+        - name: Jose Correa
+          role: senior member
+        - name: Juan Ortner
+          role: senior member
+        - name: Juba Ziani
+          role: senior member
+        - name: Jugal Garg
+          role: senior member
+        - name: Kai Hao Yang
+          role: senior member
+        - name: Kamesh Munagala
+          role: senior member
+        - name: Kira Goldner
+          role: senior member
+        - name: Kostas Bimpikis
+          role: senior member
+        - name: Krishnamurthy Iyer
+          role: senior member
+        - name: Lirong Xia
+          role: senior member
+        - name: Maher Said
+          role: senior member
+        - name: Manolis Zampetakis
+          role: senior member
+        - name: Martin Bichler
+          role: senior member
+        - name: Mike Luca
+          role: senior member
+        - name: Mohamed Mostagir
+          role: senior member
+        - name: Mohammad Mahdian
+          role: senior member
+        - name: Moshe Babaioff
+          role: senior member
+        - name: Nicole Immorlica
+          role: senior member
+        - name: Noam Nisan
+          role: senior member
+        - name: Omid Rafieian
+          role: senior member
+        - name: Patrick Hummel
+          role: senior member
+        - name: Peter Biro
+          role: senior member
+        - name: Rad Niazadeh
+          role: senior member
+        - name: Ran Shorrer
+          role: senior member
+        - name: Reshef Meir
+          role: senior member
+        - name: Sam Taggart
+          role: senior member
+        - name: Santiago Balseiro
+          role: senior member
+        - name: Scott Duke Kominers
+          role: senior member
+        - name: Shota Ichihashi
+          role: senior member
+        - name: Shuchi Chawla
+          role: senior member
+        - name: Sid Banerjee
+          role: senior member
+        - name: Simina Branzei
+          role: senior member
+        - name: Stefano Leonardi
+          role: senior member
+        - name: Steven Wu
+          role: senior member
+        - name: Thanh Nguyen
+          role: senior member
+        - name: Tim Roughgarden
+          role: senior member
+        - name: Uriel Feige
+          role: senior member
+        - name: Vahideh Manshadi
+          role: senior member
+        - name: Vangelis Markakis
+          role: senior member
+        - name: Vasiliki Skreta
+          role: senior member
+        - name: Vasilis Gkatzelis
+          role: senior member
+        - name: Vianney Perchet
+          role: senior member
+        - name: Will Ma
+          role: senior member
+        - name: Yair Zick
+          role: senior member
+        - name: Yakov Babichenko
+          role: senior member
+        - name: Yannai A. Gonczarowski
+          role: senior member
+        - name: Yash Kanoria
+          role: senior member
+        - name: Aadityan Ganesh
+        - name: Aditya Kuvalekar
+        - name: Agathe Pernoud
+        - name: Akhil Vohra
+        - name: Alexandros Hollender
+        - name: Alexandros Voudouris
+        - name: Alireza Fallah
+        - name: Alkmini Sgouritsa
+        - name: Anand Kalvit
+        - name: Anant Shah
+        - name: Andrea Celli
+        - name: Andreas Haupt
+        - name: Andres Abeliuk
+        - name: Andrés Cristi
+        - name: Andres Perlroth
+        - name: Andrew Ferdowsian
+        - name: Andrzej Kaczmarczyk
+        - name: Angelina Vidali
+        - name: Aniket Murhekar
+        - name: Anish Thilagar
+        - name: Ankur Mani
+        - name: Anson Kahng
+        - name: Antonio Miralles
+        - name: Apostolos Filippas
+        - name: Aram Grigoryan
+        - name: Arda Gitmez
+        - name: Ariel Schvartzman
+        - name: Ariel Shaulker
+        - name: Aris Filos-Ratsikas
+        - name: Artem Tsikiridis
+        - name: Ashesh Rambachan
+        - name: Assaf Romm
+        - name: Atsushi Iwasaki
+        - name: Aviad Rubinstein
+        - name: Aviv Yaish
+        - name: Axel Niemeyer
+        - name: Bailey Flanigan
+        - name: Bar Light
+        - name: Barnabé Monnot
+        - name: Bart de Keijzer
+        - name: Beixi Zhou
+        - name: Benjamin Brooks
+        - name: Bertan Turhan
+        - name: Biaoshuai Tao
+        - name: Billy Jin
+        - name: Bo Li
+        - name: Bobby Kleinberg
+        - name: Brian Hu Zhang
+        - name: Calum MacRury
+        - name: Caterina Calsamiglia
+        - name: Chamsi Hssaine
+        - name: Chang Wang
+        - name: Chara Podimata
+        - name: Chenhao Zhang
+        - name: Christine Chung
+        - name: Chuan Yu
+        - name: Claudio Mezzetti
+        - name: Clemens Possnig
+        - name: Daniel Schmand
+        - name: Daniel Schoepflin
+        - name: David Delacretaz
+        - name: David Holtz
+        - name: David M. Pennock
+        - name: Davide Proserpio
+        - name: Davide Viviano
+        - name: Debasis Mishra
+        - name: Dengji Zhao
+        - name: Devansh Jalota
+        - name: Dionysis Zindros
+        - name: Divya Singhvi
+        - name: Dominik Peters
+        - name: Edith Elkind
+        - name: Edwin Lock
+        - name: Eklavya Sharma
+        - name: Eleni Batziou
+        - name: Elisabeth Paulson
+        - name: Ellen Muir
+        - name: Ellen Vitercik
+        - name: Emily Ryu
+        - name: Emmanouil Pountourakis
+        - name: En Hua Hu
+        - name: Eric Balkanski
+        - name: Eric Mazumdar
+        - name: Eshwar Ram Arunachaleswaran
+        - name: Eva Tardos
+        - name: Evan Munro
+        - name: Evangelia Gergatsouli
+        - name: Evi Micha
+        - name: Fabian Raoul Pieroth
+        - name: Fack Gabrielle
+        - name: Faidra Monachou
+        - name: Fang-Yi Yu
+        - name: Federico Fusco
+        - name: Felipe Simon
+        - name: Francis Bloch
+        - name: Francisco Marmolejo-Cossio
+        - name: Frank Yang
+        - name: Fuhito Kojima
+        - name: Gary Ma
+        - name: Geng Zhao
+        - name: Georgios Amanatidis
+        - name: Georgios Birmpas
+        - name: Georgy Noarov
+        - name: Gerdus Benade
+        - name: Giacomo Mantegazza
+        - name: Giannis Fikioris
+        - name: Giovanna Varricchio
+        - name: Golnoosh Shahkarami
+        - name: Gregory Kehne
+        - name: Grigoris Velegkas
+        - name: Guido Schäfer
+        - name: Guillaume Haeringer
+        - name: Guru Guruganesh
+        - name: Guy Aridor
+        - name: Hadi Elzayn
+        - name: Han Shao
+        - name: Hannah Li
+        - name: Hannaneh Akrami
+        - name: Hanrui Zhang
+        - name: Hedyeh Beyhaghi
+        - name: Hongyao Ma
+        - name: Hu Fu
+        - name: Ignacio Rios
+        - name: Ilan Morgenstern
+        - name: Ioannis Anagnostides
+        - name: Itai Arieli
+        - name: Jack Fisher
+        - name: Jackie Baek
+        - name: Jake Feldman
+        - name: James Siderius
+        - name: Jan Knoepfle
+        - name: Jason Gaitonde
+        - name: Jason Hartline
+        - name: Jason Milionis
+        - name: Javier Cembrano
+        - name: Jerry Anunrojwong
+        - name: Jiashuo Jiang
+        - name: Jiayu
+        - name: Jibang Wu
+        - name: Jieming Mao
+        - name: Jingyan Wang
+        - name: John Fearnley
+        - name: Jon Schneider
+        - name: José Luis Montiel Olea
+        - name: Joseph Root
+        - name: Joshua Wang
+        - name: Josué Ortega
+        - name: Juan Escobar
+        - name: Juan D. Moreno-Ternero
+        - name: julien prat
+        - name: Jun Zhang
+        - name: Justin Payan
+        - name: Kangning Wang
+        - name: Karl Schmedders
+        - name: Karun Adusumilli
+        - name: Kenzo Imamura
+        - name: Kevin He
+        - name: Kevin Schewior
+        - name: Kirill Rudov
+        - name: Krishna Dasaratha
+        - name: Kristoffer Arnsfelt Hansen
+        - name: Kshipra Bhawalkar
+        - name: Kun Zhang
+        - name: Kunhe Yang
+        - name: Kurt Sweat
+        - name: Liad Blumrosen
+        - name: Linda Cai
+        - name: Lorenzo Magnolfi
+        - name: Ludovico Crippa
+        - name: Lukas Bolte
+        - name: Mahsa Derakhshan
+        - name: Malika Korganbekova
+        - name: Manish Raghavan
+        - name: Manxi Wu
+        - name: Marcelo Ariel Fernandez
+        - name: Marcin Dziubiński
+        - name: Martino Banchio
+        - name: martino bernasconi
+        - name: Maryam Bahrani
+        - name: Maryam Saeedi
+        - name: Matheus Xavier Ferreira
+        - name: Matteo Russo
+        - name: Matthew vonAllmen
+        - name: Matthias Greger
+        - name: Max Klimm
+        - name: Maxwell Fishelson
+        - name: Mengjie
+        - name: Mete Şeref Ahunbay
+        - name: Michael Hamilton
+        - name: Mingfei Zhao
+        - name: Mingliu Chen
+        - name: Mingyu Guo
+        - name: Mirah Shi
+        - name: Modibo Camara
+        - name: Mohak Goyal
+        - name: Mohammad Latifian
+        - name: Moran Koren
+        - name: Natalie Collina
+        - name: Neel Patel
+        - name: Nick Gravin
+        - name: NICOLA GATTI
+        - name: Nidhi Rathi
+        - name: Nikhil Garg
+        - name: Nils Wernerfelt
+        - name: Ning Neil Yu
+        - name: Okke Schrijvers
+        - name: Olivier TERCIEUX
+        - name: Omar Mouchtaki
+        - name: Orhan Aygun
+        - name: Ori Heffetz
+        - name: Oskar Skibski
+        - name: Pallavi Jain
+        - name: Park Sinchaisri
+        - name: Pengyu Qian
+        - name: Pete Caradonna
+        - name: Peter Troyan
+        - name: Pieter Kleer
+        - name: Pooja Kulkarni
+        - name: Prajakta Nimbhorkar
+        - name: Pranav Garimidi
+        - name: Pranav Nuti
+        - name: Pratik Worah
+        - name: Qi Qi
+        - name: Quan Le
+        - name: Quitzé Valenzuela-Stookey
+        - name: Rachitesh Kumar
+        - name: Raghav Singal
+        - name: Rajan Udwani
+        - name: Rasmus Ibsen-Jensen
+        - name: Rebecca Reiffenhäuser
+        - name: Renato Paes Leme
+        - name: Riccardo Colini Baldeschi
+        - name: Roberto Corrao
+        - name: Robin Bowers
+        - name: Ronen Gradwohl
+        - name: Ruslan Momot
+        - name: Saeed Alaei
+        - name: Safwan Hossain
+        - name: Sahasrajit Sarmasakar
+        - name: Samson Alva
+        - name: Sanjukta Roy
+        - name: Sara Fish
+        - name: Sarah Cen
+        - name: Scott Rodilitz
+        - name: Sebastien Martin
+        - name: Shengwei Xu
+        - name: Shiri Ron
+        - name: Shunto Kobayashi
+        - name: Shunya Noda
+        - name: Shuran Zheng
+        - name: Siddharth Barman
+        - name: Simon Finster
+        - name: Simon Jantschgi
+        - name: Simon Mauras
+        - name: Somya Singhvi
+        - name: Song Zuo
+        - name: Sophie Bade
+        - name: Sophie Yu
+        - name: Stefanos Leonardos
+        - name: Süleyman Kerimov
+        - name: Suraj Malladi
+        - name: Sushmita Gupta
+        - name: Tal Alon
+        - name: Tao Lin
+        - name: Taylor Lundy
+        - name: Tesary Lin
+        - name: Thayer Morrill
+        - name: Thomas Kesselheim
+        - name: Tianyi Peng
+        - name: Tibor Heumann
+        - name: Tomer Ezra
+        - name: Tommaso Bondi
+        - name: Toshihiko Hirasawa
+        - name: Tung Mai
+        - name: Udayan Vaidya
+        - name: Ulrike Schmidt-Kraepelin
+        - name: Umang Bhaskar
+        - name: Umut Dur
+        - name: Varun Gupta
+        - name: Vasilis Livanos
+        - name: Venky Shankar
+        - name: Victor Verdugo
+        - name: Vijay Kamble
+        - name: Vikram Manjunath
+        - name: Vira Semenova
+        - name: Vishnu V. Narayan
+        - name: Wanchang Zhang
+        - name: Warut Suksompong
+        - name: Wei HE
+        - name: Wei Tang
+        - name: William Brown
+        - name: Xianwen Shi
+        - name: Xiao Lei
+        - name: Xiaohui Bei
+        - name: Xiaosheng Mu
+        - name: Xiaotie Deng
+        - name: Xiaowei Wu
+        - name: Xin Huang
+        - name: Xintong Wang
+        - name: Xizhi Tan
+        - name: Yaonan Jin
+        - name: Yasushi Kawase
+        - name: Yeganeh Alimohammadi
+        - name: Yichi Zhang
+        - name: Yiding Feng
+        - name: Yifan Wu
+        - name: Yifeng Teng
+        - name: Yingkai Li
+        - name: Yixin Tao
+        - name: Yotam Gafni
+        - name: Young-San Lin
+        - name: Yuan Deng
+        - name: Yuan Gao
+        - name: Yueyang Zhong
+        - name: Yuichiro Kamada
+        - name: Yuqing Kong
+        - name: Yuri Faenza
+        - name: Yuri Fonseca
+        - name: Yurong Chen
+        - name: Yuval Emek
+        - name: Zhaohong Sun
+        - name: Zhen Lian
+        - name: Zhihao Jiang
+        - name: Zhihao Tang
+        - name: Zhiyi Huang
+        - name: Zi Yang Kang
+        - name: Zikun Ye
+        - name: Zoe Hitzig
+        - name: Zun Li
+        - name: Ali Vakilian
+        - name: Alon Eden
+        - name: Daniela Saban
+        - name: Jamie Morgenstern
+        - name: Lily Xu
+        - name: Marco Scarsini
+        - name: Marek Pycia
+        - name: Muriel Niederle
+        - name: Pál András Papp
+        - name: Rachel Cummings
+        - name: Serena Wang
+        - name: Shahin Jabbari
+        - name: Weijie Zhong
+  2026:
+    title: 27th ACM Conference on Economics and Computation
+    when:
+      start: 2026-07-06
+      end: 2026-07-10
+    location: Rome, Italy
+    links:
+      - type: website
+        url: https://ec26.sigecom.org/
+      - type: source
+        url: https://ec26.sigecom.org/program/accepted-papers/
+        label: Accepted papers
+      - type: source
+        url: https://ec26.sigecom.org/committees/program-committee/
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          accepted: 290
+    committees:
+      program:
+        - name: Alex Teytelboym
+          role: chair
+        - name: Matt Weinberg
+          role: chair
+        - name: Alex Psomas
+          role: track chair
+        - name: Amy Greenwald
+          role: track chair
+        - name: Andrey Fradkin
+          role: track chair
+        - name: Elliot Lipnowski
+          role: track chair
+        - name: Jose Correa
+          role: track chair
+        - name: Nicole Immorlica
+          role: track chair
+        - name: Renato Paes Leme
+          role: track chair
+        - name: Vahideh Manshadi
+          role: track chair
+        - name: Vasilis Syrgkanis
+          role: track chair
+        - name: Will Ma
+          role: track chair
+        - name: Xiaosheng Mu
+          role: track chair
+        - name: Yakov Babichenko
+          role: track chair
+        - name: Yuqing Kong
+          role: track chair
+        - name: Aaron Roth
+          role: senior member
+        - name: Adam Elmachtoub
+          role: senior member
+        - name: Adam Kapor
+          role: senior member
+        - name: Agathe Pernoud
+          role: senior member
+        - name: Alex Bloedel
+          role: senior member
+        - name: Alex Rees-Jones
+          role: senior member
+        - name: Ali Aouad
+          role: senior member
+        - name: Ana-Andreea Stoica
+          role: senior member
+        - name: Andreas Kleiner
+          role: senior member
+        - name: Aniko Oery
+          role: senior member
+        - name: Annie Liang
+          role: senior member
+        - name: Anton Kolotilin
+          role: senior member
+        - name: Aranyak Mehta
+          role: senior member
+        - name: Aris Filos-Ratsikas
+          role: senior member
+        - name: Ashesh Rambachan
+          role: senior member
+        - name: Aviad Rubinstein
+          role: senior member
+        - name: Balasubramanian Sivan
+          role: senior member
+        - name: Benjamin Lubin
+          role: senior member
+        - name: Bo An
+          role: senior member
+        - name: Bo Waggoner
+          role: senior member
+        - name: Bobby Pakzad-Hurson
+          role: senior member
+        - name: Brendan Lucier
+          role: senior member
+        - name: Caterina Calsamiglia
+          role: senior member
+        - name: Ciamac Moallemi
+          role: senior member
+        - name: Clayton Thomas
+          role: senior member
+        - name: Collin Raymond
+          role: senior member
+        - name: Daniel Freund
+          role: senior member
+        - name: Daniela Saban
+          role: senior member
+        - name: David Holtz
+          role: senior member
+        - name: David Kempe
+          role: senior member
+        - name: David Pennock
+          role: senior member
+        - name: Dirk Bergemann
+          role: senior member
+        - name: Doron Ravid
+          role: senior member
+        - name: Ellen Vitercik
+          role: senior member
+        - name: Eric Balkanski
+          role: senior member
+        - name: Eric Sodomka
+          role: senior member
+        - name: Erik Madsen
+          role: senior member
+        - name: Evan Sadler
+          role: senior member
+        - name: Fanyin Zheng
+          role: senior member
+        - name: Fedor Sandomirskiy
+          role: senior member
+        - name: Florian Brandl
+          role: senior member
+        - name: Gabriel Weintraub
+          role: senior member
+        - name: Gabriele Farina
+          role: senior member
+        - name: Georgios Piliouras
+          role: senior member
+        - name: Gerdus Benade
+          role: senior member
+        - name: Guy Aridor
+          role: senior member
+        - name: Haifeng Xu
+          role: senior member
+        - name: Hanna Halaburda
+          role: senior member
+        - name: Hannah Li
+          role: senior member
+        - name: Haris Aziz
+          role: senior member
+        - name: Hongyao Ma
+          role: senior member
+        - name: Hu Fu
+          role: senior member
+        - name: Ian Gemp
+          role: senior member
+        - name: Ian Kash
+          role: senior member
+        - name: Inbal Talgam-Cohen
+          role: senior member
+        - name: Irene Lo
+          role: senior member
+        - name: Itai Arieli
+          role: senior member
+        - name: Jamie Morgenstern
+          role: senior member
+        - name: Jan Knoepfle
+          role: senior member
+        - name: Jason Hartline
+          role: senior member
+        - name: Jay Lu
+          role: senior member
+        - name: Jiafeng Chen
+          role: senior member
+        - name: John Hatfield
+          role: senior member
+        - name: Juan Ortner
+          role: senior member
+        - name: Jugal Garg
+          role: senior member
+        - name: Julien Combe
+          role: senior member
+        - name: Kai Hao Yang
+          role: senior member
+        - name: Kamesh Munagala
+          role: senior member
+        - name: Kevin Leyton-Brown
+          role: senior member
+        - name: Kira Goldner
+          role: senior member
+        - name: Kostas Bimpikis
+          role: senior member
+        - name: Leon Musolff
+          role: senior member
+        - name: Lihua Lei
+          role: senior member
+        - name: Lirong Xia
+          role: senior member
+        - name: Ludwig Dierks
+          role: senior member
+        - name: Maher Said
+          role: senior member
+        - name: Manolis Zampetakis
+          role: senior member
+        - name: Marek Pycia
+          role: senior member
+        - name: Maria Kyropoulou
+          role: senior member
+        - name: Maria Polukarov
+          role: senior member
+        - name: Martin Bichler
+          role: senior member
+        - name: Martin Hoefer
+          role: senior member
+        - name: Martin Spindler
+          role: senior member
+        - name: Max Klimm
+          role: senior member
+        - name: Mert Demirer
+          role: senior member
+        - name: Michael Curry
+          role: senior member
+        - name: Michael Ostrovsky
+          role: senior member
+        - name: Michal Feldman
+          role: senior member
+        - name: Modibo Camara
+          role: senior member
+        - name: Mohamed Mostagir
+          role: senior member
+        - name: Negin Golrezaei
+          role: senior member
+        - name: Nemanja Antic
+          role: senior member
+        - name: Nick Arnosti
+          role: senior member
+        - name: Nick Gravin
+          role: senior member
+        - name: Nicola Gatti
+          role: senior member
+        - name: Nikhil Garg
+          role: senior member
+        - name: Nima Haghpanah
+          role: senior member
+        - name: Nina Bobkova
+          role: senior member
+        - name: Ning Yu
+          role: senior member
+        - name: Noam Nisan
+          role: senior member
+        - name: Omar Besbes
+          role: senior member
+        - name: Omid Rafieian
+          role: senior member
+        - name: Paul Gölz
+          role: senior member
+        - name: Peter Caradonna
+          role: senior member
+        - name: Rad Niazadeh
+          role: senior member
+        - name: Rafael Frongillo
+          role: senior member
+        - name: Rahul Singh
+          role: senior member
+        - name: Ramesh Johari
+          role: senior member
+        - name: Ran Eilat
+          role: senior member
+        - name: Robert Kleinberg
+          role: senior member
+        - name: Ruta Mehta
+          role: senior member
+        - name: Saeed Alaei
+          role: senior member
+        - name: Sahil Singla
+          role: senior member
+        - name: Sanmay Das
+          role: senior member
+        - name: Sebastien Lahaie
+          role: senior member
+        - name: Sébastien Martin
+          role: senior member
+        - name: Serena Wang
+          role: senior member
+        - name: Shahar Dobzinski
+          role: senior member
+        - name: Shreyas Sekar
+          role: senior member
+        - name: Sid Banerjee
+          role: senior member
+        - name: Siddharth Barman
+          role: senior member
+        - name: Simina Branzei
+          role: senior member
+        - name: Soheil Ghili
+          role: senior member
+        - name: Song Zuo
+          role: senior member
+        - name: Teddy Mekonnen
+          role: senior member
+        - name: Thanh Nguyen
+          role: senior member
+        - name: Thodoris Lykouris
+          role: senior member
+        - name: Tim Roughgarden
+          role: senior member
+        - name: Tracy Liu
+          role: senior member
+        - name: Uriel Feige
+          role: senior member
+        - name: Vangelis Markakis
+          role: senior member
+        - name: Vasilis Gkatzelis
+          role: senior member
+        - name: Vianney Perchet
+          role: senior member
+        - name: Vijay Kamble
+          role: senior member
+        - name: Vincent Conitzer
+          role: senior member
+        - name: Weijie Zhong
+          role: senior member
+        - name: Xiaotie Deng
+          role: senior member
+        - name: Yair Zick
+          role: senior member
+        - name: Yang Cai
+          role: senior member
+        - name: Yeganeh Alimohammadi
+          role: senior member
+        - name: Yizhou Jin
+          role: senior member
+        - name: Zhihao Tang
+          role: senior member
+        - name: Zhiyi Huang
+          role: senior member
+        - name: Aadityan Ganesh
+        - name: Aditi Sethia
+        - name: Aditya Kuvalekar
+        - name: Ahnaf Rafi
+        - name: Akaki Mamageishvili
+        - name: Akhil Vohra
+        - name: Akira Matsushita
+        - name: Akshit Kumar
+        - name: Albin Erlanson
+        - name: Alec Sun
+        - name: Alejandro Robinson-Cortés
+        - name: Alex Moehring
+        - name: Alex Akira Okuno
+        - name: Alexander Braun
+        - name: Alexander Goldberg
+        - name: Alexander Nesterov
+        - name: Alexander Westkamp
+        - name: Alexander Whitefield
+        - name: Alexandros Hollender
+        - name: Alexey Kushnir
+        - name: Alexis Ghersengorin
+        - name: Alfonso Maselli
+        - name: Alfredo Torrico
+        - name: Ali Daei Naby
+        - name: Ali Makhdoumi
+        - name: Alireza AmaniHamedani
+        - name: Alireza Fallah
+        - name: Alkis Georgiadis-Harris
+        - name: Alkmini Sgouritsa
+        - name: Alon Eden
+        - name: Amilcar Velez
+        - name: Amine Bennouna
+        - name: Amir Brudner
+        - name: Amirmahdi Mirfakhar
+        - name: Anand Kalvit
+        - name: Anas Barakat
+        - name: Anay Mehrotra
+        - name: Andrea Celli
+        - name: Andreas Haupt
+        - name: Andrei Iakovlev
+        - name: Andrés Cristi
+        - name: Andres Perlroth
+        - name: Andrew Ferdowsian
+        - name: Andrew Koh
+        - name: Andrew Komo
+        - name: Andrew Mackenzie
+        - name: Aniket Murhekar
+        - name: Aniruddha Ghosh
+        - name: Ankang Sun
+        - name: Ankur Mani
+        - name: Anna Lunghi
+        - name: Anson Kahng
+        - name: Antoine Scheid
+        - name: Apostolos Filippas
+        - name: Aram Grigoryan
+        - name: Aras Selvi
+        - name: Arda Gitmez
+        - name: Argyris Oikonomou
+        - name: Ariel Schvartzman
+        - name: Arina Nikandrova
+        - name: Arpita Biswas
+        - name: Artem Tsikiridis
+        - name: Ashwin Kambhampati
+        - name: Assaf Romm
+        - name: Atasi Panda
+        - name: Atsushi Iwasaki
+        - name: Atulya Jain
+        - name: Aviv Yaish
+        - name: Axel Niemeyer
+        - name: Ayoub Foussoul
+        - name: Ayumi Igarashi
+        - name: azarakhsh malekian
+        - name: Baharak Rastegari
+        - name: Bailey Flanigan
+        - name: Bar Light
+        - name: Bart de Keijzer
+        - name: Bas Dietzenbacher
+        - name: Bassel Tarbush
+        - name: Battal Dogan
+        - name: Ben Berger
+        - name: Benjamin Cookson
+        - name: Benjamin Laufer
+        - name: Benjamin Manning
+        - name: Bertan Turhan
+        - name: Biaoshuai Tao
+        - name: Billy Ferguson
+        - name: Billy Jin
+        - name: Bing Liu
+        - name: Bo Chen
+        - name: Bo Li
+        - name: Brad Ross
+        - name: Bradley Sturt
+        - name: Brenda Prallon
+        - name: Brian Zhang
+        - name: Bryce McLaughlin
+        - name: Byeong-hyeon Jeong
+        - name: Carl-Christian Groh
+        - name: Carlo Cusumano
+        - name: Catherine Wu
+        - name: Ce Li
+        - name: Ce Liu
+        - name: Cesar Barilla
+        - name: Chang Wang
+        - name: Changhwa Lee
+        - name: Changjun Wang
+        - name: Chara Podimata
+        - name: Charalampos Kokkalis
+        - name: Chen Zhao
+        - name: Cheng Guo
+        - name: Chenghuai Li
+        - name: Chenhao Wang
+        - name: Chenhao Zhang
+        - name: Chenyu Huang
+        - name: Chin-Chia Hsu
+        - name: Chiwei Yan
+        - name: Chonghuan Wang
+        - name: Christoph Schlegel
+        - name: Christopher Liaw
+        - name: Christopher Rauh
+        - name: Christopher Turansick
+        - name: Christopher Walker
+        - name: Claudio Mezzetti
+        - name: Clemens Possnig
+        - name: Colin Cleveland
+        - name: Connor Douglas
+        - name: Daniel Chen
+        - name: Daniel Clark
+        - name: Daniel Halpern
+        - name: Daniel Kornbluth
+        - name: Daniel M. A. Barreto
+        - name: Daniel Schoepflin
+        - name: Dante Donati
+        - name: David Almog
+        - name: David Delacretaz
+        - name: David Walker-Jones
+        - name: Davide Legacci
+        - name: Davide Proserpio
+        - name: Davin Choo
+        - name: Deniz Kattwinkel
+        - name: Devansh Jalota
+        - name: Di FENG
+        - name: Dihan Zou
+        - name: Dimitris Fotakis
+        - name: Divyarthi Mohan
+        - name: Dmitriy Knyazev
+        - name: Domenico Mergoni
+        - name: Dominik Peters
+        - name: Dongchen Li
+        - name: Dongwook Shin
+        - name: Drew Springham
+        - name: Eaman Jahani
+        - name: Edward Plumb
+        - name: Edwin Lock
+        - name: Eklavya Sharma
+        - name: Elena Istomina
+        - name: Eleni Batziou
+        - name: Elias Lindgren
+        - name: Emaad Manzoor
+        - name: Emil Palikot
+        - name: Emmanouil Pountourakis
+        - name: En Hua Hu
+        - name: Enoch Hyunwook Kang
+        - name: Enze Sun
+        - name: Erel Segal-Halevi
+        - name: Eric Tang
+        - name: Eric Xue
+        - name: Ermin Wei
+        - name: Ermis Soumalias
+        - name: Ernesto Rivera Mora
+        - name: Evgeny Lyandres
+        - name: Evi Micha
+        - name: Fahad Saleh
+        - name: Faidra Monachou
+        - name: Fan Yao
+        - name: Fangxiao WANG
+        - name: Farbod Ekbatani
+        - name: Federico Bobbio
+        - name: Federico Fusco
+        - name: Felipe Garrido Lucero
+        - name: Felipe Simon
+        - name: Felix Hommelsheim
+        - name: Ferdinand Pieroth
+        - name: Filip Obradovic
+        - name: Francesco Bacchiocchi
+        - name: Francesco Fabbri
+        - name: Francesco Emanuele Stradi
+        - name: Francis Bloch
+        - name: Francisco Castro
+        - name: Francisco Marmolejo-Cossio
+        - name: Frank Yang
+        - name: Frederick Qiu
+        - name: Fuhito Kojima
+        - name: G. Ege Bilgin
+        - name: Gary Ma
+        - name: Gaurab Pokharel
+        - name: Genyu Li
+        - name: Georgios Amanatidis
+        - name: Georgios Kalantzis
+        - name: Georgios Papasotiropoulos
+        - name: Georgy Noarov
+        - name: Giacomo Mantegazza
+        - name: Giampaolo Bonomi
+        - name: Giannis Fikioris
+        - name: Görkem Destan
+        - name: Greg d’Eon
+        - name: Gregorio Curello
+        - name: Gregory Kehne
+        - name: Grigoris Velegkas
+        - name: Guillaume Haeringer
+        - name: Guiyu Hong
+        - name: Gustavo Grivol
+        - name: Haichuan Wang
+        - name: Hanbing Liu
+        - name: Hannaneh Akrami
+        - name: Hanqing Ye
+        - name: Hanrui Zhang
+        - name: Hansheng Jiang
+        - name: Haoyu Song
+        - name: Haoyuan Zeng
+        - name: Hedyeh Beyhaghi
+        - name: Henrique De Oliveira
+        - name: Hiroki Shinozaki
+        - name: Hongcheng Li
+        - name: Hyoeun Park
+        - name: Ignacio Esponda
+        - name: Ilan Morgenstern
+        - name: Ilias Triantafyllopoulos
+        - name: Inga Deimen
+        - name: Ioannis Anagnostides
+        - name: Isaac Meza Lopez
+        - name: Itai Feigenbaum
+        - name: Jakob de Raaij
+        - name: James Siderius
+        - name: Jamie Tucker-Foltz
+        - name: Jan Teichert-Kluge
+        - name: Jana Gieselmann
+        - name: Jane Lee
+        - name: Jannik Peters
+        - name: Jason Gaitonde
+        - name: Jason Milionis
+        - name: Jason Cheuk Nam Liang
+        - name: Jaume Vives-i-Bastida
+        - name: Javier Cembrano
+        - name: Jeff Gortmaker
+        - name: Jeffrey Mensch
+        - name: Jeremy Vollen
+        - name: Jessie Finocchiaro
+        - name: Jiangtao Li
+        - name: Jianhao Jia
+        - name: Jiaqi Lu
+        - name: Jiashuo Jiang
+        - name: Jiaxin Song
+        - name: Jiaye Wei
+        - name: Jiayu
+        - name: Jibang Wu
+        - name: Jiduan Wu
+        - name: Jie Zhang
+        - name: Jinan Lin
+        - name: Jingfeng LU
+        - name: Jinglong Zhao
+        - name: Jingwei Zhang
+        - name: Jingyan Wang
+        - name: Jingyi Liu
+        - name: Jinshan Zhang
+        - name: Jinzhao Wu
+        - name: Joao Thereze
+        - name: Johan Ugander
+        - name: Johannes Brustle
+        - name: Johannes Schneider
+        - name: John Fearnley
+        - name: John Lazarsfeld
+        - name: Jon Schneider
+        - name: Jonas von Wangenheim
+        - name: Jonathan Libgober
+        - name: Jonathan Weinstein
+        - name: Joosung Lee
+        - name: Jorge Lemus
+        - name: José Ramón Enríquez
+        - name: Joseph Feffer
+        - name: Joseph Root
+        - name: Joshua Wang
+        - name: Josue Ortega
+        - name: Juan Escobar
+        - name: Juan D. Moreno-Ternero
+        - name: Juba Ziani
+        - name: Julian Chitiva
+        - name: Julian Schwarz
+        - name: Junjie Chen
+        - name: Junjie Zhou
+        - name: Junyao Zhao
+        - name: Kaito Fujii
+        - name: Kangning Wang
+        - name: Kate Donahue
+        - name: Katerina Mamali
+        - name: Kaya Alpturer
+        - name: Keaton Ellis
+        - name: Kei Ikegami
+        - name: Kenny Peng
+        - name: Kenzo Imamura
+        - name: Kevin He
+        - name: Kevin Schewior
+        - name: Kirill Rudov
+        - name: Konstantin von Beringe
+        - name: Konstantin Zabarnyi
+        - name: Krishna Dasaratha
+        - name: Krishnamurthy Iyer
+        - name: Krittanai Laohakunakorn
+        - name: Krzysztof Sornat
+        - name: Kshipra Bhawalkar
+        - name: Kun Zhang
+        - name: Kyle Woodward
+        - name: Kym Pram
+        - name: Kyohei Okumura
+        - name: Larry Samuelson
+        - name: Lea Nagel
+        - name: Lester Chan
+        - name: Liad Blumrosen
+        - name: Liang Zhong
+        - name: Liangzong Ma
+        - name: Lin An
+        - name: Lina Uhe
+        - name: Linchen Zhang
+        - name: Madhav Kumar
+        - name: Malachy Gavan
+        - name: Maneesha Papireddygari
+        - name: Manuel Hoffmann
+        - name: Manuel Staab
+        - name: Marc Schröder
+        - name: Marcelo Ariel Fernandez
+        - name: Marciano Siniscalchi
+        - name: Marcin Dziubi?ski
+        - name: Marcin Pęski
+        - name: Marco Scarsini
+        - name: Marek Bojko
+        - name: Maren Vairo
+        - name: Margarita KIRNEVA
+        - name: Maria Betto
+        - name: Marios Papachristou
+        - name: Mark Whitmeyer
+        - name: Markus Utke
+        - name: Marouane Ibn Brahim
+        - name: Martino Banchio
+        - name: Martino Bernasconi
+        - name: Mary Monroe
+        - name: Masaki Miyashita
+        - name: Mashbat Suzuki
+        - name: Masoud Seddighin
+        - name: Mathieu Molina
+        - name: Matteo Castiglioni
+        - name: Matteo Escudé
+        - name: Matteo Russo
+        - name: Matthew DiSorbo
+        - name: Matthew Kovach
+        - name: Matthew vonAllmen
+        - name: Matthias Greger
+        - name: Maurizio D’Andrea
+        - name: Max Biggs
+        - name: Max Springer
+        - name: Maxim Alekseev
+        - name: Maxim Bichuch
+        - name: Maya Schlesinger
+        - name: Melody Hsu
+        - name: Mengmeng Li
+        - name: Mengqian Zhang
+        - name: Mengsi Gao
+        - name: Meryem Essaidi
+        - name: Mete Şeref Ahunbay
+        - name: Miaomiao Zhang
+        - name: Michael Greinecker
+        - name: Michael Hamilton
+        - name: Michael Neuder
+        - name: Michael Wang
+        - name: Mikael Mäkimattila
+        - name: Mingda Qiao
+        - name: Mingfei Zhao
+        - name: Mingliu Chen
+        - name: Mingwei Yang
+        - name: Mitchell Watt
+        - name: Mohamad Latifian
+        - name: Mohammad Mahdavi
+        - name: Mohammad Mahdian
+        - name: Mohammad Mosaffa
+        - name: Mohammad Roghani
+        - name: Mu Zhang
+        - name: Naomi Utgoff
+        - name: Natalie Collina
+        - name: Natalie Epstein
+        - name: Neel Patel
+        - name: Nicolas Figueroa
+        - name: Nicolò Cesa-Bianchi
+        - name: Nicos Protopapas
+        - name: Nidhi Rathi
+        - name: Nikhil Vellodi
+        - name: Nir Chemaya
+        - name: Oleg Baranov
+        - name: Olivia Natan
+        - name: Omar Mouchtaki
+        - name: Omer Karaduman
+        - name: Omer Madmon
+        - name: Orestis Vravosinos
+        - name: Ori Heffetz
+        - name: Panagiotis Patsilinakos
+        - name: Parnian Shahkar
+        - name: Patrick Lahr
+        - name: Patrick Lederer
+        - name: Paula Onuchic
+        - name: Paula Rodriguez-Diaz
+        - name: Peiran Xiao
+        - name: Pengyu Qian
+        - name: Peter Troyan
+        - name: Peyman Shahidi
+        - name: Philipp Bach
+        - name: Pieter Kleer
+        - name: Pooja Kulkarni
+        - name: Prajakta Nimbhorkar
+        - name: Pranav Garimidi
+        - name: Prasanna Ramakrishnan
+        - name: Pratik Ghosal
+        - name: Qi Qi
+        - name: Qianfan Zhang
+        - name: Qianjun Lyu
+        - name: Qing Feng
+        - name: Qishen Han
+        - name: Rachitesh Kumar
+        - name: Rafael Veiel
+        - name: Raghav Singal
+        - name: Raimundo Saona
+        - name: Rajan Udwani
+        - name: Ran Shorrer
+        - name: Randall Berry
+        - name: Raphael Raux
+        - name: Ratip Emin Berker
+        - name: Ravi Jagadeesan
+        - name: Rebecca Reiffenhäuser
+        - name: Reed Phillips
+        - name: Rica Gonen
+        - name: Rida Laraki
+        - name: Rigel Galgana
+        - name: Roberto Corrao
+        - name: Roberto Saitto
+        - name: Robin Bowers
+        - name: Rohan Ghuge
+        - name: Roi Orzach
+        - name: Rojin Rezvan
+        - name: Ron Peretz
+        - name: Roshni Sahoo
+        - name: Ruben Hoeksma
+        - name: Rui Tang
+        - name: Rupert Freeman
+        - name: Ruqing Xu
+        - name: Ruru Hoong
+        - name: Rustamdjan Hakimov
+        - name: Ryan Cory-Wright
+        - name: Ryan Dew
+        - name: Ryann Sim
+        - name: Ryo Shirakawa
+        - name: Ryoga Mahara
+        - name: Sai Ganesh Nagarajan
+        - name: Saif Benjaafar
+        - name: Salvador Candelas
+        - name: Sam Jindani
+        - name: Sam Taggart
+        - name: Samarth Khanna
+        - name: Samuel Goldberg
+        - name: Sara Fish
+        - name: Sarah Cen
+        - name: Sarisht Wadhwa
+        - name: Sasa Pekec
+        - name: Scott Kominers
+        - name: Scott Rodilitz
+        - name: Sebastian Bauer
+        - name: Sebastian Perez-Salazar
+        - name: Shanglyu Deng
+        - name: Shaolong
+        - name: Shengwei Xu
+        - name: Shengwei Zhou
+        - name: Shengxin Liu
+        - name: Shiri Ron
+        - name: Shivika Narang
+        - name: Shixin Wang
+        - name: Shota Ichihashi
+        - name: Shraddha Pathak
+        - name: Shunya Noda
+        - name: Shuo Liu
+        - name: Shuran Zheng
+        - name: Siddharth Chatterjee
+        - name: Siddharth Mitra
+        - name: Siddharth Prasad
+        - name: Simon Finster
+        - name: Simon Jantschgi
+        - name: Simon Mauras
+        - name: Šimon Schierreich
+        - name: Simone Di Gregorio
+        - name: Simone Fioravanti
+        - name: Sofia Moroni
+        - name: Sofoklis Goulas
+        - name: Sophie Greenwood
+        - name: Sourav Sahoo
+        - name: Stephan Waizmann
+        - name: Stephen Nei
+        - name: Stephen Newman
+        - name: Steve Yeh
+        - name: Steven Kivinen
+        - name: Stratis Skoulakis
+        - name: Suho Shin
+        - name: Sulagna Dasgupta
+        - name: Sumit Goel
+        - name: Suproteem Sarkar
+        - name: Sven Klaassen
+        - name: Svenja Griesbach
+        - name: Tan Gan
+        - name: Tangren Feng
+        - name: Tarek Abdallah
+        - name: Tatiana Mayskaya
+        - name: Taylor Lundy
+        - name: Tetsuya Hoshino
+        - name: Théo Delemazure
+        - name: Théo Durandard
+        - name: Thomas Brzustowski
+        - name: Thomas Kesselheim
+        - name: Thomas Lavastida
+        - name: Tibor Heumann
+        - name: Titing Cui
+        - name: Tobias Harks
+        - name: Tom Demeulemeester
+        - name: Tom Sühr
+        - name: Tomasz Ponitka
+        - name: Tomasz Wąs
+        - name: Tomer Ezra
+        - name: Tommaso Bondi
+        - name: Tommaso Cesari
+        - name: Tomoya Kazumura
+        - name: Tonghan Wang
+        - name: Toshiyuki Hirai
+        - name: Udayan Vaidya
+        - name: Ulrike Schmidt-Kraepelin
+        - name: Umang Bhaskar
+        - name: Umut Dur
+        - name: Vahid Sarhangian
+        - name: Vasilis Livanos
+        - name: Victor Augias
+        - name: Victor Verdugo
+        - name: Vikram Kher
+        - name: Vikram Manjunath
+        - name: Violet Chen
+        - name: Vishwa Prakash HV
+        - name: Wade Hann-Caruthers
+        - name: Wanchang Zhang
+        - name: Wanying
+        - name: Weian Li
+        - name: Weiliang Liu
+        - name: Weiqiang Zheng
+        - name: Weiyuan Li
+        - name: Wenhao Li
+        - name: Wentao Weng
+        - name: Wenxin Zhang
+        - name: Xi Weng
+        - name: Xiao Lei
+        - name: Xiao Lin
+        - name: Xiaohui Bei
+        - name: Xiaolin Bu
+        - name: Xiaotang Yang
+        - name: Xiaowei Wu
+        - name: Xiaoyu Cheng
+        - name: Xifan Yu
+        - name: Xintong Wang
+        - name: Xizhi Tan
+        - name: Yan Chen
+        - name: Yanchen Jiang
+        - name: Yanuo Zhou
+        - name: Yanwei Sun
+        - name: Yanyou Chen
+        - name: Yaonan Jin
+        - name: Yaqi Duan
+        - name: Yehua Wei
+        - name: Yi Chen
+        - name: Yi Liu
+        - name: Yiannis Giannakopoulos
+        - name: Yichen Huang
+        - name: Yicheng Liu
+        - name: Yichun Hu
+        - name: Yiding Feng
+        - name: Yifan Feng
+        - name: Yifan Wang
+        - name: Yifan Wu
+        - name: Yifeng Teng
+        - name: Yiheng Shen
+        - name: Yijun Liu
+        - name: Yilong Feng
+        - name: Yilun Chen
+        - name: Yimeng Zhang
+        - name: Ying Gao
+        - name: Yingkai Li
+        - name: Yiqi Liu
+        - name: Yiqing Xing
+        - name: Yiwei Sun
+        - name: Yixin Tao
+        - name: Yoav Gal-Tzur
+        - name: Yonggyun Kim
+        - name: Yongho Shin
+        - name: Yongkang Guo
+        - name: Yotam Gafni
+        - name: Yu Zhou
+        - name: Yuan Deng
+        - name: Yuhao Li
+        - name: Yuheng Wang
+        - name: Yuichiro Kamada
+        - name: Yuki Tamura
+        - name: Yukio Koriyama
+        - name: Yukun Cheng
+        - name: Yuqi Pan
+        - name: Yuri Resende Fonseca
+        - name: Yurong Chen
+        - name: Yusuf Kalayci
+        - name: Yuval Lidany
+        - name: Yuxuan Lu
+        - name: Yuxuan Zhu
+        - name: Yuzhao YANG
+        - name: Zenan Wu
+        - name: Zhaohua Chen
+        - name: Zhen Wang
+        - name: Zhengchao Wang
+        - name: Zhenyu Hu
+        - name: Zhi Chen
+        - name: Zhibin Tan
+        - name: Zhigang Cao
+        - name: Zhihuan Huang
+        - name: Zicheng Wang
+        - name: Zihao Li
+        - name: Zihe Wang
+        - name: Zijian Wang
+        - name: Zijie Zhou
+        - name: Zizhe Xia
+        - name: Zizhuo Wang
+        - name: Zoe Hitzig
+        - name: Zongsen Yang
+  2027:
+    title: 28th ACM Conference on Economics and Computation
+    when:
+      start: 2027-07-12
+      end: 2027-07-16
+    location: Northwestern University Pritzker School of Law, Chicago, Illinois, USA
+    deadlines:
+      - milestone: submission
+        at: 2027-02-04T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2027-05-03
+    links:
+      - type: website
+        url: https://ec27.sigecom.org/
