@@ -2,6 +2,7 @@
 
 @mixin dark-theme
   color-scheme: dark
+  --theme-toggle-icon: '☀'
   --background: #171321
   --surface: #211a30
   --soft: #2a213c
@@ -170,7 +171,7 @@ main
   padding: .24rem .48rem
   font-size: .9rem
 
-.topic-picker
+.topic-picker, .date-picker
   position: relative
 
   summary
@@ -195,11 +196,10 @@ main
       color: var(--accent)
       font-variant-numeric: tabular-nums
 
-.topic-menu
+.topic-menu, .date-menu
   position: absolute
   z-index: 3
   inset: calc(100% + .25rem) 0 auto auto
-  width: min(21rem, calc(100vw - 1.5rem))
   max-height: min(27rem, 70vh)
   overflow: auto
   padding: .45rem .55rem
@@ -208,6 +208,39 @@ main
   border: 1px solid var(--line)
   border-radius: .4rem
   box-shadow: 0 .4rem 1.3rem #21163530
+
+.topic-menu
+  width: min(21rem, calc(100vw - 1.5rem))
+
+.date-menu
+  width: min(16rem, calc(100vw - 1.5rem))
+
+.date-menu-heading
+  margin-bottom: .2rem
+  border-bottom: 1px solid var(--line)
+
+  .all-dates
+    font-size: .84rem
+    font-weight: 650
+    text-transform: uppercase
+
+.date-menu-heading, .date-option
+  display: flex
+  justify-content: space-between
+  align-items: center
+  gap: .35rem
+  padding-block: .08rem
+
+  label
+    flex: 1
+
+  button
+    min-height: auto
+    padding: .1rem .4rem
+    color: var(--accent)
+
+    &:hover
+      background: var(--accent-soft)
 
 .topic-option
   display: flex
@@ -242,44 +275,24 @@ main
 .theme-toggle
   display: grid
   place-items: center
-  width: 2rem
+  flex: 0 0 2rem
   padding: 0
   color: var(--accent)
   font: 1.16rem/1 system-ui, sans-serif
 
+  span::before
+    content: var(--theme-toggle-icon, '☾')
+
   &:hover
     background: var(--soft)
 
-.agenda-toolbar
+.date-controls
   display: flex
   align-items: center
   flex-wrap: wrap
+  justify-content: end
   gap: .42rem
-  margin-bottom: .55rem
-
-  .results-count
-    margin-inline-start: auto
-
-.segmented
-  display: flex
-  border: 1px solid var(--line)
-  border-radius: .32rem
-  background: var(--surface)
-
-  button
-    border: 0
-    background: none
-    color: var(--muted)
-    font-size: .88rem
-    font-weight: 630
-    padding: .25rem .52rem
-
-    & + button
-      border-inline-start: 1px solid var(--line)
-
-    &:hover, &[aria-pressed='true']
-      color: var(--accent)
-      background: var(--accent-soft)
+  margin-inline-start: auto
 
 .agenda-groups
   border: 1px solid var(--line)
@@ -318,6 +331,13 @@ main
   flex-wrap: wrap
   align-items: center
   gap: .35rem
+
+@media (max-width: 24rem)
+  .calendar-navigation > select[aria-label='Month']
+    max-width: 5.25rem
+
+  .calendar-today-button
+    order: 1
 
 .month-grid
   table-layout: fixed
@@ -792,6 +812,20 @@ thead
 @media (max-width: 43rem)
   .primary-nav a
     padding-inline: .4rem
+
+  .calendar-navigation > .control
+    padding-inline: .3rem
+
+  .calendar-navigation > select[aria-label='Month']
+    min-width: 4rem
+    flex: 0 1 auto
+
+  .date-controls .results-count:not(.date-status)
+    position: absolute
+    clip-path: inset(50%)
+    width: 1px
+    height: 1px
+    overflow: hidden
 
   .header-inner
     flex-wrap: wrap

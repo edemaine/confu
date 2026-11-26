@@ -1,0 +1,56 @@
+"civet solid"
+import {createMemo, For, onCleanup, onMount} from 'solid-js'
+import {showsDateType, updateDateTypes} from '../lib/filters.civet'
+import {topicLabel} from '../lib/format.civet'
+
+labels := {
+  conferences: 'Conferences'
+  'submission-registration': 'Submission registration'
+  submission: 'Submission'
+  notification: 'Notification'
+  'camera-ready': 'Camera ready'
+  registration: 'Registration'
+  hotel: 'Hotel'
+}
+
+export default function DateTypePicker({types, mounted})
+  let picker
+  ordered := [...Object.keys(labels).filter((type) => types.includes(type)), ...types.filter((type) => !Object.hasOwn(labels, type)).sort()]
+  shown := (type) -> !mounted() || showsDateType(type)
+  visible := createMemo(() => ordered.filter(shown))
+
+  change := (type, checked) ->
+    next := ordered.filter((item) => item === type ? checked : shown(item))
+    updateDateTypes(next.length === ordered.length ? null : next)
+
+  onMount ->
+    closeOutside := (event) ->
+      if !picker.contains(event.target)
+        picker.open = false
+    document.addEventListener('pointerdown', closeOutside)
+    onCleanup(() => document.removeEventListener('pointerdown', closeOutside))
+
+  closeOnEscape := (event) ->
+    if event.key === 'Escape' && picker.open
+      event.preventDefault()
+      picker.open = false
+      picker.querySelector('summary').focus()
+
+  <details class="date-picker" ref={picker} onKeyDown={closeOnEscape}>
+    <summary class="control" aria-label="Show date types">Show<span hidden={visible().length === ordered.length}>{visible().length}</span></summary>
+    <div class="date-menu">
+      <div class="date-menu-heading">
+        <label class="topic-option all-dates">
+          <input type="checkbox" checked={visible().length === ordered.length} prop:indeterminate={visible().length > 0 && visible().length < ordered.length} onChange={(event) => updateDateTypes(event.currentTarget.checked ? null : [])} /> All dates
+        </label>
+        <button class="control" type="button" onClick={() => updateDateTypes(null)}>Reset</button>
+      </div>
+      <For each={ordered}>{(type) =>
+        label := labels[type] ?? topicLabel(type)
+        <div class="date-option">
+          <label class="topic-option"><input type="checkbox" checked={shown(type)} onChange={(event) => change(type, event.currentTarget.checked)} /> {label}</label>
+          <button class="control" type="button" aria-label={`Show only ${label.toLowerCase()}`} onClick={() => updateDateTypes([type])}>Only</button>
+        </div>
+      }</For>
+    </div>
+  </details>

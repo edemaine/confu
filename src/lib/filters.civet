@@ -3,13 +3,13 @@ import {createSignal} from 'solid-js'
 [query, setQuery] := createSignal('')
 [selectedTopics, setSelectedTopics] := createSignal(null)
 [queryReady, setQueryReady] := createSignal(false)
-[dateKind, setDateKind] := createSignal('all')
-export {dateKind, query, queryReady, selectedTopics}
+[selectedDateTypes, setSelectedDateTypes] := createSignal(null)
+export {query, queryReady, selectedDateTypes, selectedTopics}
 
 export function readFilters(knownTopics)
   params := new URLSearchParams(location.search)
   view := params.get('view')
-  setDateKind(view === 'deadlines' || view === 'conferences' ? view : 'all')
+  setSelectedDateTypes(view === null || view === 'all' ? null : view.split(',').filter(Boolean))
   setQuery(params.get('q') ?? '')
   setQueryReady(true)
   if params.has('topics')
@@ -35,9 +35,13 @@ export function updateQuery(value)
   setQuery(value)
   updateUrl({q: value.trim() || null})
 
-export function updateDateKind(value)
-  setDateKind(value)
-  updateUrl({view: value === 'all' ? null : value, when: null})
+export function updateDateTypes(types)
+  setSelectedDateTypes(types)
+  updateUrl({view: types?.join(',') ?? null, when: null})
+
+export function showsDateType(type)
+  selected := selectedDateTypes()
+  selected === null || selected.includes(type) || type !== 'conferences' && selected.includes('deadlines')
 
 export function updateTopics(value)
   setSelectedTopics(value)
@@ -56,8 +60,8 @@ export function filteredHref(href, values = {})
   params.size ? `${href}?${params}` : href
 
 export function dateHref(href, values = {})
-  view := dateKind()
-  filteredHref(href, view === 'all' ? values : {...values, view})
+  selected := selectedDateTypes()
+  filteredHref(href, selected === null ? values : {...values, view: selected.join(',')})
 
 export function matchesTopics(tags)
   selected := selectedTopics()

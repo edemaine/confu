@@ -14,7 +14,6 @@ render := ->
   action := theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'
   button.title = action
   button.setAttribute('aria-label', action)
-  button.firstElementChild.textContent = theme === 'dark' ? '☀' : '☾'
 
 if button
   button.addEventListener 'click', ->
@@ -27,4 +26,3 @@ if button
 
   system.addEventListener('change', render)
   render()
-  button.hidden = false

@@ -24,7 +24,7 @@ const { title, section } = Astro.props;
       <div class="shell header-inner">
         <a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true"><i></i></span>confu</a>
         <BrowseControls section={section} topics={catalogTopics} client:load />
-        <button type="button" class="theme-toggle control" data-theme-toggle title="Switch to dark mode" aria-label="Switch to dark mode" hidden><span aria-hidden="true">☾</span></button>
+        <button type="button" class="theme-toggle control" data-theme-toggle title="Toggle color theme" aria-label="Toggle color theme"><span aria-hidden="true"></span></button>
       </div>
     </header>
     <main class="shell" id="main"><slot /></main>

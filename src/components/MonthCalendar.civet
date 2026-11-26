@@ -19,7 +19,8 @@ export default function MonthCalendar(props)
         <For each={years}>{(year) => <option value={year} selected={year === +props.month.slice(0, 4)}>{year}</option>}</For>
       </select>
       <button class="control" type="button" aria-label="Next month" disabled={props.month === `${props.lastYear}-12`} onClick={() => goto(1)}>›</button>
-      <button class="control" type="button" onClick={() => props.onMonth(props.today.slice(0, 7))}>Today</button>
+      <button class="control calendar-today-button" type="button" onClick={() => props.onMonth(props.today.slice(0, 7))}>Today</button>
+      {props.children}
     </div>
     <table class="month-grid" aria-label={calendarMonth(props.month + '-01')}>
       <thead><tr><For each={weekdays}>{(day) => <th scope="col" aria-label={day}>{day.slice(0, 3)}</th>}</For></tr></thead>
@@ -32,11 +33,11 @@ export default function MonthCalendar(props)
                   <time datetime={day} aria-label={calendarDate(day)} aria-current={day === props.today ? 'date' : undefined}>{+day.slice(8)}</time>
                   <ul class="calendar-dates">
                     <For each={props.entries.filter((entry) => overlaps(entry, day, day))}>{(entry) =>
-                      label := entry.deadline ? deadlineLabel(entry.deadline, {includeDeadline: false}) : entry.span.label ?? 'Conference'
+                      label := entry.deadline ? deadlineLabel(entry.deadline, {includeDeadline: false}) : entry.span.label ?? 'conference'
                       tooltip := [humanEdition(entry), label, entry.deadline && announcedTime(entry.deadline.at)].filter(Boolean).join(' · ')
                       <li>
                         <a class={`calendar-entry ${entry.kind}`} href={entry.href} title={tooltip} aria-label={tooltip}>
-                          <strong>{entry.acronym}</strong> <span>{label}</span>
+                          <strong>{entry.acronym}</strong> <span>{entry.deadline ? label.toLowerCase() : label}</span>
                         </a>
                       </li>
                     }</For>
