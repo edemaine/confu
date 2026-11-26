@@ -1,9 +1,168 @@
 id: ATMOS
 acronym: ATMOS
-title: Workshop on Algorithmic Approaches for Transportation Modeling, Optimization, and Systems
+title: Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
 topics:
   - algorithms
 editions:
+  2001:
+    title: 1st Workshop on Algorithmic Methods and Models for Optimization of Railways
+    when:
+      start: 2001-07-13
+      end: 2001-07-13
+    location: Heraklion, Crete, Greece
+    relationships:
+      - type: part-of
+        series: ICALP
+        edition: 2001
+    links:
+      - type: proceedings
+        url: https://dblp.org/db/conf/atmos/atmos2001.html
+      - type: source
+        url: https://www.atmos-symposium.eu/
+        label: Series website
+      - type: source
+        url: https://doi.org/10.1016/S1571-0661(05)80569-9
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          accepted: 5
+    committees:
+      program:
+        - name: Dines Bjørner
+        - name: Leo Kroon
+        - name: Alberto Marchetti-Spaccamela
+        - name: Rolf Möhring
+        - name: Anita Schöbel
+        - name: Gabriele Di Stefano
+        - name: Dorothea Wagner
+        - name: Frank Wagner
+        - name: Peter Widmayer
+        - name: Christos Zaroliagis
+          role: chair
+        - name: Uwe Zimmermann
+  2002:
+    title: 2nd Workshop on Algorithmic Methods and Models for Optimization of Railways
+    when:
+      start: 2002-07-13
+      end: 2002-07-13
+    location: Málaga, Spain
+    relationships:
+      - type: part-of
+        series: ICALP
+        edition: 2002
+    links:
+      - type: proceedings
+        url: https://dblp.org/db/conf/atmos/atmos2002.html
+      - type: source
+        url: https://www.atmos-symposium.eu/
+        label: Series website
+      - type: source
+        url: https://www.sciencedirect.com/science/article/pii/S1571066105805304
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          accepted: 5
+    committees:
+      program:
+        - name: Dines Bjorner
+          role: chair
+        - name: Leo Kroon
+        - name: Gabriele Di Stefano
+        - name: Anita Schöbel
+        - name: Dorothea Wagner
+          role: chair
+        - name: Frank Wagner
+        - name: Peter Widmayer
+        - name: Jim Woodcock
+        - name: Christos Zaroliagis
+  2003:
+    title: 3rd Workshop on Algorithmic Methods and Models for Optimization of Railways
+    when:
+      start: 2003-09-20
+      end: 2003-09-20
+    location: Budapest, Hungary
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2003
+    links:
+      - type: cfp
+        url: https://www.conferences.hu/algo2003/ATMOS-Call-for-Papers.htm
+      - type: proceedings
+        url: https://dblp.org/db/conf/atmos/atmos2003.html
+      - type: source
+        url: https://www.atmos-symposium.eu/
+        label: Series website
+      - type: proceedings
+        url: https://www.sciencedirect.com/journal/electronic-notes-in-theoretical-computer-science/vol/92/suppl/C
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the proceedings
+            count: 6
+  2004:
+    title: 4th Workshop on Algorithmic Methods and Models for Optimization of Railways
+    when:
+      start: 2004-09-17
+      end: 2004-09-17
+    location: Bergen, Norway
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2004
+    notes:
+      - The series archive lists September 17 for ATMOS. The proceedings cover lists September 16–17.
+    links:
+      - type: proceedings
+        url: https://dblp.org/db/conf/atmos/atmos2004.html
+      - type: source
+        url: https://www.atmos-symposium.eu/
+        label: Series website
+      - type: proceedings
+        url: https://doi.org/10.1007/978-3-540-74247-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-74247-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 9
+    committees:
+      program:
+        - name: Camil Demetrescu
+        - name: Oli B. G. Madsen
+        - name: Gabriele Di Stefano
+        - name: Anita Schöbel
+          role: chair
+        - name: Leena Suhl
+        - name: Frank Geraets
+          role: chair
+        - name: Gerhard J. Woeginger
+  2005:
+    title: 5th Workshop on Algorithmic Methods and Models for Optimization of Railways
+    when:
+      start: 2005-10-07
+      end: 2005-10-07
+    location: Eivissa, Ibiza, Spain
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2005
+    links:
+      - type: website
+        url: http://www.lsi.upc.es/~atmos05
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-2
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2005.656
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: extended papers in the proceedings
+            count: 6
   2006:
     title: 6th Workshop on Algorithmic meThods and Models for Optimization of railwayS
     location: Zürich, Switzerland
@@ -14,10 +173,40 @@ editions:
     links:
       - type: website
         url: http://algo06.inf.ethz.ch/atmos
+      - type: website
+        url: http://algo06.inf.ethz.ch/atmos/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-5
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2006.690
+        label: Proceedings front matter
     relationships:
       - type: part-of
         series: ALGO
         edition: 2006
+    when:
+      start: 2006-09-14
+      end: 2006-09-14
+    counts:
+      submissions:
+        overall:
+          submitted: 14
+          accepted: 8
+        breakdown:
+          - label: papers in the proceedings
+            count: 7
+    committees:
+      program:
+        - name: Riko Jacob
+          role: chair
+        - name: Matthias Müller-Hannemann
+          role: chair
+        - name: Ravindra K. Ahuja
+        - name: Elias Dahlhaus
+        - name: Camil Demetrescu
+        - name: Dick Middelkoop
+        - name: Martin Skutella
+        - name: Paolo Toth
   2007:
     title: 7th Workshop on Algorithmic Approaches for Transportation Modeling, Optimization, and Systems
     deadlines:
@@ -30,6 +219,11 @@ editions:
     links:
       - type: website
         url: http://www.math.tu-berlin.de/atmos07/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-7
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2007.1237
+        label: Proceedings front matter
     committees:
       program:
         - name: Ravindra K. Ahuja
@@ -45,6 +239,14 @@ editions:
         - name: Klaus Noekel
         - name: Leena Suhl
         - name: Christos Zaroliagis
+    counts:
+      submissions:
+        overall:
+          submitted: 30
+          accepted: 14
+        breakdown:
+          - label: papers in the proceedings
+            count: 13
   2008:
     title: 8th Workshop on Algorithmic Approaches for Transportation Modeling, Optimization, and Systems
     deadlines:
@@ -61,6 +263,11 @@ editions:
     links:
       - type: website
         url: http://algo2008.org/doku.php/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-9
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2008.1593
+        label: Proceedings front matter
     committees:
       program:
         - name: Cynthia Barnhart
@@ -91,6 +298,11 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2008
+    counts:
+      submissions:
+        overall:
+          submitted: 15
+          accepted: 12
   2009:
     title: 9th Workshop on Algorithmic Approaches for Transportation Modeling, Optimization, and Systems
     deadlines:
@@ -107,6 +319,11 @@ editions:
     links:
       - type: website
         url: http://algo2009.itu.dk/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-12
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2009.2294
+        label: Proceedings front matter
     committees:
       program:
         - name: Serafino Cicerone
@@ -143,6 +360,11 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2009
+    counts:
+      submissions:
+        overall:
+          submitted: 12
+          accepted: 9
   2010:
     title: 10th Workshop on Algorithmic Approaches for Transportation Modeling, Optimization, and Systems
     when:
@@ -153,3 +375,756 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2010
+    links:
+      - type: website
+        url: http://algo2010.csc.liv.ac.uk/atmos.php
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-14
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2010.i
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 30
+          accepted: 12
+    committees:
+      program:
+        - name: Gabriele Di Stefano
+        - name: Thomas Erlebach
+          role: chair
+        - name: Andrea Lodi
+        - name: Marco Lübbecke
+          role: chair
+        - name: Matúš Mihalák
+        - name: Petra Mutzel
+        - name: Louis-Martin Rousseau
+        - name: Heiko Schilling
+        - name: TomTom NV
+        - name: Peter Sanders
+        - name: Maria Grazia Speranza
+        - name: Frits Spieksma
+  2011:
+    title: 11th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2011-09-08
+      end: 2011-09-08
+    location: Saarbrücken, Germany
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2011
+    links:
+      - type: website
+        url: http://atmos2011.mpi-inf.mpg.de/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-20
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2011.i
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 22
+          accepted: 12
+    committees:
+      program:
+        - name: Alberto Caprara
+          role: chair
+        - name: Cynthia Barnhart
+        - name: Francesco Corman
+        - name: Friedrich Eisenbrand
+        - name: Christoph Helmberg
+        - name: Spyros Kontogiannis
+          role: chair
+        - name: Gabor Maroti
+        - name: Elise Miller-Hooks
+        - name: Dario Pacciarelli
+        - name: Martin Skutella
+        - name: Sebastian Stiller
+        - name: Peter Widmayer
+  2012:
+    title: 12th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2012-09-13
+      end: 2012-09-13
+    location: Ljubljana, Slovenia
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2012
+    links:
+      - type: website
+        url: http://algo12.fri.uni-lj.si/?file=atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-25
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2012.i
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 22
+          accepted: 12
+    committees:
+      program:
+        - name: Teodor Gabriel Crainic
+        - name: Daniel Delling
+          role: chair
+        - name: Daniele Frigioni
+        - name: Felix König
+        - name: Gilbert Laporte
+        - name: Leo Liberti
+          role: chair
+        - name: Marco Lübbecke
+        - name: Frédéric Meunier
+        - name: Giacomo Nannicini
+        - name: Christian Sommer
+        - name: Paolo Toth
+        - name: Eduardo Uchoa
+        - name: Universidade Federal Fluminense
+        - name: Roberto Wolfler Calvo
+  2013:
+    title: 13th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2013-09-05
+      end: 2013-09-05
+    location: Sophia Antipolis, France
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2013
+    links:
+      - type: website
+        url: http://algo2013.inria.fr/atmos.shtml
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-33
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2013.i
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 26
+          accepted: 12
+    committees:
+      program:
+        - name: Ralf Borndörfer
+        - name: Daniel Delling
+        - name: Daniele Frigioni
+          role: chair
+        - name: Laura Galli
+        - name: Spyros Kontogiannis
+        - name: Christian Liebchen
+        - name: Deutsche Bahn
+        - name: Gabor Maroti
+        - name: Frédéric Meunier
+        - name: Dario Pacciarelli
+        - name: Marc Pfetsch
+        - name: Robert Shorten
+        - name: Sebastian Stiller
+          role: chair
+  2014:
+    title: 14th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2014-09-11
+      end: 2014-09-11
+    location: Wrocław, Poland
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2014
+    links:
+      - type: website
+        url: http://algo2014.ii.uni.wroc.pl/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-42
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2014.i
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 26
+          accepted: 11
+    committees:
+      program:
+        - name: Alberto Ceselli
+        - name: Stefan Funke
+          role: chair
+        - name: Marco Lübbecke
+        - name: Juan Antonio Mesa
+        - name: Matuš Mihalák
+          role: chair
+        - name: Matthias Müller-Hannemann
+        - name: Christian Reitwiessner
+        - name: TomTom NV
+        - name: Marie Schmidt
+        - name: Gabriele Di Stefano
+        - name: Sabine Storandt
+        - name: Renato Werneck
+        - name: Peter Widmayer
+  2015:
+    title: 15th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2015-09-17
+      end: 2015-09-17
+    location: Patras, Greece
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2015
+    links:
+      - type: website
+        url: http://algo2015.upatras.gr/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-48
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2015.i
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 11
+        acceptedAs:
+          full: 10
+          short: 1
+    committees:
+      program:
+        - name: Hannah Bast
+        - name: Giuseppe F. Italiano
+          role: chair
+        - name: Gilbert Laporte
+        - name: Marco Laumanns
+        - name: Carlo Mannino
+        - name: Juan A. Mesa
+        - name: Matúš Mihalák
+        - name: Matthias Müller-Hannemann
+        - name: Karl Nachtigall
+        - name: Thomas Pajor
+        - name: Federico Perea
+        - name: Marie Schmidt
+          role: chair
+        - name: Dorothea Wagner
+  2016:
+    title: 16th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2016-08-25
+      end: 2016-08-25
+    location: Aarhus, Denmark
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2016
+    links:
+      - type: website
+        url: https://conferences.au.dk/algo16/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-54
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2016.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 12
+    committees:
+      program:
+        - name: Julian Dibbelt
+        - name: Apple Inc.
+        - name: Alexandros Efentakis
+        - name: Marc Goerigk
+          role: chair
+        - name: Sigrid Knust
+        - name: Leo Kroon
+        - name: Marco Laumanns
+        - name: Stephen J. Maher
+        - name: Maria Grazia Speranza
+        - name: Sabine Storandt
+        - name: Thibaut Vidal
+        - name: PUC Rio de Janeiro
+        - name: Renato F. Werneck
+          role: chair
+        - name: Peter Widmayer
+  2017:
+    title: 17th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2017-09-07
+      end: 2017-09-08
+    location: Vienna, Austria
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2017
+    links:
+      - type: website
+        url: https://algo2017.ac.tuwien.ac.at/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-59
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2017.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 17
+    committees:
+      program:
+        - name: Ralf Borndörfer
+        - name: Valentina Cacchiani
+        - name: Gianlorenzo D’Angelo
+          role: chair
+        - name: Gran Sasso Science Insitute
+        - name: Mattia D’Emidio
+        - name: Twan Dollevoet
+          role: chair
+        - name: Stefan Funke
+        - name: Marc Goerigk
+        - name: Spyros Kontogiannis
+        - name: Matúš Mihalák
+        - name: Matthias Müller-Hannemann
+        - name: Paola Pellegrini
+        - name: Natalia Rezanova
+        - name: Pieter Vansteenwegen
+  2018:
+    title: 18th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2018-08-23
+      end: 2018-08-24
+    location: Helsinki, Finland
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2018
+    links:
+      - type: website
+        url: http://algo2018.hiit.fi/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-65
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2018.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 29
+          accepted: 16
+    committees:
+      program:
+        - name: Markus Bohlin
+        - name: Ralf Borndörfer
+          role: chair
+        - name: Stefan Funke
+        - name: Natalia Kliewer
+        - name: Spyros Kontogiannis
+        - name: Alexander Kröller
+        - name: Jesper Larsen
+        - name: Carlo Mannino
+        - name: Matthias Müller-Hannemann
+        - name: Güvenç Şahin
+        - name: Sabancı Üniversitesi
+        - name: Peter Sanders
+        - name: Marie Schmidt
+        - name: Sabine Storandt
+          role: chair
+        - name: Pieter Vansteenwegen
+        - name: Renato Werneck
+  2019:
+    title: 19th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2019-09-12
+      end: 2019-09-13
+    location: Munich, Germany
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2019
+    links:
+      - type: website
+        url: https://algo2019.ak.in.tum.de/index.php/menue-atmos/atmos-overview
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-75
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2019.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 14
+    committees:
+      program:
+        - name: Valentina Cacchiani
+          role: chair
+        - name: Julian Dibbelt
+        - name: Apple Inc.
+        - name: Giuseppe Italiano
+        - name: Natalia Kliewer
+        - name: Spyros Kontogiannis
+        - name: Jesper Larsen
+        - name: Marco Laumanns
+        - name: Bestmile SA
+        - name: Alberto Marchetti-Spaccamela
+          role: chair
+        - name: Juan Mesa
+        - name: Matúš Mihalák
+        - name: Matthias Müller-Hannemann
+        - name: Grammati Pantziou
+        - name: Marie Schmidt
+        - name: Sebastian Stiller
+        - name: Sabine Storandt
+  2020:
+    title: 20th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2020-09-07
+      end: 2020-09-08
+    location: Online
+    notes:
+      - Originally planned for Pisa, Italy.
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2020
+    links:
+      - type: website
+        url: http://algo2020.di.unipi.it/ATMOS2020/index.html
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-85
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2020.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 17
+    committees:
+      program:
+        - name: Gianlorenzo D’Angelo
+        - name: Ralf Borndoerfer
+        - name: Valentina Cacchiani
+        - name: Mathijs de Weerdt
+        - name: Jan Fabian Emhke
+        - name: Daniele Frigioni
+        - name: Stefan Funke
+        - name: Damianos Gavalas
+        - name: Dennis Huisman
+          role: chair
+        - name: Lingyung Meng
+        - name: Matus Mihalak
+        - name: Pieter van Steenwegen
+        - name: Vikrant Vaze
+        - name: Renato Werneck
+        - name: Christos Zaroliagis
+          role: chair
+        - name: Tobias Zündorf
+  2021:
+    title: 21st Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2021-09-09
+      end: 2021-09-10
+    location: Online
+    notes:
+      - Originally planned for Lisbon, Portugal.
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2021
+    links:
+      - type: website
+        url: http://algo2021.tecnico.ulisboa.pt/ATMOS2021/index.html
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-96
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2021.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 29
+          accepted: 19
+        by-track:
+          regular:
+            submitted: 24
+            accepted: 16
+          short:
+            submitted: 5
+            accepted: 3
+    committees:
+      program:
+        - name: Claudia Archetti
+        - name: Valentina Cacchiani
+        - name: Luis Cadarso
+        - name: Claudio Contardo
+        - name: Francesco Corman
+        - name: Daniel Delling
+        - name: Jesper Larsen
+        - name: DTU Copenhagen
+        - name: Janny Leung
+        - name: Christian Liebchen
+        - name: TH Wildau
+        - name: Matthias Müller-Hannemann
+          role: chair
+        - name: José Fernando Oliveira
+        - name: Fernando Ordoñez
+        - name: Federico Perea
+          role: chair
+  2022:
+    title: 22nd Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2022-09-08
+      end: 2022-09-09
+    location: Potsdam, Germany
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2022
+    links:
+      - type: website
+        url: https://algo-conference.org/2022/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-106
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2022.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 23
+          accepted: 14
+        by-track:
+          regular:
+            submitted: 21
+            accepted: 12
+          short:
+            submitted: 2
+            accepted: 2
+    committees:
+      program:
+        - name: Mattia D’Emidio
+          role: chair
+        - name: Niels Lindner
+          role: chair
+        - name: Bastian Amberg
+        - name: Moritz Baum
+        - name: Apple Inc.
+        - name: Valentina Cacchiani
+        - name: Serafino Cicerone
+        - name: David Coudert
+        - name: Gianlorenzo D’Angelo
+        - name: Yann Disser
+        - name: Stefan Funke
+        - name: Christian Liebchen
+        - name: TH Wildau
+        - name: Matúš Mihalák
+        - name: Joseph S. B. Mitchell
+        - name: Matthias Müller-Hannemann
+        - name: Philine Schiewe
+        - name: Pieter Vansteenwegen
+        - name: Christos Zaroliagis
+  2023:
+    title: 23rd Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2023-09-07
+      end: 2023-09-08
+    location: Amsterdam, The Netherlands
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2023
+    links:
+      - type: website
+        url: https://algo-conference.org/2023/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-115
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2023.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 36
+          accepted: 18
+        by-track:
+          regular:
+            submitted: 26
+            accepted: 14
+          short:
+            submitted: 10
+            accepted: 4
+    committees:
+      program:
+        - name: Daniele Frigioni
+          role: chair
+        - name: Philine Schiewe
+          role: chair
+        - name: Valentina Cacchiani
+        - name: David Coudert
+        - name: Gianlorenzo D’Angelo
+        - name: Twan Dollevoet
+        - name: Stefan Funke
+        - name: Marc Goerigk
+        - name: Dennis Huisman
+        - name: Giuseppe F. Italiano
+        - name: Spyros Kontogiannis
+        - name: Jesper Larsen
+        - name: Christian Liebchen
+        - name: Rolf van Lieshout
+        - name: Niels Lindner
+        - name: Henning Meyerhenke
+        - name: Matthias Müller-Hannemann
+        - name: Sabine Storandt
+  2024:
+    title: 24th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2024-09-05
+      end: 2024-09-06
+    location: Royal Holloway, University of London, Egham, United Kingdom
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2024
+    links:
+      - type: website
+        url: https://algo-conference.org/2024/atmos
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-123
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2024.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 32
+          accepted: 18
+        by-track:
+          regular:
+            submitted: 28
+            accepted: 16
+          short:
+            submitted: 4
+            accepted: 2
+    committees:
+      program:
+        - name: Paul Bouman
+          role: chair
+        - name: Spyros Kontogiannis
+          role: chair
+        - name: David Coudert
+        - name: Mattia D’Emidio
+        - name: Julian Dibbelt
+        - name: Twan Dollevoet
+        - name: Daniele Frigioni
+        - name: Loukas Georgiadis
+        - name: Marc Goerigk
+        - name: Andrew Goldberg
+        - name: Vera Grafe
+        - name: Irene Heinrich
+        - name: Jesper Larsen
+        - name: Niels Lindner
+        - name: Philine Schiewe
+        - name: Sabine Storandt
+        - name: Rolf van Lieshout
+  2025:
+    title: 25th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2025-09-18
+      end: 2025-09-19
+    location: Warsaw, Poland
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2025
+    links:
+      - type: website
+        url: https://algo-conference.org/2025/atmos/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-137
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2025.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 29
+          accepted: 18
+    committees:
+      program:
+        - name: Jonas Sauer
+          role: chair
+        - name: Marie Schmidt
+          role: chair
+        - name: Moritz Baum
+        - name: Valentina Cacchiani
+        - name: David Coudert
+        - name: Twan Dollevoet
+        - name: Mattia D’Emidio
+        - name: Lukas Graf
+        - name: Loïc Hélouët
+        - name: Richard Lusby
+        - name: Gabor Maroti
+        - name: Matúš Mihalák
+        - name: Federico Perea
+        - name: Léa Ricard
+        - name: Philine Schiewe
+        - name: Christiane Schmidt
+        - name: Sebastian Stiller
+        - name: Sabine Storandt
+  2026:
+    title: 26th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
+    when:
+      start: 2026-09-03
+      end: 2026-09-04
+    location: L’Aquila, Italy
+    relationships:
+      - type: part-of
+        series: ALGO
+        edition: 2026
+    deadlines:
+      - milestone: submission
+        at: 2026-07-03T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2026-08-04
+      - milestone: camera-ready
+        at: 2026-08-11
+    links:
+      - type: website
+        url: https://algo-conference.org/2026/atmos/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/OASIcs-volume-147
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2026.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 41
+          accepted: 16
+        notes:
+          - The preface reports 16 selections. The proceedings list 17 contributed papers.
+        breakdown:
+          - label: regular papers in the proceedings
+            count: 15
+          - label: short papers in the proceedings
+            count: 2
+    committees:
+      program:
+        - name: Valentina Cacchiani
+          role: chair
+        - name: Stefan Funke
+          role: chair
+        - name: Thomas Bläsius
+        - name: David Coudert
+        - name: Mattia D’Emidio
+        - name: Twan Dollevoet
+        - name: Markus Friedrich
+        - name: Andrew Goldberg
+        - name: Niels Lindner
+        - name: Richard Lusby
+        - name: Matúš Mihalák
+        - name: Federico Perea
+        - name: Dennis Schieferdecker
+        - name: Philine Schiewe
+        - name: Marie Schmidt
+        - name: Sebastian Stiller
+        - name: Renato Werneck
+        - name: Christos Zaroliagis
