@@ -6,4 +6,5 @@ export default defineConfig({
   output: 'static',
   prefetch: true,
   integrations: [civet({ ts: 'preserve' }), solid()],
+  vite: { server: { watch: { ignored: ['**/.scratch/**'] } } },
 });
