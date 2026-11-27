@@ -524,6 +524,7 @@ seriesAliases := new Map([
 
 // Some current series names postdate all their editions in the legacy data.
 seriesNames := new Map([
+  ['aofa', {acronym: 'AofA', title: 'International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms'}]
   ['ccc', {acronym: 'CCC', title: 'Computational Complexity Conference'}]
   ['csl', {acronym: 'CSL', title: 'EACSL Annual Conference on Computer Science Logic'}]
   ['algowin', {acronym: 'ALGOWIN', title: 'International Symposium on Algorithmics of Wireless Networks'}]
@@ -531,9 +532,12 @@ seriesNames := new Map([
   ['atmos', {acronym: 'ATMOS', title: 'Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems'}]
   ['disc', {acronym: 'DISC', title: 'International Symposium on Distributed Computing'}]
   ['ec', {acronym: 'EC', title: 'ACM Conference on Economics and Computation'}]
+  ['fun', {acronym: 'FUN', title: 'International Conference on Fun with Algorithms'}]
   ['itcs', {acronym: 'ITCS', title: 'Innovations in Theoretical Computer Science'}]
   ['iwoca', {acronym: 'IWOCA', title: 'International Workshop on Combinatorial Algorithms'}]
   ['jcdcg', {id: 'JCDCGGG', acronym: 'JCDCG^3', title: 'Japan Conference on Discrete and Computational Geometry, Graphs, and Games', formerIds: ['JCDCG-3', 'JCDCG3']}]
+  ['lics', {acronym: 'LICS', title: 'ACM/IEEE Symposium on Logic in Computer Science'}]
+  ['popl', {acronym: 'POPL', title: 'ACM SIGPLAN Symposium on Principles of Programming Languages'}]
   ['psc', {acronym: 'PSC', title: 'Prague Stringology Conference'}]
   ['sigspatial', {acronym: 'SIGSPATIAL', title: 'ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems'}]
   ['spire', {acronym: 'SPIRE', title: 'International Symposium on String Processing and Information Retrieval'}]
@@ -543,6 +547,7 @@ seriesNames := new Map([
 ])
 
 seriesNotes := new Map([
+  ['AofA', ['In 2009, the Analysis of Algorithms (AofA) and Mathematics and Computer Science (MathInfo) meeting series merged.']]
   ['WAE', ['In 2002, WAE merged into the European Symposium on Algorithms (ESA) as its Engineering and Applications track.']]
 ])
 

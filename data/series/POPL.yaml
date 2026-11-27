@@ -1,9 +1,542 @@
 id: POPL
 acronym: POPL
-title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+title: ACM SIGPLAN Symposium on Principles of Programming Languages
 topics:
   - languages
 editions:
+  1973:
+    location: Boston, Massachusetts, USA
+    notes:
+      - The proceedings report more than 100 abstract submissions.
+    when:
+      start: 1973-10-01
+      end: 1973-10-03
+    title: ACM Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/512927
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl73.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/512927.512928
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          accepted: 22
+    committees:
+      program:
+        - name: Jeffrey D. Ullman
+          role: chair
+  1975:
+    location: Palo Alto, California, USA
+    notes:
+      - The proceedings report more than 100 abstract submissions.
+    when:
+      start: 1975-01-20
+      end: 1975-01-22
+    title: ACM Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/512976
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl75.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/512976.512977
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          accepted: 23
+    committees:
+      program:
+        - name: John C. Reynolds
+          role: chair
+  1976:
+    location: Atlanta, Georgia, USA
+    when:
+      start: 1976-01-19
+      end: 1976-01-21
+    title: ACM Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/800168
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl76.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/800168.811535
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 90
+          accepted: 20
+  1977:
+    location: Los Angeles, California, USA
+    notes:
+      - The proceedings report more than 105 abstract submissions.
+    when:
+      start: 1977-01-17
+      end: 1977-01-19
+    title: ACM Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/512950
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl77.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/512950.512951
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          accepted: 25
+    committees:
+      program:
+        - name: Ravi Sethi
+          role: chair
+  1978:
+    location: Tucson, Arizona, USA
+    when:
+      start: 1978-01-23
+      end: 1978-01-25
+    title: ACM Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/512760
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl78.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/512760.512761
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 135
+          accepted: 27
+    committees:
+      program:
+        - name: Thomas G. Szymanski
+          role: chair
+  1979:
+    location: San Antonio, Texas, USA
+    when:
+      start: 1979-01-29
+      end: 1979-01-31
+    title: ACM Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/567752
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl79.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/567752.567753
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 146
+          accepted: 27
+    committees:
+      program:
+        - name: Barry K. Rosen
+          role: chair
+  1980:
+    location: Las Vegas, Nevada, USA
+    when:
+      start: 1980-01-28
+      end: 1980-01-30
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/567446
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl80.html
+        label: Proceedings bibliography
+    committees:
+      program:
+        - name: Stephen Bourne
+          role: chair
+  1981:
+    location: Williamsburg, Virginia, USA
+    when:
+      start: 1981-01-26
+      end: 1981-01-28
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/567532
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl81.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/567532.567533
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 121
+          accepted: 24
+    committees:
+      program:
+        - name: Patricia C. Goldberg
+          role: chair
+  1982:
+    location: Albuquerque, New Mexico, USA
+    when:
+      start: 1982-01-25
+      end: 1982-01-27
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/582153
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl82.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/582153.582154
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 121
+          accepted: 38
+  1983:
+    location: Austin, Texas, USA
+    when:
+      start: 1983-01-24
+      end: 1983-01-26
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/567067
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl83.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/567067.567068
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 170
+          accepted: 28
+  1984:
+    location: Salt Lake City, Utah, USA
+    when:
+      start: 1984-01-15
+      end: 1984-01-18
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/800017
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl84.html
+        label: Proceedings bibliography
+  1985:
+    location: New Orleans, Louisiana, USA
+    when:
+      start: 1985-01-14
+      end: 1985-01-16
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/318593
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl85.html
+        label: Proceedings bibliography
+  1986:
+    location: St. Petersburg Beach, Florida, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/512644
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl86.html
+        label: Proceedings bibliography
+    counts:
+      submissions:
+        breakdown:
+          - label: abstracts submitted
+            count: 165
+  1987:
+    when:
+      start: 1987-01-21
+      end: 1987-01-23
+    location: Munich, Germany
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/41625
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/41625.41626
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 108
+          accepted: 29
+  1988:
+    when:
+      start: 1988-01-10
+      end: 1988-01-13
+    location: San Diego, California, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/73560
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/73560.73561
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 177
+          accepted: 28
+  1989:
+    when:
+      start: 1989-01-11
+      end: 1989-01-13
+    location: Austin, Texas, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/75277
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/75277.75278
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 191
+          accepted: 30
+  1990:
+    location: San Francisco, California, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    when:
+      start: 1990-01-17
+      end: 1990-01-19
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/96709
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl90.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://groups.google.com/g/comp.lang.sigplan/c/bu47T5dXTHQ
+        label: Advance program
+  1991:
+    when:
+      start: 1991-01-21
+      end: 1991-01-23
+    location: Orlando, Florida, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/99583
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/99583.99587
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 152
+          accepted: 31
+  1992:
+    when:
+      start: 1992-01-19
+      end: 1992-01-22
+    location: Albuquerque, New Mexico, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/143165
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/143165.143169
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 204
+          accepted: 30
+  1993:
+    location: Charleston, South Carolina, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    when:
+      start: 1993-01-10
+      end: 1993-01-13
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/158511
+      - type: source
+        url: https://dblp.org/db/conf/popl/popl93.html
+        label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/158511.158513
+        label: ACM acceptance statistics
+      - type: source
+        url: https://groups.google.com/g/comp.lang.sigplan/c/DyxC4DqTXjc
+        label: Advance program
+    counts:
+      submissions:
+        overall:
+          submitted: 199
+          accepted: 39
+  1994:
+    when:
+      start: 1994-01-17
+      end: 1994-01-21
+    location: Portland, Oregon, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/174675
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/174675.174710
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 173
+          accepted: 39
+  1995:
+    when:
+      start: 1995-01-23
+      end: 1995-01-25
+    location: San Francisco, California, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/199448
+      - type: website
+        url: http://www.cs.wustl.edu/~cytron/popl95.html
+        label: Archived conference website
+  1996:
+    when:
+      start: 1996-01-21
+      end: 1996-01-24
+    location: St. Pete Beach, Florida, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/237721
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/237721.237724
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 148
+          accepted: 34
+  1997:
+    when:
+      start: 1997-01-15
+      end: 1997-01-17
+    location: Paris, France
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/263699
+      - type: website
+        url: http://www.cs.umd.edu/~pugh/popl97/
+        label: Archived conference website
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/263699.263703
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 225
+          accepted: 36
+    committees:
+      program:
+        - name: Neil D. Jones
+          role: chair
+          affiliation: University of Copenhagen
+  1998:
+    when:
+      start: 1998-01-19
+      end: 1998-01-21
+    location: San Diego, CA, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/268946
+      - type: website
+        url: http://cm.bell-labs.com/cm/cs/who/dbm/POPL98/index.html
+        label: Archived conference website
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/268946.268947
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 175
+          accepted: 32
+    committees:
+      program:
+        - name: Luca Cardelli
+          role: chair
+          affiliation: Microsoft Research
+  1999:
+    when:
+      start: 1999-01-20
+      end: 1999-01-22
+    location: San Antonio, TX, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/292540
+      - type: website
+        url: http://www.cs.princeton.edu/~appel/popl99/
+        label: Archived conference website
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/292540.292543
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 136
+          accepted: 24
+    committees:
+      program:
+        - name: Martin Abadi
+          affiliation: Digital Equipment Corporation
+        - name: Alex Aiken
+          role: chair
+          affiliation: University of California, Berkeley
+        - name: Laurie Hendren
+          affiliation: McGill University
+        - name: Urs Hölzle
+          affiliation: University of California, Santa Barbara
+        - name: Trevor Jim
+          affiliation: University of Pennsylvania
+        - name: Mark Jones
+          affiliation: University of Nottingham
+        - name: Simon Peyton Jones
+          affiliation: University of Glasgow
+        - name: Hanne Riis Nielson
+          affiliation: University of Aarhus
+        - name: Benjamin Pierce
+          affiliation: Indiana University
+        - name: Todd Proebsting
+          affiliation: Microsoft Research
+        - name: Didier Remy
+          affiliation: INRIA Rocquencourt
+        - name: Jon Riecke
+          affiliation: Bell Laboratories, Lucent Technologies
+        - name: Martin Rinard
+          affiliation: MIT
+        - name: Scott Smolka
+          affiliation: SUNY Stony Brook
+        - name: Mads Tofte
+          affiliation: University of Copenhagen
   2000:
     title: 27th ACM Principles of Programming Languages
     deadlines:
@@ -20,8 +553,50 @@ editions:
     links:
       - type: website
         url: http://www.research.ibm.com/people/w/wegman/POPL.html
+      - type: proceedings
+        url: https://dl.acm.org/doi/proceedings/10.1145/325694
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/325694.325697
+        label: ACM acceptance statistics
+      - type: cfp
+        url: https://pages.cs.wisc.edu/~reps/popl00/
+        label: Call for papers and program committee
     notes:
       - New submission category, "debate."
+    counts:
+      submissions:
+        overall:
+          submitted: 151
+          accepted: 30
+    committees:
+      program:
+        - name: Ole Agesen
+          affiliation: Sun Microsystems
+        - name: Rance Cleaveland
+          affiliation: SUNY Stony Brook
+        - name: Charles Consel
+          affiliation: University of Rennes and IRISA, France
+        - name: Orna Grumberg
+          affiliation: Technion, Israel
+        - name: John C. Mitchell
+          affiliation: Stanford University
+        - name: George C. Necula
+          affiliation: University of California, Berkeley
+        - name: Jens Palsberg
+          affiliation: Purdue University
+        - name: G. Ramalingam
+          affiliation: IBM T. J. Watson Research Center
+        - name: Thomas W. Reps
+          affiliation: University of Wisconsin–Madison
+          role: chair
+        - name: David Sands
+          affiliation: Chalmers University of Technology, Sweden
+        - name: Pascal Van Hentenryck
+          affiliation: Brown University
+        - name: Daniel Weise
+          affiliation: Microsoft Research
+        - name: Reinhard Wilhelm
+          affiliation: Saarland University, Germany
   2001:
     title: 28th Annual ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
     deadlines:
@@ -43,6 +618,47 @@ editions:
     links:
       - type: website
         url: http://www.daimi.au.dk/~popl01/
+      - type: proceedings
+        url: https://doi.org/10.1145/360204
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/360204.360205
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 126
+          accepted: 24
+    committees:
+      program:
+        - name: David A. Schmidt
+          role: chair
+          affiliation: Kansas State University
+  2002:
+    when:
+      start: 2002-01-16
+      end: 2002-01-18
+    location: Portland, OR, USA
+    notes:
+      - The submission and selection process used extended abstracts.
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/503272
+      - type: website
+        url: http://www.cse.ogi.edu/PacSoft/conf/popl/
+        label: Archived conference website
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/503272.503274
+        label: ACM acceptance statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 128
+          accepted: 28
+    committees:
+      program:
+        - name: John C. Mitchell
+          role: chair
   2003:
     title: 30th Annual ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
     deadlines:
@@ -59,3 +675,2702 @@ editions:
     links:
       - type: website
         url: http://www.cs.berkeley.edu/~aiken/popl03
+      - type: proceedings
+        url: https://doi.org/10.1145/604131
+      - type: website
+        url: http://www.cs.berkeley.edu/~aiken/popl03/
+        label: Archived conference website
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/604131.604132
+        label: ACM acceptance statistics
+      - type: website
+        url: https://www.cs.princeton.edu/~dpw/popl/03/participation.htm
+        label: Archived conference website
+    notes:
+      - The submission and selection process used extended abstracts.
+    counts:
+      submissions:
+        overall:
+          submitted: 126
+          accepted: 24
+    committees:
+      program:
+        - name: Lennart Augustsson
+          affiliation: Sandburst
+        - name: Rastislav Bodík
+          affiliation: University of California, Berkeley and IBM Research
+        - name: Kim Bruce
+          affiliation: Williams College
+        - name: Jack Davidson
+          affiliation: University of Virginia
+        - name: Amy Felty
+          affiliation: University of Ottawa, Canada
+        - name: John Field
+          affiliation: IBM Research
+        - name: Cormac Flanagan
+          affiliation: Compaq Systems Research Labs
+        - name: Joxan Jaffar
+          affiliation: National University of Singapore
+        - name: Greg Morrisett
+          affiliation: Cornell University
+          role: chair
+        - name: Catuscia Palamidessi
+          affiliation: INRIA Futurs
+        - name: François Pottier
+          affiliation: INRIA Rocquencourt
+        - name: Amr Sabry
+          affiliation: Indiana University
+        - name: Davide Sangiorgi
+          affiliation: University of Bologna
+        - name: Bjarne Steensgaard
+          affiliation: Microsoft Research
+        - name: Joe Wells
+          affiliation: Heriot-Watt University, Scotland
+  2004:
+    when:
+      start: 2004-01-14
+      end: 2004-01-16
+    location: Venice, Italy
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/964001
+      - type: website
+        url: http://cristal.inria.fr/POPL2004/
+        label: Archived conference website
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/964001.964002
+        label: ACM acceptance statistics
+      - type: website
+        url: https://www.cs.princeton.edu/~dpw/popl/04/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 176
+          accepted: 29
+    committees:
+      program:
+        - name: Martín Abadi
+          affiliation: University of California at Santa Cruz
+        - name: Zena M. Ariola
+          affiliation: University of Oregon
+        - name: David F. Bacon
+          affiliation: IBM T. J. Watson Research Center
+        - name: Thomas Ball
+          affiliation: Microsoft Research
+        - name: Maurizio Gabbrielli
+          affiliation: University of Bologna
+        - name: Philippa Gardner
+          affiliation: Imperial College
+        - name: Robert Harper
+          affiliation: Carnegie Mellon University
+        - name: Atsushi Igarashi
+          affiliation: Kyoto University
+        - name: John Launchbury
+          affiliation: Galois Connections & Oregon Graduate Institute
+        - name: Xavier Leroy
+          affiliation: INRIA Rocquencourt
+          role: chair
+        - name: Mooly Sagiv
+          affiliation: Tel Aviv University
+        - name: Michael I. Schwartzbach
+          affiliation: BRICS, University of Aarhus
+        - name: Peter Sewell
+          affiliation: University of Cambridge
+        - name: Mary Lou Soffa
+          affiliation: University of Pittsburgh
+  2005:
+    when:
+      start: 2005-01-12
+      end: 2005-01-14
+    location: Long Beach, California, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/1040305
+      - type: website
+        url: http://www.cs.princeton.edu/~dpw/popl/05/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 172
+          accepted: 31
+          withdrawn: 2
+        breakdown:
+          - label: abstracts submitted
+            count: 211
+    committees:
+      program:
+        - name: Martín Abadi
+          affiliation: University of California, Santa Cruz, USA
+          role: chair
+        - name: Rastislav Bodik
+          affiliation: University of California, Berkeley, USA
+        - name: Perry Cheng
+          affiliation: IBM Research, USA
+        - name: William Cook
+          affiliation: University of Texas, Austin, USA
+        - name: Michael Ernst
+          affiliation: MIT, USA
+        - name: Giorgio Ghelli
+          affiliation: Università di Pisa, Italy
+        - name: Yossi Gil
+          affiliation: Technion, Israel
+        - name: Ralf Hinze
+          affiliation: Universität Bonn, Germany
+        - name: Martin Hofmann
+          affiliation: Ludwig-Maximilians-Universität München, Germany
+        - name: Alan Jeffrey
+          affiliation: Bell Labs, Lucent Technologies / DePaul University, USA
+        - name: Andrew Kennedy
+          affiliation: Microsoft Research, UK
+        - name: Naoki Kobayashi
+          affiliation: Tohoku University, Japan
+        - name: Julia Lawall
+          affiliation: University of Copenhagen, Denmark
+        - name: Andrew Myers
+          affiliation: Cornell University, USA
+        - name: Gordon Plotkin
+          affiliation: University of Edinburgh, UK
+        - name: François Pottier
+          affiliation: INRIA Rocquencourt, France
+        - name: Sriram Rajamani
+          affiliation: Microsoft Research, USA
+        - name: John Reppy
+          affiliation: University of Chicago, USA
+        - name: Zhong Shao
+          affiliation: Yale University, USA
+        - name: Henny Sipma
+          affiliation: Stanford University, USA
+  2006:
+    when:
+      start: 2006-01-11
+      end: 2006-01-13
+    location: Charleston, South Carolina, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/1111037
+      - type: website
+        url: http://www.cs.princeton.edu/~dpw/popl/06/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 167
+          accepted: 33
+    committees:
+      program:
+        - name: Simon Peyton Jones
+          affiliation: Microsoft Research, UK
+          role: chair
+        - name: Giuseppe Castagna
+          affiliation: CNRS, École Normale Supérieure de Paris
+        - name: Manuel Chakravarty
+          affiliation: University of New South Wales
+        - name: Karl Crary
+          affiliation: Carnegie Mellon University
+        - name: Sophia Drossopoulou
+          affiliation: Imperial College London
+        - name: Paul Feautrier
+          affiliation: École Normale Supérieure de Lyon
+        - name: Carl A. Gunter
+          affiliation: University of Illinois
+        - name: Rajiv Gupta
+          affiliation: University of Arizona
+        - name: Fritz Henglein
+          affiliation: DIKU, University of Copenhagen
+        - name: Trevor Jim
+          affiliation: AT&T
+        - name: Shriram Krishnamurthi
+          affiliation: Brown University
+        - name: Gary T. Leavens
+          affiliation: Iowa State
+        - name: Robert O’Callahan
+          affiliation: Novell
+        - name: Peter O'Hearn
+          affiliation: Queen Mary, University of London
+        - name: Andreas Podelski
+          affiliation: Max Planck Institute, Saarbrücken
+        - name: Andrei Sabelfeld
+          affiliation: Chalmers University
+        - name: Kostis Sagonas
+          affiliation: Uppsala University
+        - name: Davide Sangiorgi
+          affiliation: University of Bologna
+        - name: Philip Wadler
+          affiliation: University of Edinburgh
+        - name: Stephanie Weirich
+          affiliation: University of Pennsylvania
+        - name: Hongwei Xi
+          affiliation: Boston University
+  2007:
+    when:
+      start: 2007-01-17
+      end: 2007-01-19
+    location: Nice, France
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/1190216
+      - type: website
+        url: http://www.cs.ucsd.edu/popl/07/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 200
+          accepted: 36
+          withdrawn: 2
+        by-track:
+          regular:
+            accepted: 23
+          short papers:
+            accepted: 13
+    committees:
+      program:
+        - name: Matthias Felleisen
+          role: chair
+          affiliation: Northeastern University
+        - name: Hans Boehm
+          affiliation: HP Laboratories, USA
+        - name: Craig Chambers
+          affiliation: U Washington, Seattle, USA
+        - name: Patrick Cousot
+          affiliation: ENS, Paris, FRANCE
+        - name: Benjamin Goldberg
+          affiliation: NYU, New York City, USA
+        - name: Andy Gordon
+          affiliation: Microsoft Research, Cambridge, UK
+        - name: Dan Grossman
+          affiliation: U Washington, Seattle, USA
+        - name: John Hatcliff
+          affiliation: Kansas State University, USA
+        - name: Tom Henzinger
+          affiliation: EPFL, Lausanne, SWITZERLAND
+        - name: Paul Hudak
+          affiliation: Yale, New Haven, USA
+        - name: Mark Jones
+          affiliation: Portland State University, Portland, USA
+        - name: Gabriele Keller
+          affiliation: U. New South Wales, AUSTRALIA
+        - name: Oege de Moor
+          affiliation: Oxford University, Oxford, UK
+        - name: Eliot Moss
+          affiliation: U Massachusetts, Amherst, USA
+        - name: Benjamin Pierce
+          affiliation: U Pennsylvania, Philadelphia, USA
+        - name: Jakob Rehof
+          affiliation: U Dortmund, Dortmund, USA
+        - name: Olin Shivers
+          affiliation: Northeastern University, Boston, USA
+        - name: Scott Smith
+          affiliation: Johns Hopkins, Baltimore, USA
+        - name: Kevin Sullivan
+          affiliation: U Virginia, USA
+        - name: Carolyn Talcott
+          affiliation: SRI International, USA
+        - name: David Walker
+          affiliation: Princeton, USA
+  2008:
+    when:
+      start: 2008-01-10
+      end: 2008-01-12
+    location: San Francisco, California, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/1328438
+      - type: website
+        url: http://www.cs.ucsd.edu/popl/08/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 212
+          accepted: 35
+    committees:
+      program:
+        - name: Philip Wadler
+          affiliation: University of Edinburgh
+          role: chair
+        - name: Amal Ahmed
+          affiliation: Toyota Technological Institute, Chicago
+        - name: Lars Birkedal
+          affiliation: ITU Copenhagen
+        - name: Guy Blelloch
+          affiliation: Carnegie-Mellon University
+        - name: Gilad Bracha
+          affiliation: Cadence Design Systems
+        - name: Byron Cook
+          affiliation: Microsoft Research
+        - name: Thierry Coquand
+          affiliation: Chalmers University
+        - name: Vincent Danos
+          affiliation: Paris VII
+        - name: Robby Findler
+          affiliation: University of Chicago
+        - name: Neal Glew
+          affiliation: Intel
+        - name: Haruo Hosoya
+          affiliation: University of Tokyo
+        - name: Matthew Hennessy
+          affiliation: University of Sussex
+        - name: Ranjit Jhala
+          affiliation: University of California, San Diego
+        - name: Tobias Nipkow
+          affiliation: Technische Universit ̈at M ̈unchen
+        - name: James Noble
+          affiliation: Victoria University of Wellington
+        - name: Sanjiva Prasad
+          affiliation: IIT Delhi
+        - name: Zhong Shao
+          affiliation: Yale University
+        - name: Yannis Smaragdakis
+          affiliation: University of Oregon
+        - name: Eijiro Sumii
+          affiliation: Tohoku University
+        - name: Peter Thiemann
+          affiliation: Universit ̈at Freiburg
+        - name: Peter Van Roy
+          affiliation: Universit ́e catholique de Louvain
+        - name: Jan Vitek
+          affiliation: Purdue University
+        - name: Nobuko Yoshida
+          affiliation: Imperial College London
+        - name: Steve Zdancewic
+          affiliation: University of Pennsylvania
+  2009:
+    when:
+      start: 2009-01-21
+      end: 2009-01-23
+    location: Savannah, GA, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/1480881
+      - type: website
+        url: http://www.cs.ucsd.edu/popl/09/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 160
+          accepted: 36
+    committees:
+      program:
+        - name: Andrew W. Appel
+          affiliation: Princeton University, USA
+        - name: Anindya Banerjee
+          affiliation: Kansas State U., USA / IMDEA-SW, Madrid, Spain
+        - name: Nick Benton
+          affiliation: Microsoft Research, UK
+        - name: Bruno Blanchet
+          affiliation: CNRS, Ecole Normale Supérieure, INRIA, France
+        - name: James Cheney
+          affiliation: University of Edinburgh, UK
+        - name: Matthew Flatt
+          affiliation: University of Utah, USA
+        - name: Giorgio Ghelli
+          affiliation: Pisa University, Italy
+        - name: Masahito Hasegawa
+          affiliation: Kyoto University, USA
+        - name: Hugo Herbelin
+          affiliation: INRIA, France
+        - name: Michael Hicks
+          affiliation: University of Maryland, College Park, USA
+        - name: Martin Hofmann
+          affiliation: LMU Munich, Germany
+        - name: Susan Horwitz
+          affiliation: University of Wisconsin, Madison, USA
+        - name: Antony Hosking
+          affiliation: Purdue University, USA
+        - name: John Hughes
+          affiliation: Chalmers University of Technology, Sweden
+        - name: Atsushi Igarashi
+          affiliation: Kyoto University, Japan
+        - name: Patricia Johann
+          affiliation: University of Strathclyde, UK
+        - name: James Leifer
+          affiliation: MSR-INRIA Joint Centre, France
+        - name: Jens Palsberg
+          affiliation: UCLA, USA
+        - name: Leaf Petersen
+          affiliation: Intel Corporation, USA
+        - name: Frank Pfenning
+          affiliation: Carnegie Mellon University, USA
+        - name: Benjamin C. Pierce
+          affiliation: University of Pennsylvania, USA
+          role: chair
+        - name: Sriram Rajamani
+          affiliation: Microsoft Research, India
+        - name: David Sands
+          affiliation: Chalmers University of Technology, Sweden
+        - name: Guy Steele
+          affiliation: Sun Microsystems Laboratories, USA
+        - name: Mitchell Wand
+          affiliation: Northeastern University, USA
+  2010:
+    when:
+      start: 2010-01-20
+      end: 2010-01-22
+    location: Madrid, Spain
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/1706299
+      - type: website
+        url: http://www.cse.psu.edu/popl/10/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 207
+          accepted: 39
+    committees:
+      program:
+        - name: Alex Aiken
+          affiliation: Stanford University
+        - name: Rajeev Alur
+          affiliation: University of Pennsylvania
+        - name: Cristiano Calcagno
+          affiliation: Imperial College, London
+        - name: Juan Chen
+          affiliation: Microsoft Research
+        - name: Wei-Ngan Chin
+          affiliation: National University of Singapore
+        - name: Mads Dam
+          affiliation: Royal Institute of Technology, Stockholm
+        - name: Erik Ernst
+          affiliation: Aarhus University
+        - name: John Field
+          affiliation: IBM T. J. Watson Research Center
+        - name: Cormac Flanagan
+          affiliation: UC Santa Cruz
+        - name: Roberto Giacobazzi
+          affiliation: Universita' degli Studi di Verona
+        - name: Rachid Guerraoui
+          affiliation: EPFL
+        - name: Sorin Lerner
+          affiliation: UC San Diego
+        - name: Calvin Lin
+          affiliation: University of Texas, Austin
+        - name: Atsushi Ohori
+          affiliation: Tohoku University
+        - name: Jens Palsberg
+          affiliation: UCLA, University of California, Los Angeles
+          role: chair
+        - name: Andrey Rybalchenko
+          affiliation: Max Planck Institute for Software Systems
+        - name: Amr Sabry
+          affiliation: Indiana University
+        - name: Mooly Sagiv
+          affiliation: Tel-Aviv University
+        - name: Peter Sewell
+          affiliation: University of Cambridge
+        - name: Tayssir Touili
+          affiliation: CNRS-LIAFA
+  2011:
+    when:
+      start: 2011-01-26
+      end: 2011-01-28
+    location: Austin, TX, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/1926385
+      - type: website
+        url: http://www.cse.psu.edu/popl/11/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 209
+          accepted: 49
+    committees:
+      program:
+        - name: Mooly Sagiv
+          affiliation: Tel Aviv University, Israel
+          role: chair
+        - name: Radhia Cousot
+          affiliation: École Normale Supérieure, France
+        - name: Oege de Moor
+          affiliation: Oxford University Computing Laboratory, UK
+        - name: Derek Dreyer
+          affiliation: MPI-SWS, Germany
+        - name: Azadeh Farzan
+          affiliation: University of Toronto, Canada
+        - name: Kathleen Fisher
+          affiliation: AT&T Laboratories, USA
+        - name: Matthew Fluet
+          affiliation: Rochester Institute of Technology, USA
+        - name: Jeff Foster
+          affiliation: University of Maryland, USA
+        - name: Stephen Freund
+          affiliation: Williams College, USA
+        - name: Philippa Gardner
+          affiliation: Imperial College, UK
+        - name: Dan Grossman
+          affiliation: University of Washington, USA
+        - name: Sumit Gulwani
+          affiliation: Microsoft Research, USA
+        - name: Tim Harris
+          affiliation: Microsoft Research, USA
+        - name: Naoki Kobayashi
+          affiliation: Tohoku University, Japan
+        - name: Viktor Kuncak
+          affiliation: EPFL, Switzerland
+        - name: Ken McMillan
+          affiliation: Cadence Research Laboratories, USA
+        - name: Anders Møller
+          affiliation: Aarhus University, Denmark
+        - name: Peter Müller
+          affiliation: ETH Zurich, Switzerland
+        - name: Aleks Nanevski
+          affiliation: IMDEA Software, Spain
+        - name: David Naumann
+          affiliation: Stevens Institute of Technology, USA
+        - name: Prakash Panangaden
+          affiliation: McGill University, Canada
+        - name: G. Ramalingam
+          affiliation: Microsoft Research, USA
+        - name: Jan Vitek
+          affiliation: Purdue University, USA
+        - name: Eran Yahav
+          affiliation: IBM Research, USA
+        - name: Hongseok Yang
+          affiliation: Queen Mary, UK
+        - name: Steve Zdancewic
+          affiliation: University of Pennsylvania, USA
+  2012:
+    when:
+      start: 2012-01-25
+      end: 2012-01-27
+    location: Philadelphia, Pennsylvania, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/2103656
+      - type: website
+        url: http://www.cse.psu.edu/popl/12/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 205
+          accepted: 44
+    committees:
+      program:
+        - name: Michael Hicks
+          affiliation: University of Maryland, College Park, USA
+          role: chair
+        - name: Swarat Chaudhuri
+          affiliation: Rice University, USA
+        - name: Adam Chlipala
+          affiliation: MIT, USA
+        - name: Dan R. Ghica
+          affiliation: University of Birmingham, UK
+        - name: Aarti Gupta
+          affiliation: NEC Labs America, USA
+        - name: Chris Hawblitzel
+          affiliation: Microsoft Research, Redmond, USA
+        - name: Suresh Jagannathan
+          affiliation: Purdue University, USA
+        - name: Ranjit Jhala
+          affiliation: University of California, San Diego, USA
+        - name: Sorin Lerner
+          affiliation: University of California, San Diego, USA
+        - name: Ondrej Lhotak
+          affiliation: University of Waterloo, Canada
+        - name: P. Madhusudan
+          affiliation: University of Illinois at Urbana-Champaign, USA
+        - name: Rupak Majumdar
+          affiliation: MPI-SWS, Germany
+        - name: Matthew Might
+          affiliation: University of Utah, USA
+        - name: Todd Millstein
+          affiliation: University of California, Los Angeles, USA
+        - name: Greg Morrisett
+          affiliation: Harvard University, USA
+        - name: Andrew Myers
+          affiliation: Cornell University, USA
+        - name: Matthew Parkinson
+          affiliation: Microsoft Research, Cambridge, UK
+        - name: Frank Piessens
+          affiliation: K.U. Leuven, Belgium
+        - name: Andrew Pitts
+          affiliation: University of Cambridge, UK
+        - name: Andreas Podelski
+          affiliation: University of Freiburg, Germany
+        - name: François Pottier
+          affiliation: INRIA, France
+        - name: Norman Ramsey
+          affiliation: Tufts University, USA
+        - name: Tachio Terauchi
+          affiliation: Nagoya University, Japan
+        - name: Mandana Vaziri
+          affiliation: IBM T.J. Watson Research Center, USA
+        - name: Nobuko Yoshida
+          affiliation: Imperial College, London, UK
+        - name: Francesco Zappa Nardelli
+          affiliation: INRIA, France
+  2013:
+    when:
+      start: 2013-01-23
+      end: 2013-01-25
+    location: Rome, Italy
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/2429069
+      - type: website
+        url: http://popl.mpi-sws.org/2013/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 238
+          accepted: 43
+    committees:
+      program:
+        - name: Radhia Cousot
+          affiliation: École normale supérieure CNRS & INRIA, France
+          role: chair
+        - name: Josh Berdine
+          affiliation: Microsoft Research, UK
+        - name: Sebastian Burckhardt
+          affiliation: Microsoft Research, USA
+        - name: William R. Cook
+          affiliation: University of Texas, Austin, USA
+        - name: Nils Anders Danielsson
+          affiliation: Chalmers & Gothenburg U., Sweden
+        - name: Işıl Dillig
+          affiliation: College of William & Mary, USA
+        - name: Manuel Fähndrich
+          affiliation: Microsoft Research, USA
+        - name: Xinyu Feng
+          affiliation: University of Sci. and Tech. of China, China
+        - name: Andrew D. Gordon
+          affiliation: MSR & University of Edinburgh, UK
+        - name: Manuel Hermenegildo
+          affiliation: IMDEA Software, Spain
+        - name: Eric Koskinen
+          affiliation: New York University, USA
+        - name: Xavier Leroy
+          affiliation: INRIA, France
+        - name: Francesco Logozzo
+          affiliation: Microsoft Research, USA
+        - name: Laurent Mauborgne
+          affiliation: IMDEA Software, Spain
+        - name: Andrzej Murawski
+          affiliation: University of Leicester, UK
+        - name: Benjamin C. Pierce
+          affiliation: University of Pennsylvania, USA
+        - name: Sriram Rajamani
+          affiliation: Microsoft Research, India
+        - name: Francesco Ranzato
+          affiliation: Università di Padova, Italy
+        - name: Andreas Rossberg
+          affiliation: Google, Germany
+        - name: Andrei Sabelfeld
+          affiliation: Chalmers & Gothenburg University, Sweden
+        - name: Peter Sewell
+          affiliation: University of Cambridge, UK
+        - name: Martin Vechev
+          affiliation: ETH Zurich, Switzerland
+        - name: David Walker
+          affiliation: Princeton University, USA
+        - name: Tobias Wrigstad
+          affiliation: Uppsala University, Sweden
+        - name: Kwangkeun Yi
+          affiliation: Seoul National University, Korea
+  2014:
+    when:
+      start: 2014-01-22
+      end: 2014-01-24
+    location: San Diego, CA, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/2535838
+      - type: website
+        url: http://popl.mpi-sws.org/2014/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 220
+          accepted: 51
+    committees:
+      program:
+        - name: Peter Sewell
+          affiliation: University of Cambridge, UK
+          role: chair
+        - name: Andrew W. Appel
+          affiliation: Princeton University, USA
+        - name: Gilles Barthe
+          affiliation: IMDEA Software Institute, Spain
+        - name: Nick Benton
+          affiliation: Microsoft Research, Cambridge, UK
+        - name: Lars Birkedal
+          affiliation: Aarhus University, Denmark
+        - name: Ahmed Bouajjani
+          affiliation: University Paris Diderot, France
+        - name: James Cheney
+          affiliation: University of Edinburgh, UK
+        - name: Mads Dam
+          affiliation: KTH Royal Institute of Technology, Sweden
+        - name: Thomas Dillig
+          affiliation: University College London, UK
+        - name: Sophia Drossopoulou
+          affiliation: Imperial College London, UK
+        - name: Nate Foster
+          affiliation: Cornell University, USA
+        - name: Atsushi Igarashi
+          affiliation: Kyoto University, Japan
+        - name: Alan Jeffrey
+          affiliation: Alcatel-Lucent Bell Labs, USA
+        - name: Neelakantan R. Krishnaswami
+          affiliation: University of Birmingham, UK
+        - name: Aditya V. Nori
+          affiliation: Microsoft Research, Bangalore, India
+        - name: Noam Rinetzky
+          affiliation: Tel Aviv University, Israel
+        - name: Jeremy G. Siek
+          affiliation: University of Colorado at Boulder, USA
+        - name: Nikhil Swamy
+          affiliation: Microsoft Research, Redmond, USA
+        - name: Ross Tate
+          affiliation: Cornell University, USA
+        - name: Tayssir Touili
+          affiliation: CNRS Paris, France
+        - name: Aaron J. Turon
+          affiliation: MPI-SWS, Germany
+        - name: Viktor Vafeiadis
+          affiliation: MPI-SWS, Germany
+        - name: Stephanie Weirich
+          affiliation: University of Pennsylvania, USA
+        - name: Thomas Wies
+          affiliation: New York University, USA
+        - name: Elena Zucca
+          affiliation: University of Genoa, Italy
+  2015:
+    when:
+      start: 2015-01-15
+      end: 2015-01-17
+    location: Mumbai, India
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/2676726
+      - type: website
+        url: http://popl.mpi-sws.org/2015/
+        label: Archived conference website
+    counts:
+      submissions:
+        overall:
+          submitted: 227
+          accepted: 52
+    committees:
+      program:
+        - name: David Walker
+          role: chair
+          affiliation: Princeton University
+        - name: Umut Acar
+          affiliation: Carnegie Mellon University, USA
+        - name: Amal Ahmed
+          affiliation: Northeastern University, USA
+        - name: Jade Alglave
+          affiliation: University College London, UK
+        - name: Karthikeyan Bhargavan
+          affiliation: Inria, France
+        - name: Rastislav Bodik
+          affiliation: University of California, Berkeley, USA
+        - name: Giuseppe Castagna
+          affiliation: CNRS – Université Paris Diderot, France
+        - name: Satish Chandra
+          affiliation: Samsung Electronics, USA
+        - name: Swarat Chaudhuri
+          affiliation: Rice University, USA
+        - name: Ravi Chugh
+          affiliation: University of California, San Diego, USA
+        - name: Patrick Cousot
+          affiliation: CIMS, New York University, USA
+        - name: Robby Findler
+          affiliation: Northwestern University, USA
+        - name: Jeff Foster
+          affiliation: University of Maryland, USA
+        - name: Cédric Fournet
+          affiliation: Microsoft Research, France
+        - name: Deepak Garg
+          affiliation: MPI-SWS, Germany
+        - name: Arjun Guha
+          affiliation: University of Massachusetts, Amherst, USA
+        - name: Ralf Hinze
+          affiliation: University of Oxford, UK
+        - name: Martin Hofmann
+          affiliation: Ludwig-Maximilians-Universitat, Germany
+        - name: Joxan Jaffar
+          affiliation: National University of Singapore, Singapore
+        - name: Patricia Johann
+          affiliation: Appalachian State University, USA
+        - name: Naoki Kobayashi
+          affiliation: University of Tokyo, Japan
+        - name: Gabriele Keller
+          affiliation: University of New South Wales and NICTA, Australia
+        - name: Dan Licata
+          affiliation: Wesleyan University, USA
+        - name: Mayur Naik
+          affiliation: Georgia Institute of Technology, USA
+        - name: Madhusudan Parthasarathy
+          affiliation: University of Illinois Urbana-Champaign, USA
+        - name: David Pichardie
+          affiliation: ENS Rennes and IRISA, France
+        - name: Brigitte Pientka
+          affiliation: McGill University, Canada
+        - name: François Pottier
+          affiliation: Inria, France
+        - name: Shaz Qadeer
+          affiliation: Microsoft Research, USA
+        - name: Ganesan Ramalingam
+          affiliation: Microsoft Research, India
+        - name: Greta Yorsh
+          affiliation: Queen Mary University of London, UK
+  2016:
+    when:
+      start: 2016-01-20
+      end: 2016-01-22
+    location: St. Petersburg, Florida, USA
+    title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/2837614
+      - type: website
+        url: https://popl16.sigplan.org/
+      - type: source
+        url: https://popl16.sigplan.org/committee/popl-2016-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 252
+          accepted: 59
+    committees:
+      program:
+        - name: Bob Atkey
+          affiliation: University of Strathclyde, UK
+        - name: Andrej Bauer
+          affiliation: Univerza v Ljubljani, Slovenia
+        - name: Bor-Yuh Evan Chang
+          affiliation: University of Colorado, Boulder, USA
+        - name: Alastair Donaldson
+          affiliation: Imperial College, UK
+        - name: Philippa Gardner
+          affiliation: Imperial College, UK
+        - name: Alexey Gotsman
+          affiliation: IMDEA Software Institute, Spain
+        - name: Arie Gurfinkel
+          affiliation: SEI-CMU, USA
+        - name: Chung-Kil Hur
+          affiliation: Seoul National University, Korea
+        - name: Somesh Jha
+          affiliation: University of Wisconsin, Madison, USA
+        - name: Aditya Kanade
+          affiliation: Indian Institute of Science, India
+        - name: Boris Köpf
+          affiliation: IMDEA Software Institute, Spain
+        - name: Laura Kovacs
+          affiliation: Chalmers University of Technology, Sweden
+        - name: Shriram Krishnamurthi
+          affiliation: Brown University, USA
+        - name: Viktor Kuncak
+          affiliation: EPFL, Switzerland
+        - name: Marta Kwiatkowska
+          affiliation: University of Oxford, UK
+        - name: Matteo Maffei
+          affiliation: Saarland University, Germany
+        - name: Rupak Majumdar
+          affiliation: MPI-SWS, Germany
+          role: chair
+        - name: David Monniaux
+          affiliation: VERIMAG, Grenoble, France
+        - name: Madanlal Musuvathi
+          affiliation: Microsoft Research, USA
+        - name: Prakash Panangaden
+          affiliation: McGill University, Canada
+        - name: Corina Pasareanu
+          affiliation: NASA, USA
+        - name: Frank Pfenning
+          affiliation: Carnegie Mellon University, USA
+        - name: Frank Piessens
+          affiliation: KU Leuven, Belgium
+        - name: Tiark Rompf
+          affiliation: Purdue University, USA
+        - name: Alexandra Silva
+          affiliation: University College London, UK
+        - name: Manu Sridharan
+          affiliation: Samsung, USA
+        - name: Ashish Tiwari
+          affiliation: SRI International, USA
+        - name: Emina Torlak
+          affiliation: University of Washington, Seattle, USA
+  2017:
+    when:
+      start: 2017-01-18
+      end: 2017-01-20
+    location: Paris, France
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/3009837
+      - type: website
+        url: https://popl17.sigplan.org/
+      - type: source
+        url: https://popl17.sigplan.org/committee/popl-2017-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 282
+          accepted: 64
+    committees:
+      program:
+        - name: Martín Abadi
+          affiliation: Google
+        - name: Josh Berdine
+          affiliation: Facebook
+        - name: Johannes Borgström
+          affiliation: Uppsala University
+        - name: Avik Chaudhuri
+          affiliation: Facebook
+        - name: Adam Chlipala
+          affiliation: MIT
+        - name: Derek Dreyer
+          affiliation: MPI-SWS
+        - name: Kathleen Fisher
+          affiliation: Tufts University
+        - name: Marco Gaboardi
+          affiliation: University at Buffalo, SUNY
+        - name: Ronald Garcia
+          affiliation: University of British Columbia
+        - name: Catalin Hritcu
+          affiliation: INRIA
+        - name: Bart Jacobs
+          affiliation: KU Leuven
+        - name: Ranjit Jhala
+          affiliation: University of California, San Diego
+        - name: Limin Jia
+          affiliation: Carnegie Mellon University
+        - name: Zachary Kincaid
+          affiliation: Princeton University
+        - name: Dexter Kozen
+          affiliation: Cornell University
+        - name: Akash Lal
+          affiliation: Microsoft Research
+        - name: Isabella Mastroeni
+          affiliation: University of Verona
+        - name: Andrew Myers
+          affiliation: Cornell University
+        - name: Michele Pagani
+          affiliation: IRIF, Université Paris Diderot
+        - name: Mooly Sagiv
+          affiliation: Tel Aviv University
+        - name: Ilya Sergey
+          affiliation: University College London
+        - name: Sharon Shoham
+          affiliation: Tel Aviv University
+        - name: Rishabh Singh
+          affiliation: Microsoft Research
+        - name: Sam Staton
+          affiliation: University of Oxford
+        - name: Eijiro Sumii
+          affiliation: Tohoku University
+        - name: David Van Horn
+          affiliation: University of Maryland
+        - name: Nobuko Yoshida
+          affiliation: Imperial College London
+        - name: Francesco Zappa Nardelli
+          affiliation: INRIA
+  2018:
+    when:
+      start: 2018-01-10
+      end: 2018-01-12
+    location: Los Angeles, California, USA
+    links:
+      - type: website
+        url: https://popl18.sigplan.org/
+      - type: source
+        label: Program chair report
+        url: https://www.cs.cornell.edu/andru/popl18/
+      - type: proceedings
+        url: https://dl.acm.org/toc/pacmpl/2018/2/POPL
+      - type: source
+        url: https://popl18.sigplan.org/committee/popl-2018-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 271
+          accepted: 66
+    committees:
+      program:
+        - name: Andrew Myers
+          role: chair
+          affiliation: Cornell University
+        - name: Thorsten Altenkirch
+          affiliation: University of Nottingham
+        - name: Nada Amin
+          affiliation: University of Cambridge
+        - name: Gilles Barthe
+          affiliation: IMDEA Software Institute
+        - name: Mark Batty
+          affiliation: University of Kent
+        - name: Lars Birkedal
+          affiliation: Aarhus University
+        - name: Pavol Cerny
+          affiliation: University of Colorado Boulder
+        - name: James Cheney
+          affiliation: University of Edinburgh, UK
+        - name: Koen Claessen
+          affiliation: Chalmers University of Technology
+        - name: William Cook Committee Member
+          affiliation: University of Texas at Austin
+        - name: Karl Crary
+          affiliation: Carnegie Mellon University
+        - name: Loris D'Antoni
+          affiliation: University of Wisconsin–Madison
+        - name: Mila Dalla Preda
+          affiliation: University of Verona, Italy
+        - name: Işıl Dillig
+          affiliation: UT Austin
+        - name: Sophia Drossopoulou
+        - name: Constantin Enea
+          affiliation: Université Paris Diderot
+        - name: Azadeh Farzan
+          affiliation: University of Toronto
+        - name: Xinyu Feng
+          affiliation: University of Science and Technology of China
+        - name: Atsushi Igarashi
+          affiliation: Kyoto University, Japan
+        - name: Laura Kovacs
+          affiliation: Chalmers University of Technology
+        - name: Neel Krishnaswami
+          affiliation: Computer Laboratory, University of Cambridge
+        - name: Sorin Lerner
+          affiliation: University of California, San Diego
+        - name: Xavier Leroy
+          affiliation: Inria
+        - name: Conor Titania McBride
+        - name: Mira Mezini
+          affiliation: TU Darmstadt
+        - name: Matthew Might
+          affiliation: University of Utah, USA
+        - name: Peter Müller
+          affiliation: ETH Zurich
+        - name: Santosh Nagarakatte
+          affiliation: Rutgers University, USA
+        - name: Aleksandar Nanevski
+          affiliation: IMDEA Software Institute
+        - name: Klaus Ostermann
+          affiliation: University of Tuebingen
+        - name: Ruzica Piskac
+          affiliation: Yale University
+        - name: Nadia Polikarpova
+          affiliation: University of California, San Diego
+        - name: Zvonimir Rakamaric
+          affiliation: University of Utah
+        - name: Aseem Rastogi
+          affiliation: Microsoft Research
+        - name: Grigore Roşu
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Andrey Rybalchenko
+          affiliation: Microsoft Research
+        - name: Amr Sabry
+          affiliation: Indiana University
+        - name: Dave Sands
+          affiliation: Chalmers University of Technology
+        - name: Davide Sangiorgi
+          affiliation: University of Bologna
+        - name: Peter Sewell
+          affiliation: University of Cambridge
+        - name: Zhong Shao
+          affiliation: Yale University
+        - name: Yannis Smaragdakis
+          affiliation: University of Athens
+        - name: Zhendong Su
+          affiliation: University of California, Davis
+        - name: Éric Tanter
+          affiliation: University of Chile
+        - name: Zachary Tatlock
+          affiliation: University of Washington, Seattle
+        - name: Tachio Terauchi
+          affiliation: Waseda University
+        - name: Viktor Vafeiadis
+          affiliation: MPI-SWS, Germany
+        - name: Philip Wadler
+          affiliation: University of Edinburgh, UK
+        - name: David Walker
+          affiliation: Princeton University
+        - name: Stephanie Weirich
+          affiliation: University of Pennsylvania, USA
+        - name: Jean Yang
+          affiliation: Carnegie Mellon University
+        - name: Danfeng Zhang
+          affiliation: Pennsylvania State University
+  2019:
+    when:
+      start: 2019-01-16
+      end: 2019-01-18
+    location: Cascais, Portugal
+    links:
+      - type: website
+        url: https://popl19.sigplan.org/
+      - type: proceedings
+        url: https://dl.acm.org/toc/pacmpl/2019/3/POPL
+      - type: source
+        url: https://popl19.sigplan.org/committee/popl-2019-research-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          accepted: 77
+    committees:
+      program:
+        - name: Peter Müller
+          role: chair
+          affiliation: ETH Zürich
+        - name: Aaron Stump
+          affiliation: The University of Iowa, USA
+        - name: Alan Jeffrey
+          affiliation: Mozilla Research
+        - name: Andreas Abel
+          affiliation: Gothenburg University
+        - name: Andreas Podelski
+          affiliation: University of Freiburg, Germany
+        - name: Andrew Tolmach
+          affiliation: Portland State University
+        - name: Aws Albarghouthi
+          affiliation: University of Wisconsin-Madison
+        - name: Benjamin Delaware
+          affiliation: Purdue University
+        - name: Claudio Russo
+          affiliation: Microsoft Research
+        - name: Danel Ahman
+          affiliation: University of Ljubljana
+        - name: David Naumann
+          affiliation: Stevens Institute of Technology
+        - name: Dimitrios Vytiniotis
+          affiliation: Microsoft Research, Cambridge
+        - name: Dominic Orchard
+          affiliation: University of Kent, UK
+        - name: Gabriel Scherer
+          affiliation: INRIA Saclay
+        - name: Gavin Bierman
+          affiliation: Oracle Labs
+        - name: Heather Miller
+          affiliation: Carnegie Mellon University
+        - name: Hongjin Liang
+          affiliation: Nanjing University, China
+        - name: Hugo Herbelin
+        - name: Ichiro Hasuo
+          affiliation: National Institute of Informatics, Japan
+        - name: Ilya Sergey
+          affiliation: Yale-NUS College and National University of Singapore
+        - name: Jacques Garrigue
+          affiliation: Nagoya University
+        - name: Jan Hoffmann
+          affiliation: Carnegie Mellon University
+        - name: Jean-Philippe Bernardy
+          affiliation: University of Gothenburg
+        - name: June Andronick
+          affiliation: Data61,CSIRO (formerly NICTA) and UNSW
+        - name: Justin Hsu
+          affiliation: University of Wisconsin-Madison, USA
+        - name: P. Madhusudan
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Martin Erwig
+          affiliation: Oregon State University
+        - name: Matthew J. Parkinson
+          affiliation: Microsoft Research, UK
+        - name: Mayur Naik
+          affiliation: University of Pennsylvania
+        - name: Michael D. Adams
+          affiliation: University of Utah
+        - name: Michael Emmi
+          affiliation: SRI International
+        - name: Michael Greenberg
+          affiliation: Pomona College
+        - name: Nate Foster
+          affiliation: Cornell University
+        - name: Nicolas Tabareau
+          affiliation: Inria
+        - name: Nikhil Swamy
+          affiliation: Microsoft Research
+        - name: Niki Vazou
+          affiliation: IMDEA Software Institute
+        - name: Nils Anders Danielsson
+          affiliation: University of Gothenburg, Chalmers University of Technology
+        - name: Noam Zeilberger
+          affiliation: University of Birmingham, UK
+        - name: Ori Lahav
+          affiliation: Tel Aviv University
+        - name: Patricia Johann
+          affiliation: Appalachian State University
+        - name: Peter O'Hearn
+          affiliation: Facebook
+        - name: Peter Selinger
+          affiliation: Dalhaousie University
+        - name: Radu Grigore
+          affiliation: University of Kent
+        - name: Robbert Krebbers
+          affiliation: Delft University of Technology
+        - name: Robert Atkey
+          affiliation: University of Strathclyde
+        - name: Ryan R. Newton
+          affiliation: Indiana University
+        - name: Sam Tobin-Hochstadt
+          affiliation: Indiana University
+        - name: Scott Owens
+          affiliation: University of Kent, UK
+        - name: Suresh Jagannathan
+          affiliation: Purdue University
+        - name: Swarat Chaudhuri
+          affiliation: Rice University
+        - name: Zhenjiang Hu
+          affiliation: National Institute of Informatics
+        - name: Matthew Hammer
+          affiliation: None
+        - name: Stephanie Weirich
+          affiliation: University of Pennsylvania, USA
+  2020:
+    when:
+      start: 2020-01-22
+      end: 2020-01-24
+    location: New Orleans, Louisiana, USA
+    links:
+      - type: website
+        url: https://popl20.sigplan.org/
+      - type: source
+        label: Program chair report
+        url: https://blog.sigplan.org/2020/02/19/popl-2020-in-review/
+      - type: proceedings
+        url: https://dl.acm.org/toc/pacmpl/2020/4/POPL
+      - type: source
+        url: https://popl20.sigplan.org/committee/popl-2020-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 247
+          accepted: 68
+    committees:
+      program:
+        - name: Lars Birkedal
+          role: chair
+          affiliation: Aarhus University
+        - name: Alastair F. Donaldson
+          affiliation: Imperial College London
+        - name: Alexandra Silva
+          affiliation: University College London
+        - name: Alexey Gotsman
+          affiliation: IMDEA Software Institute
+        - name: Andrej Bauer
+          affiliation: University of Ljubljana
+        - name: Andrew W. Appel
+          affiliation: Princeton
+        - name: Andrzej Murawski
+          affiliation: University of Oxford
+        - name: Arjun Guha
+          affiliation: University of Massachusetts Amherst
+        - name: Armando Solar-Lezama
+          affiliation: Massachusetts Institute of Technology
+        - name: Arthur Azevedo de Amorim
+          affiliation: Carnegie Mellon University, USA
+        - name: Arthur Charguéraud
+          affiliation: Inria
+        - name: Azalea Raad
+          affiliation: MPI-SWS, Germany
+        - name: Beta Ziliani
+          affiliation: FAMAF, UNC and CONICET
+        - name: Bor-Yuh Evan Chang
+          affiliation: University of Colorado Boulder | Amazon
+        - name: Cédric Fournet
+          affiliation: Microsoft Research
+        - name: Cezara Drăgoi
+          affiliation: INRIA, ENS, CNRS
+        - name: Christine Tasson
+          affiliation: University Paris Diderot
+        - name: Chung-Kil Hur
+          affiliation: Seoul National University
+        - name: Colin S. Gordon
+          affiliation: Drexel University
+        - name: Dominique Devriese
+          affiliation: Vrije Universiteit Brussel
+        - name: Eran Yahav
+          affiliation: Technion
+        - name: Eric Koskinen
+          affiliation: Stevens Institute of Technology
+        - name: Filippo Bonchi
+          affiliation: University of Pisa
+        - name: Francesco Ranzato
+          affiliation: University of Padova
+        - name: Hiroshi Unno
+          affiliation: University of Tsukuba
+        - name: Jeffrey S. Foster
+          affiliation: Tufts University
+        - name: Jeremy G. Siek
+          affiliation: Indiana University, USA
+        - name: Jesper Cockx
+          affiliation: TU Delft
+        - name: Limin Jia
+          affiliation: Carnegie Mellon University
+        - name: Magnus O. Myreen
+          affiliation: Chalmers University of Technology, Sweden
+        - name: Margus Veanes
+          affiliation: Microsoft Research
+        - name: Matteo Cimini
+          affiliation: University of Massachusetts Lowell
+        - name: Mirco Tribastone
+          affiliation: IMT Institute for Advanced Studies Lucca, Italy
+        - name: Mohsen Lesani
+          affiliation: University of California, Riverside
+        - name: Noam Rinetzky
+          affiliation: Tel Aviv University
+        - name: Ohad Kammar
+          affiliation: University of Edinburgh
+        - name: Osbert Bastani
+          affiliation: University of Pennsylvania
+        - name: Peter Thiemann
+          affiliation: University of Freiburg, Germany
+        - name: Pierre-Yves Strub
+          affiliation: Ecole Polytechnique
+        - name: Radha Jagadeesan
+          affiliation: DePaul University
+        - name: Rastislav Bodík
+          affiliation: University of Washington
+        - name: Roopsha Samanta
+          affiliation: Purdue University
+        - name: Sam Lindley
+          affiliation: The University of Edinburgh and Imperial College London
+        - name: Sandrine Blazy
+          affiliation: Univ Rennes- IRISA
+        - name: Shuvendu K. Lahiri
+          affiliation: Microsoft Research
+        - name: Steve Zdancewic
+          affiliation: University of Pennsylvania
+        - name: Sukyoung Ryu
+          affiliation: KAIST, South Korea
+        - name: Susmit Sarkar
+          affiliation: University of St. Andrews
+        - name: Sylvie Putot
+          affiliation: École Polytechnique
+        - name: Thomas Wies
+          affiliation: New York University
+        - name: Tiark Rompf
+          affiliation: Purdue University
+        - name: Ugo Dal Lago
+          affiliation: University of Bologna, Italy / Inria, France
+        - name: Vijay Ganesh
+          affiliation: Georgia Institute of Technology
+        - name: Xavier Rival
+          affiliation: INRIA/CNRS/ENS Paris
+  2021:
+    when:
+      start: 2021-01-20
+      end: 2021-01-22
+    location: Online
+    links:
+      - type: website
+        url: https://popl21.sigplan.org/
+      - type: proceedings
+        url: https://dl.acm.org/toc/pacmpl/2021/5/POPL
+      - type: source
+        url: https://popl21.sigplan.org/committee/POPL-2021-research-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 258
+          accepted: 61
+    committees:
+      program:
+        - name: Azadeh Farzan
+          role: chair
+          affiliation: University of Toronto
+        - name: Parosh Aziz Abdulla
+          affiliation: Uppsala University, Sweden
+        - name: Umut A. Acar
+          affiliation: Carnegie Mellon University
+        - name: Nada Amin
+          affiliation: Harvard University
+        - name: Mohamed Faouzi Atig
+          affiliation: Uppsala University, Sweden
+        - name: Mark Batty
+          affiliation: University of Kent
+        - name: Josh Berdine
+          affiliation: Facebook
+        - name: Annette Bieniusa
+          affiliation: Technische Universität Kaiserslautern
+        - name: Ahmed Bouajjani
+          affiliation: IRIF, Université Paris Diderot
+        - name: William J. Bowman
+          affiliation: University of British Columbia
+        - name: Pavol Cerny
+          affiliation: TU Wien
+        - name: Sheng Chen
+          affiliation: University of Louisiana at Lafayette
+        - name: Adam Chlipala
+          affiliation: Massachusetts Institute of Technology
+        - name: Ravi Chugh
+          affiliation: University of Chicago
+        - name: Loris D'Antoni
+          affiliation: University of Wisconsin-Madison, USA
+        - name: Marco Gaboardi
+          affiliation: Boston University
+        - name: Pierre Ganty
+          affiliation: IMDEA Software Institute, Spain
+        - name: Deepak Garg
+          affiliation: Max Planck Institute for Software Systems
+        - name: Laure Gonnord
+          affiliation: University of Lyon & LIP, France
+        - name: Ichiro Hasuo
+          affiliation: National Institute of Informatics, Japan
+        - name: Matthias Heizmann
+          affiliation: University of Freiburg, Germany
+        - name: Bart Jacobs
+          affiliation: imec-DistriNet, Dept. CS, KU Leuven
+        - name: Somesh Jha
+          affiliation: University of Wisconsin, Madison
+        - name: Jeehoon Kang
+          affiliation: KAIST
+        - name: Zachary Kincaid
+          affiliation: Princeton University, USA
+        - name: Naoki Kobayashi
+          affiliation: University of Tokyo, Japan
+        - name: Laura Kovacs
+          affiliation: Vienna University of Technology (TU Wien)
+        - name: Dexter Kozen
+          affiliation: Cornell University
+        - name: Rupak Majumdar
+          affiliation: MPI-SWS
+        - name: Luc Maranget
+          affiliation: Inria Paris
+        - name: Roland Meyer
+          affiliation: TU Braunschweig
+        - name: David Monniaux
+          affiliation: Grenoble Alps University / CNRS / Grenoble INP / VERIMAG
+        - name: Kedar Namjoshi
+          affiliation: Nokia Bell Labs
+        - name: Andreas Pavlogiannis
+          affiliation: Aarhus University
+        - name: Simon Peyton Jones
+          affiliation: Microsoft, UK
+        - name: Frank Pfenning
+          affiliation: Carnegie Mellon University, USA
+        - name: Nadia Polikarpova
+          affiliation: University of California at San Diego
+        - name: Arjun Radhakrishna
+          affiliation: Microsoft
+        - name: Aseem Rastogi
+          affiliation: Microsoft Research
+        - name: Sriram Sankaranarayanan
+          affiliation: University of Colorado, Boulder
+        - name: Alan Schmitt
+          affiliation: Inria
+        - name: Taro Sekiyama
+          affiliation: National Institute of Informatics
+        - name: Zhong Shao
+          affiliation: Yale University
+        - name: Rahul Sharma
+          affiliation: Microsoft Research
+        - name: Rishabh Singh
+          affiliation: Google Brain
+        - name: Ana Sokolova
+          affiliation: University of Salzburg
+        - name: Matthieu Sozeau
+          affiliation: Inria
+        - name: Viktor Vafeiadis
+          affiliation: MPI-SWS
+        - name: David Van Horn
+          affiliation: University of Maryland, USA
+        - name: Nobuko Yoshida
+          affiliation: Imperial College London
+        - name: Santiago Zanella-Béguelin
+          affiliation: Microsoft Research, Cambridge
+        - name: Damien Zufferey
+          affiliation: MPI-SWS
+  2022:
+    when:
+      start: 2022-01-19
+      end: 2022-01-21
+    location: Philadelphia, Pennsylvania, USA
+    links:
+      - type: website
+        url: https://popl22.sigplan.org/
+      - type: proceedings
+        url: https://dl.acm.org/toc/pacmpl/2022/6/POPL
+      - type: source
+        url: https://popl22.sigplan.org/committee/POPL-2022-popl-research-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 286
+          accepted: 65
+    committees:
+      program:
+        - name: Hongseok Yang
+          role: chair
+          affiliation: KAIST
+        - name: Michael D. Adams
+          affiliation: University of Michigan
+        - name: Amal Ahmed
+          affiliation: Northeastern University, USA
+        - name: Robert Atkey
+          affiliation: University of Strathclyde
+        - name: Sandrine Blazy
+          affiliation: Univ Rennes, IRISA
+        - name: David Broman
+          affiliation: KTH
+        - name: Michael Carbin
+          affiliation: Massachusetts Institute of Technology
+        - name: Alvin Cheung
+          affiliation: University of California, Berkeley
+        - name: Wei-Ngan Chin
+          affiliation: National University of Singapore
+        - name: Pierre Clairambault
+          affiliation: CNRS & ENS Lyon
+        - name: Christos Dimoulas
+          affiliation: PLT @ Northwestern University
+        - name: Michael Emmi
+          affiliation: Amazon Web Services
+        - name: Ronald Garcia
+          affiliation: University of British Columbia
+        - name: Radu Grigore
+          affiliation: Facebook
+        - name: Ronghui Gu
+          affiliation: Columbia University
+        - name: Matthew Hague
+          affiliation: Royal Holloway University of London
+        - name: Kihong Heo
+          affiliation: KAIST
+        - name: Ralf Hinze
+          affiliation: Technische Universität Kaiserslautern
+        - name: Jan Hoffmann
+          affiliation: Carnegie Mellon University
+        - name: Justin Hsu
+          affiliation: Cornell University
+        - name: Atsushi Igarashi
+          affiliation: Kyoto University, Japan
+        - name: Ranjit Jhala
+          affiliation: University of California at San Diego
+        - name: Benjamin Lucien Kaminski
+          affiliation: Saarland University and University College London
+        - name: Shin-ya Katsumata
+          affiliation: National Institute of Informatics
+        - name: Alex Kavvos
+          affiliation: University of Bristol
+        - name: Andrew Kennedy
+          affiliation: Facebook London
+        - name: Neel Krishnaswami
+          affiliation: University of Cambridge
+        - name: Ori Lahav
+          affiliation: Tel Aviv University
+        - name: Leonidas Lampropoulos
+          affiliation: University of Maryland, College Park
+        - name: Woosuk Lee
+          affiliation: Hanyang University
+        - name: Hongjin Liang
+          affiliation: Nanjing University
+        - name: Anthony Widjaja Lin
+          affiliation: TU Kaiserslautern; MPI-SWS
+        - name: Fan Long
+          affiliation: University of Toronto, Canada
+        - name: P. Madhusudan
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Kenneth L. McMillan
+          affiliation: University of Texas at Austin
+        - name: J. Garrett Morris
+          affiliation: The University of Iowa
+        - name: Koko Muroya
+          affiliation: RIMS, Kyoto University
+        - name: C.-H. Luke Ong
+          affiliation: University of Oxford
+        - name: Pavel Panchekha
+          affiliation: University of Utah
+        - name: Matthew J. Parkinson
+          affiliation: Microsoft Research, UK
+        - name: François Pottier
+          affiliation: Inria
+        - name: Philipp Ruemmer
+          affiliation: Uppsala University
+        - name: Chung-chieh Shan
+          affiliation: Indiana University, USA
+        - name: Filip Sieczkowski
+          affiliation: University of Wrocław
+        - name: Bas Spitters
+          affiliation: Aarhus University
+        - name: Sam Staton
+          affiliation: University of Oxford
+        - name: Kohei Suenaga
+          affiliation: Graduate School of Informatics, Kyoto University
+        - name: Tachio Terauchi
+          affiliation: Waseda University
+        - name: Aditya V. Thakur
+          affiliation: University of California at Davis
+        - name: Caterina Urban
+          affiliation: Inria & École Normale Supérieure | Université PSL
+        - name: Niki Vazou
+          affiliation: IMDEA Software Institute
+        - name: Dimitrios Vytiniotis
+          affiliation: DeepMind
+        - name: John Wickerson
+          affiliation: Imperial College London
+        - name: James R. Wilcox
+          affiliation: Certora
+        - name: Nicolas Wu
+          affiliation: Imperial College London
+        - name: Qirun Zhang
+          affiliation: Georgia Institute of Technology
+  2023:
+    when:
+      start: 2023-01-18
+      end: 2023-01-20
+    location: Boston, Massachusetts, USA
+    links:
+      - type: website
+        url: https://popl23.sigplan.org/
+      - type: proceedings
+        url: https://dl.acm.org/toc/pacmpl/2023/7/POPL
+      - type: source
+        url: https://popl23.sigplan.org/committee/POPL-2023-popl-research-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 275
+          accepted: 74
+    committees:
+      program:
+        - name: Amal Ahmed
+          role: chair
+          affiliation: Northeastern University, USA
+        - name: Robert Bruce Findler
+          role: associate chair
+          affiliation: Northwestern University
+        - name: Deepak Garg
+          role: associate chair
+          affiliation: MPI-SWS
+        - name: François Pottier
+          role: associate chair
+          affiliation: Inria
+        - name: Andreas Abel
+          affiliation: Gothenburg University
+        - name: Nada Amin
+          affiliation: Harvard University
+        - name: Stephanie Balzer
+          affiliation: Carnegie Mellon University
+        - name: Josh Berdine
+          affiliation: Meta
+        - name: Karthikeyan Bhargavan
+          affiliation: Inria, France
+        - name: Giuseppe Castagna
+          affiliation: CNRS; Université de Paris
+        - name: Tej Chajed
+          affiliation: VMware Research
+        - name: Arthur Charguéraud
+          affiliation: Inria; Université de Strasbourg; CNRS; ICube
+        - name: Koen Claessen
+          affiliation: Chalmers University of Technology
+        - name: Loris D'Antoni
+          affiliation: University of Wisconsin-Madison
+        - name: Ugo Dal Lago
+          affiliation: University of Bologna; Inria
+        - name: Mila Dalla Preda
+          affiliation: University of Verona
+        - name: Ornela Dardha
+          affiliation: University of Glasgow
+        - name: Benjamin Delaware
+          affiliation: Purdue University
+        - name: Alastair F. Donaldson
+          affiliation: Imperial College London; Google
+        - name: Richard A. Eisenberg
+          affiliation: Jane Street
+        - name: Constantin Enea
+          affiliation: Ecole Polytechnique / LIX / CNRS
+        - name: Michael Greenberg
+          affiliation: Stevens Institute of Technology
+        - name: Ichiro Hasuo
+          affiliation: National Institute of Informatics, Japan
+        - name: Hugo Herbelin
+          affiliation: Inria
+        - name: Zhenjiang Hu
+          affiliation: Peking University
+        - name: Suresh Jagannathan
+          affiliation: Purdue University
+        - name: Alan Jeffrey
+          affiliation: Roblox
+        - name: Patricia Johann
+          affiliation: Appalachian State University
+        - name: Jacques-Henri Jourdan
+          affiliation: CNR, LMF
+        - name: Ralf Jung
+          affiliation: ETH Zürich
+        - name: Ohad Kammar
+          affiliation: University of Edinburgh
+        - name: Joost-Pieter Katoen
+          affiliation: RWTH Aachen University
+        - name: Ekaterina Komendantskaya
+          affiliation: Heriot-Watt University, UK
+        - name: Laura Kovacs
+          affiliation: Vienna University of Technology (TU Wien)
+        - name: Robbert Krebbers
+          affiliation: Radboud University Nijmegen
+        - name: Lindsey Kuper
+          affiliation: University of California at Santa Cruz
+        - name: Akash Lal
+          affiliation: Microsoft Research
+        - name: Xavier Leroy
+          affiliation: Collège de France
+        - name: Mohsen Lesani
+          affiliation: University of California at Riverside
+        - name: Daniel R. Licata
+          affiliation: Wesleyan University
+        - name: Matteo Maffei
+          affiliation: TU Wien
+        - name: Isabella Mastroeni
+          affiliation: University of Verona, Italy
+        - name: Christoph Matheja
+          affiliation: DTU
+        - name: Umang Mathur
+          affiliation: National University of Singapore
+        - name: Todd Millstein
+          affiliation: University of California at Los Angeles
+        - name: Andrzej Murawski
+          affiliation: University of Oxford
+        - name: Santosh Nagarakatte
+          affiliation: Rutgers University
+        - name: Aleksandar Nanevski
+          affiliation: IMDEA Software Institute
+        - name: David Naumann
+          affiliation: Stevens Institute of Technology
+        - name: Dominic Orchard
+          affiliation: University of Kent, UK
+        - name: Klaus Ostermann
+          affiliation: University of Tübingen
+        - name: Oded Padon
+          affiliation: VMware Research
+        - name: Michele Pagani
+          affiliation: IRIF - Université de Paris Cité
+        - name: Marco Patrignani
+          affiliation: University of Trento
+        - name: David Pichardie
+          affiliation: Meta
+        - name: Brigitte Pientka
+          affiliation: McGill University
+        - name: Benjamin C. Pierce
+          affiliation: University of Pennsylvania
+        - name: Clément Pit-Claudel
+          affiliation: EPFL
+        - name: Andreas Podelski
+          affiliation: University of Freiburg
+        - name: Nadia Polikarpova
+          affiliation: University of California at San Diego
+        - name: Damien Pous
+          affiliation: CNRS
+        - name: Christopher Pulte
+          affiliation: University of Cambridge
+        - name: Corina S. Păsăreanu
+          affiliation: Carnegie Mellon University
+        - name: Azalea Raad
+          affiliation: Imperial College London
+        - name: Robert Rand
+          affiliation: University of Chicago
+        - name: Noam Rinetzky
+          affiliation: Tel Aviv University
+        - name: Amr Sabry
+          affiliation: Indiana University
+        - name: Malavika Samak
+          affiliation: CSAIL, MIT
+        - name: Taro Sekiyama
+          affiliation: National Institute of Informatics
+        - name: Jonathan Sterling
+          affiliation: Aarhus University
+        - name: Aaron Stump
+          affiliation: University of Iowa
+        - name: Eijiro Sumii
+          affiliation: Tohoku University
+        - name: Nicolas Tabareau
+          affiliation: Inria
+        - name: Éric Tanter
+          affiliation: University of Chile
+        - name: Joseph Tassarotti
+          affiliation: NYU
+        - name: Sam Tobin-Hochstadt
+          affiliation: Indiana University
+        - name: Andrew Tolmach
+          affiliation: Portland State University
+        - name: Marco Vassena
+          affiliation: Utrecht University
+        - name: David Walker
+          affiliation: Princeton University
+        - name: Conrad Watt
+          affiliation: University of Cambridge
+        - name: Théo Winterhalter
+          affiliation: INRIA Saclay
+        - name: Ningning Xie
+          affiliation: University of Toronto
+        - name: Francesco Zappa Nardelli
+          affiliation: Meta
+        - name: Elena Zucca
+          affiliation: University of Genoa
+  2024:
+    when:
+      start: 2024-01-17
+      end: 2024-01-19
+    location: London, United Kingdom
+    notes:
+      - The editors report 326 submissions, of which 314 advanced to full review.
+    links:
+      - type: website
+        url: https://popl24.sigplan.org/
+      - type: proceedings
+        url: https://dl.acm.org/toc/pacmpl/2024/8/POPL
+      - type: source
+        url: https://popl24.sigplan.org/committee/POPL-2024-popl-research-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 326
+          accepted: 93
+        breakdown:
+          - label: submissions sent to full review
+            count: 314
+    committees:
+      program:
+        - name: Derek Dreyer
+          role: chair
+          affiliation: MPI-SWS
+        - name: Alastair F. Donaldson
+          role: associate chair
+          affiliation: Imperial College London
+        - name: Alexandra Silva
+          role: associate chair
+          affiliation: Cornell University
+        - name: Emina Torlak
+          role: associate chair
+          affiliation: Amazon Web Services, USA
+        - name: Steve Zdancewic
+          role: associate chair
+          affiliation: University of Pennsylvania
+        - name: Ahmed Bouajjani
+          affiliation: IRIF, Université Paris Diderot
+        - name: Alejandro Aguirre
+          affiliation: Aarhus University
+        - name: Alexey Gotsman
+          affiliation: IMDEA Software Institute
+        - name: Amin Timany
+          affiliation: Aarhus University
+        - name: Andreas Pavlogiannis
+          affiliation: Aarhus University
+        - name: Andrei Popescu
+          affiliation: University of Sheffield
+        - name: Andrew K. Hirsch
+          affiliation: University at Buffalo, SUNY
+        - name: Andrew M. Pitts
+          affiliation: University of Cambridge
+        - name: Andrew W. Appel
+          affiliation: Princeton University
+        - name: Ankush Das
+          affiliation: Amazon
+        - name: Anton Podkopaev
+          affiliation: JetBrains Research, Constructor University
+        - name: Arjun Radhakrishna
+          affiliation: Microsoft
+        - name: Assia Mahboubi
+          affiliation: INRIA
+        - name: Aws Albarghouthi
+          affiliation: University of Wisconsin-Madison
+        - name: Aymeric Fromherz
+          affiliation: Inria
+        - name: Ben L. Titzer
+          affiliation: Carnegie Mellon University
+        - name: Bernd Finkbeiner
+          affiliation: CISPA Helmholtz Center for Information Security
+        - name: Cameron Freer
+          affiliation: Massachusetts Institute of Technology
+        - name: Carla Ferreira
+          affiliation: NOVA University Lisbon
+        - name: Carlo Angiuli
+          affiliation: Indiana University
+        - name: Casper Bach
+          affiliation: Delft University of Technology
+        - name: Cătălin Hriţcu
+          affiliation: MPI-SP
+        - name: Christine Rizkallah
+          affiliation: University of Melbourne
+        - name: Colin S. Gordon
+          affiliation: Drexel University
+        - name: Dariusz Biernacki
+          affiliation: University of Wrocław
+        - name: Denis Merigoux
+          affiliation: INRIA
+        - name: Dominique Devriese
+          affiliation: KU Leuven
+        - name: Emanuele D'Osualdo
+          affiliation: MPI-SWS
+        - name: Francesco Gavazzo
+          affiliation: University of Pisa, Italy
+        - name: Fraser Brown
+          affiliation: CMU
+        - name: Fritz Henglein
+          affiliation: Department of Computer Science, University of Copenhagen (DIKU) and Deon Digital
+        - name: Gagandeep Singh
+          affiliation: University of Illinois at Urbana-Champaign; VMware Research
+        - name: Georg Zetzsche
+          affiliation: MPI-SWS
+        - name: Gregory Malecha
+          affiliation: BedRock Systems
+        - name: Guilhème Jaber
+          affiliation: Nantes Université
+        - name: Hila Peleg
+          affiliation: Technion
+        - name: Hiroshi Unno
+          affiliation: University of Tsukuba
+        - name: James Riely
+          affiliation: DePaul University
+        - name: Jean Pichon-Pharabod
+          affiliation: Aarhus University
+        - name: Jeehoon Kang
+          affiliation: KAIST
+        - name: Jennifer Paykin
+          affiliation: Intel Labs
+        - name: Jeremy G. Siek
+          affiliation: Indiana University, USA
+        - name: Jonathan Immanuel Brachthäuser
+          affiliation: University of Tübingen
+        - name: Jonathan Protzenko
+          affiliation: Microsoft Research, Redmond
+        - name: Jules Villard
+          affiliation: Meta
+        - name: Kathrin Stark
+          affiliation: Heriot-Watt University
+        - name: KC Sivaramakrishnan
+          affiliation: Tarides; IIT Madras
+        - name: Kristina Sojakova
+          affiliation: Inria
+        - name: Limin Jia
+          affiliation: Carnegie Mellon University
+        - name: Mae Milano
+          affiliation: Princeton University
+        - name: Max S. New
+          affiliation: University of Michigan
+        - name: Max Willsey
+          affiliation: UC Berkeley
+        - name: Michael Hicks
+          affiliation: Amazon Web Services and the University of Maryland
+        - name: Neil Julien Ross
+          affiliation: Dalhousie University
+        - name: Nick Benton
+          affiliation: Meta
+        - name: Nikos Tzevelekos
+          affiliation: Queen Mary University of London
+        - name: Peter Müller
+          affiliation: ETH Zurich
+        - name: Peter Sewell
+          affiliation: University of Cambridge
+        - name: Pierre-Marie Pédrot
+          affiliation: INRIA
+        - name: Roberto Giacobazzi
+          affiliation: University of Arizona
+        - name: Rodolphe Lepigre
+          affiliation: BedRock Systems
+        - name: Ronald Garcia
+          affiliation: University of British Columbia
+        - name: Satnam Singh
+          affiliation: Groq
+        - name: Simon Peyton Jones
+          affiliation: Epic Games
+        - name: Soham Chakraborty
+          affiliation: TU Delft
+        - name: Sophia Drossopoulou
+          affiliation: Imperial College London
+        - name: Sriram Rajamani
+          affiliation: Microsoft Research
+        - name: Stefan K. Muller
+          affiliation: Illinois Institute of Technology
+        - name: Stephen Dolan
+          affiliation: Jane Street
+        - name: Steven Ramsay
+          affiliation: University of Bristol
+        - name: Suguman Bansal
+          affiliation: Georgia Institute of Technology, USA
+        - name: Sukyoung Ryu
+          affiliation: KAIST
+        - name: Susmit Sarkar
+          affiliation: University of St. Andrews
+        - name: Talia Ringer
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Thomas Reps
+          affiliation: University of Wisconsin-Madison
+        - name: Thomas Wies
+          affiliation: New York University
+        - name: Tiark Rompf
+          affiliation: Purdue University
+        - name: Ulf Norell
+          affiliation: Gothenburg University
+        - name: William Mansky
+          affiliation: University of Illinois Chicago
+        - name: Xiaodi Wu
+          affiliation: University of Maryland
+        - name: Xiaokang Qiu
+          affiliation: Purdue University
+        - name: Xinyu Feng
+          affiliation: Nanjing University & Huawei
+        - name: Yannick Zakowski
+          affiliation: Inria
+        - name: Yizhou Zhang
+          affiliation: University of Waterloo
+        - name: Zachary Kincaid
+          affiliation: Princeton University
+  2025:
+    when:
+      start: 2025-01-22
+      end: 2025-01-24
+    location: Denver, Colorado, USA
+    notes:
+      - One of the 80 conditionally accepted papers was withdrawn. The proceedings published 79.
+    links:
+      - type: website
+        url: https://popl25.sigplan.org/
+      - type: proceedings
+        url: https://dl.acm.org/toc/pacmpl/2025/9/POPL
+      - type: source
+        url: https://popl25.sigplan.org/committee/POPL-2025-popl-research-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 298
+          accepted: 79
+        breakdown:
+          - label: conditionally accepted
+            count: 80
+    committees:
+      program:
+        - name: Armando Solar-Lezama
+          role: chair
+          affiliation: Massachusetts Institute of Technology
+        - name: Zachary Kincaid
+          role: associate chair
+          affiliation: Princeton University
+        - name: Xavier Leroy
+          role: associate chair
+          affiliation: Collège de France
+        - name: Ruzica Piskac
+          role: associate chair
+          affiliation: Yale University
+        - name: Nadia Polikarpova
+          role: associate chair
+          affiliation: University of California at San Diego
+        - name: Sharon Shoham
+          role: associate chair
+          affiliation: Tel Aviv University
+        - name: Robert Atkey
+          affiliation: University of Strathclyde
+        - name: Arthur Azevedo de Amorim
+          affiliation: Rochester Institute of Technology, USA
+        - name: Sorav Bansal
+          affiliation: IIT Delhi and CompilerAI Labs
+        - name: Ryan Beckett
+          affiliation: Microsoft Research, USA
+        - name: Filippo Bonchi
+          affiliation: University of Pisa
+        - name: Oliver Bračevac
+          affiliation: EPFL, LAMP
+        - name: Satish Chandra
+          affiliation: Google, Inc
+        - name: Sarah E. Chasins
+          affiliation: University of California at Berkeley
+        - name: Sheng Chen
+          affiliation: University of Louisiana at Lafayette
+        - name: James Cheney
+          affiliation: University of Edinburgh
+        - name: Pierre Clairambault
+          affiliation: CNRS & LIS, Aix-Marseille Université
+        - name: Adam Chlipala
+          affiliation: Massachusetts Institute of Technology
+        - name: Albert Cohen
+          affiliation: Google DeepMind
+        - name: David Darais
+          affiliation: Galois
+        - name: Christos Dimoulas
+          affiliation: Northwestern University
+        - name: Michael Emmi
+          affiliation: Amazon Web Services
+        - name: Mohamed Faouzi Atig
+          affiliation: Uppsala University, Sweden
+        - name: Azadeh Farzan
+          affiliation: University of Toronto
+        - name: Cormac Flanagan
+          affiliation: University of California at Santa Cruz
+        - name: Jeffrey S. Foster
+          affiliation: Tufts University
+        - name: Timon Gehr
+          affiliation: ETH Zurich
+        - name: Roberta Gori
+          affiliation: Diaprtimento di Informatica, Universita' di Pisa, Italy
+        - name: Neville Grech
+          affiliation: Dedaub Limited
+        - name: Philipp Haller
+          affiliation: KTH Royal Institute of Technology
+        - name: Jan Hoffmann
+          affiliation: Carnegie Mellon University
+        - name: Steven Holtzen
+          affiliation: Northeastern University
+        - name: Justin Hsu
+          affiliation: Cornell University
+        - name: Gowtham Kaki
+          affiliation: University of Colorado at Boulder
+        - name: Benjamin Lucien Kaminski
+          affiliation: Saarland University; University College London
+        - name: Artem Khyzha
+          affiliation: Arm Ltd
+        - name: Fredrik Kjolstad
+          affiliation: Stanford University
+        - name: Hsiang-Shang ‘Josh’ Ko
+          affiliation: Institute of Information Science, Academia Sinica
+        - name: Naoki Kobayashi
+          affiliation: University of Tokyo
+        - name: Eric Koskinen
+          affiliation: Stevens Institute of Technology
+        - name: Leonidas Lampropoulos
+          affiliation: University of Maryland, College Park
+        - name: Woosuk Lee
+          affiliation: Hanyang University
+        - name: Yao Li
+          affiliation: Portland State University
+        - name: P. Madhusudan
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Darko Marinov
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Roland Meyer
+          affiliation: TU Braunschweig
+        - name: David Monniaux
+          affiliation: CNRS
+        - name: J. Garrett Morris
+          affiliation: University of Iowa
+        - name: Magnus O. Myreen
+          affiliation: Chalmers University of Technology
+        - name: Hakjoo Oh
+          affiliation: Korea University
+        - name: Cyrus Omar
+          affiliation: University of Michigan
+        - name: Jens Palsberg
+          affiliation: University of California, Los Angeles (UCLA)
+        - name: Pavel Panchekha
+          affiliation: University of Utah
+        - name: Matthew J. Parkinson
+          affiliation: Microsoft Azure Research
+        - name: Frank Pfenning
+          affiliation: Carnegie Mellon University, USA
+        - name: Lauren Pick
+          affiliation: UC Berkeley and UW-Madison
+        - name: Clément Pit-Claudel
+          affiliation: EPFL
+        - name: Shaz Qadeer
+          affiliation: Meta, Inc
+        - name: Mukund Raghothaman
+          affiliation: University of Southern California
+        - name: Tahina Ramananandro
+          affiliation: Microsoft Research
+        - name: Xavier Rival
+          affiliation: Inria; ENS; CNRS; PSL University
+        - name: Grigore Roşu
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Feras Saad
+          affiliation: Carnegie Mellon University
+        - name: José Fragoso Santos
+          affiliation: INESC-ID/Instituto Superior Técnico, Portugal
+        - name: Chung-chieh Shan
+          affiliation: Indiana University
+        - name: Zhong Shao
+          affiliation: Yale University
+        - name: Tachio Terauchi
+          affiliation: Waseda University
+        - name: Aditya V. Thakur
+          affiliation: University of California at Davis
+        - name: Caterina Urban
+          affiliation: Inria - École Normale Supérieure
+        - name: Viktor Vafeiadis
+          affiliation: MPI-SWS
+        - name: Matthijs Vákár
+          affiliation: Utrecht University
+        - name: Gabriele Vanoni
+          affiliation: IRIF, Université Paris Cité
+        - name: Vasco T. Vasconcelos
+          affiliation: LASIGE, University of Lisbon
+        - name: Margus Veanes
+          affiliation: Microsoft Research
+        - name: Dimitrios Vytiniotis
+          affiliation: Google DeepMind
+        - name: Philip Wadler
+          affiliation: University of Edinburgh
+        - name: Xinyu Wang
+          affiliation: University of Michigan
+        - name: Peisen Yao
+          affiliation: Zhejiang University
+        - name: Mingsheng Ying
+          affiliation: Institute of Software at Chinese Academy of Sciences; Tsinghua University
+        - name: Vladimir Zamdzhiev
+          affiliation: Inria
+        - name: Danfeng Zhang
+          affiliation: Duke University
+        - name: Damien Zufferey
+          affiliation: SonarSource
+  2026:
+    when:
+      start: 2026-01-14
+      end: 2026-01-16
+    location: Rennes, France
+    links:
+      - type: website
+        url: https://popl26.sigplan.org/
+      - type: proceedings
+        url: https://dl.acm.org/toc/pacmpl/2026/10/POPL
+      - type: source
+        url: https://popl26.sigplan.org/committee/POPL-2026-popl-research-papers-program-committee
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 371
+          accepted: 91
+    committees:
+      program:
+        - name: Suresh Jagannathan
+          role: chair
+          affiliation: Purdue University
+        - name: Colin S. Gordon
+          role: associate chair
+          affiliation: Drexel University
+        - name: Laura Kovacs
+          role: associate chair
+          affiliation: Vienna University of Technology (TU Wien)
+        - name: Robbert Krebbers
+          role: associate chair
+          affiliation: Radboud University Nijmegen
+        - name: Sam Staton
+          role: associate chair
+          affiliation: University of Oxford
+        - name: Stephanie Weirich
+          role: associate chair
+          affiliation: University of Pennsylvania
+        - name: Matthew Amy
+          affiliation: Simon Fraser University
+        - name: Stephanie Balzer
+          affiliation: Carnegie Mellon University
+        - name: Rose Bohrer
+          affiliation: National Institute of Advanced Industrial Science and Technology (AIST), Japan
+        - name: Marco Campion
+          affiliation: Inria Paris - ENS - Université PSL
+        - name: Mila Dalla Preda
+          affiliation: University of Verona
+        - name: Ornela Dardha
+          affiliation: University of Glasgow
+        - name: Valeria de Paiva
+          affiliation: Topos Institute
+        - name: Rayna Dimitrova
+          affiliation: CISPA Helmholtz Center for Information Security
+        - name: Paulo Emílio de Vilhena
+          affiliation: Imperial College London
+        - name: Constantin Enea
+          affiliation: LIX, CNRS, Ecole Polytechnique
+        - name: Nathanaël Fijalkow
+          affiliation: CNRS, LaBRI, University of Bordeaux
+        - name: Zhoulai Fu
+          affiliation: State University of New York, Korea
+        - name: Marco Gaboardi
+          affiliation: Boston University
+        - name: Sergey Goncharov
+          affiliation: University of Birmingham
+        - name: Arie Gurfinkel
+          affiliation: University of Waterloo
+        - name: Matthew Hague
+          affiliation: Royal Holloway University of London
+        - name: Graham Hutton
+          affiliation: University of Nottingham
+        - name: Zhenjiang Hu
+          affiliation: Peking University
+        - name: Eddie Jones
+          affiliation: University of Bristol
+        - name: Vikash K. Mansinghka
+          affiliation: Massachusetts Institute of Technology
+        - name: Jonas Kastberg Hinrichsen
+          affiliation: Aalborg University
+        - name: Delia Kesner
+          affiliation: Université Paris Cité - CNRS - IRIF
+        - name: Michalis Kokologiannakis
+          affiliation: ETH Zurich
+        - name: Ekaterina Komendantskaya
+          affiliation: Heriot-Watt University and Southampton University
+        - name: Ambroise Lafont
+          affiliation: Ecole Polytechnique
+        - name: Ori Lahav
+          affiliation: Tel Aviv University
+        - name: Wonyeol Lee
+          affiliation: POSTECH
+        - name: Kenji Maillard
+          affiliation: Inria
+        - name: Chris Martens
+          affiliation: Northeastern University
+        - name: Christoph Matheja
+          affiliation: DTU
+        - name: Kayvan Memarian
+          affiliation: University of Cambridge
+        - name: Markus Müller-Olm
+          affiliation: University of Münster
+        - name: Adithya Murali
+          affiliation: University of Wisconsin
+        - name: Aleksandar Nanevski
+          affiliation: IMDEA Software Institute
+        - name: Kim Nguyễn
+          affiliation: Université Paris-Saclay
+        - name: Andreas Nuyts
+          affiliation: KU Leuven, Belgium
+        - name: Klaus Ostermann
+          affiliation: University of Tübingen
+        - name: Michele Pagani
+          affiliation: ENS Lyon
+        - name: Lionel Parreaux
+          affiliation: Hong Kong University of Science and Technology
+        - name: Marco Patrignani
+          affiliation: University of Trento
+        - name: Andreas Podelski
+          affiliation: University of Freiburg
+        - name: Daniel R. Licata
+          affiliation: Wesleyan University
+        - name: Paige Randall North
+          affiliation: Utrecht University
+        - name: Corina S. Păsăreanu
+          affiliation: Carnegie Mellon University
+        - name: Ramanathan S. Thinniyam
+          affiliation: Uppsala University
+        - name: Amr Sabry
+          affiliation: Indiana University
+        - name: Michael Sammler
+          affiliation: Institute of Science and Technology Austria
+        - name: David Sanan
+          affiliation: Singapore Institute of Technology
+        - name: Ryosuke Sato
+          affiliation: Tokyo University of Agriculture and Technology
+        - name: Gabriel Scherer
+          affiliation: Université Paris Cité - Inria - CNRS
+        - name: Shankaranarayanan Krishna
+          affiliation: IIT Bombay
+        - name: Mahsa Shirmohammadi
+          affiliation: CNRS
+        - name: Filip Sieczkowski
+          affiliation: Heriot-Watt University
+        - name: Matthieu Sozeau
+          affiliation: Inria
+        - name: Leo Stefanesco
+          affiliation: University of Cambridge
+        - name: Éric Tanter
+          affiliation: University of Chile
+        - name: Runzhou Tao
+          affiliation: University of Maryland, College Park
+        - name: Joseph Tassarotti
+          affiliation: New York University
+        - name: Laura Titolo
+          affiliation: Code Metal
+        - name: Dmitriy Traytel
+          affiliation: University of Copenhagen
+        - name: Takeshi Tsukada
+          affiliation: Chiba University
+        - name: David Van Horn
+          affiliation: University of Maryland
+        - name: Marco Vassena
+          affiliation: Utrecht University
+        - name: Mahesh Viswanathan
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Chao Wang
+          affiliation: University of Southern California
+        - name: Di Wang
+          affiliation: Peking University
+        - name: Yuepeng Wang
+          affiliation: Simon Fraser University
+        - name: Yuting Wang
+          affiliation: Shanghai Jiao Tong University
+        - name: John Wickerson
+          affiliation: Imperial College London
+        - name: Théo Winterhalter
+          affiliation: INRIA
+        - name: James Worrell
+          affiliation: University of Oxford
+        - name: Nicolas Wu
+          affiliation: Imperial College London
+        - name: Jeremy Yallop
+          affiliation: University of Cambridge
+        - name: Qianchuan Ye
+          affiliation: University at Buffalo, SUNY
+        - name: Nobuko Yoshida
+          affiliation: University of Oxford
+        - name: Qirun Zhang
+          affiliation: Georgia Institute of Technology
+        - name: Elena Zucca
+          affiliation: University of Genoa
+  2027:
+    when:
+      start: 2027-01-13
+      end: 2027-01-15
+    location: Mexico City, Mexico
+    deadlines:
+      - milestone: submission
+        deliverable: paper
+        at: 2026-07-09T23:59:00-12:00
+      - milestone: notification
+        at: 2026-10-05
+        notes:
+          - Initial decision
+      - milestone: notification
+        at: 2026-11-09
+        notes:
+          - Final acceptance
+      - milestone: camera-ready
+        at: 2026-11-30
+    links:
+      - type: website
+        url: https://popl27.sigplan.org/
+      - type: cfp
+        url: https://popl27.sigplan.org/track/popl-2027-popl
+      - type: source
+        url: https://popl27.sigplan.org/committee/POPL-2027-popl-research-papers-program-committee
+        label: Program committee
+      - type: source
+        url: https://popl27.sigplan.org/track/POPL-2027-popl-research-papers#event-overview
+        label: Accepted papers
+    counts:
+      submissions:
+        overall:
+          accepted: 108
+    committees:
+      program:
+        - name: Alexander K. Lew
+          affiliation: Yale University
+        - name: Sharon Shoham
+          role: chair
+          affiliation: Tel Aviv University
+        - name: Azadeh Farzan
+          role: associate chair
+          affiliation: University of Toronto
+        - name: Alexandra Silva
+          affiliation: Cornell University
+        - name: Justin Hsu
+          role: associate chair
+          affiliation: Cornell University
+        - name: Alexandre Moine
+          affiliation: New York University
+        - name: Ori Lahav
+          role: associate chair
+          affiliation: Tel Aviv University
+        - name: Amin Timany
+          affiliation: Aarhus University
+        - name: Amir K. Goharshady
+          affiliation: Gran Sasso Science Institute
+        - name: Peter Müller
+          role: associate chair
+          affiliation: ETH Zurich
+        - name: Rayna Dimitrova
+          role: associate chair
+          affiliation: CISPA Helmholtz Center for Information Security
+        - name: Ana Sokolova
+          affiliation: University of Salzburg
+        - name: Andrés Goens
+          affiliation: TU Darmstadt
+        - name: Sam Lindley
+          role: associate chair
+          affiliation: University of Edinburgh
+        - name: Andreas Pavlogiannis
+          affiliation: Aarhus University
+        - name: Andreea Costea
+          affiliation: TU Delft
+        - name: Andrei Popescu
+          affiliation: University of Sheffield
+        - name: Andres Erbsen
+          affiliation: Google & University of Washington
+        - name: Ankush Das
+          affiliation: Boston University
+        - name: Ariel E. Kellison
+          affiliation: Code Metal
+        - name: Atsushi Igarashi
+          affiliation: Kyoto University
+        - name: Aurèle Barrière
+          affiliation: CNRS
+        - name: Azalea Raad
+          affiliation: Imperial College London
+        - name: Ben Greenman
+          affiliation: University of Utah, USA
+        - name: Brandon Hewer
+        - name: Brian Demsky
+          affiliation: University of California at Irvine
+        - name: Brijesh Dongol
+          affiliation: University of Surrey
+        - name: Caleb Stanford
+          affiliation: University of California, Davis
+        - name: Chandrakana Nandi
+          affiliation: Certora; University of Washington
+        - name: Charles Yuan
+          affiliation: University of Wisconsin-Madison
+        - name: Cheng Zhang
+          affiliation: Worcester Polytechnic Institute
+        - name: Chris Heunen
+          affiliation: University of Edinburgh
+        - name: Chung-Kil Hur
+          affiliation: Seoul National University
+        - name: Cinzia Di Giusto
+          affiliation: Université Côte d'Azur; CNRS
+        - name: Conrad Watt
+          affiliation: Nanyang Technological University
+        - name: Cristina Matache
+          affiliation: University of Edinburgh
+        - name: Daan Leijen
+          affiliation: Microsoft Research
+        - name: Dana Drachsler Cohen
+          affiliation: Technion
+        - name: Daniele Nantes Sobrinho
+          affiliation: University of Brasília
+        - name: David Pichardie
+          affiliation: Meta
+        - name: David Walker
+          affiliation: Princeton University
+        - name: Elizabeth Polgreen
+          affiliation: University of Edinburgh
+        - name: Eric Atkinson
+          affiliation: Binghamton University
+        - name: Fan Long
+          affiliation: University of Toronto
+        - name: Farzaneh Derakhshan
+          affiliation: Northwestern University
+        - name: Fei He
+          affiliation: Tsinghua University; Key Laboratory for Information System Security; Beijing National Research Center for Information Science and Technology
+        - name: François Pottier
+          affiliation: Inria
+        - name: Freek Verbeek
+          affiliation: Open Universiteit & Virginia Tech
+        - name: Georg Zetzsche
+          affiliation: MPI-SWS
+        - name: Gilles Barthe
+          affiliation: MPI-SP; IMDEA Software Institute
+        - name: Giuseppe Castagna
+          affiliation: CNRS; Université Paris Cité
+        - name: Guannan Wei
+          affiliation: Tufts University
+        - name: Guido Salvaneschi
+          affiliation: University of St. Gallen
+        - name: Guilhème Jaber
+          affiliation: Nantes Université
+        - name: Hiroshi Unno
+          affiliation: Tohoku University
+        - name: Hongjin Liang
+          affiliation: Nanjing University
+        - name: Jacques Carette
+          affiliation: McMaster University
+        - name: Jay Lim
+          affiliation: University of California - Riverside
+        - name: Joshua Gancher
+          affiliation: Northeastern University
+        - name: Jules Jacobs
+          affiliation: ETH Zurich; Jane Street
+        - name: Julia Belyakova
+          affiliation: Purdue University
+        - name: Kartik Nagar
+          affiliation: IIT Madras
+        - name: Kedar Namjoshi
+          affiliation: Nokia Bell Labs
+        - name: Konstantinos Mamouras
+          affiliation: Rice University
+        - name: Konstantinos Kallas
+          affiliation: University of California, Los Angeles
+        - name: Kwangkeun Yi
+          affiliation: Seoul National University
+        - name: Lars Birkedal
+          affiliation: Aarhus University
+        - name: Li Zhou
+          affiliation: Institute of Software at Chinese Academy of Sciences
+        - name: Liam O'Connor
+          affiliation: Australian National University
+        - name: Limin Jia
+          affiliation: Carnegie Mellon University
+        - name: Liron Cohen
+          affiliation: Ben-Gurion University of the Negev
+        - name: Liyi Li
+          affiliation: Iowa State University
+        - name: Loris D'Antoni
+          affiliation: University of California at San Diego
+        - name: Martin Avanzini
+          affiliation: Inria
+        - name: Matías Toro
+          affiliation: University of Chile
+        - name: Milijana Surbatovich
+          affiliation: University of Maryland at College Park
+        - name: Minki Cho
+          affiliation: FuriosaAI
+        - name: Mohsen Lesani
+          affiliation: University of California at Santa Cruz
+        - name: Nate Foster
+          affiliation: EPFL; Jane Street
+        - name: Ningning Xie
+          affiliation: University of Toronto
+        - name: Parosh Aziz Abdulla
+          affiliation: Uppsala University; Mälardalen University
+        - name: Philipp G. Haselwarter
+          affiliation: Aarhus University
+        - name: Rasmus Ejlers Møgelberg
+          affiliation: IT University of Copenhagen
+        - name: Robert Rand
+          affiliation: University of Chicago
+        - name: Roberto Giacobazzi
+          affiliation: University of Arizona
+        - name: Ronghui Gu
+          affiliation: Columbia University
+        - name: Rupak Majumdar
+          affiliation: MPI-SWS
+        - name: Sam Westrick
+          affiliation: New York University
+        - name: Sebastian Hack
+          affiliation: Saarland University, Saarland Informatics Campus
+        - name: Shachar Itzhaky
+          affiliation: Technion
+        - name: Shin-ya Katsumata
+          affiliation: Kyoto Sangyo University
+        - name: Shuvendu K. Lahiri
+          affiliation: Microsoft Research
+        - name: Silvia Ghilezan
+          affiliation: University of Novi Sad, Mathematical Institute SASA
+        - name: Simon J. Gay
+          affiliation: University of Glasgow, UK
+        - name: Taro Sekiyama
+          affiliation: National Institute of Informatics
+        - name: Todd Millstein
+          affiliation: University of California at Los Angeles
+        - name: Ugo Dal Lago
+          affiliation: University of Bologna & INRIA Sophia Antipolis
+        - name: Victor Nicolet
+          affiliation: Amazon
+        - name: William J. Bowman
+          affiliation: University of British Columbia
+        - name: Yannick Zakowski
+          affiliation: Inria
+        - name: Yingfei Xiong
+          affiliation: Peking University
+        - name: Youyou Cong
+          affiliation: Institute of Science Tokyo
+        - name: Yu Feng
+          affiliation: University of California at Santa Barbara
+        - name: Yu-Fang Chen
+          affiliation: Academia Sinica
+        - name: Yusuke Matsushita
+          affiliation: Kyoto University

@@ -1,9 +1,631 @@
 id: LICS
 acronym: LICS
-title: IEEE Symposium on Logic in Computer Science
+title: ACM/IEEE Symposium on Logic in Computer Science
 topics:
   - theory
 editions:
+  1986:
+    when:
+      start: 1986-06-16
+      end: 1986-06-18
+    location: Cambridge, Massachusetts, USA
+    title: Symposium on Logic in Computer Science
+    links:
+      - type: source
+        url: https://dblp.org/db/conf/lics/lics86.html
+        label: Proceedings bibliography
+      - type: website
+        url: https://lics.siglog.org/archive/1986/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1986
+        label: Committee archive
+    committees:
+      program:
+        - name: R. Boyer
+        - name: W. Damm
+        - name: S. German
+        - name: D. Gries
+        - name: M. Hennessy
+        - name: G. Huet
+        - name: D. Kozen
+        - name: Albert R. Meyer
+          role: chair
+        - name: J. Mitchell
+        - name: R. Parikh
+        - name: G. Plotkin
+        - name: J. Reynolds
+        - name: J. Robinson
+        - name: D. Scott
+        - name: M. Vardi
+        - name: R. Waldinger
+  1987:
+    when:
+      start: 1987-06-22
+      end: 1987-06-25
+    location: Ithaca, New York, USA
+    title: Symposium on Logic in Computer Science
+    links:
+      - type: source
+        url: https://dblp.org/db/conf/lics/lics87.html
+        label: Proceedings bibliography
+      - type: website
+        url: https://lics.siglog.org/archive/1987/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1987
+        label: Committee archive
+    committees:
+      program:
+        - name: David Gries
+          role: chair
+          affiliation: Cornell University
+        - name: Stephen Brookes
+        - name: Luca Cardelli
+        - name: Robert Constable
+        - name: Melvin Fitting
+        - name: Joseph A. Goguen
+        - name: Yuri Gurevich
+        - name: David Harel
+        - name: Jean-Pierre Jouannaud
+        - name: Richard E. Ladner
+        - name: Vladimir Lifschitz
+        - name: Giuseppe Longo
+        - name: Anil Nerode
+        - name: Gordon Plotkin
+        - name: Amir Pnueli
+        - name: Philip Scott
+  1988:
+    when:
+      start: 1988-07-05
+      end: 1988-07-08
+    location: Edinburgh, Scotland, UK
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/203/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1988/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1988
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 43
+    committees:
+      program:
+        - name: Yuri Gurevich
+          role: chair
+          affiliation: University of Michigan
+        - name: M. Dezani
+        - name: J. Halpern
+        - name: G. Huet
+        - name: C.A.R. Hoare
+        - name: P. Kanellakis
+        - name: J.-L. Lassez
+        - name: J. Mitchell
+        - name: R. Platek
+        - name: G. Plotkin
+        - name: S. Rosenschein
+        - name: A. Sistla
+        - name: J. Tiuryn
+        - name: M. Wand
+  1989:
+    when:
+      start: 1989-06-05
+      end: 1989-06-08
+    location: Pacific Grove, California, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/249/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1989/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1989
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 41
+    committees:
+      program:
+        - name: Rohit Parikh
+          role: chair
+          affiliation: City University of New York
+        - name: M. Davis
+        - name: M. Fitting
+        - name: M. Hennessy
+        - name: D. Israel
+        - name: J. Jaffar
+        - name: D. Joseph
+        - name: D. Kapur
+        - name: A. Kfoury
+        - name: P. Kolaitis
+        - name: D. Kozen
+        - name: V. Lifschitz
+        - name: A. Pnueli
+        - name: V. Pratt
+        - name: R. Statman
+  1990:
+    when:
+      start: 1990-06-04
+      end: 1990-06-07
+    location: Philadelphia, Pennsylvania, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/305/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1990/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1990
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 46
+    committees:
+      program:
+        - name: John C. Mitchell
+          role: chair
+          affiliation: Stanford University
+        - name: Krzysztof R. Apt
+        - name: K. Jon Barwise
+        - name: Edmund M. Clarke
+        - name: Stephen A. Cook
+        - name: Susumu Hayashi
+        - name: Paris C. Kanellakis
+        - name: Jean-Pierre Jouannaud
+        - name: Daniel Leivant
+        - name: Ugo Montanari
+        - name: Andrew M. Pitts
+        - name: Erik Sandewall
+        - name: Andre Scedrov
+        - name: Mark E. Stickel
+        - name: Glynn Winskel
+  1991:
+    when:
+      start: 1991-07-15
+      end: 1991-07-18
+    location: Amsterdam, The Netherlands
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/360/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1991/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1991
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 40
+    committees:
+      program:
+        - name: Gilles Kahn
+          role: chair
+        - name: Serge Abiteboul
+        - name: Samson Abramsky
+        - name: Krzysztof R. Apt
+        - name: Jan A. Bergstra
+        - name: Val Breazu-Tannen
+        - name: Samuel R. Buss
+        - name: Robert L. Constable
+        - name: Pierre-Louis Curien
+        - name: Nachum Dershowitz
+        - name: Peter Dybjer
+        - name: Ursula Goltz
+        - name: Giuseppe Longo
+        - name: Grigori Mints
+        - name: Andrew M. Pitts
+        - name: Simona Ronchi della Rocca
+        - name: Masahiko Sato
+        - name: Ehud Y. Shapiro
+        - name: Berhard Steffen
+  1992:
+    when:
+      start: 1992-06-22
+      end: 1992-06-25
+    location: Santa Cruz, California, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/402/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1992/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1992
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 44
+    committees:
+      program:
+        - name: Egon Börger
+          affiliation: U. Pisa
+        - name: Rance Cleaveland
+          affiliation: North Carolina State
+        - name: Stephen A. Cook
+          affiliation: U. Toronto
+        - name: Nachum Dershowitz
+          affiliation: U. Illinois
+        - name: Jean-Yves Girard
+          affiliation: U. Paris 7
+        - name: Rob J. van Glabbeek
+          affiliation: Stanford
+        - name: Susumu Hayashi
+          affiliation: Ryukoku
+        - name: Dominic J. D. Hughes
+          affiliation: U. Glasgow
+        - name: Neil D. Jones
+          affiliation: U. Copenhagen
+        - name: Jean-Louis Lassez
+          affiliation: IBM T.J. Watson Ctr
+        - name: Eugenio Moggi
+          affiliation: U. Genova
+        - name: Anil Nerode
+          affiliation: Cornell
+        - name: Fernando C. N. Pereira
+          affiliation: AT&T Bell Laboratories
+        - name: Andre Scedrov
+          role: chair
+          affiliation: U. Pennsylvania
+        - name: Dana S. Scott
+          affiliation: CMU
+        - name: Andrzej Tarlecki
+          affiliation: Inst. C. S., PAN Warsaw
+        - name: Moshe Y. Vardi
+          affiliation: IBM Almaden Ctr
+  1993:
+    when:
+      start: 1993-06-19
+      end: 1993-06-23
+    location: Montréal, Québec, Canada
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/899/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1993/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1993
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 41
+    committees:
+      program:
+        - name: Martín Abadi
+          affiliation: DEC SRC
+        - name: Samson Abramsky
+          affiliation: Imperial Coll
+        - name: Bard Bloom
+          affiliation: Cornell
+        - name: Peter Clote
+          affiliation: Boston Coll
+        - name: Peter J. Freyd
+          affiliation: Univ. of Pennsylvania
+        - name: David Harel
+          affiliation: Weizmann Inst
+        - name: Kim G. Larsen
+          affiliation: Aalborg Univ
+        - name: Pierre Lescanne
+          affiliation: CRIN and INRIA-Lorraine
+        - name: David A. McAllester
+          affiliation: MIT
+        - name: José Meseguer
+          affiliation: SRI
+        - name: Dale A. Miller
+          affiliation: Univ. of Pennsylvania
+        - name: Yiannis N. Moschovakis
+          affiliation: UCLA
+        - name: Natarajan Shankar
+          affiliation: SRI
+        - name: Carolyn L. Talcott
+          affiliation: Stanford
+        - name: Moshe Y. Vardi
+          affiliation: IBM Almaden
+          role: chair
+        - name: Pierre Wolper
+          affiliation: Univ. of Liege
+  1994:
+    when:
+      start: 1994-07-04
+      end: 1994-07-07
+    location: Paris, France
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/990/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1994/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1994
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 53
+    committees:
+      program:
+        - name: Samson Abramsky
+          affiliation: Imperial Coll
+          role: chair
+        - name: Jean-Jacques Lévy
+          affiliation: INRIA
+        - name: Krzysztof R. Apt
+          affiliation: CWI
+        - name: David A. McAllester
+          affiliation: MIT
+        - name: Harald Ganzinger
+          affiliation: MPI Saarbrucken
+        - name: Prakash Panangaden
+          affiliation: McGill
+        - name: Carl A. Gunter
+          affiliation: Univ. of Pennsylvania
+        - name: Frank Pfenning
+          affiliation: CMU
+        - name: Achim Jung
+          affiliation: Darmstadt
+        - name: Vaughan R. Pratt
+          affiliation: Stanford
+        - name: Paris C. Kanellakis
+          affiliation: Brown
+        - name: Peter Schroeder-Heister
+          affiliation: Tubingen
+        - name: Dexter C. Kozen
+          affiliation: Cornell
+        - name: Colin Stirling
+          affiliation: Edinburgh
+        - name: Daniel Leivant
+          affiliation: Indiana
+        - name: Glynn Winskel
+          affiliation: Aarhus
+  1995:
+    when:
+      start: 1995-06-26
+      end: 1995-06-29
+    location: San Diego, California, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/3961/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1995/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1995
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 48
+    committees:
+      program:
+        - name: Martín Abadi
+          affiliation: DEC
+        - name: Leo Bachmair
+          affiliation: SUNY Stony Brook
+        - name: Carolyn Brown
+          affiliation: Univ. of Sussex
+        - name: Edmund M. Clarke
+          affiliation: CMU
+        - name: E. Allen Emerson
+          affiliation: UT Austin
+        - name: Ursula Goltz
+          affiliation: Univ. of Hildesheim
+        - name: Thomas A. Henzinger
+          affiliation: Cornell
+        - name: Phokion G. Kolaitis
+          affiliation: UC Santa Cruz
+        - name: Dexter C. Kozen
+          role: chair
+          affiliation: Cornell
+        - name: Dale A. Miller
+          affiliation: Univ. of Pennsylvania
+        - name: C.-H. Luke Ong
+          affiliation: Oxford and Natl. Univ. Singapore
+        - name: A. Prasad Sistla
+          affiliation: Univ. of Illinois, Chicago
+        - name: Val Breazu-Tannen
+          affiliation: Univ. of Pennsylvania and Univ. of Paris-Sud
+        - name: Jerzy Tiuryn
+          affiliation: Univ. of Warsaw
+  1996:
+    when:
+      start: 1996-07-27
+      end: 1996-07-30
+    location: New Brunswick, New Jersey, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4265/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1996/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1996
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 49
+    committees:
+      program:
+        - name: Edmund M. Clarke
+          role: chair
+          affiliation: Carnegie Mellon University
+        - name: Samuel R. Buss
+          affiliation: UC San Diego
+        - name: E. Allen Emerson
+          affiliation: UT Austin
+        - name: Steven M. German
+          affiliation: IBM Watson
+        - name: Georg Gottlob
+          affiliation: TU Vienna
+        - name: Orna Grumberg
+          affiliation: Technion
+        - name: Douglas J. Howe
+          affiliation: Bell Labs
+        - name: Claude Kirchner
+          affiliation: INRIA & CRIN
+        - name: Kenneth Kunen
+          affiliation: Wisconsin
+        - name: Patrick Lincoln
+          affiliation: SRI
+        - name: John C. Mitchell
+          affiliation: Stanford
+        - name: Ugo Montanari
+          affiliation: Univ. Pisa
+        - name: Prakash Panangaden
+          affiliation: McGill
+        - name: Frank Pfenning
+          affiliation: CMU
+        - name: John M. Rushby
+          affiliation: SRI
+        - name: Colin Stirling
+          affiliation: Edinburgh
+        - name: Alexei P. Stolboushkin
+          affiliation: UCLA
+        - name: Glynn Winskel
+          affiliation: Aarhus
+  1997:
+    when:
+      start: 1997-06-29
+      end: 1997-07-02
+    location: Warsaw, Poland
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4856/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1997/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1997
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 39
+    committees:
+      program:
+        - name: K. Jon Barwise
+          affiliation: Indiana University
+        - name: David A. Basin
+          affiliation: Freiburg University
+        - name: Steven D. Brookes
+          affiliation: CMU
+        - name: Pierre-Louis Curien
+          affiliation: ENS, Paris
+        - name: Anuj Dawar
+          affiliation: Swansea University
+        - name: Peter Dybjer
+          affiliation: Chalmers University
+        - name: Amy Felty
+          affiliation: AT&T
+        - name: Matthew Hennessy
+          affiliation: Sussex University
+        - name: Claude Kirchner
+          affiliation: INRIA Lorraine
+        - name: Jan Krajíček
+          affiliation: Prague University
+        - name: Patrick Lincoln
+          affiliation: SRI
+        - name: Kenneth L. McMillan
+          affiliation: Cadence Berkeley Labs
+        - name: Damian Niwinski
+          affiliation: Warsaw University
+        - name: Jens Palsberg
+          affiliation: Purdue University
+        - name: Andrew M. Pitts
+          affiliation: Cambridge University
+        - name: Vaughan R. Pratt
+          affiliation: Stanford University
+        - name: Colin Stirling
+          affiliation: Edinburgh University
+        - name: Glynn Winskel
+          role: chair
+          affiliation: Aarhus University
+  1998:
+    when:
+      start: 1998-06-21
+      end: 1998-06-24
+    location: Indianapolis, Indiana, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5684/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1998/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1998
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 47
+    committees:
+      program:
+        - name: Serge Abiteboul
+          affiliation: INRIA
+        - name: Eugenio Moggi
+          affiliation: U Genoa
+        - name: Luca Aceto
+          affiliation: Aalborg U
+        - name: Tobias Nipkow
+          affiliation: TU Munich
+        - name: Erich Grädel
+          affiliation: RWTH Aachen
+        - name: C.-H. Luke Ong
+          affiliation: Oxford U
+        - name: Edith Hemaspaandra
+          affiliation: Lemoyne Coll
+        - name: Doron A. Peled
+          affiliation: Bell Labs
+        - name: Thomas A. Henzinger
+          affiliation: UC Berkeley
+        - name: Vaughan R. Pratt
+          affiliation: Stanford U
+          role: chair
+        - name: Neil Immerman
+          affiliation: U Mass
+        - name: Laurent Regnier
+          affiliation: CNRS Marseilles
+        - name: Bengt Jonsson
+          affiliation: Uppsala U
+        - name: William C. Rounds
+          affiliation: U Michigan
+        - name: Giuseppe Longo
+          affiliation: ENS
+        - name: Alasdair Urquhart
+          affiliation: U Toronto
+        - name: Dale A. Miller
+          affiliation: Penn State
   1999:
     title: 14th Annual IEEE Symposium on Logic in Computer Science
     deadlines:
@@ -16,6 +638,70 @@ editions:
     links:
       - type: website
         url: http://logik.mathematik.uni-freiburg.de/lics/
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/6352/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/1999/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#1999
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 46
+    committees:
+      program:
+        - name: Martín Abadi
+          affiliation: DEC SRC
+        - name: Martin Grohe
+          affiliation: U. Freiburg
+        - name: Rajeev Alur
+          affiliation: U. Penn
+        - name: Nils Klarlund
+          affiliation: AT&T Labs
+        - name: Luigia C. Aiello
+          affiliation: U. Roma
+        - name: Giorgio Levi
+          affiliation: U. Pisa
+        - name: Andrea Asperti
+          affiliation: U. Bologna
+        - name: Giuseppe Longo
+          role: chair
+          affiliation: ENS
+        - name: Vincent Danos
+          affiliation: CNRS & Paris VII
+        - name: Mitsuhiro Okada
+          affiliation: Keio U
+        - name: Mariangiola Dezani-Ciancaglini
+          affiliation: U. Torino
+        - name: Martin Otto
+          affiliation: RWTH Aachen
+        - name: Roberto Di Cosmo
+          affiliation: ENS, Paris
+        - name: Edmund P. Robinson
+          affiliation: Queen Mary
+        - name: Gilles Dowek
+          affiliation: INRIA
+        - name: Davide Sangiorgi
+          affiliation: INRIA
+        - name: Abbas Edalat
+          affiliation: Imperial College
+        - name: Amilcar Sernadas
+          affiliation: IST, Lisboa
+        - name: Thomas Ehrhard
+          affiliation: CNRS, Marseille
+        - name: Natarajan Shankar
+          affiliation: SRI
+        - name: Melvin Fitting
+          affiliation: CUNY
+        - name: Wolfgang Thomas
+          affiliation: RWTH Aachen
+        - name: Rob J. van Glabbeek
+          affiliation: Stanford U
+        - name: Scott Weinstein
+          affiliation: U. Penn
   2000:
     title: 15th Annual IEEE Symposium on Logic in Computer Science
     deadlines:
@@ -32,10 +718,61 @@ editions:
     links:
       - type: website
         url: http://logik.mathematik.uni-freiburg.de/lics/
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/6908/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2000/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2000
+        label: Committee archive
     relationships:
       - type: after
         series: SAS
         edition: 2000
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 39
+    committees:
+      program:
+        - name: Martín Abadi
+          role: chair
+        - name: Pierre-Louis Curien
+          affiliation: CNRS & U. Paris 7
+        - name: Rocco De Nicola
+          affiliation: U. Florence
+        - name: Javier Esparza
+          affiliation: U. Munich
+        - name: Marcelo P. Fiore
+          affiliation: U. Sussex
+        - name: Harald Ganzinger
+          affiliation: MPI Informatik
+        - name: Joseph Y. Halpern
+          affiliation: Cornell U
+        - name: Martin Hofmann
+          affiliation: U. Edinburgh
+        - name: Bart Jacobs
+          affiliation: U. Nijmegen
+        - name: Orna Kupferman
+          affiliation: Hebrew U
+        - name: Kim G. Larsen
+          affiliation: Aalborg U
+        - name: Leonid Libkin
+          affiliation: Bell Labs
+        - name: James F. Lynch
+          affiliation: Clarkson U
+        - name: Vincent van Oostrom
+          affiliation: U. Utrecht & CWI
+        - name: Frank Pfenning
+          affiliation: CMU
+        - name: Benjamin C. Pierce
+          affiliation: U. Penn
+        - name: Jon G. Riecke
+          affiliation: Bell Labs
+        - name: Igor Walukiewicz
+          affiliation: Warsaw U
   2001:
     title: 16th Annual IEEE Symposium on Logic in Computer Science
     deadlines:
@@ -48,6 +785,57 @@ editions:
     links:
       - type: website
         url: http://logik.mathematik.uni-freiburg.de/lics
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/7424/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2001/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2001
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 41
+    committees:
+      program:
+        - name: Joseph Y. Halpern
+          role: chair
+        - name: Parosh A. Abdulla
+          affiliation: Uppsala U
+        - name: Rance Cleaveland
+          affiliation: SUNY Stony Brook
+        - name: Hubert Comon-Lundh
+          affiliation: CNRS -- ENS Cachan
+        - name: Thomas Eiter
+          affiliation: T.U. Vienna
+        - name: Erich Gr�del
+          affiliation: RWTH Aachen
+        - name: Nevin Heintze
+          affiliation: Bell Labs
+        - name: Radha Jagadeesan
+          affiliation: Loyola U
+        - name: Jean-Pierre Jouannaud
+          affiliation: U. Paris-Sud
+        - name: Patrick Lincoln
+          affiliation: SRI International
+        - name: David A. McAllester
+          affiliation: AT&T Labs
+        - name: Ron van der Meyden
+          affiliation: U. New South Wales
+        - name: Adolfo Piperno
+          affiliation: U. Roma "La Sapienza"
+        - name: Gordon D. Plotkin
+          affiliation: U. Edinburgh
+        - name: Michel de Rougemont
+          affiliation: U. Paris-II
+        - name: Thomas Streicher
+          affiliation: T.U. Darmstadt
+        - name: Paweł Urzyczyn
+          affiliation: U. Warsaw
+        - name: Pierre Wolper
+          affiliation: U. Liege
   2002:
     title: 17th Annual IEEE Symposium on Logic in Computer Science
     deadlines:
@@ -64,6 +852,68 @@ editions:
     links:
       - type: website
         url: http://www.lfcs.informatics.ed.ac.uk/lics
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/8005/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2002/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2002
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 40
+    committees:
+      program:
+        - name: Franz Baader
+          affiliation: RWTH Aachen
+        - name: Marco Cadoli
+          affiliation: U. di Roma "La Sapienza"
+        - name: Vincent Danos
+          affiliation: CNRS
+        - name: Anuj Dawar
+          affiliation: U. of Cambridge
+        - name: Rocco De Nicola
+          affiliation: U. degli Studi di Firenze
+        - name: Harald Ganzinger
+          affiliation: MPI für Informatik
+        - name: Orna Grumberg
+          affiliation: Technion
+        - name: Robert Harper
+          affiliation: Carnegie Mellon University
+        - name: Furio Honsell
+          affiliation: University of Udine
+        - name: Phokion G. Kolaitis
+          affiliation: UC Santa Cruz
+        - name: Johann A. Makowsky
+          affiliation: Technion
+        - name: Oded Maler
+          affiliation: CNRS-Vérimag
+        - name: Yoram Moses
+          affiliation: Technion
+        - name: Robert Nieuwenhuis
+          affiliation: UPC
+        - name: Peter W. O'Hearn
+          affiliation: Queen Mary
+        - name: Doron A. Peled
+          affiliation: Bell Laboratories
+        - name: Benjamin C. Pierce
+          affiliation: U. of Pennsylvania
+        - name: Andrew M. Pitts
+          affiliation: U. of Cambridge
+        - name: Gordon D. Plotkin
+          role: chair
+          affiliation: U. of Edinburgh
+        - name: Andreas Podelski
+          affiliation: MPI für Informatik
+        - name: Andre Scedrov
+          affiliation: U. of Pennsylvania
+        - name: Peter Thiemann
+          affiliation: U. Freiburg
+        - name: Andrei Voronkov
+          affiliation: U. of Manchester
   2003:
     title: 18th Annual IEEE Symposium on Logic in Computer Science
     deadlines:
@@ -79,3 +929,2278 @@ editions:
     links:
       - type: website
         url: http://www.lfcs.informatics.ed.ac.uk/lics/lics03
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/8592/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2003/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2003
+        label: Committee archive
+    counts:
+      submissions:
+        breakdown:
+          - label: authored proceedings contributions
+            count: 40
+    committees:
+      program:
+        - name: Michael Benedikt
+          affiliation: Bell Laboratories
+        - name: Andreas R. Blass
+          affiliation: U. of Michigan
+        - name: Maria Luisa Bonet
+          affiliation: UPC, Barcelona
+        - name: Witold Charatonik
+          affiliation: U. of Wroclaw
+        - name: Marcelo P. Fiore
+          affiliation: U. of Cambridge
+        - name: Giorgio Ghelli
+          affiliation: U. di Pisa
+        - name: Thomas A. Henzinger
+          affiliation: UC Berkeley
+        - name: Alan Jeffrey
+          affiliation: DePaul U
+        - name: Assaf J. Kfoury
+          affiliation: Boston U
+        - name: Phokion G. Kolaitis
+          affiliation: UC Santa Cruz
+          role: chair
+        - name: Orna Kupferman
+          affiliation: Hebrew U
+        - name: Ursula Martin
+          affiliation: U. of St Andrews
+        - name: Paul-André Melliès
+          affiliation: CNRS & U. Paris 7
+        - name: Eugenio Moggi
+          affiliation: U. di Genova
+        - name: Ugo Montanari
+          affiliation: U. di Pisa
+        - name: Paliath Narendran
+          affiliation: U. at Albany SUNY
+        - name: C.-H. Luke Ong
+          affiliation: U. of Oxford & Nat. U. of Singapore
+        - name: Martin Otto
+          affiliation: U. of Wales Swansea
+        - name: Frank Pfenning
+          affiliation: Carnegie Mellon U
+        - name: Miroslaw Truszczynski
+          affiliation: U. of Kentucky
+  2004:
+    when:
+      start: 2004-07-14
+      end: 2004-07-17
+    location: Turku, Finland
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/9221/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2004/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2004
+        label: Committee archive
+      - type: source
+        url: https://ieeexplore.ieee.org/document/1319591/
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 168
+          accepted: 40
+    committees:
+      program:
+        - name: Rajeev Alur
+          affiliation: University of Pennsylvania
+        - name: Andrew W. Appel
+          affiliation: Princeton University
+        - name: Albert Atserias
+          affiliation: UPC, Barcelona
+        - name: Franz Baader
+          affiliation: Dresden University
+        - name: Samuel R. Buss
+          affiliation: University of California, San Diego
+        - name: Roberto Di Cosmo
+          affiliation: Universite de Paris VII
+        - name: Gilles Dowek
+          affiliation: Ecole Polytechnique, Paris
+        - name: Harald Ganzinger
+          role: chair
+          affiliation: MPI, Saarbruecken
+        - name: Martin Hofmann
+          affiliation: LMU Muenchen
+        - name: Achim Jung
+          affiliation: University of Birmingham
+        - name: Kim G. Larsen
+          affiliation: Aalborg University
+        - name: Leonid Libkin
+          affiliation: University of Toronto
+        - name: Rocco De Nicola
+          affiliation: Università di Firenze
+        - name: Damian Niwinski
+          affiliation: Warsaw University
+        - name: Prakash Panangaden
+          affiliation: McGill University, Montreal
+        - name: Albert Rubio
+          affiliation: UPC, Barcelona
+        - name: Vitaly Shmatikov
+          affiliation: SRI International
+        - name: Moshe Y. Vardi
+          affiliation: Rice University, Houston
+        - name: Helmut Veith
+          affiliation: TU Wien
+        - name: Andrei Voronkov
+          affiliation: University of Manchester
+  2005:
+    when:
+      start: 2005-06-26
+      end: 2005-06-29
+    location: Chicago, Illinois, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/10087/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2005/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2005
+        label: Committee archive
+      - type: source
+        url: https://ieeexplore.ieee.org/document/1509200/
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 127
+          accepted: 44
+    committees:
+      program:
+        - name: Jiří Adámek
+          affiliation: Technical University of Braunschweig
+        - name: Luca de Alfaro
+          affiliation: U. of California, Santa Cruz
+        - name: Andrei A. Bulatov
+          affiliation: Simon Fraser University
+        - name: Hubert Comon-Lundh
+          affiliation: ENS Cachan
+        - name: Philippa Gardner
+          affiliation: Imperial College
+        - name: Martin Grohe
+          affiliation: Humboldt-Universitat zu Berlin
+        - name: Neil Immerman
+          affiliation: U. of Massachusetts, Amherst
+        - name: Marta Z. Kwiatkowska
+          affiliation: University of Birmingham
+        - name: Maurizio Lenzerini
+          affiliation: Universita di Roma
+        - name: Guy McCusker
+          affiliation: University of Sussex
+        - name: Lawrence S. Moss
+          affiliation: University of Indiana
+        - name: Prakash Panangaden
+          role: chair
+          affiliation: McGill University
+        - name: Frank Pfenning
+          affiliation: Carnegie-Mellon University
+        - name: Toniann Pitassi
+          affiliation: University of Toronto
+        - name: Uday S. Reddy
+          affiliation: University of Birmingham
+        - name: Thomas Schwentick
+          affiliation: Philipps-Universitat Marburg
+        - name: Peter Selinger
+          affiliation: University of Ottawa
+        - name: Natarajan Shankar
+          affiliation: SRI International
+        - name: Igor Walukiewicz
+          affiliation: Universite Bordeaux
+  2006:
+    when:
+      start: 2006-08-12
+      end: 2006-08-15
+    location: Seattle, Washington, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/11132/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2006/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2006
+        label: Committee archive
+      - type: source
+        url: https://ieeexplore.ieee.org/document/1691207/
+        label: Proceedings foreword
+    counts:
+      submissions:
+        overall:
+          submitted: 152
+          accepted: 39
+    committees:
+      program:
+        - name: Luca Aceto
+          affiliation: Reykjavik University, Iceland, and Aalborg University, Denmark
+        - name: Rajeev Alur
+          role: chair
+          affiliation: University of Pennsylvania
+        - name: Christel Baier
+          affiliation: University of Bonn, Germany
+        - name: Maria Luisa Bonet
+          affiliation: Polytechnic University of Catalunya, Spai
+        - name: Flavio Corradini
+          affiliation: University of Camerino, Ital
+        - name: Víctor Dalmau
+          affiliation: Universitat Pompeu Fabra, Spain
+        - name: Thomas Eiter
+          affiliation: TU Vienna, Austria
+        - name: Kousha Etessami
+          affiliation: University of Edinburgh, UK
+        - name: Amy Felty
+          affiliation: University of Ottawa, Canada
+        - name: Cédric Fournet
+          affiliation: Microsoft Research, UK
+        - name: Patrice Godefroid
+          affiliation: Bell Labs, USA
+        - name: Jason Hickey
+          affiliation: CalTech, USA
+        - name: Radha Jagadeesan
+          affiliation: DePaul University, USA
+        - name: Leonid Libkin
+          affiliation: University of Toronto, Canada
+        - name: Patrick Lincoln
+          affiliation: SRI, USA
+        - name: Yoram Moses
+          affiliation: Technion, Israel
+        - name: George C. Necula
+          affiliation: UC Berkeley, USA
+        - name: Joël Ouaknine
+          affiliation: Oxford University, UK
+        - name: Davide Sangiorgi
+          affiliation: University of Bologna, Italy
+        - name: Mahesh Viswanatha
+          affiliation: University of Illinois at Urbana-Champaign, USA
+        - name: Thomas Wilke
+          affiliation: University of Kiel, Germany
+  2007:
+    when:
+      start: 2007-07-10
+      end: 2007-07-12
+    location: Wrocław, Poland
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4276538/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2007/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2007
+        label: Committee archive
+      - type: source
+        url: https://ieeexplore.ieee.org/document/4276543/
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 133
+          accepted: 39
+    committees:
+      program:
+        - name: Albert Atserias
+          affiliation: Technical University of California
+        - name: Steve Awodey
+          affiliation: Carnegie Mellon University
+        - name: Nachum Dershowitz
+          affiliation: Tel Aviv University
+        - name: Thomas Ehrhard
+          affiliation: University of Paris 7 and CNRS
+        - name: Javier Esparza
+          affiliation: University of Stuttgart
+        - name: Marcelo P. Fiore
+          affiliation: University of Cambridge
+        - name: Erich Grädel
+          affiliation: RWTH Aachen University
+        - name: Thomas A. Henzinger
+          affiliation: EPFL
+        - name: Alan Jeffrey
+          affiliation: Bell Labs
+        - name: Achim Jung
+          affiliation: University of Birmingham
+        - name: Dexter C. Kozen
+          affiliation: Cornell University
+        - name: Kim G. Larsen
+          affiliation: Aalborg University
+        - name: Jerzy Marcinkowski
+          affiliation: University of Wroclaw
+        - name: Luke Ong
+          role: chair
+          affiliation: University of Oxford
+        - name: Frank Pfenning
+          affiliation: CMU
+        - name: Andrew M. Pitts
+          affiliation: Cambridge University
+        - name: Vladimiro Sassone
+          affiliation: University of Southampton
+        - name: Nicole Schweikardt
+          affiliation: Humboldt University Berlin
+        - name: Peter Selinger
+          affiliation: Dalhousie University
+        - name: Natarajan Shankar
+          affiliation: Computer Science Lab. SRI
+        - name: Victor Vianu
+          affiliation: University of California, San Diego
+        - name: Igor Walukiewicz
+          affiliation: CNRS, Bordeaux
+  2008:
+    when:
+      start: 2008-06-24
+      end: 2008-06-27
+    location: Pittsburgh, PA, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/4557886/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2008/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2008
+        label: Committee archive
+      - type: source
+        url: https://ieeexplore.ieee.org/document/4557893/
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 116
+          accepted: 39
+    committees:
+      program:
+        - name: Eyal Amir
+          affiliation: Univ. of Illinois, Urbana-Champaign
+        - name: Andreas Blass
+          affiliation: University of Michigan
+        - name: Andrei Bulatov
+          affiliation: Simon Fraser University
+        - name: Cristiano Calcagno
+          affiliation: Imperial College
+        - name: Stephen Cook
+          affiliation: University of Toronto
+        - name: Ugo Dal Lago
+          affiliation: University of Bologna
+        - name: Vincent Danos
+          affiliation: University Paris 7
+        - name: Martín Escardó
+          affiliation: University of Birmingham
+        - name: Patrice Godefroid
+          affiliation: Microsoft Research Redmond
+        - name: Jean Goubault-Larrecq
+          affiliation: ENS Cachan
+        - name: John Harrison
+          affiliation: Intel
+        - name: Rosalie Iemhoff
+          affiliation: University Utrecht
+        - name: Naoki Kobayashi
+          affiliation: Tohoku University
+        - name: Stephan Kreutzer
+          affiliation: Oxford University
+        - name: Orna Kupferman
+          affiliation: Hebrew University
+        - name: John Mitchell
+          affiliation: Stanford University
+        - name: Robert Nieuwenhuis
+          affiliation: Technical Univ. Catalonia
+        - name: Michael Norrish
+          affiliation: NICTA, Australia
+        - name: Catuscia Palamidessi
+          affiliation: INRIA
+        - name: Frank Pfenning
+          affiliation: Carnegie Mellon University
+          role: chair
+        - name: Philip Scott
+          affiliation: University of Ottawa
+        - name: Alex Simpson
+          affiliation: University of Edinburgh
+        - name: Ashish Tiwari
+          affiliation: SRI
+        - name: Frank Wolter
+          affiliation: University of Liverpool
+        - name: James Worrell
+          affiliation: Oxford University
+  2009:
+    when:
+      start: 2009-08-11
+      end: 2009-08-14
+    location: Los Angeles, California, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5230546/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2009/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2009
+        label: Committee archive
+      - type: source
+        url: https://ieeexplore.ieee.org/document/5230551/
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 130
+          accepted: 39
+    committees:
+      program:
+        - name: Rance Cleaveland
+          affiliation: University of Maryland
+        - name: Karl Crary
+          affiliation: Carnegie Mellon University
+        - name: Rocco De Nicola
+          affiliation: Università di Firenze
+        - name: Gilles Dowek
+          affiliation: École Polytechnique, Paris
+        - name: Neil Immerman
+          affiliation: U. of Massachusetts, Amherst
+        - name: Radha Jagadeesan
+          affiliation: DePaul University, USA
+        - name: Claude Kirchner
+          affiliation: INRIA Lorraine
+        - name: Marta Z. Kwiatkowska
+          affiliation: Ocford University
+        - name: Benoit Larose
+          affiliation: Concordia University
+        - name: Soren Lassen
+          affiliation: Google Inc
+        - name: Leonid Libkin
+          affiliation: University of Edinburgh
+        - name: Paul-André Melliès
+          affiliation: CNRS & U. Paris Diderot
+        - name: Eugenio Moggi
+          affiliation: U. di Genova
+        - name: Andrzej Murawski
+          affiliation: Oxford University
+        - name: Gopalan Nadathur
+          affiliation: University of Minnesota
+        - name: Prakash Panangaden
+          affiliation: McGill University
+        - name: Madhusudan Parthasarathy
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Nir Piterman
+          affiliation: Imperial College London
+        - name: Andrew M. Pitts
+          affiliation: Cambridge University
+          role: chair
+        - name: François Pottier
+          affiliation: INRIA
+        - name: Vijay Saraswat
+          affiliation: IBM TJ Watson Research Center
+        - name: Lutz Schröder
+          affiliation: DFKI-Lab Bremen
+        - name: Nicole Schweikardt
+          affiliation: Frankfurt University
+        - name: Alwen Tiu
+          affiliation: Australian National University
+        - name: Hongseok Yank
+          affiliation: Queen Mary University of London
+  2010:
+    when:
+      start: 2010-07-11
+      end: 2010-07-14
+    location: Edinburgh, Scotland, UK
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5570020/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2010/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2010
+        label: Committee archive
+      - type: source
+        url: https://ieeexplore.ieee.org/document/5571078/
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 149
+          accepted: 39
+    committees:
+      program:
+        - name: Parosh Abdulla
+          affiliation: Uppsala University
+        - name: Albert Atserias
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Franz Baader
+          affiliation: TU Dresden
+        - name: Krishnendu Chatterjee
+          affiliation: IST, Vienna
+        - name: Yijia Chen
+          affiliation: Jiaotong University, Shanghai
+        - name: Véronique Cortier
+          affiliation: CNRS & LORIA, Nancy
+        - name: Vincent Danos
+          affiliation: University of Edinburgh
+        - name: Martín Escardó
+          affiliation: University of Birmingham
+        - name: Javier Esparza
+          affiliation: TU München
+        - name: Amy Felty
+          affiliation: University of Ottawa
+        - name: Herman Geuvers
+          affiliation: Radboud University, Nijmegen
+        - name: Dan Ghica
+          affiliation: University of Birmingham
+        - name: Robert Harper
+          affiliation: Carnegie Mellon University
+        - name: Jean-Pierre Jouannaud
+          affiliation: INRIA and Tsinghua University, Beijing
+          role: chair
+        - name: Naoki Kobayashi
+          affiliation: Tohoku University, Sendai
+        - name: Orna Kupferman
+          affiliation: Hebrew University, Jerusalem
+        - name: Stephane Lengrand
+          affiliation: CNRS & LIX, Palaiseau
+        - name: José Meseguer
+          affiliation: University of Illinois, Urbana-Champaign
+        - name: John Mitchell
+          affiliation: Stanford University
+        - name: Eugenio Moggi
+          affiliation: Università di Genova
+        - name: Anca Muscholl
+          affiliation: Université Bordeaux
+        - name: Mogens Nielsen
+          affiliation: Aarhus University
+        - name: Makoto Tatsuta
+          affiliation: NII, Tokyo
+        - name: Wolfgang Thomas
+          affiliation: RWTH Aachen
+        - name: Paweł Urzyczyn
+          affiliation: Warsaw University
+        - name: Victor Vianu
+          affiliation: University of California, San Diego
+  2011:
+    when:
+      start: 2011-06-21
+      end: 2011-06-24
+    location: Toronto, Canada
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/5968099/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2011/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2011
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 114
+          accepted: 37
+    committees:
+      program:
+        - name: Eli Ben-Sasson
+          affiliation: Technion, Haifa
+        - name: Patrick Baillot
+          affiliation: CNRS & ENS, Lyon
+        - name: Patricia Bouyer-Decitre
+          affiliation: ENS, Cachan
+        - name: Balder ten Cate
+          affiliation: UC Santa Cruz
+        - name: Thierry Coquand
+          affiliation: University of Gothenburg
+        - name: Víctor Dalmau
+          affiliation: UPF, Barcelona
+        - name: Josée Desharnais
+          affiliation: Univ. Laval, Québec
+        - name: Kousha Etessami
+          affiliation: Univ. of Edinburgh
+        - name: Philippa Gardner
+          affiliation: Imperial College, London
+        - name: Rob van Glabbeek
+          affiliation: NICTA, Sydney
+        - name: Guillem Godoy
+          affiliation: UPC, Barcelona
+        - name: Martin Grohe
+          affiliation: HU Berlin
+          role: chair
+        - name: Martin Hofmann
+          affiliation: LMU Munich
+        - name: Vineet Kahlon
+          affiliation: NEC Labs, Princeton
+        - name: Stephan Kreutzer
+          affiliation: Univ. of Oxford
+        - name: Dale Miller
+          affiliation: INRIA, Saclay
+        - name: Leonardo de Moura
+          affiliation: Microsoft Research, Redmond
+        - name: Luke Ong
+          affiliation: Univ. of Oxford
+        - name: Benjamin Rossman
+          affiliation: MIT, Cambridge
+        - name: Davide Sangiorgi
+          affiliation: Univ. of Bologna
+        - name: Luc Segoufin
+          affiliation: INRIA & ENS, Cachan
+        - name: Matt Valeriote
+          affiliation: McMaster Univ., Hamilton
+        - name: Andrei Voronkov
+          affiliation: Univ. of Manchester
+        - name: Igor Walukiewicz
+          affiliation: Univ. of Bordeaux
+        - name: Thomas Wilke
+          affiliation: Univ. of Kiel
+  2012:
+    when:
+      start: 2012-06-25
+      end: 2012-06-28
+    location: Dubrovnik, Croatia
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/6275587/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2012/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2012
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 171
+          accepted: 60
+    committees:
+      program:
+        - name: Nachum Dershowitz
+          role: chair
+        - name: Christel Baier
+          affiliation: Dresden Univ. of Technology
+        - name: Lev Beklemishev
+          affiliation: Steklov Inst. of Mathematics
+        - name: Andreas Blass
+          affiliation: Univ. of Michigan
+        - name: Manuel Bodirsky
+          affiliation: École Polytechnique
+        - name: Mikołaj Bojańczyk
+          affiliation: Warsaw Univ
+        - name: Ahmed Bouajjani
+          affiliation: Univ. Paris Diderot
+        - name: Patricia Bouyer-Decitre
+          affiliation: CNRS
+        - name: Andrei Bulatov
+          affiliation: Simon Fraser Univ
+        - name: Hubert Comon-Lundh
+          affiliation: ENS Cachan
+        - name: Anuj Dawar
+          affiliation: Univ. of Cambridge
+        - name: Gilles Dowek
+          affiliation: INRIA
+        - name: Martín Escardó
+          affiliation: Univ. of Birmingham
+        - name: Maribel Fernández
+          affiliation: King's College London
+        - name: Rob van Glabbeek
+          affiliation: NICTA
+        - name: Rosalie Iemhoff
+          affiliation: Utrecht Univ
+        - name: Neil Immerman
+          affiliation: UMass, Amherst
+        - name: Max Kanovich
+          affiliation: Queen Mary, Univ. of London
+        - name: Naoki Kobayashi
+          affiliation: Tohoku Univ
+        - name: Orna Kupferman
+          affiliation: Hebrew Univ
+        - name: Marta Kwiatkowska
+          affiliation: Univ. of Oxford
+        - name: Olivier Laurent
+          affiliation: CNRS - ENS Lyon
+        - name: Richard Mayr
+          affiliation: Univ. of Edinburgh
+        - name: Andrzej Murawski
+          affiliation: Univ. of Leicester
+        - name: David Plaisted
+          affiliation: Univ. North Carolina, Chapel Hill
+        - name: Davide Sangiorgi
+          affiliation: Univ. of Bologna
+  2013:
+    when:
+      start: 2013-06-25
+      end: 2013-06-28
+    location: New Orleans, LA, USA
+    title: IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/6570844/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2013/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2013
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 165
+          accepted: 57
+        breakdown:
+          - label: abstracts submitted
+            count: 214
+    committees:
+      program:
+        - name: Orna Kupferman
+          role: chair
+        - name: Parosh Abdulla
+          affiliation: Uppsala University
+        - name: Amal Ahmed
+          affiliation: Northeastern University
+        - name: Sergei Artemov
+          affiliation: City University of New York
+        - name: Andrei Bulatov
+          affiliation: Simon Fraser University
+        - name: Yijia Chen
+          affiliation: Shanghai Jiao Tong University
+        - name: Véronique Cortier
+          affiliation: CNRS & LORIA
+        - name: Mariangiola Dezani-Ciancaglini
+          affiliation: Univ. di Torino
+        - name: Thomas Ehrhard
+          affiliation: CNRS, Université Paris Diderot
+        - name: Javier Esparza
+          affiliation: Technische Universität München
+        - name: Kousha Etessami
+          affiliation: University of Edinburgh
+        - name: Maribel Fernández
+          affiliation: King's College London
+        - name: Santiago Figueira
+          affiliation: University of Buenos Aires
+        - name: Simon Gay
+          affiliation: University of Glasgow
+        - name: Martin Grohe
+          affiliation: Humboldt-Universität zu Berlin
+        - name: Martin Hofmann
+          affiliation: LMU Munich
+        - name: Petr Jančar
+          affiliation: Technical University Ostrava
+        - name: Barbara Jobstmann
+          affiliation: CNRS, Verimag & Jasper DA
+        - name: Patricia Johann
+          affiliation: University of Strathclyde
+        - name: Bakhadyr Khoussainov
+          affiliation: University of Auckland
+        - name: Antonina Kolokolova
+          affiliation: University of Newfoundland
+        - name: Victor Marek
+          affiliation: University of Kentucky
+        - name: Angelo Morzenti
+          affiliation: Politecnico di Milano
+        - name: Lawrence Moss
+          affiliation: Indiana University
+        - name: Madhavan Mukund
+          affiliation: Chennai Math. Institute
+        - name: Anca Muscholl
+          affiliation: Université Bordeaux
+        - name: Mogens Nielsen
+          affiliation: Aarhus University
+        - name: Catuscia Palamidessi
+          affiliation: INRIA, Ecole Polytechnique
+        - name: Luc Segoufin
+          affiliation: INRIA, ENS Cachan
+        - name: Natarajan Shankar
+          affiliation: SRI International
+        - name: Alexandra Silva
+          affiliation: Radboud University Nijmegen
+        - name: Balder ten Cate
+          affiliation: UC Santa Cruz
+        - name: Kazushige Terui
+          affiliation: Kyoto University
+        - name: Ron van der Meyden
+          affiliation: U. New South Wales
+        - name: Jeannette M. Wing
+          affiliation: Carnegie Mellon University
+        - name: Nobuko Yoshida
+          affiliation: Imperial College London
+  2014:
+    when:
+      start: 2014-07-14
+      end: 2014-07-18
+    location: Vienna, Austria
+    relationships:
+      - type: concurrent-with
+        series: CSL
+        edition: 2014
+    title: Joint Meeting of the EACSL Annual Conference on Computer Science Logic and the ACM/IEEE Symposium on Logic in Computer Science
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/2603088
+      - type: website
+        url: https://lics.siglog.org/archive/2014/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2014
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 212
+          accepted: 74
+        breakdown:
+          - label: abstracts submitted
+            count: 256
+    committees:
+      program:
+        - name: Dale A. Miller
+          role: cochair
+          affiliation: INRIA & LIX
+        - name: Thomas A. Henzinger
+          role: cochair
+          affiliation: IST Austria
+        - name: Andrea Asperti
+          affiliation: University of Bologna
+        - name: Gilles Barthe
+          affiliation: IMDEA
+        - name: Andrej Bauer
+          affiliation: IMFM
+        - name: Lars Birkedal
+          affiliation: Aarhus University
+        - name: Krishnendu Chatterjee
+          affiliation: IST Austria
+        - name: Adriana Compagnoni
+          affiliation: Stevens Institute of Technology
+        - name: Valeria DePaiva
+          affiliation: Nuance Communications
+        - name: Laurent Doyen
+          affiliation: ENS Cachan
+        - name: Jacques Duparc
+          affiliation: University of Lausanne
+        - name: Maribel Fernández
+          affiliation: King's College London
+        - name: Herman Geuvers
+          affiliation: Radboud University Nijmegen
+        - name: Dan Ghica
+          affiliation: University of Birmingham
+        - name: Erich Grädel
+          affiliation: RWTH Aachen University
+        - name: Holger Hermanns
+          affiliation: Saarland University
+        - name: Neil Immerman
+          affiliation: University of Mass. Amherst
+        - name: Naoki Kobayashi
+          affiliation: University of Tokyo
+        - name: Laura Kovács
+          affiliation: Chalmers University
+        - name: Viktor Kuncak
+          affiliation: EPFL
+        - name: Salvatore La Torre
+          affiliation: University of Salerno
+        - name: Rupak Majumdar
+          affiliation: MPI-SWS
+        - name: Damiano Mazza
+          affiliation: CNRS & University Paris-Nord
+        - name: Joël Ouaknine
+          affiliation: University of Oxford
+        - name: Leszek Pacholski
+          affiliation: University of Wroclaw
+        - name: Nir Piterman
+          affiliation: University of Leicester
+        - name: Andrew Pitts
+          affiliation: University of Cambridge
+        - name: Andreas Podelski
+          affiliation: University of Freiburg
+        - name: R. Ramanujam
+          affiliation: IMS Chennai
+        - name: James Riely
+          affiliation: DePaul University
+        - name: Simona Ronchi della Rocca
+          affiliation: University of Torino
+        - name: Amr Sabry
+          affiliation: Indiana University
+        - name: Tom Schrijvers
+          affiliation: Ghent University
+        - name: P. S. Thiagarajan
+          affiliation: National University of Singapore
+        - name: Alwen Tiu
+          affiliation: Nanyang Technological University
+        - name: Victor Vianu
+          affiliation: University of California, San Diego
+        - name: Igor Walukiewicz
+          affiliation: CNRS & University of Bordeaux
+  2015:
+    when:
+      start: 2015-07-06
+      end: 2015-07-10
+    location: Kyoto, Japan
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/7174833/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2015/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2015
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 176
+          accepted: 61
+    committees:
+      program:
+        - name: Catuscia Palamidessi
+          role: chair
+          affiliation: INRIA & E. Polytechnique
+        - name: Pablo Barceló
+          affiliation: U. Chile
+        - name: Gilles Barthe
+          affiliation: IMDEA
+        - name: Andrej Bauer
+          affiliation: IMFM
+        - name: Lev Beklemishev
+          affiliation: Russian Ac. of Sci
+        - name: Patricia Bouyer-Decitre
+          affiliation: CNRS & ENS Cachan
+        - name: Adam Chlipala
+          affiliation: MIT
+        - name: Agata Ciabattoni
+          affiliation: TU Wien
+        - name: Véronique Cortier
+          affiliation: CNRS Loria
+        - name: Pedro D'Argenio
+          affiliation: UN Cordoba
+        - name: Anuj Dawar
+          affiliation: U. Cambridge
+        - name: Mariangiola Dezani-Ciancaglini
+          affiliation: U. Torino
+        - name: Yuxi Fu
+          affiliation: SJTU
+        - name: Rob van Glabbeek
+          affiliation: NICTA
+        - name: Ichiro Hasuo
+          affiliation: U. Tokyo
+        - name: Martin Hofmann
+          affiliation: LMU
+        - name: Delia Kesner
+          affiliation: U. Paris Diderot
+        - name: Barbara König
+          affiliation: U. Duisburg-Essen
+        - name: Laura Kovács
+          affiliation: Chalmers UT
+        - name: Dexter Kozen
+          affiliation: Cornell U
+        - name: Manfred Kufleitner
+          affiliation: U. Stuttgart
+        - name: Anthony W. Lin
+          affiliation: Yale-NUS College
+        - name: Simone Martini
+          affiliation: U. Bologna
+        - name: Madhavan Mukund
+          affiliation: Chennai Math. Inst
+        - name: Filip Murlak
+          affiliation: U. Warsaw
+        - name: Gopalan Nadathur
+          affiliation: U. Minnesota
+        - name: Frank Pfenning
+          affiliation: CMU
+        - name: Ian Pratt-Hartmann
+          affiliation: U. Manchester
+        - name: Albert Rubio
+          affiliation: U. Barcelona
+        - name: Peter Selinger
+          affiliation: Dalhousie U
+        - name: Alexandra Silva
+          affiliation: Radboud U
+        - name: Tachio Terauchi
+          affiliation: JAIST
+        - name: Bow-Yaw Wang
+          affiliation: Academia Sinica
+  2016:
+    when:
+      start: 2016-07-05
+      end: 2016-07-08
+    location: New York, NY, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/2933575
+      - type: website
+        url: https://lics.siglog.org/archive/2016/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2016
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 191
+          accepted: 85
+    committees:
+      program:
+        - name: Natarajan Shankar
+          role: chair
+          affiliation: SRI International
+        - name: Samson Abramsky
+          affiliation: University of Oxford
+        - name: Jiří Adámek
+          affiliation: TU Braunschweig
+        - name: Amal Ahmed
+          affiliation: Northeastern University
+        - name: Albert Atserias
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Christel Baier
+          affiliation: TU Dresden
+        - name: Paul Beame
+          affiliation: University of Washington
+        - name: Lars Birkedal
+          affiliation: Aarhus University
+        - name: Udi Boker
+          affiliation: IDC Herzliya
+        - name: Maria Paola Bonacina
+          affiliation: University of Verona
+        - name: Ahmed Bouajjani
+          affiliation: LIAFA, Université Paris Diderot
+        - name: Supratik Chakraborty
+          affiliation: IIT Mumbai
+        - name: Yijia Chen
+          affiliation: Fudan University
+        - name: Robert Constable
+          affiliation: Cornell University
+        - name: Amy Felty
+          affiliation: University of Ottawa
+        - name: Jane Hillston
+          affiliation: University of Edinburgh
+        - name: Atsushi Igarashi
+          affiliation: Kyoto University
+        - name: Neil Immerman
+          affiliation: University of Massachusetts, Amherst
+        - name: Radha Jagadeesan
+          affiliation: DePaul University
+        - name: Jan Krajíček
+          affiliation: Charles University
+        - name: Kim Guldstrand Larsen
+          affiliation: Aalborg University
+        - name: Annabelle McIver
+          affiliation: Macquarie University
+        - name: Georg Moser
+          affiliation: University of Innsbruck
+        - name: Anca Muscholl
+          affiliation: LaBRI, Université de Bordeaux
+        - name: Vivek Nigam
+          affiliation: Federal University of Paraíba
+        - name: Michele Pagani
+          affiliation: PPS, Université Paris Diderot
+        - name: Christine Paulin-Mohring
+          affiliation: Université Paris-Sud
+        - name: Nir Piterman
+          affiliation: University of Leicester
+        - name: Jean-François Raskin
+          affiliation: Université Libre de Bruxelles
+        - name: Alexandra Silva
+          affiliation: University College London
+        - name: Viorica Sofronie-Stokkermans
+          affiliation: University of Koblenz
+        - name: Lutz Straßburger
+          affiliation: INRIA
+        - name: Carolyn Talcott
+          affiliation: SRI International
+        - name: Cesare Tinelli
+          affiliation: University of Iowa
+        - name: Helmut Veith
+          affiliation: Vienna University of Technology
+        - name: Valeria de Paiva
+          affiliation: Nuance Labs
+        - name: Ron van der Meyden
+          affiliation: University of New South Wales
+  2017:
+    when:
+      start: 2017-06-20
+      end: 2017-06-23
+    location: Reykjavík, Iceland
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/7999337/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2017/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2017
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 224
+          accepted: 89
+        breakdown:
+          - label: abstracts submitted
+            count: 270
+    committees:
+      program:
+        - name: Albert Atserias
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Steve Awodey
+          affiliation: Carnegie Mellon University
+        - name: Christel Baier
+          affiliation: TU Dresden
+        - name: Nick Benton
+          affiliation: Microsoft Research
+        - name: Nathalie Bertrand
+          affiliation: INRIA Rennes
+        - name: Achim Blumensath
+          affiliation: Masaryk University
+        - name: Mikołaj Bojańczyk
+          affiliation: Warsaw University
+        - name: Patricia Bouyer
+          affiliation: CNRS, ENS Cachan
+        - name: James Brotherston
+          affiliation: University College London
+        - name: Corina Cîrstea
+          affiliation: University of Southampton
+        - name: Véronique Cortier
+          affiliation: CNRS, LORIA
+        - name: Gilles Dowek
+          affiliation: INRIA & ENS Cachan
+        - name: Thomas Ehrhard
+          affiliation: Université Paris Diderot
+        - name: Diego Figueira
+          affiliation: LaBRI
+        - name: Stefan Göller
+          affiliation: CNRS, ENS Cachan
+        - name: Jean Goubault-Larrecq
+          affiliation: ENS Cachan
+        - name: Neil Immerman
+          affiliation: University of Massachusetts, Amherst
+        - name: Bart Jacobs
+          affiliation: Radboud University Nijmegen
+        - name: Elham Kashefi
+          affiliation: CNRS, Laboratoire d'Informatique de Paris 6 & University of Edinburgh
+        - name: Antonín Kučera
+          affiliation: Masaryk University
+        - name: Carsten Lutz
+          affiliation: Universität Bremen
+        - name: Barnaby Martin
+          affiliation: Durham University
+        - name: Stefan Milius
+          affiliation: Friedrich-Alexander Universität Erlangen-Nürnberg
+        - name: David Monniaux
+          affiliation: CNRS, VERIMAG
+        - name: Joël Ouaknine
+          affiliation: MPI-SWS & University of Oxford
+          role: chair
+        - name: Dominique Perrin
+          affiliation: Université Paris-Est
+        - name: Brigitte Pientka
+          affiliation: McGill University
+        - name: Alexander Rabinovich
+          affiliation: Tel Aviv University
+        - name: Ofer Strichman
+          affiliation: Technion
+        - name: Christine Tasson
+          affiliation: Université Paris Diderot
+        - name: Margus Veanes
+          affiliation: Microsoft Research
+  2018:
+    when:
+      start: 2018-07-09
+      end: 2018-07-12
+    location: Oxford, UK
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/3209108
+      - type: website
+        url: https://lics.siglog.org/archive/2018/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2018
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 217
+          accepted: 92
+        breakdown:
+          - label: abstracts submitted
+            count: 263
+    committees:
+      program:
+        - name: Martin Hofmann
+          role: chair
+          affiliation: LMU Munich
+        - name: Gilles Barthe
+          affiliation: IMDEA Software Institute
+        - name: Michael Benedikt
+          affiliation: Univ. Oxford
+        - name: Hans L. Bodlaender
+          affiliation: Utrecht University
+        - name: Ugo Dal Lago
+          affiliation: Univ. Bologna & INRIA Sophia Antipolis
+        - name: Samir Datta
+          affiliation: Chennai Mathematical Institute
+        - name: Anuj Dawar
+          affiliation: Univ. Cambridge
+        - name: Josée Desharnais
+          affiliation: Univ. Laval
+        - name: Jérôme Feret
+          affiliation: INRIA, ENS Paris
+        - name: Erich Grädel
+          affiliation: RWTH Aachen
+        - name: Ichiro Hasuo
+          affiliation: NII Tokyo
+        - name: Justin Hsu
+          affiliation: UCL
+        - name: Alan Jeffrey
+          affiliation: Mozilla Research
+        - name: Bartek Klin
+          affiliation: Univ. Warsaw
+        - name: Antonina Kolokolova
+          affiliation: Memorial Univ. Newfoundland
+        - name: Orna Kupferman
+          affiliation: Hebrew Univ. Jerusalem
+        - name: Daniel Leivant
+          affiliation: Indiana Univ
+        - name: Daniel R. Licata
+          affiliation: Carnegie Mellon University
+        - name: Anthony Widjaja Lin
+          affiliation: Univ. Oxford
+        - name: Sebastian Maneth
+          affiliation: Univ. Bremen
+        - name: Anca Muscholl
+          affiliation: Univ. Bordeaux
+        - name: Brigitte Pientka
+          affiliation: McGill University
+        - name: Thomas Place
+          affiliation: Univ. Bordeaux
+        - name: Ramyaa Ramyaa
+          affiliation: New Mexico Tech
+        - name: Giselle Reis
+          affiliation: Carnegie Mellon (Qatar
+        - name: Sylvain Schmitz
+          affiliation: ENS Paris-Saclay
+        - name: Nicole Schweikardt
+          affiliation: HU Berlin
+        - name: Peter Selinger
+          affiliation: Dalhousie University
+        - name: Zhong Shao
+          affiliation: Yale University
+        - name: Ana Sokolova
+          affiliation: Univ. Salzburg
+        - name: Thomas Streicher
+          affiliation: TU Darmstadt
+        - name: Carolyn Talcott
+          affiliation: SRI International
+        - name: Lijun Zhang
+          affiliation: Chinese Academy of Sciences, Beijing
+  2019:
+    when:
+      start: 2019-06-24
+      end: 2019-06-27
+    location: Vancouver, BC, Canada
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/8765678/proceeding
+      - type: website
+        url: https://lics.siglog.org/archive/2019/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2019
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 154
+          accepted: 60
+        breakdown:
+          - label: abstracts submitted
+            count: 189
+    committees:
+      program:
+        - name: Parosh A. Abdulla
+          affiliation: Uppsala University, Sweden
+        - name: Luca Aceto
+          affiliation: Reykjavik University, Iceland / Gran Sasso Science Institute, Italy
+        - name: C. Aiswarya
+          affiliation: Chennai Mathematical Institute, India
+        - name: Myrto Arapinis
+          affiliation: University of Edinburgh, UK
+        - name: Lars Birkedal
+          affiliation: Aarhus University, Denmark
+        - name: Patricia Bouyer
+          affiliation: CNRS, France
+          role: chair
+        - name: Arnaud Carayol
+          affiliation: CNRS, France
+        - name: Kaustuv Chaudhuri
+          affiliation: Inria, France
+        - name: Thierry Coquand
+          affiliation: University of Gothenburg, Sweden
+        - name: Kousha Etessami
+          affiliation: University of Edinburgh, UK
+        - name: Maribel Fernández
+          affiliation: King's College London, UK
+        - name: Santiago Figueira
+          affiliation: Univ. Buenos Aires, Argentina
+        - name: Mai Gehrke
+          affiliation: CNRS, France
+        - name: Stefan Kiefer
+          affiliation: University of Oxford, UK
+        - name: Aleks Kissinger
+          affiliation: Radboud Univ., NL
+        - name: Barbara König
+          affiliation: Univ. Duisburg-Essen, Germany
+        - name: Laura Kovács
+          affiliation: TU Wien, Austria
+        - name: Stephan Kreutzer
+          affiliation: TU Berlin, Germany
+        - name: Antonín Kučera
+          affiliation: Masaryk University, Czech Republic
+        - name: Sławomir Lasota
+          affiliation: University of Warsaw, Poland
+        - name: Ranko Lazić
+          affiliation: University of Warwick, UK
+        - name: Stefan Mengel
+          affiliation: CNRS, France
+        - name: Catuscia Palamidessi
+          affiliation: Inria, France
+        - name: Prakash Panangaden
+          affiliation: McGill University, Canada
+        - name: Sophie Pinchinat
+          affiliation: University of Rennes, France
+        - name: Andrew M. Pitts
+          affiliation: University of Cambridge, UK
+        - name: Karin Quaas
+          affiliation: Universität Leipzig, Germany
+        - name: Jean-François Raskin
+          affiliation: Univ. Libre de Bruxelles, Belgium
+        - name: Pierre-Alain Reynier
+          affiliation: Aix-Marseille University, France
+        - name: Tony Tan
+          affiliation: National Taiwan University, Taiwan
+        - name: Victor Vianu
+          affiliation: U.C. San Diego, USA
+  2020:
+    when:
+      start: 2020-07-08
+      end: 2020-07-11
+    location: Online
+    notes:
+      - Originally planned for Saarbrücken, Germany.
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/3373718
+      - type: website
+        url: https://lics.siglog.org/archive/2020/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2020
+        label: Committee archive
+      - type: source
+        label: Program chair report
+        url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 174
+          accepted: 69
+        breakdown:
+          - label: abstracts submitted
+            count: 192
+    committees:
+      program:
+        - name: Andreas Abel
+          affiliation: Gothenburg University, Sweden
+        - name: Steve Awodey
+          affiliation: Carnegie Mellon University, USA
+        - name: Christel Baier
+          affiliation: TU Dresden, Germany
+        - name: Supratik Chakraborty
+          affiliation: IIT Bombay, India
+        - name: Yijia Chen
+          affiliation: Fudan University, China
+        - name: Pierre Clairambault
+          affiliation: CNRS & ENS Lyon, France
+        - name: Ugo Dal Lago
+          affiliation: University of Bologna & INRIA, Italy
+        - name: Laure Daviaud
+          affiliation: City, University of London, UK
+        - name: Anuj Dawar
+          affiliation: University of Cambridge, UK
+        - name: Josée Desharnais
+          affiliation: Université Laval, Canada
+        - name: Jörg Endrullis
+          affiliation: Vrije Universiteit Amsterdam, NL
+        - name: Emmanuel Filiot
+          affiliation: Université Libre de Bruxelles, Belgium
+        - name: Rob van Glabbeek
+          affiliation: Data61, CSIRO, Sydney, Australia
+        - name: Emmanuel Jeandel
+          affiliation: Université de Lorraine, France
+        - name: Bakhadyr Khoussainov
+          affiliation: The University of Auckland, New Zealand
+        - name: Hélène Kirchner
+          affiliation: INRIA, France
+        - name: Naoki Kobayashi
+          affiliation: The University of Tokyo, Japan
+          role: chair
+        - name: Antonina Kolokolova
+          affiliation: Memorial University of Newfoundland, Canada
+        - name: Orna Kupferman
+          affiliation: Hebrew University, Israel
+        - name: Radu Mardare
+          affiliation: University of Strathclyde, UK
+        - name: David Monniaux
+          affiliation: CNRS & University of Grenoble, France
+        - name: Joanna Ochremiak
+          affiliation: CNRS & University of Bordeaux, France
+        - name: Valeria de Paiva
+          affiliation: Samsung Research America and University of Birmingham, USA
+        - name: Elaine Pimentel
+          affiliation: UFRN, Brazil
+        - name: André Platzer
+          affiliation: Carnegie Mellon University, USA
+        - name: Davide Sangiorgi
+          affiliation: University of Bologna & INRIA, Italy
+        - name: Alex Simpson
+          affiliation: University of Ljubljana, Slovenia
+        - name: Pawel Sobocinski
+          affiliation: Tallinn University of Technology, Estonia
+        - name: Viorica Sofronie-Stokkermans
+          affiliation: University Koblenz-Landau, Germany
+        - name: Sam Staton
+          affiliation: University of Oxford, UK
+        - name: Christine Tasson
+          affiliation: Université de Paris, IRIF, France
+        - name: Makoto Tatsuta
+          affiliation: National Institute of Informatics, Japan
+        - name: Igor Walukiewicz
+          affiliation: CNRS & University of Bordeaux,France
+        - name: James Worrell
+          affiliation: University of Oxford, UK
+  2021:
+    when:
+      start: 2021-06-29
+      end: 2021-07-02
+    location: Online
+    notes:
+      - Originally planned for Rome, Italy.
+    links:
+      - type: website
+        url: https://lics.siglog.org/archive/2021/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2021
+        label: Committee archive
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/9470497/proceeding
+      - type: source
+        url: https://ieeexplore.ieee.org/document/9470530/
+        label: Proceedings foreword
+    counts:
+      submissions:
+        overall:
+          submitted: 227
+          accepted: 91
+    committees:
+      program:
+        - name: Christoph Berkholz
+          affiliation: Humboldt-University Berlin
+        - name: Meghyn Bienvenu
+          affiliation: CNRS, University of Bordeaux
+        - name: Filippo Bonchi
+          affiliation: University of Pisa
+        - name: Véronique Bruyère
+          affiliation: University of Mons
+        - name: Yu-Fang Chen
+          affiliation: Academia Sinica
+        - name: Dmitry Chistikov
+          affiliation: University of Warwick
+        - name: Silvia Crafa
+          affiliation: University of Padova
+        - name: Amina Doumane
+          affiliation: CNRS-ENS de Lyon
+        - name: Stéphanie Delaune
+          affiliation: University Rennes, CNRS, IRISA
+        - name: Ekaterina Fokina
+          affiliation: TU Wien
+        - name: Marco Gaboardi
+          affiliation: Boston University
+        - name: Adria Gascón
+          affiliation: Google UK
+        - name: Lauri Hella
+          affiliation: Tampere University
+        - name: Ekaterina Komendantskaya
+          affiliation: Heriott-Watt University
+        - name: Benoit Larose
+          affiliation: UQAM, Montréal
+        - name: Jérôme Leroux
+          affiliation: CNRS, University of Bordeaux
+        - name: Leonid Libkin
+          affiliation: Univ. of Edinburgh/ENS-Paris
+          role: chair
+        - name: Wim Martens
+          affiliation: University of Bayreuth
+        - name: Peter O’Hearn
+          affiliation: UCL/Facebook
+        - name: Daniela Petrisan
+          affiliation: Université de Paris, CNRS, IRIF
+        - name: Miguel Romero
+          affiliation: Universidad Adolfo Ibáñez
+        - name: Philippe Schnoebelen
+          affiliation: CNRS and ENS Paris-Saclay
+        - name: Olivier Serre
+          affiliation: Université de Paris, CNRS, IRIF
+        - name: Sebastian Siebertz
+          affiliation: University of Bremen
+        - name: Kristina Sojakova
+          affiliation: INRIA
+        - name: Alwen Tiu
+          affiliation: Australian National University
+        - name: Patrick Totzke
+          affiliation: University of Liverpool
+        - name: Szymon Toruńczyk
+          affiliation: University of Warsaw
+        - name: Takeshi Tsukada
+          affiliation: University of Tokyo
+        - name: Jamie Vicary
+          affiliation: University of Cambridge
+        - name: Michael Zakharyaschev
+          affiliation: Birkbeck
+        - name: Anna Zamansky
+          affiliation: Haifa University
+        - name: Georg Zetzsche
+          affiliation: Max Planck Institute for Software Systems
+        - name: Thomas Zeume
+          affiliation: Ruhr-Universität Bochum
+  2022:
+    when:
+      start: 2022-08-02
+      end: 2022-08-05
+    location: Haifa, Israel
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/3531130
+      - type: website
+        url: https://lics.siglog.org/archive/2022/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2022
+        label: Committee archive
+    counts:
+      submissions:
+        overall:
+          submitted: 181
+          accepted: 63
+    committees:
+      program:
+        - name: Zena M. Ariola
+          affiliation: University of Oregon, US
+        - name: Christel Baier
+          affiliation: TU Dresden, Germany (chair
+          role: chair
+        - name: Michael Benedikt
+          affiliation: University of Oxford, UK
+        - name: Udi Boker
+          affiliation: IDC Herzliya, Israel
+        - name: Swarat Chaudhuri
+          affiliation: University of Texas at Austin, US
+        - name: Lorenzo Clemente
+          affiliation: University of Warsaw, Poland
+        - name: Liron Cohen
+          affiliation: Ben-Gurion University, Israel
+        - name: Thomas Colcombet
+          affiliation: CNRS IRIF Paris, France
+        - name: Thierry Coquand
+          affiliation: University of Gothenburg, Sweden
+        - name: Martin Hötzel Escardó
+          affiliation: University of Birmingham, UK
+        - name: Marcelo P. Fiore
+          affiliation: University of Cambridge, UK
+        - name: Stefan Göller
+          affiliation: University of Kassel, Germany
+        - name: Jan Hoffmann
+          affiliation: CMU, Pittsburgh, US
+        - name: Benjamin Lucien Kaminski
+          affiliation: University College London, UK
+        - name: Shin-ya Katsumata
+          affiliation: National Institute of Informatics, Tokyo, Japan
+        - name: Juha Kontinen
+          affiliation: University of Helsinki, Finland
+        - name: Jan Kretínský
+          affiliation: TU Munich, Germany
+        - name: Antonín Kučera
+          affiliation: Masaryk University, Brno, Czech Republic
+        - name: Ranko Lazić
+          affiliation: University of Warwick, UK
+        - name: Karoliina Lehtinen
+          affiliation: CNRS, Aix-Marseille University, France
+        - name: Christof Löding
+          affiliation: RWTH Aachen, Germany
+        - name: Assia Mahboubi
+          affiliation: INRIA, Nantes University, France, and, Vrije Universiteit Amsterdam, NL
+        - name: Annabelle McIver
+          affiliation: Macquarie University, Sydney, Australia
+        - name: Nelma Moreira
+          affiliation: University of Porto, Portugal
+        - name: Aniello Murano
+          affiliation: Universita degli Studi di Napoli Federico II, Italy
+        - name: Kedar Namjoshi
+          affiliation: Nokia Bell Labs, US
+        - name: Joanna Ochremiak
+          affiliation: CNRS LaBRI Bordeaux, France
+        - name: Prakash Panangaden
+          affiliation: McGill University, Canada
+        - name: Elaine Pimentel
+          affiliation: Universidade Federal do Rio Grande do Norte, Brazil
+        - name: Revantha Ramanayake
+          affiliation: University of Groningen, Netherlands
+        - name: Jean-François Raskin
+          affiliation: Université Libre de Bruxelles, Belgium
+        - name: Sylvain Schmitz
+          affiliation: IRIF, Université de Paris, France
+        - name: Tachio Terauchi
+          affiliation: Waseda University, Tokyo, Japan
+        - name: Henning Urbat
+          affiliation: FAU Erlangen-Nürnberg, Germany
+        - name: Mahesh Viswanathan
+          affiliation: University of Illinois, US
+  2023:
+    when:
+      start: 2023-06-26
+      end: 2023-06-29
+    location: Boston, MA, USA
+    links:
+      - type: website
+        url: https://lics.siglog.org/archive/2023/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2023
+        label: Committee archive
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/10175635/proceeding
+      - type: source
+        url: https://ieeexplore.ieee.org/document/10175826/
+        label: Proceedings foreword
+    counts:
+      submissions:
+        overall:
+          submitted: 192
+          accepted: 63
+    committees:
+      program:
+        - name: Igor Walukiewicz
+          affiliation: CNRS, Université de Bordeaux, France
+          role: chair
+        - name: S. Akshay
+          affiliation: IIT Bombay, India
+        - name: Shaull Almagor
+          affiliation: Technion, Israel
+        - name: Pablo Barceló
+          affiliation: Universidad Católica de Chile
+        - name: Manuel Bodirsky
+          affiliation: TU Dresden, Germany
+        - name: Dmitry Chistikov
+          affiliation: University of Warwick, UK
+        - name: Ugo Dal Lago
+          affiliation: University of Bologna & INRIA Sophia Antipolis
+        - name: Anuj Dawar
+          affiliation: University of Cambridge, UK
+        - name: Valeria de Paiva
+          affiliation: Topos Institute, Berkeley, USA
+        - name: Stéphane Demri
+          affiliation: CNRS, LMF, France
+        - name: Yuxin Deng
+          affiliation: East China Normal University, China
+        - name: Arnaud Durand
+          affiliation: Université Paris Cité, France
+        - name: Claudia Faggian
+          affiliation: IRIF, CNRS and Université Paris Cité
+        - name: Maribel Fernández
+          affiliation: King's College London, UK
+        - name: Matthew Hague
+          affiliation: Royal Holloway University of London, UK
+        - name: Justin Hsu
+          affiliation: Cornell University, USA
+        - name: Shin-ya Katsumata
+          affiliation: National Institute of Informatics, Japan
+        - name: Alex Kavvos
+          affiliation: University of Bristol, UK
+        - name: Stefan Kiefer
+          affiliation: University of Oxford, UK
+        - name: Bartek Klin
+          affiliation: University of Oxford, UK
+        - name: Naoki Kobayashi
+          affiliation: University of Tokyo, Japan
+        - name: Barbara Koenig
+          affiliation: Duisburg-Essen, Germany
+        - name: Laura Kovács
+          affiliation: Vienna University of Technology, Austria
+        - name: Filip Mazowiecki
+          affiliation: University of Warsaw
+        - name: Damiano Mazza
+          affiliation: CNRS, LIPN, France
+        - name: Catuscia Palamidessi
+          affiliation: INRIA, LIX, France
+        - name: Daniela Petrisan
+          affiliation: IRIF, France
+        - name: André Platzer
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Damien Pous
+          affiliation: CNRS, LIP, France
+        - name: Pawel Sobocinski
+          affiliation: Tallinn University of Technology, Estonia
+        - name: Szymon Toruńczyk
+          affiliation: University of Warsaw, Poland
+        - name: Frits Vaandrager
+          affiliation: Radboud University, The Netherlands
+        - name: Fabio Zanasi
+          affiliation: University College London, UK
+        - name: Georg Zetzsche
+          affiliation: MPI-SWS, Germany
+        - name: Thomas Zeume
+          affiliation: Ruhr-Universität Bochum, Germany
+  2024:
+    when:
+      start: 2024-07-08
+      end: 2024-07-11
+    location: Tallinn, Estonia
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1145/3661814
+      - type: website
+        url: https://lics.siglog.org/archive/2024/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2024
+        label: Committee archive
+    counts:
+      submissions:
+        overall:
+          submitted: 236
+          accepted: 72
+    committees:
+      program:
+        - name: Mohamed Faouzi Atig
+          affiliation: Uppsala University
+        - name: Steve Awodey
+          affiliation: CMU
+        - name: Libor Barto
+          affiliation: Charles University, Prague
+        - name: Lars Birkedal
+          affiliation: Aarhus University
+        - name: Pierre Clairambault
+          affiliation: CNRS & Aix-Marseille Université
+        - name: Thierry Coquand
+          affiliation: University of Gothenburg
+        - name: Wojciech Czerwiński
+          affiliation: Univ. Warsaw
+        - name: Ugo Dal Lago
+          affiliation: University of Bologna
+          role: cochair
+        - name: Laurent Doyen
+          affiliation: CNRS
+        - name: Javier Esparza
+          affiliation: TUM
+          role: cochair
+        - name: Emmanuel Filiot
+          affiliation: Univ. Libre de Bruxelles
+        - name: Bernd Finkbeiner
+          affiliation: CISPA
+        - name: Cameron Freer
+          affiliation: MIT
+        - name: Moses Ganardi
+          affiliation: MPI-SWS
+        - name: Pierre Ganty
+          affiliation: IMDEA Software
+        - name: Deepak Garg
+          affiliation: MPI-SWS
+        - name: Francesco Gavazzo
+          affiliation: University of Pisa
+        - name: Silvia Ghilezan
+          affiliation: University of Novi Sad
+        - name: Rob van Glabbeek
+          affiliation: Univ. Edinburgh
+        - name: Christoph Haase
+          affiliation: University of Oxford
+        - name: Masahito Hasegawa
+          affiliation: Kyoto University
+        - name: Ichiro Hasuo
+          affiliation: Nat. Inst. of Informatics
+        - name: Ohad Kammar
+          affiliation: University of Edinburgh
+        - name: Bruce Kapron
+          affiliation: University of Victoria
+        - name: Juha Kontinen
+          affiliation: University of Helsinki
+        - name: Cynthia Kop
+          affiliation: Radboud University
+        - name: S.N. Krishna
+          affiliation: IIT Bombay
+        - name: Andrzej Murawski
+          affiliation: University of Oxford
+        - name: Sara Negri
+          affiliation: University of Genova
+        - name: Petr Novotný
+          affiliation: Masaryk University
+        - name: Michele Pagani
+          affiliation: ENS Lyon
+        - name: Simon Perdrix
+          affiliation: Inria, Loria
+        - name: Sasha Rubin
+          affiliation: University of Sydney
+        - name: Lutz Schröder
+          affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg
+        - name: Peter Selinger
+          affiliation: Dalhousie University
+        - name: Ana Sokolova
+          affiliation: University of Salzburg
+        - name: Lutz Straßburger
+          affiliation: Inria Saclay
+        - name: Mirco Tribastone
+          affiliation: IMT Lucca
+        - name: Anthony Widjaja Lin
+          affiliation: University of Kaiserslautern & MPI-SWS
+        - name: Nobuko Yoshida
+          affiliation: University of Oxford
+  2025:
+    when:
+      start: 2025-06-23
+      end: 2025-06-26
+    location: Singapore
+    links:
+      - type: website
+        url: https://lics.siglog.org/archive/2025/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2025
+        label: Committee archive
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/11186120/proceeding
+      - type: source
+        url: https://ieeexplore.ieee.org/document/11186295/
+        label: Proceedings foreword
+    counts:
+      submissions:
+        overall:
+          submitted: 215
+          accepted: 66
+    committees:
+      program:
+        - name: Barbara König
+          role: cochair
+          affiliation: University of Duisburg-Essen
+        - name: Lars Birkedal
+          role: cochair
+          affiliation: Aarhus University
+        - name: Amal Ahmed
+          affiliation: Northeastern University
+        - name: Thorsten Altenkirch
+          affiliation: University of Nottingham
+        - name: Parosh Aziz Abdulla
+          affiliation: Uppsala University
+        - name: Giorgio Bacci
+          affiliation: Aalborg University
+        - name: Christel Baier
+          affiliation: TU Dresden
+        - name: Stephanie Balzer
+          affiliation: Carnegie Mellon University
+        - name: Mikołaj Bojańczyk
+          affiliation: University of Warsaw
+        - name: Filippo Bonchi
+          affiliation: University of Pisa
+        - name: Patricia Bouyer
+          affiliation: CNRS
+        - name: Luis Caires
+          affiliation: Técnico Lisboa and INESC-ID
+        - name: Hubie Chen
+          affiliation: King's College London
+        - name: Agata Ciabattoni
+          affiliation: TU Wien
+        - name: Thomas Ehrhard
+          affiliation: Université Paris Cité, CNRS, Inria
+        - name: Diego Figueira
+          affiliation: CNRS & LaBRI, Université Bordeaux
+        - name: Wan Fokkink
+          affiliation: Vrije Universiteit Amsterdam
+        - name: Daniel Gratzer
+          affiliation: Aarhus University
+        - name: Chris Heunen
+          affiliation: University of Edinburgh
+        - name: Guilhem Jaber
+          affiliation: Nantes Université
+        - name: Patricia Johann
+          affiliation: Appalachian State University
+        - name: Robbert Krebbers
+          affiliation: Radboud University Nijmegen
+        - name: Stephan Kreutzer
+          affiliation: TU Berlin
+        - name: James Laird
+          affiliation: University of Bath
+        - name: Stefan Milius
+          affiliation: FAU Erlangen-Nürnberg
+        - name: Alexandre Miquel
+          affiliation: Universidad de la República, Montevideo
+        - name: Rasmus Ejlers Møgelberg
+          affiliation: IT University of Copenhagen
+        - name: Anders Mörtberg
+          affiliation: Stockholm University
+        - name: Gopalan Nadathur
+          affiliation: University of Minnesota
+        - name: Frank Pfenning
+          affiliation: Carnegie Mellon University
+        - name: André Platzer
+          affiliation: Karlsruhe Institute of Technology
+        - name: Jakob Rehof
+          affiliation: TU Dortmund
+        - name: Ana Sokolova
+          affiliation: University of Salzburg
+        - name: Kristina Sojakova
+          affiliation: Inria
+        - name: Sam Staton
+          affiliation: University of Oxford
+        - name: Nicolas Tabareau
+          affiliation: Inria
+        - name: Joseph Tassarotti
+          affiliation: New York University
+        - name: Takeshi Tsukada
+          affiliation: Chiba University
+        - name: Nikos Tzevelekos
+          affiliation: Queen Mary University of London
+  2026:
+    when:
+      start: 2026-07-20
+      end: 2026-07-23
+    location: Lisbon, Portugal
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-380
+      - type: website
+        url: https://lics.siglog.org/archive/2026/index.html
+        label: Archived conference website
+      - type: source
+        url: https://lics.siglog.org/archive/pc.html#2026
+        label: Committee archive
+      - type: source
+        label: Proceedings front matter
+        url: https://doi.org/10.4230/LIPIcs.LICS.2026.0
+    counts:
+      submissions:
+        overall:
+          submitted: 293
+          accepted: 82
+    committees:
+      program:
+        - name: Joost-Pieter Katoen
+          role: cochair
+          affiliation: RWTH Aachen University and University of Twente
+        - name: Claudia Faggian
+          role: cochair
+          affiliation: CNRS, Université Paris Cité
+        - name: Parosh Abdulla
+          affiliation: Uppsala University
+        - name: Andreas Abel
+          affiliation: Gothenburg University
+        - name: S. Akshay
+          affiliation: IIT Bombay
+        - name: Thorsten Altenkirch
+          affiliation: University of Nottingham
+          role: associate chair
+        - name: Maria Paola Bonacina
+          affiliation: Università degli Studi di Verona
+        - name: Luis Caires
+          affiliation: Técnico Lisboa
+        - name: Pablo Castro
+          affiliation: University of Rio Cuarto
+        - name: Anupam Das
+          affiliation: University of Birmingham
+        - name: Laure Daviaud
+          affiliation: University of East-Anglia
+        - name: Anuj Dawar
+          affiliation: University of Cambridge
+          role: associate chair
+        - name: Yuxin Deng
+          affiliation: East China Normal University
+        - name: Farzaneh Derakhshan
+          affiliation: Illinois Tech
+        - name: Jan Dreier
+          affiliation: TU Vienna
+        - name: Marco Gaboardi
+          affiliation: Boston University
+        - name: Fabio Gadducci
+          affiliation: University of Pisa
+          role: associate chair
+        - name: Dan Ghica
+          affiliation: Huawei Central Software Institute and University of Birmingham
+        - name: Jean Goubault-Larrecq
+          affiliation: ENS Paris Saclay
+        - name: Martin Grohe
+          affiliation: RWTH Aachen University
+        - name: Ichiro Hasuo
+          affiliation: NII Tokyo
+        - name: Steven Holtzen
+          affiliation: Northeastern University
+        - name: Justin Hsu
+          affiliation: Cornell University
+        - name: Marie Kerjean
+          affiliation: CNRS, Université Sorbonne Paris Nord
+        - name: Delia Kesner
+          affiliation: Université Paris Cité
+        - name: Sandra Kiefer
+          affiliation: University of Oxford
+        - name: Eun Jung Kim
+          affiliation: KAIST
+        - name: Aleks Kissinger
+          affiliation: University of Oxford
+        - name: Laura Kovács
+          affiliation: TU Wien
+        - name: Shankara Narayanan Krishna
+          affiliation: IIT Bombay
+        - name: Antonín Kučera
+          affiliation: Masaryk University
+        - name: Orna Kupferman
+          affiliation: Hebrew University
+          role: associate chair
+        - name: Sławomir Lasota
+          affiliation: University of Warsaw
+        - name: Ranko Lazić
+          affiliation: University of Warwick
+        - name: Christoph Matheja
+          affiliation: University of Oldenburg
+        - name: Koko Muroya
+          affiliation: Ochanomizu University
+        - name: Anca Muscholl
+          affiliation: Université de Bordeaux
+        - name: Daniel Neuen
+          affiliation: Max-Planck-Institut Informatics
+        - name: Paige Randall North
+          affiliation: Utrecht University
+        - name: Hugo Paquet
+          affiliation: Inria, École Normale Supérieure
+        - name: Nir Piterman
+          affiliation: University of Gothenburg
+        - name: Ramyaa Ramyaa
+          affiliation: New Mexico Tech
+        - name: Jurriaan Rot
+          affiliation: Radboud University
+        - name: Davide Sangiorgi
+          affiliation: University of Bologna
+        - name: Pascal Schweitzer
+          affiliation: TU Darmstadt
+        - name: Mahsa Shirmohammadi
+          affiliation: CNRS, Université Paris Cité
+        - name: Pawel Sobocinski
+          affiliation: TalTech
+        - name: Lidia Tendera
+          affiliation: University of Opole
+        - name: Benoît Valiron
+          affiliation: CentraleSupélec
+        - name: Jana Wagemaker
+          affiliation: Radboud University
+        - name: Thorsten Wißmann
+          affiliation: University of Erlangen
+        - name: James Worrell
+          affiliation: University of Oxford
+        - name: Mingsheng Ying
+          affiliation: University of Technology Sydney
+        - name: Georg Zetzsche
+          affiliation: Max Planck Institute for Software Systems
+        - name: Martin Zimmermann
+          affiliation: Aalborg University
+  2027:
+    when:
+      start: 2027-06-21
+      end: 2027-06-24
+    location: Université du Québec à Montréal, Montréal, Québec, Canada
+    deadlines:
+      - milestone: submission
+        deliverable: abstract
+        at: 2027-01-14T23:59:00-12:00
+      - milestone: submission
+        deliverable: paper
+        at: 2027-01-21T23:59:00-12:00
+      - milestone: notification
+        at: 2027-04-15
+    links:
+      - type: website
+        url: https://lics.siglog.org/lics27/
+      - type: cfp
+        url: https://lics.siglog.org/lics27/cfp.php
+    committees:
+      program:
+        - name: Pablo Barceló
+          role: cochair
+          affiliation: Pontificia Universidad Católica de Chile
+        - name: Alexandra Silva
+          role: cochair
+          affiliation: Cornell University
+        - name: Gilles Barthe
+          role: associate chair
+          affiliation: MPI-SWS & IMDEA Software Institute
+        - name: Michael Benedikt
+          role: associate chair
+          affiliation: Oxford University
+        - name: Barbara König
+          role: associate chair
+          affiliation: Universität Duisburg-Essen
+        - name: Anca Muscholl
+          role: associate chair
+          affiliation: University of Bordeaux
+        - name: Samson Abramsky
+          affiliation: University College London
+        - name: C Aiswarya
+          affiliation: Chennai Mathematical Institute
+        - name: S. Akshay
+          affiliation: IIT Bombay
+        - name: Carlo Angiuli
+          affiliation: Indiana University
+        - name: Zena M. Ariola
+          affiliation: University of Oregon
+        - name: A. R. Balasubramanian
+          affiliation: MPI-SWS
+        - name: Stephanie Balzer
+          affiliation: Carnegie Mellon University
+        - name: Jialu Bao
+          affiliation: Northeastern University
+        - name: Kevin Batz
+          affiliation: University of Muenster
+        - name: Michael Blondin
+          affiliation: Université de Sherbrooke
+        - name: Mikolaj Bojanczyk
+          affiliation: University of Warsaw
+        - name: Silvia Butti
+          affiliation: King’s College London
+        - name: Antonio Casares
+          affiliation: LIS, Aix-Marseille University
+        - name: Evan Cavallo
+          affiliation: University of Gothenburg & Chalmers University of Technology
+        - name: Lorenzo Clemente
+          affiliation: University of Warsaw
+        - name: Liron Cohen
+          affiliation: Ben-Gurion University
+        - name: Thomas Colcombet
+          affiliation: IRIF, CNRS, Université Paris Cité
+        - name: Victor Dalmau
+          affiliation: Universitat Pompeu Fabra
+        - name: Stéphane Demri
+          affiliation: LMF, CNRS, ENS Paris-Saclay
+        - name: Rayna Dimitrova
+          affiliation: CISPA Helmholtz Center for Information Security
+        - name: Elena Di Lavore
+          affiliation: Tallinn University of Technology
+        - name: Raul Fervari
+          affiliation: CONICET & Universidad Nacional de Córdoba
+        - name: Dana Fisman
+          affiliation: Ben-Gurion University of the Negev
+        - name: Marie Fortin
+          affiliation: IRIF, CNRS, Université Paris Cité
+        - name: Nate Foster
+          affiliation: EPFL & Jane Street
+        - name: Cameron Freer
+          affiliation: MIT
+        - name: Sergey Goncharov
+          affiliation: University of Birmingham
+        - name: Daniel Gratzer
+          affiliation: Aarhus University
+        - name: Chris Heunen
+          affiliation: University of Edinburgh
+        - name: Patricia Johann
+          affiliation: Appalachian State University
+        - name: Sebastian Junges
+          affiliation: Radboud University
+        - name: Benjamin Lucien Kaminski
+          affiliation: Saarland University & University College London
+        - name: Edon Kelmendi
+          affiliation: Queen Mary University of London
+        - name: Katherine Kosaian
+          affiliation: University of Iowa
+        - name: Angeliki Koutsoukou-Argyraki
+          affiliation: Royal Holloway, University of London and University of Cambridge
+        - name: Nicolai Kraus
+          affiliation: University of Nottingham
+        - name: Clemens Kupke
+          affiliation: University of Strathclyde
+        - name: Matthias Lanzinger
+          affiliation: TU Wien
+        - name: Anthony Lin
+          affiliation: TU Kaiserslautern & MPI-SWS
+        - name: Moritz Lichter
+          affiliation: RWTH Aachen University
+        - name: Sonia Marin
+          affiliation: University of Birmingham
+        - name: Cristina Matache
+          affiliation: University of Birmingham
+        - name: Filip Mazowiecki
+          affiliation: University of Warsaw
+        - name: Aart Middeldorp
+          affiliation: University of Innsbruck
+        - name: Mikaël Monet
+          affiliation: Inria Lille
+        - name: Rémi Morvan
+          affiliation: Université de Lille
+        - name: Antoine Mottet
+          affiliation: Hamburg University of Technology
+        - name: Yoshiki Nakamura
+          affiliation: Chiba University
+        - name: Renato Neves
+          affiliation: University of Minho
+        - name: Peter O’Hearn
+          affiliation: Meta & University College London
+        - name: Jakub Opršal
+          affiliation: University of Birmingham
+        - name: Prakash Panangaden
+          affiliation: University of Edinburgh & McGill University
+        - name: Michał Pilipczuk
+          affiliation: University of Warsaw
+        - name: Miguel Romero
+          affiliation: Pontificia Universidad Católica de Chile
+        - name: Benjamin Rossman
+          affiliation: Duke University
+        - name: Sylvain Schmitz
+          affiliation: Université Paris Cité
+        - name: Peter Selinger
+          affiliation: Dalhousie University
+        - name: Cristina Sirangelo
+          affiliation: IRIF, Université Paris Cité & RelationalAI
+        - name: Femke van Raamsdonk
+          affiliation: Vrije Universiteit Amsterdam
+        - name: Niels van der Weide
+          affiliation: Radboud University & Eötvös Loránd University
+        - name: Henning Urbat
+          affiliation: FAU Erlangen-Nürnberg
+        - name: Marc Zeitoun
+          affiliation: LaBRI, University of Bordeaux
+        - name: Thomas Zeume
+          affiliation: Ruhr University Bochum
+        - name: Standa Živný
+          affiliation: University of Oxford
+        - name: Florian Zuleger
+          affiliation: TU München

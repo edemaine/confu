@@ -1,9 +1,174 @@
 id: AofA
 acronym: AofA
-title: International Meeting on Probabilistic, Combinatorial, and Asymptotic Methods for the Analysis of Algorithms
+title: International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
 topics:
   - algorithms
+notes:
+  - In 2009, the Analysis of Algorithms (AofA) and Mathematics and Computer Science (MathInfo) meeting series merged.
 editions:
+  1993:
+    title: Average-Case Analysis of Algorithms
+    location: Schloss Dagstuhl, Germany
+    when:
+      start: 1993-07-12
+      end: 1993-07-16
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://www.dagstuhl.de/9328
+    committees:
+      organizing:
+        - name: Philippe Flajolet
+        - name: Rainer Kemp
+        - name: Helmut Prodinger
+  1995:
+    title: Average-Case Analysis of Algorithms
+    location: Schloss Dagstuhl, Germany
+    when:
+      start: 1995-07-03
+      end: 1995-07-07
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        url: https://www.dagstuhl.de/9527
+        label: Conference dates
+    committees:
+      organizing:
+        - name: Philippe Flajolet
+        - name: Rainer Kemp
+        - name: Helmut Prodinger
+        - name: Robert Sedgewick
+  1997:
+    title: Average-Case Analysis of Algorithms
+    location: Schloss Dagstuhl, Germany
+    when:
+      start: 1997-07-07
+      end: 1997-07-11
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://www.dagstuhl.de/9728
+    committees:
+      organizing:
+        - name: Philippe Flajolet
+        - name: Rainer Kemp
+        - name: Hosam M. Mahmoud
+        - name: Helmut Prodinger
+  1998:
+    title: Fourth International Seminar on Average-Case Analysis of Algorithms
+    location: Princeton, NJ, USA
+    when:
+      start: 1998-07-20
+      end: 1998-07-24
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://archive.dimacs.rutgers.edu/archive/Workshops/AverageCase/announcement.html
+        label: Workshop announcement
+    committees:
+      organizing:
+        - name: Philippe Flajolet
+        - name: Rainer Kemp
+        - name: Hosam M. Mahmoud
+        - name: Helmut Prodinger
+        - name: Robert Sedgewick
+        - name: Wojciech Szpankowski
+  1999:
+    title: Analysis of Algorithms 1999
+    location: Barcelona, Spain
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+  2000:
+    title: Analysis of Algorithms 2000
+    location: Krynica Morska, Poland
+    when:
+      start: 2000-07-03
+      end: 2000-07-07
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        url: https://www.cs.purdue.edu/homes/spa/gdansk/aofa.html
+        label: Conference dates
+    committees:
+      organizing:
+        - name: Michał Karoński
+        - name: Marek Kubale
+        - name: Andrzej Kusiak
+        - name: Ryszard Sobczak
+        - name: Józef Woźniak
+  2001:
+    title: Analysis of Algorithms 2001
+    location: Tatihou, France
+    when:
+      start: 2001-07-01
+      end: 2001-07-07
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        url: https://luc.devroye.org/aa.html
+        label: Conference dates
+  2002:
+    title: Analysis of Algorithms 2002
+    location: Strobl, Austria
+    when:
+      start: 2002-06-23
+      end: 2002-06-29
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        url: https://www.geometrie.tuwien.ac.at/AofA2002/
+        label: Conference dates
+      - type: website
+        url: http://www.geometrie.tuwien.ac.at/AofA2002/
+    committees:
+      program:
+        - name: Michael Drmota
+          affiliation: Vienna University of Technology, Austria
+        - name: James Allen Fill
+          affiliation: Johns Hopkins University, USA
+        - name: Philippe Flajolet
+          affiliation: INRIA Rocquencourt, France
+        - name: Helmut Prodinger
+          affiliation: University of Witwatersrand, South Africa
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University, USA
+        - name: Brigitte Vallée
+          affiliation: Université de Caen, France
+  2003:
+    title: Analysis of Algorithms 2003
+    location: San Miniato, Italy
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+  2004:
+    title: Analysis of Algorithms 2004
+    location: MSRI, Berkeley, California, USA
+    when:
+      start: 2004-06-14
+      end: 2004-06-18
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://www.cs.purdue.edu/homes/spa/aofa04.html
   2005:
     title: Analysis of Algorithms 2005
     deadlines:
@@ -22,6 +187,13 @@ editions:
         url: http://www.lsi.upc.es/~aofa05/
       - type: website
         url: http://www.dmtcs.org/proceedings/dmAD01ind.html
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: proceedings
+        url: https://dmtcs.episciences.org/volumes/249
+      - type: website
+        url: https://web.archive.org/web/20190506165107/http://www.cs.upc.edu/~aofa05/
     committees:
       program:
         - name: Luc Devroye
@@ -57,7 +229,7 @@ editions:
         - name: Omer Giménez
     plenary:
       - name: Alan Frieze
-      - name: Gbor Lugosi
+      - name: Gábor Lugosi
       - name: Nicholas Pippenger
       - name: Helmut Prodinger
       - name: Robert Sedgewick
@@ -70,6 +242,11 @@ editions:
     links:
       - type: website
         url: http://cg.scs.carleton.ca/~luc/aofa2006/
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://luc.devroye.org/aofa2006/
     notes:
       - By invitation.
     committees:
@@ -108,6 +285,14 @@ editions:
     links:
       - type: website
         url: http://aofa2007.org/
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        url: https://dmtcs.episciences.org/volumes/253?page=2
+        label: Conference dates
+      - type: proceedings
+        url: https://dmtcs.episciences.org/volumes/253
     committees:
       program:
         - name: Alberto Apostolico
@@ -143,9 +328,42 @@ editions:
         - name: Wojciech Szpankowski
     plenary:
       - name: Persi Diaconis
-      - name: Lazlo Lovasz
+      - name: László Lovász
       - name: Madhu Sudan
       - name: Wojciech Szpankowski
+  2008:
+    title: Analysis of Algorithms 2008
+    location: Maresias, Brazil
+    when:
+      start: 2008-04-12
+      end: 2008-04-18
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://www.ime.usp.br/~cris/AofA2008/
+        label: Archived conference website
+      - type: website
+        url: https://users.ime.usp.br/~cris/AofA2008/
+    committees:
+      organizing:
+        - name: Cristina G. Fernandes
+        - name: Yoshiharu Kohayakawa
+        - name: Carlos Gustavo T. de A. Moreira
+        - name: Roberto Imbuzeiro de Oliveira
+  2009:
+    title: 20th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Fréjus, France
+    when:
+      start: 2009-06-14
+      end: 2009-06-19
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://aofa2009.greyc.fr/
   2010:
     title: 21st International Meeting on Probabilistic, Combinatorial, and Asymptotic Methods for the Analysis of Algorithms
     deadlines:
@@ -166,6 +384,14 @@ editions:
     links:
       - type: website
         url: http://www.aofa10.at
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: cfp
+        url: https://dmg.tuwien.ac.at/aofa10/Plakat-aofa.pdf
+        label: Call for papers and program committee
+      - type: website
+        url: https://www.dmg.tuwien.ac.at/aofa10/
     plenary:
       - name: Yuliy Baryshnikov
         affiliation: Bell Laboratories
@@ -185,8 +411,7 @@ editions:
         - name: Jacek Cichon
           affiliation: Wroclaw, Poland
         - name: Philippe Flajolet
-        - name: INRIA Rocquencourt
-          affiliation: France
+          affiliation: INRIA Rocquencourt
         - name: Daniele Gardy
           affiliation: Versailles, France
         - name: Martin Klazar
@@ -229,3 +454,703 @@ editions:
           affiliation: Princeton, USA
         - name: Wojciech Szpankowski
           affiliation: Purdue, USA
+  2011:
+    title: 22nd International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Będlewo, Poland
+    when:
+      start: 2011-06-12
+      end: 2011-06-18
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: http://web.archive.org/web/20130415194404/http://aofa2011.im.pwr.wroc.pl/
+  2012:
+    title: 23rd International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Montréal, Québec, Canada
+    when:
+      start: 2012-06-17
+      end: 2012-06-22
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: cfp
+        url: https://luc.devroye.org/AofA2012--CallForPapers.pdf
+        label: Call for papers and program committee
+      - type: proceedings
+        url: https://dmtcs.episciences.org/volume/view/id/262
+        label: DMTCS proceedings
+      - type: website
+        url: https://luc.devroye.org/AofA2012.html
+    committees:
+      program:
+        - name: Frédérique Bassino
+          affiliation: Paris 13, France
+        - name: Jit Bose
+          affiliation: Carleton, Canada
+        - name: Nicolas Broutin
+          affiliation: INRIA, France
+          role: cochair
+        - name: Philippe Chassaing
+          affiliation: Nancy, France
+        - name: Julien Clément
+          affiliation: Caen, France
+        - name: Luc Devroye
+          affiliation: McGill, Canada
+          role: cochair
+        - name: Uriel Feige
+          affiliation: Weizmann, Israel
+        - name: Alan Frieze
+          affiliation: Carnegie-Mellon, USA
+        - name: Bernhard Gittenberger
+          affiliation: TU Vienna, Austria
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+        - name: Philippe Jacquet
+          affiliation: INRIA, France
+        - name: Colin McDiarmid
+          affiliation: Oxford, UK
+        - name: Mike Molloy
+          affiliation: Toronto, Canada
+        - name: Ralph Neininger
+          affiliation: Frankfurt, Germany
+        - name: Marc Noy
+          affiliation: Barcelona, Spain
+        - name: Daniel Panario
+          affiliation: Carleton, Canada
+        - name: Alois Panholzer
+          affiliation: TU Vienna, Austria
+        - name: Bruno Salvy
+          affiliation: INRIA, France
+        - name: Mohit Singh
+          affiliation: McGill, Canada
+        - name: Brigitte Vallée
+          affiliation: Caen, France
+        - name: Mark Ward
+          affiliation: Purdue, USA
+  2013:
+    title: 24th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Menorca, Spain
+    when:
+      start: 2013-05-27
+      end: 2013-05-31
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: http://web.archive.org/web/20220529043916/http://aofa2013.lsi.upc.edu/
+  2014:
+    title: 25th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Paris, France
+    when:
+      start: 2014-06-16
+      end: 2014-06-20
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: proceedings
+        url: https://inria.hal.science/hal-01077251v2
+      - type: source
+        url: http://web.archive.org/web/20210519190742/http://www.aofa14.upmc.fr/?sec=committees
+        label: Conference committees
+      - type: website
+        url: http://web.archive.org/web/20210519190740/http://www.aofa14.upmc.fr/
+    counts:
+      submissions:
+        overall:
+          accepted: 31
+    committees:
+      program:
+        - name: Mireille Bousquet-Mélou
+          role: cochair
+          affiliation: CNRS, Université Bordeaux 1, France
+        - name: Michèle Soria
+          role: cochair
+          affiliation: Université Paris 6 - UPMC, France
+        - name: Nicolas Broutin
+          affiliation: Inria-Rocquencourt, France
+        - name: Julien Clément
+          affiliation: CNRS, GREYC, Caen, France
+        - name: Michael Drmota
+          affiliation: Vienna, Austria
+        - name: Jim Fill
+          affiliation: John Hopkins, USA
+        - name: Éric Fusy
+          affiliation: CNRS, École polytechnique, France
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+        - name: Mihyun Kang
+          affiliation: Graz, Austria
+        - name: Gabor Lugosi
+          affiliation: Barcelona, Spain
+        - name: Markus Nebel
+          affiliation: Kaiserslautern, Germany
+        - name: Ralph Neininger
+          affiliation: Frankfurt, Germany
+        - name: Cyril Nicaud
+          affiliation: Université Paris Est, Marne-la-Vallée, France
+        - name: Daniel Panario
+          affiliation: Carleton, Canada
+        - name: Bruno Salvy
+          affiliation: Inria-Lyon, France
+        - name: Robert Sedgewick
+          affiliation: Princeton, USA
+        - name: Wojciech Szpankowski
+          affiliation: Purdue, USA
+      organizing:
+        - name: Michèle Soria
+          role: chair
+          affiliation: Université Paris 6 - UPMC, France
+        - name: Mireille Bousquet-Mélou
+          affiliation: CNRS, Université Bordeaux 1, France
+        - name: Binh-Minh Bui Xuan
+          affiliation: Université Paris 6 - UPMC, France
+        - name: Guillaume Chapuy
+          affiliation: CNRS, Université Paris 7, France
+        - name: Julien David
+          affiliation: Université Paris 13, France
+        - name: Antoine Genitrini
+          affiliation: Université Paris 6 - UPMC, Paris, France
+        - name: Maryse Pelletier
+          affiliation: Université Paris 6 - UPMC, Paris, France
+        - name: Carine Pivoteau
+          affiliation: Université Paris Est, Marne-la-Vallée, France
+        - name: Vlady Ravelomanana
+          affiliation: Université Paris 7 - Diderot, Paris, France
+      steering:
+        - name: Nicolas Broutin
+          affiliation: Inria-Rocquencourt, France
+        - name: Brigitte Chauvin
+          affiliation: Université de Versailles St Quentin en Yvelines, France
+        - name: Michael Drmota
+          affiliation: Vienna, Austria
+        - name: Daniel Panario
+          affiliation: Carleton, Canada
+        - name: Robert Sedgewick
+          affiliation: Princeton, USA
+        - name: Wojciech Szpankowski
+          affiliation: Purdue, USA
+        - name: Brigitte Vallée
+          affiliation: CNRS, Université de Caen, France
+  2015:
+    title: 26th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Strobl, Austria
+    when:
+      start: 2015-06-08
+      end: 2015-06-12
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://www.dmg.tuwien.ac.at/aofa15/
+  2016:
+    title: 27th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Kraków, Poland
+    when:
+      start: 2016-07-04
+      end: 2016-07-08
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: proceedings
+        url: https://aofa.tcs.uj.edu.pl/proceedings/aofa2016.pdf
+      - type: source
+        url: https://aofa.tcs.uj.edu.pl/accepted-papers.html
+        label: Accepted papers
+      - type: website
+        url: http://aofa.tcs.uj.edu.pl/
+    counts:
+      submissions:
+        overall:
+          accepted: 31
+    committees:
+      program:
+        - name: Nicolas Broutin
+          affiliation: INRIA Rocquencourt, France
+        - name: Jacek Cichoń
+          affiliation: Wrocław UT, Poland
+        - name: Michael Drmota
+          affiliation: TU Vienna, Austria
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+        - name: Mihyun Kang
+          affiliation: TU Graz, Austria
+        - name: Jakub Kozik
+          affiliation: JU Kraków, Poland
+        - name: Gábor Lugosi
+          affiliation: UPF Barcelona, Spain
+        - name: Markus Nebel
+          affiliation: TU Kaiserslautern, Germany
+        - name: Ralph Neininger
+          affiliation: GU Frankfurt, Germany
+          role: cochair
+        - name: Marc Noy
+          affiliation: UPC Barcelona, Spain
+        - name: Daniel Panario
+          affiliation: Carleton Univ., Canada
+        - name: Alois Panholzer
+          affiliation: TU Vienna, Austria
+        - name: Bruno Salvy
+          affiliation: INRIA Lyon, France
+        - name: Michèle Soria
+          affiliation: Paris 6, France
+        - name: Henning Sulzbach
+          affiliation: McGill, Montréal, Canada
+        - name: Brigitte Vallée
+          affiliation: Caen Univ., France
+        - name: Stephan Wagner
+          affiliation: Stellenbosch Univ., South Africa
+        - name: Marek Zaionc
+          affiliation: JU Kraków, Poland
+          role: cochair
+  2017:
+    title: 28th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Princeton, NJ, USA
+    when:
+      start: 2017-06-19
+      end: 2017-06-23
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        url: https://sites.google.com/site/schatzjin/talks
+        label: Conference history
+      - type: website
+        url: http://aofa2017.cs.princeton.edu/
+  2018:
+    when:
+      start: 2018-06-25
+      end: 2018-06-29
+    title: 29th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Uppsala, Sweden
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-110
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        url: https://doi.org/10.4230/LIPIcs.AofA.2018.0
+        label: Proceedings front matter
+      - type: website
+        url: https://web.archive.org/web/20190822203801/http://math.uu.se/AofA2018/
+    counts:
+      submissions:
+        overall:
+          accepted: 28
+    committees:
+      program:
+        - name: James Allen Fill
+          role: chair
+          affiliation: Johns Hopkins University, USA
+        - name: Olivier Bodini
+          affiliation: Université Paris 13, France
+        - name: Michael Drmota
+          affiliation: Technische Universität Vienna, Austria
+        - name: Antoine Genitrini
+          affiliation: Université Paris 6, France
+        - name: Zbigniew Gołębiewski
+          affiliation: Wrocław University of Science and Technology, Poland
+        - name: Cecilia Holmgren
+          affiliation: Uppsala University, Sweden
+        - name: Hsien-Kuei Hwang
+          affiliation: Academic Sinica, Taiwan
+        - name: Svante Linusson
+          affiliation: KTH Royal Institute of Technology, Sweden
+        - name: Manuel Lladser
+          affiliation: University of Colorado Boulder, USA
+        - name: Cécile Mailler
+          affiliation: University of Bath, United Kingdom
+        - name: Markus Nebel
+          affiliation: Bielefeld University, Germany
+        - name: Ralph Neininger
+          affiliation: Goethe University Frankfurt, Germany
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Bruno Salvy
+          affiliation: INRIA Lyon, France
+        - name: Robert Sedgewick
+          affiliation: Princeton University, USA
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University, USA
+        - name: Stephan Wagner
+          affiliation: Stellenbosch University, South Africa
+        - name: Mark Daniel Ward
+          affiliation: Purdue University, USA
+  2019:
+    title: 30th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Luminy, France
+    when:
+      start: 2019-06-24
+      end: 2019-06-28
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://web.archive.org/web/20200215104241/http://aofa2019.gforge.inria.fr/
+  2020:
+    when:
+      start: 2020-06-15
+      end: 2020-06-19
+    title: 31st International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Online
+    notes:
+      - Originally planned for Klagenfurt, Austria.
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-159
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        label: Proceedings front matter
+        url: https://doi.org/10.4230/LIPIcs.AofA.2020.0
+      - type: source
+        url: https://www.math.aau.at/AofA2020/committees/
+        label: Conference committees
+      - type: website
+        url: https://www.math.aau.at/AofA2020/
+    counts:
+      submissions:
+        overall:
+          accepted: 25
+    committees:
+      program:
+        - name: Michael Drmota
+          role: cochair
+          affiliation: TU Wien, Austria
+        - name: Clemens Heuberger
+          role: cochair
+          affiliation: Universität Klagenfurt, Austria
+        - name: Olivier Bodini
+          affiliation: Université Paris-Nord, France
+        - name: Michael Fuchs
+          affiliation: National Chengchi University, Taiwan
+        - name: Cecilia Holmgren
+          affiliation: Uppsala Universitet, Sweden
+        - name: Mihyun Kang
+          affiliation: Technische Universität Graz, Austria
+        - name: Jérémie Lumbroso
+          affiliation: Princeton University, USA
+        - name: Cécile Mailler
+          affiliation: The University of Bath, United Kingdom
+        - name: Marni Mishna
+          affiliation: Simon Fraser University, Canada
+        - name: Markus E. Nebel
+          affiliation: Universität Bielefeld, Germany
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Bruno Salvy
+          affiliation: École normale supérieure de Lyon, France
+        - name: Henning Sulzbach
+          affiliation: University of Birmingham, United Kingdom
+        - name: Stephan G. Wagner
+          affiliation: Uppsala Universitet, Sweden
+        - name: Mark Daniel Ward
+          affiliation: Purdue University, USA
+      steering:
+        - name: Conrado Martínez
+          role: chair
+          affiliation: Universitat Politècnica de Catalunya, Barcelona, Spain
+        - name: James A. Fill
+          affiliation: The Johns Hopkins University, Baltimore, USA
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+        - name: Ralph Neininger
+          affiliation: Goethe-Universität Frankfurt, Germany
+        - name: Bruno Salvy
+          affiliation: Inria and École normale supérieure de Lyon, France
+        - name: Michèle Soria
+          affiliation: Sorbonne Universités—Université Paris 6 (Pierre et Marie Curie), France
+  2021:
+    title: 32nd International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Online
+    notes:
+      - Originally planned for Klagenfurt, Austria.
+    when:
+      start: 2021-06-14
+      end: 2021-06-17
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        url: https://www.math.aau.at/AofA2021/committees/
+        label: Conference committees
+      - type: website
+        url: https://www.math.aau.at/AofA2021/
+    committees:
+      steering:
+        - name: Frédérique Bassino
+          affiliation: Université Paris 13, France
+        - name: James A. Fill
+          affiliation: The Johns Hopkins University, Baltimore, USA
+        - name: Clemens Heuberger
+          affiliation: Alpen-Adria-Universität Klagenfurt, Austria
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+        - name: Ralph Neininger
+          affiliation: Goethe-Universität Frankfurt, Germany
+        - name: Bruno Salvy
+          role: chair
+          affiliation: Inria and École normale supérieure de Lyon, France
+  2022:
+    when:
+      start: 2022-06-20
+      end: 2022-06-24
+    title: 33rd International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Philadelphia, PA, USA
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-225
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://www.math.aau.at/AofA2022/
+        label: Archived conference website
+      - type: source
+        url: https://www.math.aau.at/AofA2022/committees/
+        label: Conference committees
+      - type: source
+        url: https://doi.org/10.4230/LIPIcs.AofA.2022.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 17
+    committees:
+      program:
+        - name: Luc Devroye
+          affiliation: McGill Univ., Canada
+        - name: Amalia Duch
+          affiliation: Univ. Politècnica de Catalunya, Spain
+        - name: Cecilia Holmgren
+          affiliation: Uppsala Univ., Sweden
+        - name: Manuel Lladser
+          affiliation: Univ. of Colorado at Boulder, USA
+        - name: Cécile Mailler
+          affiliation: Univ. of Bath, UK
+        - name: Steve Melczer
+          affiliation: Univ. of Waterloo, Canada
+        - name: Marni Mishna
+          affiliation: Simon Fraser Univ., Canada
+        - name: Noela Müller
+          affiliation: TU Eindhoven, Netherlands
+        - name: Ralph Neininger
+          affiliation: Goethe-Univ. Frankfurt, Germany
+        - name: Cyril Nicaud
+          affiliation: Univ. Gustave Eiffel, France
+        - name: Robin Pemantle
+          affiliation: Univ. of Pennsylvania, USA
+        - name: Carine Pivoteau
+          affiliation: Univ. Paris-Est, Marne-la-Vallée, France
+        - name: Mark Daniel Ward
+          role: chair
+          affiliation: Purdue Univ., USA
+        - name: Sebastian Wild
+          affiliation: Univ. of Liverpool, UK
+      organizing:
+        - name: Mark Daniel Ward
+          affiliation: Organizer
+      steering:
+        - name: Frédérique Bassino
+          affiliation: Université Paris 13, France
+        - name: James A. Fill
+          affiliation: The Johns Hopkins University, Baltimore, USA
+        - name: Clemens Heuberger
+          affiliation: Alpen-Adria-Universität Klagenfurt, Austria
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+        - name: Ralph Neininger
+          affiliation: Goethe-Universität Frankfurt, Germany
+        - name: Bruno Salvy
+          role: chair
+          affiliation: Inria and École normale supérieure de Lyon, France
+  2023:
+    title: 34th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Taipei, Taiwan
+    when:
+      start: 2023-06-26
+      end: 2023-06-30
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        url: https://aofa.cs.purdue.edu/meetings.html
+        label: Conference history
+      - type: website
+        url: https://www3.stat.sinica.edu.tw/AofA2023/
+  2024:
+    when:
+      start: 2024-06-17
+      end: 2024-06-21
+    title: 35th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Bath, United Kingdom
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-302
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        label: Proceedings front matter
+        url: https://doi.org/10.4230/LIPIcs.AofA.2024.0
+      - type: source
+        url: https://www.math.aau.at/AofA2024/committees/
+        label: Conference committees
+      - type: website
+        url: https://www.math.aau.at/AofA2024/
+    counts:
+      submissions:
+        overall:
+          accepted: 30
+    committees:
+      program:
+        - name: Cécile Mailler
+          role: cochair
+          affiliation: University of Bath
+        - name: Sebastian Wild
+          role: cochair
+          affiliation: University of Liverpool
+        - name: Frédérique Bassino
+          affiliation: Université Sorbonne Paris Nord
+        - name: Gabriel Berzunza
+          affiliation: University of Liverpool
+        - name: Benjamin Doerr
+          affiliation: École Polytechnique
+        - name: Laura Eslava
+          affiliation: UNAM
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica
+        - name: Conrado Martinez
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Steve Melczer
+          affiliation: University of Waterloo
+        - name: Ralph Neininger
+          affiliation: Goethe-Universität Frankfurt
+        - name: Cyril Nicaud
+          affiliation: Université Gustave Eiffel
+        - name: Pablo Rotondo
+          affiliation: Université Gustave Eiffel
+        - name: Fiona Skerman
+          affiliation: Uppsala University
+        - name: Andrea Sportiello
+          affiliation: Université Sorbonne Paris Nord
+        - name: Benedikt Stufler
+          affiliation: TU Wien
+        - name: Michael Wallner
+          affiliation: TU Wien
+      organizing:
+        - name: Cécile Mailler
+          affiliation: University of Bath
+        - name: Sebastian Wild
+          affiliation: University of Liverpool
+  2025:
+    title: 36th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Toronto, Canada
+    when:
+      start: 2025-05-05
+      end: 2025-05-09
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: http://www.fields.utoronto.ca/activities/24-25/AofA-2025
+  2026:
+    when:
+      start: 2026-06-22
+      end: 2026-06-26
+    title: 37th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Munich, Germany
+    deadlines:
+      - milestone: submission
+        at: 2026-03-08T23:59:00-12:00
+      - milestone: notification
+        at: 2026-04-20
+      - milestone: camera-ready
+        at: 2026-05-04
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-381
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: source
+        label: Proceedings front matter
+        url: https://doi.org/10.4230/LIPIcs.AofA.2026.0
+      - type: source
+        url: https://analysisofalgorithms.github.io/AofA2026/committees/
+        label: Conference committees
+      - type: website
+        url: https://analysisofalgorithms.github.io/AofA2026/
+    counts:
+      submissions:
+        overall:
+          accepted: 30
+    committees:
+      program:
+        - name: Konstantinos Panagiotou
+          role: chair
+          affiliation: Institute for Mathematics, LMU Munich
+        - name: Frédérique Bassino
+          affiliation: Université Sorbonne Paris Nord
+        - name: Alessandra Caraceni
+          affiliation: Scuola Normale Superiore, Pisa
+        - name: Michael Drmota
+          affiliation: TU Vienna
+        - name: Valentin Féray
+          affiliation: Université de Lorraine
+        - name: Noela Müller
+          affiliation: TU/e Eindhoven
+        - name: Markus Nebel
+          affiliation: Bielefeld University
+        - name: Robin Pemantle
+          affiliation: University of Pennsylvania
+        - name: Dimbinaina Ralaivaosaona
+          affiliation: SU Stellenbosch
+        - name: Juanjo Rué
+          affiliation: UPC Barcelona
+        - name: Gilles Schaeffer
+          affiliation: École Polytechnique
+        - name: Fiona Skerman
+          affiliation: Uppsala University
+        - name: Stephan Wagner
+          affiliation: TU Graz
+        - name: Minmin Wang
+          affiliation: University of Sussex
+  2027:
+    title: 38th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Marne-la-Vallée, France
+    when:
+      start: 2027-06-14
+      end: 2027-06-18
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://www.math.aau.at/AofA/
+        label: Series website
+  2028:
+    title: 39th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
+    location: Graz, Austria
+    when:
+      start: 2028-07-03
+      end: 2028-07-07
+    links:
+      - type: source
+        url: https://www.math.aau.at/AofA/meetings/
+        label: Series history
+      - type: website
+        url: https://analysisofalgorithms.github.io/AofA2028/
