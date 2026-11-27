@@ -1,5 +1,5 @@
 import {parse} from 'yaml'
-import {dateOf, humanEdition} from './format.civet'
+import {dateOf, legacyEditionLabel} from './format.civet'
 import {topicName} from './topics.civet'
 
 files := import.meta.glob('../../data/series/*.yaml', {eager: true, query: '?raw', import: 'default'})
@@ -51,8 +51,8 @@ export legacyRootPaths := ->
     add(item.acronym, item)
     for edition of item.editions
       add(edition.acronym, item)
-      if edition.year && edition.key === String(edition.year)
-        add(humanEdition(edition), item, edition)
+      if label := legacyEditionLabel(edition)
+        add(label, item, edition)
     for acronym of item.formerIds ?? []
       add(acronym, item)
 

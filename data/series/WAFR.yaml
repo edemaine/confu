@@ -1,6 +1,6 @@
 id: WAFR
 acronym: WAFR
-title: International Workshop on the Algorithmic Foundations of Robotics
+title: World Symposium on the Algorithmic Foundations of Robotics
 topics:
   - robotics
 editions:
@@ -13,6 +13,10 @@ editions:
     links:
       - type: website
         url: http://www2.laas.fr/wafr96/
+      - type: website
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr1996/
+      - type: proceedings
+        url: https://www.routledge.com/Algorithms-for-Robotic-Motion-and-Manipulation-WAFR-1996/Laumond-Overmars/p/book/9780429064609
     committees:
       program:
         - name: A. Bicchi
@@ -32,6 +36,7 @@ editions:
       organizing:
         - name: J.-P. Laumond
         - name: M. Overmars
+    year: 1996
   1998:
     title: 3rd International Workshop on the Algorithmic Foundations of Robotics
     deadlines:
@@ -48,6 +53,13 @@ editions:
     links:
       - type: website
         url: http://www.cs.rice.edu/~kavraki/WAFR/
+      - type: website
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr1998/
+      - type: proceedings
+        url: https://www.routledge.com/Robotics-The-Algorithmic-Perspective-WAFR-1998/Agarwal-Kavraki-Mason/p/book/9781568810812
+      - type: program
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr1998/accepted.html
+        label: Accepted papers
     committees:
       program:
         - name: Pankaj K. Agarwal
@@ -74,6 +86,10 @@ editions:
       - name: Richard Murray
       - name: Jocelyne Troccaz
       - name: Joe Warren
+    counts:
+      submissions:
+        overall:
+          accepted: 22
   2000:
     title: 4th International Workshop on the Algorithmic Foundations of Robotics
     deadlines:
@@ -90,6 +106,13 @@ editions:
     links:
       - type: website
         url: http://www.cs.dartmouth.edu/~wafr/
+      - type: website
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2000/
+      - type: proceedings
+        url: https://www.routledge.com/Algorithmic-and-Computational-Robotics-New-Directions-4th-International-Workshop-on-the-Algorithmic-Foundations-of-Robotics/Donald-Lynch-Rus/p/book/9781568811253
+      - type: program
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2000/accepted_papers.html
+        label: Accepted papers
     committees:
       program:
         - name: Pankaj Agarwal
@@ -119,6 +142,10 @@ editions:
       - name: Jean-Claude Latombe
       - name: Jean-Paul Laumond
       - name: Dan Koditschek
+    counts:
+      submissions:
+        overall:
+          accepted: 24
   2002:
     title: 5th International Workshop on Algorithmic Foundations of Robotics
     deadlines:
@@ -144,6 +171,13 @@ editions:
         url: http://www.ieor.berkeley.edu/~goldberg/wafr/
       - type: website
         url: http://www.wafr.org/
+      - type: website
+        url: https://goldberg.berkeley.edu/wafr/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b80173
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45058-0/1
+        label: Proceedings front matter
     committees:
       program:
         - name: Pankaj Agarwal
@@ -173,6 +207,11 @@ editions:
         - name: Dinesh Pai
         - name: Jean Ponce
         - name: Frank van der Stappen
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the proceedings
+            count: 33
   2004:
     title: 6th International Workshop on the Algorithmic Foundations of Robotics
     deadlines:
@@ -189,6 +228,41 @@ editions:
     links:
       - type: website
         url: http://www.give.nl/wafr2004/
+      - type: website
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2004/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b96007
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-31506-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 27
+    committees:
+      program:
+        - name: Michael Erdmann
+          role: cochair
+        - name: David Hsu
+          role: cochair
+        - name: Mark Overmars
+          role: cochair
+        - name: Frank van der Stappen
+          role: cochair
+        - name: Karl Böhringer
+        - name: Greg Chirikjian
+        - name: Yan-Bin Jia
+        - name: Oussama Khatib
+        - name: Rolf Klein
+        - name: Steven LaValle
+        - name: Ming Lin
+        - name: Kevin Lynch
+        - name: Mark Moll
+        - name: Nancy Pollard
+        - name: Elon Rimon
+        - name: Thierry Siméon
+        - name: Jack Snoeyink
+        - name: Michael Yu Wang
   2006:
     title: 7th International Workshop on the Algorithmic Foundations of Robotics
     deadlines:
@@ -210,6 +284,13 @@ editions:
     links:
       - type: website
         url: http://www.wafr.org/
+      - type: website
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2006/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-68405-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-68405-3/1
+        label: Proceedings front matter
     committees:
       program:
         - name: O. Burchan Bayazit
@@ -239,6 +320,11 @@ editions:
       - name: Tomás Lozano-Pérez
       - name: Jacob Schwartz
       - name: Sebastian Thrun
+    counts:
+      submissions:
+        overall:
+          submitted: 62
+          accepted: 32
   2008:
     title: 8th International Workshop on the Algorithmic Foundations of Robotics
     deadlines:
@@ -258,6 +344,13 @@ editions:
     links:
       - type: website
         url: http://www.wafr.org/
+      - type: website
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2008/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-00312-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-00312-7/1
+        label: Proceedings front matter
     committees:
       program:
         - name: Devin Balkcom
@@ -284,3 +377,1149 @@ editions:
         - name: Jeff Trinkle
         - name: Yunfeng Wang
         - name: Jing Xiao
+        - name: Greg Chirikjian
+          role: cochair
+        - name: Howie Choset
+          role: cochair
+        - name: Marco Morales
+          role: cochair
+        - name: Todd Murphey
+          role: cochair
+        - name: Timothy H. Chung
+        - name: Sven Koenig
+        - name: Sidd Srinivasa
+        - name: Enrique Sucar
+        - name: Alfredo Weitzenfeld
+        - name: Dianna Xu
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the proceedings
+            count: 41
+          - label: refereed papers presented
+            count: 42
+  1994:
+    title: 1st Workshop on the Algorithmic Foundations of Robotics
+    location: San Francisco Bay Area, California, USA
+    notes:
+      - Held in February 1994. The workshop history describes the location as San Francisco, and the 2026 organizers list Stanford.
+    links:
+      - type: proceedings
+        url: https://goldberg.berkeley.edu/wafr.html
+      - type: source
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2016/
+        label: Workshop history
+      - type: source
+        url: https://cs.nyu.edu/~mishra/ncv1.pdf
+        label: Program committee member’s CV
+    committees:
+      organizing:
+        - name: Jean-Claude Latombe
+        - name: Dan Halperin
+        - name: Ken Goldberg
+        - name: Randy Wilson
+        - name: Lydia Kavraki
+      program:
+        - name: Bud Mishra
+  2010:
+    title: 9th International Workshop on the Algorithmic Foundations of Robotics
+    when:
+      start: 2010-12-13
+      end: 2010-12-15
+    location: Singapore
+    links:
+      - type: website
+        url: https://parasollab.web.illinois.edu/events/wafr/wafr2010/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-17452-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-17452-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 62
+          accepted: 24
+    committees:
+      program:
+        - name: David Hsu
+          role: cochair
+        - name: Volkan Isler
+          role: cochair
+        - name: Jean-Claude Latombe
+          role: cochair
+        - name: Ming C. Lin
+          role: cochair
+        - name: Srinivas Akella
+        - name: Dan Halperin
+        - name: Seth Hutchinson
+        - name: Vijay Kumar
+        - name: Jean-Paul Laumond
+        - name: Stéphane Redon
+        - name: Daniela Rus
+        - name: Katsu Yamane
+  2012:
+    title: 10th International Workshop on the Algorithmic Foundations of Robotics
+    when:
+      start: 2012-06-13
+      end: 2012-06-15
+    location: MIT, Cambridge, Massachusetts, USA
+    links:
+      - type: website
+        url: http://ares.lids.mit.edu/wafr/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-36279-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-36279-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 74
+          accepted: 37
+    committees:
+      program:
+        - name: Ron Alterovitz
+          affiliation: University of North Carolina, Chapel Hill
+        - name: Nancy Amato
+          affiliation: Texas A&M University
+        - name: J. Andrew Bagnell
+          affiliation: Carnegie Mellon University
+        - name: Devin Balkcom
+          affiliation: Dartmouth College
+        - name: Kostas Bekris
+          affiliation: Rutgers University
+        - name: Antonio Bicchi
+          affiliation: University of Pisa
+        - name: Emma Brunskill
+          affiliation: Carnegie Mellon University
+        - name: Howie Choset
+          affiliation: Carnegie Mellon University
+        - name: Nikolaus Correll
+          affiliation: University of Colorado, Boulder
+        - name: Jorge Cortes
+          affiliation: University of California, San Diego
+        - name: Carrick Detweiler
+          affiliation: University of Nebraska-Lincoln
+        - name: Michael Erdmann
+          affiliation: Carnegie Mellon University
+        - name: Ryan Eustice
+          affiliation: University of Michigan
+        - name: David Hsu
+          affiliation: National University of Singapore
+        - name: Volkan Isler
+          affiliation: University of Minnesota
+        - name: Vijay Kumar
+          affiliation: University of Pennsylvania
+        - name: Jean Paul Laumond
+          affiliation: LAAS-CNRS, Toulouse
+        - name: Steven M. LaValle
+          affiliation: University of Illinois, Urbana-Champaign
+        - name: Dinesh Manocha
+          affiliation: University of North Carolina, Chapel Hill
+        - name: Sonia Martinez
+          affiliation: University of California, San Diego
+        - name: Nathan Michael
+          affiliation: Carnegie Mellon University
+        - name: Todd Murphey
+          affiliation: Northwestern University
+        - name: Marco Pavone
+          affiliation: Stanford University
+        - name: Thierry Simeon
+          affiliation: LAAS-CNRS, Toulouse
+        - name: Surya Singh
+          affiliation: University of Queensland
+        - name: Stephen Smith
+          affiliation: University of Waterloo
+        - name: Siddhartha Srinivasa
+          affiliation: Carnegie Mellon University
+        - name: Cyrill Stachniss
+          affiliation: University of Freiburg
+        - name: Subhash Suri
+          affiliation: University of California, Santa Barbara
+        - name: Jur Vandenberg
+          affiliation: University of Utah
+  2014:
+    title: 11th International Workshop on the Algorithmic Foundations of Robotics
+    when:
+      start: 2014-08-03
+      end: 2014-08-05
+    location: Boğaziçi University, İstanbul, Turkey
+    links:
+      - type: website
+        url: http://robot.cmpe.boun.edu.tr/wafr2014/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-16595-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-16595-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 83
+          accepted: 42
+    committees:
+      program:
+        - name: Levent Akin
+          affiliation: Bogazici University
+        - name: Ron Alterovitz
+          affiliation: University of North Carolina at Chapel Hill
+        - name: Nancy Amato
+          affiliation: Texas A&M University
+        - name: Aaron Ames
+          affiliation: Texas A&M University
+        - name: Devin Balkcom
+          affiliation: Dartmouth college
+        - name: Kostas Bekris
+          affiliation: Rutgers University
+        - name: Oliver Brock
+          affiliation: TU Berlin
+        - name: Howie Choset
+          affiliation: CMU
+        - name: Juan Cortés
+          affiliation: LAAS, CNRS; Université de Toulouse
+        - name: Efi Fogel
+          affiliation: Tel Aviv University
+        - name: Emilio Frazzoli
+          affiliation: Massachusetts Institute of Technology
+        - name: Ken Goldberg
+          affiliation: UC Berkeley
+        - name: Stephen Guy
+          affiliation: University of Minnesota
+        - name: David Hsu
+          affiliation: National University of Singapore
+        - name: Seth Hutchinson
+          affiliation: University of Illinois
+        - name: Volkan Isler
+          affiliation: University of Minnesota
+        - name: Leslie Kaelbling
+          affiliation: Massachusetts Institute of Technology
+        - name: Sertac Karaman
+          affiliation: Massachusetts Institute of Technology
+        - name: Sven Koenig
+          affiliation: University of Southern California
+        - name: Vijay Kumar
+          affiliation: University of Pennsylvania
+        - name: Hanna Kurniawati
+          affiliation: University of Queensland
+        - name: Jyh-Ming Lien
+          affiliation: George Mason University
+        - name: Maxim Likhachev
+          affiliation: Carnegie Mellon University
+        - name: Ming Lin
+          affiliation: UNC Chapel Hill
+        - name: Sonia Martinez
+          affiliation: UC San Diego
+        - name: Marco Antonio Morales Aguirre
+          affiliation: ITAM
+        - name: Jason O’Kane
+          affiliation: University of South Carolina
+        - name: Songhwai Oh
+          affiliation: Seoul National University
+        - name: Elon Rimon
+          affiliation: Technion
+        - name: Sam Rodriguez
+          affiliation: Texas A&M University
+        - name: Nicholas Roy
+          affiliation: Massachusetts Institute of Technology
+        - name: Thierry Simeon
+          affiliation: LAAS
+        - name: Stephen Smith
+          affiliation: University of Waterloo
+        - name: Dezhen Song
+          affiliation: Texas A&M University
+        - name: Subhash Suri
+          affiliation: University of California, Santa Barbara
+        - name: Lydia Tapia
+          affiliation: University of New Mexico
+        - name: Jeff Trinkle
+          affiliation: Rensselaer Polytechnic Institute
+        - name: Frank van der Stappen
+          affiliation: Utrecht University
+        - name: Chee Yap
+          affiliation: New York University
+  2016:
+    title: 12th International Workshop on the Algorithmic Foundations of Robotics
+    when:
+      start: 2016-12-18
+      end: 2016-12-20
+    location: San Francisco, California, USA
+    links:
+      - type: website
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2016/
+      - type: source
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2016/committee.html
+        label: Program committee
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-43089-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-43089-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the proceedings
+            count: 58
+    committees:
+      program:
+        - name: Pankaj Agarwal
+          affiliation: Duke University
+        - name: Srinivas Akella
+          affiliation: University of North Carolina at Charlotte
+        - name: Ron Alterovitz
+          affiliation: University of North Carolina at Chapel Hill
+        - name: Nancy Amato
+          affiliation: Texas A&M University
+        - name: Aaron Ames
+          affiliation: Georgia Institute of Technology
+        - name: Devin Balkcom
+          affiliation: Dartmouth College
+        - name: Calin Belta
+          affiliation: Boston University
+        - name: Dmitry Berenson
+          affiliation: University of Michigan, Ann Arbor
+        - name: Jeannette Bohg
+          affiliation: Max-Planck Institute for Intelligent Systems
+        - name: Tim Bretl
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Katie Byl
+          affiliation: UC Santa Barbara
+        - name: Nilanjan Chakraborty
+          affiliation: Stony Brook University
+        - name: Suman Chakravorty
+          affiliation: Texas A&M University
+        - name: Ben Charrow
+          affiliation: Google Inc.
+        - name: Howie Choset
+          affiliation: Carnegie Mellon University
+        - name: Juan Cortes
+          affiliation: LAAS-CNRS
+        - name: Renaud Detry
+          affiliation: NASA JPL
+        - name: Anca Dragan
+          affiliation: UC Berkeley
+        - name: Evan Drumwright
+          affiliation: George Washington University
+        - name: Gabriel Elkaim
+          affiliation: UC Santa Cruz
+        - name: Brendan Englot
+          affiliation: Stevens Institute of Technology
+        - name: Esra Erdem
+          affiliation: Sabanci University
+        - name: Dan Feldman
+          affiliation: University of Haifa
+        - name: Efi Fogel
+          affiliation: Tel Aviv University
+        - name: Emilio Frazzoli
+          affiliation: Massachusetts Institute of Technology
+        - name: Stephen Guy
+          affiliation: University of Minnesota
+        - name: Dan Halperin
+          affiliation: Tel Aviv University
+        - name: Kris Hauser
+          affiliation: Duke University
+        - name: Geoffrey Hollinger
+          affiliation: Oregon State University
+        - name: David Hsu
+          affiliation: National University of Singapore
+        - name: Seth Hutchinson
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Volkan Isler
+          affiliation: University of Minnesota
+        - name: Leslie Kaelbling
+          affiliation: Massachusetts Institute of Technology
+        - name: Marcelo Kallmann
+          affiliation: UC Merced
+        - name: Sertac Karaman
+          affiliation: Massachusetts Institute of Technology
+        - name: Ross Knepper
+          affiliation: Cornell University
+        - name: Sven Koenig
+          affiliation: University of Southern California
+        - name: Torsten Kroeger
+          affiliation: Google Inc.
+        - name: Scott Kuindersma
+          affiliation: Harvard University
+        - name: Hanna Kurniawati
+          affiliation: University of Queensland
+        - name: Florent Lamiraux
+          affiliation: LAAS-CNRS
+        - name: Maxim Likhachev
+          affiliation: Carnegie Mellon University
+        - name: Ming Lin
+          affiliation: University of North Carolina at Chapel Hill
+        - name: Tomas Lozano-Perez
+          affiliation: Massachusetts Institute of Technology
+        - name: Dinesh Manocha
+          affiliation: University of North Carolina at Chapel Hill
+        - name: Nicolas Mansard LAAS-CNRS
+        - name: Sonia Martinez
+          affiliation: UC San Diego
+        - name: Nathan Michael
+          affiliation: Carnegie Mellon University
+        - name: Mark Moll
+          affiliation: Rice University
+        - name: Marco Morales
+          affiliation: Instituto Tecnologico Autonomo de Mexico
+        - name: Todd Murphey
+          affiliation: Northwestern University
+        - name: Jason O'Kane
+          affiliation: University of South Carolina
+        - name: Songhwai Oh
+          affiliation: Seoul National University
+        - name: Jia Pan
+          affiliation: City University of Hong Kong
+        - name: Marco Pavone
+          affiliation: Stanford University
+        - name: Quang-Cuong Pham
+        - name: Florian Pokorny
+          affiliation: KTH Royal Institute of Technology
+        - name: Elon Rimon
+          affiliation: Technion-Israel Institute of Technology
+        - name: Alberto Rodriguez
+          affiliation: Massachusetts Institute of Technology
+        - name: Sam Rodriguez
+          affiliation: Texas A&M University
+        - name: Nicholas Roy
+          affiliation: Massachusetts Institute of Technology
+        - name: Mac Schwager
+          affiliation: Stanford University
+        - name: Dylan Shell
+          affiliation: Texas A&M University
+        - name: Stephen Smith
+          affiliation: University of Waterloo
+        - name: Stephen F. Smith
+          affiliation: Carnegie Mellon University
+        - name: Dezhen Song
+          affiliation: Texas A&M University
+        - name: Sidd Srinivasa
+          affiliation: Carnegie Mellon University
+        - name: Subhash Suri
+          affiliation: UC Santa Barbara
+        - name: Pratap Tokekar
+          affiliation: Virginia Tech
+        - name: Frank van der Stappen
+          affiliation: Utrecht University
+        - name: Chee Yap
+          affiliation: New York University
+        - name: Jingjin Yu
+          affiliation: Rutgers University
+  2018:
+    title: 13th International Workshop on the Algorithmic Foundations of Robotics
+    when:
+      start: 2018-12-09
+      end: 2018-12-11
+    location: Mérida, Mexico
+    links:
+      - type: website
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2018/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-44051-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-44051-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 95
+          accepted: 54
+    committees:
+      program:
+        - name: Srinivas Akella
+          affiliation: University of North Carolina at Charlotte
+        - name: Ron Alterovitz
+          affiliation: University of North Carolina at Chapel Hill
+        - name: Nancy Amato
+          affiliation: Texas A&M University and University of Illinois
+        - name: Devin Balkcom
+          affiliation: Dartmouth College
+        - name: Kostas Bekris
+          affiliation: Rutgers University
+        - name: Dmitry Berenson
+          affiliation: University of Michigan, Ann Arbor
+        - name: Timothy Bretl
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Nilanjan Chakraborty
+          affiliation: Stony Brook University
+        - name: Suman Chakravorty
+          affiliation: Texas A&M University
+        - name: Juan Cortes
+          affiliation: LAAS-CNRS
+        - name: Neil T. Dantam
+          affiliation: Colorado School of Mines
+        - name: Jory Denny
+          affiliation: University of Richmond
+        - name: Mehmet Dogar
+          affiliation: University of Leeds
+        - name: Chinwe Ekenna
+          affiliation: University at Albany
+        - name: Brendan Englot
+          affiliation: Stevens Institute of Technology
+        - name: Esra Erdem
+          affiliation: Sabanci University
+        - name: Claudia Esteves
+          affiliation: Universidad de Guanajuato
+        - name: Aleksandra Faust
+          affiliation: Google Brain Robotics
+        - name: Anthony Francis
+          affiliation: Google Brain Robotics
+        - name: Emilio Frazzoli
+          affiliation: ETH Zürich, nuTonomy
+        - name: Stephen Guy
+          affiliation: University of Minnesota
+        - name: Kris Hauser
+          affiliation: Duke University
+        - name: Jean-Bernard Hayet
+          affiliation: Centro de Investigación en Matemáticas
+        - name: Geoffrey Hollinger
+          affiliation: Oregon State University
+        - name: David Hsu
+          affiliation: National University of Singapore
+        - name: Seth Hutchinson
+          affiliation: Georgia Institute of Technology
+        - name: Volkan Isler
+          affiliation: University of Minnesota
+        - name: Leslie Kaelbling
+          affiliation: Massachusetts Institute of Technology
+        - name: Marcelo Kallmann
+          affiliation: University of California, Merced
+        - name: Sertac Karaman
+          affiliation: Massachusetts Institute of Technology
+        - name: Lydia Kavraki
+          affiliation: Rice University
+        - name: Ross Knepper
+          affiliation: Cornell University
+        - name: Sven Koenig
+          affiliation: University of Southern California
+        - name: Hadas Kress-Gazit
+          affiliation: Cornell University
+        - name: Torsten Kroeger
+          affiliation: Karlsruhe Institute of Technology (KIT
+        - name: Hanna Kurniawati
+          affiliation: University of Queensland
+        - name: Jyh-Ming Lien
+          affiliation: George Mason University
+        - name: Ming Lin
+          affiliation: University of Maryland, College Park
+        - name: Tomas Lozano-Perez
+          affiliation: Massachusetts Institute of Technology
+        - name: Dinesh Manocha
+          affiliation: University of Maryland, College Park
+        - name: Nicolas Mansard
+          affiliation: LAAS-CNRS
+        - name: Jose Martínez-Carranza
+          affiliation: Instituto Nacional de Astrofísica,
+        - name: Troy McMahon
+          affiliation: University of Queensland
+        - name: Mark Moll
+          affiliation: Rice University
+        - name: Marco Morales
+          affiliation: Instituto Tecnológico Autónomo de México
+        - name: Rafael Murrieta-Cid
+          affiliation: Centro de Investigación en Matemáticas
+        - name: Jason O’Kane
+          affiliation: University of South Carolina
+        - name: Songhwai Oh
+          affiliation: Seoul National University
+        - name: Jia Pan
+          affiliation: City University of Hong Kong
+        - name: Marco Pavone
+          affiliation: Stanford University
+        - name: Florian Pokorny
+          affiliation: KTH Royal Institute of Technology
+        - name: Elon Rimon
+          affiliation: Technion - Israel Institute of Technology
+        - name: Sam Rodriguez
+          affiliation: Texas Wesleyan University
+        - name: Alberto Rodriguez
+          affiliation: Massachusetts Institute of Technology
+        - name: José Guadalupe Romero
+          affiliation: Instituto Tecnológico Autónomo de México
+        - name: Nicholas Roy
+          affiliation: Massachusetts Institute of Technology
+        - name: Dylan Shell
+          affiliation: Texas A&M University
+        - name: Stephen L. Smith
+          affiliation: University of Waterloo
+        - name: Stephen F. Smith
+          affiliation: Carnegie Mellon University
+        - name: Dezhen Song
+          affiliation: Texas A&M University
+        - name: Enrique Sucar
+          affiliation: Instituto Nacional de Astrofísica,
+        - name: Subhash Suri
+          affiliation: University of California, Santa Barbara
+        - name: Lydia Tapia
+          affiliation: University of New Mexico
+        - name: Shawna Thomas
+          affiliation: Texas A&M University
+        - name: Pratap Tokekar
+          affiliation: Virginia Tech
+        - name: Chee Yap
+          affiliation: New York University
+        - name: Jingjin Yu
+          affiliation: Rutgers University
+  2021:
+    title: 14th International Workshop on the Algorithmic Foundations of Robotics
+    when:
+      start: 2021-06-21
+      end: 2021-06-23
+    location: Online
+    notes:
+      - The workshop retained the WAFR 2020 name after it moved to June 2021. It was originally planned for Oulu, Finland.
+    links:
+      - type: website
+        url: http://robotics.cs.rutgers.edu/wafr2020/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-66723-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-66723-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 59
+          accepted: 33
+  2022:
+    title: 15th International Workshop on the Algorithmic Foundations of Robotics
+    when:
+      start: 2022-06-22
+      end: 2022-06-24
+    location: College Park, MD, USA
+    links:
+      - type: website
+        url: https://wafr2022.github.io/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-21090-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-21090-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 59
+          accepted: 32
+    committees:
+      program:
+        - name: Ian Abraham
+          affiliation: Yale University
+        - name: Pulkit Agrawal
+          affiliation: Massachusetts Institute of Technology
+        - name: Nancy M. Amato
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Israel Becerra
+          affiliation: Centro de Investigación en Matemáticas
+        - name: Kostas Bekris
+          affiliation: Rutgers University
+        - name: Dmitry Berenson
+          affiliation: University of Michigan
+        - name: Leonardo Bobadilla
+          affiliation: Florida International University
+        - name: Stefano Carpin
+          affiliation: University of California
+        - name: Nilanjan Chakraborty
+          affiliation: Stony Brook University
+        - name: Suman Chakravorty
+          affiliation: Texas A&M University
+        - name: Sonia Chernova
+          affiliation: Georgia Institute of Technology
+        - name: Greg Chirikjian
+          affiliation: National University of Singapore
+        - name: Howie Choset
+          affiliation: Carnegie Mellon University
+        - name: Philip Dames
+          affiliation: Temple University
+        - name: Neil Dantam
+          affiliation: Colorado School of Mines
+        - name: Jory Denny
+          affiliation: University of Richmond
+        - name: Mehmet R. Dogar
+          affiliation: University of Leeds
+        - name: Katherine Driggs-Campbell
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Chinwe Ekenna
+          affiliation: University at Albany
+        - name: Brendan Englot
+          affiliation: Stevens Institute of Technology
+        - name: Esra Erdem
+          affiliation: Sabanci University
+        - name: Claudia Esteves
+          affiliation: Universidad de Guanajuato
+        - name: Jie Gao
+          affiliation: Rutgers University
+        - name: Abhishek Gupta
+          affiliation: University of Washington
+        - name: Dylan Hadfield-Menell
+          affiliation: Massachusetts Institute of Technology
+        - name: Dan Halperin
+          affiliation: Tel Aviv University
+        - name: David Held
+          affiliation: Carnegie Mellon University
+        - name: Seth Hutchinson
+          affiliation: Georgia Institute of Technology
+        - name: Volkan Isler
+          affiliation: University of Minnesota
+        - name: Marcelo Kallmann
+          affiliation: University of California, Merced
+        - name: Lydia Kavraki
+          affiliation: Rice University
+        - name: Sven Koenig
+          affiliation: University of Southern California
+        - name: Hadas Kress-Gazit
+          affiliation: Cornell University
+        - name: Alan Kuntz
+          affiliation: University of Utah
+        - name: Hanna Kurniawati
+          affiliation: The Australian National University
+        - name: John Leonard
+          affiliation: Massachusetts Institute of Technology
+        - name: Maxim Likhachev
+          affiliation: Carnegie Mellon University
+        - name: Dylan Losey
+          affiliation: Virginia Tech
+        - name: Tomas Lozano-Perez
+          affiliation: Massachusetts Institute of Technology
+        - name: Zach Manchester
+          affiliation: Carnegie Mellon University
+        - name: Negar Mehr
+          affiliation: University of Illinois Urbana Champaign
+        - name: Bhubaneswar Mishra
+          affiliation: New York University
+        - name: Marco Morales
+          affiliation: University of Illinois Urbana-Champaign, Instituto
+        - name: Todd Murphey
+          affiliation: Northwestern University
+        - name: Rafael Murrieta
+          affiliation: Centro de Investigacin en Matemticas (CIMAT
+        - name: Songhwai Oh
+          affiliation: Seoul National University
+        - name: Jia Pan
+          affiliation: The University of Hong Kong
+        - name: Marco Pavone
+          affiliation: Stanford University and NVIDIA
+        - name: Alyssa Pierson
+          affiliation: Boston University
+        - name: Valentin Polishchuk
+          affiliation: Linkoping University
+        - name: Elon Rimon
+          affiliation: Technion-Israel Institute of Technology
+        - name: Nicholas Roy
+          affiliation: Massachusetts Institute of Technology
+        - name: Basak Sakcak
+          affiliation: University of Oulu
+        - name: Oren Salzman
+          affiliation: Technion
+        - name: Dylan Shell
+          affiliation: Texas A&M University
+        - name: Thierry Simeon
+          affiliation: LAAS-CNRS
+        - name: Stephen L. Smith
+          affiliation: University of Waterloo
+        - name: Kiril Solovey
+          affiliation: Technion-Israel Institute of Technology
+        - name: Dezhen Song
+          affiliation: Texas A&M University
+        - name: Nicholas Stiffler
+          affiliation: University of Dayton
+        - name: Cynthia Sung
+          affiliation: University of Pennsylvania
+        - name: Subhash Suri
+          affiliation: University of California, Santa Barbara
+        - name: Frank van der Stappen
+          affiliation: Utrecht University
+        - name: Chee Yap
+          affiliation: New York University
+        - name: Sung-Eui Yoon
+          affiliation: Korea Advanced Institute of Science and Technology
+        - name: Jingjin Yu
+          affiliation: Rutgers University at New Brunswick
+        - name: Liangjun Zhang
+          affiliation: Baidu Research
+  2024:
+    title: 16th International Workshop on the Algorithmic Foundations of Robotics
+    when:
+      start: 2024-10-07
+      end: 2024-10-09
+    location: Chicago, Illinois, USA
+    links:
+      - type: website
+        url: https://archive.parasollab.web.illinois.edu/events/wafr2024/
+      - type: source
+        url: https://archive.parasollab.web.illinois.edu/events/wafr2024/committee.php
+        label: Program committee
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-032-09967-9
+        label: Volume 1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-09967-9/1
+        label: Proceedings front matter (volume 1)
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-032-09970-9
+        label: Volume 2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-09970-9/1
+        label: Proceedings front matter (volume 2)
+    counts:
+      submissions:
+        overall:
+          submitted: 90
+          accepted: 52
+        acceptedAs:
+          full: 47
+          poster: 5
+    committees:
+      program:
+        - name: Alan Kuntz
+          affiliation: University of Utah
+        - name: Basak Sakcak
+          affiliation: University of Oulu
+        - name: Brendan Englot
+          affiliation: Stevens Institute of Technology
+        - name: Brenna Argall
+          affiliation: Northwestern University
+        - name: Chee Yap
+          affiliation: New York University
+        - name: Cynthia Sung
+          affiliation: University of Pennsylvania
+        - name: Dan Halperin
+          affiliation: Tel Aviv University
+        - name: David Fridovich-Keil
+          affiliation: University of Texas at Austin
+        - name: Devin Balkcom
+          affiliation: Dartmouth College
+        - name: Dezhen Song
+          affiliation: Texas A&M University
+        - name: Diane Uwacu
+          affiliation: Mount Holyoke College
+        - name: Dmitry Berenson
+          affiliation: University of Michigan, Ann Arbor
+        - name: Dylan Shell
+          affiliation: Texas A&M University
+        - name: Emilio Frazzoli
+          affiliation: ETH Zürich
+        - name: Esra Erdem
+          affiliation: Sabanci University
+        - name: Gaurav Sukhatme
+          affiliation: University of Southern California
+        - name: Geoffrey Hollinger
+          affiliation: Oregon State University
+        - name: Greg Dudek
+          affiliation: McGill University
+        - name: Gregory Chirikjian
+          affiliation: University of Delaware
+        - name: Hadas Kress-Gazit
+          affiliation: Cornell University
+        - name: Hanna Kurniawati
+          affiliation: Australian National University
+        - name: Hazhar Rahmani
+          affiliation: University of Florida
+        - name: Howie Choset
+          affiliation: Carnegie Mellon University
+        - name: Israel Becerra
+          affiliation: Centro de Investigacion en Matemáticas
+        - name: Jaime Fernández Fisac
+          affiliation: Princeton University
+        - name: James Motes
+          affiliation: University of Illinois
+        - name: Jean Ponce
+          affiliation: Ecole Normale Supérieure-PSL, New York University
+        - name: Jeffrey Ichnowski
+          affiliation: Carnegie Mellon University
+        - name: Jia Pan
+          affiliation: City University of Hong Kong
+        - name: Joel Burdick
+          affiliation: California Institute of Technology
+        - name: Jyh-Ming Lien
+          affiliation: George Mason University, iRobot
+        - name: Katie Byl
+          affiliation: UC Santa Barbara
+        - name: Ken Goldberg
+          affiliation: UC Berkeley
+        - name: Kevin Lynch
+          affiliation: Northwestern University
+        - name: Khen Elimelech
+          affiliation: Rice University
+        - name: Kostas Bekris
+          affiliation: Rutgers University
+        - name: Kris Hauser
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Lantao Liu
+          affiliation: Indiana University
+        - name: Leonardo Bobadilla
+          affiliation: Florida International University
+        - name: Leslie Kaelbling
+          affiliation: Massachusetts Institute of Technology
+        - name: Maxim Likhachev
+          affiliation: Carnegie Mellon University
+        - name: Mehmet Dogar
+          affiliation: University of Leeds
+        - name: Michael Gleicher
+          affiliation: University of Wisconsin, Madison
+        - name: Michael Otte
+          affiliation: University of Maryland
+        - name: Ming Lin
+          affiliation: University of Maryland College Park
+        - name: Mukulika Ghosh
+          affiliation: Missouri State University
+        - name: Necmiye Ozay
+          affiliation: University of Michigan
+        - name: Negar Mehr
+          affiliation: UC Berkeley
+        - name: Neil T. Dantam
+          affiliation: Colorado School of Mines
+        - name: Nicholas Roy
+          affiliation: Massachusetts Institute of Technology
+        - name: Nicholas Stiffler
+          affiliation: University of Dayton
+        - name: Nilanjan Chakraborty
+          affiliation: Stony Brook University
+        - name: Oren Salzman
+          affiliation: Technion
+        - name: Philip Dames
+          affiliation: Temple University
+        - name: Pratap Tokekar
+          affiliation: University of Maryland
+        - name: Rafael Murrieta-Cid
+          affiliation: CIMAT
+        - name: Ron Alterovitz
+          affiliation: University of North Carolina at Chapel Hill
+        - name: Roy Dong
+          affiliation: University of Illinois Urbana Champaign
+        - name: Russ Tedrake
+          affiliation: Massachusetts Institute of Technology, Toyota Research Institute
+        - name: Sam Rodriguez
+          affiliation: Texas Wesleyan University
+        - name: Seth Hutchinson
+          affiliation: Georgia Institute of Technology
+        - name: Srinivas Akella
+          affiliation: University of North Carolina at Charlotte
+        - name: Stefano Carpin
+          affiliation: University of California, Merced
+        - name: Stephen Guy
+          affiliation: University of Minnesota
+        - name: Stephen L. Smith
+          affiliation: University of Waterloo
+        - name: Steve LaValle
+          affiliation: University of Oulu, University of Illinois Urbana-Champaign
+        - name: Subhash Suri
+          affiliation: UC Santa Barbara
+        - name: Tomas Lozano-Perez
+          affiliation: Massachusetts Institute of Technology
+        - name: Tzvika Geft
+          affiliation: Tel Aviv University
+        - name: Vadim Indelman
+          affiliation: Technion
+        - name: Vijay Kumar
+          affiliation: University of Pennsylvania
+        - name: Volkan Isler
+          affiliation: University of Minnesota
+        - name: Wenhao Luo
+          affiliation: University of North Carolina at Charlotte
+        - name: Wenzhen Yuan
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Zack Butler
+          affiliation: Rochester Institute of Technology
+        - name: Zachary Manchester
+          affiliation: Carnegie Mellon University
+        - name: Zherong Pan
+          affiliation: Tencent
+  2026:
+    title: 17th World Symposium on the Algorithmic Foundations of Robotics
+    when:
+      start: 2026-06-15
+      end: 2026-06-17
+    location: Oulu, Finland
+    deadlines:
+      - milestone: submission
+        at: 2026-02-01T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2026-01-15T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2026-04-01T23:59:00-12:00
+        previous:
+          - at: 2026-03-15T23:59:00-12:00
+            reason: extended
+      - milestone: camera-ready
+        at: 2026-08-17
+    links:
+      - type: website
+        url: https://algorithmic-robotics.org/
+      - type: cfp
+        url: https://algorithmic-robotics.org/info
+      - type: program
+        url: https://algorithmic-robotics.org/program
+      - type: source
+        url: https://algorithmic-robotics.org/committee
+        label: Program committee
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the program
+            count: 42
+    committees:
+      program:
+        - name: Ian Abraham
+          affiliation: Yale University
+        - name: Srinivas Akella
+          affiliation: University of North Carolina at Charlotte
+        - name: Omur Arslan
+          affiliation: Eindhoven University of Technology
+        - name: Israel Becerra
+          affiliation: Centro de Investigación en Matemáticas
+        - name: Kostas Bekris
+          affiliation: Rutgers University
+        - name: Dmitry Berenson
+          affiliation: University of Michigan
+        - name: Leonardo Bobadilla
+          affiliation: Florida International University
+        - name: Zack Butler
+          affiliation: Rochester Institute of Technology
+        - name: Katie Byl
+          affiliation: University of California, Santa Barbara
+        - name: Stefano Carpin
+          affiliation: University of California, Merced
+        - name: Suman Chakravorty
+          affiliation: Texas A&M University
+        - name: Glen Chou
+          affiliation: Georgia Institute of Technology
+        - name: Ryan Cosner
+          affiliation: Tufts University
+        - name: Hongkai Dai
+          affiliation: Toyota Research Institute
+        - name: Philip Dames
+          affiliation: Temple University
+        - name: Neil Dantam
+          affiliation: Colorado School of Mines
+        - name: Anushri Dixit
+          affiliation: University of California, Los Angeles
+        - name: Katherine Driggs-Campbell
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Frederike Dümbgen
+          affiliation: Carnegie Mellon University
+        - name: Chinwe Ekenna
+          affiliation: University at Albany
+        - name: Brendan Englot
+          affiliation: Stevens Institute of Technology
+        - name: Esra Erdem
+          affiliation: Sabanci University
+        - name: Claudia Esteves
+          affiliation: University of Guanajuato
+        - name: Emilio Frazzoli
+          affiliation: ETH Zürich
+        - name: David Fridovich-Keil
+          affiliation: The University of Texas at Austin
+        - name: Jonathan Gammell
+          affiliation: Queen’s University
+        - name: Jie Gao
+          affiliation: Rutgers University
+        - name: Tzvika Geft
+          affiliation: Rutgers University
+        - name: Ken Goldberg
+          affiliation: University of California, Berkeley
+        - name: Dan Halperin
+          affiliation: Tel Aviv University
+        - name: Geoffrey Hollinger
+          affiliation: Oregon State University
+        - name: Volkan Isler
+          affiliation: The University of Texas at Austin
+        - name: Leslie Kaelbling
+          affiliation: Massachusetts Institute of Technology
+        - name: Marcelo Kallmann
+          affiliation: Amazon Robotics
+        - name: Zachary Kingston
+          affiliation: Purdue University
+        - name: Hadas Kress-Gazit
+          affiliation: Cornell University
+        - name: Tomas Lozano-Perez
+          affiliation: Massachusetts Institute of Technology
+        - name: Kevin Lynch
+          affiliation: Northwestern University
+        - name: Christoforos Mavrogiannis
+          affiliation: University of Michigan
+        - name: Marco Morales
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: James Motes
+          affiliation: University of Illinois at Urbana-Champaign
+        - name: Rafael Murrieta
+          affiliation: Centro de Investigación en Matemáticas
+        - name: Jason O’Kane
+          affiliation: Texas A&M University
+        - name: Songhwai Oh
+          affiliation: Seoul National University
+        - name: Andreas Orthey
+          affiliation: Realtime Robotics
+        - name: Michael Otte
+          affiliation: University of Maryland
+        - name: Necmiye Ozay
+          affiliation: University of Michigan
+        - name: Jia Pan
+          affiliation: The University of Hong Kong
+        - name: Tao Pang
+          affiliation: Robotics and AI Institute
+        - name: Alan Papalia
+          affiliation: University of Michigan
+        - name: Florian T. Pokorny
+          affiliation: KTH Royal Institute of Technology
+        - name: Valentin Polishchuk
+          affiliation: Linköping University
+        - name: Jean Ponce
+          affiliation: École Normale Supérieure
+        - name: Michael Posa
+          affiliation: University of Pennsylvania
+        - name: James Preiss
+          affiliation: University of California, Santa Barbara
+        - name: Hazhar Rahmani
+          affiliation: Missouri State University
+        - name: Elon Rimon
+          affiliation: Technion - Israel Institute of Technology
+        - name: David Rosen
+          affiliation: Northeastern University
+        - name: Dylan A. Shell
+          affiliation: Texas A&M University
+        - name: Rahul Shome
+          affiliation: Rice University
+        - name: Thierry Siméon
+          affiliation: Laboratory for Analysis and Architecture of Systems
+        - name: Stephen L. Smith
+          affiliation: University of Waterloo
+        - name: Kiril Solovey
+          affiliation: Technion - Israel Institute of Technology
+        - name: Dezhen Song
+          affiliation: Mohamed bin Zayed University of Artificial Intelligence
+        - name: Nicholas Stiffler
+          affiliation: University of Dayton
+        - name: Gaurav Sukhatme
+          affiliation: University of Southern California
+        - name: Pratap Tokekar
+          affiliation: University of Maryland
+        - name: Diane Uwacu
+          affiliation: Mount Holyoke College
+        - name: Chee Yap
+          affiliation: New York University
+        - name: Sung-Eui Yoon
+          affiliation: Korea Advanced Institute of Science and Technology
+        - name: Jingjin Yu
+          affiliation: Rutgers University - New Brunswick
+        - name: Andrea Maria Zanchettin
+          affiliation: Politecnico di Milano
+        - name: Liangjun Zhang
+        - name: Frank van der Stappen
+          affiliation: Utrecht University
+      organizing:
+        - name: Stéphane Caron
+          role: cochair
+          affiliation: CNRS, France
+        - name: Steven M. LaValle
+          role: cochair
+          affiliation: University of Oulu, Finland
+        - name: Tobia Marcucci
+          role: cochair
+          affiliation: University of California, Santa Barbara, USA
+        - name: Başak Sakçak
+          role: cochair
+          affiliation: Maastricht University, Netherlands
+        - name: Oren Salzman
+          role: cochair
+          affiliation: Technion University, Israel

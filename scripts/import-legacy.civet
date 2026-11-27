@@ -525,6 +525,7 @@ seriesAliases := new Map([
 // Some current series names postdate all their editions in the legacy data.
 seriesNames := new Map([
   ['ccc', {acronym: 'CCC', title: 'Computational Complexity Conference'}]
+  ['csl', {acronym: 'CSL', title: 'EACSL Annual Conference on Computer Science Logic'}]
   ['algowin', {acronym: 'ALGOWIN', title: 'International Symposium on Algorithmics of Wireless Networks'}]
   ['aqis', {acronym: 'AQIS', title: 'Asian Quantum Information Science Conference'}]
   ['atmos', {acronym: 'ATMOS', title: 'Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems'}]
@@ -537,6 +538,7 @@ seriesNames := new Map([
   ['sigspatial', {acronym: 'SIGSPATIAL', title: 'ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems'}]
   ['spire', {acronym: 'SPIRE', title: 'International Symposium on String Processing and Information Retrieval'}]
   ['ucnc', {acronym: 'UCNC', title: 'International Conference on Unconventional Computation and Natural Computation'}]
+  ['wafr', {acronym: 'WAFR', title: 'World Symposium on the Algorithmic Foundations of Robotics'}]
   ['wine', {acronym: 'WINE', title: 'International Conference on Web and Internet Economics'}]
 ])
 
@@ -625,7 +627,10 @@ convertCatalog := (records) ->
         key = `${candidate}-${suffix++}`
       issues.push({label, line: record.line, message: `Edition key ${base} needs disambiguation. Imported as ${key}.`})
     edition := {acronym, title}
-    if year && key !== year
+    if id === 'wafr' && year === '1997' && title.startsWith('2nd ')
+      // Keep the legacy edition key for the workshop held in July 1996.
+      edition.year = 1996
+    else if year && key !== year
       edition.year = +year
     series.editions.set(key, edition)
     target := {series: id, edition: key}
