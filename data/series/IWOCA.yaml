@@ -63,13 +63,19 @@ editions:
         type: source
         label: Series archive
   1997:
-    location: Queensland, Australia
+    location: Noosa, Queensland, Australia
     acronym: AWOCA
     title: Australasian Workshop on Combinatorial Algorithms
     links:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://users.monash.edu.au/~davidwo/papers/Wood-DiagonalLayout-Algo04.pdf
+        label: Workshop dates
+    when:
+      start: 1997-07-14
+      end: 1997-07-18
   1998:
     location: Perth, Australia
     acronym: AWOCA
@@ -78,6 +84,12 @@ editions:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://categories.org.au/archives/list/categories-list%40categories.org.au/1998/4/?page=2
+        label: Workshop dates
+    when:
+      start: 1998-07-27
+      end: 1998-07-30
   1999:
     location: Perth, Australia
     acronym: AWOCA
@@ -86,6 +98,12 @@ editions:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://www-igm.univ-mlv.fr/~lecroq/past-conf.html
+        label: Workshop dates
+    when:
+      start: 1999-08-25
+      end: 1999-08-27
   2000:
     location: Hunter Valley, Australia
     acronym: AWOCA
@@ -94,6 +112,12 @@ editions:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://www.math.auckland.ac.nz/~eloz002/cmsa/OldLetters/cmsa-newsletter4.html
+        label: Workshop dates
+    when:
+      start: 2000-07-29
+      end: 2000-08-01
   2001:
     location: Bandung, Indonesia
     acronym: AWOCA
@@ -102,14 +126,26 @@ editions:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://www-igm.univ-mlv.fr/~lecroq/cv.pdf
+        label: Workshop dates
+    when:
+      start: 2001-07-14
+      end: 2001-07-17
   2002:
-    location: Fraser Island, Australia
+    location: Kingfisher Bay Resort, K’gari (Fraser Island), Queensland, Australia
     acronym: AWOCA
     title: Australasian Workshop on Combinatorial Algorithms
     links:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://theo.cs.ovgu.de/jalc/search/j00_i.html
+        label: Workshop dates
+    when:
+      start: 2002-07-07
+      end: 2002-07-10
   2003:
     location: Seoul, South Korea
     acronym: AWOCA
@@ -120,6 +156,12 @@ editions:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://ho4out7of9.execute-api.eu-west-1.amazonaws.com/prod/sites/default/files/cv/en/350980.pdf
+        label: Workshop dates
+    when:
+      start: 2003-07-13
+      end: 2003-07-16
   2004:
     location: Ballina, Australia
     acronym: AWOCA
@@ -128,6 +170,41 @@ editions:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://www.math.auckland.ac.nz/~eloz002/cmsa/OldLetters/cmsa-newsletter14.html
+        label: Workshop announcement
+    when:
+      start: 2004-07-07
+      end: 2004-07-09
+    deadlines:
+      - milestone: submission
+        at: 2004-04-30
+      - milestone: notification
+        at: 2004-05-21
+      - milestone: camera-ready
+        at: 2004-06-11
+    notes:
+      - The call for papers lists these program committee members and mentions additional members without naming them.
+    committees:
+      program:
+        - name: Diane Donovan
+        - name: Peter Eades
+          role: cochair
+        - name: Seok-Hee Hong
+          role: cochair
+        - name: Andrei Kelarev
+        - name: Thierry Lecroq
+        - name: Prabhu Manyem
+        - name: Mirka Miller
+        - name: Kunsoo Park
+        - name: Jamie Simpson
+        - name: Josef Širáň
+        - name: Bill Smyth
+      organizing:
+        - name: Peter Eades
+        - name: Seok-Hee Hong
+        - name: Barbara Munday
+        - name: Prabhu Manyem
   2005:
     acronym: AWOCA
     title: 16th Australasian Workshop on Combinatorial Algorithms
@@ -148,20 +225,123 @@ editions:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://doi.org/10.1016/j.jda.2007.05.002
+        label: Special issue preface by the program chairs
+    notes:
+      - The organizers reported more than 70 participants.
+    counts:
+      submissions:
+        overall:
+          accepted: 44
+    plenary:
+      - name: Lynn Batten
+        affiliation: Deakin University
+      - name: Rod Downey
+        affiliation: Victoria University of Wellington
+      - name: Alan Gibbons
+        affiliation: King’s College London
+      - name: Jamie Simpson
+        affiliation: Curtin University
+      - name: Bill Smyth
+        affiliation: McMaster University
+      - name: Anne Street
+        affiliation: University of Queensland
+    committees:
+      program:
+        - name: Costas S. Iliopoulos
+          affiliation: King’s College London
+          role: cochair
+        - name: Mirka Miller
+          affiliation: University of Ballarat
+          role: cochair
+        - name: Edy Tri Baskoro
+          affiliation: Institut Teknologi Bandung
+        - name: Diane Donovan
+          affiliation: University of Queensland
+        - name: Graham Farr
+          affiliation: Monash University
+        - name: Sándor P. Fekete
+          affiliation: Technical University of Braunschweig
+        - name: Andrei Kelarev
+          affiliation: University of Tasmania
+        - name: Arnfried Kemnitz
+          affiliation: Technical University of Braunschweig
+        - name: Thierry Lecroq
+          affiliation: University of Rouen
+        - name: Paulette Lieby
+          affiliation: NICTA, Australian National University
+        - name: Anna Lladó
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Paul Manuel
+          affiliation: Kuwait University
+        - name: Prabhu Manyem
+          affiliation: University of Ballarat
+        - name: Sidney Morris
+          affiliation: University of Ballarat
+        - name: Laurent Mouchard
+          affiliation: University of Rouen
+        - name: Kunsoo Park
+          affiliation: Seoul National University
+        - name: Ian Roberts
+          affiliation: Charles Darwin University
+        - name: Alex Rubinov
+          affiliation: University of Ballarat
+        - name: Jamie Simpson
+          affiliation: Curtin University
+        - name: Jozef Širáň
+          affiliation: University of Auckland
+        - name: Kathleen Steinhöfel
+          affiliation: King’s College London
+        - name: Suryadi Slamet
+          affiliation: University of Indonesia
+        - name: Thanasis Tsakalidis
+          affiliation: University of Patras
+      organizing:
+        - name: Mirka Miller
+          role: cochair
+        - name: Prabhu Manyem
+          role: cochair
+        - name: Dafik
+        - name: Gaylene Gravestocks
+        - name: Kim Marshall
+        - name: Guillermo Pineda Villavicencio
+        - name: Joe Ryan
+        - name: Kiki Sugeng
+        - name: Jianmin Tang
+        - name: Wei Xie
   2006:
-    location: Ayers Rock, Australia
+    location: Uluṟu and Kings Canyon, Northern Territory, Australia
     acronym: AWOCA
     title: Australasian Workshop on Combinatorial Algorithms
     links:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://www.austms.org.au/wp-content/uploads/Gazette/2006/May06/news.pdf
+        label: Workshop dates
+    when:
+      start: 2006-07-13
+      end: 2006-07-19
+    committees:
+      organizing:
+        - name: Mirka Miller
+        - name: Joe Ryan
+        - name: Ian Roberts
+        - name: Ian Wanless
   2007:
     location: Newcastle, Australia
     links:
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://smp.uq.edu.au/node/264
+        label: Workshop dates
+    when:
+      start: 2007-11-05
+      end: 2007-11-09
   2008:
     when:
       start: 2008-09-13
@@ -171,11 +351,25 @@ editions:
       - url: https://dblp.org/rec/conf/iwoca/2008
         type: source
         label: Bibliographic record
+      - type: proceedings
+        url: https://dblp.org/db/conf/iwoca/iwoca2008.html
       - url: http://www.iwoca.org/iwoca2008/default.htm
         type: website
       - url: https://tomasz-radzik.github.io/IWOCA/previous.html
         type: source
         label: Series archive
+      - type: source
+        url: https://www.d.umn.edu/~dfroncek/CV.pdf
+        label: Dalibor Froncek’s program committee service
+      - type: source
+        url: https://kam.mff.cuni.cz/~honza/cv1.htm
+        label: Jan Kratochvíl’s program committee service
+    committees:
+      program:
+        - name: Dalibor Froncek
+        - name: Jan Kratochvíl
+    notes:
+      - The program committee list is partial.
   2009:
     when:
       start: 2009-06-28
@@ -235,6 +429,8 @@ editions:
         - name: P. Valtr
         - name: K. Wada
         - name: X. Zhu
+    notes:
+      - The proceedings report more than 100 submissions.
   2010:
     when:
       start: 2010-07-26
@@ -1066,6 +1262,9 @@ editions:
         overall:
           submitted: 86
           accepted: 35
+        breakdown:
+          - label: abstracts submitted
+            count: 96
     committees:
       program:
         - name: Henning Fernau
@@ -1269,7 +1468,7 @@ editions:
           submitted: 71
           accepted: 32
         breakdown:
-          - label: abstract submissions
+          - label: abstracts submitted
             count: 78
     committees:
       program:
@@ -1330,7 +1529,7 @@ editions:
         overall:
           accepted: 37
         breakdown:
-          - label: abstract submissions
+          - label: abstracts submitted
             count: 110
           - label: submissions fully refereed
             count: 94
@@ -1377,3 +1576,69 @@ editions:
         - name: Prafullkumar Tale
         - name: Kunihiro Wasa
         - name: Binhai Zhu
+  2027:
+    title: 38th International Workshop on Combinatorial Algorithms
+    location: Charles University, Prague, Czechia
+    notes:
+      - The collaborative workshop follows on June 24–25.
+    when:
+      start: 2027-06-21
+      end: 2027-06-23
+    deadlines:
+      - milestone: submission
+        at: 2027-02-08
+        deliverable: abstract
+      - milestone: submission
+        at: 2027-02-15
+        deliverable: paper
+      - milestone: notification
+        at: 2027-04-12
+      - milestone: camera-ready
+        at: 2027-04-22
+      - milestone: registration
+        at: 2027-04-26
+        tier: early
+      - milestone: registration
+        at: 2027-06-15
+        tier: late
+    links:
+      - type: website
+        url: https://kam.mff.cuni.cz/conferences/iwoca27/
+      - type: cfp
+        url: https://kam.mff.cuni.cz/conferences/iwoca27/cfp.html
+      - type: source
+        url: https://kam.mff.cuni.cz/conferences/iwoca27/committees.html
+        label: Conference committees
+    committees:
+      program:
+        - name: Jan Kratochvíl
+          affiliation: Charles University
+          role: cochair
+        - name: Jiří Fiala
+          affiliation: Charles University
+          role: cochair
+      organizing:
+        - name: Jan Kratochvíl
+          affiliation: Charles University
+          role: chair
+        - name: Vít Jelínek
+          affiliation: Charles University
+        - name: Todor Antić
+          affiliation: Charles University
+        - name: Jelena Glišić
+          affiliation: Charles University
+        - name: Martin Koreček
+          affiliation: Charles University
+      steering:
+        - name: Maria Chudnovsky
+          affiliation: Princeton University
+        - name: Bill Smyth
+          affiliation: McMaster University
+        - name: Ralf Klasing
+          affiliation: CNRS and University of Bordeaux
+        - name: Wing-Kin (Ken) Sung
+          affiliation: Chinese University of Hong Kong
+        - name: Henning Fernau
+          affiliation: University of Trier
+        - name: Tomasz Radzik
+          affiliation: King's College London

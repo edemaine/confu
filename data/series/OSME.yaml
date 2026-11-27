@@ -1,22 +1,49 @@
 id: OSME
 acronym: OSME
-title: International Conference on Origami in Science, Math, and Education
+title: International Meeting on Origami in Science, Mathematics, and Education
 topics:
   - geometry
   - origami
 editions:
   1989:
     title: 1st International Meeting of Origami Science and Technology
-    location: Ferrara, Italy
-    notes:
-      - December, 1989
+    location: Casa di Ludovico Ariosto, Ferrara, Italy
+    when:
+      start: 1989-12-06
+      end: 1989-12-07
+    links:
+      - type: proceedings
+        url: https://katalog.bibliothek.kit.edu/bib/863366
+        label: Proceedings catalog record
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781858118390_A49498800/preview-9781858118390_A49498800.pdf
+        label: Proceedings history
+    committees:
+      organizing:
+        - name: Humiaki Huzita
+          role: chair
   1994:
     title: 2nd International Meeting of Origami Science and Scientific Origami
     location: Seian University of Art and Design, Otsu, Shiga, Japan
     notes:
       - Conference held November - December, 1994. Proceedings published in 1997.
+    when:
+      start: 1994-11-29
+      end: 1994-12-02
+    links:
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781858118390_A49498800/preview-9781858118390_A49498800.pdf
+        label: Proceedings history
+      - type: source
+        url: https://langorigami.com/article/origami-conferences/
+        label: Conference history
+    committees:
+      organizing:
+        - name: Koryo Miura
+          role: chair
+        - name: Yohei Izutsu
   2001:
-    title: 3rd International Meeting of Origami Science, Math, and Education
+    title: 3rd International Meeting on Origami in Science, Mathematics, and Education
     deadlines:
       - milestone: submission
         at: 2000-09-01
@@ -29,8 +56,19 @@ editions:
     links:
       - type: website
         url: http://web.merrimack.edu/~thull/osm/osm.html
+      - type: proceedings
+        url: https://doi.org/10.1201/b15735
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 31
+    committees:
+      organizing:
+        - name: Thomas Hull
+          role: chair
   2006:
-    title: 4th International Conference on Origami in Science, Math, and Education
+    title: 4th International Meeting on Origami in Science, Mathematics, and Education
     deadlines:
       - milestone: submission
         at: 2006-04-30
@@ -46,8 +84,50 @@ editions:
     links:
       - type: website
         url: http://www.langorigami.com/science/4osme/4osme.php4
+      - type: website
+        url: https://langorigami.com/4osme/
+      - type: proceedings
+        url: https://doi.org/10.1201/b10653
+      - type: source
+        url: https://langorigami.com/publication/origami4/
+        label: Proceedings editor’s publication note
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 46
+    committees:
+      program:
+        - name: Robert J. Lang
+          affiliation: artist, engineer, and consultant
+        - name: Thomas Hull
+          affiliation: Merrimack College (USA)
+        - name: Ryda D. Rose
+          affiliation: University of Pennsylvania (Emerita, USA)
+        - name: Günter Rote
+          affiliation: Freie Universität Berlin (Germany)
+        - name: Toshikazu Kawasaki
+          affiliation: Anan College of Technology (Japan)
+        - name: Koichi Tateishi
+          affiliation: Kobe College (Japan)
+      organizing:
+        - name: Robert J. Lang
+          affiliation: OrigamiUSA
+          role: chair
+        - name: Jan Polish
+          affiliation: OrigamiUSA
+        - name: V’Ann Cornelius
+          affiliation: OrigamiUSA
+        - name: Vicky Mihara Avery
+          affiliation: OrigamiUSA
+        - name: Boaz Shuval
+          affiliation: OrigamiUSA
+        - name: Arnold Tubis
+          affiliation: OrigamiUSA
+        - name: Thomas Hull
+          affiliation: OrigamiUSA
   2010:
-    title: 5th International Conference on Origami in Science, Math, and Education
+    title: 5th International Meeting on Origami in Science, Mathematics, and Education
     deadlines:
       - milestone: submission
         at: 2009-12-31
@@ -69,10 +149,27 @@ editions:
     links:
       - type: website
         url: http://www.origami-usa.org/5osme
+      - type: proceedings
+        url: https://doi.org/10.1201/b10971
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781439873502_A38253006/preview-9781439873502_A38253006.pdf
+        label: Proceedings table of contents and preface
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 47
+        notes:
+          - The volume includes post-meeting contributions.
     notes:
       - convention July 16-17
+    committees:
+      organizing:
+        - name: Eileen Tan
+        - name: Benjamin Tan
+        - name: Patsy Wang-Iverson
   2014:
-    title: 6th International Conference on Origami in Science, Math, and Education
+    title: 6th International Meeting on Origami in Science, Mathematics, and Education
     deadlines:
       - milestone: submission
         at: 2013-11-21
@@ -87,13 +184,73 @@ editions:
     links:
       - type: website
         url: http://www.origami.gr.jp/6osme/
+      - type: website
+        url: https://origami.jp/archives/6osme/
+      - type: source
+        url: https://origami.jp/archives/6osme/organization.html
+        label: Conference committees
+      - type: proceedings
+        url: https://bookstore.ams.org/mbk-95/
     counts:
       registrations:
         total: 262
         byAudience:
           student: 52
+    committees:
+      organizing:
+        - name: Ichiro Hagiwara
+          affiliation: Professor Emeritus at Tokyo Institute of Technology / Professor at Meiji University / Vice Director of The Institute for Advanced Study of Mathematical Sciences
+          role: chair
+        - name: Jun Mitani
+          affiliation: Associate Professor at University of Tsukuba/ Board Member of JOAS
+          role: vice chair
+        - name: Seiji Nishikawa
+          affiliation: Chair of the Board JOAS
+          role: vice chair
+        - name: Yuko Adachi
+        - name: Koshiro Hatori
+        - name: Takashi Hojyo
+        - name: Sachiko Ishida
+        - name: Hideo Komatsu
+        - name: Jason Ku
+        - name: Kaori Kuribayashi-Shigetomi
+        - name: Robert J. Lang
+        - name: Jun Maekawa
+        - name: Yan Chen
+        - name: Yuji Matsumoto
+        - name: Yoshio Tsuda
+        - name: Patsy Wang-Iverson
+        - name: Makoto Yamaguchi
+      program:
+        - name: Toshikazu Kawasaki
+          affiliation: Professor at Anan Technical College / Board Member of JOAS
+          role: chair
+        - name: Ryuhei Uehara
+          affiliation: Professor at Japan Advanced Institute of Science and Technology, JAIST
+          role: vice chair
+        - name: Tomohiro Tachi
+          affiliation: Assistant Professor at The University of Tokyo / Board Member of JOAS
+          role: vice chair
+        - name: Roger Alperin
+        - name: Hideaki Azuma
+        - name: Erik Demaine
+        - name: Martin Demaine
+        - name: Emma Frigerio
+        - name: Tomoko Fuse
+        - name: Koshiro Hatori
+        - name: Thomas Hull
+        - name: Yves Klett
+        - name: Kaori Kuribayashi-Shigetomi
+        - name: Robert Lang
+        - name: Jun Maekawa
+        - name: Yoshinobu Miyamoto
+        - name: Kazuya Saito
+        - name: Koichi Tateishi
+        - name: Arnold Tubis
+        - name: Patsy Wang-Iverson
+        - name: Zhong You
   2018:
-    title: 7th International Conference on Origami in Science, Math, and Education
+    title: 7th International Meeting on Origami in Science, Mathematics, and Education
     deadlines:
       - milestone: submission
         at: 2017-12-01
@@ -108,8 +265,55 @@ editions:
     links:
       - type: website
         url: http://osme.info/7osme/
+      - type: proceedings
+        url: https://www.tarquingroup.com/products/osme-7-set-of-4-volumes
+      - type: source
+        url: https://osme.info/7osme/program.html
+        label: Conference program
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781858118390_A49498800/preview-9781858118390_A49498800.pdf
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 110
+          accepted: 96
+        breakdown:
+          - label: abstracts submitted
+            count: 207
+          - label: abstracts invited to submit full papers
+            count: 166
+    committees:
+      program:
+        - name: Robert J. Lang
+          role: chair
+        - name: Norma Boakes
+        - name: Mark Bolitho
+        - name: Chris Budd
+        - name: Yan Chen
+        - name: Mary Frecker
+        - name: Simon Guest
+        - name: Thomas Hull
+        - name: Yves Klett
+        - name: Jun Mitani
+        - name: Jorge Pardo
+        - name: Glaucio Paulino
+        - name: Mark Schenk
+        - name: Tomohiro Tachi
+        - name: Ryuhei Uehara
+        - name: Patsy Wang-Iverson
+        - name: Zhong You
+      organizing:
+        - name: Zhong You
+          affiliation: University of Oxford
+          role: chair
+        - name: Mark Bolitho
+        - name: Yan Chen
+        - name: Simon Guest
+        - name: Chris Budd
+        - name: Mark Schenk
   2023:
-    title: 8th International Conference on Origami in Science, Math, and Education
+    title: 8th International Meeting on Origami in Science, Mathematics, and Education
     deadlines:
       - milestone: submission
         at: 2023-10-01
@@ -128,3 +332,78 @@ editions:
     links:
       - type: website
         url: http://www.impactengineering.org/8OSME/
+      - type: proceedings
+        url: https://doi.org/10.1007/978-981-96-8664-3
+        label: Origami8, volume 1
+      - type: proceedings
+        url: https://doi.org/10.1007/978-981-96-8661-2
+        label: Origami8, volume 2
+      - type: proceedings
+        url: https://doi.org/10.1007/978-981-96-6561-7
+        label: Origami8, volume 3
+      - type: proceedings
+        url: https://doi.org/10.1007/978-981-96-6711-6
+        label: Origami8, volume 4
+      - type: source
+        url: https://www.osme.info/
+        label: Series history
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-981-96-6561-7/1
+        label: Proceedings acknowledgements
+      - type: source
+        url: https://icd.stu.edu.cn/upload/file/20240527/6385242312900755284860050.pdf
+        label: Organizing committee invitation
+    year: 2024
+    plenary:
+      - name: Tomoko Fuse
+      - name: Darryl Bedford
+      - name: Zhong You
+      - name: Yan Chen
+      - name: David Eppstein
+      - name: Glaucio H. Paulino
+    counts:
+      submissions:
+        breakdown:
+          - label: published papers
+            count: 128
+    committees:
+      organizing:
+        - name: Guoxing Lu
+          role: chair
+        - name: Winnie Leung
+        - name: Sukanya Deshmukh
+        - name: Jianjun Zhang
+        - name: Malte Wagenfeld
+        - name: Michael Assis
+        - name: Dian Zhang
+        - name: Xi Zhang
+        - name: Sachiko Ishida
+        - name: Joel Zhang
+        - name: Chengzheng Mao
+  2027:
+    title: 9th International Meeting on Origami in Science, Mathematics, and Education
+    location: Xi’an, China
+    when:
+      start: 2027-08-02
+      end: 2027-08-05
+    deadlines:
+      - milestone: submission
+        at: 2026-12-01
+        deliverable: abstract
+      - milestone: notification
+        at: 2027-01-01
+        deliverable: abstract
+      - milestone: submission
+        at: 2027-03-01
+        deliverable: paper
+      - milestone: notification
+        at: 2027-04-01
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2027-04-15
+    links:
+      - type: website
+        url: https://www.9osme.org/9osme
+      - type: source
+        url: https://www.osme.info/
+        label: Series website
