@@ -23,13 +23,16 @@ editions:
     when:
       start: 1973-09-03
       end: 1973-09-08
-    location: Strbske Pleso, High Tatras, Czechoslovakia
+    location: Štrbské Pleso, High Tatras, Czechoslovakia
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/mfcs/1973
       - type: source
         url: https://www.inf.u-szeged.hu/mfcs2014/?page_id=102
         label: Historical venues and program committees
+      - type: source
+        url: https://bcpw.bg.pw.edu.pl/Content/1710/download/
+        label: Contemporaneous conference report
     committees:
       program:
         - name: J. Becvar
@@ -38,6 +41,11 @@ editions:
         - name: I. M. Havel
         - name: J. Horejs
         - name: B. Rovan
+      organizing:
+        - name: Jozef Gruska
+          role: chair
+    notes:
+      - A contemporaneous conference report records more than 150 participants.
   1974:
     title: 3rd International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -50,40 +58,63 @@ editions:
       - type: source
         url: https://www.inf.u-szeged.hu/mfcs2014/?page_id=102
         label: Historical venues and program committees
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-37492-3/1
+        label: Proceedings front matter
     committees:
       program:
-        - name: A. Blikle
+        - name: Andrzej Blikle
+          role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings papers
+            count: 44
   1975:
     title: 4th International Symposium on Mathematical Foundations of Computer Science
     when:
       start: 1975-09-01
       end: 1975-09-05
-    location: Marianske Lazne, Czechoslovakia
+    location: Mariánské Lázně, Czechoslovakia
     links:
       - type: proceedings
         url: https://doi.org/10.1007/3-540-07389-2
       - type: source
         url: https://www.inf.u-szeged.hu/mfcs2014/?page_id=102
         label: Historical venues and program committees
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-37585-2/1
+        label: Proceedings front matter
     committees:
       program:
-        - name: J. Becvar
+        - name: Miroslav Novotný
           role: chair
-        - name: M. Chytil
-        - name: J. Gruska
-        - name: P. Hajek
+      organizing:
+        - name: Jiří Bečvář
+          role: chair
+        - name: Michal Chytil
+        - name: Jozef Gruska
+        - name: Petr Hájek
         - name: I. Havel
-        - name: I. M. Havel
-        - name: J. Novak
-        - name: M. Novotny
-        - name: J. Praglova
-        - name: A. Razek
+        - name: Ivan M. Havel
+          role: proceedings editor
+        - name: J. Novák
+        - name: Miroslav Novotný
+        - name: J. Práglová
+        - name: A. Rážek
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings papers
+            count: 59
+        notes:
+          - The proceedings describe approximately 90 submissions.
   1976:
     title: 5th International Symposium on Mathematical Foundations of Computer Science
     when:
       start: 1976-09-06
       end: 1976-09-10
-    location: Gdansk, Poland
+    location: Gdańsk, Poland
     links:
       - type: proceedings
         url: https://doi.org/10.1007/3-540-07854-1
@@ -96,25 +127,28 @@ editions:
     committees:
       program:
         - name: E. Czuchajew
-        - name: P. Dembinski
+        - name: P. Dembiński
           role: vice-chair
-        - name: C. Goral
+        - name: C. Góral
         - name: W. Kwasowiec
-        - name: J. Leszczylowski
-        - name: W. Lipski Jr
+        - name: J. Leszczyłowski
+        - name: W. Lipski Jr.
         - name: A. Mazurkiewicz
         - name: A. W. Mostowski
         - name: B. Rykaczewska
-        - name: J. Winowski
+        - name: Jan Winkowski
           role: chair
-        - name: J. Winkowski
-          role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings papers
+            count: 78
   1977:
     title: 6th International Symposium on Mathematical Foundations of Computer Science
     when:
       start: 1977-09-05
       end: 1977-09-09
-    location: Tatranska Lomnica, Czechoslovakia
+    location: Tatranská Lomnica, Czechoslovakia
     links:
       - type: proceedings
         url: https://doi.org/10.1007/3-540-08353-7
@@ -159,19 +193,25 @@ editions:
       program:
         - name: J. W. de Bakker
         - name: H. J. Genrich
-        - name: J. Gruska
-        - name: P. Hajek
+        - name: Jozef Gruska
+        - name: Petr Hájek
         - name: K. Indermark
         - name: B. Mayoh
-        - name: R. Milner
-        - name: Z. Pawlak
-        - name: H. Rasiowa
-        - name: A. Salwicki
+        - name: Robin Milner
+        - name: Zdzisław Pawlak
+        - name: Helena Rasiowa
+        - name: Andrzej Salwicki
         - name: P. Starke
-        - name: B. A. Trakhtenbrot
-        - name: W. M. Turski
-        - name: J. Winkowski
-        - name: N. M. Turski
+        - name: Boris A. Trakhtenbrot
+        - name: Władysław M. Turski
+        - name: Jan Winkowski
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings papers
+            count: 51
+        notes:
+          - The proceedings describe approximately 80 submissions.
   1979:
     title: 8th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -201,6 +241,9 @@ editions:
       submissions:
         overall:
           submitted: 95
+        breakdown:
+          - label: published proceedings papers
+            count: 57
   1980:
     title: 9th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -244,7 +287,7 @@ editions:
     when:
       start: 1981-08-31
       end: 1981-09-04
-    location: Strbske Pleso, Czechoslovakia
+    location: Štrbské Pleso, Czechoslovakia
     links:
       - type: proceedings
         url: https://doi.org/10.1007/3-540-10856-4
@@ -319,6 +362,7 @@ editions:
       submissions:
         overall:
           submitted: 107
+          accepted: 44
   1986:
     title: 12th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -362,6 +406,9 @@ editions:
       submissions:
         overall:
           submitted: 115
+        breakdown:
+          - label: published proceedings papers
+            count: 62
   1988:
     title: 13th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -438,6 +485,9 @@ editions:
       submissions:
         overall:
           submitted: 102
+        breakdown:
+          - label: published proceedings papers
+            count: 54
   1990:
     title: 15th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -478,6 +528,9 @@ editions:
       submissions:
         overall:
           submitted: 128
+        breakdown:
+          - label: published proceedings papers
+            count: 64
   1991:
     title: 16th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -642,6 +695,9 @@ editions:
       submissions:
         overall:
           submitted: 112
+        breakdown:
+          - label: published proceedings papers
+            count: 56
   1995:
     title: 20th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -699,15 +755,44 @@ editions:
       - type: source
         url: https://www.inf.u-szeged.hu/mfcs2014/?page_id=102
         label: Historical venues and program committees
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-70597-0/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
-          submitted: 95
+          submitted: 92
           accepted: 35
     committees:
       program:
+        - name: K. R. Apt
+        - name: R. Back
+        - name: J. C. M. Baeten
+        - name: M. Crochemore
+        - name: D. Gabbay
+        - name: M. C. Gaudel
+        - name: U. Goltz
+        - name: W. Foryś
+        - name: R. Kurshan
+        - name: G. Rozenberg
+        - name: P. Ružička
+        - name: W. Rytter
+        - name: C. Stirling
+        - name: W. Marek
+        - name: I. Németi
+        - name: R. De Nicola
+        - name: M. Nielsen
+        - name: E. R. Olderog
+        - name: E. Orłowska
+        - name: Z. Pawlak
         - name: W. Penczek
-        - name: A. Szalas
+          role: chair
+        - name: A. Pnueli
+        - name: A. Szatałas
+          role: cochair
+        - name: A. Tarlecki
+        - name: I. Wegener
+        - name: J. Zlatuška
   1997:
     title: 22nd International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -999,11 +1084,55 @@ editions:
         url: http://mfcs.mimuw.edu.pl
       - type: proceedings
         url: https://doi.org/10.1007/3-540-45687-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45687-2/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           submitted: 108
           accepted: 48
+    committees:
+      program:
+        - name: Maxime Crochemore
+          affiliation: Marne-la-Vallée
+        - name: Krzysztof Diks
+          affiliation: Warsaw
+          role: cochair
+        - name: Costas Iliopoulos
+          affiliation: London
+        - name: Jerzy Jaromczyk
+          affiliation: Lexington
+        - name: Michał Karoński
+          affiliation: Poznań
+        - name: Mirosław Kutyłowski
+          affiliation: Wrocław
+        - name: Klaus-Jörn Lange
+          affiliation: Tübingen
+        - name: Thierry Lecroq
+          affiliation: Rouen
+        - name: Andrzej Lingas
+          affiliation: Lund
+        - name: Ernst Mayr
+          affiliation: Munich
+        - name: Andrzej Pelc
+          affiliation: Hull, Quebec
+        - name: Wojciech Penczek
+          affiliation: Warsaw
+        - name: Branislav Rovan
+          affiliation: Bratislava
+        - name: Jan Rutten
+          affiliation: Amsterdam
+        - name: Wojciech Rytter
+          affiliation: Warsaw, Liverpool
+          role: cochair
+        - name: Jiří Sgall
+          affiliation: Prague
+        - name: Ugo Vaccaro
+          affiliation: Salerno
+      organizing:
+        - name: Mirosław Kowaluk
+          role: chair
   2003:
     title: 28th International Symposium on Mathematical Foundations of Computer Science
     deadlines:

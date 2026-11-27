@@ -14,14 +14,53 @@ editions:
     when:
       start: 2004-01-10
       end: 2004-01-10
-    location: Astor Crown Plaza Hotel, New Orleans, Louisiana, USA
+    location: Astor Crowne Plaza Hotel, New Orleans, Louisiana, USA
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex04
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco04/index.html
+        label: Conference archive
+      - type: proceedings
+        url: https://dblp.org/db/conf/alenex/alenex2004.html
+        label: Joint ALENEX and ANALCO proceedings
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/alenex/alenex2004.html
+        label: Joint proceedings table of contents
     relationships:
-      - type: after
+      - type: before
         series: SODA
         edition: 2004
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2004
+    plenary:
+      - name: Philippe Flajolet
+        affiliation: INRIA
+    counts:
+      submissions:
+        breakdown:
+          - label: published ANALCO proceedings items
+            count: 10
+    committees:
+      program:
+        - name: Kevin Compton
+          affiliation: University of Michigan
+        - name: Luc Devroye
+          affiliation: McGill University, Canada
+        - name: Mordecai Golin
+          affiliation: The Hong Kong University of Science and Technology, Hong Kong
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+        - name: Robert Sedgewick
+          affiliation: Princeton University
+          role: chair
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University
+        - name: Brigitte Vallée
+          affiliation: Université de Caen, France
+        - name: Jeffrey S. Vitter
+          affiliation: Purdue University
   2005:
     title: 2nd Workshop on Analytic Algorithmics and Combinatorics
     deadlines:
@@ -30,14 +69,55 @@ editions:
     when:
       start: 2005-01-22
       end: 2005-01-22
-    location: Sheraton Vancouver Wall Center, Vancouver, British Columbia, Canada
+    location: Sheraton Vancouver Wall Centre, Vancouver, British Columbia, Canada
     links:
       - type: website
         url: http://www.siam.org/meetings/analco05/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco05/index.html
+        label: Conference archive
+      - type: proceedings
+        url: https://dblp.org/db/conf/alenex/alenex2005.html
+        label: Joint ALENEX and ANALCO proceedings
+      - type: source
+        url: https://collaborate.princeton.edu/en/publications/analco-workshop-preface-2/
+        label: Workshop preface record
     relationships:
-      - type: after
+      - type: before
         series: SODA
         edition: 2005
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2005
+    plenary:
+      - name: Wojciech Szpankowski
+        affiliation: Purdue University
+    counts:
+      submissions:
+        breakdown:
+          - label: published ANALCO proceedings items
+            count: 10
+    committees:
+      program:
+        - name: Brigitte Chauvin
+          affiliation: University of Versailles Saint-Quentin-en-Yvelines, France
+        - name: Philippe Flajolet
+          affiliation: INRIA, France
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University
+        - name: Michael Mitzenmacher
+          affiliation: Harvard University
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Nicholas Pippenger
+          affiliation: Princeton University
+        - name: Helmut Prodinger
+          affiliation: University of the Witwatersrand, South Africa
+        - name: Robert Sedgewick
+          affiliation: Princeton University
+          role: chair
+        - name: Eli Upfal
+          affiliation: Brown University
   2006:
     title: 3rd Workshop on Analytic Algorithmics and Combinatorics
     deadlines:
@@ -46,14 +126,44 @@ editions:
     when:
       start: 2006-01-21
       end: 2006-01-21
-    location: Radisson Hotel Miami, Miami, Florida, USA
+    location: Radisson Hotel Miami Downtown, Miami, Florida, USA
     links:
       - type: website
         url: http://www.siam.org/meetings/analco06/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco06/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972962
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco06/about.php.html
+        label: About
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco06/program.php.html
+        label: Program
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco06/invited.php.html
+        label: Invited
+      - type: source
+        url: https://www.ams.jhu.edu/~fill/CV.pdf
+        label: Program committee service
     relationships:
-      - type: after
+      - type: before
         series: SODA
         edition: 2006
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2006
+    notes:
+      - The program committee list is partial.
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 12
+    committees:
+      program:
+        - name: James Allen Fill
   2007:
     title: 4th Workshop on Analytic Algorithmics and Combinatorics
     deadlines:
@@ -67,14 +177,53 @@ editions:
     when:
       start: 2007-01-06
       end: 2007-01-06
-    location: Astor Crowne Plaza, New Orleans, Louisiana, USA
+    location: Astor Crowne Plaza Hotel, New Orleans, Louisiana, USA
     links:
       - type: website
         url: http://www.siam.org/meetings/analco07/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco07/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972979
     relationships:
-      - type: after
+      - type: before
         series: SODA
         edition: 2007
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2007
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 14
+    committees:
+      program:
+        - name: Jim Fill
+          affiliation: Johns Hopkins University
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University
+        - name: Pawel Hitczenko
+          affiliation: Drexel University
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+        - name: Conrado Martinez
+          affiliation: Universitat Politecnica de Catalunya, Spain
+        - name: Michael Mitzenmacher
+          affiliation: Harvard University
+        - name: Ian Munro
+          affiliation: University of Waterloo, Canada
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+          role: cochair
+        - name: Ralph Neininger
+          affiliation: University of Frankfurt, Germany
+        - name: Robert Sedgewick
+          affiliation: Princeton University
+          role: cochair
+        - name: Gilles Schaeffer
+          affiliation: Ecole Polytechnique, France
   2008:
     title: 5th Workshop on Analytic Algorithmics and Combinatorics
     deadlines:
@@ -91,36 +240,97 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/analco08/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco08/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972986
     committees:
       program:
         - name: Robert Sedgewick
           role: cochair
+          affiliation: Princeton University
         - name: Wojciech Szpankowski
           role: cochair
+          affiliation: Purdue University
         - name: Mordecai Golin
-          affiliation: SODA PC Liaison
+          affiliation: Hong Kong University of Science & Technology, Hong Kong
+          role: SODA program committee liaison
         - name: Luc Devroye
+          affiliation: McGill University, Canada
         - name: James Fill
+          affiliation: Johns Hopkins University
         - name: Andrew Goldberg
+          affiliation: Microsoft Research
         - name: Eric Fusy
+          affiliation: INRIA, France
         - name: Mike Molloy
+          affiliation: University of Toronto, Canada
         - name: Alois Panholzer
+          affiliation: Technische Universität Wien, Austria
         - name: Robin Pemantle
+          affiliation: University of Pennsylvania
         - name: Alfredo Viola
+          affiliation: Republica University, Uruguay
     relationships:
       - type: before
         series: SODA
         edition: 2008
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2008
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 9
   2009:
     title: 6th Workshop on Analytic Algorithmics and Combinatorics
     when:
       start: 2009-01-03
       end: 2009-01-03
-    location: New York Marriott Downtown, 85 West St., New York, New York, USA
+    location: New York Marriott Downtown, New York, New York, USA
     relationships:
       - type: before
         series: SODA
         edition: 2009
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2009
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco09/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611972993
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 12
+    deadlines:
+      - milestone: submission
+        at: 2008-10-14T17:00:00-04:00
+    committees:
+      program:
+        - name: Frédérique Bassino
+          affiliation: Université de Marne-la-Vallée
+        - name: Luc Devroye
+          affiliation: McGill University
+        - name: Michael Drmota
+          affiliation: Technische Universität Wien
+        - name: Philippe Flajolet
+          affiliation: INRIA Rocquencourt
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya
+          role: cochair
+        - name: J. Ian Munro
+          affiliation: University of Waterloo
+        - name: Helmut Prodinger
+          affiliation: University of Stellenbosch
+        - name: Robert Sedgewick
+          affiliation: Princeton University
+          role: cochair
   2010:
     title: 7th Workshop on Analytic Algorithmics and Combinatorics
     deadlines:
@@ -134,14 +344,62 @@ editions:
     when:
       start: 2010-01-16
       end: 2010-01-16
-    location: Austin, Texas, USA
+    location: Hyatt Regency Austin, Austin, Texas, USA
     links:
       - type: website
         url: http://www.siam.org/meetings/alenex10/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco10/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611973006
     relationships:
       - type: before
         series: SODA
         edition: 2010
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2010
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 13
+    committees:
+      program:
+        - name: Mordecai Golin
+          affiliation: Hong Kong University of Science & Technology, Hong Kong
+          role: cochair
+        - name: Robert Sedgewick
+          affiliation: Princeton University
+          role: cochair
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University
+          role: SODA program committee liaison
+        - name: Philippe Chassaing
+          affiliation: Université Henri Poincaré, France
+          role: SODA program committee liaison
+        - name: Micha Hofri
+          affiliation: Worcester Polytechnic Institute
+          role: SODA program committee liaison
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+          role: SODA program committee liaison
+        - name: Hosam M. Mahmoud
+          affiliation: George Washington University
+          role: SODA program committee liaison
+        - name: Rajeev Raman
+          affiliation: University of Leicester, United Kingdom
+          role: SODA program committee liaison
+        - name: Hadas Shachnai
+          affiliation: Technion – Israel Institute of Technology, Israel
+          role: SODA program committee liaison
+        - name: Brigitte Vallée
+          affiliation: Université de Caen, France
+          role: SODA program committee liaison
+        - name: Mark Daniel Ward
+          affiliation: Purdue University
+          role: SODA program committee liaison
   2011:
     title: 8th Workshop on Analytic Algorithmics and Combinatorics
     deadlines:
@@ -159,10 +417,51 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/analco11/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco11/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611973013
     relationships:
-      - type: before
+      - type: concurrent-with
         series: SODA
         edition: 2011
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2011
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 15
+    committees:
+      program:
+        - name: Philippe Flajolet
+          affiliation: INRIA Rocquencourt, France
+          role: cochair
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+          role: cochair
+        - name: Luc Devroye
+          affiliation: McGill University, Canada
+        - name: Eric Fusy
+          affiliation: Ecole Polytechnique, France
+        - name: Zhicheng (Jason) Gao
+          affiliation: Carleton University, Canada
+        - name: Michael T. Goodrich
+          affiliation: University of California - Irvine, USA
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+        - name: Manuel Lladser
+          affiliation: The University of Colorado, USA
+        - name: Colin McDiarmid
+          affiliation: University of Oxford, England
+        - name: Marni Mishna
+          affiliation: Simon Fraser University, Canada
+        - name: Markus Nebel
+          affiliation: University of Kaiserslautern, Germany
+        - name: Brigitte Vallee
+          affiliation: Universite de Caen, France
   2015:
     title: 12th Workshop on Analytic Algorithmics and Combinatorics
     deadlines:
@@ -185,3 +484,498 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/analco15/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco15/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611973761
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 12
+    relationships:
+      - type: concurrent-with
+        series: SODA
+        edition: 2015
+    committees:
+      program:
+        - name: James Fill
+          affiliation: Johns Hopkins University, USA
+        - name: Pawel Hitczenko
+          affiliation: Drexel University, USA
+        - name: Philippe Jacquet
+          affiliation: Alcatel Lucent Bell Labs, France
+        - name: Markus Kuba
+          affiliation: Technische Universität Wien, Austria
+        - name: Manuel Lladser
+          affiliation: University of Colorado Boulder, USA
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Ralph Neininger
+          affiliation: J.W. Goethe-Universität, Germany
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Gilles Schaeffer
+          affiliation: École Polytechnique, France
+      steering:
+        - name: Michael Drmota
+          affiliation: Technische Universität Wien, Austria
+        - name: H.K. Hwang
+          affiliation: Institute of Statistical Science, Academia Sinica, Taiwan
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Markus Nebel
+          affiliation: University of Kaiserslautern, Germany
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Robert Sedgewick
+          affiliation: Princeton University, USA
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University, USA
+  2012:
+    title: 9th Workshop on Analytic Algorithmics and Combinatorics
+    when:
+      start: 2012-01-16
+      end: 2012-01-16
+    location: The Westin Miyako, Kyoto, Japan
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco12/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611973020
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 13
+    relationships:
+      - type: before
+        series: SODA
+        edition: 2012
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2012
+    committees:
+      program:
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+          role: cochair
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica, Taiwan
+          role: cochair
+        - name: Alexander Gnedin
+          affiliation: Utrecht University, The Netherlands
+        - name: Ralph Neininger
+          affiliation: University of Frankfurt, Germany
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Alois Panholzer
+          affiliation: Technische Universität Wien, Austria
+        - name: Dana Randall
+          affiliation: Georgia Institute of Technology, USA
+        - name: Vlady Ravelomanana
+          affiliation: Université Paris 7, France
+        - name: Michèle Soria
+          affiliation: Université Paris 6, France
+        - name: Stephan Wagner
+          affiliation: Stellenbosch University, South Africa
+        - name: Osamu Watanabe
+          affiliation: Tokyo Institute of Technology, Japan
+  2013:
+    title: 10th Workshop on Analytic Algorithmics and Combinatorics
+    when:
+      start: 2013-01-06
+      end: 2013-01-06
+    location: Astor Crowne Plaza Hotel, New Orleans, Louisiana, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco13/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611973037
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 12
+    relationships:
+      - type: concurrent-with
+        series: SODA
+        edition: 2013
+    committees:
+      program:
+        - name: Markus Nebel
+          affiliation: University of Kaiserslautern, Germany
+          role: cochair
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University, USA
+          role: cochair
+        - name: Jacek Cichon
+          affiliation: Wroclaw University of Technology, Poland
+        - name: Amin Coja-Oghlan
+          affiliation: University of Warwick, United Kingdom
+        - name: Michael Drmota
+          affiliation: Technische Universität Wien, Austria
+        - name: Mordecai Golin
+          affiliation: Hong Kong University of Science & Technology, Hong Kong
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Hosam Mahmoud
+          affiliation: The George Washington University, USA
+        - name: Christian Reidys
+          affiliation: University of Southern Denmark Odense, Denmark
+        - name: Bruno Salvy
+          affiliation: INRIA Rocquencourt, France
+      steering:
+        - name: Mordecai Golin
+          affiliation: Hong Kong University of Science & Technology, Hong Kong
+        - name: H.K. Hwang
+          affiliation: Institute of Statistical Science, Academia Sinica, Taiwan
+        - name: Conrado Martinez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Robert Sedgewick
+          affiliation: Princeton University, USA
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University, USA
+  2014:
+    title: 11th Workshop on Analytic Algorithmics and Combinatorics
+    when:
+      start: 2014-01-06
+      end: 2014-01-06
+    location: Portland, Oregon, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco14/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611973204
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 12
+    relationships:
+      - type: concurrent-with
+        series: SODA
+        edition: 2014
+    committees:
+      program:
+        - name: Michael Drmota
+          affiliation: Technische Universität Wien, Austria
+          role: cochair
+        - name: Mark Daniel Ward
+          affiliation: Purdue University, USA
+          role: cochair
+        - name: Miklos Bona
+          affiliation: University of Florida, USA
+          role: cochair
+        - name: Cecilia Holmgren
+          affiliation: Stockholms Universitet, Sweden
+          role: cochair
+        - name: Marcos Kiwi
+          affiliation: Universidad de Chile, Chile
+          role: cochair
+        - name: Markus Nebel
+          affiliation: University of Kaiserslautern, Germany
+          role: cochair
+        - name: Alois Panholzer
+          affiliation: Technische Universität Wien, Austria
+          role: cochair
+        - name: Robin Pemantle
+          affiliation: University of Pennsylvania, USA
+          role: cochair
+        - name: Bob Sedgewick
+          affiliation: Princeton University, USA
+          role: cochair
+        - name: Mark Wilson
+          affiliation: University of Auckland, New Zealand
+          role: cochair
+      steering:
+        - name: H.K. Hwang
+          affiliation: Institute of Statistical Science, Academia Sinica, Taiwan
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Markus Nebel
+          affiliation: University of Kaiserslautern, Germany
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Robert Sedgewick
+          affiliation: Princeton University, USA
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University, USA
+  2016:
+    title: 13th Workshop on Analytic Algorithmics and Combinatorics
+    when:
+      start: 2016-01-11
+      end: 2016-01-11
+    location: Arlington, Virginia, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco16/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611974324
+    counts:
+      submissions:
+        breakdown:
+          - label: proceedings items listed by SIAM
+            count: 12
+    relationships:
+      - type: concurrent-with
+        series: SODA
+        edition: 2016
+    committees:
+      program:
+        - name: Louigi Addario-Berry
+          affiliation: McGill University, Canada
+        - name: Michael Drmota
+          affiliation: Technische Universität Wien, Austria
+        - name: Rudolf Grübel
+          affiliation: Leibniz Universität Hannover, Germany
+        - name: H.K. Hwang
+          affiliation: Institute of Statistical Science, Academia Sinica, Taiwan
+        - name: Hosam Mahmoud
+          affiliation: The George Washington University, USA
+        - name: Cécile Mailler
+          affiliation: University of Bath, United Kingdom
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Markus Nebel
+          affiliation: University of Kaiserslautern, Germany
+        - name: Brigitte Vallée
+          affiliation: Université de Caen, France
+        - name: Stephan Wagner
+          affiliation: Stellenbosch University, South Africa
+      steering:
+        - name: Michael Drmota
+          affiliation: Technische Universität Wien, Austria
+        - name: H.K. Hwang
+          affiliation: Institute of Statistical Science, Academia Sinica, Taiwan
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Markus Nebel
+          affiliation: University of Kaiserslautern, Germany
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Robert Sedgewick
+          affiliation: Princeton University, USA
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University, USA
+        - name: Mark Daniel Ward
+          affiliation: Purdue University, USA
+  2017:
+    title: 14th Workshop on Analytic Algorithmics and Combinatorics
+    when:
+      start: 2017-01-16
+      end: 2017-01-17
+    location: Hotel Porta Fira, Barcelona, Spain
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco17/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611974775
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 18
+    relationships:
+      - type: concurrent-with
+        series: SODA
+        edition: 2017
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2017
+    committees:
+      program:
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+          role: cochair
+        - name: Mark Daniel Ward
+          affiliation: Purdue University, USA
+          role: cochair
+        - name: Olivier Bodini
+          affiliation: CNRS, LIPN, Université Paris Nord, France
+        - name: Mireille Bousquet-Mélou
+          affiliation: CNRS, Université de Bordeaux, France
+        - name: Elie de Panafieu
+          affiliation: Bell Labs France, Nokia, France
+        - name: Luc Devroye
+          affiliation: McGill University, Canada
+        - name: Martin Dietzfelbinger
+          affiliation: Technische Universität Ilmenau, Germany
+        - name: Bernhard Gittenberger
+          affiliation: Technische Universität Wien, Austria
+        - name: Cecilia Holmgren
+          affiliation: Uppsala Universitet, Sweden
+        - name: Mihyun Kang
+          affiliation: Technische Universität Graz, Austria
+        - name: Marni Mishna
+          affiliation: Simon Fraser University, Canada
+        - name: Cyril Nicaud
+          affiliation: LIGM, Université Paris Est, France
+        - name: Marc Noy
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Dana Randall
+          affiliation: Georgia Institute of Technology, USA
+      organizing:
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+          role: chair
+      steering:
+        - name: Michael Drmota
+          affiliation: Technische Universität Wien, Austria
+        - name: James Allen Fill (Jim Fill)
+          affiliation: Johns Hopkins University, USA
+        - name: H.K. Hwang
+          affiliation: Institute of Statistical Science, Academia Sinica, Taiwan
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Markus Nebel
+          affiliation: University of Kaiserslautern, Germany
+        - name: Robert Sedgewick
+          affiliation: Princeton University, USA
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University, USA
+        - name: Mark Daniel Ward
+          affiliation: Purdue University, USA
+  2018:
+    title: 15th Workshop on Analytic Algorithmics and Combinatorics
+    when:
+      start: 2018-01-08
+      end: 2018-01-09
+    location: New Orleans, Louisiana, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco18/index.php.html
+        label: Conference archive
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611975062
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 15
+    relationships:
+      - type: concurrent-with
+        series: SODA
+        edition: 2018
+      - type: concurrent-with
+        series: ALENEX
+        edition: 2018
+    committees:
+      program:
+        - name: Markus Nebel
+          affiliation: Universität Bielefeld, Germany
+          role: cochair
+        - name: Stephan Wagner
+          affiliation: Stellenbosch University, South Africa
+          role: cochair
+        - name: Frédérique Bassino
+          affiliation: Université Paris Nord, France
+        - name: Nicolas Broutin
+          affiliation: Inria Paris-Rocquencourt, France
+        - name: Amalia Duch
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Michael Fuchs
+          affiliation: National Chiao Tung University, Taiwan
+        - name: Clemens Heuberger
+          affiliation: Alpen-Adria-Universität Klagenfurt, Austria
+        - name: Paweł Hitczenko
+          affiliation: Drexel University, USA
+        - name: Emma Yu Jin
+          affiliation: Technische Universität Wien, Austria
+        - name: Michael Mitzenmacher
+          affiliation: Harvard University, USA
+        - name: Daniel Panario
+          affiliation: Carleton University, Canada
+        - name: Alfredo Viola
+          affiliation: Universidad de la República, Uruguay
+        - name: Sebastian Wild
+          affiliation: University of Kaiserslautern, Germany
+        - name: Mark Wilson
+          affiliation: University of Auckland, New Zealand
+      steering:
+        - name: Michael Drmota
+          affiliation: Technische Universität Wien, Austria
+        - name: James Allen Fill (Jim Fill)
+          affiliation: Johns Hopkins University, USA
+        - name: H.K. Hwang
+          affiliation: Institute of Statistical Science, Academia Sinica, Taiwan
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Markus Nebel
+          affiliation: Universität Bielefeld, Germany
+        - name: Robert Sedgewick
+          affiliation: Princeton University, USA
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University, USA
+        - name: Mark Daniel Ward
+          affiliation: Purdue University, USA
+  2019:
+    title: 16th Workshop on Analytic Algorithmics and Combinatorics
+    when:
+      start: 2019-01-06
+      end: 2019-01-06
+    location: Westin San Diego, San Diego, California, USA
+    links:
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611975505
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/analco19/
+      - type: cfp
+        url: https://easychair.org/cfp/ANALCO19
+    counts:
+      submissions:
+        breakdown:
+          - label: published proceedings items
+            count: 14
+    deadlines:
+      - milestone: submission-registration
+        at: 2018-08-02
+      - milestone: submission
+        at: 2018-08-03
+    relationships:
+      - type: concurrent-with
+        series: SODA
+        edition: 2019
+    committees:
+      program:
+        - name: Marni Mishna
+          affiliation: Simon Fraser University
+          role: cochair
+        - name: J. Ian Munro
+          affiliation: University of Waterloo
+          role: cochair
+        - name: Martin Dietzfelbinger
+          affiliation: Technische Universität Ilmenau
+        - name: Cecilia Holmgren
+          affiliation: Uppsala University
+        - name: Yusuke Kobayashi
+          affiliation: Kyoto University
+        - name: Jérémie Lumbroso
+          affiliation: Princeton University
+        - name: Hosam Mahmoud
+          affiliation: George Washington University
+        - name: Daniel Panario
+          affiliation: Carleton University
+        - name: Dominique Poulalhon
+          affiliation: Université Paris Diderot
+        - name: Sebastian Wild
+          affiliation: University of Waterloo
+        - name: Mihyun Kang
+          affiliation: Technische Universität Graz
+notes:
+  - The series concluded with its 16th edition in 2019.
+links:
+  - type: source
+    url: https://www.siam.org/publications/proceedings/
+    label: SIAM proceedings archive
+  - type: source
+    url: https://www.cs.upc.edu/~conrado/
+    label: Series history
