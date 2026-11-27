@@ -2,7 +2,7 @@
 import Site from './Site.astro';
 import Agenda from '../components/Agenda.civet';
 import { dateIndex } from '../lib/catalog.civet';
-import { shiftMonth } from '../lib/calendar.civet';
+import { calendarYearRange, shiftMonth } from '../lib/calendar.civet';
 import { localDateKey } from '../lib/format.civet';
 
 const { calendar = false } = Astro.props;
@@ -12,8 +12,7 @@ const from = shiftMonth(today.slice(0, 7), -1) + '-01';
 const index = dateIndex();
 const recentEntries = index.filter(entry => entry.ends >= from);
 const dateTypes = [...new Set(index.map(entry => entry.deadline?.milestone ?? entry.kind))];
-const firstYear = index.reduce((first, entry) => Math.min(first, +entry.date.slice(0, 4)), +today.slice(0, 4));
-const lastYear = index.reduce((last, entry) => Math.max(last, +entry.ends.slice(0, 4)), +today.slice(0, 4));
+const { firstYear, lastYear } = calendarYearRange(index, today);
 ---
 <Site title={calendar ? 'Calendar' : 'Timeline'} section={calendar ? 'calendar' : 'timeline'}>
   <Agenda calendar={calendar} dateTypes={dateTypes} entries={recentEntries} olderCount={index.length - recentEntries.length} from={from} firstYear={firstYear} lastYear={lastYear} today={today} now={+now} client:load />

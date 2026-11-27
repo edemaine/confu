@@ -1,3 +1,11 @@
+export calendarYearRange := (entries, today) ->
+  if !entries.length
+    year := +today.slice(0, 4)
+    return {firstYear: year, lastYear: year}
+  firstYear := entries.reduce((first, entry) => Math.min(first, +entry.date.slice(0, 4)), Infinity)
+  lastYear := entries.reduce((last, entry) => Math.max(last, +entry.ends.slice(0, 4)), -Infinity)
+  {firstYear, lastYear}
+
 export shiftMonth := (month, offset) ->
   date := new Date(`${month}-01T00:00:00Z`)
   date.setUTCMonth(date.getUTCMonth() + offset)
@@ -10,7 +18,7 @@ export monthBounds := (month) ->
 
 export monthWeeks := (month) ->
   {start, end} := monthBounds(month)
-  firstWeekday := (new Date(start + 'T00:00:00Z').getUTCDay() + 6) % 7
+  firstWeekday := new Date(start + 'T00:00:00Z').getUTCDay()
   days := Array.from({length: +end.slice(-2)}, (_, index) => `${month}-${String(index + 1).padStart(2, '0')}`)
   cells := [...Array(firstWeekday).fill(null), ...days]
   while cells.length % 7
@@ -18,3 +26,34 @@ export monthWeeks := (month) ->
   Array.from({length: cells.length / 7}, (_, index) => cells.slice(index * 7, index * 7 + 7))
 
 export overlaps := (entry, start, end) -> entry.date <= end && entry.ends >= start
+
+export weekSpanRows := (week, entries) ->
+  lanes := []
+  spans := entries.filter((entry) => entry.date < entry.ends)
+    .sort((a, b) => a.date.localeCompare(b.date))
+  for entry of spans
+    start := week.findIndex((day) => day && overlaps(entry, day, day))
+    if start < 0
+      continue
+    end := week.findLastIndex((day) => day && overlaps(entry, day, day))
+    let lane = lanes.find((items) => items.at(-1).end < start)
+    if !lane
+      lane = []
+      lanes.push(lane)
+    lane.push({entry, start, end})
+
+  lanes.map (lane) =>
+    cells := []
+    let cursor = 0
+    for {entry, start, end} of lane
+      while cursor < start
+        cells.push({columns: 1, day: week[cursor++]})
+      cells.push({
+        entry, columns: end - start + 1
+        continuesBefore: entry.date < week[start]
+        continuesAfter: entry.ends > week[end]
+      })
+      cursor = end + 1
+    while cursor < week.length
+      cells.push({columns: 1, day: week[cursor++]})
+    cells

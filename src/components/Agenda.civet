@@ -54,7 +54,10 @@ function AgendaList(props)
 
 export default function Agenda(props)
   now := useDeadlineClock(props.now)
-  [month, setMonth] := createSignal(props.today.slice(0, 7))
+  firstMonth := `${props.firstYear}-01`
+  lastMonth := `${props.lastYear}-12`
+  clampMonth := (month) -> month < firstMonth ? firstMonth : month > lastMonth ? lastMonth : month
+  [month, setMonth] := createSignal(clampMonth(props.today.slice(0, 7)))
   [mounted, setMounted] := createSignal(false)
   [history, setHistory] := createSignal(null)
   [loading, setLoading] := createSignal(false)
@@ -79,7 +82,7 @@ export default function Agenda(props)
       if /^\d{4}-(?:0[1-9]|1[0-2])$/.test(selected ?? '') && +selected.slice(0, 4) >= props.firstYear && +selected.slice(0, 4) <= props.lastYear
         setMonth(selected)
       else
-        setMonth(localDateKey().slice(0, 7))
+        setMonth(clampMonth(localDateKey().slice(0, 7)))
     lastQuery = params.get('q') ?? ''
     setMounted(true)
 
@@ -105,8 +108,9 @@ export default function Agenda(props)
       void untrack(loadHistory)
 
   goMonth := (next) ->
-    setMonth(next)
-    updateUrl({month: next})
+    selected := clampMonth(next)
+    setMonth(selected)
+    updateUrl({month: selected})
 
   matching := createMemo ->
     (history() ?? props.entries).filter (entry) =>

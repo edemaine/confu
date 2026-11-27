@@ -10,6 +10,7 @@
   --muted: #c5b9d3
   --line: #40344e
   --accent: #c9abff
+  --calendar-submission: #f3e65b
   --plot-submitted: #5eead4
   --plot-yellow: #f3e65b
   --plot-blue: #8cbaff
@@ -28,6 +29,7 @@
   --muted: #625b72
   --line: #ddd8ea
   --accent: #6137b3
+  --calendar-submission: #766200
   --plot-submitted: #006c67
   --plot-yellow: #766200
   --plot-blue: #235aaa
@@ -348,15 +350,33 @@ main
     text-align: left
 
   td
-    height: 4.8rem
     padding: .25rem
     vertical-align: top
+
+  tbody tr:not(:first-child) > td
+    border-block-start: 0
+
+  tbody tr:not(:last-child) > td
+    border-block-end: 0
+
+  .calendar-day-items > td
+    height: 3.25rem
+
+  .calendar-span-row > td
+    padding-block: .08rem
 
   time
     font-weight: 650
 
 .calendar-today
   background: var(--accent-soft)
+
+.calendar-today-label
+  display: inline-block
+  margin-inline-start: .25rem
+  font-size: .65rem
+  font-weight: 700
+  text-transform: uppercase
 
 .calendar-dates
   display: grid
@@ -366,20 +386,35 @@ main
   list-style: none
 
 .calendar-entry
+  --calendar-entry-accent: var(--accent)
   display: block
   padding: .1rem .24rem
-  border-inline-start: 2px solid var(--accent)
-  background: var(--soft)
+  border-inline-start: 2px solid var(--calendar-entry-accent)
+  background: color-mix(in srgb, var(--soft), var(--calendar-entry-accent) 12%)
   color: var(--ink)
   font-size: .8rem
   text-decoration: none
   overflow-wrap: anywhere
 
   &.deadlines
-    border-inline-start-color: var(--plot-submitted)
+    --calendar-entry-accent: var(--plot-submitted)
+
+  &[data-milestone='submission']
+    --calendar-entry-accent: var(--calendar-submission)
 
   &:hover
     text-decoration: underline
+
+.calendar-span
+  border-radius: .24rem
+
+  &.continues-before
+    border-start-start-radius: 0
+    border-end-start-radius: 0
+
+  &.continues-after
+    border-start-end-radius: 0
+    border-end-end-radius: 0
 
 .agenda-list, .archive-list, .series-editions, .resource-list, .relationship-list, .topic-list
   margin: 0
@@ -858,13 +893,15 @@ thead
 
   .month-grid td
     padding: .12rem
-    height: 3.4rem
+
+  .month-grid .calendar-day-items > td
+    height: 2.15rem
 
   .calendar-entry
     padding-inline: .12rem
     font-size: .7rem
 
-    span
+    &:not(.calendar-span) span
       display: block
 
   .agenda-date
