@@ -553,7 +553,7 @@ main
   > p + p
     margin-top: .35rem
 
-.detail-card > h2, .history-heading h2, .track-toggle
+.detail-card > h2, .history-heading h2, .plot-toggle
   font-size: .875rem
   font-weight: 700
   text-transform: uppercase
@@ -668,14 +668,11 @@ thead
 
 .review-history
   grid-column: 1 / -1
-  display: grid
-  gap: .6rem
 
-  &[data-by-track] .history-overall,
-  &:not([data-by-track]):has(.track-toggle) .history-tracks
-    display: none
+  &:not(:has(> .history-plot:not([hidden]) ~ .history-plot:not([hidden]))) > .history-plot
+    grid-column: 1 / -1
 
-.track-toggle
+.plot-toggle
   display: inline-flex
   align-items: center
   gap: .3rem

@@ -35,7 +35,7 @@ function PlotLegendKey({metric})
     {metric.label}
   </span>
 
-function HistoryPlot({rows, current, title, unit, metrics, percent, legend, trackToggle})
+function HistoryPlot({rows, current, title, unit, metrics, percent, legend, views, hidden, toggles, toggleTitle = title})
   values := rows.map((row) => metrics.map((metric) => metric.value(row)))
   if !values.some((row) => row.some((value) => value != null))
     return null
@@ -78,14 +78,14 @@ function HistoryPlot({rows, current, title, unit, metrics, percent, legend, trac
       penDown = true
     commands.join(' ')
 
-  <section class="detail-card history-plot" aria-label={title}>
+  <section class="detail-card history-plot" aria-label={title} data-plot-views={views?.join(' ')} hidden={hidden}>
     <div class="history-heading">
       <h2>{title}</h2>
-      <Show when={trackToggle}>
-        <label class="track-toggle" hidden>
-          <input type="checkbox" data-track-toggle={trackToggle} aria-label={`${title} by track`} /> by track
+      <For each={toggles}>{(toggle) =>
+        <label class="plot-toggle" hidden>
+          <input type="checkbox" data-plot-toggle={toggle} aria-label={`${toggleTitle} by ${toggle}`} /> by {toggle}
         </label>
-      </Show>
+      }</For>
       <Show when={legend || keys.length > 1 || markerKeys.length}>
         <div class="plot-legend">
           <For each={keys}>{(metric) => <PlotLegendKey metric={metric} />}</For>
@@ -138,13 +138,6 @@ function HistoryPlot({rows, current, title, unit, metrics, percent, legend, trac
     <div class="plot-tooltip" hidden aria-hidden="true"><strong></strong><span></span></div>
   </section>
 
-function ReviewPlots({rows, current, unit, countTitle, rateTitle, canSwitchTracks})
-  rate := {style: 'accepted', label: rateTitle, value: ({counts}) => fraction(counts?.accepted, counts?.submitted)}
-  <>
-    <HistoryPlot rows={rows} current={current} title={countTitle} unit={unit} metrics={reviewMetrics} trackToggle={canSwitchTracks ? 'counts' : undefined} />
-    <HistoryPlot rows={rows} current={current} title={rateTitle} unit="Acceptance (%)" metrics={[rate]} percent trackToggle={canSwitchTracks ? 'rates' : undefined} />
-  </>
-
 function ReviewHistory({events, current, field, unit, countTitle, rateTitle})
   rows := events.map((row) => ({...row, counts: row.event.counts?.[field]}))
   overall := rows.map (row) =>
@@ -161,6 +154,10 @@ function ReviewHistory({events, current, field, unit, countTitle, rateTitle})
   if !hasOverall && !tracks.length && !formats.length
     return null
   canSwitchTracks := hasOverall && tracks.length > 0
+  canSwitchFormats := formats.length > 0 && (hasOverall || tracks.length > 0)
+  defaultView := hasOverall ? 'overall' : tracks.length ? 'track' : 'format'
+  countToggles := [...(canSwitchTracks ? ['track'] : []), ...(canSwitchFormats ? ['format'] : [])]
+  rateToggles := canSwitchTracks ? ['track'] : []
 
   noun := unit.toLowerCase()
   singular := unit === 'Papers' ? 'Paper' : 'Video'
@@ -180,21 +177,23 @@ function ReviewHistory({events, current, field, unit, countTitle, rateTitle})
       {accepted, submitted} := counts?.['by-track']?.[track.key] ?? {}
       fraction(accepted, submitted)
     }
+  overallRate := {style: 'accepted', label: rateTitle, value: ({counts}) => fraction(counts?.accepted, counts?.submitted)}
 
-  <div class="review-history">
+  <div class="review-history history-grid" data-default-view={defaultView}>
     <Show when={hasOverall}>
-      <div class="history-grid history-overall">
-        <ReviewPlots rows={overall} current={current} unit={unit} countTitle={countTitle} rateTitle={rateTitle} canSwitchTracks={canSwitchTracks} />
-      </div>
+      <HistoryPlot rows={overall} current={current} title={countTitle} unit={unit} metrics={reviewMetrics} views={['overall']} toggles={countToggles} />
     </Show>
     <Show when={tracks.length}>
-      <div class="history-grid history-tracks">
-        <HistoryPlot rows={rows} current={current} title={canSwitchTracks ? countTitle : `${singular} counts by track`} unit={unit} metrics={trackCounts} legend trackToggle={canSwitchTracks ? 'counts' : undefined} />
-        <HistoryPlot rows={rows} current={current} title={canSwitchTracks ? rateTitle : `${singular} acceptance rates by track`} unit="Acceptance (%)" metrics={trackRates} percent legend trackToggle={canSwitchTracks ? 'rates' : undefined} />
-      </div>
+      <HistoryPlot rows={rows} current={current} title={canSwitchTracks ? countTitle : `${singular} counts by track`} unit={unit} metrics={trackCounts} legend views={['track']} hidden={defaultView !== 'track'} toggles={countToggles} toggleTitle={countTitle} />
     </Show>
     <Show when={formatMetrics.length}>
-      <HistoryPlot rows={rows} current={current} title={`Accepted ${noun} by format`} unit={unit} metrics={formatMetrics} legend />
+      <HistoryPlot rows={rows} current={current} title={countTitle} unit={`Accepted ${noun}`} metrics={formatMetrics} legend views={['format']} hidden={defaultView !== 'format'} toggles={countToggles} />
+    </Show>
+    <Show when={hasOverall}>
+      <HistoryPlot rows={overall} current={current} title={rateTitle} unit="Acceptance (%)" metrics={[overallRate]} percent views={['overall', 'format']} toggles={rateToggles} />
+    </Show>
+    <Show when={tracks.length}>
+      <HistoryPlot rows={rows} current={current} title={canSwitchTracks ? rateTitle : `${singular} acceptance rates by track`} unit="Acceptance (%)" metrics={trackRates} percent legend views={hasOverall ? ['track'] : ['track', 'format']} hidden={defaultView !== 'track'} toggles={rateToggles} />
     </Show>
   </div>
 

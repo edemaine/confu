@@ -161,7 +161,10 @@ export default function Edition({series, edition, relationships, children})
         <h2>People</h2>
         <For each={[...committees, ...(edition.plenary?.length ? [['plenary speakers', edition.plenary]] : [])]}>{([kind, people]) =>
           <details class="people-details">
-            <summary class="detail-label">{topicLabel(kind)}{kind === 'plenary speakers' ? '' : ' committee'}</summary>
+            <summary class="detail-label">
+              {topicLabel(kind)}{kind === 'plenary speakers' ? '' : ' committee'}{' '}
+              <span class="muted">({people.length} {people.length === 1 ? 'person' : 'people'})</span>
+            </summary>
             <ul class="plain-list people-list">
               <For each={people}>{(person) =>
                 <li><strong>{person.name}</strong> <span class="muted">{[person.role, person.track, person.affiliation].flat().filter(Boolean).join(' · ')}</span></li>

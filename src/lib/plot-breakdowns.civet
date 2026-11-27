@@ -1,0 +1,24 @@
+for history of document.querySelectorAll('.review-history')
+  toggles := [...history.querySelectorAll('[data-plot-toggle]')]
+  if !toggles.length
+    continue
+  {defaultView} := history.dataset
+  plots := [...history.querySelectorAll('[data-plot-views]')]
+  for toggle of toggles
+    toggle.checked = toggle.dataset.plotToggle === defaultView
+    toggle.closest('label').hidden = false
+
+  history.addEventListener 'change', ({target}) ->
+    if !toggles.includes(target)
+      return
+    hadFocus := document.activeElement === target
+    view := target.checked ? target.dataset.plotToggle : defaultView
+    for plot of plots
+      plot.hidden = !plot.dataset.plotViews.split(' ').includes(view)
+    for toggle of toggles
+      toggle.checked = toggle.dataset.plotToggle === view
+    if hadFocus
+      visible := toggles.filter((toggle) => toggle.getClientRects().length > 0)
+      next := visible.find((toggle) => toggle.ariaLabel === target.ariaLabel) ??
+        visible.find((toggle) => toggle.dataset.plotToggle === target.dataset.plotToggle) ?? visible[0]
+      next?.focus({preventScroll: true})
