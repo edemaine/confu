@@ -2046,7 +2046,7 @@ editions:
         url: https://acm-stoc.org/stoc2018
       - type: source
         url: https://stoc18.hotcrp.com/
-        label: Source for paper counts
+        label: Submission site
       - type: source
         url: https://stoc18.hotcrp.com/users/pc
         label: Program committee
@@ -2596,7 +2596,7 @@ editions:
         url: https://stoc23.hotcrp.com/
       - type: source
         url: https://pure.mpg.de/rest/items/item_3490057_4/component/file_3561382/content
-        label: Source for paper counts
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
@@ -3362,15 +3362,14 @@ editions:
         url: https://acm-stoc.org/stoc2027/stoc2027-cfp.html
       - type: source
         url: https://sigact-stoc.github.io/stoc2027/
-        label: Source for paper counts
+        label: Submissions
       - type: source
         url: https://stoc27.hotcrp.com/users/pc
         label: Program committee
     counts:
       submissions:
-        breakdown:
-          - label: Publicly listed submissions
-            count: 1657
+        overall:
+          submitted: 1657
     committees:
       program:
         - name: Aditya Bhaskara

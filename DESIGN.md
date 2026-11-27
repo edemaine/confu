@@ -126,6 +126,7 @@ During the build, look up the exact series ID and edition key. If the edition is
 - Show current deadlines in the agenda and retain superseded dates in `previous`, including multiple extensions. Label tentative dates. A postponed deadline with no date can appear as TBD on the edition page.
 - Show a time with an unspecified zone as announced, including on new CFPs. For an exact instant, display the reader's local time and make the announced time and zone easy to see. In calendar feeds, represent a deadline with an unknown zone as an all-day entry with the announced time in its description.
 - Put CFP links on the edition. Allow multiple labeled links for separate track CFPs. Use an optional `reference` on a deadline when a separate announcement, such as an extension notice, supports it.
+- Label event links by their destination, such as “Submissions”, “Proceedings preface”, or “Program committee”.
 
 ### Richer fields and plots
 
