@@ -1,6 +1,7 @@
 "civet solid"
 import {For, Show} from 'solid-js'
 import {dateSpan, formatPercentage, fraction, humanEdition, topicLabel} from '../lib/format.civet'
+import {isWithdrawalCount, overallReviewCounts} from '../lib/review-counts.civet'
 import {topicHref, topicName} from '../lib/topics.civet'
 import LocationLinks from './LocationLinks.civet'
 import MonthLink from './MonthLink.civet'
@@ -11,37 +12,48 @@ relationshipLabel := (link) ->
   topicLabel(link.type)
 
 function ReviewCounts({counts, title})
+  overall := overallReviewCounts(counts)
   cohorts := Object.entries(counts['by-track'] ?? {})
-  if counts.overall
-    cohorts.unshift(['overall', counts.overall])
-  withdrawals := cohorts.some(([, value]) => value.withdrawn != null)
+  if overall
+    cohorts.unshift(['overall', overall])
+  rows := cohorts.map ([track, values]) =>
+    rate := fraction(values.accepted, values.submitted)
+    {track, ...values, 'acceptance-rate': rate == null ? null : formatPercentage(rate)}
+  supplemental := ['withdrawn', 'invited'].filter((field) =>
+    overall?.[field] != null && !rows.some((row) => row.track !== 'overall' && row[field] != null))
+  columns := ['submitted', 'withdrawn', 'accepted', 'acceptance-rate', 'rejected', 'invited']
+    .filter((column) => !supplemental.includes(column) && rows.some((row) => row[column] != null))
+  tableRows := rows.filter((row) => columns.some((column) => row[column] != null))
+  breakdown := counts.breakdown?.filter((item) => !isWithdrawalCount(item) || item.count !== overall?.withdrawn)
   <section class="detail-card" aria-label={title}>
     <h2>{title}</h2>
-    <Show when={cohorts.length}>
+    <Show when={columns.length}>
       <div class="table-scroll">
-        <table>
+        <table class="review-counts">
           <thead><tr>
-            <th class="detail-label" scope="col">Track</th><th class="detail-label" scope="col">Submitted</th>
-            <Show when={withdrawals}><th class="detail-label" scope="col">Withdrawn</th></Show>
-            <th class="detail-label" scope="col">Accepted</th>
+            <th class="detail-label" scope="col">Track</th>
+            <For each={columns}>{(column) => <th class="detail-label" scope="col">{topicLabel(column)}</th>}</For>
           </tr></thead>
           <tbody>
-            <For each={cohorts}>{([track, value]) =>
-              rate := fraction(value.accepted, value.submitted)
+            <For each={tableRows}>{(row) =>
               <tr>
-                <th class="detail-label" scope="row">{topicLabel(track)}</th><td>{value.submitted ?? '—'}</td>
-                <Show when={withdrawals}><td>{value.withdrawn ?? '—'}</td></Show>
-                <td>{value.accepted ?? '—'}<Show when={rate != null}> <span class="muted">({formatPercentage(rate)})</span></Show></td>
+                <th class="detail-label" scope="row">{topicLabel(row.track)}</th>
+                <For each={columns}>{(column) => <td>{row[column] ?? '—'}</td>}</For>
               </tr>
             }</For>
           </tbody>
         </table>
       </div>
     </Show>
-    <Show when={counts.acceptedAs || counts.breakdown?.length}>
+    <Show when={supplemental.length || breakdown?.length}>
+      <ul class="review-extras muted" role="list">
+        <For each={supplemental}>{(field) => <li>{overall[field]} {field}</li>}</For>
+        <For each={breakdown}>{({label, count}) => <li>{count} {label}</li>}</For>
+      </ul>
+    </Show>
+    <Show when={counts.acceptedAs}>
       <ul class="plain-list">
         <For each={Object.entries(counts.acceptedAs ?? {})}>{([format, value]) => <li>{value} accepted as {topicLabel(format).toLowerCase()}</li>}</For>
-        <For each={counts.breakdown}>{({label, count}) => <li>{count} {label}</li>}</For>
       </ul>
     </Show>
     <For each={counts.notes}>{(note) => <p class="muted">{note}</p>}</For>

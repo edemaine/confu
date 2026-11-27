@@ -1,6 +1,7 @@
 "civet solid"
 import {For, Show} from 'solid-js'
 import {formatPercentage, fraction, humanEdition, topicLabel} from '../lib/format.civet'
+import {overallReviewCounts} from '../lib/review-counts.civet'
 
 reviewMetrics := [
   {style: 'submitted', label: 'Submitted', value: (row) => row.counts?.submitted}
@@ -140,11 +141,7 @@ function HistoryPlot({rows, current, title, unit, metrics, percent, legend, view
 
 function ReviewHistory({events, current, field, unit, countTitle, rateTitle})
   rows := events.map((row) => ({...row, counts: row.event.counts?.[field]}))
-  overall := rows.map (row) =>
-    report := row.counts
-    // Some proceedings report withdrawals separately from the submission cohort.
-    withdrawn := report?.overall?.withdrawn ?? report?.breakdown?.find(({label}) => /^withdrawn$/i.test(label))?.count
-    {...row, counts: {...report?.overall, withdrawn}}
+  overall := rows.map((row) => ({...row, counts: overallReviewCounts(row.counts)}))
   hasOverall := overall.filter((row) => reviewMetrics.some((metric) => metric.value(row) != null)).length >= 2
   if rows.filter(({counts}) => counts).length < 2
     return null

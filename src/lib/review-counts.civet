@@ -1,0 +1,10 @@
+export isWithdrawalCount := ({label}) -> /^withdrawn$/i.test(label)
+
+export redundantRejection := ({submitted, accepted, rejected, withdrawn = 0} = {}) ->
+  submitted != null && accepted != null && rejected != null && submitted === accepted + rejected + withdrawn
+
+export overallReviewCounts := (report) ->
+  {overall, breakdown} := report ?? {}
+  // Some proceedings report withdrawals separately from the submission cohort.
+  withdrawn := breakdown?.find(isWithdrawalCount)?.count
+  overall?.withdrawn != null || withdrawn == null ? overall : {...overall, withdrawn}

@@ -2,6 +2,7 @@ import {mkdir, readFile, writeFile} from 'node:fs/promises'
 import {join} from 'node:path'
 import {Temporal} from '@js-temporal/polyfill'
 import {stringify} from 'yaml'
+import {overallReviewCounts, redundantRejection} from '../src/lib/review-counts.civet'
 
 // Legacy dates and time zones
 
@@ -264,6 +265,8 @@ legacyAcceptedFormats := new Map([
 ])
 
 paperCountCorrections := new Map([
+  // The proceedings include two items under Summer School Lectures.
+  ['CPM 2000', {from: /\b2 \(lectures\)/, to: '2 (summer school lectures)'}]
   // The proceedings preface lists 31 posters in the scientific program.
   // https://link.springer.com/content/pdf/bfm:978-3-642-18305-8/1
   ['DNA 2010', {from: /\b23 \(poster\)/, to: '31 (posters presented)'}]
@@ -296,6 +299,11 @@ submissionCounts := (text, report, acceptedFormats) ->
       report(item, 'Duplicate submission count for this cohort')
       continue
     cohort[metric] = +value
+  if redundantRejection(overallReviewCounts(counts))
+    delete counts.overall.rejected
+  for cohort of Object.values(counts['by-track'] ?? {})
+    if redundantRejection(cohort)
+      delete cohort.rejected
   counts
 
 registrationCounts := (text, report) ->
