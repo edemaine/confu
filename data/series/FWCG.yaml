@@ -3,6 +3,7 @@ acronym: FWCG
 title: Fall Workshop on Computational Geometry
 formerIds:
   - CGC
+  - CGW
 topics:
   - geometry
 editions:
@@ -18,6 +19,13 @@ editions:
     counts:
       registrations:
         total: 100
+    when:
+      start: 1991-10-25
+      end: 1991-10-26
+    links:
+      - type: source
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
+        label: Workshop history
   1992:
     title: 2nd Annual Fall Workshop on Computational Geometry
     location: Stony Brook, New York, USA
@@ -31,6 +39,13 @@ editions:
     counts:
       registrations:
         total: 109
+    when:
+      start: 1992-10-23
+      end: 1992-10-24
+    links:
+      - type: source
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
+        label: Workshop history
   1993:
     title: 3rd Annual Fall Workshop on Computational Geometry
     location: Stony Brook, New York, USA
@@ -45,6 +60,13 @@ editions:
     counts:
       registrations:
         total: 66
+    when:
+      start: 1993-10-14
+      end: 1993-10-16
+    links:
+      - type: source
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
+        label: Workshop history
   1994:
     title: 4th Annual Fall Workshop on Computational Geometry
     location: Stony Brook, New York, USA
@@ -57,6 +79,13 @@ editions:
     counts:
       registrations:
         total: 89
+    when:
+      start: 1994-10-14
+      end: 1994-10-15
+    links:
+      - type: source
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
+        label: Workshop history
   1995:
     title: 5th Annual Fall Workshop on Computational Geometry
     location: Stony Brook, New York, USA
@@ -72,6 +101,13 @@ editions:
       - type: successor
         series: FWCG
         edition: 1996
+    when:
+      start: 1995-10-20
+      end: 1995-10-21
+    links:
+      - type: source
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
+        label: Workshop history
   1996:
     acronym: CGC
     title: 1st CGC Workshop on Computational Geometry
@@ -353,6 +389,8 @@ editions:
     links:
       - type: website
         url: http://dimacs.rutgers.edu/Workshops/CompGeom/
+      - type: website
+        url: https://archive.dimacs.rutgers.edu/Workshops/CompGeom/
     committees:
       program:
         - name: Herve Bronnimann
@@ -380,6 +418,21 @@ editions:
       registration:
         rates:
           - amount: "0"
+  2003:
+    title: Mathematical Foundations of Geometric Algorithms (13th Fall Workshop on Computational Geometry)
+    when:
+      start: 2003-10-13
+      end: 2003-10-17
+    location: Mathematical Sciences Research Institute, Berkeley, California, USA
+    links:
+      - type: website
+        url: https://legacy.slmath.org/workshops/249
+    committees:
+      organizing:
+        - name: Pankaj Agarwal
+        - name: Herbert Edelsbrunner
+        - name: Micha Sharir
+        - name: Emo Welzl
   2004:
     title: 14th Annual Fall Workshop on Computational Geometry
     deadlines:
@@ -488,6 +541,9 @@ editions:
     links:
       - type: website
         url: http://cs.smith.edu/~streinu/FwCG/
+      - type: proceedings
+        url: https://www.science.smith.edu/~istreinu/FwCG/proceedings.html
+        label: Proceedings of abstracts
     committees:
       program:
         - name: Hervé Brönnimann
@@ -510,6 +566,10 @@ editions:
       - name: Branko Grünbaum
       - name: Igor Pak
       - name: Marjorie Senechal
+    counts:
+      submissions:
+        notes:
+          - The electronic proceedings contain 38 abstracts.
   2007:
     title: 17th Annual Fall Workshop on Computational Geometry
     deadlines:
@@ -632,6 +692,9 @@ editions:
     links:
       - type: website
         url: http://www.cs.tufts.edu/fwcg2009
+      - type: program
+        url: https://www.cs.tufts.edu/research/geometry/FWCG09/program.html
+        label: Program
     committees:
       program:
         - name: Esther M. Arkin
@@ -665,6 +728,11 @@ editions:
             count: 10
           - label: FWCG and CRA
             count: 71
+      submissions:
+        notes:
+          - Contributed presentations listed in the program.
+        overall:
+          accepted: 35
   2010:
     title: 20th Annual Fall Workshop on Computational Geometry
     deadlines:
@@ -749,6 +817,9 @@ editions:
     links:
       - type: website
         url: http://www.umiacs.umd.edu/conferences/fwcg2012/
+      - type: program
+        url: https://www.umiacs.umd.edu/conferences/fwcg2012/program.html
+        label: Program
     fees:
       registration:
         rates:
@@ -773,6 +844,41 @@ editions:
           affiliation: University of North Carolina
         - name: Ileana Streinu
           affiliation: Smith College
+    counts:
+      submissions:
+        notes:
+          - Contributed presentations listed in the program.
+        overall:
+          accepted: 30
+  2013:
+    title: 23rd Annual Fall Workshop on Computational Geometry
+    when:
+      start: 2013-10-25
+      end: 2013-10-26
+    location: City College of New York, New York, New York, USA
+    links:
+      - type: source
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
+        label: Workshop history
+      - type: website
+        url: http://www-cs.engr.ccny.cuny.edu/~peter/fwcg13/
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg01938.html
+        label: Call for papers
+      - type: source
+        url: https://www-cs.engr.ccny.cuny.edu/~peter/fwcg13/participants.html
+        label: Participant list
+    deadlines:
+      - milestone: submission
+        at: 2013-10-03
+      - milestone: notification
+        at: 2013-10-10
+      - milestone: registration
+        at: 2013-10-20
+    committees:
+      organizing:
+        - name: Peter Brass
+          affiliation: City College of New York
   2014:
     title: 24th Annual Fall Workshop on Computational Geometry
     deadlines:
@@ -789,6 +895,62 @@ editions:
       registration:
         rates:
           - amount: "0"
+  2015:
+    title: 25th Annual Fall Workshop on Computational Geometry
+    when:
+      start: 2015-10-23
+      end: 2015-10-24
+    location: University at Buffalo, Buffalo, New York, USA
+    plenary:
+      - name: Piotr Indyk
+        affiliation: Massachusetts Institute of Technology
+      - name: Kenneth W. Regan
+        affiliation: University at Buffalo
+      - name: Kenneth L. Clarkson
+        affiliation: IBM Research
+    links:
+      - type: website
+        url: https://cse.buffalo.edu/fwcg2015/
+      - type: program
+        url: https://cse.buffalo.edu/fwcg2015/program.html
+        label: Program
+      - type: source
+        url: https://cse.buffalo.edu/fwcg2015/committee.html
+        label: Committees
+    counts:
+      submissions:
+        notes:
+          - Contributed presentations listed in the program.
+        overall:
+          accepted: 27
+    committees:
+      program:
+        - name: Danny Z. Chen
+          affiliation: University of Notre Dame
+        - name: Hu Ding
+          affiliation: Michigan State University
+        - name: Xin (Roger) He
+          affiliation: State University of New York at Buffalo
+        - name: Shi Li
+          affiliation: State University of New York at Buffalo
+        - name: Joseph S.B. Mitchell
+          affiliation: Stony Brook University
+          role: cochair
+        - name: Donald R. Sheehy
+          affiliation: University of Connecticut
+        - name: Haitao Wang
+          affiliation: Utah State University
+        - name: Jinhui Xu
+          affiliation: State University of New York at Buffalo
+          role: cochair
+      organizing:
+        - name: Xin (Roger) He
+          affiliation: State University of New York at Buffalo
+        - name: Shi Li
+          affiliation: State University of New York at Buffalo
+        - name: Jinhui Xu
+          affiliation: State University of New York at Buffalo
+          role: cochair
   2016:
     title: 26th Fall Workshop on Computational Geometry
     deadlines:
@@ -797,10 +959,13 @@ editions:
     when:
       start: 2016-10-27
       end: 2016-10-28
-    location: University of New York Graduate Center, New York, New York, USA
+    location: City University of New York Graduate Center, New York, New York, USA
     links:
       - type: website
         url: http://matthewpjohnson.org/fwcg2016/
+      - type: source
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
+        label: Workshop history
     fees:
       registration:
         rates:
@@ -827,12 +992,207 @@ editions:
       registration:
         rates:
           - amount: "0"
+  2018:
+    title: 28th Annual Fall Workshop on Computational Geometry
+    when:
+      start: 2018-10-26
+      end: 2018-10-27
+    location: Queens College, New York, New York, USA
+    plenary:
+      - name: Shubhangi Saraf
+      - name: Jie Gao
+    links:
+      - type: website
+        url: https://www.cs.qc.cuny.edu/goswami/fwcg-2018.html
+      - type: source
+        url: https://www.cs.qc.cuny.edu/goswami/program_committee.html
+        label: Committees
+      - type: proceedings
+        url: https://www.cs.qc.cuny.edu/goswami/Proceedings_FWCG2018.pdf
+      - type: program
+        url: https://www.cs.qc.cuny.edu/goswami/Schedule.pdf
+        label: Program
+    counts:
+      submissions:
+        notes:
+          - Contributed presentations listed in the program.
+        overall:
+          accepted: 24
+    committees:
+      program:
+        - name: Chao Chen
+          affiliation: Stony Brook University
+        - name: Hu Ding
+          affiliation: Michigan State University
+        - name: Mayank Goswami
+          affiliation: Queens College, City Univ. of New York
+          role: chair
+        - name: Jonathan Lenchner
+          affiliation: IBM research Africa
+        - name: Joseph S.B. Mitchell
+          affiliation: Stony Brook University
+        - name: Miguel A. Mosteiro
+          affiliation: Pace Univ.
+        - name: Megan Owen
+          affiliation: Lehman College, City Univ. of New York
+        - name: Christiane Schmidt
+          affiliation: Linköping University, Sweden
+        - name: Jack Snoeyink
+          affiliation: Univ. of North Carolina
+      organizing:
+        - name: Mayank Goswami
+          role: chair
+        - name: Paul Cesaretti
+        - name: James Kaczmarczyk
+        - name: Rebecca Schley
   2019:
     title: 29th Fall Workshop on Computational Geometry
     when:
       start: 2019-10-18
       end: 2019-10-19
     location: University of North Carolina, Chapel Hill, USA
+    notes:
+      - The dates come from the workshop announcement. Later workshop histories skip this edition.
+    links:
+      - type: source
+        url: https://computational-geometry.org/old/business-meetings/2019/6.2-announcement-FWCG.pdf
+        label: Workshop announcement
+  2021:
+    title: 29th Annual Fall Workshop on Computational Geometry
+    when:
+      start: 2021-10-15
+      end: 2021-10-15
+    location: Online (hosted by Montana State University, Bozeman, Montana, USA)
+    links:
+      - type: website
+        url: https://comptag.github.io/fwcg21/
+      - type: program
+        url: https://comptag.github.io/fwcg21/schedule.html
+        label: Program
+      - type: proceedings
+        url: https://comptag.github.io/fwcg21/assets/FWCG2021_Extended_Abstracts.pdf
+        label: Extended abstracts
+      - type: cfp
+        url: https://comptag.github.io/fwcg21/call.html
+        label: Call for participation
+    counts:
+      submissions:
+        notes:
+          - Contributed presentations listed in the program.
+        overall:
+          accepted: 11
+    deadlines:
+      - milestone: submission
+        at: 2021-09-30
+      - milestone: notification
+        at: 2021-10-06
+      - milestone: final
+        at: 2021-10-12
+      - milestone: registration
+        at: 2021-10-12
+    committees:
+      program:
+        - name: "Sergey Bereg "
+          affiliation: University of Texas - Dallas
+        - name: "Brittany Terese Fasy "
+          affiliation: Montana State University
+        - name: "Ellen Gasparovic "
+          affiliation: Union College
+        - name: "David L. Millman "
+          affiliation: Montana State University
+        - name: "Joseph S.B. Mitchell "
+          affiliation: SUNY Stony Brook
+        - name: "Atish Mitra "
+          affiliation: Montana Tech
+        - name: "Amir Nayyeri "
+          affiliation: Oregon State University
+        - name: "Jeff M. Phillips "
+          affiliation: University of Utah
+        - name: "Haitao Wang "
+          affiliation: Utah State University
+        - name: "Binhai Zhu "
+          affiliation: Montana State University
+      organizing:
+        - name: "Brittany Terese Fasy "
+          affiliation: Montana State University
+        - name: "David L. Millman "
+          affiliation: Montana State University
+        - name: "Binhai Zhu "
+          affiliation: Montana State University
+        - name: "Ben Holmgren "
+          affiliation: Undergraduate Student, Montana State University
+        - name: Brad McCoy
+          affiliation: PhD Student, Montana State University
+        - name: "Anna Schenfisch "
+          affiliation: PhD Student, Montana State University
+        - name: Jordan Schupbach
+          affiliation: PhD Student, Montana State University
+  2022:
+    title: 30th Annual Fall Workshop on Computational Geometry
+    when:
+      start: 2022-10-14
+      end: 2022-10-15
+    location: North Carolina State University, Raleigh, North Carolina, USA (hybrid)
+    plenary:
+      - name: Radmila Sazdanovic
+        affiliation: North Carolina State University
+      - name: Maarten Löffler
+        affiliation: Utrecht University
+    links:
+      - type: website
+        url: https://donsheehy.github.io/fwcg2022/
+      - type: source
+        url: https://donsheehy.github.io/fwcg2022/committee
+        label: Committees
+      - type: program
+        url: https://donsheehy.github.io/fwcg2022/schedule
+        label: Program
+    counts:
+      submissions:
+        notes:
+          - Contributed presentations listed in the program.
+        overall:
+          accepted: 19
+    deadlines:
+      - milestone: submission
+        at: 2022-09-16
+        previous:
+          - at: 2022-09-09
+            reason: extended
+      - milestone: notification
+        at: 2022-09-23
+    committees:
+      program:
+        - name: Pankaj Agarwal
+          affiliation: Duke University
+        - name: Jie Gao
+          affiliation: Rutgers University
+        - name: Tao Hou
+          affiliation: Depaul University
+        - name: Sharath Raghvendra
+          affiliation: Virginia Tech
+        - name: Don Sheehy
+          affiliation: NCSU, (PC
+          role: chair
+        - name: Meera Sitharam
+          affiliation: University of Florida
+        - name: Jack Snoeyink
+          affiliation: UNC Chapel Hill
+        - name: Sharma Thankachan
+          affiliation: NCSU
+        - name: Hubert Wagner
+          affiliation: University of Florida
+      organizing:
+        - name: Oliver Chubet
+          affiliation: NCSU
+        - name: Kirk Gardner
+          affiliation: NCSU
+        - name: Don Sheehy
+          affiliation: NCSU
+        - name: Siddharth Sheth
+          affiliation: NCSU
+        - name: Sharma Thankachan
+          affiliation: NCSU
   2024:
     title: 31st Fall Workshop on Computational Geometry
     deadlines:
@@ -849,9 +1209,199 @@ editions:
     links:
       - type: website
         url: https://www.cs.tufts.edu/research/geometry/FWCG24/
+      - type: source
+        url: http://www.cs.tufts.edu/r/geometry/FWCG24/committee.html
+        label: Committees
+      - type: program
+        url: http://www.cs.tufts.edu/r/geometry/FWCG24/program2.html
+        label: Program
+      - type: proceedings
+        url: https://www.cs.tufts.edu/research/geometry/FWCG24/papers/booklet.pdf
+        label: Booklet of abstracts
+    plenary:
+      - name: Justin Solomon
+        affiliation: Massachusetts Institute of Technology
+      - name: Vida Dujmović
+        affiliation: University of Ottawa
+    counts:
+      submissions:
+        overall:
+          submitted: 34
+          accepted: 31
+      registrations:
+        total: 85
+        byAudience:
+          student: 54
+          faculty: 22
+          industry: 6
+        breakdown:
+          - label: pre-college
+            count: 2
+          - label: undergraduate
+            count: 10
+          - label: graduate
+            count: 42
+          - label: postdoctoral
+            count: 3
+    committees:
+      program:
+        - name: Hugo A. Akitaya
+          affiliation: UMass Lowell
+          role: chair
+        - name: Gill Barequet
+          affiliation: Technion and Tufts University
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: Lenore Cowen
+          affiliation: Tufts University
+        - name: Erik Demaine
+          affiliation: Massachusetts Institute of Technology
+        - name: Mayank Goswami
+          affiliation: Queens College
+        - name: Matias Korman
+          affiliation: Siemens Electronic Design Automation
+        - name: Anna Lubiw
+          affiliation: Univ. of Waterloo
+        - name: Joseph Mitchell
+          affiliation: Stony Brook University
+        - name: Pat Morin
+          affiliation: Carleton University
+        - name: Joseph O'Rourke
+          affiliation: Smith College
+        - name: Diane L. Souvaine
+          affiliation: Tufts University
+        - name: Csaba D. Toth
+          affiliation: California State University Northridge and Tufts University
+      organizing:
+        - name: Hugo A. Akitaya
+          affiliation: UMass Lowell
+        - name: Diane L. Souvaine
+          affiliation: Tufts University
+          role: chair
+        - name: Joseph Mitchell
+          affiliation: Stony Brook University
+          role: chair
   2025:
     title: 32nd Fall Workshop on Computational Geometry
     when:
       start: 2025-11-07
       end: 2025-11-08
     location: Queens College, New York, New York, USA
+    plenary:
+      - name: Boris Aronov
+        affiliation: New York University
+      - name: Alexandr Andoni
+        affiliation: Columbia University
+      - name: Facundo Mémoli
+        affiliation: Rutgers University
+      - name: Melanie Weber
+        affiliation: Harvard University
+    links:
+      - type: website
+        url: https://www.cs.qc.cuny.edu/goswami/fwcg-2025.html
+      - type: proceedings
+        url: https://www.cs.qc.cuny.edu/goswami/Abstracts-FWCG-25.pdf
+        label: Booklet of abstracts
+    counts:
+      submissions:
+        notes:
+          - Contributed presentations listed in the program.
+        overall:
+          accepted: 18
+    deadlines:
+      - milestone: submission
+        at: 2025-09-26
+      - milestone: notification
+        at: 2025-10-10
+    committees:
+      program:
+        - name: Brittany Fasy
+          affiliation: Montana State University
+        - name: Christiane Schmidt
+          affiliation: Linköpings University
+        - name: Greg Aloupis
+          affiliation: Northeastern University
+        - name: Hugo Akitaya
+          affiliation: UMass Lowell
+        - name: Hu Ding
+          affiliation: University of Science and Technology of China
+        - name: Hubert Wagner
+          affiliation: University of Florida
+        - name: Haitao Wang
+          affiliation: University of Utah
+        - name: Jeff M. Phillips
+          affiliation: University of Utah
+        - name: Mayank Goswami
+          affiliation: Queens College CUNY
+          role: chair
+        - name: Sharath Raghvendra
+          affiliation: North Carolina State University
+      organizing:
+        - name: Mayank Goswami
+          affiliation: Queens College CUNY
+        - name: Joseph S.B. Mitchell
+          affiliation: Stony Brook University
+  2026:
+    title: 33rd Annual Fall Workshop on Computational Geometry
+    when:
+      start: 2026-11-13
+      end: 2026-11-14
+    location: Tufts University, Medford, Massachusetts, USA
+    plenary:
+      - name: Alina Ene
+        affiliation: Boston University
+      - name: Hung Le
+        affiliation: University of Massachusetts Amherst
+    links:
+      - type: website
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/
+      - type: source
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/committee.html
+        label: Committees
+      - type: program
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/program.html
+        label: Program
+      - type: proceedings
+        url: https://www.cs.tufts.edu/r/geometry/FWCG26/foreword.pdf
+        label: Booklet of abstracts
+    counts:
+      submissions:
+        overall:
+          submitted: 27
+          accepted: 24
+      registrations:
+        total: 53
+        byAudience:
+          student: 24
+    committees:
+      program:
+        - name: Hugo A. Akitaya
+          affiliation: UMass Lowell
+          role: chair
+        - name: Sujoy Bhore
+          affiliation: Indian Institute of Technology Bombay
+        - name: Brittany Fasy
+          affiliation: Montana State University
+        - name: Mayank Goswami
+          affiliation: Queens College
+        - name: David Mount
+          affiliation: University of Maryland
+        - name: Csaba D. Toth
+          affiliation: California State University Northridge and Tufts University
+        - name: Carola Wenk
+          affiliation: Tulane University
+        - name: Dianna Xu
+          affiliation: Bryn Mawr College
+      organizing:
+        - name: Hugo A. Akitaya
+          affiliation: University of Massachusetts Lowell
+        - name: Diane L. Souvaine
+          affiliation: Tufts University
+        - name: Joseph Mitchell
+          affiliation: Stony Brook University
+        - name: Mayank Goswami
+          affiliation: Queens College
+links:
+  - type: source
+    url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
+    label: Workshop history

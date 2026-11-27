@@ -4,6 +4,168 @@ title: SIAM Conference on Discrete Mathematics
 topics:
   - math
 editions:
+  1981:
+    title: SIAM Conference on the Applications of Discrete Mathematics
+    when:
+      start: 1981-06-10
+      end: 1981-06-12
+    location: Rensselaer Polytechnic Institute, Troy, New York, USA
+    plenary:
+      - name: Alan J. Goldman
+        affiliation: Johns Hopkins University
+        role: keynote
+      - name: Vašek Chvátal
+        affiliation: McGill University
+      - name: Jack Edmonds
+        affiliation: University of Waterloo
+      - name: Peter L. Hammer
+        affiliation: University of Waterloo
+      - name: Richard M. Karp
+        affiliation: University of California, Berkeley
+      - name: George L. Nemhauser
+        affiliation: Cornell University
+    links:
+      - type: source
+        url: https://mathopt.zib.de/Old-Optima-Issues/optima3.pdf
+        label: Conference announcement
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/People/Staff/froberts/FredCV_2025-09-09.pdf
+        label: Conference chair’s record
+    deadlines:
+      - milestone: submission
+        at: 1981-03-02
+    committees:
+      organizing:
+        - name: Fred S. Roberts
+          affiliation: Rutgers University
+          role: chair
+  1983:
+    title: 2nd SIAM Symposium on the Applications of Discrete Mathematics
+    when:
+      start: 1983-06-27
+      end: 1983-06-29
+    location: Massachusetts Institute of Technology, Cambridge, Massachusetts, USA
+    links:
+      - type: source
+        url: https://mathopt.zib.de/Old-Optima-Issues/optima8.pdf
+        label: Conference announcement
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/People/Staff/froberts/FredCV_2025-09-09.pdf
+        label: Conference chair’s record
+    deadlines:
+      - milestone: submission
+        at: 1982-12-01
+    committees:
+      organizing:
+        - name: Fred S. Roberts
+          affiliation: Rutgers University
+          role: chair
+        - name: Ronald L. Graham
+          affiliation: Bell Laboratories
+        - name: Peter L. Hammer
+          affiliation: University of Waterloo
+        - name: Daniel J. Kleitman
+          affiliation: Massachusetts Institute of Technology
+  1986:
+    title: 3rd SIAM Conference on Discrete Mathematics
+    when:
+      start: 1986-05-14
+      end: 1986-05-16
+    location: Clemson University, Clemson, South Carolina, USA
+    links:
+      - type: source
+        url: https://mathopt.zib.de/Old-Optima-Issues/optima18.pdf
+        label: Conference announcement
+      - type: source
+        url: https://katalog.bibliothek.kit.edu/bib/31883
+        label: Proceedings catalog
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/People/Staff/froberts/FredCV_2025-09-09.pdf
+        label: Conference cochair’s record
+    committees:
+      organizing:
+        - name: Fred S. Roberts
+          role: cochair
+        - name: Richard D. Ringeisen
+          role: cochair
+  1988:
+    title: 4th SIAM Conference on Discrete Mathematics
+    when:
+      start: 1988-06-13
+      end: 1988-06-16
+    location: San Francisco, California, USA
+    links:
+      - type: source
+        url: https://iciam.org/sites/default/files/sinews_1987_20_3_selected_pages_0.pdf
+        label: SIAM News announcement
+    committees:
+      organizing:
+        - name: Maria Klawe
+          affiliation: IBM Almaden Research Center
+          role: chair
+  1990:
+    title: 5th SIAM Conference on Discrete Mathematics
+    when:
+      start: 1990-06-11
+      end: 1990-06-14
+    location: Hyatt Regency Atlanta, Atlanta, Georgia, USA
+    links:
+      - type: source
+        url: https://netlib.org/na-digest-html/89/v89n43.html
+        label: Call for papers
+    committees:
+      organizing:
+        - name: Peter M. Winkler
+          role: chair
+        - name: Fan R. K. Chung
+        - name: Pavol Hell
+        - name: Maria M. Klawe
+        - name: Daniel J. Kleitman
+        - name: Richard D. Ringeisen
+  1992:
+    title: 6th SIAM Conference on Discrete Mathematics
+    when:
+      start: 1992-06-08
+      end: 1992-06-11
+    location: University of British Columbia, Vancouver, British Columbia, Canada
+    links:
+      - type: source
+        url: https://netlib.org/na-digest-html/92/v92n07.html
+        label: Conference announcement
+  1994:
+    title: 7th SIAM Conference on Discrete Mathematics
+    when:
+      start: 1994-06-22
+      end: 1994-06-25
+    location: Albuquerque, New Mexico, USA
+    links:
+      - type: source
+        url: https://netlib.org/na-digest-html/93/v93n33.html
+        label: Conference announcement
+  1996:
+    title: 8th SIAM Conference on Discrete Mathematics
+    when:
+      start: 1996-06-17
+      end: 1996-06-20
+    location: Johns Hopkins University, Baltimore, Maryland, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm96/dm96home.htm
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm96/welcome.htm
+        label: Conference chair’s welcome
+      - type: program
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm96/glance.htm
+        label: Program
+    deadlines:
+      - milestone: registration
+        at: 1996-06-03
+        tier: early
+    committees:
+      organizing:
+        - name: Edward R. Scheinerman
+          affiliation: Johns Hopkins University
+          role: chair
   1998:
     title: 9th SIAM Conference on Discrete Mathematics
     deadlines:
@@ -11,6 +173,9 @@ editions:
         at: 1997-01-02
         notes:
           - abstract for lecture or poster
+      - milestone: submission
+        at: 1997-12-01
+        deliverable: minisymposium proposal
     when:
       start: 1998-07-12
       end: 1998-07-15
@@ -18,10 +183,50 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/dm98/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm98/index.html
+      - type: program
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm98/program.htm
+        label: Program
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm98/committe.htm
+        label: Organizing committee
+      - type: source
+        url: https://netlib.org/na-digest-html/97/v97n47.html
+        label: Minisymposium call
     relationships:
       - type: sibling
         series: SIAM AM
         edition: 1998
+    committees:
+      organizing:
+        - name: Brian Alspach
+          affiliation: Simon Fraser University, Canada
+        - name: Karen Collins
+          affiliation: Wesleyan University
+        - name: Derek G. Corneil
+          affiliation: University of Toronto, Canada
+          role: chair
+        - name: William H. Cunningham
+          affiliation: University of Waterloo, Canada
+        - name: David Dobkin
+          affiliation: Princeton University
+        - name: Hal A. Kierstead
+          affiliation: Arizona State University
+        - name: Rolf H. Möhring
+          affiliation: Technische Universität Berlin, Germany
+        - name: Michael Molloy
+          affiliation: University of Toronto, Canada
+        - name: James Oxley
+          affiliation: Louisiana State University
+        - name: Alexander Rosa
+          affiliation: McMaster University, Canada
+        - name: Carla Savage
+          affiliation: North Carolina State University
+        - name: Edward R. Scheinerman
+          affiliation: Johns Hopkins University
+        - name: Ron Shamir
+          affiliation: Tel Aviv University, Israel
   2000:
     title: 10th SIAM Conference on Discrete Mathematics
     deadlines:
@@ -34,6 +239,9 @@ editions:
         tier: early
       - milestone: hotel
         at: 2000-05-20
+      - milestone: submission
+        at: 1999-12-15
+        deliverable: minisymposium proposal
     when:
       start: 2000-06-12
       end: 2000-06-15
@@ -41,8 +249,64 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/dm00/
+      - type: source
+        url: https://www.netlib.org/na-digest-html/99/v99n26.html
+        label: Call for papers
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm00/index.html
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm00/committee.htm
+        label: Organizing committee
+      - type: program
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm00/program.htm
+        label: Program
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm00/invited.htm
+        label: Invited presentations
     notes:
       - Conflicts with [SoCG 2000]
+    plenary:
+      - name: Andrew Thomason
+        affiliation: University of Cambridge, United Kingdom
+      - name: Simon Tavaré
+        affiliation: University of Southern California, USA
+      - name: William T. Trotter
+        affiliation: Florida State University, USA
+      - name: Pavol Hell
+        affiliation: Simon Fraser University, Canada
+      - name: János Pach
+        affiliation: City College of New York and New York University, USA
+      - name: Bruno Salvy
+        affiliation: INRIA, France
+      - name: Jennifer D. Key
+        affiliation: Clemson University, USA
+      - name: Brendan D. McKay
+        affiliation: Australian National University, Australia
+    committees:
+      organizing:
+        - name: Noga Alon
+          affiliation: Tel Aviv University, Israel
+        - name: Charles Colbourn
+          affiliation: University of Vermont
+        - name: Derek Corneil
+          affiliation: University of Toronto, Canada
+        - name: Stefan Felsner
+          affiliation: Freie Universität Berlin, Germany
+        - name: Joan P. Hutchinson
+          affiliation: Macalester College
+        - name: Marko Petkovšek
+          affiliation: University of Ljubljana, Slovenia
+        - name: Cecil Rousseau
+          affiliation: University of Memphis
+        - name: Frank Ruskey
+          affiliation: University of Victoria, Canada
+        - name: Carla Savage
+          affiliation: North Carolina State University
+          role: chair
+        - name: Prasad Tetali
+          affiliation: Georgia Institute of Technology
+        - name: Carsten Thomassen
+          affiliation: Technical University of Denmark
   2002:
     title: 11th SIAM Conference on Discrete Mathematics
     deadlines:
@@ -54,10 +318,52 @@ editions:
     when:
       start: 2002-08-11
       end: 2002-08-14
-    location: San Diego, California, USA
+    location: Handlery Hotel & Resort, San Diego, California, USA
     links:
       - type: website
         url: http://www.siam.org/meetings/dm02/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm02/body_cfp.htm
+    plenary:
+      - name: George Andrews
+        affiliation: Penn State University
+      - name: Ralph Faudree
+        affiliation: University of Memphis
+      - name: Monika Henzinger
+        affiliation: Google
+      - name: Pavel Pevzner
+        affiliation: University of California, San Diego
+      - name: Cheryl Praeger
+        affiliation: University of Western Australia
+      - name: John Stembridge
+        affiliation: University of Michigan
+      - name: David Williamson
+        affiliation: IBM Almaden
+    committees:
+      organizing:
+        - name: Fan Chung
+          affiliation: University of California, San Diego
+        - name: Christopher Godsil
+          affiliation: University of Waterloo, Canada
+        - name: Jerrold Griggs
+          affiliation: University of South Carolina
+        - name: László Lovász
+          affiliation: Microsoft Corporation
+        - name: Brendan McKay
+          affiliation: Australian National University, Australia
+        - name: Jeffrey Remmel
+          affiliation: University of California, San Diego
+        - name: Christophe Reutenauer
+          affiliation: University of Quebec, Montreal, Canada
+        - name: Frank Ruskey
+          affiliation: University of Victoria, Canada
+          role: chair
+        - name: Carla Savage
+          affiliation: North Carolina State University
+        - name: Douglas Stinson
+          affiliation: University of Waterloo, Canada
+        - name: Douglas West
+          affiliation: University of Illinois, Urbana-Champaign
   2004:
     title: 12th SIAM Conference on Discrete Mathematics
     deadlines:
@@ -71,6 +377,31 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/dm04/
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/DM04/index.htm
+    committees:
+      organizing:
+        - name: Mark Ellingham
+          affiliation: Vanderbilt University
+          role: chair
+        - name: Rob Calderbank
+          affiliation: AT&T Labs - Research
+        - name: William Cook
+          affiliation: Georgia Institute of Technology
+        - name: Jim Haglund
+          affiliation: University of Pennsylvania
+        - name: Penny Haxell
+          affiliation: University of Waterloo, Canada
+        - name: Monika Henzinger
+          affiliation: Google, Inc
+        - name: Rolf Möhring
+          affiliation: Technische Universität, Berlin, Germany
+        - name: Ron Shamir
+          affiliation: Tel Aviv University, Israel
+        - name: William T. Trotter
+          affiliation: Georgia Institute of Technology
+        - name: Douglas B. West
+          affiliation: University of Illinois
   2006:
     title: 13th SIAM Conference on Discrete Mathematics
     when:
@@ -198,3 +529,562 @@ editions:
           affiliation: McGill University, Canada
         - name: Peter Winkler
           affiliation: Dartmouth College
+  2010:
+    title: 15th SIAM Conference on Discrete Mathematics
+    when:
+      start: 2010-06-14
+      end: 2010-06-17
+    location: Hyatt Regency Austin, Austin, Texas, USA
+    plenary:
+      - name: Imre Bárány
+        affiliation: Rényi Institute, Hungary and University College London, United Kingdom
+      - name: Jim Geelen
+        affiliation: University of Waterloo, Canada
+      - name: Penny Haxell
+        affiliation: University of Waterloo, Canada
+      - name: Anna Karlin
+        affiliation: University of Washington
+      - name: Richard Stanley
+        affiliation: Massachusetts Institute of Technology
+      - name: Madhu Sudan
+        affiliation: Microsoft Research
+      - name: Terence Tao
+        affiliation: University of California, Los Angeles
+      - name: Robin Thomas
+        affiliation: Georgia Institute of Technology
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm10/index.html
+      - type: source
+        url: https://www.siam.org/media/15xd3uql/2024-business-meeting-dm.pdf
+        label: SIAG/DM conference history
+      - type: program
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm10/program.php.html
+        label: Program
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm10/invited.php.html
+        label: Plenary speakers
+    counts:
+      registrations:
+        total: 356
+    committees:
+      organizing:
+        - name: Michael Molloy
+          affiliation: University of Toronto, Canada
+          role: chair
+        - name: Peter Cameron
+          affiliation: University of London, United Kingdom
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Bertrand Guenin
+          affiliation: University of Waterloo, Canada
+        - name: Ken-ichi Kawarabayashi
+          affiliation: National Institute of Informatics, Japan
+        - name: Mohit Singh
+          affiliation: Microsoft Research
+        - name: Frank Sottile
+          affiliation: Texas A&M University
+        - name: Éva Tardos
+          affiliation: Cornell University
+        - name: Stéphan Thomassé
+          affiliation: University of Montpellier, France
+        - name: Van H. Vu
+          affiliation: Rutgers University
+        - name: Peter Winkler
+          affiliation: Dartmouth College
+  2012:
+    title: 16th SIAM Conference on Discrete Mathematics
+    when:
+      start: 2012-06-18
+      end: 2012-06-21
+    location: Dalhousie University, Halifax, Nova Scotia, Canada
+    plenary:
+      - name: Anders Björner
+        affiliation: Royal Institute of Technology, Sweden
+      - name: Maria Chudnovsky
+        affiliation: Columbia University, USA
+      - name: Andrew V. Goldberg
+        affiliation: Microsoft Research, USA
+      - name: Ken-ichi Kawarabayashi
+        affiliation: National Institute of Informatics, Japan
+      - name: Ken Ono
+        affiliation: Emory University, USA
+      - name: Mona Singh
+        affiliation: Princeton University, USA
+      - name: Daniel A. Spielman
+        affiliation: Yale University, USA
+      - name: Balázs Szegedy
+        affiliation: University of Toronto, Canada
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm12/index.html
+      - type: source
+        url: https://www.siam.org/media/15xd3uql/2024-business-meeting-dm.pdf
+        label: SIAG/DM conference history
+      - type: program
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm12/program.php.html
+        label: Program
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm12/invited.php.html
+        label: Plenary speakers
+    counts:
+      registrations:
+        total: 367
+    committees:
+      organizing:
+        - name: Aaron Archer
+          affiliation: AT&T Shannon Research Laboratory, USA
+        - name: Jason Brown
+          affiliation: Dalhousie University, Canada
+        - name: Lenore Cowen
+          affiliation: Tufts University, USA
+          role: chair
+        - name: Satoru Iwata
+          affiliation: Kyoto University, Japan
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Daniel Kráľ
+          affiliation: Charles University, Prague, Czech Republic
+        - name: Michael Krivelevich
+          affiliation: Tel Aviv University, Israel
+        - name: Adam Marcus
+          affiliation: Yale University, USA
+        - name: Richard Nowakowski
+          affiliation: Dalhousie University, Canada
+        - name: Teresa Przytycka
+          affiliation: National Institutes of Health, USA
+        - name: Richard Stanley
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Prasad Tetali
+          affiliation: Georgia Institute of Technology, USA
+  2014:
+    title: 17th SIAM Conference on Discrete Mathematics
+    when:
+      start: 2014-06-16
+      end: 2014-06-19
+    location: Hyatt Regency Minneapolis, Minneapolis, Minnesota, USA
+    plenary:
+      - name: Noga Alon
+        affiliation: Tel Aviv University, Israel
+      - name: Jacob Fox
+        affiliation: Massachusetts Institute of Technology, USA
+      - name: Jim Geelen
+        affiliation: University of Waterloo, Canada
+      - name: Bob Hough
+        affiliation: University of Oxford, United Kingdom
+      - name: Daniela Kühn
+        affiliation: University of Birmingham, United Kingdom
+      - name: Adam Marcus
+        affiliation: Yale University, USA
+      - name: Santosh S. Vempala
+        affiliation: Georgia Institute of Technology, USA
+      - name: Jan Vondrák
+        affiliation: IBM Almaden Research Center, San Jose, CA, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm14/index.html
+      - type: source
+        url: https://www.siam.org/media/15xd3uql/2024-business-meeting-dm.pdf
+        label: SIAG/DM conference history
+      - type: source
+        url: https://www.siam.org/media/u4qj50vx/dm_charter_17-18.pdf
+        label: Activity group report
+      - type: program
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm14/program.php.html
+        label: Program
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm14/invited.php.html
+        label: Plenary speakers
+    counts:
+      registrations:
+        total: 319
+        byAudience:
+          student: 44
+    committees:
+      organizing:
+        - name: Bojan Mohar
+          affiliation: Simon Fraser University, Canada
+          role: chair
+        - name: Mireille Bousquet-Mélou
+          affiliation: CNRS, Université de Bordeaux, France
+        - name: Maria Chudnovsky
+          affiliation: Columbia University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Michel Goemans
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Jiří Matoušek
+          affiliation: Charles University, Czech Republic and ETH Zurich, Switzerland
+        - name: Daniel A. Spielman
+          affiliation: Yale University, USA
+        - name: Terence Tao
+          affiliation: University of California, Los Angeles, USA
+        - name: Robin Thomas
+          affiliation: Georgia Institute of Technology, USA
+  2016:
+    title: 18th SIAM Conference on Discrete Mathematics
+    when:
+      start: 2016-06-06
+      end: 2016-06-10
+    location: Georgia State University, Atlanta, Georgia, USA
+    notes:
+      - The 2024 conference history lists 335 attendees. The 2016 charter renewal reports 340 registrations as of its business meeting.
+    plenary:
+      - name: Julia Chuzhoy
+        affiliation: Toyota Technological Institute at Chicago, USA
+      - name: David Conlon
+        affiliation: University of Oxford, United Kingdom
+      - name: Persi Diaconis
+        affiliation: Stanford University, USA
+      - name: Reinhard Diestel
+        affiliation: Universität Hamburg, Germany
+      - name: Jan Draisma
+        affiliation: Eindhoven University of Technology, The Netherlands
+      - name: Cynthia Dwork
+        affiliation: Microsoft Research, Silicon Valley, USA
+      - name: Andrew M. Odlyzko
+        affiliation: University of Minnesota, USA
+      - name: Benny Sudakov
+        affiliation: ETH, Zurich, Switzerland
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm16/index.html
+      - type: source
+        url: https://www.siam.org/media/15xd3uql/2024-business-meeting-dm.pdf
+        label: SIAG/DM conference history
+      - type: source
+        url: https://www.siam.org/media/u4qj50vx/dm_charter_17-18.pdf
+        label: Activity group report
+      - type: program
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm16/program.php.html
+        label: Program
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm16/invited.php.html
+        label: Plenary speakers
+    counts:
+      registrations:
+        total: 335
+    committees:
+      organizing:
+        - name: Henry Cohn
+          affiliation: Microsoft Research New England, USA
+          role: cochair
+        - name: Dana Randall
+          affiliation: Georgia Institute of Technology, USA
+          role: cochair
+        - name: Sara Billey
+          affiliation: University of Washington, USA
+        - name: Jacob Fox
+          affiliation: Stanford University, USA
+        - name: Peter Keevash
+          affiliation: University of Oxford, United Kingdom
+        - name: Daniel Kráľ
+          affiliation: University of Warwick, United Kingdom
+        - name: Pablo Parrilo
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Lex Schrijver
+          affiliation: University of Amsterdam and CWI, Netherlands
+        - name: Joel Spencer
+          affiliation: New York University, USA
+        - name: Bernd Sturmfels
+          affiliation: University of California, Berkeley, USA
+        - name: Blair D. Sullivan
+          affiliation: North Carolina State University, USA
+        - name: Paul Wollan
+          affiliation: University of Rome "La Sapienza", Italy
+      local organizing:
+        - name: Albert Bush
+          affiliation: Georgia State University, USA
+        - name: Yi Zhao
+          affiliation: Georgia State University, USA
+  2018:
+    title: 19th SIAM Conference on Discrete Mathematics
+    when:
+      start: 2018-06-04
+      end: 2018-06-08
+    location: University of Colorado Denver, Denver, Colorado, USA
+    plenary:
+      - name: Anna R. Karlin
+        affiliation: University of Washington, USA
+      - name: Daniel Kral
+        affiliation: University of Warwick, United Kingdom
+      - name: Michael Krivelevich
+        affiliation: Tel Aviv University, Israel
+      - name: Robert Morris
+        affiliation: Instituto Nacional de Matemática Pura e Aplicada (IMPA), Brazil
+      - name: Mona Singh
+        affiliation: Princeton University, USA
+      - name: Andrew Suk
+        affiliation: University of California, San Diego, USA
+      - name: Ola Svensson
+        affiliation: École Polytechnique Fédérale de Lausanne (EPFL), Switzerland
+      - name: Catherine Yan
+        affiliation: Texas A&M University, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm18/index.html
+      - type: source
+        url: https://www.siam.org/media/15xd3uql/2024-business-meeting-dm.pdf
+        label: SIAG/DM conference history
+      - type: program
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm18/program.php.html
+        label: Program
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm18/invited.php.html
+        label: Plenary speakers
+    counts:
+      registrations:
+        total: 322
+    committees:
+      organizing:
+        - name: Jerry Griggs
+          affiliation: University of South Carolina, USA
+          role: cochair
+        - name: Ravi Kumar
+          affiliation: Google, Mountain View, USA
+          role: cochair
+        - name: Bonnie Berger
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Jennifer Tour Chayes
+          affiliation: Microsoft Research New England, USA
+        - name: Bill Chen
+          affiliation: Center for Combinatorics, Nankai University, China
+        - name: Julia Chuzhoy
+          affiliation: Toyota Technological Institute at Chicago, USA
+        - name: David Conlon
+          affiliation: University of Oxford, United Kingdom
+        - name: Daniela Kühn
+          affiliation: University of Birmingham, United Kingdom
+        - name: David Shmoys
+          affiliation: Cornell University, USA
+        - name: Angelika Steger
+          affiliation: ETH Zürich, Switzerland
+        - name: Prasad Tetali
+          affiliation: Georgia Institute of Technology, USA
+        - name: Michelle Wachs
+          affiliation: University of Miami, USA
+      local organizing:
+        - name: Michael Ferrara
+          affiliation: University of Colorado Denver, USA
+        - name: Stephen Hartke
+          affiliation: University of Colorado Denver, USA
+        - name: Michael Jacobson
+          affiliation: University of Colorado Denver, USA
+        - name: Florian Pfender
+          affiliation: University of Colorado Denver, USA
+  2020:
+    title: SIAM Conference on Discrete Mathematics (rescheduled)
+    notes:
+      - Originally scheduled for June 1–4, 2020, in Portland, Oregon. The conference was rescheduled to [DM 2021] and held online.
+    links:
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/dm20/
+  2021:
+    title: SIAM Conference on Discrete Mathematics
+    when:
+      start: 2021-07-20
+      end: 2021-07-23
+    location: Online
+    notes:
+      - Rescheduled from June 2020. The virtual conference was co-located with the 2021 SIAM Annual Meeting.
+    links:
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/dm21/
+      - type: program
+        url: https://meetings.siam.org/program.cfm?CONFCODE=dm21
+        label: Program
+      - type: source
+        url: https://www.siam.org/media/15xd3uql/2024-business-meeting-dm.pdf
+        label: SIAG/DM conference history
+      - type: source
+        url: https://www.siam.org/media/fhphai0n/2023-dm-charter-renewal.pdf
+        label: Activity group report
+    counts:
+      registrations:
+        total: 151
+    committees:
+      organizing:
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, U.S.
+          role: cochair
+        - name: Asaf Shapira
+          affiliation: Tel Aviv University, Israel
+          role: cochair
+        - name: Michael Albert
+          affiliation: University of Otago, New Zealand
+        - name: Tom Bohman
+          affiliation: Carnegie Mellon University, U.S.
+        - name: Sara Billey
+          affiliation: University of Washington, U.S.
+        - name: Penny Haxell
+          affiliation: University of Waterloo, Canada
+        - name: Nati Linial
+          affiliation: The Hebrew University of Jerusalem, Israel
+        - name: Rob Morris
+          affiliation: IMPA (Instituto Nacional de Matemática Pura e Aplicada), Brazil
+        - name: Mathias Schacht
+          affiliation: University of Hamburg, Germany
+        - name: John Shareshian
+          affiliation: Washington University in St. Louis, U.S.
+        - name: Tibor Szabó
+          affiliation: Freie Universität Berlin, Germany
+        - name: Cynthia Vinzant
+          affiliation: North Carolina State University, U.S.
+        - name: Sue Whitesides
+          affiliation: University of Victoria, Canada
+  2022:
+    title: SIAM Conference on Discrete Mathematics
+    when:
+      start: 2022-06-14
+      end: 2022-06-16
+    location: Carnegie Mellon University, Pittsburgh, Pennsylvania, USA
+    links:
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/dm22/
+      - type: program
+        url: https://meetings.siam.org/program.cfm?CONFCODE=DM22
+        label: Program
+      - type: source
+        url: https://www.siam.org/media/15xd3uql/2024-business-meeting-dm.pdf
+        label: SIAG/DM conference history
+    counts:
+      registrations:
+        total: 113
+    committees:
+      organizing:
+        - name: Robert Morris
+          affiliation: Instituto de Matemática Pura e Aplicada, Brazil
+          role: cochair
+        - name: Sue Whitesides
+          affiliation: University of Victoria, Canada
+          role: cochair
+        - name: Catherine Yan
+          affiliation: Texas A&M University, U.S.
+        - name: Monika Henzinger
+          affiliation: University of Vienna, Austria
+        - name: Cynthia Phillips
+          affiliation: Sandia National Laboratories, U.S.
+        - name: Mohammad Taghi Hajiaghayi
+          affiliation: University of Maryland, College Park, U.S.
+        - name: Fern Hunt
+          affiliation: National Institute of Standards and Technology, U.S.
+        - name: Wojciech Samotij
+          affiliation: Tel Aviv University, Israel
+        - name: Shachar Lovett
+          affiliation: University of California, San Diego, U.S.
+        - name: Andrew Suk
+          affiliation: University of California, San Diego, U.S.
+        - name: Maya Stein
+          affiliation: Universidad de Chile, Chile
+        - name: Ken-ichi Kawarabayashi
+          affiliation: National Institute of Informatics, Japan
+        - name: Geoff Whittle
+          affiliation: Victoria University of Wellington, New Zealand
+  2024:
+    title: SIAM Conference on Discrete Mathematics
+    when:
+      start: 2024-07-08
+      end: 2024-07-11
+    location: Spokane Convention Center, Spokane, Washington, USA
+    links:
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/dm24/
+    deadlines:
+      - milestone: registration
+        at: 2024-06-10
+        tier: early
+      - milestone: hotel
+        at: 2024-06-10
+    committees:
+      organizing:
+        - name: Peter Keevash
+          affiliation: University of Oxford, United Kingdom
+          role: cochair
+        - name: Blair D. Sullivan
+          affiliation: University of Utah, U.S
+          role: cochair
+        - name: Noga Alon
+          affiliation: Princeton University, U.S.
+        - name: Alexander Barvinok
+          affiliation: University of Michigan, U.S.
+        - name: Henry Cohn
+          affiliation: Microsoft Research New England, U.S.
+        - name: Igor Pak
+          affiliation: University of California, Los Angeles, U.S.
+        - name: Luke Postle
+          affiliation: University of Waterloo, Canada
+        - name: Emilie Purvine
+          affiliation: Pacific Northwest National Laboratory, U.S.
+        - name: Lisa Sauermann
+          affiliation: Massachusetts Institute of Technology, U.S.
+        - name: Jan Vondrák
+          affiliation: Stanford University, U.S.
+        - name: Tandy Warnow
+          affiliation: University of Illinois Urbana-Champaign, U.S.
+        - name: Julia Wolf
+          affiliation: University of Cambridge, United Kingdom
+  2026:
+    title: SIAM Conference on Discrete Mathematics
+    when:
+      start: 2026-06-22
+      end: 2026-06-25
+    location: University of California, San Diego, California, USA
+    links:
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/dm26/
+      - type: program
+        url: https://www.siam.org/conferences-events/past-event-archive/dm26/program/program-abstracts/
+        label: Program
+      - type: source
+        url: https://www.siam.org/media/gmgde4gn/siag_business_meeting_2026.pdf
+        label: Activity group business meeting minutes
+    counts:
+      registrations:
+        total: 133
+    deadlines:
+      - milestone: submission
+        at: 2025-12-22
+        deliverable: abstract
+      - milestone: registration
+        at: 2026-05-26
+        tier: early
+    committees:
+      organizing:
+        - name: Vida Dujmović
+          affiliation: University of Ottawa, Canada
+          role: cochair
+        - name: Jacques Verstraete
+          affiliation: University of California, San Diego, U.S.
+          role: cochair
+        - name: Anton Bernshteyn
+          affiliation: University of California, Los Angeles, U.S.
+        - name: Édouard Bonnet
+          affiliation: CNRS at ENS Lyon, France
+        - name: Mihyun Kang
+          affiliation: TU Graz, Austria
+        - name: Allan Lo
+          affiliation: University of Birmingham, United Kingdom
+        - name: Greta Panova
+          affiliation: University of Southern California, U.S.
+        - name: Cosmin Pohoata
+          affiliation: Emory University, U.S.
+        - name: Paweł Prałat
+          affiliation: Toronto Metropolitan University, Canada
+        - name: Sophie Spirkl
+          affiliation: University of Waterloo, Canada
+        - name: Andrew Suk
+          affiliation: University of California, San Diego, U.S.
+        - name: Julia Wolf
+          affiliation: University of Cambridge, United Kingdom
+      local organizing:
+        - name: Ioana Dumitriu
+          affiliation: University of California, San Diego, U.S.
+        - name: Jacques Verstraete
+          affiliation: University of California, San Diego, U.S.
+links:
+  - type: source
+    url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#DM
+    label: SIAM conference archive
+  - type: source
+    url: https://www.siam.org/get-involved/connect-with-a-community/activity-groups/discrete-mathematics/activity-group-archive/
+    label: Activity group archive
