@@ -1,8 +1,8 @@
 ---
 import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
-import manropeLatin from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
 import '../styles/site.sass';
 import BrowseControls from '../components/BrowseControls.civet';
+import ConfuLogo from '../assets/confu-logo.svg';
 import { catalogTopics } from '../lib/catalog.civet';
 
 const { title, section } = Astro.props;
@@ -13,16 +13,16 @@ const { title, section } = Astro.props;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Submission deadlines, conference dates, and an archive of conference series." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href={interLatin} as="font" type="font/woff2" crossorigin="anonymous" />
-    <link rel="preload" href={manropeLatin} as="font" type="font/woff2" crossorigin="anonymous" />
-    <title>{title} · confu</title>
+    <title>Confu: {title}</title>
     <slot name="head" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true"><i></i></span>confu</a>
+        <a class="wordmark" href="/" aria-label="Confu"><ConfuLogo aria-hidden="true" /></a>
         <BrowseControls section={section} topics={catalogTopics} client:load />
         <button type="button" class="theme-toggle control" data-theme-toggle title="Toggle color theme" aria-label="Toggle color theme"><span aria-hidden="true"></span></button>
       </div>
