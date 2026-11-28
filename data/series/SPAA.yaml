@@ -41,7 +41,17 @@ editions:
         url: http://portal.acm.org/toc.cfm?id=113379
       - type: proceedings
         url: https://doi.org/10.1145/113379
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=710765
     topics: []
+    deadlines:
+      - milestone: submission
+        at: 1991-02-19
+        deliverable: paper
+      - milestone: notification
+        at: 1991-04-09
+      - milestone: camera-ready
+        at: 1991-05-14
   1992:
     title: 4th Annual ACM Symposium on Parallel Algorithms and Architectures
     when:
@@ -65,7 +75,16 @@ editions:
         url: http://portal.acm.org/toc.cfm?id=165231
       - type: proceedings
         url: https://doi.org/10.1145/165231
+      - type: source
+        label: Deadline source
+        url: https://groups.google.com/g/comp.parallel/c/Ruh9dNDTRKU
     topics: []
+    deadlines:
+      - milestone: registration
+        at: 1993-05-27
+        tier: early
+      - milestone: hotel
+        at: 1993-05-27
   1994:
     title: 6th Annual ACM Symposium on Parallel Algorithms and Architectures
     when:
@@ -956,6 +975,17 @@ editions:
             accepted: 31
         acceptedAs:
           brief-announcement: 8
+    deadlines:
+      - milestone: submission-registration
+        at: 2012-01-25T23:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2012-02-01T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2012-04-01
+      - milestone: camera-ready
+        at: 2012-05-01
   2013:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -970,6 +1000,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2486159
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://spaa.acm.org/2013/call_for_papers.html
     committees:
       program:
         - name: Berthold Vöcking
@@ -1002,6 +1035,20 @@ editions:
             accepted: 31
         acceptedAs:
           brief-announcement: 8
+    deadlines:
+      - milestone: submission-registration
+        at: 2013-02-11T23:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2013-02-13T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2013-04-15
+      - milestone: camera-ready
+        at: 2013-05-12
+        previous:
+          - at: 2013-05-14
+            reason: rescheduled
   2014:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1047,6 +1094,17 @@ editions:
             accepted: 30
         acceptedAs:
           brief-announcement: 12
+    deadlines:
+      - milestone: submission-registration
+        at: 2014-01-22T23:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2014-01-25T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2014-03-31
+      - milestone: camera-ready
+        at: 2014-04-30
   2015:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1093,6 +1151,17 @@ editions:
         acceptedAs:
           regular: 31
           brief-announcement: 11
+    deadlines:
+      - milestone: submission-registration
+        at: 2015-01-14T23:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-01-19T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-03-23
+      - milestone: camera-ready
+        at: 2015-04-21
   2016:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1147,8 +1216,19 @@ editions:
           regular: 38
           brief-announcement: 14
     deadlines:
+      - milestone: submission
+        at: 2016-02-05T23:59:00-10:00
+        deliverable: paper
+      - milestone: submission
+        at: 2016-02-26T23:59:00-10:00
+        deliverable: paper
+        track: Brief announcements
+        id: brief-announcements-submission
       - milestone: notification
         at: 2016-04-20
+        previous:
+          - at: 2016-04-11
+            reason: rescheduled
       - milestone: camera-ready
         at: 2016-05-18
       - milestone: registration
@@ -1222,6 +1302,14 @@ editions:
           regular: 31
           brief-announcement: 14
     deadlines:
+      - milestone: submission
+        at: 2017-02-09
+        deliverable: paper
+      - milestone: submission
+        at: 2017-02-09
+        deliverable: paper
+        track: Brief announcements
+        id: brief-announcements-submission
       - milestone: notification
         at: 2017-04-23
       - milestone: camera-ready
@@ -1280,8 +1368,25 @@ editions:
         acceptedAs:
           brief-announcement: 11
     deadlines:
+      - milestone: submission-registration
+        at: 2018-02-06T23:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-02-13T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2018-02-13T23:59:00-05:00
+        deliverable: paper
+        track: Brief announcements
+        id: brief-announcements-submission
       - milestone: notification
         at: 2018-04-18
+      - milestone: camera-ready
+        at: 2018-05-16
+      - milestone: camera-ready
+        at: 2018-05-27
+        track: Brief announcements
+        id: brief-announcements-camera-ready
       - milestone: registration
         at: 2018-06-11
         tier: early
@@ -1299,6 +1404,9 @@ editions:
       - url: https://doi.org/10.1145/3323165.3323204
         type: source
         label: ACM proceedings article
+      - type: source
+        label: Deadline source
+        url: https://spaa.acm.org/2019/call_for_papers.html
     committees:
       program:
         - name: Petra Berenbrink
@@ -1333,6 +1441,12 @@ editions:
             submitted: 109
             accepted: 34
     deadlines:
+      - milestone: submission-registration
+        at: 2019-01-08T23:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2019-01-11T23:59:00-05:00
+        deliverable: paper
       - milestone: notification
         at: 2019-03-11
       - milestone: camera-ready
@@ -1409,6 +1523,11 @@ editions:
       - milestone: submission
         at: 2020-02-15
         deliverable: paper
+      - milestone: notification
+        at: 2020-04-24
+        previous:
+          - at: 2020-04-15
+            reason: rescheduled
       - milestone: camera-ready
         at: 2020-05-13
   2021:
@@ -1494,6 +1613,8 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3490148
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://spaa.acm.org/spaa-2022/cfp-2022/
     committees:
       program:
         - name: I-Ting Angelina Lee
@@ -1541,6 +1662,17 @@ editions:
             submitted: 7
         acceptedAs:
           brief-announcement: 12
+    deadlines:
+      - milestone: submission-registration
+        at: 2022-02-21T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2022-02-28T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-05-09
+      - milestone: camera-ready
+        at: 2022-05-30
   2023:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1622,6 +1754,9 @@ editions:
       - milestone: submission
         at: 2023-01-17
         deliverable: paper
+        previous:
+          - at: 2023-01-16
+            reason: rescheduled
       - milestone: notification
         at: 2023-03-22
       - milestone: camera-ready
@@ -1643,6 +1778,8 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3626183
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://spaa.acm.org/2024-call-for-papers/
     committees:
       program:
         - name: Erez Petrank
@@ -1698,6 +1835,17 @@ editions:
             submitted: 8
         acceptedAs:
           brief-announcement: 19
+    deadlines:
+      - milestone: submission-registration
+        at: 2024-01-19T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2024-01-24T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-04-07
+      - milestone: camera-ready
+        at: 2024-04-28
   2025:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1715,6 +1863,11 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3694906
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg03449.html
+      - type: source
+        label: Deadline source
+        url: https://spaa25.hotcrp.com/deadlines
     committees:
       program:
         - name: Umut Acar
@@ -1807,6 +1960,23 @@ editions:
             submitted: 8
         acceptedAs:
           brief-announcement: 14
+    deadlines:
+      - milestone: submission-registration
+        at: 2025-02-27T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2025-02-11T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2025-02-28T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2025-02-18T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2025-05-20
+      - milestone: camera-ready
+        at: 2025-06-20
   2026:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1827,6 +1997,8 @@ editions:
       - url: https://doi.org/10.1145/3816782.3819203
         type: source
         label: ACM proceedings article
+      - type: cfp
+        url: https://spaa.acm.org/2026-cfp/
     counts:
       submissions:
         by-track:
@@ -1910,6 +2082,17 @@ editions:
         - name: Omer Wasim
         - name: Marvin Williams
         - name: Yiwei Zhao
+    deadlines:
+      - milestone: submission-registration
+        at: 2026-02-20T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2026-02-27T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2026-05-15T23:59:00-12:00
+      - milestone: camera-ready
+        at: 2026-06-05T23:59:00-12:00
   2027:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1922,6 +2105,8 @@ editions:
       - url: https://spaa.acm.org/organization/
         type: source
         label: Program committee
+      - type: cfp
+        url: https://spaa.acm.org/spaa-2027-call-for-papers/
     committees:
       program:
         - name: Vitaly Aksenov
@@ -2001,3 +2186,32 @@ editions:
         - name: Matthias Schimek
         - name: Niv Sulimany
         - name: Marvin Williams
+    deadlines:
+      - milestone: submission-registration
+        at: 2026-09-18T23:59:00-12:00
+        deliverable: abstract
+        track: Cycle 1
+        id: cycle-1-submission-registration
+      - milestone: submission
+        at: 2026-09-25T23:59:00-12:00
+        deliverable: paper
+        track: Cycle 1
+        id: cycle-1-submission
+      - milestone: notification
+        at: 2026-12-05T23:59:00-12:00
+        track: Cycle 1
+        id: cycle-1-notification
+      - milestone: submission-registration
+        at: 2027-01-22T23:59:00-12:00
+        deliverable: abstract
+        track: Cycle 2
+        id: cycle-2-submission-registration
+      - milestone: submission
+        at: 2027-01-29T23:59:00-12:00
+        deliverable: paper
+        track: Cycle 2
+        id: cycle-2-submission
+      - milestone: notification
+        at: 2027-04-10T23:59:00-12:00
+        track: Cycle 2
+        id: cycle-2-notification

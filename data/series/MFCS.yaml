@@ -503,6 +503,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-47185-1/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=711332
     committees:
       program:
         - name: S. Abiteboul
@@ -531,6 +533,14 @@ editions:
         breakdown:
           - label: published proceedings papers
             count: 64
+    deadlines:
+      - milestone: submission
+        at: 1990-01-15
+        deliverable: paper
+      - milestone: notification
+        at: 1990-04-01
+      - milestone: camera-ready
+        at: 1990-05-15
   1991:
     title: 16th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -546,6 +556,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-47579-8/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=710897
     committees:
       program:
         - name: K. Apt
@@ -569,6 +581,14 @@ editions:
         overall:
           submitted: 109
           accepted: 38
+    deadlines:
+      - milestone: submission
+        at: 1991-01-15
+        deliverable: paper
+      - milestone: notification
+        at: 1991-04-05
+      - milestone: camera-ready
+        at: 1991-05-10
   1992:
     title: 17th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -805,6 +825,8 @@ editions:
       - type: source
         url: https://www.inf.u-szeged.hu/mfcs2014/?page_id=102
         label: Historical venues and program committees
+      - type: cfp
+        url: https://www.dcs.fmph.uniba.sk/mfcs97/cfp.html
     counts:
       submissions:
         overall:
@@ -833,6 +855,14 @@ editions:
         - name: J. van Leeuven
         - name: J. Wiedermann
         - name: J. Zlatuska
+    deadlines:
+      - milestone: submission
+        at: 1997-02-28
+        deliverable: paper
+      - milestone: notification
+        at: 1997-05-12
+      - milestone: camera-ready
+        at: 1997-06-12
   1998:
     title: 23rd International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -849,6 +879,9 @@ editions:
       - type: source
         url: https://www.inf.u-szeged.hu/mfcs2014/?page_id=102
         label: Historical venues and program committees
+      - type: source
+        label: Deadline source
+        url: https://www.fi.muni.cz/mfcs98/
     counts:
       submissions:
         overall:
@@ -878,6 +911,33 @@ editions:
         - name: P. Voda
         - name: M. Wirsing
         - name: J. Zlatuska
+    deadlines:
+      - milestone: submission
+        at: 1998-03-20
+        deliverable: paper
+        track: Cycle 1
+        id: cycle-1-submission
+      - milestone: notification
+        at: 1998-05-20
+        track: Cycle 1
+        id: cycle-1-notification
+      - milestone: camera-ready
+        at: 1998-06-01
+        track: Cycle 1
+        id: cycle-1-camera-ready
+      - milestone: submission
+        at: 1998-07-01
+        deliverable: paper
+        track: Cycle 2
+        id: cycle-2-submission
+      - milestone: notification
+        at: 1998-08-01
+        track: Cycle 2
+        id: cycle-2-notification
+      - milestone: camera-ready
+        at: 1998-08-14
+        track: Cycle 2
+        id: cycle-2-camera-ready
   1999:
     title: 24th International Symposium on Mathematical Foundations of Computer Science
     deadlines:
@@ -1840,6 +1900,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-22993-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20110320041440id_/http://mfcs.mimuw.edu.pl/
     counts:
       submissions:
         overall:
@@ -1914,6 +1977,14 @@ editions:
           affiliation: IBM Almaden, USA
         - name: Ronald de Wolf
           affiliation: CWI Amsterdam, The Netherlands
+    deadlines:
+      - milestone: submission
+        at: 2011-04-15
+        deliverable: paper
+      - milestone: notification
+        at: 2011-05-30
+      - milestone: camera-ready
+        at: 2011-06-13
   2012:
     title: 37th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -1926,6 +1997,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-32589-2/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://eatcs.org/index.php/home/1-news/1225-mfcs-2012-call-for-papers-
     counts:
       submissions:
         overall:
@@ -2034,6 +2108,14 @@ editions:
           affiliation: ETH Zurich, Switzerland
         - name: Masafumi Yamashita
           affiliation: Kyushu University, Fukuoka, Japan
+    deadlines:
+      - milestone: submission
+        at: 2012-04-20
+        deliverable: paper
+      - milestone: notification
+        at: 2012-06-05
+      - milestone: camera-ready
+        at: 2012-06-17
   2013:
     title: 38th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2046,6 +2128,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-40313-2/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://eatcs.org/index.php/component/content/article/1-news/1528-mfcs-2013-call-for-papers
     counts:
       submissions:
         overall:
@@ -2099,6 +2184,14 @@ editions:
         - name: Peter Widmayer
         - name: Gerhard Woeginger
         - name: James Worrell
+    deadlines:
+      - milestone: submission
+        at: 2013-04-19
+        deliverable: paper
+      - milestone: notification
+        at: 2013-06-04
+      - milestone: camera-ready
+        at: 2013-06-16
   2014:
     title: 39th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2113,6 +2206,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-44522-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: http://www.inf.u-szeged.hu/mfcs2014/
     counts:
       submissions:
         overall:
@@ -2214,6 +2310,14 @@ editions:
           affiliation: ETH Zürich, Switzerland
         - name: Philipp Woelfel
           affiliation: University of Calgary, Canada
+    deadlines:
+      - milestone: submission
+        at: 2014-04-18
+        deliverable: paper
+      - milestone: notification
+        at: 2014-06-03
+      - milestone: camera-ready
+        at: 2014-06-16
   2015:
     title: 40th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2228,6 +2332,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-48054-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: http://mfcs2015.di.unimi.it/
     counts:
       submissions:
         overall:
@@ -2325,6 +2432,14 @@ editions:
           affiliation: University of Patras, Greece
         - name: Norbert Zeh
           affiliation: Dalhousie University, Halifax, Canada
+    deadlines:
+      - milestone: submission
+        at: 2015-04-22T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-06-03
+      - milestone: camera-ready
+        at: 2015-06-12
   2016:
     title: 41st International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2339,6 +2454,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2016.0
         label: Proceedings preface
+      - type: cfp
+        url: https://mfcs.ki.agh.edu.pl/cfp.shtml
     counts:
       submissions:
         overall:
@@ -2429,6 +2546,17 @@ editions:
           affiliation: University of Kentucky, USA
         - name: Emilio Tuosto
           affiliation: University of Leicester, UK
+    deadlines:
+      - milestone: submission
+        at: 2016-04-21
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-04-25
+        deliverable: paper
+      - milestone: notification
+        at: 2016-06-05
+      - milestone: camera-ready
+        at: 2016-06-15
   2017:
     title: 42nd International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2446,6 +2574,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol083-mfcs2017/LIPIcs.MFCS.2017.0/LIPIcs.MFCS.2017.0.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://mfcs2017.cs.aau.dk/dates.shtml
     counts:
       submissions:
         overall:
@@ -2539,6 +2670,23 @@ editions:
           affiliation: ILLC-FNWI-Universiteit van Amsterdam (emeritus), Netherlands
         - name: Jiri Wiedermann
           affiliation: Academy of Sciences, Czech Republic
+    deadlines:
+      - milestone: submission
+        at: 2017-04-24
+        deliverable: abstract
+        previous:
+          - at: 2017-04-20
+            reason: extended
+      - milestone: submission
+        at: 2017-04-28
+        deliverable: paper
+        previous:
+          - at: 2017-04-24
+            reason: extended
+      - milestone: notification
+        at: 2017-06-12
+      - milestone: camera-ready
+        at: 2017-06-22
   2018:
     title: 43rd International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2553,6 +2701,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2018.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://mfcs2018.csc.liv.ac.uk/dates.html
     counts:
       submissions:
         overall:
@@ -2648,6 +2799,15 @@ editions:
           affiliation: Columbia University
         - name: Stanislav Živný
           affiliation: University of Oxford
+    deadlines:
+      - milestone: submission
+        at: 2018-04-20
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-04-24
+        deliverable: paper
+      - milestone: notification
+        at: 2018-06-12
   2019:
     title: 44th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2665,6 +2825,11 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol138-mfcs2019/LIPIcs.MFCS.2019.0/LIPIcs.MFCS.2019.0.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://tcs.rwth-aachen.de/mfcs2019/cfp.php
+      - type: source
+        label: Deadline source
+        url: https://tcs.rwth-aachen.de/mfcs2019/cameraready.php
     counts:
       submissions:
         overall:
@@ -2764,6 +2929,14 @@ editions:
           affiliation: University of Technology, Sydney
         - name: Meirav Zehavi
           affiliation: Ben-Gurion University
+    deadlines:
+      - milestone: submission
+        at: 2019-04-22
+        deliverable: paper
+      - milestone: notification
+        at: 2019-06-12
+      - milestone: camera-ready
+        at: 2019-06-26
   2020:
     title: 45th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2778,6 +2951,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2020.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: http://mfcs.mff.cuni.cz/2020/cfp
     counts:
       submissions:
         overall:
@@ -2867,6 +3043,18 @@ editions:
           affiliation: Max Planck Institute for Software Systems
         - name: Stanislav Živný
           affiliation: University of Oxford
+    deadlines:
+      - milestone: submission
+        at: 2020-05-04
+        deliverable: paper
+        previous:
+          - at: 2020-04-20
+            reason: extended
+      - milestone: notification
+        at: 2020-06-29
+        previous:
+          - at: 2020-06-15
+            reason: rescheduled
   2021:
     title: 46th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2881,6 +3069,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2021.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://lics.siglog.org/newsletters/210.html
     counts:
       submissions:
         overall:
@@ -2972,6 +3163,15 @@ editions:
           affiliation: Ben-Gurion University
         - name: Valeria de Paiva
           affiliation: Topos Institute and PUC-RJ
+    deadlines:
+      - milestone: submission
+        at: 2021-04-30
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-05-03
+        deliverable: paper
+      - milestone: notification
+        at: 2021-06-21
   2022:
     title: 47th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -2986,6 +3186,11 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2022.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://ac.tuwien.ac.at/mfcs2022/dates/
+      - type: cfp
+        url: https://ac.tuwien.ac.at/mfcs2022/cfp/
     counts:
       submissions:
         overall:
@@ -3080,6 +3285,20 @@ editions:
           affiliation: Tallinn University of Technology
         - name: Florian Zuleger
           affiliation: TU Wien
+    deadlines:
+      - milestone: submission
+        at: 2022-04-24
+        deliverable: abstract
+        previous:
+          - at: 2022-04-22
+            reason: extended
+      - milestone: submission
+        at: 2022-04-27
+        deliverable: paper
+      - milestone: notification
+        at: 2022-06-21
+      - milestone: camera-ready
+        at: 2022-07-04
   2023:
     title: 48th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -3094,6 +3313,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2023.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://mfcs2023.labri.fr/#dates
     counts:
       submissions:
         overall:
@@ -3195,6 +3417,17 @@ editions:
           affiliation: Towson University
         - name: Martin Zimmermann
           affiliation: Aalborg University
+    deadlines:
+      - milestone: submission
+        at: 2023-04-24
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-04-28
+        deliverable: paper
+      - milestone: notification
+        at: 2023-06-27
+      - milestone: camera-ready
+        at: 2023-07-18
   2024:
     title: 49th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -3212,6 +3445,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://easychair.org/cfp/mfcs2024
+      - type: source
+        label: Deadline source
+        url: https://www.mfcs.sk/#dates
     counts:
       submissions:
         overall:
@@ -3317,6 +3553,8 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2024-06-24
+      - milestone: camera-ready
+        at: 2024-06-28
   2025:
     title: 50th International Symposium on Mathematical Foundations of Computer Science
     when:
