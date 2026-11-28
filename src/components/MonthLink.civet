@@ -1,6 +1,0 @@
-"civet solid"
-import {dateHref} from '../lib/filters.civet'
-import {calendarMonth} from '../lib/format.civet'
-
-export default function MonthLink(props)
-  <a class={props.class ? `month-link ${props.class}` : 'month-link'} href={dateHref('/calendar/', {month: props.date.slice(0, 7)})} title={`View ${calendarMonth(props.date)} in calendar`}>{props.children}</a>

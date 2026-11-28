@@ -2,12 +2,12 @@
 import {For, Show} from 'solid-js'
 import {announcedTime, dateOf, deadlineLabel, topicLabel} from '../lib/format.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
-import MonthLink from './MonthLink.civet'
+import CalendarLink from './CalendarLink.civet'
 
 function DeadlineDate({at})
   date := dateOf(at)
   label := announcedTime(at)
-  date ? <MonthLink date={date}>{label}</MonthLink> : label
+  date ? <CalendarLink date={date}>{label}</CalendarLink> : label
 
 export default function EditionDeadlines({deadlines})
   now := useDeadlineClock()

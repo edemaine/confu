@@ -4,7 +4,7 @@ import {dateSpan, formatPercentage, fraction, humanEdition, topicLabel} from '..
 import {isWithdrawalCount, overallReviewCounts} from '../lib/review-counts.civet'
 import {topicHref, topicName} from '../lib/topics.civet'
 import LocationLinks from './LocationLinks.civet'
-import MonthLink from './MonthLink.civet'
+import CalendarLink from './CalendarLink.civet'
 
 relationshipLabel := (link) ->
   if link.type === 'part-of' && link.direction === 'incoming'
@@ -120,7 +120,7 @@ export default function Edition({series, edition, relationships, children})
         </Show>
       </div>
       <dl class="overview-list">
-        <dt class="detail-label">When</dt><dd><Show when={edition.dates.length} fallback="Date pending"><For each={edition.dates}>{(span) => <div><MonthLink date={span.start}>{dateSpan(span)}</MonthLink></div>}</For></Show></dd>
+        <dt class="detail-label">When</dt><dd><Show when={edition.dates.length} fallback="Date pending"><For each={edition.dates}>{(span) => <div><CalendarLink date={span.start} end={span.end}>{dateSpan(span)}</CalendarLink></div>}</For></Show></dd>
         <Show when={edition.location}>
           <dt class="detail-label">Where</dt>
           <dd><LocationLinks location={edition.location} /></dd>

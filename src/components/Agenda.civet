@@ -1,12 +1,12 @@
 "civet solid"
 import {batch, createEffect, createMemo, createSignal, For, onMount, Show, untrack} from 'solid-js'
 import {announcedClock, calendarMonth, compactDateSpan, dateSpan, deadlineLabel, exactTime, humanEdition, localClock, localDateKey, localTime, topicLabel} from '../lib/format.civet'
-import {monthBounds, overlaps} from '../lib/calendar.civet'
+import {calendarLinkState, monthBounds, overlaps} from '../lib/calendar.civet'
 import {dateHref, matchesSearch, matchesTopics, query, queryReady, searchTerms, selectedDateTypes, selectedTopics, showsDateType, updateUrl} from '../lib/filters.civet'
 import {topicName} from '../lib/topics.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
 import MonthCalendar from './MonthCalendar.civet'
-import MonthLink from './MonthLink.civet'
+import CalendarLink from './CalendarLink.civet'
 import DateTypePicker from './DateTypePicker.civet'
 import CalendarActions from './CalendarActions.civet'
 
@@ -26,7 +26,7 @@ function AgendaList(props)
   <div class="agenda-groups">
     <For each={groups()}>{(entries) =>
       <section class="agenda-month" aria-label={calendarMonth(entries[0].date)}>
-        <h2><MonthLink date={entries[0].date}>{calendarMonth(entries[0].date)}</MonthLink></h2>
+        <h2><CalendarLink month={monthOf(entries[0])}>{calendarMonth(entries[0].date)}</CalendarLink></h2>
         <ul class="agenda-list">
           <For each={entries}>{(entry) =>
             {deadline} := entry
@@ -35,9 +35,9 @@ function AgendaList(props)
             details := metadata.filter(Boolean).join(' · ')
             localDeadline := exactTime(deadline?.at) && (localDateKey(new Date(deadline.at)) === entry.date ? localClock(deadline.at) : localTime(deadline.at))
             <li class="agenda-row" data-agenda-key={JSON.stringify([entry.href, entry.date, entry.ends, entry.deadline?.milestone, entry.deadline?.deliverable, entry.deadline?.tracks, entry.span?.label])}>
-              <MonthLink class="agenda-date" date={entry.date}>
+              <CalendarLink class="agenda-date" date={entry.date} end={entry.ends}>
                 <time datetime={entry.date} aria-label={dateSpan({start: entry.date, end: entry.ends})}>{compactDateSpan(entry.date, entry.ends)}</time>
-              </MonthLink>
+              </CalendarLink>
               <a class="agenda-acronym" href={entry.href}>{humanEdition(entry)}</a>
               <strong class="agenda-kind">{kind}</strong>
               <div class="agenda-detail">
@@ -59,6 +59,7 @@ export default function Agenda(props)
   lastMonth := `${props.lastYear}-12`
   clampMonth := (month) -> month < firstMonth ? firstMonth : month > lastMonth ? lastMonth : month
   [month, setMonth] := createSignal(clampMonth(props.today.slice(0, 7)))
+  [selectedDays, setSelectedDays] := createSignal()
   [mounted, setMounted] := createSignal(false)
   [history, setHistory] := createSignal(null)
   [loading, setLoading] := createSignal(false)
@@ -79,11 +80,11 @@ export default function Agenda(props)
   onMount ->
     params := new URLSearchParams(location.search)
     if props.calendar
-      selected := params.get('month')
-      if /^\d{4}-(?:0[1-9]|1[0-2])$/.test(selected ?? '') && +selected.slice(0, 4) >= props.firstYear && +selected.slice(0, 4) <= props.lastYear
-        setMonth(selected)
-      else
-        setMonth(clampMonth(localDateKey().slice(0, 7)))
+      link := calendarLinkState(params)
+      setMonth(link.month && clampMonth(link.month) === link.month ? link.month : clampMonth(localDateKey().slice(0, 7)))
+      setSelectedDays(link.selection)
+      if link.legacyMonth
+        updateUrl({month: link.legacyMonth, year: null})
     lastQuery = params.get('q') ?? ''
     setMounted(true)
 
@@ -111,7 +112,13 @@ export default function Agenda(props)
   goMonth := (next) ->
     selected := clampMonth(next)
     setMonth(selected)
-    updateUrl({month: selected})
+    {start, end} := monthBounds(selected)
+    range := selectedDays()
+    if range && !overlaps(range, start, end)
+      setSelectedDays(undefined)
+      updateUrl({month: selected, date: null, end: null})
+    else
+      updateUrl({month: selected})
 
   matching := createMemo ->
     (history() ?? props.entries).filter (entry) =>
@@ -232,9 +239,7 @@ export default function Agenda(props)
         </Show>
       </div>
     }>
-      <MonthCalendar month={month()} today={today()} entries={monthEntries()} firstYear={props.firstYear} lastYear={props.lastYear} onMonth={goMonth}>
-        <DateControls />
-      </MonthCalendar>
+      <MonthCalendar month={month()} today={today()} selectedDays={selectedDays()} ready={mounted() && (!incomplete() || failed())} entries={monthEntries()} firstYear={props.firstYear} lastYear={props.lastYear} onMonth={goMonth} Controls={DateControls} />
       <Show when={searching()}>
         <a href={dateHref('/')}>See all matching dates</a>
       </Show>

@@ -349,6 +349,10 @@ main
   align-items: center
   gap: .35rem
 
+.calendar-navigation-bottom
+  .date-menu, .calendar-actions-menu
+    inset-block: auto calc(100% + .25rem)
+
 @media (max-width: 24rem)
   .calendar-navigation > select[aria-label='Month']
     max-width: 5.25rem
@@ -383,8 +387,25 @@ main
   time
     font-weight: 650
 
+.calendar-day-link
+  color: inherit
+
 .calendar-today
   background: var(--accent-soft)
+
+.calendar-selected
+  background: color-mix(in srgb, var(--surface), var(--accent) 22%)
+
+.calendar-day-numbers > .calendar-selected
+  box-shadow: inset 0 3px var(--accent)
+
+@media (prefers-reduced-motion: no-preference)
+  .calendar-pulsing .calendar-selected
+    animation: calendar-highlight-pulse .65s ease-in-out 3
+
+@keyframes calendar-highlight-pulse
+  50%
+    background-color: color-mix(in srgb, var(--surface), var(--accent) 46%)
 
 .calendar-today-label
   display: inline-block
@@ -465,10 +486,10 @@ main
 .agenda-acronym, .archive-row a, .series-event, .relationship-list a
   font-weight: 700
 
-.agenda-month .month-link
+.agenda-month .calendar-link
   color: var(--ink)
 
-.agenda-acronym, .archive-row a, .series-event, .relationship-list a, .month-link
+.agenda-acronym, .archive-row a, .series-event, .relationship-list a, .calendar-link
   text-decoration: none
 
   &:hover, &:focus-visible

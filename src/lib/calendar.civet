@@ -1,3 +1,32 @@
+export calendarMonths := [
+  'January', 'February', 'March', 'April', 'May', 'June'
+  'July', 'August', 'September', 'October', 'November', 'December'
+]
+
+export monthNumber := (index) -> String(index + 1).padStart(2, '0')
+
+validMonth := (month) -> /^\d{4}-(?:0[1-9]|1[0-2])$/.test(month ?? '')
+validDay := (date) ->
+  /^\d{4}-\d{2}-\d{2}$/.test(date ?? '') &&
+    new Date(date + 'T00:00:00Z').toJSON()?.slice(0, 10) === date
+
+export calendarLinkState := (params) ->
+  month := params.get('month')
+  year := params.get('year')
+  name := month?.trim().toLowerCase()
+  abbreviation := name === 'sept' ? 'sep' : name
+  index := calendarMonths.findIndex((label) => label.toLowerCase() === name || label.slice(0, 3).toLowerCase() === abbreviation)
+  legacyMonth := if /^\d{4}$/.test(year ?? '') && index >= 0
+    `${year}-${monthNumber(index)}`
+  date := params.get('date')
+  end := params.get('end')
+  selection := validDay(date) ? {date, ends: validDay(end) && end >= date ? end : date} : undefined
+  {
+    month: validMonth(month) ? month : legacyMonth ?? selection?.date.slice(0, 7)
+    legacyMonth
+    selection
+  }
+
 export calendarYearRange := (entries, today) ->
   if !entries.length
     year := +today.slice(0, 4)

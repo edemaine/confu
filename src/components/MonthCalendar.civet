@@ -1,10 +1,10 @@
 "civet solid"
-import {For, Show} from 'solid-js'
-import {monthWeeks, shiftMonth, weekSpanRows} from '../lib/calendar.civet'
+import {createEffect, createSignal, For, onCleanup, Show} from 'solid-js'
+import {calendarMonths, monthNumber, monthWeeks, overlaps, shiftMonth, weekSpanRows} from '../lib/calendar.civet'
 import {announcedTime, calendarDate, calendarMonth, dateSpan, deadlineLabel, humanEdition} from '../lib/format.civet'
+import CalendarLink from './CalendarLink.civet'
 
 weekdays := ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
-months := Array.from({length: 12}, (_, i) => String(i + 1).padStart(2, '0'))
 
 function CalendarEntry({entry, continuesBefore, continuesAfter})
   label := entry.deadline ? deadlineLabel(entry.deadline, {includeDeadline: false}) : entry.span.label ?? 'conference'
@@ -16,32 +16,66 @@ function CalendarEntry({entry, continuesBefore, continuesAfter})
     <strong>{entry.acronym}</strong> <span>{entry.deadline ? label.toLowerCase() : label}</span>
   </a>
 
-export default function MonthCalendar(props)
+function MonthNavigation(props)
   years := Array.from({length: props.lastYear - props.firstYear + 1}, (_, i) => props.firstYear + i)
   todayMonth := -> props.today.slice(0, 7)
   goto := (step) -> props.onMonth(shiftMonth(props.month, step))
+  <div class="calendar-navigation" classList={{'calendar-navigation-bottom': props.bottom}} role="group" aria-label={props.bottom ? 'Calendar navigation, bottom' : 'Calendar navigation, top'}>
+    <button class="control" type="button" aria-label="Previous month" disabled={props.month === `${props.firstYear}-01`} onClick={() => goto(-1)}>‹</button>
+    <select class="control" aria-label="Month" onChange={(event) => props.onMonth(`${props.month.slice(0, 4)}-${event.currentTarget.value}`)}>
+      <For each={calendarMonths}>{(name, index) =>
+        month := monthNumber(index())
+        <option value={month} selected={month === props.month.slice(5)}>{name}</option>
+      }</For>
+    </select>
+    <select class="control" aria-label="Year" onChange={(event) => props.onMonth(`${event.currentTarget.value}-${props.month.slice(5)}`)}>
+      <For each={years}>{(year) => <option value={year} selected={year === +props.month.slice(0, 4)}>{year}</option>}</For>
+    </select>
+    <button class="control" type="button" aria-label="Next month" disabled={props.month === `${props.lastYear}-12`} onClick={() => goto(1)}>›</button>
+    <button class="control calendar-today-button" type="button" disabled={todayMonth() < `${props.firstYear}-01` || todayMonth() > `${props.lastYear}-12`} onClick={() => props.onMonth(todayMonth())}>Today</button>
+    <props.Controls />
+  </div>
+
+export default function MonthCalendar(props)
+  [pulsing, setPulsing] := createSignal(false)
+  let grid
+  let revealPending = true
+
+  createEffect ->
+    if !revealPending || !props.ready || !props.selectedDays
+      return
+    frame := requestAnimationFrame ->
+      if !revealPending
+        return
+      revealPending = false
+      day := grid.querySelector('.calendar-day-numbers > .calendar-selected')
+      if !day
+        return
+      week := day.closest('tbody').getBoundingClientRect()
+      if week.top < 0 || week.bottom > document.documentElement.clientHeight
+        day.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})
+      setPulsing(true)
+    onCleanup(() => cancelAnimationFrame(frame))
+
+  goMonth := (month) ->
+    revealPending = false
+    setPulsing(false)
+    props.onMonth(month)
+  isSelected := (day) -> !!(day && props.selectedDays && overlaps(props.selectedDays, day, day))
+  dayClasses := (day) -> {'calendar-today': day === props.today, 'calendar-selected': isSelected(day)}
   <div class="month-calendar">
-    <div class="calendar-navigation">
-      <button class="control" type="button" aria-label="Previous month" disabled={props.month === `${props.firstYear}-01`} onClick={() => goto(-1)}>‹</button>
-      <select class="control" aria-label="Month" onChange={(event) => props.onMonth(`${props.month.slice(0, 4)}-${event.currentTarget.value}`)}>
-        <For each={months}>{(month) => <option value={month} selected={month === props.month.slice(5)}>{calendarMonth(`2000-${month}-01`).split(' ')[0]}</option>}</For>
-      </select>
-      <select class="control" aria-label="Year" onChange={(event) => props.onMonth(`${event.currentTarget.value}-${props.month.slice(5)}`)}>
-        <For each={years}>{(year) => <option value={year} selected={year === +props.month.slice(0, 4)}>{year}</option>}</For>
-      </select>
-      <button class="control" type="button" aria-label="Next month" disabled={props.month === `${props.lastYear}-12`} onClick={() => goto(1)}>›</button>
-      <button class="control calendar-today-button" type="button" disabled={todayMonth() < `${props.firstYear}-01` || todayMonth() > `${props.lastYear}-12`} onClick={() => props.onMonth(todayMonth())}>Today</button>
-      {props.children}
-    </div>
-    <table class="month-grid" aria-label={calendarMonth(props.month + '-01')}>
+    <MonthNavigation month={props.month} today={props.today} firstYear={props.firstYear} lastYear={props.lastYear} onMonth={goMonth} Controls={props.Controls} />
+    <table class="month-grid" classList={{'calendar-pulsing': pulsing()}} ref={grid} aria-label={calendarMonth(props.month + '-01')}>
       <thead><tr><For each={weekdays}>{(day) => <th scope="col" aria-label={day}>{day.slice(0, 3)}</th>}</For></tr></thead>
       <For each={monthWeeks(props.month)}>{(week) =>
         <tbody>
           <tr class="calendar-day-numbers">
             <For each={week}>{(day) =>
-              <td classList={{'calendar-today': day === props.today}}>
+              <td classList={dayClasses(day)}>
                 <Show when={day}>
-                  <time datetime={day} aria-label={calendarDate(day)} aria-current={day === props.today ? 'date' : undefined}>{+day.slice(8)}</time>
+                  <CalendarLink class="calendar-day-link" date={day} label={calendarDate(day) + (isSelected(day) ? ' (selected)' : '')} current={day === props.today ? 'date' : undefined}>
+                    <time datetime={day}>{+day.slice(8)}</time>
+                  </CalendarLink>
                   <Show when={day === props.today}><span class="calendar-today-label" aria-hidden="true">Today</span></Show>
                 </Show>
               </td>
@@ -50,7 +84,7 @@ export default function MonthCalendar(props)
           <For each={weekSpanRows(week, props.entries)}>{(cells) =>
             <tr class="calendar-span-row">
               <For each={cells}>{(cell) =>
-                <td colspan={cell.columns} classList={{'calendar-today': cell.day === props.today}}>
+                <td colspan={cell.columns} classList={dayClasses(cell.day)}>
                   <Show when={cell.entry}><CalendarEntry entry={cell.entry} continuesBefore={cell.continuesBefore} continuesAfter={cell.continuesAfter} /></Show>
                 </td>
               }</For>
@@ -58,7 +92,7 @@ export default function MonthCalendar(props)
           }</For>
           <tr class="calendar-day-items">
             <For each={week}>{(day) =>
-              <td classList={{'calendar-today': day === props.today}}>
+              <td classList={dayClasses(day)}>
                 <Show when={day}>
                   <ul class="calendar-dates">
                     <For each={props.entries.filter((entry) => entry.date === day && entry.ends === day)}>{(entry) =>
@@ -72,4 +106,5 @@ export default function MonthCalendar(props)
         </tbody>
       }</For>
     </table>
+    <MonthNavigation month={props.month} today={props.today} firstYear={props.firstYear} lastYear={props.lastYear} onMonth={goMonth} Controls={props.Controls} bottom />
   </div>
