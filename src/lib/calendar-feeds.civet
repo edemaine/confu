@@ -1,0 +1,24 @@
+import {dateIndex} from './catalog.civet'
+import {shiftMonth} from './calendar.civet'
+import {localDateKey} from './format.civet'
+import {serializeCalendar} from './ical.civet'
+
+export function calendarFeedPaths()
+  now := new Date()
+  entries := dateIndex().sort((a, b) => a.date.localeCompare(b.date) || a.acronym.localeCompare(b.acronym))
+  if new Set(entries.map((entry) => entry.uid)).size !== entries.length
+    throw new Error('Duplicate calendar UIDs. Check series and edition calendarId values.')
+  from := shiftMonth(localDateKey(now).slice(0, 7), -12) + '-01'
+  recent := entries.filter((entry) => entry.ends >= from)
+  feed := (name, title, rows) => ({params: {feed: name}, props: {title, rows, stamp: +now}})
+  [
+    feed('all', 'All dates', recent)
+    feed('conferences', 'Conferences', recent.filter((entry) => entry.kind === 'conferences'))
+    feed('submissions', 'Submission deadlines', recent.filter((entry) =>
+      ['submission', 'submission-registration'].includes(entry.deadline?.milestone)))
+  ]
+
+export function calendarResponse({title, rows, stamp})
+  new Response(serializeCalendar(rows, `confu · ${title}`, new Date(stamp)), {
+    headers: {'Content-Type': 'text/calendar; charset=utf-8'}
+  })

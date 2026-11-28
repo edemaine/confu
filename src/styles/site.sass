@@ -173,7 +173,7 @@ main
   padding: .24rem .48rem
   font-size: .9rem
 
-.topic-picker, .date-picker
+.topic-picker, .date-picker, .calendar-actions
   position: relative
 
   summary
@@ -198,7 +198,7 @@ main
       color: var(--accent)
       font-variant-numeric: tabular-nums
 
-.topic-menu, .date-menu
+.topic-menu, .date-menu, .calendar-actions-menu
   position: absolute
   z-index: 3
   inset: calc(100% + .25rem) 0 auto auto
@@ -214,8 +214,23 @@ main
 .topic-menu
   width: min(21rem, calc(100vw - 1.5rem))
 
-.date-menu
+.date-menu, .calendar-actions-menu
   width: min(16rem, calc(100vw - 1.5rem))
+
+.calendar-actions-menu
+  font-size: .9rem
+
+.calendar-subscriptions
+  display: grid
+  gap: .2rem
+
+.calendar-subscription-options
+  display: grid
+  gap: .2rem
+  margin-block: .5rem
+
+.calendar-feed-list
+  margin-block: .8rem
 
 .date-menu-heading
   margin-bottom: .2rem

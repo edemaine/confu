@@ -1,0 +1,26 @@
+"civet solid"
+import {serializeCalendar} from '../lib/ical.civet'
+import CalendarSubscriptions from './CalendarSubscriptions.civet'
+
+export default function CalendarActions(props)
+  download := ->
+    text := serializeCalendar(props.entries(), 'confu · Selected dates')
+    url := URL.createObjectURL(new Blob([text], {type: 'text/calendar;charset=utf-8'}))
+    link := document.createElement('a')
+    link.href = url
+    link.download = 'confu.ics'
+    link.click()
+    setTimeout(() => URL.revokeObjectURL(url), 1000)
+
+  <details class="calendar-actions">
+    <summary class="control">iCalendar</summary>
+    <div class="calendar-actions-menu">
+      <button type="button" class="control" disabled={props.disabled || !props.entries().length} onClick={download}>Download .ics</button>
+      <div class="calendar-subscription-options">
+        <strong>Subscribe</strong>
+        <CalendarSubscriptions />
+        <a href="/ical/">iCalendar help</a>
+      </div>
+      <p class="muted">Copy a subscription link into your calendar app.</p>
+    </div>
+  </details>

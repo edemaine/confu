@@ -8,6 +8,7 @@ import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
 import MonthCalendar from './MonthCalendar.civet'
 import MonthLink from './MonthLink.civet'
 import DateTypePicker from './DateTypePicker.civet'
+import CalendarActions from './CalendarActions.civet'
 
 pageSize := 80
 byDate := (a, b) -> a.date.localeCompare(b.date) || a.acronym.localeCompare(b.acronym)
@@ -179,6 +180,7 @@ export default function Agenda(props)
     setExtraPastMonths(0)
     setFutureLimit(pageSize)
   incomplete := createMemo(() => !history() && (loading() || needsHistory()))
+  exportEntries := -> props.calendar ? monthEntries() : [...pastResults(), ...future()]
 
   function EntryCount(props)
     <span class="results-count" aria-live="polite" title={props.title}>
@@ -194,6 +196,7 @@ export default function Agenda(props)
         <button class="control" type="button" onClick={loadHistory}>Retry loading history</button>
       </Show>
       <DateTypePicker types={props.dateTypes} mounted={mounted} />
+      <CalendarActions entries={exportEntries} disabled={!mounted() || incomplete()} />
     </div>
 
   <section class="agenda" aria-label={props.calendar ? 'Calendar' : 'Timeline'}>

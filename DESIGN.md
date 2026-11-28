@@ -164,7 +164,9 @@ For pending changes, publish a small `pending.json` by reading open PRs and comp
 
 Build on approved changes and on a daily GitHub Actions schedule. Put some extra date coverage in the upcoming index and have the browser apply the actual time cutoff. Scheduled GitHub Actions runs can be delayed, and GitHub can disable schedules for public repositories after 60 days of inactivity. [GitHub Actions scheduling](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
-Offer two calendar actions. **Download .ics** exports the current selection as a one-time import. **Subscribe** gives a stable URL that a calendar app can fetch repeatedly. The static build can publish feeds for common views, individual topics, and series. Arbitrary combinations can use a hosted endpoint when needed. Keep iCalendar UIDs stable across date changes and renames. Derive a milestone ID without its date or list position, allow explicit IDs for collisions or corrections, and retain an original UID seed when a published identifier changes. [iCalendar UID specification](https://datatracker.ietf.org/doc/html/rfc5545#section-3.8.4.7)
+**Download .ics** exports the selected Calendar month or the Timeline results as a one-time import, applying the active filters. **Subscribe** gives a stable URL that a calendar app can fetch repeatedly. The static build publishes three feeds at `/ical/` for all dates, conferences, and submission deadlines (including submission registration). Each feed includes the last 12 months and all future dates.
+
+Calendar UIDs are shared across feeds and downloads. They derive from the series ID, edition key, and a description of the span or milestone. When changing a published series ID or edition key, preserve the original value in `calendarId` on that record. Set an explicit `id` on distinct spans or deadlines with the same description, and keep the calendar identity fields stable when updating dates. [iCalendar UID specification](https://datatracker.ietf.org/doc/html/rfc5545#section-3.8.4.7)
 
 ## Migration and first release
 

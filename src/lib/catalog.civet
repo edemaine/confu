@@ -1,6 +1,7 @@
 import {parse} from 'yaml'
 import {dateOf, legacyEditionLabel} from './format.civet'
 import {topicName} from './topics.civet'
+import {calendarEntryKey} from './ical.civet'
 
 files := import.meta.glob('../../data/series/*.yaml', {eager: true, query: '?raw', import: 'default'})
 
@@ -106,4 +107,12 @@ export dateIndex := -> series.flatMap (item) =>
     deadlines := (edition.deadlines ?? []).flatMap (deadline) =>
       date := dateOf(deadline.at)
       date ? [{...shared, kind: 'deadlines', date, ends: date, deadline}] : []
-    [...meetings, ...deadlines]
+    seen := new Map()
+    for entry of [...meetings, ...deadlines]
+      key := JSON.stringify([item.calendarId ?? item.id, edition.calendarId ?? edition.key, ...calendarEntryKey(entry)])
+      if existing := seen.get(key)
+        if JSON.stringify(existing) !== JSON.stringify(entry)
+          throw new Error(`Duplicate calendar entry ID at ${edition.href}. Give the distinct dates explicit ids.`)
+        continue
+      seen.set(key, entry)
+    [...seen].map(([key, entry]) => ({...entry, uid: `${encodeURIComponent(key)}@confu.org`}))
