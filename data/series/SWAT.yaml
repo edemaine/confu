@@ -717,6 +717,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SWAT.2016.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://magnusmh.is/swat16/
     counts:
       submissions:
         overall:
@@ -770,6 +773,10 @@ editions:
           affiliation: University of Utah
         - name: Therese Biedl
           affiliation: University of Waterloo
+    deadlines:
+      - milestone: submission
+        at: 2016-02-14
+        deliverable: paper
   2018:
     title: 16th Scandinavian Symposium and Workshops on Algorithm Theory (SWAT 2018)
     when:
@@ -919,6 +926,9 @@ editions:
           affiliation: University of Liverpool, UK
         - name: Meirav Zehavi
           affiliation: Ben Gurion University, Israel
+    deadlines:
+      - milestone: notification
+        at: 2024-04-02
   2026:
     title: 20th Scandinavian Symposium on Algorithm Theory (SWAT 2026)
     when:
@@ -1009,3 +1019,17 @@ editions:
           affiliation: University of Warsaw, Poland
         - name: Mor Perry
           affiliation: Academic College of Tel-Aviv-Yaffo, Israel
+    deadlines:
+      - milestone: submission
+        at: 2026-02-16
+        deliverable: abstract
+      - milestone: submission
+        at: 2026-02-20
+        deliverable: paper
+      - milestone: notification
+        at: 2026-04-10
+      - milestone: camera-ready
+        at: 2026-04-17
+      - milestone: registration
+        at: 2026-05-12
+        tier: early

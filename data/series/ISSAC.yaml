@@ -733,6 +733,9 @@ editions:
         label: Proceedings index
       - type: website
         url: https://www3.risc.jku.at/conferences/issac2004/
+      - type: source
+        label: Deadline source
+        url: https://www3.risc.jku.at/conferences/issac2004/dates.html
     counts:
       submissions:
         breakdown:
@@ -745,6 +748,10 @@ editions:
       organizing:
         - name: Josef Schicho
           role: chair
+    deadlines:
+      - milestone: registration
+        at: 2004-06-04
+        tier: early
   2005:
     title: 30th International Symposium on Symbolic and Algebraic Computation
     location: Beijing, China
@@ -897,6 +904,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2010/committees/
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: https://issac.hosting.acm.org/2010/important-dates/
     committees:
       program:
         - name: Stephen Watt
@@ -964,6 +974,12 @@ editions:
         - name: Thomas Hahn
           affiliation: München, Germany
           role: treasurer
+    deadlines:
+      - milestone: camera-ready
+        at: 2010-05-06
+      - milestone: registration
+        at: 2010-06-30
+        tier: early
   2011:
     title: 36th International Symposium on Symbolic and Algebraic Computation
     location: San Jose, California, USA
@@ -984,6 +1000,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2011/papers.html
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://issac.hosting.acm.org/2011/callforpapers.html
     counts:
       submissions:
         notes:
@@ -1062,6 +1081,13 @@ editions:
         - name: Guillaume Moroz
           affiliation: INRIA Nancy, France
           role: webmaster
+    deadlines:
+      - milestone: submission
+        at: 2011-01-08
+        deliverable: abstract
+      - milestone: submission
+        at: 2011-01-16
+        deliverable: paper
   2012:
     title: 37th International Symposium on Symbolic and Algebraic Computation
     location: Grenoble, France
@@ -1079,6 +1105,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2012/committees.html
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: https://issac.hosting.acm.org/2012/submission.html
     committees:
       program:
         - name: Mark van Hoeij
@@ -1145,6 +1174,12 @@ editions:
         - name: Pascal Giorgi
           affiliation: U. Montpellier 2, France
           role: webmaster
+    deadlines:
+      - milestone: submission
+        at: 2012-01-09
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2012-05-25
   2013:
     title: 38th International Symposium on Symbolic and Algebraic Computation
     location: Boston, Massachusetts, USA
@@ -1710,6 +1745,10 @@ editions:
         - name: Gleb Pogudin
           affiliation: New York University, USA
           role: publicity chair
+    deadlines:
+      - milestone: registration
+        at: 2018-06-04
+        tier: early
   2019:
     title: 44th International Symposium on Symbolic and Algebraic Computation
     location: Beijing, China
@@ -1894,6 +1933,17 @@ editions:
         - name: J. Maurice Rojas
           affiliation: Texas A&M University, USA
           role: poster chair
+    deadlines:
+      - milestone: submission
+        at: 2020-01-31
+        deliverable: abstract
+      - milestone: submission
+        at: 2020-02-07
+        deliverable: paper
+      - milestone: notification
+        at: 2020-06-01
+      - milestone: camera-ready
+        at: 2020-06-15
   2021:
     title: 46th International Symposium on Symbolic and Algebraic Computation
     location: Online
@@ -1990,6 +2040,17 @@ editions:
         - name: Wei Li
           affiliation: Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing, China
           role: short communications chair
+    deadlines:
+      - milestone: submission
+        at: 2021-01-29
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-02-05
+        deliverable: paper
+      - milestone: notification
+        at: 2021-04-20
+      - milestone: camera-ready
+        at: 2021-05-18
   2022:
     title: 47th International Symposium on Symbolic and Algebraic Computation
     location: Lille, France
@@ -2086,6 +2147,17 @@ editions:
         - name: Erik Postma
           affiliation: Maplesoft, Canada
           role: software presentations chair
+    deadlines:
+      - milestone: submission
+        at: 2022-02-07
+        deliverable: abstract
+      - milestone: submission
+        at: 2022-02-11
+        deliverable: paper
+      - milestone: notification
+        at: 2022-04-17
+      - milestone: camera-ready
+        at: 2022-05-15
   2023:
     title: 48th International Symposium on Symbolic and Algebraic Computation
     location: Tromsø, Norway
@@ -2180,6 +2252,17 @@ editions:
         - name: Evelyne Hubert
           affiliation: INRIA Méditerranée, France
           role: software presentations chair
+    deadlines:
+      - milestone: submission
+        at: 2023-01-31
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-02-07
+        deliverable: paper
+      - milestone: notification
+        at: 2023-04-18
+      - milestone: camera-ready
+        at: 2023-05-29
   2024:
     title: 49th International Symposium on Symbolic and Algebraic Computation
     location: Raleigh, North Carolina, USA
@@ -2364,6 +2447,9 @@ editions:
         - name: Thi Xuan Vu
           affiliation: University of Lille, France
           role: software presentations chair
+    deadlines:
+      - milestone: notification
+        at: 2025-04-23
   2026:
     title: 51st International Symposium on Symbolic and Algebraic Computation
     location: Oldenburg, Germany

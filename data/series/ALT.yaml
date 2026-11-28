@@ -355,6 +355,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 2001-05-10
+      - milestone: notification
+        at: 2001-07-01
+      - milestone: camera-ready
+        at: 2001-08-01
     when:
       start: 2001-11-25
       end: 2001-11-28
@@ -370,6 +374,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-45583-7/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.cs.tufts.edu/~roni/ALT2001/cfp.html
     counts:
       submissions:
         overall:

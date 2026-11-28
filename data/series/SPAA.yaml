@@ -1107,6 +1107,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2935764
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://spaa.acm.org/2016/call_for_papers.html
     committees:
       program:
         - name: Seth Gilbert
@@ -1143,6 +1146,14 @@ editions:
         acceptedAs:
           regular: 38
           brief-announcement: 14
+    deadlines:
+      - milestone: notification
+        at: 2016-04-20
+      - milestone: camera-ready
+        at: 2016-05-18
+      - milestone: registration
+        at: 2016-05-20
+        tier: early
   2017:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1157,6 +1168,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3087556
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://spaa.acm.org/2017/call_for_papers.html
     committees:
       program:
         - name: Mohammad Hajiaghayi
@@ -1207,6 +1221,11 @@ editions:
         acceptedAs:
           regular: 31
           brief-announcement: 14
+    deadlines:
+      - milestone: notification
+        at: 2017-04-23
+      - milestone: camera-ready
+        at: 2017-05-23
   2018:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1260,6 +1279,12 @@ editions:
             submitted: 6
         acceptedAs:
           brief-announcement: 11
+    deadlines:
+      - milestone: notification
+        at: 2018-04-18
+      - milestone: registration
+        at: 2018-06-11
+        tier: early
   2019:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1307,6 +1332,11 @@ editions:
           regular:
             submitted: 109
             accepted: 34
+    deadlines:
+      - milestone: notification
+        at: 2019-03-11
+      - milestone: camera-ready
+        at: 2019-04-21
   2020:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1321,6 +1351,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3350755
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://spaa.acm.org/2020/call_for_papers.html
     committees:
       program:
         - name: Michael Spear
@@ -1369,6 +1402,15 @@ editions:
         acceptedAs:
           regular: 41
           brief-announcement: 27
+    deadlines:
+      - milestone: submission
+        at: 2020-02-08
+        deliverable: abstract
+      - milestone: submission
+        at: 2020-02-15
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2020-05-13
   2021:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1386,6 +1428,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3409964
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://spaa.acm.org/2021/call_for_papers.html
     committees:
       program:
         - name: Yossi Azar
@@ -1421,6 +1466,17 @@ editions:
         acceptedAs:
           regular: 35
           brief-announcement: 13
+    deadlines:
+      - milestone: submission
+        at: 2021-02-08
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-02-11
+        deliverable: paper
+      - milestone: notification
+        at: 2021-04-18
+      - milestone: camera-ready
+        at: 2021-05-16
   2022:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1505,6 +1561,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3558481
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://spaa.acm.org/spaa-2023/cfp/
     counts:
       submissions:
         overall:
@@ -1556,6 +1615,17 @@ editions:
         - name: Michael Spear
         - name: Yihan Sun
         - name: Helen Xu
+    deadlines:
+      - milestone: submission
+        at: 2023-01-12
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-01-17
+        deliverable: paper
+      - milestone: notification
+        at: 2023-03-22
+      - milestone: camera-ready
+        at: 2023-04-20
   2024:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:

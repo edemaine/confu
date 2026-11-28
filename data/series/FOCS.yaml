@@ -1796,6 +1796,9 @@ editions:
         at: 2010-06-29
       - milestone: camera-ready
         at: 2010-08-07
+      - milestone: registration
+        at: 2010-09-30
+        tier: early
     when:
       start: 2010-10-23
       end: 2010-10-26
@@ -1812,6 +1815,9 @@ editions:
       - type: source
         url: https://doi.org/10.1137/140973608
         label: SIAM special-section introduction
+      - type: source
+        label: Deadline source
+        url: https://ieee-focs.org/focs2010/
     committees:
       program:
         - name: Scott Aaronson
@@ -1950,6 +1956,9 @@ editions:
         at: 2012-06-24
       - milestone: camera-ready
         at: 2012-08-15
+      - milestone: registration
+        at: 2012-09-27
+        tier: early
     when:
       start: 2012-10-20
       end: 2012-10-23
@@ -1969,6 +1978,9 @@ editions:
       - type: source
         url: https://doi.org/10.1109/FOCS.2012.6
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ieee-focs.org/focs2012/
     counts:
       submissions:
         overall:
@@ -2071,6 +2083,9 @@ editions:
       - type: source
         url: https://doi.org/10.1109/FOCS.2014.7
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ieee-focs.org/focs2014/cfp.html
     counts:
       submissions:
         overall:
@@ -2102,6 +2117,10 @@ editions:
         - name: Brent Waters
         - name: Ryan Williams
         - name: David Woodruff
+    deadlines:
+      - milestone: registration
+        at: 2014-09-22
+        tier: early
   2015:
     title: 56th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -2172,6 +2191,12 @@ editions:
       - type: source
         url: https://doi.org/10.1109/FOCS.2016.7
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ieee-focs.org/focs2016/
+      - type: source
+        label: Deadline source
+        url: https://ieee-focs.org/focs2016/cfp.html
     counts:
       submissions:
         overall:
@@ -2205,6 +2230,12 @@ editions:
         - name: Ola Svensson
         - name: Thomas Vidick
         - name: Daniel Wichs
+    deadlines:
+      - milestone: notification
+        at: 2016-06-24
+      - milestone: registration
+        at: 2016-09-17
+        tier: early
   2017:
     title: 58th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -2224,6 +2255,9 @@ editions:
       - type: source
         url: https://ieee-focs.org/FOCS-2017-Papers/3464z015.pdf
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://ieee-focs.org/focs2017/cfp.htm
     counts:
       submissions:
         overall:
@@ -2275,6 +2309,9 @@ editions:
           affiliation: Columbia University
         - name: Amir Yehudayoff
           affiliation: Technion
+    deadlines:
+      - milestone: notification
+        at: 2017-07-01
   2018:
     title: 59th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -2575,6 +2612,8 @@ editions:
       - milestone: submission
         at: 2022-04-04T23:59:00Z
         deliverable: paper
+      - milestone: notification
+        at: 2022-07-04
     when:
       start: 2022-10-31
       end: 2022-11-03
@@ -2594,6 +2633,9 @@ editions:
         label: Program committee
       - type: submission
         url: https://focs22.hotcrp.com/
+      - type: source
+        label: Deadline source
+        url: https://ieee-focs.org/focs2022/cfp.html
     counts:
       submissions:
         overall:

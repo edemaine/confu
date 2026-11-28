@@ -709,6 +709,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-45459-5/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.inf.u-szeged.hu/~csl06/callfor.php
     counts:
       submissions:
         overall:
@@ -756,6 +759,11 @@ editions:
           affiliation: Cachan
         - name: Alex Simpson
           affiliation: Edinburgh
+    deadlines:
+      - milestone: notification
+        at: 2006-06-12
+      - milestone: camera-ready
+        at: 2006-07-03
   2007:
     title: 16th EACSL Annual Conference on Computer Science Logic
     when:
@@ -1779,6 +1787,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CSL.2022.0
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://csl2022.uni-goettingen.de/
     counts:
       submissions:
         overall:
@@ -1838,6 +1849,17 @@ editions:
           affiliation: Salzburg, Austria
         - name: Linda Brown Westrick
           affiliation: Connecticut, US
+    deadlines:
+      - milestone: submission
+        at: 2021-07-05
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-07-12
+        deliverable: paper
+      - milestone: notification
+        at: 2021-09-30
+      - milestone: camera-ready
+        at: 2021-10-29
   2023:
     title: 31st EACSL Annual Conference on Computer Science Logic
     when:
@@ -1914,6 +1936,9 @@ editions:
           affiliation: Aalborg University, Denmark
         - name: Yoni Zohar
           affiliation: Bar Ilan University, Israel
+    deadlines:
+      - milestone: notification
+        at: 2022-09-30
   2024:
     title: 32nd EACSL Annual Conference on Computer Science Logic
     when:
@@ -2199,6 +2224,17 @@ editions:
           affiliation: University College London, UK
         - name: Margherita Zorzi
           affiliation: University of Verona, Italy
+    deadlines:
+      - milestone: submission
+        at: 2025-07-15
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-07-21
+        deliverable: paper
+      - milestone: notification
+        at: 2025-10-14
+      - milestone: camera-ready
+        at: 2025-11-30
   2027:
     title: 35th EACSL Annual Conference on Computer Science Logic
     when:

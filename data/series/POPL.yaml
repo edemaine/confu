@@ -792,6 +792,9 @@ editions:
       - type: website
         url: http://www.cs.princeton.edu/~dpw/popl/05/
         label: Archived conference website
+      - type: source
+        label: Deadline source
+        url: https://www.cs.princeton.edu/~dpw/popl/05/cfp.htm
     counts:
       submissions:
         overall:
@@ -844,6 +847,14 @@ editions:
           affiliation: Yale University, USA
         - name: Henny Sipma
           affiliation: Stanford University, USA
+    deadlines:
+      - milestone: submission
+        at: 2004-07-09
+        deliverable: paper
+      - milestone: notification
+        at: 2004-09-20
+      - milestone: camera-ready
+        at: 2004-11-01
   2006:
     when:
       start: 2006-01-11
@@ -856,6 +867,9 @@ editions:
       - type: website
         url: http://www.cs.princeton.edu/~dpw/popl/06/
         label: Archived conference website
+      - type: source
+        label: Deadline source
+        url: https://www.cs.princeton.edu/~dpw/popl/06/cfp.html
     counts:
       submissions:
         overall:
@@ -906,6 +920,9 @@ editions:
           affiliation: University of Pennsylvania
         - name: Hongwei Xi
           affiliation: Boston University
+    deadlines:
+      - milestone: notification
+        at: 2005-09-26
   2007:
     when:
       start: 2007-01-17
@@ -918,6 +935,9 @@ editions:
       - type: website
         url: http://www.cs.ucsd.edu/popl/07/
         label: Archived conference website
+      - type: source
+        label: Deadline source
+        url: https://cseweb.ucsd.edu//conferences/popl/07/
     counts:
       submissions:
         overall:
@@ -974,6 +994,11 @@ editions:
           affiliation: SRI International, USA
         - name: David Walker
           affiliation: Princeton, USA
+    deadlines:
+      - milestone: notification
+        at: 2006-09-23
+      - milestone: camera-ready
+        at: 2006-10-26
   2008:
     when:
       start: 2008-01-10
@@ -986,6 +1011,9 @@ editions:
       - type: website
         url: http://www.cs.ucsd.edu/popl/08/
         label: Archived conference website
+      - type: source
+        label: Deadline source
+        url: https://cseweb.ucsd.edu//conferences/popl/08/
     counts:
       submissions:
         overall:
@@ -1042,6 +1070,10 @@ editions:
           affiliation: Imperial College London
         - name: Steve Zdancewic
           affiliation: University of Pennsylvania
+    deadlines:
+      - milestone: registration
+        at: 2007-12-13
+        tier: early
   2009:
     when:
       start: 2009-01-21
@@ -1386,6 +1418,12 @@ editions:
           affiliation: Uppsala University, Sweden
         - name: Kwangkeun Yi
           affiliation: Seoul National University, Korea
+    deadlines:
+      - milestone: camera-ready
+        at: 2012-10-29
+      - milestone: registration
+        at: 2012-12-31
+        tier: early
   2014:
     when:
       start: 2014-01-22
@@ -1456,6 +1494,15 @@ editions:
           affiliation: New York University, USA
         - name: Elena Zucca
           affiliation: University of Genoa, Italy
+    deadlines:
+      - milestone: submission
+        at: 2013-07-12
+        deliverable: paper
+      - milestone: notification
+        at: 2013-10-02
+      - milestone: registration
+        at: 2013-12-31
+        tier: early
   2015:
     when:
       start: 2015-01-15
@@ -1468,6 +1515,9 @@ editions:
       - type: website
         url: http://popl.mpi-sws.org/2015/
         label: Archived conference website
+      - type: source
+        label: Deadline source
+        url: https://popl.mpi-sws.org/2015/cfp.html
     counts:
       submissions:
         overall:
@@ -1538,6 +1588,11 @@ editions:
           affiliation: Microsoft Research, India
         - name: Greta Yorsh
           affiliation: Queen Mary University of London, UK
+    deadlines:
+      - milestone: notification
+        at: 2014-09-30
+      - milestone: camera-ready
+        at: 2014-10-28
   2016:
     when:
       start: 2016-01-20
@@ -1616,6 +1671,10 @@ editions:
           affiliation: SRI International, USA
         - name: Emina Torlak
           affiliation: University of Washington, Seattle, USA
+    deadlines:
+      - milestone: registration
+        at: 2015-12-11
+        tier: early
   2017:
     when:
       start: 2017-01-18

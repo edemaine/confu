@@ -491,6 +491,8 @@ editions:
         previous:
           - at: 2019-04-30
             reason: extended
+      - milestone: notification
+        at: 2019-05-06
       - milestone: registration
         at: 2019-06-30
         tier: early
@@ -684,6 +686,9 @@ editions:
       - type: program
         url: https://iuuk.mff.cuni.cz/events/conferences/eurocomb23/program.html
         label: Conference program
+      - type: source
+        label: Deadline source
+        url: https://iuuk.mff.cuni.cz/events/conferences/eurocomb23/submission.html
     counts:
       submissions:
         acceptedAs:
@@ -768,6 +773,20 @@ editions:
           role: cochair
         - name: Milena Zeithamlová
           affiliation: Action M
+    deadlines:
+      - milestone: submission
+        at: 2023-03-21
+        deliverable: abstract
+      - milestone: notification
+        at: 2023-05-06
+      - milestone: camera-ready
+        at: 2023-05-30
+      - milestone: registration
+        at: 2023-06-13
+        tier: early
+      - milestone: registration
+        at: 2023-08-23
+        tier: late
   2025:
     title: 13th European Conference on Combinatorics, Graph Theory and Applications
     when:

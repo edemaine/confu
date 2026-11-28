@@ -90,6 +90,10 @@ editions:
     when:
       start: 1998-07-27
       end: 1998-07-30
+    deadlines:
+      - milestone: registration
+        at: 1998-04-22
+        tier: early
   1999:
     location: Perth, Australia
     acronym: AWOCA
@@ -654,6 +658,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-45278-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://iwoca2013.univ-rouen.fr/index.php?r=3
     counts:
       submissions:
         overall:
@@ -711,6 +718,10 @@ editions:
         - name: Koichi Wada
         - name: Sue Whitesides
         - name: Christos Zaroliagis
+    deadlines:
+      - milestone: registration
+        at: 2013-06-14
+        tier: early
   2014:
     when:
       start: 2014-10-15
@@ -1171,6 +1182,14 @@ editions:
         - name: Walter Unger
         - name: Przemysław Uznański
         - name: Yukiko Yamauchi
+    deadlines:
+      - milestone: submission
+        at: 2020-02-01
+        deliverable: paper
+      - milestone: notification
+        at: 2020-03-09
+      - milestone: camera-ready
+        at: 2020-03-25
   2021:
     when:
       start: 2021-07-05
@@ -1372,6 +1391,11 @@ editions:
         - name: Christos Zaroliagis
         - name: Guochuan Zhang
         - name: Louxin Zhang
+    deadlines:
+      - milestone: notification
+        at: 2023-03-27
+      - milestone: camera-ready
+        at: 2023-04-10
   2024:
     when:
       start: 2024-07-01
@@ -1391,6 +1415,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-63021-7/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://iwoca2024.di.unisa.it/
     counts:
       submissions:
         overall:
@@ -1445,6 +1472,11 @@ editions:
         - name: Jukka Suomela
         - name: Michal Wlodarczyk
         - name: Meirav Zehavi
+    deadlines:
+      - milestone: notification
+        at: 2024-04-15
+      - milestone: camera-ready
+        at: 2024-05-01
   2025:
     when:
       start: 2025-07-21

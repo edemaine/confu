@@ -102,6 +102,14 @@ editions:
         breakdown:
           - label: papers in the proceedings
             count: 6
+    deadlines:
+      - milestone: submission
+        at: 2003-06-05
+        deliverable: paper
+      - milestone: notification
+        at: 2003-06-20
+      - milestone: camera-ready
+        at: 2003-07-05
   2004:
     title: 4th Workshop on Algorithmic Methods and Models for Optimization of Railways
     when:
@@ -422,6 +430,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2011.i
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://atmos2011.mpi-inf.mpg.de/
     counts:
       submissions:
         overall:
@@ -443,6 +454,11 @@ editions:
         - name: Martin Skutella
         - name: Sebastian Stiller
         - name: Peter Widmayer
+    deadlines:
+      - milestone: notification
+        at: 2011-07-29
+      - milestone: camera-ready
+        at: 2011-08-26
   2012:
     title: 12th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -836,6 +852,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2021.0
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://algo2021.tecnico.ulisboa.pt/ATMOS2021/index.html
     counts:
       submissions:
         overall:
@@ -867,6 +886,12 @@ editions:
         - name: Fernando Ordoñez
         - name: Federico Perea
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2021-07-04
+        deliverable: paper
+      - milestone: notification
+        at: 2021-07-30
   2022:
     title: 22nd Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:

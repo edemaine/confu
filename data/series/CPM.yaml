@@ -1492,6 +1492,9 @@ editions:
         label: Proceedings preface
       - type: website
         url: http://cpm2017.mimuw.edu.pl/
+      - type: source
+        label: Deadline source
+        url: https://cpm2017.mimuw.edu.pl/call/
     counts:
       submissions:
         overall:
@@ -1545,6 +1548,11 @@ editions:
           affiliation: Paris Diderot University, France
         - name: Gabriel Valiente
           affiliation: Technical University of Catalonia, Spain
+    deadlines:
+      - milestone: notification
+        at: 2017-03-23
+      - milestone: camera-ready
+        at: 2017-04-13
   2018:
     title: 29th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1775,6 +1783,11 @@ editions:
         - name: Sharma Thankachan
         - name: Przemysław Uznański
         - name: Tomasz Waleń
+    deadlines:
+      - milestone: notification
+        at: 2020-04-11
+      - milestone: camera-ready
+        at: 2020-04-20
   2021:
     title: 32nd Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1794,6 +1807,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol191-cpm2021/LIPIcs.CPM.2021.0/LIPIcs.CPM.2021.0.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://cpm2021.ii.uni.wroc.pl/cfp.shtml
     counts:
       submissions:
         overall:
@@ -1829,6 +1845,11 @@ editions:
           role: co-chair
         - name: Yasuo Tabei
         - name: Tomasz Waleń
+    deadlines:
+      - milestone: notification
+        at: 2021-03-29
+      - milestone: camera-ready
+        at: 2021-04-12
   2022:
     title: 33rd Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1877,6 +1898,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol259-cpm2023/LIPIcs.CPM.2023.0/LIPIcs.CPM.2023.0.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ligm.univ-eiffel.fr/~juge/cpm2023/cfp.html
     counts:
       submissions:
         overall:
@@ -1918,6 +1942,12 @@ editions:
         - name: Oren Weimann
         - name: Petra Wolf
         - name: Wiktor Zuba
+    deadlines:
+      - milestone: submission
+        at: 2023-01-27
+        deliverable: paper
+      - milestone: notification
+        at: 2023-03-27
   2024:
     title: 35th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1981,6 +2011,9 @@ editions:
           role: co-chair
         - name: Simon J. Puglisi
           role: co-chair
+    deadlines:
+      - milestone: notification
+        at: 2024-04-10
   2025:
     title: 36th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -2133,6 +2166,10 @@ editions:
           affiliation: University of Helsinki, Finland
         - name: Simon Rumle Tarnow
           affiliation: Technical University of Denmark, Denmark
+    deadlines:
+      - milestone: registration
+        at: 2026-05-12
+        tier: early
   2027:
     title: 38th Annual Symposium on Combinatorial Pattern Matching
     deadlines:

@@ -390,6 +390,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-662-53354-3/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sagt16.csc.liv.ac.uk/dates.php
     counts:
       submissions:
         overall:
@@ -430,6 +433,10 @@ editions:
         - name: Alexander Skopalik
         - name: Eric Sodomka
         - name: Orestis Telelis
+    deadlines:
+      - milestone: submission
+        at: 2016-05-13
+        deliverable: paper
   2017:
     title: 10th International Symposium on Algorithmic Game Theory
     when:
@@ -562,6 +569,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-30473-7/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://corelab.ntua.gr/sagt2019/index.php
     counts:
       submissions:
         overall:
@@ -599,6 +609,14 @@ editions:
         - name: Christos Tzamos
         - name: Carmine Ventre
         - name: Rakesh Vohra
+    deadlines:
+      - milestone: submission
+        at: 2019-05-10
+        deliverable: paper
+      - milestone: notification
+        at: 2019-07-01
+      - milestone: camera-ready
+        at: 2019-07-18
   2020:
     title: 13th International Symposium on Algorithmic Game Theory
     when:
@@ -788,6 +806,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-43254-5/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.royalholloway.ac.uk/research-and-education/subjects/computer-science/sagt-2023/
     counts:
       submissions:
         overall:
@@ -842,6 +863,11 @@ editions:
         - name: Edith Elkind
         - name: Vasilis Gkatzelis
         - name: Brendan Lucier
+    deadlines:
+      - milestone: notification
+        at: 2023-07-01
+      - milestone: camera-ready
+        at: 2023-07-15
   2024:
     title: 17th International Symposium on Algorithmic Game Theory
     when:
@@ -859,6 +885,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-71033-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.cwi.nl/en/research/networks-and-optimization/events/sagt-2024/
     counts:
       submissions:
         overall:
@@ -908,6 +937,12 @@ editions:
           role: chair
         - name: Adrian Vetta
         - name: Anaëlle Wilczynski
+    deadlines:
+      - milestone: submission
+        at: 2024-05-22
+        deliverable: abstract
+      - milestone: notification
+        at: 2024-07-05
   2025:
     title: 18th International Symposium on Algorithmic Game Theory
     when:

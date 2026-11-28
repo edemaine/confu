@@ -646,6 +646,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3589334
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www2024.thewebconf.org/calls/research-tracks/
     counts:
       submissions:
         by-track:
@@ -661,6 +664,9 @@ editions:
           role: chair
         - name: Hady W. Lauw
           role: chair
+    deadlines:
+      - milestone: notification
+        at: 2024-02-01
   2025:
     when:
       start: 2025-04-28
@@ -718,6 +724,9 @@ editions:
         label: Proceedings front matter
       - url: https://www2026.thewebconf.org/
         type: website
+      - type: cfp
+        label: Call for research papers
+        url: https://www2026.thewebconf.org/calls/research-tracks.html
     counts:
       submissions:
         by-track:
@@ -739,6 +748,17 @@ editions:
           role: chair
         - name: Emine Yilmaz
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2025-09-30
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-10-07
+        deliverable: paper
+      - milestone: notification
+        at: 2026-01-13
+      - milestone: camera-ready
+        at: 2026-01-25
   2027:
     when:
       start: 2027-05-10
@@ -753,6 +773,9 @@ editions:
       - type: source
         url: https://www2027.thewebconf.org/research-track-chairs/
         label: Research track chairs
+      - type: cfp
+        label: Call for research papers
+        url: https://www2027.thewebconf.org/research-track-papers/
     committees:
       program:
         - name: Luca Rossetto
@@ -882,3 +905,40 @@ editions:
           affiliation: University of Konstanz, Germany
           role: track chair
           track: Artifact Badging
+    deadlines:
+      - milestone: submission
+        at: 2026-10-18
+        deliverable: abstract
+        tracks:
+          - Long papers
+      - milestone: submission
+        at: 2026-10-25
+        deliverable: paper
+        tracks:
+          - Long papers
+      - milestone: submission
+        at: 2026-11-09
+        deliverable: abstract
+        tracks:
+          - Short papers
+      - milestone: submission
+        at: 2026-11-16
+        deliverable: paper
+        tracks:
+          - Short papers
+      - milestone: notification
+        at: 2027-01-04
+        tracks:
+          - Long papers
+      - milestone: notification
+        at: 2027-01-04
+        tracks:
+          - Short papers
+      - milestone: camera-ready
+        at: 2027-01-31
+        tracks:
+          - Long papers
+      - milestone: camera-ready
+        at: 2027-01-31
+        tracks:
+          - Short papers

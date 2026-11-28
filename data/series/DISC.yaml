@@ -635,6 +635,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-30186-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://disc.epfl.ch/
     counts:
       submissions:
         by-track:
@@ -663,6 +666,11 @@ editions:
         - name: Philippas Tsigas
         - name: Paul Vitányi
         - name: Roman Vitenberg
+    deadlines:
+      - milestone: notification
+        at: 2004-07-05
+      - milestone: camera-ready
+        at: 2004-08-01
   2005:
     title: International Symposium on Distributed Computing
     when:
@@ -1044,6 +1052,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-41527-2/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/mirrors/disc2013/
     counts:
       submissions:
         by-track:
@@ -1078,6 +1089,12 @@ editions:
         - name: Corentin Travers
         - name: Jennifer Welch
         - name: Masafumi Yamashita
+    deadlines:
+      - milestone: notification
+        at: 2013-07-14
+      - milestone: registration
+        at: 2013-09-11
+        tier: early
   2014:
     title: International Symposium on Distributed Computing
     when:
@@ -1092,6 +1109,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-662-45174-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/mirrors/disc2014/
     counts:
       submissions:
         by-track:
@@ -1133,6 +1153,17 @@ editions:
         - name: Boaz Patt-Shamir
         - name: Jukka Suomela
         - name: Sébastien Tixeuil
+    deadlines:
+      - milestone: submission
+        at: 2014-05-14
+        deliverable: abstract
+      - milestone: submission
+        at: 2014-05-18
+        deliverable: paper
+      - milestone: notification
+        at: 2014-07-12
+      - milestone: camera-ready
+        at: 2014-08-05
   2015:
     title: International Symposium on Distributed Computing
     when:
@@ -1549,6 +1580,9 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2021.0
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/mirrors/disc2021/call-for-papers/index.html
     counts:
       submissions:
         overall:
@@ -1593,6 +1627,15 @@ editions:
         - name: Jennifer Welch
         - name: Maxwell Young
         - name: Leqi Zhu
+    deadlines:
+      - milestone: notification
+        at: 2021-07-23
+        tracks:
+          - Regular papers
+      - milestone: notification
+        at: 2021-07-30
+      - milestone: camera-ready
+        at: 2021-08-06
   2022:
     title: 36th International Symposium on Distributed Computing
     when:
@@ -1607,6 +1650,9 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2022.0
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/mirrors/disc2022/
     counts:
       submissions:
         by-track:
@@ -1655,6 +1701,15 @@ editions:
         - name: Jukka Suomela
         - name: Yukiko Yamauchi
         - name: Haifeng Yu
+    deadlines:
+      - milestone: notification
+        at: 2022-07-25
+        tracks:
+          - Regular papers
+      - milestone: notification
+        at: 2022-07-25
+      - milestone: camera-ready
+        at: 2022-08-22
   2023:
     title: 37th International Symposium on Distributed Computing
     when:
@@ -1669,6 +1724,9 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2023.0
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/disc2023/call-for-papers/
     counts:
       submissions:
         by-track:
@@ -1711,6 +1769,9 @@ editions:
         - name: Tania Lorido Botran
         - name: Wojciech Golab
         - name: Zarko Milosevic
+    deadlines:
+      - milestone: camera-ready
+        at: 2023-08-08
   2024:
     title: 38th International Symposium on Distributed Computing
     when:
@@ -1725,6 +1786,9 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2024.0
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/disc2024/call-for-papers/
     counts:
       submissions:
         by-track:
@@ -1778,6 +1842,14 @@ editions:
         - name: Jukka Suomela
         - name: Marko Vukolic
         - name: Leqi Zhu
+    deadlines:
+      - milestone: submission
+        at: 2024-05-14
+        deliverable: paper
+      - milestone: notification
+        at: 2024-08-02
+      - milestone: camera-ready
+        at: 2024-08-22
   2025:
     title: 39th International Symposium on Distributed Computing
     when:
@@ -1792,6 +1864,9 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2025.0
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/disc2025/call-for-papers/
     counts:
       submissions:
         by-track:
@@ -1849,6 +1924,12 @@ editions:
         - name: Xiaoming Sun
         - name: Michelle Yeo
         - name: Luca Zanolini
+    deadlines:
+      - milestone: submission
+        at: 2025-05-23
+        deliverable: paper
+      - milestone: notification
+        at: 2025-08-07
   2026:
     title: 40th International Symposium on Distributed Computing
     when:
@@ -1863,6 +1944,9 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2026.0
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/disc2026/call-for-papers/
     counts:
       submissions:
         by-track:
@@ -1919,3 +2003,9 @@ editions:
         - name: Philipp Woelfel
         - name: Michelle Yeo
         - name: Leqi Zhu
+    deadlines:
+      - milestone: submission
+        at: 2026-06-01
+        deliverable: paper
+      - milestone: notification
+        at: 2026-08-05

@@ -264,6 +264,9 @@ editions:
         label: Paper committee
       - type: proceedings
         url: https://research.chalmers.se/publication/504188/file/504188_Fulltext.pdf
+      - type: cfp
+        label: Call for research papers
+        url: https://www.architecturalgeometry.org/aag18/important-dates-2/
     counts:
       submissions:
         notes:
@@ -433,6 +436,10 @@ editions:
           role: coordinator
         - name: Erica Hörteborn
           role: coordinator
+    deadlines:
+      - milestone: submission
+        at: 2018-04-23
+        deliverable: paper
   2020:
     title: 7th Advances in Architectural Geometry
     when:
@@ -538,6 +545,9 @@ editions:
       - type: source
         url: https://www.aag2025.com/org-committee
         label: Organizing committee
+      - type: cfp
+        label: Call for Papers with extension
+        url: https://www.aag2025.com/call-for-papers
     counts:
       submissions:
         notes:
@@ -755,6 +765,29 @@ editions:
       - type: after
         series: SCF
         edition: 2025
+    deadlines:
+      - milestone: submission
+        at: 2025-06-01
+        deliverable: proposal
+        tracks:
+          - Workshops
+      - milestone: submission
+        at: 2025-07-01
+        deliverable: paper
+        previous:
+          - at: 2025-06-15
+            reason: extended
+      - milestone: notification
+        at: 2025-07-01
+        tracks:
+          - Workshops
+      - milestone: notification
+        at: 2025-08-15
+      - milestone: registration
+        at: 2025-09-30
+        tier: early
+      - milestone: registration
+        at: 2025-11-07
   2027:
     title: 10th Advances in Architectural Geometry
     when:

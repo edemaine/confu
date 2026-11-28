@@ -2077,6 +2077,9 @@ editions:
         label: Archived website
       - type: proceedings
         url: https://dmtcs.episciences.org/volumes/263
+      - type: source
+        label: Deadline source
+        url: https://fpsac-archive.github.io/FPSAC12/SITE2012/dates.html
     counts:
       submissions:
         notes:
@@ -2141,6 +2144,10 @@ editions:
           affiliation: National Defense Academy, Japan
         - name: Sho Matsumoto
           affiliation: Nagoya University, Japan
+    deadlines:
+      - milestone: registration
+        at: 2012-04-30
+        tier: early
   2013:
     title: 25th International Conference on Formal Power Series and Algebraic Combinatorics
     when:
@@ -2886,6 +2893,9 @@ editions:
       - type: source
         url: https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2019/s82Bpreface.html
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://fpsac2019.fmf.uni-lj.si/important_dates/index.html
     counts:
       submissions:
         notes:
@@ -2987,6 +2997,13 @@ editions:
           affiliation: University of Ljubljana & IMFM, Slovenia
         - name: Ole Warnaar (executive committee contact)
           affiliation: The University of Queensland
+    deadlines:
+      - milestone: submission
+        at: 2019-04-01
+        deliverable: abstract
+      - milestone: registration
+        at: 2019-05-15
+        tier: early
   2020:
     title: 32nd International Conference on Formal Power Series and Algebraic Combinatorics
     when:

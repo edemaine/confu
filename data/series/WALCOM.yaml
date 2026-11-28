@@ -858,6 +858,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-981-96-2845-2/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://tcsuestc.com/walcom2025/
     counts:
       submissions:
         overall:
@@ -899,6 +902,10 @@ editions:
         - name: Meirav Zehavi
         - name: Chihao Zhang
         - name: Jialin Zhang
+    deadlines:
+      - milestone: submission
+        at: 2024-09-22
+        deliverable: paper
   2026:
     when:
       start: 2026-03-04
@@ -913,6 +920,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-981-95-7127-7/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        label: Call for research papers
+        url: https://mozart.diei.unipg.it/walcom2026/CfP-Walcom2026.pdf
     counts:
       submissions:
         overall:
@@ -952,6 +962,14 @@ editions:
         - name: Ryuhei Uehara
         - name: Mingyu Xiao
         - name: Meirav Zehavi
+    deadlines:
+      - milestone: submission
+        at: 2025-09-21
+        deliverable: paper
+      - milestone: notification
+        at: 2025-11-07
+      - milestone: camera-ready
+        at: 2025-11-19
   2027:
     when:
       start: 2027-03-24
@@ -964,6 +982,9 @@ editions:
       - type: source
         url: https://sites.google.com/gapps.ntnu.edu.tw/walcom2027/call-for-papers
         label: Program committee
+      - type: cfp
+        label: Call for research papers
+        url: https://sites.google.com/gapps.ntnu.edu.tw/walcom2027
     committees:
       program:
         - name: Reyan Ahmed
@@ -1027,3 +1048,11 @@ editions:
           role: cochair
         - name: Mingyu Xiao
           affiliation: University of Electronic Science and Technology of China, China
+    deadlines:
+      - milestone: submission
+        at: 2026-09-21
+        deliverable: paper
+      - milestone: notification
+        at: 2026-11-09
+      - milestone: camera-ready
+        at: 2026-11-28

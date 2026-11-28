@@ -3209,6 +3209,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2024.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://easychair.org/cfp/mfcs2024
     counts:
       submissions:
         overall:
@@ -3308,6 +3311,12 @@ editions:
           affiliation: University of Salerno
         - name: Igor Walukiewicz
           affiliation: LaBRI, Université de Bordeaux
+    deadlines:
+      - milestone: submission
+        at: 2024-04-26
+        deliverable: paper
+      - milestone: notification
+        at: 2024-06-24
   2025:
     title: 50th International Symposium on Mathematical Foundations of Computer Science
     when:
@@ -3322,6 +3331,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2025.0
         label: Proceedings preface
+      - type: cfp
+        label: Call for research papers
+        url: https://mfcs2025.mimuw.edu.pl/
     counts:
       submissions:
         overall:
@@ -3403,6 +3415,17 @@ editions:
           affiliation: Max Planck Institute for Software Systems
         - name: Anna Zych-Pawlewicz
           affiliation: University of Warsaw
+    deadlines:
+      - milestone: submission
+        at: 2025-04-18
+        deliverable: paper
+      - milestone: notification
+        at: 2025-06-20
+      - milestone: camera-ready
+        at: 2025-07-01
+      - milestone: registration
+        at: 2025-07-18
+        tier: early
   2026:
     title: 51st International Symposium on Mathematical Foundations of Computer Science
     deadlines:

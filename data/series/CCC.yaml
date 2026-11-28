@@ -675,6 +675,8 @@ editions:
     deadlines:
       - milestone: submission
         at: 2003-11-26T23:59:00-05:00
+      - milestone: notification
+        at: 2004-02-13
     when:
       start: 2004-06-21
       end: 2004-06-24
@@ -1002,6 +1004,9 @@ editions:
         at: 2009-04-07
       - milestone: camera-ready
         at: 2009-05-06
+      - milestone: registration
+        at: 2009-05-31
+        tier: early
     when:
       start: 2009-07-15
       end: 2009-07-18
@@ -1251,6 +1256,12 @@ editions:
         overall:
           submitted: 119
           accepted: 34
+    deadlines:
+      - milestone: notification
+        at: 2012-02-17
+      - milestone: registration
+        at: 2012-05-20
+        tier: early
   2013:
     title: 28th IEEE Conference on Computational Complexity
     location: Stanford, California, USA
@@ -1844,6 +1855,10 @@ editions:
         overall:
           submitted: 74
           accepted: 36
+    deadlines:
+      - milestone: registration
+        at: 2023-06-16
+        tier: early
   2024:
     title: 39th Computational Complexity Conference
     location: Ann Arbor, Michigan, USA
@@ -1958,6 +1973,10 @@ editions:
         overall:
           submitted: 91
           accepted: 36
+    deadlines:
+      - milestone: submission
+        at: 2025-02-07
+        deliverable: paper
   2026:
     title: 41st Computational Complexity Conference
     location: Lisbon, Portugal
@@ -2016,6 +2035,10 @@ editions:
         overall:
           submitted: 124
           accepted: 42
+    deadlines:
+      - milestone: submission
+        at: 2026-02-06
+        deliverable: paper
   2027:
     title: 42nd Computational Complexity Conference
     location: Seattle, Washington, USA

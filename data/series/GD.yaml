@@ -1482,22 +1482,25 @@ editions:
         at: 2018-06-12T23:59:00-07:00
         notes:
           - minor updates
+      - milestone: notification
+        at: 2018-07-20
+        deliverable: paper
       - milestone: submission
         at: 2018-08-12T23:59:00-07:00
         deliverable: poster
+      - milestone: notification
+        at: 2018-08-24
+        deliverable: poster
+      - milestone: registration
+        at: 2018-08-28
+        tier: early
+      - milestone: camera-ready
+        at: 2018-09-03
       - milestone: submission
         id: alternate-submission
         at: 2018-09-15T23:59:00-07:00
         notes:
           - contest
-      - milestone: notification
-        at: 2018-07-20
-        deliverable: paper
-      - milestone: notification
-        at: 2018-08-24
-        deliverable: poster
-      - milestone: camera-ready
-        at: 2018-09-03
     when:
       start: 2018-09-26
       end: 2018-09-28
@@ -1510,6 +1513,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-04414-5/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://dccg.upc.edu/gd2018/index.php/important-dates/
     counts:
       submissions:
         overall:
@@ -2075,6 +2081,10 @@ editions:
           affiliation: TU Eindhoven
         - name: Tatiana von Landesberger
           affiliation: Universität zu Köln
+    deadlines:
+      - milestone: submission
+        at: 2026-05-06
+        deliverable: abstract
   2027:
     title: 35th International Symposium on Graph Drawing and Network Visualization
     when:
