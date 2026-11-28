@@ -1409,6 +1409,12 @@ editions:
       - milestone: submission
         at: 2023-09-03
         deliverable: abstract
+        previous:
+          - at: 2023-08-27
+            reason: extended
+      - milestone: registration
+        at: 2023-09-08
+        tier: regular
   2024:
     title: 26th Japan Conference on Discrete and Computational Geometry, Graphs, and Games
     when:
@@ -1435,6 +1441,9 @@ editions:
       - type: source
         url: https://drive.google.com/file/d/1scCXdXG1uVfir49eEw5OVvfdXoCbUONX/view?usp=sharing
         label: Conference abstracts
+      - type: source
+        label: Important dates
+        url: https://sites.google.com/view/jcdcg2024/important-dates
     committees:
       program:
         - name: Shinya Fujita
@@ -1458,6 +1467,17 @@ editions:
           special-issue:
             submitted: 28
             accepted: 18
+    deadlines:
+      - milestone: submission
+        at: 2024-06-17
+        deliverable: presentation
+      - milestone: notification
+        at: 2024-07-05
+      - milestone: camera-ready
+        at: 2024-07-27
+      - milestone: registration
+        at: 2024-09-05
+        tier: regular
   2025:
     title: 27th China-Japan Conference on Discrete and Computational Geometry, Graphs, and Games
     acronym: CJCDCG^3
@@ -1477,6 +1497,9 @@ editions:
       - type: source
         url: https://sokoban.cn/yang/cjcdcggg2025/accepted_talks.php
         label: Accepted talks
+      - type: source
+        label: Post-conference proceedings call
+        url: https://sokoban.cn/yang/cjcdcggg2025/proceedings.php
     counts:
       submissions:
         by-track:
@@ -1560,6 +1583,39 @@ editions:
           affiliation: Guangdong University of Foreign Studies, China
         - name: Zixin Zhao
           affiliation: Guangdong University of Foreign Studies, China
+    deadlines:
+      - milestone: submission
+        at: 2025-06-26T23:59:00-12:00
+        deliverable: presentation
+        previous:
+          - at: 2025-06-23
+            reason: extended
+      - milestone: notification
+        at: 2025-07-12
+        previous:
+          - at: 2025-07-10
+            reason: extended
+      - milestone: camera-ready
+        at: 2025-07-20
+        notes:
+          - Revision deadline for accepted presentation abstracts
+      - milestone: registration
+        at: 2025-08-20
+        tier: early
+      - milestone: registration
+        at: 2025-09-10
+        tier: regular
+      - milestone: submission
+        at: 2026-02-02
+        deliverable: paper
+        previous:
+          - at: 2025-11-30
+            reason: extended
+          - at: 2026-01-30
+            reason: extended
+        notes:
+          - Full paper for the independently reviewed post-conference proceedings
+          - 10 a.m. per the organizers, time zone unspecified
   2026:
     title: 28th Japan Conference on Discrete and Computational Geometry, Graphs, and Games
     deadlines:

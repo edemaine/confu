@@ -2297,6 +2297,13 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2022
       - type: proceedings
         url: https://cccg.ca/proceedings/2022/CCCG2022.pdf
+      - type: website
+        url: https://www.torontomu.ca/canadian-conference-computational-geometry-2022/
+      - type: source
+        label: Important dates
+        url: https://www.torontomu.ca/canadian-conference-computational-geometry-2022/submission/
+      - type: cfp
+        url: https://easychair.org/cfp/CCCG2022
     counts:
       submissions:
         overall:
@@ -2354,6 +2361,23 @@ editions:
           affiliation: University of Utah
         - name: Sue Whitesides
           affiliation: University of Victoria
+    deadlines:
+      - milestone: submission
+        at: 2022-05-06T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2022-05-01T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2022-06-20T23:59:00-12:00
+        previous:
+          - at: 2022-06-14T23:59:00-12:00
+            reason: extended
+      - milestone: camera-ready
+        at: 2022-07-07T23:59:00-12:00
+        previous:
+          - at: 2022-07-01T23:59:00-12:00
+            reason: extended
   2023:
     title: 35th Canadian Conference on Computational Geometry
     when:
@@ -2367,6 +2391,9 @@ editions:
         url: https://cccg.ca/proceedings/2023/CCCG2023.pdf
       - type: website
         url: https://wadscccg2023.encs.concordia.ca/
+      - type: source
+        label: Important dates
+        url: https://wadscccg2023.encs.concordia.ca/submission/
     counts:
       submissions:
         overall:
@@ -2425,6 +2452,23 @@ editions:
       - type: concurrent-with
         series: WADS
         edition: 2023
+    deadlines:
+      - milestone: submission
+        at: 2023-04-14T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2023-04-07T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2023-06-02T23:59:00-12:00
+        previous:
+          - at: 2023-05-26T23:59:00-12:00
+            reason: extended
+      - milestone: camera-ready
+        at: 2023-06-30T23:59:00-12:00
+        previous:
+          - at: 2023-06-23T23:59:00-12:00
+            reason: extended
   2024:
     title: 36th Canadian Conference on Computational Geometry
     when:
@@ -2436,6 +2480,11 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2024
       - type: proceedings
         url: https://cccg.ca/proceedings/2024/CCCG_2024_proceedings.pdf
+      - type: website
+        url: https://brocku.ca/mathematics-science/canadian-conference-on-computational-geometry-2024/
+      - type: source
+        label: Original call for papers
+        url: https://dmatheorynet.blogspot.com/2024/02/dmanet-cccg-2024-first-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -2490,12 +2539,35 @@ editions:
           affiliation: Santa Clara University
         - name: Sue Whitesides
           affiliation: University of Victoria
+    deadlines:
+      - milestone: submission
+        at: 2024-04-05T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2024-03-22T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2024-05-17T23:59:00-12:00
+        previous:
+          - at: 2024-05-10T23:59:00-12:00
+            reason: extended
+      - milestone: camera-ready
+        at: 2024-05-31T23:59:00-12:00
+      - milestone: registration
+        at: 2024-05-31
+        tier: early
+      - milestone: registration
+        at: 2024-07-16
+        tier: regular
   2025:
     title: 37th Canadian Conference on Computational Geometry
     deadlines:
       - milestone: submission
-        at: 2025-05-02
+        at: 2025-05-07T23:59:00-12:00
         deliverable: paper
+        previous:
+          - at: 2025-05-02
+            reason: extended
       - milestone: notification
         at: 2025-06-13
       - milestone: camera-ready
@@ -2516,6 +2588,8 @@ editions:
         label: Important dates
       - type: program
         url: https://cccg-wads-2025.eecs.yorku.ca/CCCG_WADS_2025_Program.pdf
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2025/04/dmanet-cccg-2025-second-call-for-papers.html?m=0
     counts:
       submissions:
         overall:
@@ -2585,15 +2659,15 @@ editions:
         at: 2026-05-12T23:59:00-12:00
         deliverable: paper
         previous:
-          - at: 2026-04-30
+          - at: 2026-04-30T23:59:00-12:00
             reason: extended
       - milestone: notification
-        at: 2026-06-12
+        at: 2026-06-12T23:59:00-12:00
         previous:
-          - at: 2026-06-06
+          - at: 2026-06-06T23:59:00-12:00
             reason: extended
       - milestone: camera-ready
-        at: 2026-07-06
+        at: 2026-07-06T23:59:00-12:00
     when:
       start: 2026-08-12
       end: 2026-08-14
