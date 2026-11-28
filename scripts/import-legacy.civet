@@ -1,3 +1,12 @@
+/*
+ * Converts the legacy indented event catalog to Confu's YAML format. Writes one
+ * file per series under the output directory's series/ subdirectory and an
+ * import-report.json with excluded events, dangling links, and issues to review.
+ *
+ * Download the original catalog from https://raw.githubusercontent.com/edemaine/confu-old/main/data/events
+ * and pass the local file to pnpm run import:legacy <catalog> <new-output-directory>.
+ */
+
 import {mkdir, readFile, writeFile} from 'node:fs/promises'
 import {join} from 'node:path'
 import {Temporal} from '@js-temporal/polyfill'
