@@ -87,6 +87,22 @@ h2
 main
   padding-block: .7rem 2rem
 
+.about-page
+  max-width: 66ch
+  line-height: 1.55
+
+  h1, h2
+    margin-bottom: .3rem
+
+  h2
+    margin-top: 1.1rem
+
+  p + p
+    margin-top: .65rem
+
+  .about-signoff
+    text-align: right
+
 .muted, .results-count
   color: var(--muted)
 
@@ -282,19 +298,32 @@ main
   padding-top: .25rem
   border-top: 1px solid var(--line)
 
-.theme-toggle
+.header-actions
+  display: flex
+  flex: none
+  gap: .35rem
+
+.theme-toggle, .about-control
   display: grid
   place-items: center
-  flex: 0 0 2rem
+  width: 2rem
   padding: 0
   color: var(--accent)
+
+.about-control
+  text-decoration: none
+
+  &[aria-current]
+    background: var(--accent-soft)
+
+.theme-toggle
   font: 1.16rem/1 system-ui, sans-serif
 
   span::before
     content: var(--theme-toggle-icon, '☾')
 
-  &:hover
-    background: var(--soft)
+.theme-toggle:hover, a.about-control:hover
+  background: var(--soft)
 
 .date-controls
   display: flex
@@ -965,7 +994,7 @@ thead
   .search-control
     flex: 1
 
-  .theme-toggle
+  .header-actions
     margin-inline-start: auto
 
   .agenda-row
@@ -1004,3 +1033,8 @@ thead
 
   .history-svg text
     font-size: 16px
+
+@media (max-width: 23rem)
+  .primary-nav
+    order: 1
+    flex-basis: 100%

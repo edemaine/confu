@@ -6,6 +6,8 @@ import ConfuLogo from '../assets/confu-logo.svg';
 import { catalogTopics } from '../lib/catalog.civet';
 
 const { title, section } = Astro.props;
+const isAbout = Astro.url.pathname.replace(/\/$/, '') === '/about';
+const AboutControl = isAbout ? 'span' : 'a';
 ---
 <!doctype html>
 <html lang="en">
@@ -24,7 +26,16 @@ const { title, section } = Astro.props;
       <div class="shell header-inner">
         <a class="wordmark" href="/" aria-label="Confu"><ConfuLogo aria-hidden="true" /></a>
         <BrowseControls section={section} topics={catalogTopics} client:load />
-        <button type="button" class="theme-toggle control" data-theme-toggle title="Toggle color theme" aria-label="Toggle color theme"><span aria-hidden="true"></span></button>
+        <div class="header-actions">
+          <AboutControl class="about-control control" href={isAbout ? undefined : '/about/'} role={isAbout ? 'img' : undefined} aria-current={isAbout ? 'page' : undefined} aria-label="About Confu" title="About Confu">
+            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="10" cy="10" r="7.5" />
+              <path d="M10 9.5v4.2" stroke-linecap="round" />
+              <circle cx="10" cy="6.65" r=".9" fill="currentColor" stroke="none" />
+            </svg>
+          </AboutControl>
+          <button type="button" class="theme-toggle control" data-theme-toggle title="Toggle color theme" aria-label="Toggle color theme"><span aria-hidden="true"></span></button>
+        </div>
       </div>
     </header>
     <main class="shell" id="main"><slot /></main>
