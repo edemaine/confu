@@ -1,7 +1,7 @@
 "civet solid"
 import {batch, createEffect, createMemo, createSignal, For, onMount, Show, untrack} from 'solid-js'
 import {announcedClock, calendarMonth, compactDateSpan, dateSpan, deadlineLabel, exactTime, humanEdition, localClock, localDateKey, localTime, topicLabel} from '../lib/format.civet'
-import {calendarLinkState, monthBounds, overlaps} from '../lib/calendar.civet'
+import {calendarLinkParams, calendarLinkState, monthBounds, overlaps} from '../lib/calendar.civet'
 import {dateHref, matchesSearch, matchesTopics, query, queryReady, searchTerms, selectedDateTypes, selectedTopics, showsDateType, updateUrl} from '../lib/filters.civet'
 import {topicName} from '../lib/topics.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
@@ -83,8 +83,6 @@ export default function Agenda(props)
       link := calendarLinkState(params)
       setMonth(link.month && clampMonth(link.month) === link.month ? link.month : clampMonth(localDateKey().slice(0, 7)))
       setSelectedDays(link.selection)
-      if link.legacyMonth
-        updateUrl({month: link.legacyMonth, year: null})
     lastQuery = params.get('q') ?? ''
     setMounted(true)
 
@@ -116,9 +114,7 @@ export default function Agenda(props)
     range := selectedDays()
     if range && !overlaps(range, start, end)
       setSelectedDays(undefined)
-      updateUrl({month: selected, date: null, end: null})
-    else
-      updateUrl({month: selected})
+    updateUrl({day: null, range: null, date: null, end: null, ...calendarLinkParams(selected, selectedDays())})
 
   matching := createMemo ->
     (history() ?? props.entries).filter (entry) =>

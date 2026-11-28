@@ -1,11 +1,11 @@
 "civet solid"
+import {calendarLinkParams} from '../lib/calendar.civet'
 import {dateHref} from '../lib/filters.civet'
 import {calendarMonth, dateSpan} from '../lib/format.civet'
 
 export default function CalendarLink(props)
   dates := ->
-    if !props.date
-      return {month: props.month}
-    props.end && props.end !== props.date ? {date: props.date, end: props.end} : {date: props.date}
+    date := props.date
+    date ? calendarLinkParams(date.slice(0, 7), {date, ends: props.end ?? date}) : calendarLinkParams(props.month)
   label := -> props.date ? dateSpan({start: props.date, end: props.end}) : calendarMonth(props.month + '-01')
   <a class={props.class ? `calendar-link ${props.class}` : 'calendar-link'} href={dateHref('/calendar/', dates())} title={`View ${label()} in calendar`} aria-label={props.label} aria-current={props.current}>{props.children}</a>

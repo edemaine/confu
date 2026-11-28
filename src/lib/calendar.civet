@@ -5,27 +5,36 @@ export calendarMonths := [
 
 export monthNumber := (index) -> String(index + 1).padStart(2, '0')
 
-validMonth := (month) -> /^\d{4}-(?:0[1-9]|1[0-2])$/.test(month ?? '')
 validDay := (date) ->
   /^\d{4}-\d{2}-\d{2}$/.test(date ?? '') &&
     new Date(date + 'T00:00:00Z').toJSON()?.slice(0, 10) === date
 
+export calendarLinkParams := (month, selection?) ->
+  [year, number] := month.split('-')
+  params := {year, month: calendarMonths[+number - 1]}
+  if !selection
+    return params
+  {date, ends} := selection
+  date === ends ? {...params, day: +date.slice(-2)} : {...params, range: `${date}..${ends}`}
+
 export calendarLinkState := (params) ->
-  month := params.get('month')
   year := params.get('year')
-  name := month?.trim().toLowerCase()
+  name := params.get('month')?.trim().toLowerCase()
   abbreviation := name === 'sept' ? 'sep' : name
   index := calendarMonths.findIndex((label) => label.toLowerCase() === name || label.slice(0, 3).toLowerCase() === abbreviation)
-  legacyMonth := if /^\d{4}$/.test(year ?? '') && index >= 0
+  month := if /^\d{4}$/.test(year ?? '') && index >= 0
     `${year}-${monthNumber(index)}`
-  date := params.get('date')
-  end := params.get('end')
-  selection := validDay(date) ? {date, ends: validDay(end) && end >= date ? end : date} : undefined
-  {
-    month: validMonth(month) ? month : legacyMonth ?? selection?.date.slice(0, 7)
-    legacyMonth
-    selection
-  }
+  day := params.get('day')
+  range := params.get('range')?.split('..')
+  let date = params.get('date')
+  let ends = params.get('end')
+  if range?.length === 2 && validDay(range[0]) && validDay(range[1]) && range[0] <= range[1]
+    [date, ends] = range
+  else if month && /^\d{1,2}$/.test(day ?? '')
+    date = `${month}-${day.padStart(2, '0')}`
+    ends = date
+  selection := validDay(date) ? {date, ends: validDay(ends) && ends >= date ? ends : date} : undefined
+  {month: month ?? selection?.date.slice(0, 7), selection}
 
 export calendarYearRange := (entries, today) ->
   if !entries.length
