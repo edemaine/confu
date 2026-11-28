@@ -43,10 +43,10 @@ export default function BrowseControls(props)
     <nav class="primary-nav" aria-label="Main navigation">
       <a href={dateHref('/')} aria-current={props.section === 'timeline' ? 'page' : undefined}>Timeline</a>
       <a href={dateHref('/calendar/')} aria-current={props.section === 'calendar' ? 'page' : undefined}>Calendar</a>
-      <a href={filteredHref('/series/')} aria-current={props.section === 'events' ? 'page' : undefined}>Events</a>
+      <a href={filteredHref('/events/')} aria-current={props.section === 'events' ? 'page' : undefined}>Events</a>
     </nav>
     <div class="browse-controls">
-      <form class="search-control" role="search" action="/series/" onSubmit={submitSearch}>
+      <form class="search-control" role="search" action="/events/" onSubmit={submitSearch}>
         <input class="control" type="search" name="q" aria-label="Search events" placeholder="Search events" value={props.section ? query() : undefined} onInput={inputSearch} />
       </form>
       <details class="topic-picker" ref={picker} onKeyDown={closeOnEscape}>

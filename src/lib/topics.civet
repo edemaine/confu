@@ -9,4 +9,4 @@ names := {
 }
 
 export topicName := (topic) -> names[topic] ?? topicLabel(topic)
-export topicHref := (topic) -> `/series/?topics=${encodeURIComponent(topic)}`
+export topicHref := (topic) -> `/events/?topics=${encodeURIComponent(topic)}`

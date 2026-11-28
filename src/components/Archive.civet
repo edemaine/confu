@@ -15,7 +15,7 @@ export default function Archive(props)
       matchesTopics(item.topics) && matchesSearch(terms, [item.acronym, item.title, ...item.formerIds, ...item.years, ...item.topics, ...item.topics.map(topicName)])
 
   <section aria-label="Events">
-    <p class="results-count events-count" aria-live="polite">{matching().length} series</p>
+    <p class="results-count events-count" aria-live="polite">{matching().length} event series</p>
     <Show when={matching().length} fallback={<p class="empty-state">No events match these filters.</p>}>
       <ul class="archive-list">
         <For each={matching()}>{(item) =>
