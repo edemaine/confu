@@ -1,9 +1,9 @@
 import type { APIRoute } from 'astro';
 import { editions, series } from '../../lib/catalog.civet';
-import { seriesLocationMap, warnUnmappedLocations } from '../../lib/location-map.civet';
+import { seriesLocationMap, validateLocations } from '../../lib/location-map.civet';
 
 export function getStaticPaths() {
-  if (import.meta.env.PROD) warnUnmappedLocations(editions);
+  if (import.meta.env.PROD) validateLocations(editions);
   return series.flatMap(item => {
     const map = seriesLocationMap(item);
     return map ? [{ params: { series: item.slug }, props: { background: map.background } }] : [];

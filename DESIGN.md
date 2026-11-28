@@ -132,7 +132,7 @@ During the build, look up the exact series ID and edition key. If the edition is
 
 Support optional sections for proceedings, committees, counts, fees, and notes. Store the edition's venue as a single `location` description. For committee members and speakers, record a person's `role`, `track`, and `affiliation` separately where available. A person with multiple affiliations can use a list in `affiliation`. Show richer sections on the edition page when populated.
 
-When adding or editing event locations, check `pnpm build` output for `WARN [locations]`. Each warning gives the event URL and the place missing from the map. Add a verified place or alias to `data/location-coordinates.yaml` when the location can be identified.
+`pnpm build` reports all unmapped physical locations together and fails validation. Add a verified place or alias to `data/location-coordinates.yaml`. If the available sources are ambiguous, add an `unmappedLocations` mapping to the edition with the exact place text as the key and a brief reason as the value. For an edition with multiple locations, list only the places that need an exception. Remove an exception once the place is mapped.
 
 Keep reported count totals and breakdowns as separate facts. Plot rates only when the numerator and denominator describe the same cohort. Treat a missing value as a gap and preserve a reported zero. A track may have an accepted count with no submitted count, and registration breakdowns can overlap. Avoid deriving a total from parts unless the source establishes that they are exhaustive and disjoint.
 

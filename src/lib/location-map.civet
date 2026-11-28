@@ -4,11 +4,25 @@ import detailedWorld from 'world-atlas/countries-50m.json'
 import overviewWorld from 'world-atlas/countries-110m.json'
 import {isPhysicalLocation, locationCoordinates, splitLocations} from './locations.civet'
 
-export warnUnmappedLocations := (editions) ->
+export validateLocations := (editions) ->
+  errors := []
   for edition of editions
-    for place of new Set(splitLocations(edition.location))
-      if isPhysicalLocation(place) && !locationCoordinates(place)
-        console.warn(`WARN [locations] ${edition.href} has no map coordinates for ${JSON.stringify(place)}`)
+    unmapped := new Set(splitLocations(edition.location).filter((place) => isPhysicalLocation(place) && !locationCoordinates(place)))
+    exceptions := edition.unmappedLocations
+    if exceptions !== undefined
+      if !exceptions || typeof exceptions !== 'object' || Array.isArray(exceptions)
+        errors.push(`${edition.href} unmappedLocations must map place names to reasons`)
+      else
+        for [place, reason] of Object.entries(exceptions)
+          if !unmapped.delete(place)
+            errors.push(`${edition.href} unmappedLocations lists ${JSON.stringify(place)}, which is not an unmapped physical location for this event`)
+          else if typeof reason !== 'string' || !reason.trim()
+            errors.push(`${edition.href} unmappedLocations needs a reason for ${JSON.stringify(place)}`)
+    for place of unmapped
+      errors.push(`${edition.href} has no map coordinates for ${JSON.stringify(place)}`)
+
+  if errors.length
+    throw new Error(`Invalid event locations:\n${errors.map((error) => `- ${error}`).join('\n')}\nAdd verified coordinates or record a reason in unmappedLocations.`)
 
 worldLayers := (world) -> {
   land: feature(world, world.objects.land)
