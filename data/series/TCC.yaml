@@ -22,6 +22,49 @@ editions:
         url: http://www-cse.ucsd.edu/users/mihir/tcc/
       - type: website
         url: http://www.wisdom.weizmann.ac.il/~tcc/
+      - type: website
+        url: http://www.wisdom.weizmann.ac.il/~tcc/tcc04/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b95566
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-24638-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        notes:
+          - Two accepted submissions were merged into one proceedings paper.
+        overall:
+          submitted: 70
+          accepted: 29
+    committees:
+      program:
+        - name: Ran Canetti
+          affiliation: IBM T.J. Watson Research Center, USA
+        - name: Ronald Cramer
+          affiliation: Aarhus University, Denmark
+        - name: Cynthia Dwork
+          affiliation: Microsoft Research, USA
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Joe Kilian
+          affiliation: NEC Research Labs, USA
+        - name: Phil Mackenzie
+          affiliation: Bell Labs, Lucent, USA
+        - name: Daniele Micciancio
+          affiliation: UCSD, USA
+        - name: Moni Naor
+          affiliation: Weizmann Institute, Israel
+          role: chair
+        - name: Birgit Pfitzmann
+          affiliation: IBM Research, Zurich, Switzerland
+        - name: Omer Reingold
+          affiliation: AT&T Research and IAS, USA
+        - name: Salil Vadhan
+          affiliation: Harvard University and Radcliffe Institute, USA
+      organizing:
+        - name: Shafi Goldwasser
+          affiliation: Massachusetts Institute of Technology, USA
+          role: chair
   2005:
     title: 2nd Theory of Cryptography Conference
     deadlines:
@@ -34,12 +77,55 @@ editions:
     when:
       start: 2005-02-10
       end: 2005-02-12
-    location: Amsterdam, Netherlands
+    location: Cambridge, Massachusetts, USA
     links:
       - type: website
         url: http://www.wisdom.weizmann.ac.il/~tcc/tcc05/
       - type: website
         url: http://www.wisdom.weizmann.ac.il/~tcc/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b106171
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-30576-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 84
+          accepted: 32
+    committees:
+      organizing:
+        - name: Shafi Goldwasser
+          affiliation: Massachusetts Institute of Technology, USA
+          role: chair
+      program:
+        - name: Boaz Barak
+          affiliation: IAS and Princeton University, USA
+        - name: Amos Beimel
+          affiliation: Ben-Gurion University, Israel
+        - name: Rosario Gennaro
+          affiliation: IBM, USA
+        - name: Joe Kilian
+          affiliation: Yianilos Labs, USA
+          role: chair
+        - name: Anna Lysyanskaya
+          affiliation: Brown University, USA
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+        - name: Rafail Ostrovsky
+          affiliation: UCLA, USA
+        - name: Erez Petrank
+          affiliation: Technion Institute, Israel
+        - name: Tal Rabin
+          affiliation: IBM, USA
+        - name: Leonid Reyzin
+          affiliation: Boston University, USA
+        - name: Alon Rosen
+          affiliation: MIT, USA
+        - name: Amit Sahai
+          affiliation: UCLA, USA
+        - name: Louis Salvail
+          affiliation: Aarhus University, Denmark
   2006:
     title: 3rd Theory of Cryptography Conference
     deadlines:
@@ -58,6 +144,75 @@ editions:
         url: http://research.ihost.com/tcc06/
       - type: website
         url: http://www.wisdom.weizmann.ac.il/~tcc/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11681878
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-32732-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 91
+          accepted: 31
+    committees:
+      program:
+        - name: Stefan Dziembowski
+          affiliation: Warsaw University
+        - name: Johan Håstad
+          affiliation: Royal Institute of Technology
+        - name: Jonathan Katz
+          affiliation: University of Maryland, College Park
+        - name: Eyal Kushilevitz
+          affiliation: Technion Israel Institute of Technology
+        - name: Yehuda Lindell
+          affiliation: Bar-Ilan University
+        - name: Tal Malkin
+          affiliation: Columbia University
+        - name: Daniele Micciancio
+          affiliation: University of California, San Diego
+        - name: John C. Mitchell
+          affiliation: Stanford University
+        - name: Chanathip Namprempre
+          affiliation: Thammasat University
+        - name: Jesper Buus Nielsen
+          affiliation: University of ̊Arhus
+        - name: Manoj Prabhakaran
+          affiliation: University of Illinois, Urbana-Champaign
+        - name: Adam Smith
+          affiliation: Weizmann Institute of Science
+        - name: Luca Trevisan
+          affiliation: University of California, Berkeley
+        - name: Shai Halevi
+          affiliation: IBM T.J. Watson Research Center, USA
+          role: cochair
+        - name: Tal Rabin
+          affiliation: IBM T.J. Watson Research Center, USA
+          role: cochair
+      steering:
+        - name: Mihir Bellare
+          affiliation: University of California, San Diego
+        - name: Ivan Damgård
+          affiliation: University of ̊Arhus
+        - name: Oded Goldreich
+          affiliation: Weizmann Institute of Science
+        - name: Shafi Goldwasser
+          affiliation: MIT
+        - name: Johan Håstad
+          affiliation: Royal Institute of Technology
+        - name: Russell Impagliazzo
+          affiliation: University of California, San Diego
+        - name: Ueli Maurer
+          affiliation: ETH Zurich
+        - name: Silvio Micali
+          affiliation: MIT
+        - name: Moni Naor
+          affiliation: Weizmann Institute of Science
+        - name: Tatsuaki Okamoto
+          affiliation: NTT Labs
+      organizing:
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+          role: local arrangements chair
   2007:
     title: 4th Theory of Cryptography Conference
     deadlines:
@@ -76,36 +231,2136 @@ editions:
         url: http://www.cwi.nl/crypto/tcc07/
       - type: website
         url: http://www.wisdom.weizmann.ac.il/~tcc/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-70936-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-70936-7/1
+        label: Proceedings front matter
     committees:
       organizing:
         - name: Ronald Cramer
           role: chair
+          affiliation: CWI Amsterdam and Leiden University
       program:
         - name: Mihir Bellare
+          affiliation: University of California, San Diego
         - name: Ran Canetti
+          affiliation: IBM T.J. Watson Research Center
         - name: Ivan Damgård
+          affiliation: University of Aarhus
         - name: Cynthia Dwork
+          affiliation: Microsoft Research
         - name: Serge Fehr
+          affiliation: CWI Amsterdam
         - name: Yuval Ishai
+          affiliation: The Technion
         - name: Jonathan Katz
+          affiliation: University of Maryland
         - name: Rafael Pass
+          affiliation: MIT and Cornell University
         - name: Oded Regev
+          affiliation: Tel Aviv University
         - name: Omer Reingold
+          affiliation: Weizmann Institute of Science
         - name: Ronen Shaltiel
+          affiliation: University of Haifa
         - name: Victor Shoup
+          affiliation: New York University
         - name: Yael Tauman Kalai
+          affiliation: MIT and Weizmann Institute of Science
         - name: Salil Vadhan
+          affiliation: Harvard University
           role: chair
         - name: Bogdan Warinschi
+          affiliation: INRIA-Lorraine
       steering:
         - name: Mihir Bellare
-        - name: Ivan Damgard
+          affiliation: University of California, San Diego
+        - name: Ivan Damgård
+          affiliation: University of Aarhus
         - name: Oded Goldreich
+          affiliation: Weizmann Institute of Science
           role: chair
         - name: Shafi Goldwasser
-        - name: Johan Hastad
+          affiliation: MIT and Weizmann Institute of Science
+        - name: Johan Håstad
+          affiliation: Royal Institute of Technology
         - name: Russell Impagliazzo
+          affiliation: University of California, San Diego
         - name: Ueli Maurer
+          affiliation: ETH Z ̈urich
         - name: Silvio Micali
+          affiliation: Massachusetts Institute of Technology
         - name: Moni Naor
+          affiliation: Weizmann Institute of Science
         - name: Tatsuaki Okamoto
+          affiliation: NTT Laboratories
+    counts:
+      submissions:
+        overall:
+          submitted: 118
+          accepted: 31
+  2008:
+    title: 5th Theory of Cryptography Conference
+    when:
+      start: 2008-03-19
+      end: 2008-03-21
+    location: New York University, New York, New York, USA
+    links:
+      - type: website
+        url: http://www.cs.nyu.edu/tcc08/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-78524-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-78524-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        notes:
+          - Two accepted submissions were merged into one presentation.
+        overall:
+          submitted: 81
+          accepted: 34
+    committees:
+      organizing:
+        - name: Yevgeniy Dodis
+          affiliation: New York University
+          role: cochair
+        - name: Victor Shoup
+          affiliation: New York University
+          role: cochair
+      program:
+        - name: Boaz Barak
+          affiliation: Princeton University
+        - name: Ran Canetti
+          affiliation: IBM Research
+          role: chair
+        - name: Yevgeniy Dodis
+          affiliation: New York University
+        - name: Marc Fischlin
+          affiliation: Darmstadt University of Technology
+        - name: Jens Groth
+          affiliation: University College, London
+        - name: Dennis Hofheinz
+          affiliation: Centrum voor Wiskunde en Informatica (CWI)
+        - name: Susan Hohenberger
+          affiliation: Johns Hopkins University
+        - name: Russell Impagliazzo
+          affiliation: University of California San Diego and the Institute of Advanced Study
+        - name: Eyal Kushilevitz
+          affiliation: Technion
+        - name: Yehuda Lindell
+          affiliation: Bar Ilan University
+        - name: Ueli Maurer
+          affiliation: ETH Z ̈urich
+        - name: Moni Naor
+          affiliation: Weizmann Institute
+        - name: Tatsuaki Okamoto
+          affiliation: NTT Laboratories
+        - name: Adriana Palacio
+          affiliation: Bowdoin College
+        - name: Christopher J. Peikert
+          affiliation: Stanford Research Institute
+        - name: Leonid Reyzin
+          affiliation: Boston University
+        - name: abhi shelat
+          affiliation: University of Virginia
+        - name: Hoeteck Wee
+          affiliation: University of California, Berkeley and Columbia University
+      steering:
+        - name: Mihir Bellare
+          affiliation: University of California, San Diego
+        - name: Ivan Damgård
+          affiliation: University of Aarhus
+        - name: Oded Goldreich
+          affiliation: Weizmann Institute of Science
+          role: chair
+        - name: Shafi Goldwasser
+          affiliation: MIT and Weizmann Institute of Science
+        - name: Johan Håstad
+          affiliation: Royal Institute of Technology
+        - name: Russell Impagliazzo
+          affiliation: University of California, San Diego
+        - name: Ueli Maurer
+          affiliation: ETH Z ̈urich
+        - name: Silvio Micali
+          affiliation: Massachusetts Institute of Technology
+        - name: Moni Naor
+          affiliation: Weizmann Institute of Science
+        - name: Tatsuaki Okamoto
+          affiliation: NTT Laboratories
+  2009:
+    title: 6th Theory of Cryptography Conference
+    when:
+      start: 2009-03-15
+      end: 2009-03-17
+    location: San Francisco, California, USA
+    links:
+      - type: website
+        url: http://crypto.stanford.edu/tcc09/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-00457-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-00457-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 109
+          accepted: 33
+    committees:
+      organizing:
+        - name: Dan Boneh
+          affiliation: Stanford University
+          role: chair
+      program:
+        - name: Omer Reingold
+          affiliation: Weizmann Institute
+          role: chair
+        - name: Ivan Damgård
+          affiliation: University of Aarhus
+        - name: Stefan Dziembowski
+          affiliation: University of Rome
+        - name: Marc Fischlin
+          affiliation: Darmstadt University
+        - name: Matthew Franklin
+          affiliation: UC Davis
+        - name: Jens Groth
+          affiliation: University College London
+        - name: Thomas Holenstein
+          affiliation: Princeton University
+        - name: Nicholas J. Hopper
+          affiliation: University of Minnesota
+        - name: Yuval Ishai
+          affiliation: Technion and UC Los Angeles
+        - name: Charanjit Jutla
+          affiliation: IBM T.J. Watson Research Center
+        - name: Daniele Micciancio
+          affiliation: UC San Diego
+        - name: Kobbi Nissim
+          affiliation: Ben-Gurion University
+        - name: Adriana M. Palacio
+          affiliation: Bowdoin
+        - name: Rafael Pass
+          affiliation: Cornell
+        - name: Manoj M Prabhakaran
+          affiliation: Urbana-Champaign
+        - name: Yael Tauman Kalai
+          affiliation: Microsoft Research
+        - name: Brent Waters
+          affiliation: UT Austin
+        - name: John Watrous
+          affiliation: University of Waterloo
+      steering:
+        - name: Mihir Bellare
+          affiliation: UC San Diego
+        - name: Ivan Damgård
+          affiliation: University of Aarhus
+        - name: Oded Goldreich
+          affiliation: Weizmann Institute
+          role: chair
+        - name: Shafi Goldwasser
+          affiliation: MIT and Weizmann Institute
+        - name: Russell Impagliazzo
+          affiliation: UC San Diego and IAS
+        - name: Johan Hastad
+          affiliation: KTH
+        - name: Ueli Maurer
+          affiliation: ETH Zurich
+        - name: Silvio Micali
+          affiliation: MIT
+        - name: Moni Naor
+          affiliation: Weizmann Institute
+  2010:
+    title: 7th Theory of Cryptography Conference
+    when:
+      start: 2010-02-09
+      end: 2010-02-11
+    location: ETH Zurich, Zurich, Switzerland
+    links:
+      - type: website
+        url: http://www.crypto.ethz.ch/tcc2010/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-11799-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-11799-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 100
+          accepted: 33
+    committees:
+      organizing:
+        - name: Martin Hirt
+          affiliation: ETH Zurich
+          role: cochair
+        - name: Ueli Maurer
+          affiliation: ETH Zurich
+          role: cochair
+      program:
+        - name: Michael Backes
+          affiliation: Saarland University and MPI SWS, Germany
+        - name: Amos Beimel
+          affiliation: Ben-Gurion University, Israel
+        - name: Alexandra Boldyreva
+          affiliation: Georgia Institute of Technology, USA
+        - name: Dario Catalano
+          affiliation: University of Catania, Italy
+        - name: Nelly Fazio
+          affiliation: City University of New York, USA
+        - name: Jens Groth
+          affiliation: University College London, UK
+        - name: Iftach Haitner
+          affiliation: Microsoft Research New England, USA
+        - name: Johan Håstad
+          affiliation: KTH, Sweden
+        - name: Susan Hohenberger
+          affiliation: Johns Hopkins University, USA
+        - name: Daniele Micciancio
+          affiliation: University of California, San Diego, USA
+          role: chair
+        - name: Phong Nguyen
+          affiliation: INRIA and ENS, France
+        - name: Rafail Ostrovsky
+          affiliation: University of California, Los Angeles, USA
+        - name: Alon Rosen
+          affiliation: IDC Herzliya, Israel
+        - name: Victor Shoup
+          affiliation: New York University, USA
+        - name: Adam Smith
+          affiliation: Pennsylvania State University, USA
+        - name: Vinod Vaikuntanathan
+          affiliation: IBM T.J. Watson Research Center, USA
+        - name: Bogdan Warinschi
+          affiliation: University of Bristol, UK
+        - name: Stefan Wolf
+          affiliation: ETH Zurich, Switzerland
+      steering:
+        - name: Mihir Bellare
+          affiliation: University of California, San Diego, USA
+        - name: Ivan Damgård
+          affiliation: University of Aarhus, Denmark
+        - name: Oded Goldreich
+          affiliation: Weizmann Institute of Science, Israel
+          role: chair
+        - name: Shafi Goldwasser
+          affiliation: MIT and Weizmann Institute of Science, USA and Israel
+        - name: Johan Håstad
+          affiliation: KTH, Sweden
+        - name: Russell Impagliazzo
+          affiliation: UC San Diego and IAS, USA
+        - name: Ueli Maurer
+          affiliation: ETH Zurich, Switzerland
+        - name: Silvio Micali
+          affiliation: MIT, USA
+        - name: Moni Naor
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Tatsuaki Okamoto
+          affiliation: NTT Laboratories, Japan
+  2011:
+    title: 8th Theory of Cryptography Conference
+    when:
+      start: 2011-03-28
+      end: 2011-03-30
+    location: Brown University, Providence, Rhode Island, USA
+    links:
+      - type: website
+        url: https://www.iacr.org/workshops/tcc2011
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-19571-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-19571-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        notes:
+          - Two accepted papers shared a talk slot.
+        overall:
+          submitted: 108
+          accepted: 35
+    committees:
+      organizing:
+        - name: Anna Lysyanskaya
+          affiliation: Brown University, USA
+          role: chair
+      program:
+        - name: Yuval Ishai
+          affiliation: Technion and UCLA, Israel and USA
+          role: chair
+        - name: Benny Applebaum
+          affiliation: Weizmann Institute and Tel-Aviv University, Israel
+        - name: Boaz Barak
+          affiliation: Microsoft Research and Princeton University, USA
+        - name: Melissa Chase
+          affiliation: Microsoft Research Redmond, USA
+        - name: Ronald Cramer
+          affiliation: CWI Amsterdam and Leiden University, The Netherlands
+        - name: Juan Garay
+          affiliation: AT&T Labs – Research, USA
+        - name: Vipul Goyal
+          affiliation: Microsoft Research India
+        - name: Shai Halevi
+          affiliation: IBM Research, USA
+        - name: Hugo Krawczyk
+          affiliation: IBM Research, USA
+        - name: Anna Lysyanskaya
+          affiliation: Brown University, USA
+        - name: Vadim Lyubashevsky
+          affiliation: INRIA and ENS Paris, France
+        - name: Mohammad Mahmoody
+          affiliation: Cornell University, USA
+        - name: Chris Peikert
+          affiliation: Georgia Institute of Technology, USA
+        - name: Krzysztof Pietrzak
+          affiliation: CWI Amsterdam, The Netherlands
+        - name: Manoj Prabhakaran
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: Guy Rothblum
+          affiliation: Princeton University, USA
+        - name: Gil Segev
+          affiliation: Microsoft Research SVC, USA
+        - name: Dominique Unruh
+          affiliation: Saarland University, Germany
+  2012:
+    title: 9th Theory of Cryptography Conference
+    when:
+      start: 2012-03-19
+      end: 2012-03-21
+    location: Taormina, Italy
+    links:
+      - type: website
+        url: https://www.iacr.org/workshops/tcc2012/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-28914-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-28914-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 131
+          accepted: 36
+    committees:
+      organizing:
+        - name: Nelly Fazio
+          affiliation: City University of New York (CUNY), USA
+          role: cochair
+        - name: Rosario Gennaro
+          affiliation: IBM Thomas J. Watson Research Center, USA
+          role: cochair
+        - name: Dario Catalano
+          affiliation: Università di Catania, Italy
+          role: chair
+      program:
+        - name: Ronald Cramer
+          affiliation: CWI Amsterdam and Leiden University, The Netherlands
+          role: chair
+        - name: Masayuki Abe
+          affiliation: NTT, Japan
+        - name: Amos Beimel
+          affiliation: Ben-Gurion University, Israel
+        - name: Alexandra Boldyreva
+          affiliation: Georgia Tech, USA
+        - name: Iftach Haitner
+          affiliation: Tel Aviv University, Israel
+        - name: Martin Hirt
+          affiliation: ETH Zurich, Switzerland
+        - name: Dennis Hofheinz
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Jonathan Katz
+          affiliation: University of Maryland, USA
+        - name: Vadim Lyubashevsky
+          affiliation: ENS, France
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+        - name: Daniele Micciancio
+          affiliation: UCSD, USA
+        - name: Jesper Buus Nielsen
+          affiliation: Aarhus University, Denmark
+        - name: Mike Rosulek
+          affiliation: University of Montana, USA
+        - name: Amit Sahai
+          affiliation: UCLA, USA
+        - name: Berry Schoenmakers
+          affiliation: TU Eindhoven, The Netherlands
+        - name: Vinod Vaikuntanathan
+          affiliation: University of Toronto, Canada
+        - name: Daniel Wichs
+          affiliation: IBM T.J. Watson Research Center, USA Canada
+        - name: Moti Yung
+          affiliation: Google Research, New York, USA
+      steering:
+        - name: Mihir Bellare
+          affiliation: UCSD, USA
+        - name: Ivan Damgård
+          affiliation: Aarhus University, Denmark
+        - name: Oded Goldreich
+          affiliation: Weizmann Institute of Science, Israel
+          role: chair
+        - name: Shafi Goldwasser
+          affiliation: MIT, USA
+        - name: Shai Halevi
+          affiliation: IBM T.J. Watson Research Center, USA
+        - name: Russell Impagliazzo
+          affiliation: UCSD, USA
+        - name: Ueli Maurer
+          affiliation: ETH Zurich, Switzerland
+        - name: Silvio Micali
+          affiliation: MIT, USA
+        - name: Moni Naor
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Tatsuaki Okamoto
+          affiliation: NTT, Japan
+  2013:
+    title: 10th Theory of Cryptography Conference
+    when:
+      start: 2013-03-03
+      end: 2013-03-06
+    location: University of Tokyo, Tokyo, Japan
+    links:
+      - type: website
+        url: https://www.iacr.org/workshops/tcc2013/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-36594-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-36594-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 98
+          accepted: 36
+    committees:
+      organizing:
+        - name: Masayuki Abe
+          affiliation: NTT, Japan
+          role: cochair
+        - name: Tatsuaki Okamoto
+          affiliation: NTT, Japan
+          role: cochair
+      program:
+        - name: Amit Sahai
+          affiliation: UCLA, USA
+          role: chair
+        - name: Masayuki Abe
+          affiliation: NTT, Japan
+        - name: Boaz Barak
+          affiliation: Microsoft Research New England, USA
+        - name: Ivan Damgård
+          affiliation: Aarhus University, Denmark
+        - name: Rosario Gennaro
+          affiliation: City University of New York, USA
+        - name: Vipul Goyal
+          affiliation: Microsoft Research, India
+        - name: Thomas Holenstein
+          affiliation: ETH Zurich, Switzerland
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Yael Kalai
+          affiliation: Microsoft Research New England, USA
+        - name: Allison Lewko
+          affiliation: Microsoft Research New England, USA
+        - name: Mohammad Mahmoody
+          affiliation: Cornell University, USA
+        - name: Hemanta Maji
+          affiliation: UCLA, USA
+        - name: Ilya Mironov
+          affiliation: Microsoft Research Silicon Valley, USA
+        - name: Steve Myers
+          affiliation: Indiana University, USA
+        - name: Krzysztof Pietrzak
+          affiliation: IST Austria, Austria
+        - name: Tal Rabin
+          affiliation: IBM Research, USA
+        - name: Alon Rosen
+          affiliation: IDC Herzliya, Israel
+        - name: abhi shelat
+          affiliation: University of Virginia, USA
+        - name: Stefano Tessaro
+          affiliation: MIT, USA
+        - name: Hoeteck Wee
+          affiliation: George Washington University, USA
+  2014:
+    title: 11th Theory of Cryptography Conference
+    when:
+      start: 2014-02-24
+      end: 2014-02-26
+    location: University of California San Diego, California, USA
+    links:
+      - type: website
+        url: https://www.iacr.org/workshops/tcc2014/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-54242-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-54242-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 90
+          accepted: 30
+    committees:
+      organizing:
+        - name: Mihir Bellare
+          affiliation: UCSD, USA
+          role: chair
+        - name: Daniele Micciancio
+          affiliation: UCSD, USA
+          role: chair
+      program:
+        - name: Yehuda Lindell
+          affiliation: Bar-Ilan University, Israel
+          role: chair
+        - name: Amos Beimel
+          affiliation: Ben-Gurion University, Israel
+        - name: Alexandra Boldyreva
+          affiliation: Georgia Tech, USA
+        - name: Kai-Min Chung
+          affiliation: Academia Sinica, Taiwan
+        - name: Yevgeniy Dodis
+          affiliation: New York University, USA
+        - name: Nelly Fazio
+          affiliation: City University of New York, USA
+        - name: Marc Fischlin
+          affiliation: Darmstadt University of Technology, Germany
+        - name: Jens Groth
+          affiliation: University College London, UK
+        - name: Iftach Haitner
+          affiliation: Tel-Aviv University, Israel
+        - name: Martin Hirt
+          affiliation: ETH Zurich, Switzerland
+        - name: Dennis Hofheinz
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Susan Hohenberger Waters
+          affiliation: Johns Hopkins University, USA
+        - name: Eike Kiltz
+          affiliation: Ruhr-Universit ̈at Bochum, Germany
+        - name: Eyal Kushilevitz
+          affiliation: Technion – Israel Institute of Technology, Israel
+        - name: Mohammad Mahmoody
+          affiliation: Cornell University, USA
+        - name: Claudio Orlandi
+          affiliation: Aarhus University, Denmark
+        - name: Christopher J. Peikert
+          affiliation: Georgia Tech, USA
+        - name: Krzysztof Pietrzak
+          affiliation: IST, Austria
+        - name: Mike Rosulek
+          affiliation: Oregon State University, USA
+        - name: Adam Smith
+          affiliation: Pennsylvania State University, USA
+        - name: Salil Vadhan
+          affiliation: Harvard University, USA
+        - name: Vinod Vaikuntanathan
+          affiliation: University of Toronto, Canada
+  2015:
+    title: 12th Theory of Cryptography Conference
+    when:
+      start: 2015-03-23
+      end: 2015-03-25
+    location: Warsaw, Poland
+    links:
+      - type: website
+        url: https://www.iacr.org/workshops/tcc2015/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-46494-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-662-46494-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 137
+          accepted: 52
+    committees:
+      organizing:
+        - name: Stefan Dziembowski
+          affiliation: University of Warsaw, Poland
+          role: chair
+      program:
+        - name: Yevgeniy Dodis
+          affiliation: New York University, USA
+          role: chair
+        - name: Jesper Buus Nielsen
+          affiliation: Aarhus University, Denmark
+          role: chair
+        - name: Benny Applebaum
+          affiliation: Tel Aviv University, Israel
+        - name: Nir Bitansky
+          affiliation: Tel Aviv University, Israel
+        - name: Elette Boyle
+          affiliation: Technion, Israel
+        - name: Kai-Min Chung
+          affiliation: Academia Sinica, Taiwan
+        - name: Sebastian Faust
+          affiliation: EPFL, Switzerland
+        - name: Serge Fehr
+          affiliation: CWI, Holland
+        - name: Sanjam Garg
+          affiliation: University of California, Berkeley, USA
+        - name: Shai Halevi
+          affiliation: IBM Research, USA
+        - name: Martin Hirt
+          affiliation: ETH Zurich, Switzerland
+        - name: Dennis Hofheinz
+          affiliation: KIT, Karlsruhe, Germany
+        - name: Thomas Holenstein
+          affiliation: ETH Zurich, Switzerland
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Kaoru Kurosawa
+          affiliation: Ibaraki University, Japan
+        - name: Allison Lewko
+          affiliation: Columbia University, USA
+        - name: Mohammad Mahmoody
+          affiliation: University of Virginia, USA
+        - name: Moni Naor
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Chris Peikert
+          affiliation: Georgia Institute of Technology, USA
+        - name: Phillip Rogaway
+          affiliation: UC Davis, USA
+        - name: Mariana Raykova
+          affiliation: SRI International, USA
+        - name: abhi shelat
+          affiliation: University of Virginia, USA
+        - name: Stefano Tessaro
+          affiliation: UC Santa Barbara, USA
+        - name: Jon Ullman
+          affiliation: Harvard University, USA
+        - name: Daniel Wichs
+          affiliation: Northeastern University, USA
+  2016-a:
+    title: 13th Theory of Cryptography Conference
+    when:
+      start: 2016-01-10
+      end: 2016-01-13
+    location: Suzanne Dellal Center, Tel Aviv, Israel
+    links:
+      - type: website
+        url: http://www.cs.tau.ac.il/conferences/tcc2016/call_for_papers.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-49096-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-662-49096-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 112
+          accepted: 45
+    committees:
+      organizing:
+        - name: Ran Canetti
+          affiliation: Tel Aviv University, Israel Boston University, USA
+          role: cochair
+        - name: Iftach Haitner
+          affiliation: Tel Aviv University, Israel
+          role: cochair
+      program:
+        - name: Eyal Kushilevitz
+          affiliation: Technion, Israel
+          role: cochair
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+          role: cochair
+        - name: Masayuki Abe
+          affiliation: NTT, Japan
+        - name: Amos Beimel
+          affiliation: Ben-Gurion University, Israel
+        - name: Nir Bitansky
+          affiliation: MIT, USA
+        - name: Andrej Bogdanov
+          affiliation: Chinese University of Hong Kong, SAR China
+        - name: Zvika Brakerski
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Christina Brzuska
+          affiliation: Hamburg University of Technology, Germany
+        - name: Nishanth Chandran
+          affiliation: MSR India
+        - name: Melissa Chase
+          affiliation: MSR Redmond, USA
+        - name: Dana Dachman-Soled
+          affiliation: University of Maryland, USA
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Jonathan Katz
+          affiliation: University of Maryland, USA
+        - name: Hugo Krawczyk
+          affiliation: IBM Research, USA
+        - name: Huijia Lin
+          affiliation: UC Santa Barbara, USA
+        - name: Claudio Orlandi
+          affiliation: Aarhus University, Denmark
+        - name: Omkant Pandey
+          affiliation: Drexel University, USA
+        - name: Valerio Pastro
+          affiliation: Columbia University, USA
+        - name: Leonid Reyzin
+          affiliation: Boston University, USA
+        - name: Guy Rothblum
+          affiliation: Samsung Research America, USA
+        - name: Gil Segev
+          affiliation: Hebrew University, Israel
+        - name: Adam Smith
+          affiliation: Pennsylvania State University, USA
+        - name: Vinod Vaikuntanathan
+          affiliation: MIT, USA
+        - name: Ivan Visconti
+          affiliation: University of Salerno, Italy
+        - name: Brent Waters
+          affiliation: UT Austin, USA
+        - name: Vassilis Zikas
+          affiliation: ETH, Switzerland
+  2016-b:
+    title: 14th Theory of Cryptography Conference
+    when:
+      start: 2016-10-31
+      end: 2016-11-03
+    location: Beijing Friendship Hotel, Beijing, China
+    links:
+      - type: website
+        url: http://tcc2016b.sklois.cn/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-53641-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-662-53641-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 113
+          accepted: 45
+    committees:
+      organizing:
+        - name: Dongdai Lin
+          affiliation: Chinese Academy of Sciences, China
+          role: chair
+        - name: Andrew Chi-Chih Yao
+          affiliation: Tsinghua University, China
+          role: chair
+      program:
+        - name: Masayuki Abe
+          affiliation: NTT, Japan
+        - name: Divesh Aggarwal
+          affiliation: NUS, Singapore
+        - name: Andrej Bogdanov
+          affiliation: Chinese University of Hong Kong, Hong Kong
+        - name: Elette Boyle
+          affiliation: IDC Herzliya, Israel
+        - name: Anne Broadbent
+          affiliation: University of Ottawa, Canada
+        - name: Chris Brzuska
+          affiliation: TU Hamburg, Germany
+        - name: David Cash
+          affiliation: Rutgers University, USA
+        - name: Alessandro Chiesa
+          affiliation: University of California, Berkeley, USA
+        - name: Kai-Min Chung
+          affiliation: Academia Sinica, Taiwan
+        - name: Nico Döttling
+          affiliation: University of California, Berkeley, USA
+        - name: Sergey Gorbunov
+          affiliation: University of Waterloo, Canada
+        - name: Martin Hirt
+          affiliation: ETH Zurich, Switzerland
+          role: cochair
+        - name: Abhishek Jain
+          affiliation: Johns Hopkins University, USA
+        - name: Huijia Lin
+          affiliation: University of California, Santa Barbara, USA
+        - name: Hemanta K. Maji
+          affiliation: Purdue University, USA
+        - name: Adam O’Neill
+          affiliation: Georgetown University, USA
+        - name: Rafael Pass
+          affiliation: Cornell University, USA
+        - name: Krzysztof Pietrzak
+          affiliation: IST Austria, Austria
+        - name: Manoj Prabhakaran
+          affiliation: IIT Bombay, India
+        - name: Renato Renner
+          affiliation: ETH Zurich, Switzerland
+        - name: Alon Rosen
+          affiliation: IDC Herzliya, Israel
+        - name: abhi shelat
+          affiliation: Northeastern University, USA
+        - name: Adam Smith
+          affiliation: Pennsylvania State University, USA
+          role: cochair
+        - name: John Steinberger
+          affiliation: Tsinghua University, China
+        - name: Jonathan Ullman
+          affiliation: Northeastern University, USA
+        - name: Vinod Vaikuntanathan
+          affiliation: MIT, USA
+      steering:
+        - name: Mihir Bellare
+          affiliation: UCSD, USA
+        - name: Ivan Damgård
+          affiliation: Aarhus University, Denmark
+        - name: Shafi Goldwasser
+          affiliation: MIT, USA
+        - name: Shai Halevi
+          affiliation: IBM Research, USA
+          role: chair
+        - name: Russell Impagliazzo
+          affiliation: UCSD, USA
+        - name: Ueli Maurer
+          affiliation: ETH, Switzerland
+        - name: Silvio Micali
+          affiliation: MIT, USA
+        - name: Moni Naor
+          affiliation: Weizmann Institute, Israel
+        - name: Tatsuaki Okamoto
+          affiliation: NTT, Japan
+  2017:
+    title: 15th Theory of Cryptography Conference
+    when:
+      start: 2017-11-12
+      end: 2017-11-15
+    location: Johns Hopkins University, Baltimore, Maryland, USA
+    links:
+      - type: website
+        url: https://www.iacr.org/workshops/tcc2017/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-70500-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-70500-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 150
+          accepted: 51
+    committees:
+      organizing:
+        - name: Abhishek Jain
+          affiliation: Johns Hopkins University, USA
+          role: chair
+      program:
+        - name: Benny Applebaum
+          affiliation: Tel Aviv University, Israel
+        - name: Elette Boyle
+          affiliation: IDC Herzliya, Israel
+        - name: Nir Bitansky
+          affiliation: MIT, USA and Tel Aviv University, Israel
+        - name: Zvika Brakerski
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Ran Canetti
+          affiliation: Boston University, USA and Tel Aviv University, Israel
+        - name: Alessandro Chiesa
+          affiliation: University of California, Berkeley, USA
+        - name: Kai-Min Chung
+          affiliation: Academia Sinica, Taiwan
+        - name: Dana Dachman-Soled
+          affiliation: University of Maryland, USA
+        - name: Stefan Dziembowski
+          affiliation: University of Warsaw, Poland
+        - name: Serge Fehr
+          affiliation: CWI Amsterdam, The Netherlands
+        - name: Ben Fuller
+          affiliation: University of Connecticut, USA
+        - name: Divya Gupta
+          affiliation: Microsoft Research India, USA
+        - name: Carmit Hazay
+          affiliation: Bar-Ilan University, Israel
+        - name: Yael Kalai
+          affiliation: Microsoft Research New England, USA
+          role: cochair
+        - name: Anja Lehmann
+          affiliation: IBM Research Zurich, Switzerland
+        - name: Benoît Libert
+          affiliation: CNRS and ENS de Lyon, France
+        - name: Pratyay Mukherjee
+          affiliation: Visa Research, USA
+        - name: Omer Paneth
+          affiliation: MIT, USA
+        - name: Rafael Pass
+          affiliation: Cornell University, USA
+        - name: Krzysztof Pietrzak
+          affiliation: IST Austria
+        - name: Mariana Raykova
+          affiliation: Yale University, USA
+        - name: Leonid Reyzin
+          affiliation: Boston University, USA
+          role: cochair
+        - name: Guy Rothblum
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Ron Rothblum
+          affiliation: MIT, USA
+        - name: Amit Sahai
+          affiliation: University of California, Los Angeles, USA
+        - name: Elaine Shi
+          affiliation: Cornell University, USA
+        - name: Stefano Tessaro
+          affiliation: University of California, Santa Barbara, USA
+        - name: Salil Vadhan
+          affiliation: Harvard University, USA
+        - name: Daniel Wichs
+          affiliation: Northeastern University, USA
+        - name: Hoeteck Wee
+          affiliation: CNRS and ENS, France
+        - name: Yu Yu
+          affiliation: Shanghai Jiao Tong University, China
+        - name: Mark L. Zhandry
+          affiliation: Princeton University, USA
+        - name: Hong-Sheng Zhou
+          affiliation: Virginia Commonwealth University, USA
+      steering:
+        - name: Mihir Bellare
+          affiliation: University of California, San Diego, USA
+        - name: Ivan Damgård
+          affiliation: Aarhus University, Denmark
+        - name: Shai Halevi
+          affiliation: IBM Research, USA
+          role: chair
+        - name: Russell Impagliazzo
+          affiliation: University of California, San Diego, USA
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+        - name: Ueli Maurer
+          affiliation: ETH, Switzerland
+        - name: Moni Naor
+          affiliation: Weizmann Institute of Science, Israel
+  2018:
+    title: 16th Theory of Cryptography Conference
+    when:
+      start: 2018-11-11
+      end: 2018-11-14
+    location: Panaji, Goa, India
+    links:
+      - type: website
+        url: https://tcc.iacr.org/2018
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-03807-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-03807-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 168
+          accepted: 50
+    committees:
+      organizing:
+        - name: Shweta Agrawal
+          affiliation: Indian Institute of Technology, Madras, India
+          role: cochair
+        - name: Manoj Prabhakaran
+          affiliation: Indian Institute of Technology, Bombay, India
+          role: cochair
+      program:
+        - name: Masayuki Abe
+          affiliation: NTT and Kyoto University, Japan
+        - name: Divesh Aggarwal
+          affiliation: National University of Singapore, Singapore
+        - name: Shweta Agrawal
+          affiliation: Indian Institute of Technology, Madras, India
+        - name: Gilad Asharov
+          affiliation: Cornell Tech, USA
+        - name: Amos Beimel
+          affiliation: Ben-Gurion University, Israel
+          role: cochair
+        - name: Andrej Bogdanov
+          affiliation: The Chinese University of Hong Kong, SAR China
+        - name: Zvika Brakerski
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Nishanth Chandran
+          affiliation: Microsoft Research, India
+        - name: Stefan Dziembowski
+          affiliation: University of Warsaw, Poland
+          role: cochair
+        - name: Sebastian Faust
+          affiliation: TU Darmstadt, Germany
+        - name: Marc Fischlin
+          affiliation: TU Darmstadt, Germany
+        - name: Iftach Haitner
+          affiliation: Tel Aviv University, Israel
+        - name: Martin Hirt
+          affiliation: ETH Zurich, Switzerland
+        - name: Pavel Hubáček
+          affiliation: Charles University in Prague, Czech Republic
+        - name: Aggelos Kiayias
+          affiliation: University of Edinburgh, UK
+        - name: Eyal Kushilevitz
+          affiliation: Technion, Israel
+        - name: Anna Lysyanskaya
+          affiliation: Brown University, USA
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+        - name: Eran Omri
+          affiliation: Ariel University, Israel
+        - name: Chris Peikert
+          affiliation: University of Michigan – Ann Arbor, USA
+        - name: Krzysztof Pietrzak
+          affiliation: IST Austria, Austria
+        - name: Antigoni Polychroniadou
+          affiliation: Cornell University, USA
+        - name: Alon Rosen
+          affiliation: IDC Herzliya, Israel
+        - name: Mike Rosulek
+          affiliation: Oregon State University, USA
+        - name: Vinod Vaikuntanathan
+          affiliation: MIT, USA
+        - name: Ivan Visconti
+          affiliation: University of Salerno, Italy
+        - name: Hoeteck Wee
+          affiliation: CNRS and ENS, France
+        - name: Mor Weiss
+          affiliation: Northeastern University, USA
+        - name: Stefan Wolf
+          affiliation: University of Lugano, Switzerland
+        - name: Vassilis Zikas
+          affiliation: University of Edinburgh, UK
+      steering:
+        - name: Ivan Damgård
+          affiliation: Aarhus University, Denmark
+        - name: Shai Halevi
+          affiliation: IBM Research, USA
+          role: chair
+        - name: Huijia (Rachel) Lin
+          affiliation: UCSB, USA
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+        - name: Ueli Maurer
+          affiliation: ETH, Switzerland
+        - name: Moni Naor
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Manoj Prabhakaran
+          affiliation: Indian Institute of Technology, Bombay, India
+  2019:
+    title: 17th Theory of Cryptography Conference
+    when:
+      start: 2019-12-01
+      end: 2019-12-05
+    location: DB Museum, Nuremberg, Germany
+    links:
+      - type: website
+        url: https://tcc.iacr.org/2019/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-36030-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-36030-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 147
+          accepted: 43
+    committees:
+      organizing:
+        - name: Dominique Schröder
+          affiliation: University of Erlangen-Nuremberg, Germany
+          role: chair
+      program:
+        - name: Dennis Hofheinz
+          affiliation: Karlsruhe Institute of Technology
+          role: cochair
+        - name: Alon Rosen
+          affiliation: IDC Herzliya
+          role: cochair
+        - name: Adi Akavia
+          affiliation: Haifa University, Israel
+        - name: Joël Alwen
+          affiliation: Wickr, USA
+        - name: Benny Applebaum
+          affiliation: Tel Aviv University, Israel
+        - name: Gilad Asharov
+          affiliation: JP Morgan AI Research, USA
+        - name: Nir Bitansky
+          affiliation: Tel Aviv University, Israel
+        - name: Chris Brzuska
+          affiliation: Aalto University, Finland
+        - name: Kai-Min Chung
+          affiliation: Institute of Information Science, Academia Sinica, Taiwan
+        - name: Ran Cohen
+          affiliation: BU and Northeastern University, USA
+        - name: Geoffroy Couteau
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Dana Dachman-Soled
+          affiliation: University of Maryland, USA
+        - name: Nico Döttling
+          affiliation: CISPA, Saarbrücken, Germany
+        - name: Marc Fischlin
+          affiliation: Technische Universität Darmstadt, Germany
+        - name: Siyao Guo
+          affiliation: NYU Shanghai, China
+        - name: Julia Hesse
+          affiliation: Technische Universität Darmstadt, Germany
+        - name: Pavel Hubáček
+          affiliation: Charles University Prague, Czech Republic
+        - name: Abhishek Jain
+          affiliation: Johns Hopkins University, USA
+        - name: Bhavana Kanukurthi
+          affiliation: Indian Institute of Science, India
+        - name: Eike Kiltz
+          affiliation: Ruhr-Universität Bochum, Germany
+        - name: Susumu Kiyoshima
+          affiliation: NTT Secure Platform Laboratories, Japan
+        - name: Venkata Koppula
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Mohammad Mahmoody
+          affiliation: University of Virginia, USA
+        - name: Nikolaos Makriyannis
+          affiliation: Technion, Israel
+        - name: Pratyay Mukherjee
+          affiliation: Visa Research, San Francisco, USA
+        - name: Jörn Müller-Quade
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Ryo Nishimaki
+          affiliation: NTT Secure Platform Laboratories, Japan
+        - name: Omer Paneth
+          affiliation: MIT, USA
+        - name: Antigoni Polychroniadou
+          affiliation: JP Morgan AI Research, USA
+        - name: Mariana Raykova
+          affiliation: Google, Inc., New York, USA
+        - name: Ron Rothblum
+          affiliation: IDC Herzliya, Israel
+        - name: Noah Stephens-Davidowitz
+          affiliation: MIT, USA
+        - name: Prashant Vasudevan
+          affiliation: UC Berkeley, USA
+        - name: Yu Yu
+          affiliation: Shanghai Jiaotong University, China
+        - name: Muthuramakrishnan Venkitasubramaniam
+          affiliation: University of Rochester, USA
+  2020:
+    title: 18th Theory of Cryptography Conference
+    when:
+      start: 2020-11-16
+      end: 2020-11-19
+    location: Online
+    links:
+      - type: website
+        url: https://tcc.iacr.org/2020
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-64375-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-64375-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 167
+          accepted: 71
+    committees:
+      organizing:
+        - name: Alessandra Scafuro
+          affiliation: North Carolina State University, USA
+          role: chair
+      program:
+        - name: Rafael Pass
+          affiliation: Cornell Tech, USA
+          role: cochair
+        - name: Krzysztof Pietrzak
+          affiliation: IST Austria, Austria
+          role: cochair
+        - name: Prabhanjan Ananth
+          affiliation: University of California, Santa Barbara, USA
+        - name: Marshall Ball
+          affiliation: Columbia University, USA
+        - name: Sonia Belaïd
+          affiliation: CryptoExperts, France
+        - name: Jeremiah Blocki
+          affiliation: Purdue University, USA
+        - name: Andrej Bogdanov
+          affiliation: The Chinese University of Hong Kong, Hong Kong
+        - name: Chris Brzuszka
+          affiliation: Aalto University, Finland
+        - name: Ignacio Cascudo
+          affiliation: IMDEA Software Institute, Spain
+        - name: Kai-Min Chung
+          affiliation: Academia Sinica, Taiwan
+        - name: Aloni Cohen
+          affiliation: Boston University, USA
+        - name: Ran Cohen
+          affiliation: Northeastern University, USA
+        - name: Nico Dottling
+          affiliation: CISPA - Helmholtz Center for Information Security, Germany
+        - name: Stefan Dziembowski
+          affiliation: University of Warsaw, Poland
+        - name: Oriol Farràs
+          affiliation: Universitat Rovira i Virgili, Spain
+        - name: Georg Fuchsbauer
+          affiliation: TU Wien, Austria
+        - name: Niv Gilboa
+          affiliation: Ben-Gurion University of the Negev, Israel
+        - name: Vipul Goyal
+          affiliation: Carnegie Mellon University, USA
+        - name: Mohammad Hajiabadi
+          affiliation: University of California, Berkeley, USA
+        - name: Justin Holmgren
+          affiliation: NTT Research, USA
+        - name: Zahra Jafargholi
+          affiliation: Aarhus University, Denmark
+        - name: Yael Tauman Kalai
+          affiliation: Microsoft Research and MIT, USA
+        - name: Seny Kamara
+          affiliation: Brown University, USA
+        - name: Dakshita Khurana
+          affiliation: University of Illinois Urbana-Champaign, USA
+        - name: Markulf Kohlweiss
+          affiliation: The University of Edinburgh, UK
+        - name: Ilan Komargodski
+          affiliation: NTT Research, USA
+        - name: Huijia Lin
+          affiliation: University of Washington, USA
+        - name: Mohammad Mahmoody
+          affiliation: University of Virginia, USA
+        - name: Jesper Buus Nielsen
+          affiliation: Aarhus University, Denmark
+        - name: Emmanuela Orsini
+          affiliation: KU Leuven, Belgium
+        - name: Sunoo Park
+          affiliation: MIT and Harvard University, USA
+        - name: Anat Paskin-Cherniavsky
+          affiliation: Ariel University, Israel
+        - name: Oxana Poburinnaya
+          affiliation: Simons Institute for the Theory of Computing, USA
+        - name: Silas Richelson
+          affiliation: University of California, Riverside, USA
+        - name: Alon Rosen
+          affiliation: IDC Herzliya, Israel
+        - name: Abhi Shelat
+          affiliation: Northeastern University, USA
+        - name: Nicholas Spooner
+          affiliation: University of California, Berkeley, USA
+        - name: Uri Stemmer
+          affiliation: Ben-Gurion University of the Negev, Israel
+        - name: Justin Thaler
+          affiliation: Georgetown University, USA
+        - name: Daniel Wichs
+          affiliation: Northeastern University and NTT Research, USA
+        - name: Eylon Yogev
+          affiliation: Boston University, USA, and Tel Aviv University, Israel
+  2021:
+    title: 19th Theory of Cryptography Conference
+    when:
+      start: 2021-11-08
+      end: 2021-11-11
+    location: North Carolina State University, Raleigh, North Carolina, USA
+    links:
+      - type: website
+        url: https://tcc.iacr.org/2021
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-90459-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-90459-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 161
+          accepted: 66
+    committees:
+      organizing:
+        - name: Alessandra Scafuro
+          affiliation: North Carolina State University, USA
+          role: chair
+      program:
+        - name: Kobbi Nissim
+          affiliation: Georgetown University, USA
+          role: cochair
+        - name: Brent Waters
+          affiliation: NTT Research and University of Texas at Austin, USA
+          role: cochair
+        - name: Masayuki Abe
+          affiliation: NTT, Japan
+        - name: Ittai Abraham
+          affiliation: VMware, Israel
+        - name: Benny Applebaum
+          affiliation: Tel Aviv University, Israel
+        - name: Gilad Asharov
+          affiliation: Bar-Ilan University, Israel
+        - name: Amos Beimel
+          affiliation: Ben-Gurion University, Israel
+        - name: Andrej Bogdanov
+          affiliation: Chinese University of Hong Kong, Hong Kong
+        - name: Elette Boyle
+          affiliation: IDC Herzliya, Israel
+        - name: Chris Brzuska
+          affiliation: Aalto University, Finland
+        - name: Mark Bun
+          affiliation: Boston University, USA
+        - name: Yilei Chen
+          affiliation: Tsinghua University, China
+        - name: Itai Dinur
+          affiliation: Ben-Gurion University, Israel
+        - name: Pooya Farshim
+          affiliation: University of York, UK
+        - name: Sanjam Garg
+          affiliation: NTT Research and UC Berkeley, USA
+        - name: Rishab Goyal
+          affiliation: MIT, USA
+        - name: Siyao Guo
+          affiliation: NYU Shanghai, China
+        - name: Iftach Haitner
+          affiliation: Tel Aviv University, Israel
+        - name: Mohammad Hajiabadi
+          affiliation: University of Waterloo, Canada
+        - name: Carmit Hazay
+          affiliation: Bar-Ilan University, Israel
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Abhishek Jain
+          affiliation: Johns Hopkins University, USA
+        - name: Stacey Jeffery
+          affiliation: CWI, The Netherlands
+        - name: Lisa Kohl
+          affiliation: CWI, The Netherlands
+        - name: Ilan Komargodski
+          affiliation: NTT Research and Hebrew University, Israel
+        - name: Benoit Libert
+          affiliation: CNRS and ENS de Lyon, France
+        - name: Huijia Lin
+          affiliation: University of Washington, USA
+        - name: Alex Lombardi
+          affiliation: MIT, USA
+        - name: Vadim Lyubashevsky
+          affiliation: IBM Research - Zurich, Switzerland
+        - name: Jesper Buus Nielsen
+          affiliation: Aarhus University, Denmark
+        - name: Ryo Nishimaki
+          affiliation: NTT, USA
+        - name: Omkant Pandey
+          affiliation: Stony Brook University, USA
+        - name: Omer Paneth
+          affiliation: Tel Aviv University, Israel
+        - name: Manoj Prabhakaran
+          affiliation: ITT Bombay, India
+        - name: Leo Reyzin
+          affiliation: Boston University, USA
+        - name: Alon Rosen
+          affiliation: Bocconi University, Italy, and IDC Herzliya, Israel
+        - name: Guy Rothblum
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Christian Schaffner
+          affiliation: QuSoft and University of Amsterdam, The Netherlands
+        - name: Peter Scholl
+          affiliation: Aarhus University, Denmark
+        - name: Gil Segev
+          affiliation: Hebrew University, Israel
+        - name: Justin Thaler
+          affiliation: Georgetown University, USA
+        - name: Muthu Venkitasubramaniam
+          affiliation: Georgetown University, USA
+        - name: Mark Zhandry
+          affiliation: NTT Research and Princeton University, USA
+  2022:
+    title: 20th Theory of Cryptography Conference
+    when:
+      start: 2022-11-07
+      end: 2022-11-10
+    location: University of Chicago, Chicago, Illinois, USA
+    links:
+      - type: website
+        url: https://tcc.iacr.org/2022/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-22318-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-22318-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 139
+          accepted: 60
+    committees:
+      organizing:
+        - name: David Cash
+          affiliation: University of Chicago, USA
+          role: chair
+      program:
+        - name: Eike Kiltz
+          affiliation: Ruhr-Universität Bochum, Germany
+          role: cochair
+        - name: Vinod Vaikuntanathan
+          affiliation: MIT, USA
+          role: cochair
+        - name: Gilad Asharov
+          affiliation: Bar-Ilan University, Israel
+        - name: Marshall Ball
+          affiliation: New York University, USA
+        - name: Amos Beimel
+          affiliation: Ben Gurion University, Israel
+        - name: Fabrice Benhamouda
+          affiliation: Algorand Foundation, USA
+        - name: Nir Bitansky
+          affiliation: Tel Aviv University, Israel
+        - name: Zvika Brakerski
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Anne Broadbent
+          affiliation: University of Ottawa, Canada
+        - name: Yilei Chen
+          affiliation: Tsinghua University, China
+        - name: Ran Cohen
+          affiliation: Reichman University, Israel
+        - name: Geoffroy Couteau
+          affiliation: CNRS, IRIF, Université Paris Cité, France
+        - name: Nils Fleischhacker
+          affiliation: Ruhr University Bochum, Germany
+        - name: Rishab Goyal
+          affiliation: University of Wisconsin-Madison, USA
+        - name: Siyao Guo
+          affiliation: NYU Shanghai, China
+        - name: Dennis Hofheinz
+          affiliation: ETH Zurich, Switzerland
+        - name: Gabe Kaptchuk
+          affiliation: Boston University, USA
+        - name: Jonathan Katz
+          affiliation: University of Maryland, USA
+        - name: Dakshita Khurana
+          affiliation: UIUC, USA
+        - name: Susumu Kiyoshima
+          affiliation: NTT Research, USA
+        - name: Karen Klein
+          affiliation: ETH Zurich, Switzerland
+        - name: Venkata Koppula
+          affiliation: Indian Institute of Technology Delhi, India
+        - name: Eyal Kushilevitz
+          affiliation: Technion, Israel
+        - name: Alex Lombardi
+          affiliation: University of California, Berkeley, USA
+        - name: Julian Loss
+          affiliation: CISPA Helmholtz Center for Information Security, Germany
+        - name: Fermi Ma
+          affiliation: Simons Institute and UC Berkeley, USA
+        - name: Mohammad Mahmoody
+          affiliation: University of Virginia, USA
+        - name: Ryo Nishimaki
+          affiliation: NTT Corporation, Japan
+        - name: Adam O’Neill
+          affiliation: University of Massachusetts Amherst, USA
+        - name: Emmanuela Orsini
+          affiliation: KU Leuven, Belgium
+        - name: Omer Paneth
+          affiliation: Tel Aviv University, Israel
+        - name: Alon Rosen
+          affiliation: Bocconi University, Italy
+        - name: Lior Rotem
+          affiliation: The Hebrew University, Israel
+        - name: Ron Rothblum
+          affiliation: Technion, Israel
+        - name: Peter Scholl
+          affiliation: Aarhus University, Denmark
+        - name: Sruthi Sekar
+          affiliation: UC Berkeley, USA
+        - name: Katerina Sotiraki
+          affiliation: UC Berkeley, USA
+        - name: Nicholas Spooner
+          affiliation: University of Warwick, UK
+        - name: Noah Stephens-Davidowitz
+          affiliation: Cornell University, USA
+        - name: Stefano Tessaro
+          affiliation: University of Washington, USA
+        - name: Prashant Vasudevan
+          affiliation: National University of Singapore, Singapore
+        - name: David Wu
+          affiliation: University of Texas at Austin, USA
+        - name: Yu Yu
+          affiliation: Shanghai Jiao Tong University, China
+        - name: Mark Zhandry
+          affiliation: NTT Research and Princeton University, USA
+      steering:
+        - name: Jesper Buus Nielsen
+          affiliation: Aarhus University, Denmark
+        - name: Krzysztof Pietrzak
+          affiliation: Institute of Science and Technology, Austria
+        - name: Huijia (Rachel) Lin
+          affiliation: UCSB, USA
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+        - name: Manoj M. Prabhakaran
+          affiliation: IIT Bombay, India
+        - name: Salil Vadhan
+          affiliation: Harvard University, USA
+  2023:
+    title: 21st Theory of Cryptography Conference
+    when:
+      start: 2023-11-29
+      end: 2023-12-02
+    location: Academia Sinica, Taipei, Taiwan
+    links:
+      - type: website
+        url: https://tcc.iacr.org/2023/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-48615-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-48615-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 168
+          accepted: 68
+    committees:
+      organizing:
+        - name: Kai-Min Chung
+          affiliation: Academia Sinica, Taiwan
+          role: cochair
+        - name: Bo-Yin Yang
+          affiliation: Academia Sinica, Taiwan
+          role: cochair
+      program:
+        - name: Guy N. Rothblum
+          affiliation: Apple, USA and Weizmann Institute, Israel
+          role: cochair
+        - name: Hoeteck Wee
+          affiliation: NTT Research, USA and ENS, France
+          role: cochair
+        - name: Prabhanjan Ananth
+          affiliation: UCSB, USA
+        - name: Christian Badertscher
+          affiliation: Input Output, Switzerland
+        - name: Chris Brzuska
+          affiliation: Aalto University, Finland
+        - name: Ran Canetti
+          affiliation: Boston University, USA
+        - name: Nico Döttling
+          affiliation: CISPA, Germany
+        - name: Rosario Gennaro
+          affiliation: CUNY and Protocol Labs, USA
+        - name: Aarushi Goel
+          affiliation: NTT Research, USA
+        - name: Siyao Guo
+          affiliation: NYU Shanghai, China
+        - name: Shai Halevi
+          affiliation: AWS, USA
+        - name: Pavel Hubáček
+          affiliation: Czech Academy of Sciences and Charles University, Czech Republic
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Aayush Jain
+          affiliation: CMU, USA
+        - name: Zhengzhong Jin
+          affiliation: MIT, USA
+        - name: Yael Kalai
+          affiliation: Microsoft Research and MIT, USA
+        - name: Chethan Kamath
+          affiliation: Tel Aviv University, Israel
+        - name: Bhavana Kanukurthi
+          affiliation: IISc, India
+        - name: Jiahui Liu
+          affiliation: MIT, USA
+        - name: Mohammad Mahmoody
+          affiliation: University of Virginia, USA
+        - name: Giulio Malavolta
+          affiliation: Bocconi University, Italy and Max Planck Institute for Security and Privacy, Germany
+        - name: Peihan Miao
+          affiliation: Brown University, USA
+        - name: Eran Omri
+          affiliation: Ariel University, Israel
+        - name: Claudio Orlandi
+          affiliation: Aarhus, Denmark
+        - name: João Ribeiro
+          affiliation: NOVA LINCS and NOVA University Lisbon, Portugal
+        - name: Doreen Riepel
+          affiliation: UC San Diego, USA
+        - name: Carla Ràfols
+          affiliation: Universitat Pompeu Fabra, Spain
+        - name: Luisa Siniscalchi
+          affiliation: Technical University of Denmark, Denmark
+        - name: Naomi Sirkin
+          affiliation: Drexel University, USA
+        - name: Nicholas Spooner
+          affiliation: University of Warwick, USA
+        - name: Akshayaram Srinivasan
+          affiliation: University of Toronto, Canada
+        - name: Stefano Tessaro
+          affiliation: University of Washington, USA
+        - name: Eliad Tsfadia
+          affiliation: Georgetown University, USA
+        - name: Mingyuan Wang
+          affiliation: UC Berkeley, USA
+        - name: Shota Yamada
+          affiliation: AIST, Japan
+        - name: Takashi Yamakawa
+          affiliation: NTT Social Informatics Laboratories, Japan
+        - name: Kevin Yeo
+          affiliation: Google and Columbia University, USA
+        - name: Eylon Yogev
+          affiliation: Bar-Ilan University, Israel
+        - name: Mark Zhandry
+          affiliation: NTT Research, USA
+      steering:
+        - name: Jesper Buus Nielsen
+          affiliation: Aarhus University, Denmark
+        - name: Krzysztof Pietrzak
+          affiliation: Institute of Science and Technology, Austria
+        - name: Huijia (Rachel) Lin
+          affiliation: University of Washington, USA
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+        - name: Manoj M. Prabhakaran
+          affiliation: IIT Bombay, India
+        - name: Salil Vadhan
+          affiliation: Harvard University, USA
+  2024:
+    title: 22nd Theory of Cryptography Conference
+    when:
+      start: 2024-12-02
+      end: 2024-12-06
+    location: Bocconi University, Milan, Italy
+    links:
+      - type: website
+        url: https://tcc.iacr.org/2024/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-78011-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-78011-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 172
+          accepted: 68
+    committees:
+      organizing:
+        - name: Emmanuela Orsini
+          affiliation: Bocconi University, Italy
+          role: chair
+      program:
+        - name: Elette Boyle
+          affiliation: Reichman University, Israel & NTT Research, USA
+          role: cochair
+        - name: Mohammad Mahmoody
+          affiliation: University of Virginia, USA
+          role: cochair
+        - name: Prabhanjan Ananth
+          affiliation: UC Santa Barbara, USA
+        - name: Benny Applebaum
+          affiliation: Tel Aviv University, Israel
+        - name: Amos Beimel
+          affiliation: Ben-Gurion University of the Negev, Israel
+        - name: Chris Brzuska
+          affiliation: Aalto University, Finland
+        - name: Yilei Chen
+          affiliation: Tsinghua University, China
+        - name: Ran Cohen
+          affiliation: Reichman University, Israel
+        - name: Geoffroy Couteau
+          affiliation: CNRS, IRIF, Université Paris Cité, France
+        - name: Itai Dinur
+          affiliation: Ben-Gurion University of the Negev, Israel
+        - name: Yevgeniy Dodis
+          affiliation: New York University, USA
+        - name: Stefan Dziembowski
+          affiliation: University of Warsaw & IDEAS NCBR, Poland
+        - name: Nils Fleischhacker
+          affiliation: Ruhr University Bochum, Germany
+        - name: Chaya Ganesh
+          affiliation: Indian Institute of Science, Bangalore, India
+        - name: Aarushi Goel
+          affiliation: NTT Research, USA
+        - name: Siyao Guo
+          affiliation: NYU Shanghai, China
+        - name: Mohammad Hajiabadi
+          affiliation: University of Waterloo, Canada
+        - name: Carmit Hazay
+          affiliation: Bar-Ilan University, Israel
+        - name: Justin Holmgren
+          affiliation: NTT Research, USA
+        - name: Aayush Jain
+          affiliation: Carnegie Mellon University, USA
+        - name: Zhengzhong Jin
+          affiliation: Northeastern University, USA
+        - name: Dakshita Khurana
+          affiliation: University of Illinois at Urbana-Champaign, USA
+        - name: Susumu Kiyoshima
+          affiliation: NTT Social Informatics Laboratories, Japan
+        - name: Lisa Kohl
+          affiliation: CWI Amsterdam, Netherlands
+        - name: Ilan Komargodski
+          affiliation: Hebrew University of Jerusalem, Israel & NTT Research, USA
+        - name: Eyal Kushilevitz
+          affiliation: Technion, Israel
+        - name: Huijia (Rachel) Lin
+          affiliation: University of Washington, USA
+        - name: Alex Lombardi
+          affiliation: Princeton University, USA
+        - name: Fermi Ma
+          affiliation: Simons Institute and UC Berkeley, USA
+        - name: Hemanta K. Maji
+          affiliation: Purdue University, USA
+        - name: Giulio Malavolta
+          affiliation: Bocconi University, Italy & Max Planck Institute, Germany
+        - name: Noam Mazor
+          affiliation: Tel Aviv University, Israel
+        - name: Pierre Meyer
+          affiliation: Aarhus University, Denmark
+        - name: Ryo Nishimaki
+          affiliation: NTT Social Informatics Laboratories, Japan
+        - name: Omer Paneth
+          affiliation: Tel Aviv University, Israel
+        - name: Krzysztof Pietrzak
+          affiliation: Institute of Science and Technology Austria, Austria
+        - name: Manoj Prabhakaran
+          affiliation: IIT Bombay, India
+        - name: Willy Quach
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Divya Ravi
+          affiliation: University of Amsterdam, Netherlands
+        - name: Alon Rosen
+          affiliation: Bocconi University, Italy and Reichman University, Israel
+        - name: Lior Rotem
+          affiliation: Stanford University, USA
+        - name: Peter Scholl
+          affiliation: Aarhus University, Denmark
+        - name: Sruthi Sekar
+          affiliation: IIT Bombay, India
+        - name: Luisa Siniscalchi
+          affiliation: Technical University of Denmark, Denmark
+        - name: Eliad Tsfadia
+          affiliation: Georgetown University, USA
+        - name: Prashant Nalini Vasudevan
+          affiliation: National University of Singapore, Singapore
+        - name: Muthu Venkitasubramaniam
+          affiliation: Georgetown University, USA
+        - name: Mingyuan Wang
+          affiliation: UC Berkeley, USA
+        - name: Daniel Wichs
+          affiliation: Northeastern University & NTT Research, USA
+        - name: Takashi Yamakawa
+          affiliation: NTT Social Informatics Laboratories, Japan
+      steering:
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Huijia (Rachel) Lin
+          affiliation: University of Washington, USA
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+        - name: Jesper Buus Nielsen
+          affiliation: Aarhus University, Denmark
+        - name: Krzysztof Pietrzak
+          affiliation: Institute of Science and Technology Austria, Austria
+        - name: Manoj M. Prabhakaran
+          affiliation: IIT Bombay, India
+        - name: Salil Vadhan
+          affiliation: Harvard University, USA
+  2025:
+    title: 23rd Theory of Cryptography Conference
+    when:
+      start: 2025-12-01
+      end: 2025-12-05
+    location: Aarhus University, Aarhus, Denmark
+    links:
+      - type: website
+        url: https://tcc.iacr.org/2025/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-032-12287-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-12287-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 242
+          accepted: 70
+    committees:
+      organizing:
+        - name: Claudio Orlandi
+          affiliation: Aarhus University, Denmark
+          role: cochair
+        - name: Sophia Yakoubov
+          affiliation: Aarhus University, Denmark
+          role: cochair
+        - name: Peter Scholl
+          affiliation: Aarhus University, Denmark
+          role: cochair
+      program:
+        - name: Benny Applebaum
+          affiliation: Tel Aviv University, Israel
+          role: cochair
+        - name: Huijia (Rachel) Lin
+          affiliation: University of Washington, USA
+          role: cochair
+        - name: Divesh Aggawal
+          affiliation: National University of Singapore, Singapore
+        - name: Prabhanjan Ananth
+          affiliation: University of California, Santa Barbara, USA
+        - name: Marshall Ball
+          affiliation: New York University, USA
+        - name: James Bartusek
+          affiliation: New York University, USA
+        - name: Andrej Bogdanov
+          affiliation: University of Ottawa, Canada
+        - name: Ran Canetti
+          affiliation: Boston University, USA
+        - name: Kai-Min Chung
+          affiliation: Academia Sinica, Taiwan
+        - name: Ivan Damgard
+          affiliation: Aarhus University, Denmark
+        - name: Nico Döttling
+          affiliation: CISPA Helmholtz Center, Germany
+        - name: Cody Freitag
+          affiliation: Northeastern University, USA
+        - name: Aarushi Goel
+          affiliation: Purdue University, USA
+        - name: Shai Halevi
+          affiliation: Amazon Web Services, USA
+        - name: Aayush Jain
+          affiliation: Carnegie Mellon University, USA
+        - name: Abhishek Jain
+          affiliation: NTT Research and John Hopkins University, USA
+        - name: Zhenzhong Jin
+          affiliation: Northeastern University, USA
+        - name: Daniel Jost
+          affiliation: Blanqet, USA
+        - name: Wei-kai Lin
+          affiliation: University of Virginia, USA
+        - name: Ji Luo
+          affiliation: Boston University, USA
+        - name: Hemanta Maji
+          affiliation: Purdue University, USA
+        - name: Peihan Miao
+          affiliation: Brown University, USA
+        - name: Tomoyuki Morimae
+          affiliation: Kyoto University, Japan
+        - name: Varun Narayanan
+          affiliation: University of California, Los Angeles, USA
+        - name: Ryo Nishimaki
+          affiliation: NTT Social Informatics Laboratories, Japan
+        - name: Eran Omri
+          affiliation: Ariel University, Israel
+        - name: Alexander Poremba
+          affiliation: Boston University, USA
+        - name: Leonid Reyzin
+          affiliation: Boston University, USA
+        - name: João Ribeiro
+          affiliation: Instituto de Telecomunicações and Instituto Superior Técnico, Universidade de Lisboa, Portugal
+        - name: Lior Rotem
+          affiliation: Stanford University, USA
+        - name: Guy Rothblum
+          affiliation: Apple, USA
+        - name: Luisa Siniscalchi
+          affiliation: Technical University of Denmark, Denmark
+        - name: Yifan Song
+          affiliation: Tsinghua University and Shanghai Qi Zhi Institute, China
+        - name: Katerina Sotiraki
+          affiliation: Yale University, USA
+        - name: Akshayaram Srinivasan
+          affiliation: University of Toronto, Canada
+        - name: Prashant Vasudevan
+          affiliation: National University of Singapore, Singapore
+        - name: Brent Waters
+          affiliation: NTT Research and University of Texas at Austin, USA
+        - name: Hoeteck Wee
+          affiliation: NTT Research, USA
+        - name: Shota Yamada
+          affiliation: AIST, Japan
+        - name: Takashi Yamakawa
+          affiliation: NTT Social Informatics Laboratories and Kyoto University, Japan
+        - name: Vassilis Zikas
+          affiliation: Georgia Tech, USA
+      steering:
+        - name: Jesper Buus Nielsen
+          affiliation: Aarhus University, Denmark
+        - name: Krzysztof Pietrzak
+          affiliation: Institute of Science and Technology Austria, Austria
+        - name: Huijia (Rachel) Lin
+          affiliation: University of Washington, USA
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+        - name: Manoj M. Prabhakaran
+          affiliation: IIT Bombay, India
+        - name: Salil Vadhan
+          affiliation: Harvard University, USA
+  2026:
+    title: 24th Theory of Cryptography Conference
+    when:
+      start: 2026-11-10
+      end: 2026-11-13
+    location: New York University, New York, New York, USA
+    links:
+      - type: website
+        url: https://tcc.iacr.org/2026
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-032-43588-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-43588-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 177
+          accepted: 69
+    deadlines:
+      - milestone: submission
+        at: 2026-05-19
+      - milestone: notification
+        at: 2026-08-20
+      - milestone: camera-ready
+        at: 2026-09-15
+    committees:
+      organizing:
+        - name: Marshall Ball
+          affiliation: New York University, USA
+          role: cochair
+        - name: Benedikt Bünz
+          affiliation: New York University, USA
+          role: cochair
+        - name: Mariana Raykova
+          affiliation: Google, USA
+          role: cochair
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+          role: cochair
+      program:
+        - name: Dana Dachman-Soled
+          affiliation: University of Maryland, USA
+          role: cochair
+        - name: Daniel Wichs
+          affiliation: Northeastern University & NTT Research, USA
+          role: cochair
+        - name: Damiano Abram
+          affiliation: University of Edinburgh, UK
+        - name: Anasuya Acharya
+          affiliation: Aarhus University, Denmark
+        - name: Divesh Aggarwal
+          affiliation: National University of Singapore, Singapore
+        - name: Bar Alon
+          affiliation: Tel Aviv University, Israel
+        - name: Prabhanjan Ananth
+          affiliation: University of California, Santa Barbara, USA
+        - name: Gal Arnon
+          affiliation: Bocconi University, Italy
+        - name: Gilad Asharov
+          affiliation: Bar-Ilan University, Israel
+        - name: James Bartusek
+          affiliation: Columbia University, USA
+        - name: Jeremiah Blocki
+          affiliation: Purdue University, USA
+        - name: Zvika Brakerski
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Ran Canetti
+          affiliation: Boston University, USA
+        - name: Binyi Chen
+          affiliation: Stanford University, USA
+        - name: Yilei Chen
+          affiliation: Tsinghua University, China
+        - name: Miranda Christ
+          affiliation: Columbia University, USA
+        - name: Kai-Min Chung
+          affiliation: Academia Sinica, Taiwan
+        - name: Yevgeniy Dodis
+          affiliation: New York University, USA
+        - name: Nico Döttling
+          affiliation: CISPA Helmholtz Center for Information
+        - name: Jesko Dujmovic
+          affiliation: Northeastern University, USA
+        - name: Yuval Efron
+          affiliation: Ritual, USA
+        - name: Cody Freitag
+          affiliation: Northeastern University, USA and Hebrew
+        - name: Chaya Ganesh
+          affiliation: Indian Institute of Science, India
+        - name: Siyao Guo
+          affiliation: NYU Shanghai, China
+        - name: Iftach Haitner
+          affiliation: Stellar Development Foundation and Tel Aviv
+        - name: Alex Hoover
+          affiliation: Stevens Institute of Technology, USA
+        - name: Rahul Ilango
+          affiliation: Institute for Advanced Study, USA
+        - name: Yuval Ishai
+          affiliation: Technion, Israel and AWS, USA
+        - name: Abhishek Jain
+          affiliation: NTT Research & Johns Hopkins University, USA
+        - name: Bhavana Kanukurthi
+          affiliation: Indian Institute of Science, India
+        - name: Jonathan Katz
+          affiliation: Google, USA
+        - name: Ilan Komargodski
+          affiliation: Hebrew University of Jerusalem, Israel
+        - name: Wei-Kai Lin
+          affiliation: University of Virginia, USA
+        - name: Feng-Hao Liu
+          affiliation: Washington State University, USA
+        - name: Alex Lombardi
+          affiliation: Princeton University, USA
+        - name: Julian Loss
+          affiliation: Ruhr University Bochum, Germany
+        - name: Mohammad Mahmoody
+          affiliation: Bilkent University, Türkiye
+        - name: Hemanta Maji
+          affiliation: Purdue University, USA
+        - name: Giulio Malavolta
+          affiliation: Bocconi University, Italy
+        - name: Surya Mathialagan
+          affiliation: NTT Research, USA
+        - name: Daniele Micciancio
+          affiliation: University of California San Diego, USA
+        - name: Ryo Nishimaki
+          affiliation: NTT Social Informatics Laboratories, Japan
+        - name: Omkant Pandey
+          affiliation: Stony Brook University, USA
+        - name: Anat Paskin-Cherniavsky
+          affiliation: Ariel University, Israel
+        - name: Krzysztof Pietrzak
+          affiliation: Institute of Science and Technology Austria, Austria
+        - name: Willy Quach
+          affiliation: CISPA Helmholtz Center for Information
+        - name: Lawrence Roy
+          affiliation: IBM Research Zurich, Switzerland
+        - name: Omri Shmueli
+          affiliation: NTT Research, USA
+        - name: Jad Silbak
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Luisa Siniscalchi
+          affiliation: Technical University of Denmark, Denmark
+        - name: Yifan Song
+          affiliation: Tsinghua University and Shanghai Qi Zhi
+        - name: Nicholas Spooner
+          affiliation: Cornell University, USA
+        - name: Akshayaram Srinivasan
+          affiliation: University of Toronto, Canada
+        - name: Vinod Vaikuntanathan
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Mingyuan Wang
+          affiliation: NYU Shanghai, China
+        - name: Hoeteck Wee
+          affiliation: NTT Research, USA
+        - name: Benjamin Wesolowski
+          affiliation: CNRS/ENS de Lyon, France
+        - name: David J. Wu
+          affiliation: University of Texas at Austin, USA
+        - name: Shota Yamada
+          affiliation: National Institute of Advanced Industrial Science
+        - name: Arkady Yerukhimovich
+          affiliation: George Washington University, USA
+        - name: Eylon Yogev
+          affiliation: Bar-Ilan University, Israel
+        - name: Mark Zhandry
+          affiliation: Stanford University & Google Quantum AI, USA
+      steering:
+        - name: Jesper Buus Nielsen
+          affiliation: Aarhus University, Denmark
+        - name: Yuval Ishai
+          affiliation: Technion, Israel
+        - name: Huijia (Rachel) Lin
+          affiliation: University of Washington, USA
+        - name: Tal Malkin
+          affiliation: Columbia University, USA
+          role: chair
+        - name: Krzysztof Pietrzak
+          affiliation: Institute of Science and Technology Austria, Austria
+        - name: Manoj M. Prabhakaran
+          affiliation: Indian Institute of Technology Bombay, India
+        - name: Salil Vadhan
+          affiliation: Harvard University, USA
+links:
+  - type: website
+    url: https://www.iacr.org/meetings/tcc/
+    label: Series website
+  - type: source
+    url: https://link.springer.com/conference/tcc
+    label: Springer proceedings archive
