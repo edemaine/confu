@@ -1027,6 +1027,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-15294-8/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/03/dmanet-wabi-2010-call-for-papers.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100331124821id_/http://algo2010.csc.liv.ac.uk/wabi
     committees:
       program:
         - name: Vincent Moulton
@@ -1130,6 +1135,14 @@ editions:
         overall:
           submitted: 83
           accepted: 30
+    deadlines:
+      - milestone: submission
+        at: 2010-05-07T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2010-05-28
+      - milestone: camera-ready
+        at: 2010-06-14
   2011:
     title: 11th International Workshop on Algorithms in Bioinformatics
     when:
@@ -1145,6 +1158,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-23038-7/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20111106042453id_/http://pbil.univ-lyon1.fr/members/sagot/htdocs/wabi2011/wabi2011.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20110501000000id_/http://pbil.univ-lyon1.fr/members/sagot/htdocs/wabi2011/wabi2011.html
     counts:
       submissions:
         overall:
@@ -1284,6 +1302,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2011
+    deadlines:
+      - milestone: submission
+        at: 2011-05-13
+        deliverable: paper
+        previous:
+          - at: 2011-05-10
+            reason: extended
+      - milestone: notification
+        at: 2011-06-02
+      - milestone: camera-ready
+        at: 2011-06-14
   2012:
     title: 12th International Workshop on Algorithms in Bioinformatics
     when:
@@ -1299,6 +1328,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-33122-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://algo12.fri.uni-lj.si/index.html%40file%3Dwabi.html
     counts:
       submissions:
         overall:
@@ -1430,6 +1462,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2012
+    deadlines:
+      - milestone: submission
+        at: 2012-05-25
+        deliverable: paper
+      - milestone: notification
+        at: 2012-06-19
+      - milestone: camera-ready
+        at: 2012-06-29
   2013:
     title: 13th International Workshop on Algorithms in Bioinformatics
     when:
@@ -1445,6 +1485,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-40453-5/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: http://algo2013.inria.fr/wabi.shtml
     counts:
       submissions:
         overall:
@@ -1584,6 +1627,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2013
+    deadlines:
+      - milestone: submission
+        at: 2013-05-17
+        deliverable: paper
+      - milestone: notification
+        at: 2013-06-14
+      - milestone: camera-ready
+        at: 2013-06-24
   2014:
     title: 14th International Workshop on Algorithms in Bioinformatics
     when:
@@ -1599,6 +1650,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-44753-6/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://algo2014.ii.uni.wroc.pl/wabi/
     counts:
       submissions:
         overall:
@@ -1720,6 +1774,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2014
+    deadlines:
+      - milestone: submission
+        at: 2014-05-28
+        deliverable: paper
+        previous:
+          - at: 2014-05-24
+            reason: extended
+      - milestone: notification
+        at: 2014-06-20
+      - milestone: camera-ready
+        at: 2014-07-03
   2015:
     title: 15th International Workshop on Algorithms in Bioinformatics
     when:
@@ -1735,6 +1800,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-48221-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://mailman3.cels.anl.gov/archives/list/hpc-announce@lists.mcs.anl.gov/thread/2ZMHBQV5MWLKNJQUEJDLAK2COIHMPTLO/
     counts:
       submissions:
         overall:
@@ -1858,6 +1925,14 @@ editions:
           affiliation: Tsinghua University, China
         - name: Michal Ziv-Ukelson
           affiliation: Ben-Gurion University of the Negev, Israel
+    deadlines:
+      - milestone: submission
+        at: 2015-05-18
+        deliverable: paper
+      - milestone: notification
+        at: 2015-06-15
+      - milestone: camera-ready
+        at: 2015-06-27
   2016:
     title: 16th International Workshop on Algorithms in Bioinformatics
     when:
@@ -1873,6 +1948,12 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-43681-4/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://conferences.au.dk/algo16/wabi/
+      - type: source
+        label: Deadline source
+        url: https://conferences.au.dk/algo16/wabi/call-for-papers
     counts:
       submissions:
         overall:
@@ -1988,6 +2069,20 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2016
+    deadlines:
+      - milestone: submission
+        at: 2016-05-05T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2016-05-02
+            reason: extended
+      - milestone: notification
+        at: 2016-05-31
+        previous:
+          - at: 2016-05-30
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2016-06-13
   2017:
     title: 17th International Workshop on Algorithms in Bioinformatics
     when:
@@ -2008,6 +2103,8 @@ editions:
       - type: source
         url: https://acm-bcb.org/WABI/2017/index.php?page=committees
         label: Program committee
+      - type: cfp
+        url: https://www.acm-bcb.org/WABI/2017/index.php?page=call_for_papers
     counts:
       submissions:
         overall:
@@ -2126,6 +2223,20 @@ editions:
           affiliation: University of Central Florida
         - name: Michal Ziv-Ukelson
           affiliation: Ben Gurion University of the Negev
+    deadlines:
+      - milestone: submission
+        at: 2017-05-12
+        deliverable: paper
+        previous:
+          - at: 2017-05-05
+            reason: extended
+      - milestone: notification
+        at: 2017-06-09
+      - milestone: camera-ready
+        at: 2017-06-19
+        previous:
+          - at: 2017-06-12
+            reason: extended
   2018:
     title: 18th International Workshop on Algorithms in Bioinformatics
     when:
@@ -2143,6 +2254,9 @@ editions:
       - type: source
         url: https://www.wabi-conference.org/home
         label: Series website
+      - type: source
+        label: Deadline source
+        url: https://algo2018.hiit.fi/wabi/
     counts:
       submissions:
         overall:
@@ -2184,6 +2298,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2018
+    deadlines:
+      - milestone: submission
+        at: 2018-05-11
+        deliverable: paper
+      - milestone: notification
+        at: 2018-06-08
+      - milestone: camera-ready
+        at: 2018-06-15
   2019:
     title: 19th International Workshop on Algorithms in Bioinformatics
     when:
@@ -2204,6 +2326,8 @@ editions:
       - type: source
         url: https://acm-bcb.org/WABI/2019/index.php?page=committees
         label: Program committee
+      - type: cfp
+        url: https://acm-bcb.org/WABI/2019/index.php?page=call_for_papers
     counts:
       submissions:
         overall:
@@ -2321,6 +2445,17 @@ editions:
           affiliation: National University of Singapore
         - name: Michal Ziv-Ukelson
           affiliation: Ben Gurion University of the Negev
+    deadlines:
+      - milestone: submission
+        at: 2019-05-17
+        deliverable: paper
+        previous:
+          - at: 2019-05-10
+            reason: extended
+      - milestone: notification
+        at: 2019-06-17
+      - milestone: camera-ready
+        at: 2019-06-24
   2020:
     title: 20th International Workshop on Algorithms in Bioinformatics
     when:
@@ -2338,6 +2473,9 @@ editions:
       - type: source
         url: https://www.wabi-conference.org/home
         label: Series website
+      - type: source
+        label: Deadline source
+        url: https://algo2021.tecnico.ulisboa.pt/WABI2020/index.html
     counts:
       submissions:
         overall:
@@ -2381,6 +2519,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2020
+    deadlines:
+      - milestone: submission
+        at: 2020-05-18
+        deliverable: paper
+      - milestone: notification
+        at: 2020-06-29
+      - milestone: camera-ready
+        at: 2020-07-10
   2021:
     title: 21st International Workshop on Algorithms in Bioinformatics
     when:
@@ -2398,6 +2544,9 @@ editions:
       - type: source
         url: https://www.wabi-conference.org/home
         label: Series website
+      - type: source
+        label: Deadline source
+        url: https://acm-bcb.org/WABI/2021/
     counts:
       submissions:
         overall:
@@ -2427,6 +2576,17 @@ editions:
         - name: Jens Stoye
         - name: Krister Swenson
         - name: Ewa Szczurek
+    deadlines:
+      - milestone: submission
+        at: 2021-04-20
+        deliverable: paper
+        previous:
+          - at: 2021-04-16
+            reason: extended
+      - milestone: notification
+        at: 2021-05-21
+      - milestone: camera-ready
+        at: 2021-05-31
   2022:
     title: 22nd International Workshop on Algorithms in Bioinformatics
     when:
@@ -2492,6 +2652,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2022
+    deadlines:
+      - milestone: submission
+        at: 2022-05-18
+        deliverable: paper
+      - milestone: notification
+        at: 2022-06-14
+      - milestone: camera-ready
+        at: 2022-06-24
   2023:
     title: 23rd International Workshop on Algorithms in Bioinformatics
     when:
@@ -2509,6 +2677,9 @@ editions:
       - type: source
         url: https://www.wabi-conference.org/home
         label: Series website
+      - type: source
+        label: Deadline source
+        url: https://acm-bcb.org/WABI/2023/
     counts:
       submissions:
         overall:
@@ -2582,6 +2753,14 @@ editions:
           affiliation: Université de Lille, France
         - name: Alexander Schoenhuth
           affiliation: Bielefeld University, Germany
+    deadlines:
+      - milestone: submission
+        at: 2023-05-04
+        deliverable: paper
+      - milestone: notification
+        at: 2023-06-08
+      - milestone: camera-ready
+        at: 2023-06-20
   2024:
     title: 24th International Workshop on Algorithms in Bioinformatics
     when:
@@ -2675,6 +2854,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2024
+    deadlines:
+      - milestone: submission
+        at: 2024-05-26
+        deliverable: paper
+      - milestone: notification
+        at: 2024-06-30
+      - milestone: camera-ready
+        at: 2024-07-08
   2025:
     title: 25th International Conference on Algorithms for Bioinformatics
     when:
@@ -2692,6 +2879,8 @@ editions:
       - type: source
         url: https://www.wabi-conference.org/home
         label: Series website
+      - type: cfp
+        url: https://wabiconf.github.io/2025/call_for_papers/
     counts:
       submissions:
         overall:
@@ -2769,6 +2958,20 @@ editions:
           affiliation: Ben-Gurion University, Israel
         - name: Jie Zheng
           affiliation: ShanghaiTech University, China
+    deadlines:
+      - milestone: submission
+        at: 2025-05-12
+        deliverable: abstract
+        previous:
+          - at: 2025-05-09
+            reason: extended
+      - milestone: submission
+        at: 2025-05-15
+        deliverable: paper
+      - milestone: notification
+        at: 2025-06-16
+      - milestone: camera-ready
+        at: 2025-06-22
   2026:
     title: 26th International Conference on Algorithms for Bioinformatics
     when:
@@ -2843,6 +3046,23 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2026
+    deadlines:
+      - milestone: submission
+        at: 2026-05-14
+        deliverable: abstract
+        previous:
+          - at: 2026-05-11
+            reason: extended
+      - milestone: submission
+        at: 2026-05-21
+        deliverable: paper
+        previous:
+          - at: 2026-05-14
+            reason: extended
+      - milestone: notification
+        at: 2026-06-25
+      - milestone: camera-ready
+        at: 2026-07-02
   2027:
     title: 27th International Conference on Algorithms for Bioinformatics
     location: Tokyo, Japan

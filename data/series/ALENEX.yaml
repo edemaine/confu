@@ -16,6 +16,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-48518-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/1998-July/000008.html
     counts:
       submissions:
         overall:
@@ -34,6 +36,12 @@ editions:
           role: co-chair
         - name: Steven Skiena
         - name: Roberto Tamassia
+    deadlines:
+      - milestone: submission
+        at: 1998-09-11
+        deliverable: paper
+      - milestone: camera-ready
+        at: 1999-01-15
   2000:
     title: 2nd Workshop on Algorithm Engineering and Experiments
     deadlines:
@@ -633,6 +641,8 @@ editions:
         tier: early
       - milestone: hotel
         at: 2010-12-20
+      - milestone: camera-ready
+        at: 2010-12-20
     when:
       start: 2011-01-22
       end: 2011-01-22
@@ -648,6 +658,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex11/index.php.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex11/submissions.php.html
     topics: []
     relationships:
       - type: concurrent-with
@@ -712,6 +725,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex12/index.php.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex12/submissions.php.html
     counts:
       submissions:
         overall:
@@ -749,6 +765,12 @@ editions:
           affiliation: University of Kiel, Germany
         - name: Norbert Zeh
           affiliation: Dalhousie University, Canada
+    deadlines:
+      - milestone: submission
+        at: 2011-10-03T23:59:00-04:00
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2011-12-12
   2013:
     title: 15th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -763,6 +785,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex13/index.php.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex13/submissions.php.html
     counts:
       submissions:
         breakdown:
@@ -800,6 +825,10 @@ editions:
         - name: Norbert Zeh
           affiliation: Dalhousie University, Canada
           role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2012-09-25T23:59:00-04:00
+        deliverable: paper
   2014:
     title: 16th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -814,6 +843,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex14/index.php.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex14/submissions.php.html
     counts:
       submissions:
         breakdown:
@@ -855,6 +887,10 @@ editions:
           affiliation: Microsoft Research, USA
         - name: Christos Zaroliagis
           affiliation: University of Patras, Greece
+    deadlines:
+      - milestone: submission
+        at: 2013-09-30T23:59:00-04:00
+        deliverable: paper
   2015:
     title: 17th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -869,6 +905,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex15/index.php.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex15/submissions.php.html
     counts:
       submissions:
         breakdown:
@@ -908,6 +947,10 @@ editions:
         - name: David Eppstein
           affiliation: University of California, Irvine, USA
           role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2014-09-22T23:59:00-04:00
+        deliverable: paper
   2016:
     title: 18th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -922,6 +965,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex16/index.php.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex16/submissions.php.html
     counts:
       submissions:
         breakdown:
@@ -959,6 +1005,10 @@ editions:
         - name: Michael Mitzenmacher
           affiliation: Harvard University, USA
           role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2015-09-02T23:59:00-04:00
+        deliverable: paper
   2017:
     title: 19th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -974,6 +1024,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex17/index.php.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex17/submissions.php.html
     counts:
       submissions:
         breakdown:
@@ -1015,6 +1068,13 @@ editions:
         - name: Vijaya Ramachandran
           affiliation: University of Texas at Austin, USA
           role: cochair
+    deadlines:
+      - milestone: submission-registration
+        at: 2016-08-10T23:00:00Z
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-08-15T23:00:00Z
+        deliverable: paper
   2018:
     title: 20th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1036,6 +1096,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex18/index.php.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex18/submissions.php.html
     committees:
       program:
         - name: Rasmus Pagh
@@ -1075,6 +1138,13 @@ editions:
         breakdown:
           - label: published papers
             count: 19
+    deadlines:
+      - milestone: submission-registration
+        at: 2017-08-11T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-08-18T23:59:00-12:00
+        deliverable: paper
   2019:
     title: 21st SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1089,6 +1159,8 @@ editions:
       - type: source
         url: https://epubs.siam.org/doi/book/10.1137/1.9781611975499
         label: Proceedings table of contents
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2018/05/dmanet-cfp-alenex19.html
     committees:
       program:
         - name: Stephen Kobourov
@@ -1138,6 +1210,13 @@ editions:
         breakdown:
           - label: published papers
             count: 17
+    deadlines:
+      - milestone: submission-registration
+        at: 2018-08-09T16:59:00-04:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-08-16T16:59:00-04:00
+        deliverable: paper
   2020:
     title: 22nd SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1368,6 +1447,8 @@ editions:
       - type: source
         url: https://doi.org/10.1137/1.9781611977929.fm
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2023/07/dmanet-alenex24-second-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -1409,6 +1490,10 @@ editions:
           affiliation: Intel Labs, U.S.
         - name: Renato Werneck
           affiliation: Amazon, U.S.
+    deadlines:
+      - milestone: submission
+        at: 2023-08-17
+        deliverable: paper
   2025:
     title: 27th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1424,6 +1509,9 @@ editions:
       - type: source
         url: https://doi.org/10.1137/1.9781611978339.fm
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.siam.org/conferences-events/past-event-archive/alenex25/submissions/
     counts:
       submissions:
         overall:
@@ -1465,6 +1553,10 @@ editions:
           affiliation: University of Vienna, Austria
         - name: Sivan Toledo
           affiliation: Tel Aviv University, Israel
+    deadlines:
+      - milestone: submission
+        at: 2024-07-18T23:59:00-12:00
+        deliverable: paper
   2026:
     title: 28th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1480,6 +1572,9 @@ editions:
       - type: source
         url: https://doi.org/10.1137/1.9781611978957.fm
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.siam.org/conferences-events/past-event-archive/alenex26/submissions/
     counts:
       submissions:
         overall:
@@ -1523,11 +1618,22 @@ editions:
           affiliation: Lawrence Berkeley National Laboratory, U.S.
         - name: Helen Xu
           affiliation: Georgia Institute of Technology, U.S.
+    deadlines:
+      - milestone: submission
+        at: 2025-07-23T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-09-06
+      - milestone: camera-ready
+        at: 2025-10-15
   2027:
     title: 29th SIAM Symposium on Algorithm Engineering and Experiments
     deadlines:
       - milestone: submission
-        at: 2026-07-20
+        at: 2026-07-20T23:59:00-12:00
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2026-10-19
       - milestone: registration
         at: 2026-12-21
         tier: early

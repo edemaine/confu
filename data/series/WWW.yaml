@@ -20,6 +20,18 @@ editions:
       - url: https://archives.iw3c2.org/#www1
         type: source
         label: Series archive
+      - type: source
+        label: Deadline source
+        url: https://archives.iw3c2.org/www1/ImportantDates.html
+    deadlines:
+      - milestone: submission
+        at: 1994-03-31
+        deliverable: abstract
+      - milestone: submission
+        at: 1994-04-15
+        deliverable: paper
+      - milestone: notification
+        at: 1994-04-20
   1994-2:
     title: 2nd International World Wide Web Conference
     when:
@@ -36,6 +48,14 @@ editions:
       - url: https://archives.iw3c2.org/#www2
         type: source
         label: Series archive
+      - type: source
+        label: Deadline source
+        url: https://archives.iw3c2.org/www2/Agenda/presenter-deadline.html
+    deadlines:
+      - milestone: camera-ready
+        at: 1994-09-30
+        notes:
+          - Deadline for the electronic copy intended for the conference server.
   1995-1:
     title: 3rd International World Wide Web Conference
     when:
@@ -73,6 +93,17 @@ editions:
       - url: https://dblp.org/rec/conf/www/1995f
         type: source
         label: Bibliographic record
+      - type: source
+        label: Deadline source
+        url: https://archives.iw3c2.org/www4/Dates.html
+    deadlines:
+      - milestone: submission
+        at: 1995-07-17
+        deliverable: paper
+      - milestone: notification
+        at: 1995-09-04
+      - milestone: camera-ready
+        at: 1995-10-09
   1996:
     title: 5th International World Wide Web Conference
     when:
@@ -242,6 +273,19 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2002
         type: website
+      - type: cfp
+        url: https://archives.iw3c2.org/www2002/cfp.html
+    deadlines:
+      - milestone: submission
+        at: 2001-11-13
+        deliverable: paper
+      - milestone: notification
+        at: 2002-01-25
+      - milestone: camera-ready
+        at: 2002-03-05
+        previous:
+          - at: 2002-02-25
+            reason: extended
   2003:
     title: International World Wide Web Conference
     when:
@@ -266,6 +310,17 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2004
         type: website
+      - type: source
+        label: Deadline source
+        url: https://archives.iw3c2.org/www2004/dates.html
+    deadlines:
+      - milestone: submission
+        at: 2003-11-17T17:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2004-01-31
+      - milestone: camera-ready
+        at: 2004-03-01
   2005:
     title: International World Wide Web Conference
     when:
@@ -278,6 +333,23 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2005
         type: website
+      - type: source
+        label: Deadline source
+        url: https://archives.iw3c2.org/www2005/date.html
+    deadlines:
+      - milestone: submission
+        at: 2004-11-10T17:00:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2004-11-08
+            reason: extended
+      - milestone: notification
+        at: 2005-01-28
+        previous:
+          - at: 2005-01-24
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2005-02-28
   2006:
     title: International World Wide Web Conference
     when:
@@ -290,6 +362,14 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2006
         type: website
+      - type: cfp
+        url: https://lists.w3.org/Archives/Public/public-ws-addressing/2005Jul/0036.html
+    deadlines:
+      - milestone: submission
+        at: 2005-11-04
+        deliverable: paper
+      - milestone: notification
+        at: 2006-01-27
   2007:
     title: International World Wide Web Conference
     when:
@@ -302,6 +382,14 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2007
         type: website
+      - type: cfp
+        url: https://archives.iw3c2.org/www2007/cfp-pdf/WWW2007-cfp.pdf
+    deadlines:
+      - milestone: submission
+        at: 2006-11-20
+        deliverable: paper
+      - milestone: notification
+        at: 2007-01-29
   2008:
     title: International World Wide Web Conference
     when:
@@ -314,6 +402,14 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2008
         type: website
+      - type: cfp
+        url: https://archives.iw3c2.org/www2008/CFP/index.html
+    deadlines:
+      - milestone: submission
+        at: 2007-11-01T23:59:00-10:00
+        deliverable: paper
+      - milestone: notification
+        at: 2008-01-15
   2009:
     title: International World Wide Web Conference
     when:
@@ -326,6 +422,13 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2009
         type: website
+      - type: source
+        label: Deadline source
+        url: https://archives.iw3c2.org/www2009/submission.html
+    deadlines:
+      - milestone: submission
+        at: 2008-11-03T23:59:00-10:00
+        deliverable: paper
   2010:
     title: International World Wide Web Conference
     when:
@@ -338,6 +441,19 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2010
         type: website
+      - type: cfp
+        url: https://archives.iw3c2.org/www2010/www/authors/cfp.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2009-10-26T21:00:00-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2009-11-02T21:00:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2010-01-21
+      - milestone: camera-ready
+        at: 2010-02-11
   2011:
     title: International World Wide Web Conference
     when:
@@ -365,12 +481,26 @@ editions:
       - url: https://archives.iw3c2.org/www2012/committee/program-committee/
         type: source
         label: Program committee chairs
+      - type: source
+        label: Deadline source
+        url: https://archives.iw3c2.org/www2012/about/submit/schedule-for-technical-papers/
     committees:
       program:
         - name: Michael Rabinovich
           role: chair
         - name: Steffen Staab
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2011-11-01
+        deliverable: abstract
+      - milestone: submission
+        at: 2011-11-07
+        deliverable: paper
+      - milestone: notification
+        at: 2012-01-30
+      - milestone: camera-ready
+        at: 2012-02-26
   2013:
     title: International World Wide Web Conference
     when:
@@ -383,6 +513,17 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2013
         type: website
+      - type: cfp
+        url: https://archives.iw3c2.org/www2013/authors/call-for-papers/
+    deadlines:
+      - milestone: submission-registration
+        at: 2012-11-19T23:59:00-10:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2012-11-26T23:59:00-10:00
+        deliverable: paper
+      - milestone: notification
+        at: 2013-02-08
   2014:
     title: International World Wide Web Conference
     when:
@@ -407,6 +548,19 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2015
         type: website
+      - type: cfp
+        url: https://archives.iw3c2.org/www2015/call-for-research-papers/
+    deadlines:
+      - milestone: submission-registration
+        at: 2014-11-03T23:59:00-10:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2014-11-10T23:59:00-10:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-01-17
+      - milestone: camera-ready
+        at: 2015-03-08
   2016:
     title: International World Wide Web Conference
     when:
@@ -419,6 +573,19 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2016
         type: website
+      - type: cfp
+        url: https://archives.iw3c2.org/www2016/calls-for-papers/call-for-research-papers.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2015-10-10T23:59:00-10:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-10-17T23:59:00-10:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-12-15
+      - milestone: camera-ready
+        at: 2016-01-31
   2017:
     title: International World Wide Web Conference
     when:
@@ -433,6 +600,17 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2017
         type: website
+      - type: cfp
+        url: https://web.archive.org/web/20160928184250id_/http://www.www2017.com.au/call-for-papers/
+    deadlines:
+      - milestone: submission
+        at: 2016-10-19
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-10-24
+        deliverable: paper
+      - milestone: notification
+        at: 2016-12-21
   2018:
     when:
       start: 2018-04-23
@@ -452,12 +630,25 @@ editions:
       - url: https://archives.iw3c2.org/www2018/committees/program-committee/
         type: source
         label: Program committee chairs
+      - type: cfp
+        url: https://archives.iw3c2.org/www2018/call-for-papers/research-tracks-cfp/
     committees:
       program:
         - name: Mounia Lalmas
           role: chair
         - name: Panagiotis G. Ipeirotis
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2017-10-26
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-10-31
+        deliverable: paper
+      - milestone: notification
+        at: 2017-12-22
+      - milestone: camera-ready
+        at: 2018-02-18
   2019:
     when:
       start: 2019-05-13
@@ -477,6 +668,8 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3308558
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://archives.iw3c2.org/www2019/call-for-papers/
     counts:
       submissions:
         by-track:
@@ -493,6 +686,23 @@ editions:
           role: chair
         - name: Ryen W. White
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2018-10-29T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-11-05T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-01-21
+      - milestone: camera-ready
+        at: 2019-02-21
+        track: Full papers
+        id: full-papers-camera-ready
+      - milestone: camera-ready
+        at: 2019-02-27
+        track: Short papers
+        id: short-papers-camera-ready
   2020:
     when:
       start: 2020-04-20
@@ -512,6 +722,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3366423
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://archives.iw3c2.org/www2020/authors-important-dates/
     counts:
       submissions:
         by-track:
@@ -528,6 +741,17 @@ editions:
           role: chair
         - name: Maarten van Steen
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2019-10-07
+        deliverable: abstract
+      - milestone: submission
+        at: 2019-10-14
+        deliverable: paper
+      - milestone: notification
+        at: 2020-01-10
+      - milestone: camera-ready
+        at: 2020-01-26
   2021:
     when:
       start: 2021-04-19
@@ -547,6 +771,8 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3442381
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20201001151240id_/https://www2021.thewebconf.org/authors/call-for-papers/
     counts:
       submissions:
         by-track:
@@ -561,6 +787,15 @@ editions:
           role: chair
         - name: Leila Zia
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2020-10-12T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2020-10-19T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-01-15
   2022:
     when:
       start: 2022-04-25
@@ -580,6 +815,8 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3485447
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://archives.iw3c2.org/www2022/cfp/research/
     counts:
       submissions:
         by-track:
@@ -594,6 +831,15 @@ editions:
           role: chair
         - name: Aristides Gionis
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2021-10-14T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-10-21T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-01-13
   2023:
     when:
       start: 2023-04-30
@@ -613,6 +859,11 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3543507
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://archives.iw3c2.org/www2023/calls/research-tracks/
+      - type: source
+        label: Deadline source
+        url: https://archives.iw3c2.org/www2023/important-dates/
     counts:
       submissions:
         by-track:
@@ -627,6 +878,17 @@ editions:
           role: chair
         - name: Geert-Jan Houben
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2022-10-06
+        deliverable: abstract
+      - milestone: submission
+        at: 2022-10-13
+        deliverable: paper
+      - milestone: notification
+        at: 2023-01-25
+      - milestone: camera-ready
+        at: 2023-02-10
   2024:
     when:
       start: 2024-05-13
@@ -665,6 +927,12 @@ editions:
         - name: Hady W. Lauw
           role: chair
     deadlines:
+      - milestone: submission
+        at: 2023-10-05
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-10-12
+        deliverable: paper
       - milestone: notification
         at: 2024-02-01
   2025:
@@ -686,6 +954,8 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3696410
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://archives.iw3c2.org/www2025/research-tracks/
     counts:
       submissions:
         by-track:
@@ -705,6 +975,17 @@ editions:
           role: chair
         - name: Elad Yom-Tov
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2024-10-07
+        deliverable: abstract
+      - milestone: submission
+        at: 2024-10-14
+        deliverable: paper
+      - milestone: notification
+        at: 2025-01-20
+      - milestone: camera-ready
+        at: 2025-02-02
   2026:
     when:
       start: 2026-06-29
