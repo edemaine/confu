@@ -1,9 +1,145 @@
 id: DNA
 acronym: DNA
-title: International Meeting on DNA Computing and Molecular Programming
+title: International Conference on DNA Computing and Molecular Programming
 topics:
   - biology
 editions:
+  1995:
+    title: DIMACS Workshop on DNA Based Computers
+    when:
+      start: 1995-04-04
+      end: 1995-04-04
+    location: Princeton University, Princeton, New Jersey, USA
+    links:
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/archive/Workshops/index-dna.html
+        label: DIMACS workshop archive
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/Workshops/index-allbydate.html
+        label: Workshop date
+      - type: proceedings
+        url: https://pubs.ams.org/ebooks/dimacs/027/
+    counts:
+      submissions:
+        breakdown:
+          - label: chapters in the DIMACS proceedings
+            count: 9
+    committees:
+      organizing:
+        - name: Richard J. Lipton
+          role: cochair
+        - name: Eric B. Baum
+          role: cochair
+  1996:
+    title: 2nd Annual DIMACS Workshop on DNA Based Computers
+    when:
+      start: 1996-06-10
+      end: 1996-06-12
+    location: Princeton University, Princeton, New Jersey, USA
+    links:
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/archive/Workshops/index-dna.html
+        label: DIMACS workshop archive
+      - type: website
+        url: https://archive.dimacs.rutgers.edu/Workshops/DNA2/announcement.html
+      - type: proceedings
+        url: https://pubs.ams.org/ebooks/dimacs/044/
+    counts:
+      submissions:
+        breakdown:
+          - label: chapters in the DIMACS proceedings
+            count: 22
+    committees:
+      organizing:
+        - name: Laura F. Landweber
+          role: cochair
+        - name: Eric B. Baum
+          role: cochair
+  1997:
+    title: 3rd Annual DIMACS Meeting on DNA Based Computers
+    when:
+      start: 1997-06-23
+      end: 1997-06-25
+    location: University of Pennsylvania, Philadelphia, Pennsylvania, USA
+    links:
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/archive/Workshops/index-dna.html
+        label: DIMACS workshop archive
+      - type: website
+        url: https://archive.dimacs.rutgers.edu/archive/Workshops/DNA3/index.html
+      - type: proceedings
+        url: https://pubs.ams.org/ebooks/dimacs/048/
+    counts:
+      submissions:
+        breakdown:
+          - label: chapters in the DIMACS proceedings
+            count: 25
+    committees:
+      organizing:
+        - name: Harvey Rubin
+        - name: Leonard Adleman
+        - name: Anne Condon
+        - name: Richard Lipton
+        - name: David H. Wood
+        - name: Carter Bancroft
+  1998:
+    title: 4th Annual DIMACS Meeting on DNA Based Computers
+    when:
+      start: 1998-06-16
+      end: 1998-06-19
+    location: University of Pennsylvania, Philadelphia, Pennsylvania, USA
+    links:
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/archive/Workshops/index-dna.html
+        label: DIMACS workshop archive
+      - type: proceedings
+        url: https://www.sciencedirect.com/journal/biosystems/vol/52/issue/1-3
+        label: Special issue
+      - type: website
+        url: https://archive.dimacs.rutgers.edu/archive/Workshops/DNA4/index.html
+    counts:
+      submissions:
+        breakdown:
+          - label: research articles in the BioSystems special issue
+            count: 24
+    committees:
+      organizing:
+        - name: Harvey Rubin
+          role: cochair
+        - name: David H. Wood
+          role: cochair
+        - name: Anne Condon
+        - name: David K. Gifford
+        - name: Lila Kari
+        - name: Laura F. Landweber
+        - name: John H. Reif
+        - name: Grzegorz Rozenberg
+        - name: Nadrian C. Seeman
+  1999:
+    title: 5th International Meeting on DNA Based Computers
+    when:
+      start: 1999-06-14
+      end: 1999-06-15
+    location: MIT, Cambridge, Massachusetts, USA
+    links:
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/archive/Workshops/index-dna.html
+        label: DIMACS workshop archive
+      - type: website
+        url: https://archive.dimacs.rutgers.edu/archive/Workshops/DNA5/index.html
+      - type: proceedings
+        url: https://pubs.ams.org/ebooks/dimacs/054/
+    counts:
+      submissions:
+        breakdown:
+          - label: chapters in the DIMACS proceedings
+            count: 19
+    committees:
+      organizing:
+        - name: David K. Gifford
+          role: cochair
+        - name: Erik Winfree
+          role: cochair
   2000:
     title: 6th International Meeting on DNA Based Computers
     deadlines:
@@ -19,17 +155,806 @@ editions:
     links:
       - type: website
         url: http://www.lcnc.nl/dna6
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-44992-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-44992-8/1
+        label: Proceedings front matter
     notes:
       - LNCS
+    counts:
+      submissions:
+        notes:
+          - Counts refer to contributed abstracts.
+        overall:
+          submitted: 33
+          accepted: 16
+    committees:
+      program:
+        - name: M Amos
+          affiliation: Univ. Liverpool, UK
+        - name: J. Chen
+          affiliation: Univ. Delaware, USA
+        - name: A. Condon
+          affiliation: Univ. British Columbia, Canada
+        - name: T. Head
+          affiliation: Binghamton Univ., USA
+        - name: N. Jonoska
+          affiliation: Univ. South Florida, USA
+        - name: L. Landweber
+          affiliation: Princeton Univ., USA
+        - name: G. Paun
+          affiliation: Romanian Acad., Romania
+        - name: G. Rozenberg
+          affiliation: Univ. Leiden, The Netherlands
+        - name: A. Suyama
+          affiliation: Univ. Tokyo, Japan
+        - name: E. Winfree
+          affiliation: Caltech, USA
+        - name: T. Yokomori
+          affiliation: Waseda Univ., Japan
+        - name: B. Yurke
+          affiliation: Lucent Technologies, USA
+        - name: L. Kari
+          affiliation: Univ. Western Ontario, Canada
+        - name: H. Rubin
+          affiliation: Univ. Pennsylvania, USA
   2001:
-    title: 7th International Meeting on DNA Based Computers
+    title: 7th International Workshop on DNA Based Computers
     when:
       start: 2001-06-10
       end: 2001-06-13
-    location: University of South Florida, Tampa, Florida, USA
+    location: Tampa, Florida, USA
     links:
       - type: website
         url: http://www.cas.usf.edu/dna7/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-48017-X
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48017-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the proceedings
+            count: 36
+    committees:
+      program:
+        - name: Junghuei Chen
+          affiliation: University of Delaware, USA
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Tom Head
+          affiliation: Binghamton University, USA
+        - name: Nataša Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of western Ontario, Canada
+        - name: Gheorghe Paŭn
+          affiliation: Romanian Academy, Romania
+        - name: John H. Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+        - name: Nadrian C. Seeman
+          affiliation: New York University, USA (Program Chair)
+        - name: Erik Winfree
+          affiliation: California Institute of technology, USA
+        - name: David H. Wood
+          affiliation: University of Delaware, USA
+        - name: Bernie Yurke
+          affiliation: Bell Laboratories, Lucent Technologies, USA
+      organizing:
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Nataša Jonoska
+          affiliation: University of South Florida, USA
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+        - name: Nadrian C. Seeman
+          affiliation: New York University, USA
+  2002:
+    title: 8th International Workshop on DNA Based Computers
+    when:
+      start: 2002-06-10
+      end: 2002-06-13
+    location: Sapporo, Japan
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-36440-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-36440-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 49
+            accepted: 28
+          One-page abstracts:
+            submitted: 17
+            accepted: 7
+        breakdown:
+          - label: full papers selected for oral presentation
+            count: 16
+          - label: full papers selected for poster presentation
+            count: 12
+        notes:
+          - The full-paper acceptances include oral and poster presentations.
+    committees:
+      program:
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan (Program Chair)
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Thom LaBean
+          affiliation: Duke University, USA
+        - name: Giancarlo Mauri
+          affiliation: Universita degli Studi di Milano-Bicocca, Italy
+        - name: John McCaskill
+          affiliation: GMD-National Research Center for Informa-
+        - name: tion Technology
+          affiliation: Germany
+        - name: Gheorghe Paun
+          affiliation: Institute of Mathematics of the Romanian
+        - name: John Rose
+          affiliation: University of Tokyo, Japan
+        - name: Ned Seeman
+          affiliation: New York University, USA
+        - name: Masayuki Yamamura
+          affiliation: Tokyo Institute of Technology, Japan
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: David Wood
+          affiliation: University of Delaware, USA
+      organizing:
+        - name: Azuma Ohuchi
+          affiliation: Hokkaido University, Japan (Organizing Com-
+        - name: Masahito Yamamoto
+          affiliation: Hokkaido University, Japan
+        - name: Toshikazu Shiba
+          affiliation: Hokkaido University, Japan
+        - name: Hidenori Kawamura
+          affiliation: Hokkaido University, Japan
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Akira Suyama
+          affiliation: University of Tokyo, Japan
+        - name: Masayuki Yamamura
+          affiliation: Tokyo Institute of Technology, Japan
+  2003:
+    title: 9th International Workshop on DNA Based Computers
+    when:
+      start: 2003-06-01
+      end: 2003-06-03
+    location: Madison, Wisconsin, USA
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b95518
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-24628-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 48
+          One-page abstracts:
+            submitted: 12
+        breakdown:
+          - label: oral presentations selected
+            count: 32
+          - label: papers listed in the proceedings
+            count: 22
+    committees:
+      program:
+        - name: Martyn Amos
+          affiliation: University of Exeter, UK
+        - name: Junghuei Chen
+          affiliation: University of Delaware, USA
+          role: chair
+        - name: Russell Deaton
+          affiliation: University of Arkansas, USA
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Laura Landweber
+          affiliation: Princeton University, USA
+        - name: Gheorghe Paun
+          affiliation: Institute of Mathematics
+        - name: John Reif
+          affiliation: Duke University, USA
+          role: cochair
+        - name: Ned Seeman
+          affiliation: New York University, USA
+        - name: Ehud Shapiro
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Akira Suyama
+          affiliation: University of Tokyo, Japan
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Bernard Yurke
+          affiliation: Bell Laboratories
+        - name: Lucent Technologies
+          affiliation: USA
+      organizing:
+        - name: Bryce Nelson
+          affiliation: GenTel Corporation, Madison, Wisconsin, USA
+        - name: Robert M. Corn
+          affiliation: University of Wisconsin, Madison, Wisconsin, USA
+        - name: Christine E. Heitsch
+          affiliation: University of Wisconsin, Madison, Wisconsin, USA
+        - name: Roberta M. Ostrander University of Wisconsin
+          affiliation: Madison, Wisconsin, USA
+        - name: Lloyd M. Smith
+          affiliation: University of Wisconsin, Madison, Wisconsin, USA
+  2004:
+    title: 10th International Workshop on DNA Computing
+    when:
+      start: 2004-06-07
+      end: 2004-06-10
+    location: Milan, Italy
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b136914
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-31844-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: oral presentations selected
+            count: 30
+          - label: papers listed in the proceedings
+            count: 39
+        overall:
+          submitted: 94
+    committees:
+      program:
+        - name: Alessandra Carbone
+        - name: Junghuei Chen
+        - name: Nataša Jonoska
+        - name: Lila Kari
+        - name: Chengde Mao
+        - name: Giancarlo Mauri
+        - name: Gheorghe Păun
+        - name: John A. Rose
+        - name: Paul W. K. Rothemund
+        - name: Yasubumi Sakakibara
+        - name: Nadrian C. Seeman
+        - name: Ehud Shapiro
+        - name: Lloyd M. Smith
+        - name: Ron Weiss
+        - name: Hao Yan
+  2005:
+    title: 11th International Workshop on DNA Computing
+    when:
+      start: 2005-06-06
+      end: 2005-06-09
+    location: London, Ontario, Canada
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11753681
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-34165-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: oral presentations
+            count: 23
+          - label: papers listed in the proceedings
+            count: 34
+        overall:
+          submitted: 79
+    committees:
+      program:
+        - name: Niles A. Pierce
+          affiliation: California Institute of Technology, USA
+          role: cochair
+        - name: Yaakov Benenson
+          affiliation: Weizmann Institute, Israel
+        - name: Junghuei Chen
+          affiliation: Delaware Biotechnology Institute, USA
+        - name: Robert Corn
+          affiliation: University of California, Irvine, USA
+        - name: Ashish Goel
+          affiliation: Stanford University, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milan, Bicocca, Italy
+        - name: Gheorghe Păun
+          affiliation: Romanian Academy, Bucharest & Sevilla
+        - name: John Rose
+          affiliation: University of Tokyo, Japan
+        - name: Paul Rothemund
+          affiliation: California Institute of Technology, USA
+        - name: William Shih
+          affiliation: Harvard University, USA
+        - name: Milan Stojanovic
+          affiliation: Columbia University, USA
+        - name: Masayuki Yamamura
+          affiliation: Tokyo Institute of Technology, Japan
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Takashi Yokomori
+          affiliation: Waseda University, Japan
+        - name: Byoung-Tak Zhang
+          affiliation: Seoul National University, South Korea
+      steering:
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, Netherlands
+          role: chair
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Western Ontario (UWO), Canada
+        - name: Laura Landweber
+          affiliation: Princeton University, USA
+        - name: Richard Lipton
+          affiliation: Georgia Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milan, Bicocca, Italy
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Harvey Rubin
+          affiliation: University of Pennsylvania, USA
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Erik Winfree
+          affiliation: Caltech, USA
+      organizing:
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+          role: chair
+        - name: Argyrios Margaritis
+          affiliation: University of Western Ontario, Canada
+        - name: Mark Daley
+          affiliation: University of Western Ontario, Canada
+          role: vice chair
+        - name: Kathleen Hill
+          affiliation: University of Western Ontario, Canada
+        - name: Michael Bauer
+          affiliation: University of Western Ontario, Canada
+        - name: Susanne Kohalmi
+          affiliation: University of Western Ontario, Canada
+        - name: Meg Borthwick
+          affiliation: University of Western Ontario, Canada
+        - name: Elena Losseva
+          affiliation: University of Western Ontario, Canada
+        - name: Fernando Sancho Caparrini
+          affiliation: University of Western Ontario, Canada
+        - name: Kalpana Mahalingam
+          affiliation: University of Western Ontario, Canada
+        - name: Gang Du
+          affiliation: University of Western Ontario, Canada
+        - name: Shiva Singh
+          affiliation: University of Western Ontario, Canada
+        - name: Greg Gloor
+          affiliation: University of Western Ontario, Canada
+  2006:
+    title: 12th International Meeting on DNA Computing
+    when:
+      start: 2006-06-05
+      end: 2006-06-09
+    location: Seoul, South Korea
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11925903
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-68423-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: papers selected for the revised proceedings
+            count: 34
+        overall:
+          submitted: 72
+    committees:
+      steering:
+        - name: Lila Kari
+          affiliation: University of Western Ontario
+          role: chair
+        - name: Loenard Adleman
+          affiliation: University of Southern California
+        - name: Anne Condon
+          affiliation: University of British Columbia
+        - name: Masami Hagiya
+          affiliation: University of Tokyo
+        - name: Natasha Jonoska
+          affiliation: University of South Florida
+        - name: Chengde Mao
+          affiliation: Purdue University
+        - name: Giancarlo Mauri
+          affiliation: University of Milan, Bicocca
+        - name: Satoshi Murata
+          affiliation: Tokyo Institute of Technology
+        - name: Gheorghe Paun
+          affiliation: Romanian Academy and Sevilla University
+        - name: John H. Reif
+          affiliation: Duke University
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden
+        - name: Nadrian Seeman
+          affiliation: New York University
+        - name: Andrew Turberfield
+          affiliation: University of Oxford
+        - name: Erik Winfree
+          affiliation: California Institute of Technology
+      program:
+        - name: Yaakov Benenson
+          affiliation: Harvard University
+        - name: Junghuei Chen
+          affiliation: University of Delaware
+        - name: Anne Condon
+          affiliation: University of British Columbia
+        - name: Robert M. Corn
+          affiliation: University of California, Irvine
+        - name: Max H. Garzon
+          affiliation: University of Memphis
+        - name: Hendrik Jan Hoogeboom
+          affiliation: Leiden University
+        - name: Natasha Jonoska
+          affiliation: University of South Florida
+        - name: Lila Kari
+          affiliation: University of Western Ontario
+        - name: Thomas H. LaBean
+          affiliation: Duke University
+        - name: Chengde Mao
+          affiliation: Purdue University
+          role: cochair
+        - name: Satoshi Murata
+          affiliation: Tokyo Institute of Technology
+        - name: Gheorghe Paun
+          affiliation: Romanian Academy and Sevilla University
+        - name: Nadrian C. Seeman
+          affiliation: New York University
+        - name: Dipankar Sen
+          affiliation: Simon Fraser University
+        - name: William M. Shih
+          affiliation: Harvard Medical School
+        - name: Friedrich C. Simmel
+          affiliation: University of Munich
+        - name: Lloyd M. Smith
+          affiliation: University of Wisconsin, Madison
+        - name: Petr Sosik
+          affiliation: Opava University
+        - name: Milan N. Stojanovic
+          affiliation: Columbia University
+        - name: Erik Winfree
+          affiliation: California Institute of Technology
+        - name: Masahito Yamamoto
+          affiliation: Hokkaido University
+        - name: Hao Yan
+          affiliation: Arizona State University
+        - name: Takashi Yokomori
+          affiliation: Waseda University
+          role: cochair
+        - name: Bernard Yurke
+          affiliation: Lucent Technologies
+        - name: Claudio Zandron
+          affiliation: University of Milan, Bicocca
+        - name: Byoung-Tak Zhang
+          affiliation: Seoul National University
+  2007:
+    title: 13th International Meeting on DNA Computing
+    when:
+      start: 2007-06-04
+      end: 2007-06-08
+    location: Memphis, Tennessee, USA
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-77962-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-77962-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the proceedings
+            count: 30
+        overall:
+          submitted: 62
+    committees:
+      program:
+        - name: Alessandra Carbone
+          affiliation: Université Pierre et Marie Curie, France
+        - name: Mark Daley
+          affiliation: University of Western Ontario, Canada
+        - name: Max Garzon
+          affiliation: University of Memphis, USA
+          role: cochair
+        - name: Ashish Goel
+          affiliation: Stanford University, USA
+        - name: Hendrik Jan Hoogeboom
+          affiliation: Leiden University, The Netherlands
+        - name: Thomas LaBean
+          affiliation: Duke University, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milan-Bicocca, Italy
+        - name: Satoshi Murata
+          affiliation: Tokyo Instute of Technology, Japan
+        - name: Andrei Paun
+          affiliation: Louisiana Tech University, USA
+        - name: Ion Petre
+          affiliation: University of Turku, Finland
+        - name: John A. Rose
+          affiliation: Ritsumeikan APU, Japan
+        - name: Yasubumi Sakakibara
+          affiliation: Keio University, Japan
+        - name: Dipankar Sen
+          affiliation: Simon Fraser University, Canada
+        - name: Ehud Shapiro
+          affiliation: Weizmann Institute, Israel
+        - name: William Shih
+          affiliation: Harvard Medical School, USA
+        - name: Friedrich C. Simmel
+          affiliation: University of Munich, Germany
+        - name: Lloyd Smith U
+          affiliation: Wisconsin-Madison, USA
+        - name: David Soloveichik
+          affiliation: CalTech, USA
+        - name: Petr Sosik
+          affiliation: Universidad Politechnica de Madrid, Spain
+        - name: Milan Stojanovic
+          affiliation: Columbia University, USA
+        - name: Ron Weiss
+          affiliation: Princeton University, USA
+        - name: Masahito Yamamoto
+          affiliation: Hokkaido University, Japan
+        - name: Masayuki Yamamura
+          affiliation: University of Tokyo, Japan
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+          role: cochair
+  2008:
+    title: 14th International Meeting on DNA Computing
+    when:
+      start: 2008-06-02
+      end: 2008-06-09
+    location: Prague, Czech Republic
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-03076-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-03076-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: oral presentations
+            count: 25
+          - label: papers listed in the proceedings
+            count: 15
+        overall:
+          submitted: 59
+    committees:
+      program:
+        - name: Ashish Goel
+          affiliation: Stanford University, USA
+          role: cochair
+        - name: Friedrich Simmel
+          affiliation: Technical University Munich, Germany
+          role: cochair
+        - name: Martyn Amos
+          affiliation: Manchester Metropolitan University, UK
+        - name: Alessandra Carbone
+          affiliation: Pierre et Marie Curie, France
+        - name: Ho-Lin Chen
+          affiliation: Stanford University, USA
+        - name: Mark Daley
+          affiliation: University of Western Ontario, Canada
+        - name: Russell Deaton
+          affiliation: University of Arkansas, USA
+        - name: Rudolf Freund
+          affiliation: Technical University of Vienna, Austria
+        - name: Hendrik Jan Hoogeboom
+          affiliation: Leiden University, The Netherlands
+        - name: Jozef Kelemen
+          affiliation: Silesian University, Czech Republic
+        - name: Thomas LaBean
+          affiliation: Duke University, USA
+        - name: Maurice Margenstern
+          affiliation: University of Metz, France
+        - name: Yongli Mi
+          affiliation: Hong Kong University of Science and Technology, Hong Kong
+        - name: Satoshi Murata
+          affiliation: Tokyo Instute of Technology, Japan
+        - name: Mitsunori Ogihara
+          affiliation: University of Rochester, USA
+        - name: Ion Petre
+          affiliation: University of Turku, Finland
+        - name: John A. Rose
+          affiliation: Ritsumeikan APU, Japan
+        - name: Yasubumi Sakakibara
+          affiliation: Keio University, Japan
+        - name: Lloyd Smith
+          affiliation: University of Wisconsin-Madison, USA
+        - name: David Soloveichik
+          affiliation: California Institute of Technology, USA
+        - name: Petr Sośık
+          affiliation: Silesian University in Opava, Czech Republic
+        - name: Andrew Turberfield
+          affiliation: Oxford University, UK
+        - name: Reidun Twarock
+          affiliation: University of York, UK
+        - name: Ron Weiss
+          affiliation: Princeton University, USA
+        - name: Bernard Yurke
+          affiliation: Boise State University, USA
+        - name: Byoung-Tak Zhang
+          affiliation: Seoul National University, Korea
+      steering:
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+          role: chair
+        - name: Leonard Adleman
+          affiliation: University of Southern California, USA
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Natasha Jonoska
+          affiliation: University of Southern Florida, USA
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milan-Bicocca, Italy
+        - name: Satoshi Murata
+          affiliation: Tokyo Instute of Technology, Japan
+        - name: Gheorghe Paun
+          affiliation: Romanian Academy, Bucharest and Seville
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Andrew Tuberfield
+          affiliation: Oxford University, UK
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Petr Sośık
+          affiliation: Silesian University in Opava, Czech Republic
+          role: chair
+        - name: Michaela Ačová
+          affiliation: Silesian University in Opava, Czech Republic
+        - name: Ludek Cienciala
+          affiliation: Silesian University in Opava, Czech Republic
+        - name: Lucie Ciencialová
+          affiliation: Silesian University in Opava, Czech Republic
+        - name: Magdalena Chmelařová
+          affiliation: Silesian University in Opava, Czech Republic
+        - name: Alica Kelemenová
+          affiliation: Silesian University in Opava, Czech Republic
+        - name: Sarka Vavrečková
+          affiliation: Silesian University in Opava, Czech Republic
+        - name: Milena Zeithamlová
+          affiliation: Action M Agency, Czech Republic
+  2009:
+    title: 15th International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2009-06-08
+      end: 2009-06-11
+    location: Fayetteville, Arkansas, USA
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-10604-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-10604-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: oral presentations
+            count: 20
+          - label: papers listed in the proceedings
+            count: 16
+        overall:
+          submitted: 38
+    committees:
+      steering:
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Leonard Adleman
+          affiliation: University of Southern California (honorary)
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lika Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milan-Bicocca, Italy
+        - name: Satoshi Murata
+          affiliation: Tokyo Institute of Technology, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Andrew Tuberfield
+          affiliation: Oxford University, UK
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+      program:
+        - name: Matteo Cavaliere
+          affiliation: CoSBi, Trento, Italy
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Russell Deaton
+          affiliation: University of Arkansas, USA
+          role: chair
+        - name: Ashish Goel
+          affiliation: Stanford University, USA
+        - name: Hendrik Jan Hoogeboom
+          affiliation: Leiden University, The Netherlands
+        - name: Lika Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Ehud Keinan
+          affiliation: Technion-Israel Institute of Technology, Israel
+        - name: Thom LaBean
+          affiliation: Duke University, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milan-Bicocca, Italy
+        - name: Yongli Mi
+          affiliation: Hong Kong University of Science and Technology
+        - name: Satoshi Murata
+          affiliation: Tokyo Institute of Technology, Japan
+        - name: Andrei Paun
+          affiliation: Louisiana Tech University, USA
+        - name: Paul Rothemund
+          affiliation: California Institute of Technology, USA
+        - name: Yasu Sakakibara
+          affiliation: Keio University, Japan
+        - name: Ned Seeman
+          affiliation: New York University, USA
+        - name: Friedrich Simmel
+          affiliation: Technische Universität München, Germany
+        - name: Petr Sosik
+          affiliation: Silesian University in Opava, Czech Republic
+        - name: Akira Suyama
+          affiliation: University of Tokyo, Japan
+          role: cochair
+        - name: Andrew Turberfield
+          affiliation: Oxford University, UK
+        - name: Ron Weiss
+          affiliation: Princeton University, USA
+        - name: Masayuki Yamamura
+          affiliation: Tokyo Institute of Technology, Japan
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Bernie Yurke
+          affiliation: Boise State University, USA
+      organizing:
+        - name: Russell Deaton
+          affiliation: University of Arkansas
+          role: chair
+        - name: Jin-Woo Kim
+          affiliation: University of Arkansas
+          role: cochair
+        - name: George Holmes
+          affiliation: University of Arkansas
+        - name: Chaim Goodman-Strauss
+          affiliation: University of Arkansas
+        - name: Wing-Ning Li
+          affiliation: University of Arkansas
   2010:
     title: 16th International Conference on DNA Computing and Molecular Programming
     deadlines:
@@ -38,22 +963,29 @@ editions:
     when:
       start: 2010-06-14
       end: 2010-06-17
-    location: HKUST, Hong Kong, China
+    location: Hong Kong, China
     links:
       - type: website
         url: http://dna16.ust.hk/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-18305-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-18305-8/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
-          submitted: 58
+          submitted: 59
         by-track:
           a:
             accepted: 12
           b:
             accepted: 11
         breakdown:
-          - label: posters presented
-            count: 31
+          - label: oral presentations
+            count: 23
+          - label: papers listed in the proceedings
+            count: 16
       registrations:
         total: 85
     plenary:
@@ -75,55 +1007,97 @@ editions:
       program:
         - name: Yasubumi Sakakibara
           role: cochair
-          affiliation: Keio University, Tokyo, Japan
+          affiliation: Keio University, Japan
         - name: Lloyd Smith
           role: cochair
-          affiliation: University of Wisconsin, Madison, USA
+          affiliation: University of Wisconsin, USA
         - name: Luca Cardelli
-          affiliation: Microsoft Research, Cambridge UK
+          affiliation: Microsoft Research, Cambridge, UK
         - name: Anne Condon
-          affiliation: Department of Computer Science, University of British Columbia
+          affiliation: University of British Columbia, Canada
         - name: Russell Deaton
           affiliation: University of Arkansas, USA
         - name: Giuditta Franco
-          affiliation: University of Verona, Verona, Italy
+          affiliation: University of Verona, Italy
         - name: Max Garzon
-          affiliation: University of Memphis, Memphis USA
+          affiliation: University of Memphis, USA
         - name: Masami Hagiya
-          affiliation: University of Tokyo, Tokyo, Japan
+          affiliation: University of Tokyo, Japan
         - name: Dongsheng Liu
-          affiliation: Tsinghua University, Beijing, China
+          affiliation: Tsinghua University, China
         - name: Lila Kari
-          affiliation: University of Western Ontario, London, Canada
+          affiliation: University of Western Ontario, Canada
         - name: Ehud Keinan
-          affiliation: Technion University, Haifa, Israel
+          affiliation: Technion University, Israel
         - name: Eric Klavins
-          affiliation: University of Washington, Seattle, USA
+          affiliation: University of Washington, USA
         - name: Chengde Mao
-          affiliation: Purdue University, West Lafayette, USA
+          affiliation: Purdue University, USA
         - name: Yongli Mi
           affiliation: Hong Kong University of Science and Technology, Hong Kong
         - name: Satoshi Murata
           affiliation: Tokyo Institute of Technology, Japan
         - name: Andrei Paun
-          affiliation: Louisiana Technology University, Baton Rouge, USA
+          affiliation: Louisiana Technology University, USA
         - name: John Reif Duke
           affiliation: University, Durham, USA
         - name: Nadrian Seeman
-          affiliation: New York University, New York, USA
+          affiliation: New York University, USA
         - name: Darkoo Stefanovic
           affiliation: University of New Mexico, Albuquerque, USA
         - name: David Soloveichik
-          affiliation: CalTech, USA
+          affiliation: California Institute of Technology, USA
         - name: Andrew Turberfield
-          affiliation: University of Oxford, England
+          affiliation: University of Oxford, UK
         - name: Hao Yan
-          affiliation: Arizona State University, Tempe, USA
+          affiliation: Arizona State University, USA
+        - name: Russel Deaton
+          affiliation: University of Arkansas, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milan-Bicocca, Italy
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
       organizing:
         - name: Yongli Mi
           role: chair
+          affiliation: Hong Kong University of Science and Technology, Hong Kong
         - name: Dongsheng Liu
           role: cochair
+          affiliation: Tsinghua University, China
+      steering:
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+          role: chair
+        - name: Leonard Adleman
+          affiliation: University of Southern California, USA
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, Cambridge UK
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milan-Bicocca, Italy
+        - name: Satoshi Murata
+          affiliation: Tokyo Institute of Technology, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Andrew Tuberfield
+          affiliation: Oxford University, UK
+        - name: Erik Winfree
+          affiliation: Caltech, USA
+    notes:
+      - The proceedings preface reports 59 submissions. The legacy calendar listed 58.
   2011:
     title: 17th International Conference on DNA Computing and Molecular Programming
     deadlines:
@@ -138,37 +1112,385 @@ editions:
     when:
       start: 2011-09-19
       end: 2011-09-23
-    location: Caltech, Pasadena, California, USA
+    location: Pasadena, CA, USA
     links:
       - type: website
         url: http://dna17.caltech.edu/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-23638-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-23638-9/1
+        label: Proceedings front matter
     committees:
       program:
         - name: Luca Cardelli
           role: cochair
+          affiliation: Microsoft Research Cambridge, UK
         - name: William Shih
           role: cochair
+          affiliation: Harvard Medical School, Dana-Farber Cancer
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: David Doty
+          affiliation: University of Western Ontario, Canada
+        - name: Shawn Douglas
+          affiliation: Harvard University, USA
+        - name: Andrew Ellington
+          affiliation: The University of Texas at Austin, USA
+        - name: Max Garzon
+          affiliation: The University of Memphis, USA
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Ming-Yang Kao
+          affiliation: Northwestern University, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Eric Klavins
+          affiliation: University of Washington, USA
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communications, Japan
+        - name: Dongsheng Liu
+          affiliation: Tsinghua University, China
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: Jacques Nicolas
+          affiliation: INRIA/IRISA, France
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Yannick Rondelez
+          affiliation: The University of Tokyo, Japan
+        - name: Yasubumi Sakakibara
+          affiliation: Keio University, Japan
+        - name: Georg Seelig
+          affiliation: University of Washington, USA
+        - name: Friedrich Simmel
+          affiliation: Technical University Munich, Germany
+        - name: David Soloveichik
+          affiliation: California Institute of Technology, USA
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Fumiaki Tanaka
+          affiliation: University of Tokyo, Japan
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Bernard Yurke
+          affiliation: Boise State University, USA
+        - name: Byoung-Tak Zhang
+          affiliation: Seoul National University, Korea
+        - name: David Zhang
+          affiliation: Harvard University, USA
       organizing:
         - name: Erik Winfree
           role: chair
+          affiliation: California Institute of Technology, USA
+        - name: Niles Pierce
+          affiliation: California Institute of Technology, USA
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+        - name: David Doty
+          affiliation: California Institute of Technology, USA
+      steering:
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+          role: chair
+        - name: Leonard Adleman
+          affiliation: University of Southern California, USA
+        - name: Luca Cardelli
+          affiliation: Microsoft Research Cambridge, UK
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Western Ontario (UWO), Canada
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milan, Italy
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Andrew Turberfield
+          affiliation: Oxford University, UK
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: papers selected for oral presentation and publication
+            count: 12
+          - label: papers listed in the proceedings
+            count: 17
+        overall:
+          submitted: 45
   2012:
     title: 18th International Conference on DNA Computing and Molecular Programming
     when:
-      start: 2012-08-15
-      end: 2012-08-18
-    location: Center for DNA Nanotechnology, Aarhus University, Aarhus, Denmark
+      start: 2012-08-14
+      end: 2012-08-17
+    location: Aarhus, Denmark
     links:
       - type: website
         url: http://dna18.au.dk/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-32208-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-32208-2/1
+        label: Proceedings front matter
     committees:
       organizing:
         - name: Kurt Gothelf
           role: chair
         - name: Thom LaBean
+          affiliation: North Carolina State University, USA
         - name: John Reif
         - name: Hao Yan
+        - name: Kurt Vesterager Gothelf
+          affiliation: Aarhus University, Denmark
+          role: chair
+        - name: Ebbe Sloth Andersen
+          affiliation: Aarhus University, Denmark
+        - name: Stinne Høst
+          affiliation: Aarhus University, Denmark
+        - name: Sarah Helmig
+          affiliation: Aarhus University, Denmark
+      steering:
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+          role: chair
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, UK
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communication, Chofu
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Friedrich Simmel
+          affiliation: Technische Universität München, Germany
+        - name: Andrew Turberfield
+          affiliation: Oxford University, UK
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+      program:
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+          role: cochair
+        - name: Andrew Turberfield
+          affiliation: Oxford University, UK
+          role: cochair
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, UK
+        - name: Eugen Czeizler
+          affiliation: Aalto University, Finland
+        - name: Erik Demaine
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: David Doty
+          affiliation: California Institute of Technology, USA
+        - name: Andrew Ellington
+          affiliation: University of Texas at Austin, USA
+        - name: Kurt Gothelf
+          affiliation: Aarhus University, Denmark
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Yamuna Krishnan
+          affiliation: National Centre for Biological Sciences, India
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tokyo Institute of Technology, Japan
+        - name: Jennifer Padilla
+          affiliation: New York University, USA
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Rebecca Schulman
+          affiliation: Johns Hopkins University, USA
+        - name: Georg Seelig
+          affiliation: University of Washington, USA
+        - name: Friedrich Simmel
+          affiliation: Technische Universität München, Germany
+        - name: David Soloveichik
+          affiliation: University of California, San Francisco, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Peng Yin
+          affiliation: Harvard University, USA
+    notes:
+      - The proceedings give August 14–17. The legacy calendar started on August 15.
+    counts:
+      submissions:
+        breakdown:
+          - label: papers selected for oral presentation and publication
+            count: 11
+        overall:
+          submitted: 37
+  2013:
+    title: 19th International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2013-09-22
+      end: 2013-09-27
+    location: Tempe, Arizona, USA
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-01928-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-01928-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 29
+            accepted: 14
+          One-page abstracts:
+            submitted: 30
+            accepted: 14
+        breakdown:
+          - label: poster-only submissions
+            count: 51
+    committees:
+      steering:
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+          role: chair
+        - name: Luca Cardelli
+          affiliation: Microsoft Research Cambridge, UK
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communication, Japan
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Friedrich Simmel
+          affiliation: Technische Universität München, Germany
+        - name: Andrew J. Turberfield
+          affiliation: Oxford University, UK
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+      organizing:
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+          role: chair
+        - name: Jeanette Nangreave
+          affiliation: Arizona State University, USA
+        - name: Yan Liu
+          affiliation: Arizona State University, USA
+      program:
+        - name: David Soloveichik
+          affiliation: University of California, San Francisco, USA
+          role: cochair
+        - name: Bernard Yurke
+          affiliation: Boise State University, USA
+          role: cochair
+        - name: Robert Brijder
+          affiliation: Hasselt University, Belgium
+        - name: Luca Cardelli
+          affiliation: Microsoft Research Cambridge, UK
+        - name: Andrew Ellington
+          affiliation: University of Texas at Austin, USA
+        - name: Elisa Franco
+          affiliation: University of California, Riverside, USA
+        - name: Kurt Gothelf
+          affiliation: Aarhus University, Denmark
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communications, Japan
+        - name: Dongsheng Liu
+          affiliation: Tsinghua University, China
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Yongli Mi
+          affiliation: Hong Kong University of Science and Technology, China
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: Jennifer E. Padilla
+          affiliation: New York University, USA
+        - name: Matthew J. Patitz
+          affiliation: University of Arkansas, USA
+        - name: Andrew Phillips
+          affiliation: Microsoft Research Cambridge, UK
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Alfonso Rodŕıguez-Patón
+          affiliation: Universidad Politécnica de Madrid, Spain
+        - name: Yannick Rondelez
+          affiliation: University of Tokyo, Japan
+        - name: Robert Schweller
+          affiliation: University of Texas-Pan American, USA
+        - name: Shinnosuke Seki
+          affiliation: Aalto University, Finland
+        - name: Friedrich Simmel
+          affiliation: Technical University of Munich, Germany
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Chris Thachuk
+          affiliation: University of British Columbia, Canada
+        - name: Andrew J. Turberfield
+          affiliation: University of Oxford, UK
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Peng Yin
+          affiliation: Harvard Medical School, USA
+        - name: Byoung-Tak Zhang
+          affiliation: Seoul National University, South Korea
   2014:
-    title: 20th International Meeting on DNA Computing and Molecular Programming
+    title: 20th International Conference on DNA Computing and Molecular Programming
     deadlines:
       - milestone: submission
         at: 2014-04-15
@@ -182,7 +1504,1714 @@ editions:
     when:
       start: 2014-09-22
       end: 2014-09-26
-    location: Shiran-kaikan, Kyoto University, Japan
+    location: Kyoto, Japan
     links:
       - type: website
         url: http://dna20.molecular-robotics.org/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-11295-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-11295-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 20
+            accepted: 10
+          Extended abstracts:
+            submitted: 35
+            accepted: 13
+    committees:
+      steering:
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+          role: chair
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, UK
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Satoshi Kobayashi
+          affiliation: UEC Tokyo, Japan
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Friedrich Simmel
+          affiliation: Technische Universität München, Germany
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+      organizing:
+        - name: Hirohide Saito
+          affiliation: Kyoto University, Japan
+          role: cochair
+        - name: Masayuki Endo
+          affiliation: Kyoto University, Japan
+          role: cochair
+        - name: Akinori Kuzuya
+          affiliation: Kansai University, Japan
+          role: cochair
+      program:
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+          role: cochair
+        - name: Satoshi Kobayashi
+          affiliation: UEC Tokyo, Japan
+          role: cochair
+        - name: Robert Brijder
+          affiliation: Hasselt University, Belgium
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, UK
+        - name: David Doty
+          affiliation: California Institute of Technology, USA
+        - name: Andrew Ellington
+          affiliation: The University of Texas at Austin, USA
+        - name: Andre Estevez-Torres
+          affiliation: CNRS France
+        - name: Kaoru Fujioka
+          affiliation: Fukuoka Womens University, Japan
+        - name: Shougo Hamada
+          affiliation: Cornell University, USA
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Steffen Kopecki
+          affiliation: University of Western Ontario, Canada
+        - name: Akinori Kuzuya
+          affiliation: Kansai University, Japan
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Jennifer Padilla
+          affiliation: Boise State University, USA
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Alfonso Rodriguez-Paton
+          affiliation: Universidad Politecnica de Madrid, Spain
+        - name: Yannick Rondelez
+          affiliation: University of Tokyo, Japan
+        - name: Hirohide Saito
+          affiliation: Kyoto University, Japan
+        - name: Robert Schweller
+          affiliation: University of Texas-Pan American, USA
+        - name: Shinnosuke Seki
+          affiliation: Aalto University, Finland
+        - name: Friedrich Simmel
+          affiliation: Technische Universität München, Germany
+        - name: David Soloveichik
+          affiliation: UCSF, USA
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Chris Thachuk
+          affiliation: University of Oxford, UK
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+        - name: Peng Yin
+          affiliation: Harvard Medical School, USA
+        - name: Bernard Yurke
+          affiliation: Boise State University, USA
+        - name: Byoung-Tak Zhang
+          affiliation: Seoul National University, South Korea
+  2015:
+    title: 21st International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2015-08-17
+      end: 2015-08-21
+    location: Boston and Cambridge, Massachusetts, USA
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-21999-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-21999-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 26
+            accepted: 13
+          Extended abstracts:
+            submitted: 37
+            accepted: 15
+    committees:
+      program:
+        - name: Andrew Phillips
+          affiliation: Microsoft Research, UK
+        - name: Peng Yin
+          affiliation: Harvard University, USA
+          role: cochair
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, UK
+        - name: Hendrik Dietz
+          affiliation: Technical University of Munich, Germany
+        - name: David Doty
+          affiliation: California Institute of Technology, USA
+        - name: Shawn Douglas
+          affiliation: University of California, San Francisco, USA
+        - name: Andrew Ellington
+          affiliation: University of Texas at Austin, USA
+        - name: Elisa Franco
+          affiliation: University of California, Riverside and California Institute
+        - name: Cody Geary
+          affiliation: Aarhus University, Denmark
+        - name: Kurt Gothelf
+          affiliation: Aarhus University, Denmark
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Ken Komiya
+          affiliation: Tokyo Institute of Technology, Japan
+        - name: Marta Kwiatkowska
+          affiliation: University of Oxford, UK
+        - name: Tim Liedl
+          affiliation: Ludwig Maximilian University of Munich, Germany
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Jennifer Padilla
+          affiliation: Boise State University, USA
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Lulu Qian
+          affiliation: California Institute of Technology, USA
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Yannick Rondelez
+          affiliation: University of Tokyo, Japan
+        - name: Rebecca Schulman
+          affiliation: Johns Hopkins University, USA
+        - name: David Soloveichik
+          affiliation: University of California, San Francisco
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Chris Thachuk
+          affiliation: California Institute of Technology, USA
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+      organizing:
+        - name: William Shih
+          affiliation: Harvard University, USA
+        - name: Peng Yin
+          affiliation: Harvard University, USA
+          role: cochair
+        - name: Sungwook Woo
+          affiliation: Harvard University, USA
+        - name: Elena Chen
+          affiliation: Harvard University, USA
+      steering:
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, UK
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communications, Japan
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Friedrich Simmel
+          affiliation: Technical University of Munich, Germany
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Wyss Institute for Biologically Inspired Engineering
+          affiliation: Harvard University
+  2016:
+    title: 22nd International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2016-09-04
+      end: 2016-09-08
+    location: Munich, Germany
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-43994-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-43994-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 16
+            accepted: 11
+          Extended abstracts:
+            submitted: 39
+            accepted: 18
+    committees:
+      steering:
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+          role: chair
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, Cambridge, UK
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communication, Chofu, Japan
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Friedrich Simmel
+          affiliation: Technical University of Munich, Germany
+        - name: Andrew Turberfield
+          affiliation: Oxford University, UK
+        - name: Hao Yan
+          affiliation: Arizona State, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+      program:
+        - name: Yannick Rondelez
+          affiliation: CNRS/University of Tokyo, Japan
+          role: cochair
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+          role: cochair
+        - name: Ebbe Andersen
+          affiliation: Aarhus University, Denmark
+        - name: Robert Brijder
+          affiliation: Hasselt University, Belgium
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, Cambridge, UK
+        - name: Hendrik Dietz
+          affiliation: Technical University Munich, Germany
+        - name: David Doty
+          affiliation: University of California Davis, USA
+        - name: Andrew Ellington
+          affiliation: University of Texas at Austin, USA
+        - name: Andre Estevez-Torres
+          affiliation: Université Pierre et Marie Curie Paris, France
+        - name: Elisa Franco
+          affiliation: University of California at Riverside, USA
+        - name: Anthony Genot
+          affiliation: CNRS/University of Tokyo, Japan
+        - name: Ashwin Gopinath
+          affiliation: California Institute of Technology, USA
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Yonggang Ke
+          affiliation: Georgia Tech, USA
+        - name: Maria Kwiatkowska
+          affiliation: Oxford University, UK
+        - name: Tim Liedl
+          affiliation: Ludwig-Maximilians-Universität München, Germany
+        - name: Chenxiang Lin
+          affiliation: Yale University, USA
+        - name: Yan Liu
+          affiliation: Arizona State University, USA
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: Niall Murphy
+          affiliation: Microsoft Research, UK
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Andrew Phillips
+          affiliation: Microsoft Research, UK
+        - name: Lulu Qian
+          affiliation: California Institute of Technology, USA
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Rebecca Schulman
+          affiliation: Johns Hopkins University, USA
+        - name: Robert Schweller
+          affiliation: University of Texas Rio Grande Valley, USA
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Tokyo, Japan
+        - name: William Shih
+          affiliation: Harvard University, USA
+        - name: Friedrich C. Simmel
+          affiliation: Technische Universität München, Germany
+        - name: David Soloveichik
+          affiliation: University of Texas at Austin, USA
+        - name: Chris Thachuk
+          affiliation: California Institute of Technology, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Andrew Winslow
+          affiliation: Université libre de Bruxelles, Belgium
+        - name: Peng Yin
+          affiliation: Harvard University, USA
+  2017:
+    title: 23rd International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2017-09-24
+      end: 2017-09-28
+    location: Austin, USA
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-66799-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-66799-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 23
+            accepted: 16
+          Extended abstracts:
+            submitted: 10
+            accepted: 8
+        breakdown:
+          - label: poster submissions
+            count: 76
+          - label: poster submissions selected for short oral presentations
+            count: 8
+        notes:
+          - The two tracks listed are the regular oral-presentation tracks.
+    committees:
+      organizing:
+        - name: Andrew Ellington
+          affiliation: University of Texas at Austin, USA
+        - name: David Soloveichik
+          affiliation: University of Texas at Austin, USA
+        - name: Tiffo Carmichael
+          affiliation: University of Texas at Austin, USA
+        - name: Curtis White
+          affiliation: University of Texas at Austin, USA
+      steering:
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+          role: cochair
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+          role: cochair
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, Cambridge, UK
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communication, Japan
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Friedrich Simmel
+          affiliation: Technical University of Munich, Germany
+        - name: Andrew Turberfield
+          affiliation: Oxford University, UK
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+      program:
+        - name: Robert Brijder
+          affiliation: Hasselt University, Belgium
+          role: cochair
+        - name: Lulu Qian
+          affiliation: California Institute of Technology, USA
+          role: cochair
+        - name: Ebbe Sloth Andersen
+          affiliation: Aarhus University, Denmark
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, Cambridge, UK
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: David Doty
+          affiliation: University of California, Davis, USA
+        - name: Andrew Ellington
+          affiliation: University of Texas at Austin, USA
+        - name: Andre Estevez-Torres
+          affiliation: Pierre and Marie Curie University, France
+        - name: Elisa Franco
+          affiliation: University of California at Riverside, USA
+        - name: Cody Geary
+          affiliation: California Institute of Technology, USA
+        - name: Kurt Gothelf
+          affiliation: Aarhus University, Denmark
+        - name: Hongzhou Gu
+          affiliation: Yale University, USA
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Ming-Yang Kao
+          affiliation: Northwestern University, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Ibuki Kawamata
+          affiliation: Tohoku University, Japan
+        - name: Yonggang Ke
+          affiliation: Georgia Institute of Technology, USA
+        - name: Chenxiang Lin
+          affiliation: Yale University, USA
+        - name: Yan Liu
+          affiliation: Arizona State University, USA
+        - name: Jan Manuch
+          affiliation: University of British Columbia, Canada
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Andrew Phillips
+          affiliation: Microsoft Research, Cambridge, UK
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Yannick Rondelez
+          affiliation: CNRS/ESPCI Paris, France
+        - name: Robert Schweller
+          affiliation: University of Texas Rio Grande Valley, USA
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Japan
+        - name: David Soloveichik
+          affiliation: University of Texas at Austin, USA
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Chris Thachuk
+          affiliation: California Institute of Technology, USA
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Damien Woods
+          affiliation: Inria, France
+        - name: Bernard Yurke
+          affiliation: Boise State University, USA
+  2018:
+    title: 24th International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2018-10-08
+      end: 2018-10-12
+    location: Jinan, China
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-00030-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-00030-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 14
+            accepted: 12
+          Extended abstracts:
+            submitted: 11
+            accepted: 8
+    committees:
+      steering:
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+          role: chair
+        - name: Luca Cardelli
+          affiliation: Microsoft Research, Cambridge, UK
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communication, Chofu, Japan
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Friedrich Simmel
+          affiliation: Technical University of Munich, Germany
+        - name: Andrew Turberfield
+          affiliation: Oxford University, UK
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: David Doty
+          affiliation: University of California, Davis, USA
+          role: cochair
+        - name: Hendrik Dietz
+          affiliation: Technical University of Munich, Germany
+        - name: Ebbe Andersen
+          affiliation: Aarhus University, Denmark
+        - name: Robert Brijder
+          affiliation: Hasselt University, Belgium
+        - name: Yuan-Jyue Chen
+          affiliation: Microsoft Research, Redmond, USA
+        - name: Mingjie Dai
+          affiliation: Wyss Institute at Harvard, USA
+        - name: Andre Estevez-Torres
+          affiliation: CNRS, France
+        - name: Elisa Franco
+          affiliation: University of California, Riverside, USA
+        - name: Deborah Fygenson
+          affiliation: University of California, Santa Barbara, USA
+        - name: Anthony Genot
+          affiliation: CNRS, France
+        - name: Manoj Gopalkrishnan
+          affiliation: Electrical Engineering, Indian Institute of Technology
+        - name: Rizal Hariadi
+          affiliation: Arizona State University, USA
+        - name: Ralf Jungmann
+          affiliation: Max Planck Institute of Biochemistry, Germany
+        - name: Ibuki Kawamata
+          affiliation: Tohoku University, Japan
+        - name: Yonggang Ke
+          affiliation: Georgia Institute of Technology, USA
+        - name: Matthew Lakin
+          affiliation: University of New Mexico, USA
+        - name: Chenxiang Lin
+          affiliation: Yale University, USA
+        - name: Yan Liu
+          affiliation: Arizona State University, USA
+        - name: Olgica Milenkovic
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Tom Ouldridge
+          affiliation: Imperial College London, UK
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, Fayetteville, USA
+        - name: Lulu Qian
+          affiliation: California Institute of Technology, USA
+        - name: Andrea Richa
+          affiliation: Arizona State University, USA
+        - name: Yannick Rondolez
+          affiliation: CNRS, France
+        - name: Joseph Schaeffer
+          affiliation: Autodesk Research, USA
+        - name: Rebecca Schulman
+          affiliation: Johns Hopkins University, USA
+        - name: Robert Schweller
+          affiliation: University of Texas, Rio Grande Valley, USA
+        - name: William Shih
+          affiliation: Wyss Institute at Harvard, USA
+        - name: David Soloveichik
+          affiliation: University of Texas, Austin, USA
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Chris Thachuk
+          affiliation: California Institute of Technology, USA
+        - name: Bryan Wei
+          affiliation: Tsinghua University, China
+        - name: Shelley Wickham
+          affiliation: University of Sydney, Australia
+        - name: Andrew Winslow
+          affiliation: University of Texas, Rio Grande Valley, USA
+        - name: Damien Woods
+          affiliation: Inria, France
+        - name: Bernard Yurke
+          affiliation: Boise State University, USA
+      program:
+        - name: David Doty
+          affiliation: University of California, Davis, USA
+          role: cochair
+        - name: Hendrik Dietz
+          affiliation: Technical University of Munich, Germany
+        - name: Ebbe Andersen
+          affiliation: Aarhus University, Denmark
+        - name: Robert Brijder
+          affiliation: Hasselt University, Belgium
+        - name: Yuan-Jyue Chen
+          affiliation: Microsoft Research, Redmond, USA
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Mingjie Dai
+          affiliation: Wyss Institute at Harvard, USA
+        - name: Andre Estevez-Torres
+          affiliation: CNRS, France
+        - name: Elisa Franco
+          affiliation: University of California, Riverside, USA
+        - name: Deborah Fygenson
+          affiliation: University of California, Santa Barbara, USA
+        - name: Anthony Genot
+          affiliation: CNRS, France
+        - name: Manoj Gopalkrishnan
+          affiliation: Electrical Engineering, Indian Institute of Technology
+        - name: Rizal Hariadi
+          affiliation: Arizona State University, USA
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Ralf Jungmann
+          affiliation: Max Planck Institute of Biochemistry, Germany
+        - name: Ibuki Kawamata
+          affiliation: Tohoku University, Japan
+        - name: Yonggang Ke
+          affiliation: Georgia Institute of Technology, USA
+        - name: Matthew Lakin
+          affiliation: University of New Mexico, USA
+        - name: Chenxiang Lin
+          affiliation: Yale University, USA
+        - name: Yan Liu
+          affiliation: Arizona State University, USA
+        - name: Olgica Milenkovic
+          affiliation: University of Illinois, Urbana-Champaign, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Tom Ouldridge
+          affiliation: Imperial College London, UK
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, Fayetteville, USA
+        - name: Lulu Qian
+          affiliation: California Institute of Technology, USA
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Andrea Richa
+          affiliation: Arizona State University, USA
+        - name: Yannick Rondolez
+          affiliation: CNRS, France
+        - name: Joseph Schaeffer
+          affiliation: Autodesk Research, USA
+        - name: Rebecca Schulman
+          affiliation: Johns Hopkins University, USA
+        - name: Robert Schweller
+          affiliation: University of Texas, Rio Grande Valley, USA
+        - name: William Shih
+          affiliation: Wyss Institute at Harvard, USA
+        - name: David Soloveichik
+          affiliation: University of Texas, Austin, USA
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Chris Thachuk
+          affiliation: California Institute of Technology, USA
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Bryan Wei
+          affiliation: Tsinghua University, China
+        - name: Shelley Wickham
+          affiliation: University of Sydney, Australia
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Andrew Winslow
+          affiliation: University of Texas, Rio Grande Valley, USA
+        - name: Damien Woods
+          affiliation: Inria, France
+        - name: Bernard Yurke
+          affiliation: Boise State University, USA
+  2019:
+    title: 25th International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2019-08-05
+      end: 2019-08-09
+    location: Seattle, Washington, USA
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-26807-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-26807-7/1
+        label: Proceedings front matter
+      - type: website
+        url: https://misl.cs.washington.edu/events/dna25/
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 19
+            accepted: 12
+          Extended abstracts:
+            submitted: 20
+            accepted: 13
+    committees:
+      steering:
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+          role: chair
+        - name: Luca Cardelli
+          affiliation: University of Oxford, UK
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Chengde Mao
+          affiliation: Purdue University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Grzegorz Rozenberg
+          affiliation: University of Leiden, The Netherlands
+        - name: Nadrian Seeman
+          affiliation: New York University, USA
+        - name: Friedrich Simmel
+          affiliation: Technical University of Munich, Germany
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Hao Yan
+          affiliation: Arizona State University, USA
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+      program:
+        - name: Chris Thachuk
+          affiliation: California Institute of Technology, USA
+          role: cochair
+        - name: Yan Liu
+          affiliation: Arizona State University, USA
+          role: cochair
+        - name: Mark Bathe
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Robert Brijder
+          affiliation: Hasselt University, Belgium
+        - name: Yuan-Jyue Chen
+          affiliation: Microsoft Research, Redmond, USA
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: Mingjie Dai
+          affiliation: Harvard University, USA
+        - name: David Doty
+          affiliation: University of California, Davis, USA
+        - name: Andre Estevez-Torres
+          affiliation: CNRS, France
+        - name: Elisa Franco
+          affiliation: University of California, Los Angeles, USA
+        - name: Cody Geary
+          affiliation: Aarhus University, Denmark
+        - name: Anthony J. Genot
+          affiliation: CNRS, France and University of Tokyo, Japan
+        - name: Manoj Gopalkrishnan
+          affiliation: India Institute of Technology, Bombay, India
+        - name: Elton Graugnard
+          affiliation: Boise State University, USA
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Rizal Hariadi
+          affiliation: Arizona State University, USA
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Yonggang Ke
+          affiliation: Emory University, USA
+        - name: Matthew R. Lakin
+          affiliation: University of New Mexico, USA
+        - name: Chenxiang Lin
+          affiliation: Yale University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Thomas Ouldridge
+          affiliation: Imperial College London, UK
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Lulu Qian
+          affiliation: California Institute of Technology, USA
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Dominic Scalise
+          affiliation: Johns Hopkins University, USA
+        - name: Joseph Schaeffer
+          affiliation: Autodesk Research, USA
+        - name: William Shih
+          affiliation: Harvard University, USA
+        - name: David Soloveichik
+          affiliation: University of Texas at Austin, USA
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Bryan Wei
+          affiliation: Tsinghua University, China
+        - name: Shelley Wickham
+          affiliation: University of Sydney, Australia
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Damien Woods
+          affiliation: Maynooth University, Ireland
+  2020:
+    title: 26th International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2020-09-14
+      end: 2020-09-17
+    location: Online
+    notes:
+      - Hosted from Oxford, United Kingdom.
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-174
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DNA.2020.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 25
+            accepted: 11
+          Extended abstracts:
+            submitted: 27
+            accepted: 11
+        breakdown:
+          - label: poster submissions
+            count: 37
+        notes:
+          - The two tracks listed are the regular oral-presentation tracks.
+    committees:
+      program:
+        - name: Matt Patitz
+          affiliation: University of Arkansas, USA
+          role: cochair
+        - name: Cody Geary
+          affiliation: Aarhus University, Denmark
+          role: cochair
+        - name: Ebbe Andersen
+          affiliation: Aarhus University, Denmark
+        - name: Luca Cardelli
+          affiliation: University of Oxford, UK
+        - name: Yuan-Jyue Chen
+          affiliation: Microsoft Research, USA
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: David Doty
+          affiliation: University of California, Davis, USA
+        - name: Elisa Franco
+          affiliation: University of California, Los Angeles, USA
+        - name: Anthony Genot
+          affiliation: CNRS, France
+        - name: Manoj Gopalkrishnan
+          affiliation: Indian Institute of Technology, Bombay, India
+        - name: Elton Graugnard
+          affiliation: Boise State University, USA
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Rizal Hariadi
+          affiliation: Arizona State University, USA
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Matthew Lakin
+          affiliation: University of New Mexico, USA
+        - name: Chenxiang Lin
+          affiliation: Yale University, USA
+        - name: Yan Liu
+          affiliation: Arizona State University, USA
+        - name: Olgica Milenkovic
+          affiliation: University of Illinois, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Tom Ouldridge
+          affiliation: Imperial College London, UK
+        - name: Lulu Qian
+          affiliation: California Institute of Technology, USA
+        - name: John Reif
+          affiliation: Duke University, USA
+        - name: Dominic Scalise
+          affiliation: Johns Hopkins University, USA
+        - name: Nicolas Schabanel
+          affiliation: CNRS and École normale supérieure de Lyon, France
+        - name: Joseph Schaeffer
+          affiliation: Autodesk Research, USA
+        - name: Robbie Schweller
+          affiliation: University of Texas Rio Grande Valley, USA
+        - name: William Shih
+          affiliation: Harvard University, USA
+        - name: David Soloveichik
+          affiliation: University of Texas, USA
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Jamie Stewart
+          affiliation: California Institute of Technology, USA
+        - name: Petr Sulc
+          affiliation: Arizona State University, USA
+        - name: Chris Thachuk
+          affiliation: California Institute of Technology, USA
+        - name: Greg Tikhomirov
+          affiliation: California Institute of Technology, USA
+        - name: Andrew Turberfield
+          affiliation: Oxford University, UK
+        - name: Bryan Wei
+          affiliation: Tsinghua University, China
+        - name: Shelley Wickham
+          affiliation: University of Sydney, Australia
+        - name: Erik Winfree
+          affiliation: California Institute of Technology, USA
+        - name: Damien Woods
+          affiliation: Maynooth University, Ireland
+        - name: Fei Zhang
+          affiliation: Rutgers University, USA
+  2021:
+    title: 27th International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2021-09-13
+      end: 2021-09-16
+    location: Online
+    notes:
+      - Hosted from Oxford, United Kingdom.
+    links:
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-205
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DNA.27.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 17
+            accepted: 11
+          Extended abstracts:
+            submitted: 16
+            accepted: 11
+        breakdown:
+          - label: poster submissions
+            count: 29
+          - label: poster submissions selected for short oral presentations
+            count: 5
+        notes:
+          - The two tracks listed are the regular oral-presentation tracks.
+    committees:
+      program:
+        - name: Matthew Lakin
+          affiliation: University of New Mexico, USA
+          role: cochair
+        - name: Petr Šulc
+          affiliation: Arizona State University, USA
+          role: cochair
+        - name: Stefan Badelt
+          affiliation: University of Vienna, Austria
+        - name: Jonathan Bath
+          affiliation: University of Oxford, UK
+        - name: Luca Cardelli
+          affiliation: University of Oxford, UK
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University, Taiwan (R.O.C.)
+        - name: Yuan-Jyue Chen
+          affiliation: Microsoft Research, Redmond, USA
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada
+        - name: David Doty
+          affiliation: University of California, Davis, USA
+        - name: Jonathan Doye
+          affiliation: University of Oxford, UK
+        - name: Constantine Evans
+          affiliation: Evans Foundation and Maynooth University, Ireland
+        - name: Elisa Franco
+          affiliation: University of California, Los Angeles, USA
+        - name: Cody Geary
+          affiliation: Aarhus University, Denmark
+        - name: Manoj Gopalkrishnan
+          affiliation: Indian Institute of Technology, Bombay, India
+        - name: Elton Graugnard
+          affiliation: Boise State University, USA
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Titus Klinge
+          affiliation: Drake University, USA
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communications, Tokyo, Japan
+        - name: James Lathrop
+          affiliation: Iowa State University, USA
+        - name: Chenxiang Lin
+          affiliation: Yale University, USA
+        - name: Satoshi Murata
+          affiliation: Tohoku University, Japan
+        - name: Eyal Nir
+          affiliation: Ben Gurion University, Israel
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Lulu Qian
+          affiliation: California Institute of Technology, USA
+        - name: John H. Reif
+          affiliation: Duke University, USA
+        - name: Flavio Romano
+          affiliation: Ca Foscari University of Venice, Italy
+        - name: Lorenzo Rovigatti
+          affiliation: Sapienza University of Rome, Italy
+        - name: Dominic Scalise
+          affiliation: California Institute of Technology, USA
+        - name: Nicolas Schabanel
+          affiliation: CNRS and École Normale Supérieure de Lyon, France
+        - name: Joseph Schaeffer
+          affiliation: Google Health, USA
+        - name: Robert Schweller
+          affiliation: University of Texas Rio Grande Valley, USA
+        - name: Shalin Shah
+          affiliation: Bloomberg, USA
+        - name: William Shih
+          affiliation: Harvard University, USA
+        - name: David Soloveichik
+          affiliation: University of Texas at Austin, USA
+        - name: Darko Stefanovic
+          affiliation: University of New Mexico, USA
+        - name: Jaimie Stewart
+          affiliation: California Institute of Technology, USA
+        - name: Chris Thachuk
+          affiliation: University of Washington, USA
+        - name: Grigory Tikhomirov
+          affiliation: University of California Berkeley, USA
+        - name: Andrew Turberfield
+          affiliation: University of Oxford, UK
+        - name: Shelley Wickham
+          affiliation: University of Sydney, Australia
+        - name: Damien Woods
+          affiliation: Maynooth University, Ireland
+        - name: Fei Zhang
+          affiliation: Rutgers University, USA
+  2022:
+    title: 28th International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2022-08-08
+      end: 2022-08-12
+    location: Albuquerque, New Mexico, USA
+    links:
+      - type: website
+        url: https://dna28.cs.unm.edu/index.html
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-238
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DNA.28.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 14
+            accepted: 9
+          Extended abstracts:
+            submitted: 24
+            accepted: 14
+        breakdown:
+          - label: poster submissions
+            count: 50
+        notes:
+          - The two tracks listed are the regular oral-presentation tracks.
+    committees:
+      program:
+        - name: Shelley Wickham
+          affiliation: University of Sydney
+          role: cochair
+        - name: Thomas Ouldridge
+          affiliation: Imperial College London
+          role: cochair
+        - name: Pekka Orponen
+          affiliation: Aalto University
+        - name: Shinnosuke Seki
+          affiliation: The University of Electro-Communications
+        - name: Trent Rogers
+          affiliation: Maynooth University
+        - name: Sung Ha Park
+          affiliation: Sungkyunkwan University
+        - name: Shalin Shah
+          affiliation: Bloomberg
+        - name: Dongsheng Liu
+          affiliation: Tsinghua University
+        - name: Abeer Eshra
+          affiliation: Maynooth University
+        - name: Damien Woods
+          affiliation: Maynooth University
+        - name: Rakesh Mukherjee
+          affiliation: Imperial College London
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University
+        - name: David Doty
+          affiliation: University of California, Davis
+        - name: David Soloveichik
+          affiliation: The University of Texas at Austin
+        - name: Wooli Bae
+          affiliation: University of Surrey
+        - name: James Lathrop
+          affiliation: Iowa State University
+        - name: Constantine Evans
+          affiliation: Maynooth University
+        - name: Masami Hagiya
+          affiliation: The University of Tokyo
+        - name: Robert Schweller
+          affiliation: University of Texas Rio Grande Valley
+        - name: Satoshi Murata
+          affiliation: Tohoku University
+        - name: Jaimie Stewart
+          affiliation: California Institute of Technology
+        - name: Matthew Patitz
+          affiliation: University of Arkansas
+        - name: Chenxiang Lin
+          affiliation: Yale University
+        - name: Lulu Qian
+          affiliation: California Institute of Technology
+        - name: Manoj Gopalkrishnan
+          affiliation: Indian Institute of Technology Bombay
+        - name: Joseph Schaeffer
+          affiliation: Google Health
+        - name: Grigory Tikhomirov
+          affiliation: University of California, Berkeley
+        - name: Jonathan Bath
+          affiliation: University of Oxford
+        - name: Petr Šulc
+          affiliation: Arizona State University
+        - name: Lorenzo Di Michele
+          affiliation: Imperial College London
+        - name: Stefan Badelt
+          affiliation: University of Vienna
+        - name: Luca Cardelli
+          affiliation: University of Oxford
+        - name: Andrew Turberfield
+          affiliation: University of Oxford
+        - name: Chris Thachuk
+          affiliation: University of Washington
+        - name: Fei Zhang
+          affiliation: Rutgers University
+        - name: Lorenzo Rovigatti
+          affiliation: Sapienza University of Rome
+        - name: William Shih
+          affiliation: Harvard University
+        - name: Dominic Scalise
+          affiliation: Johns Hopkins University
+        - name: Yuan-Jyue Chen
+          affiliation: Microsoft
+        - name: Cody Geary
+          affiliation: Aarhus University
+        - name: Satoshi Kobayashi
+          affiliation: The University of Electro-Communications
+        - name: Eyal Nir
+          affiliation: Beer Sheva University of the Negev
+        - name: Anne Condon
+          affiliation: University of British Columbia
+  2023:
+    title: 29th International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2023-09-11
+      end: 2023-09-15
+    location: Sendai, Japan
+    links:
+      - type: website
+        url: https://dna-computing.org/DNA29/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-276
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DNA.29.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 25
+            accepted: 10
+          Extended abstracts:
+            submitted: 36
+            accepted: 11
+        breakdown:
+          - label: poster submissions
+            count: 108
+          - label: poster submissions selected for short oral presentations
+            count: 6
+        notes:
+          - The two tracks listed are the regular oral-presentation tracks.
+    committees:
+      program:
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University
+          role: cochair
+        - name: Constantine Evans
+          affiliation: Maynooth University
+          role: cochair
+        - name: Jonathan Bath
+          affiliation: University of Oxford
+        - name: Luca Cardelli
+          affiliation: University of Oxford
+        - name: Anne Condon
+          affiliation: The University of British Columbia
+        - name: David Doty
+          affiliation: University of California, Davis
+        - name: Abeer Eshra
+          affiliation: Maynooth University
+        - name: Cody Geary
+          affiliation: Aarhus University
+        - name: Masami Hagiya
+          affiliation: The University of Tokyo
+        - name: Rizal Hariadi
+          affiliation: Arizona State University
+        - name: Hope Amber Johnson
+          affiliation: University of British Columbia
+        - name: Ibuki Kawamata
+          affiliation: Tohoku University
+        - name: Satoshi Kobayashi
+          affiliation: The University of Electro-Communications
+        - name: Akinori Kuzuya
+          affiliation: Kansai University
+        - name: James Lathrop
+          affiliation: Iowa State University
+        - name: Chenxiang Lin
+          affiliation: Yale University
+        - name: Dongsheng Liu
+          affiliation: Tsinghua University
+        - name: Satoshi Murata
+          affiliation: Tohoku University
+        - name: Pekka Orponen
+          affiliation: Aalto University
+        - name: Thomas Ouldridge
+          affiliation: Imperial College London
+        - name: Matthew Patitz
+          affiliation: University of Arkansas
+        - name: Luca Piantanida
+          affiliation: Boise State University, Idaho
+        - name: Lulu Qian
+          affiliation: California Institute of Technology
+        - name: Trent Rogers
+          affiliation: Maynooth University
+        - name: Lorenzo Rovigatti
+          affiliation: Sapienza University of Rome
+        - name: Dominic Scalise
+          affiliation: Washington State University
+        - name: Nicholas Schabanel
+          affiliation: CNRS - École Normale Supérieure de Lyon
+        - name: Jo Schaeffer
+          affiliation: Google
+        - name: Robert Schweller
+          affiliation: University of Texas Rio Grande Valley
+        - name: Shinnosuke Seki
+          affiliation: The University of Electro-Communications
+        - name: Shalin Shah
+          affiliation: Bloomberg
+        - name: William Shih
+          affiliation: Harvard University
+        - name: Jaimie Stewart
+          affiliation: University of California, Los Angeles
+        - name: Petr Šulc
+          affiliation: Arizona State University
+        - name: Masahiro Takinoue
+          affiliation: Tokyo Institute of Technology
+        - name: Chris Thachuk
+          affiliation: University of Washington
+        - name: Grigory Tikhomirov
+          affiliation: University of California, Berkeley
+        - name: Boya Wang
+          affiliation: California Institute of Technology
+        - name: Shelley Wickham
+          affiliation: University of Sydney
+        - name: Sungwook Woo
+          affiliation: Pohang University of Science and Technology
+  2024:
+    title: 30th International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2024-09-16
+      end: 2024-09-20
+    location: Baltimore, Maryland, USA
+    links:
+      - type: website
+        url: https://bandarsingaporetogel.com
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-314
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DNA.30.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 11
+            accepted: 5
+          Extended abstracts:
+            submitted: 25
+            accepted: 17
+        breakdown:
+          - label: poster submissions
+            count: 68
+          - label: poster submissions selected for short oral presentations
+            count: 6
+        notes:
+          - Two oral submissions were withdrawn.
+    committees:
+      program:
+        - name: Kirill Afonin
+          affiliation: University of North Carolina at Charlotte
+        - name: Ebbe S. Andersen
+          affiliation: Aarhus University
+        - name: Wooli Bae
+          affiliation: University of Surrey
+        - name: Florent Becker
+          affiliation: Université d’Orléans
+        - name: Javier Cabello-Garcia
+          affiliation: University College London
+        - name: Luca Cardelli
+          affiliation: University of Oxford
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University
+        - name: Yuan-Jyue Chen
+          affiliation: Microsoft Research, Redmond
+        - name: Zibo Chen
+          affiliation: Westlake University
+        - name: Anne Condon
+          affiliation: University of British Columbia
+        - name: Hannah Earley
+          affiliation: University of Cambridge
+        - name: Abeer Eshra
+          affiliation: Maynooth University
+        - name: Constantine Evans
+          affiliation: Maynooth University
+        - name: Giuditta Franco
+          affiliation: Università di Verona
+        - name: Leopold Green
+          affiliation: Purdue University
+        - name: Ibuki Kawamata
+          affiliation: Kyoto University
+        - name: James Lathrop
+          affiliation: Iowa State University
+        - name: Chenxiang Lin
+          affiliation: Yale University
+        - name: Tracy Mallette
+          affiliation: University of Washington
+        - name: Matthew Patitz
+          affiliation: University of Arkansas
+        - name: Yann Ponty
+          affiliation: CNRS, LIX, École Polytechnique
+        - name: Felix Rizzutto
+          affiliation: University of New South Wales
+        - name: Trent Rogers
+          affiliation: Maynooth University
+        - name: Lorenzo Rovigatti
+          affiliation: Sapienza Università di Roma
+        - name: Nicolas Schabanel
+          affiliation: CNRS, École Normale Supérieure de Lyon
+        - name: Jo Schaeffer
+          affiliation: Google
+        - name: Shinnosuke Seki
+          affiliation: The University of Electro-Communications
+          role: cochair
+        - name: William Shih
+          affiliation: Harvard University
+        - name: Friedrich Simmel
+          affiliation: Technical University of Munich
+        - name: David Soloveichik
+          affiliation: The University of Texas at Austin
+        - name: Jaimie Marie Stewart
+          affiliation: University of California, Los Angeles
+          role: cochair
+        - name: Masahiro Takinoue
+          affiliation: Tokyo Institute of Technology
+        - name: Chris Thachuk
+          affiliation: University of Washington
+        - name: Guillaume Theyssier
+          affiliation: CNRS, AIX Marseille Université
+        - name: Emanuela Torelli
+          affiliation: Newcastle University
+        - name: Andrew Turberfield
+          affiliation: University of Oxford
+        - name: Boya Wang
+          affiliation: California Institute of Technology
+        - name: Shelley Wickham
+          affiliation: The University of Sydney
+        - name: Erik Winfree
+          affiliation: California Institute of Technology
+        - name: Sungwook Woo
+          affiliation: Pohang University of Science and Technology
+        - name: Damien Woods
+          affiliation: Maynooth University
+  2025:
+    title: 31st International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2025-08-25
+      end: 2025-08-29
+    location: Lyon, France
+    links:
+      - type: website
+        url: https://dna31.sciencesconf.org/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-347
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DNA.31.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 20
+            accepted: 11
+          Extended abstracts:
+            submitted: 25
+            accepted: 11
+        breakdown:
+          - label: poster submissions
+            count: 63
+          - label: poster submissions selected for short oral presentations
+            count: 6
+        notes:
+          - The two tracks listed are the regular oral-presentation tracks.
+    committees:
+      program:
+        - name: Ebbe S. Andersen
+          affiliation: Aarhus University
+        - name: Wooli Bae
+          affiliation: University of Surrey
+        - name: Florent Becker
+          affiliation: Université d’Orléans
+        - name: Gaëtan Bellot
+          affiliation: CNRS, Centre de Biochimie Structurale, Montpellier, France
+        - name: Luca Cardelli
+          affiliation: Microsoft Research
+        - name: Yuan-Jyue Chen
+          affiliation: Microsoft Research, Redmond
+        - name: Anne Condon
+          affiliation: University of British Columbia
+        - name: David Doty
+          affiliation: University of California, Davis
+        - name: Hannah Earley
+          affiliation: University of Cambridge
+        - name: Abeer Eshra
+          affiliation: Maynooth University
+        - name: Constantine Evans
+          affiliation: Evans Foundation and Maynooth University
+        - name: Elisa Franco
+          affiliation: University of California, Los Angeles
+        - name: Giuditta Franco
+          affiliation: Universita di Verona
+        - name: Jinglin Fu
+          affiliation: Rutgers University - Camden
+        - name: Cody Geary
+          affiliation: Heidelberg ZMBH
+        - name: Leopold Green
+          affiliation: Purdue University
+        - name: Ibuki Kawamata
+          affiliation: Kyoto University
+        - name: Yonggang Ke
+          affiliation: Emory University
+        - name: James Lathrop
+          affiliation: Iowa State University
+        - name: Chenxiang Lin
+          affiliation: Yale University
+        - name: Dongsheng Liu
+          affiliation: The Hong Kong Polytechnic University
+        - name: Tracy Mallette
+          affiliation: University of Washington
+        - name: Chengde Mao
+          affiliation: Purdue University
+        - name: Satoshi Murata
+          affiliation: Tohoku University
+        - name: Pekka Orponen
+          affiliation: Aalto University
+        - name: Tom Ouldridge
+          affiliation: Imperial College London
+        - name: Yann Ponty
+          affiliation: LIX, Ècole Polytechnique
+        - name: Felix Rizzuto
+          affiliation: University of New South Wales
+        - name: Trent Rogers
+          affiliation: University of Arkansas
+        - name: Lorenzo Rovigatti
+          affiliation: Sapienza University of Rome
+        - name: Josie Schaeffer
+          affiliation: Google
+          role: cochair
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications
+        - name: David Soloveichik
+          affiliation: University of Texas, Austin
+        - name: Rebecca Taylor
+          affiliation: Carnegie Mellon University
+        - name: Chris Thachuk
+          affiliation: University of Washington
+        - name: Guillaume Theyssier
+          affiliation: Aix Marseille Université
+        - name: Emanuela Torelli
+          affiliation: Newcastle University
+        - name: Shelley Wickham
+          affiliation: University of Sydney
+        - name: Erik Winfree
+          affiliation: California Institute of Technology
+        - name: Sungwook Woo
+          affiliation: Pohang University of Science and Technology
+        - name: Damien Woods
+          affiliation: Maynooth University
+        - name: Fei Zhang
+          affiliation: Rutgers University
+          role: cochair
+  2026:
+    title: 32nd International Conference on DNA Computing and Molecular Programming
+    when:
+      start: 2026-08-03
+      end: 2026-08-07
+    location: Fayetteville, Arkansas, USA
+    links:
+      - type: website
+        url: https://dna32.sciencesconf.org/
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-387
+      - type: source
+        url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DNA.32.0
+        label: Proceedings front matter
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 23
+            accepted: 14
+          Extended abstracts:
+            submitted: 19
+            accepted: 13
+        breakdown:
+          - label: poster submissions
+            count: 30
+          - label: poster submissions selected for short oral presentations
+            count: 6
+        notes:
+          - The two tracks listed are the regular oral-presentation tracks.
+    committees:
+      program:
+        - name: Mathew Aquilina
+          affiliation: Harvard Wyss, Dana-Farber Cancer Institute
+        - name: Wooli Bae
+          affiliation: University of Surrey
+        - name: Damien Baigl
+          affiliation: ENS Paris
+        - name: Florent Becker
+          affiliation: Université d’Orléans
+        - name: Cameron Chalk
+          affiliation: California Institute of Technology
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University
+        - name: Anne Condon
+          affiliation: University of British Columbia
+        - name: David Doty
+          affiliation: University of California, Davis
+        - name: Hannah Earley
+          affiliation: University of Cambridge
+        - name: Abeer Eshra
+          affiliation: Maynooth University
+        - name: Constantine Evans
+          affiliation: Evans Foundation and Maynooth University
+        - name: Giuditta Franco
+          affiliation: Universita di Verona
+        - name: Jinglin Fu
+          affiliation: Rutgers University - Camden
+        - name: Cody Geary
+          affiliation: Aarhus University
+        - name: Leopold Green
+          affiliation: Purdue University
+        - name: Ibuki Kawamata
+          affiliation: Kyoto University
+        - name: Yonggang Ke
+          affiliation: Georgia Institute of Technology
+        - name: Chenxiang Lin
+          affiliation: Yale University
+        - name: Dongsheng Liu
+          affiliation: Hong Kong Polytechnic University
+        - name: Austin Luchsinger
+          affiliation: University of Texas - Rio Grande Valley
+        - name: Tracy Mallette
+          affiliation: University of Washington
+        - name: Chengde Mao
+          affiliation: Purdue University
+        - name: Pekka Orponen
+          affiliation: Aalto University
+        - name: Tom Ouldridge
+          affiliation: Imperial College London
+        - name: Ayush Pandey
+          affiliation: UC Irvine
+        - name: Matthew Patitz
+          affiliation: University of Arkansas
+        - name: Yann Ponty
+          affiliation: LIX, Ecole Polytechnique
+        - name: Erik Poppleton
+          affiliation: Heidelberg University
+        - name: Felix Rizzuto
+          affiliation: University of New South Wales
+        - name: Trent Rogers
+          affiliation: University of Arkansas
+        - name: Lorenzo Rovigatti
+          affiliation: Sapienza University of Rome
+        - name: Sarah Sandler
+          affiliation: Harvard Wyss
+        - name: Dominic Scalise
+          affiliation: Washington State University
+        - name: Josie Schaeffer
+          affiliation: Google, Inc
+        - name: Robert Schweller
+          affiliation: University of Texas, Rio Grande Valley
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications
+        - name: David Soloveichik
+          affiliation: University of Texas, Austin
+        - name: Rebecca Taylor
+          affiliation: Carnegie Mellon University
+        - name: Chris Thachuk
+          affiliation: University of Washington
+        - name: Guillaume Theyssier
+          affiliation: AIX Marseille
+        - name: Shelley Wickham
+          affiliation: University of Sydney
+        - name: Erik Winfree
+          affiliation: California Institute of Technology
+        - name: Sungwook Woo
+          affiliation: Pohang University of Science and Technology
+        - name: Damien Woods
+          affiliation: Maynooth University
+        - name: Fei Zhang
+          affiliation: Rutgers University
+  2027:
+    title: 33rd International Conference on DNA Computing and Molecular Programming
+    location: Pohang, South Korea
+    links:
+      - type: source
+        url: https://dna-computing.org/schedule.html
+        label: Series announcement
+links:
+  - type: website
+    url: https://dna-computing.org/schedule.html
+    label: Series website
+  - type: source
+    url: https://link.springer.com/conference/dna
+    label: Springer proceedings archive
+  - type: source
+    url: https://drops.dagstuhl.de/entities/conference/DNA
+    label: Dagstuhl proceedings archive

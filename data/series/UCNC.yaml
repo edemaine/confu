@@ -13,6 +13,75 @@ editions:
     links:
       - type: website
         url: http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-40109-22-2177449-0,00.html
+      - type: website
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/umc98/
+      - type: source
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/umc98/umc98program.html
+        label: Conference programme
+      - type: source
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/umc98/umc98call4part.html
+        label: Call for participation
+      - type: source
+        url: https://nzmathsoc.org.nz/wp-content/uploads/2024/03/NZMSnews69_Apr1997.pdf
+        label: Call for papers in the New Zealand Mathematical Society newsletter
+      - type: source
+        url: https://doi.org/10.1038/33284
+        label: Organizers’ conference report
+    when:
+      start: 1998-01-05
+      end: 1998-01-09
+    location: University of Auckland, Auckland, New Zealand
+    notes:
+      - The final programme and the organizers’ report give January 5–9. The early call for papers listed January 5–11.
+    counts:
+      submissions:
+        breakdown:
+          - label: contributed talks in the programme
+            count: 21
+          - label: poster presentations in the programme
+            count: 7
+    deadlines:
+      - milestone: submission
+        at: 1997-07-15
+      - milestone: notification
+        at: 1997-09-15
+      - milestone: camera-ready
+        at: 1997-11-01
+    committees:
+      organizing:
+        - name: Cristian S. Calude
+          affiliation: University of Auckland
+          role: cochair
+        - name: John L. Casti
+          affiliation: Santa Fe Institute
+          role: cochair
+      program:
+        - name: Ioannis Antoniou
+          affiliation: Solvay Institutes
+        - name: Timothy Barnes
+          affiliation: University of Auckland
+        - name: Douglas Bridges
+          affiliation: University of Waikato
+        - name: Cristian S. Calude
+          affiliation: University of Auckland
+          role: cochair
+        - name: John L. Casti
+          affiliation: Santa Fe Institute
+          role: cochair
+        - name: Artur Ekert
+          affiliation: Oxford
+        - name: Juris Hartmanis
+          affiliation: Cornell University and NSF
+        - name: Ian Hunter
+          affiliation: MIT
+        - name: H. Jeff Kimble
+          affiliation: Caltech
+        - name: Boris Pavlov
+          affiliation: University of Auckland
+        - name: Arto Salomaa
+          affiliation: University of Turku
+        - name: Karl Svozil
+          affiliation: Vienna Technical University
   2000:
     acronym: UMC
     title: 2nd International Conference on Unconventional Models of Computation
@@ -32,6 +101,16 @@ editions:
         url: http://www.cs.auckland.ac.nz/CDMTCS/docs/umc2k/
       - type: website
         url: http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-40109-22-2177449-0,00.html
+      - type: website
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/umc2k/
+      - type: source
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/umc2k/programme.pdf
+        label: Conference programme
+    counts:
+      submissions:
+        breakdown:
+          - label: contributed talks in the programme
+            count: 16
   2002:
     acronym: UMC
     title: 3rd International Conference on Unconventional Models of Computation
@@ -42,34 +121,185 @@ editions:
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=2509
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-45833-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45833-3/1
+        label: Proceedings front matter
     relationships:
       - type: successor
         series: UCNC
         edition: 2005
+    counts:
+      submissions:
+        overall:
+          submitted: 36
+          accepted: 18
+    committees:
+      program:
+        - name: Luigi Accardi
+          affiliation: Rome, Italy
+        - name: Cristian S. Calude
+          affiliation: Auckland, New Zealand
+          role: chair
+        - name: Michael J. Dinneen
+          affiliation: Auckland, New Zealand
+          role: secretary
+        - name: Rūsiņš Freivalds
+          affiliation: Riga, Latvia
+        - name: Lov K. Grover
+          affiliation: Murray Hill, USA
+        - name: Jozef Gruska
+          affiliation: Brno
+        - name: Kenichi Morita
+          affiliation: Hiroshima, Japan
+        - name: Mitsunori Ogihara
+          affiliation: Rochester, USA
+        - name: Ferdinand Peper
+          affiliation: Kobe, Japan
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden, Netherlands
+        - name: Paweł Siwak
+          affiliation: Poznań, Poland
+        - name: Tommaso Toffoli
+          affiliation: Boston, USA
+        - name: Hiroshi Umeo
+          affiliation: Osaka, Japan
+        - name: Takashi Yokomori
+          affiliation: Waseda, Japan
   2005:
     acronym: UC
     title: 4th International Conference on Unconventional Computation
     when:
       start: 2005-10-03
       end: 2005-10-07
-    location: Sevilla, Spain
+    location: Seville, Spain
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3699
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11560319
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-32022-7/1
+        label: Proceedings front matter
     relationships:
       - type: predecessor
         series: UCNC
         edition: 2002
+    counts:
+      submissions:
+        overall:
+          submitted: 29
+          accepted: 18
+    committees:
+      program:
+        - name: L.Accardi
+          affiliation: Rome,Italy
+        - name: H.-G.Beyer
+          affiliation: Dornbirn, Austria
+        - name: M. Burgin
+          affiliation: Los Angeles, USA
+        - name: C. S. Calude
+          affiliation: Auckland, NZ
+          role: chair
+        - name: M. J. Dinneen
+          affiliation: Auckland, NZ
+          role: secretary
+        - name: P.Érdi
+          affiliation: Kalamazoo, USA
+        - name: A. Ekert
+          affiliation: Cambridge, UK
+        - name: M. P. Frank
+          affiliation: Tallahassee, USA
+        - name: V. V. Ivanov
+          affiliation: Dubna, Russia
+        - name: N. Jonoska
+          affiliation: Tampa, USA
+        - name: N. Krasnogor
+          affiliation: Nottingham, UK
+        - name: J. van Leeuwen
+          affiliation: Utrecht, The Netherlands
+        - name: K. Morita
+          affiliation: Hiroshima, Japan
+        - name: M. Mozer
+          affiliation: Boulder, USA
+        - name: Gh. Păun
+          affiliation: Seville, Spain
+        - name: H. Umeo
+          affiliation: Osaka, Japan
+        - name: R. Weiss
+          affiliation: Princeton, USA
+        - name: T. Yokomori
+          affiliation: Tokyo, Japan
   2006:
     acronym: UC
     title: 5th International Conference on Unconventional Computation
     when:
       start: 2006-09-04
       end: 2006-09-08
-    location: York, England
+    location: York, United Kingdom
     links:
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=4135
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11839132
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-38594-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 36
+          accepted: 17
+    committees:
+      program:
+        - name: J.-P. Banâtre
+          affiliation: Rennes, France
+        - name: S. Braunstein
+          affiliation: York, UK
+        - name: C. S. Calude
+          affiliation: Auckland, New Zealand
+          role: cochair
+        - name: B. Cooper
+          affiliation: Leeds, UK
+        - name: D. Corne
+          affiliation: Exeter, UK
+        - name: M. J. Dinneen
+          affiliation: Auckland, New Zealand
+          role: secretary
+        - name: P.Érdi
+          affiliation: Kalamazoo, MI, USA
+        - name: E. Goles
+          affiliation: Santiago, Chile
+        - name: N. Jonoska
+          affiliation: Tampa, FL, USA
+        - name: J. Kari
+          affiliation: Turku, Finland
+        - name: J. van Leeuwen
+          affiliation: Utrecht, Netherlands
+        - name: R. Lupacchini
+          affiliation: Bologna, Italy
+        - name: J. del R. Millan
+          affiliation: Ispra, Italy
+        - name: Gh. Păun
+          affiliation: Bucharest, Romania, and Seville, Spain
+          role: cochair
+        - name: M. J. Pérez- Jiménez
+          affiliation: Seville, Spain
+        - name: I. Petre
+          affiliation: Turku, Finland
+        - name: P. Prusinkiewicz
+          affiliation: Calgary, Canada
+        - name: C. Teuscher
+          affiliation: LANL, Los Alamos, USA
+        - name: C. Torras
+          affiliation: Barcelona, Spain
+        - name: H. Umeo
+          affiliation: Osaka, Japan
+        - name: S. Stepney
+          affiliation: York, UK
+        - name: K. Svozil
+          affiliation: Vienna, Austria
   2007:
     acronym: UC
     title: 6th International Conference on Unconventional Computation
@@ -83,7 +313,1909 @@ editions:
     when:
       start: 2007-08-13
       end: 2007-08-17
-    location: Queen's University, Canada
+    location: Kingston, Ontario, Canada
     links:
       - type: website
         url: http://www.cs.queensu.ca/uc07/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-73554-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-73554-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 27
+          accepted: 17
+    committees:
+      program:
+        - name: S. G. Akl
+          affiliation: Kingston, ON, Canada
+        - name: A. G. Barto
+          affiliation: Amherst, MA, USA
+        - name: A. Brabazon
+          affiliation: Dublin, Ireland
+        - name: C. S. Calude
+          affiliation: Auckland, New Zealand
+        - name: B. S. Cooper
+          affiliation: Leeds, UK
+        - name: J. F. Costa
+          affiliation: Lisbon, Portugal
+        - name: G. Dreyfus
+          affiliation: Paris, France
+        - name: M. Hagiya
+          affiliation: Tokyo, Japan
+        - name: M. Hirvensalo
+          affiliation: Turku, Finland
+        - name: N. Jonoska
+          affiliation: Tampa, FL, USA
+        - name: J. J. Kari
+          affiliation: Turku, Finland
+        - name: V. Manca
+          affiliation: Verona, Italy
+        - name: Gh. Păun
+          affiliation: Seville, Spain and Bucharest, Romania
+        - name: F. Peper
+          affiliation: Kobe, Japan
+        - name: P .H. Potgieter
+          affiliation: Pretoria, South Africa
+        - name: S. Stepney
+          affiliation: York, UK
+        - name: K. Svozil
+          affiliation: Vienna, Austria
+        - name: C. Teuscher
+          affiliation: Los Alamos, NM, USA
+        - name: C. Torras
+          affiliation: Barcelona, Spain
+        - name: R. Twarock
+          affiliation: York, UK
+        - name: H. Umeo
+          affiliation: Osaka, Japan
+        - name: D. Woods
+          affiliation: Cork, Ireland
+  2008:
+    title: 7th International Conference on Unconventional Computation
+    when:
+      start: 2008-08-25
+      end: 2008-08-28
+    location: Vienna, Austria
+    acronym: UC
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-85194-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-85194-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 22
+          accepted: 16
+    committees:
+      program:
+        - name: Selim G. Akl
+          affiliation: Kingston, ON, Canada
+        - name: Cristian S. Calude
+          affiliation: Auckland, New Zealand
+        - name: Barry S. Cooper
+          affiliation: Leeds, UK
+        - name: David Corne
+          affiliation: Edinburgh, UK
+        - name: José Félix Costa
+          affiliation: Lisbon, Portugal
+          role: cochair
+        - name: ErzsébetCsuhaj-Varjú
+          affiliation: Budapest, Hungary
+        - name: Michael J. Dinneen
+          affiliation: Auckland, New Zealand
+        - name: Gerard Dreyfus
+          affiliation: Paris, France
+        - name: Rudolf Freund
+          affiliation: Vienna, Austria
+          role: cochair
+        - name: Eric Goles
+          affiliation: Santiago, Chile
+        - name: Natasha Jonoska
+          affiliation: Tampa, FL, USA
+        - name: Jarkko Kari
+          affiliation: Turku, Finland
+        - name: Vincenzo Manca
+          affiliation: Verona, Italy
+        - name: Gheorghe Păun
+          affiliation: Bucharest, Romania
+        - name: Ferdinand Peper
+          affiliation: Kobe, Japan
+        - name: Petrus H. Potgieter
+          affiliation: Pretoria, South Africa
+        - name: Kai Salomaa
+          affiliation: Kingston, Canada
+        - name: Karl Svozil
+          affiliation: Vienna, Austria
+        - name: Carme Torras
+          affiliation: Barcelona, Spain
+        - name: Hiroshi Umeo
+          affiliation: Osaka, Japan
+        - name: Harold T. Wareham
+          affiliation: St. John’s, NL, Canada
+        - name: Damien Woods
+          affiliation: Cork, Ireland
+        - name: Xin Yao
+          affiliation: Birmingham, UK
+  2009:
+    title: 8th International Conference on Unconventional Computation
+    when:
+      start: 2009-09-07
+      end: 2009-09-11
+    location: Ponta Delgada, Portugal
+    acronym: UC
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-03745-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-03745-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        notes:
+          - The overall figures refer to regular papers.
+        overall:
+          submitted: 40
+          accepted: 18
+    committees:
+      program:
+        - name: Andrew Adamatzky
+          affiliation: Bristol, UK
+        - name: Selim G. Akl
+          affiliation: Kingston, Canada
+        - name: Masashi Aono
+          affiliation: Tokyo, Japan
+        - name: Edwin Beggs
+          affiliation: Swansea, UK
+        - name: Olivier Bournez
+          affiliation: Paris, France
+        - name: Mark Burgin
+          affiliation: California, Los Angeles, USA
+        - name: Cristian S. Calude
+          affiliation: Auckland, New Zealand
+        - name: Luca Cardelli
+          affiliation: Cambridge, UK
+        - name: S. Barry Cooper
+          affiliation: Leeds, UK
+        - name: José Félix Costa
+          affiliation: Lisbon, Portugal and Swansea, UK
+          role: cochair
+        - name: James Crutchfield
+          affiliation: California, Davis, USA
+        - name: Martin Davis
+          affiliation: New York and Berkeley, USA
+        - name: Nachum Dershowitz
+          affiliation: Tel Aviv, Israel
+          role: cochair
+        - name: Michael J. Dinneen
+          affiliation: Auckland, New Zealand
+        - name: Gilles Dowek
+          affiliation: Paris, France
+        - name: Rudolf Freund
+          affiliation: Vienna, Austria
+        - name: Dina Q. Goldin
+          affiliation: Providence, USA
+        - name: Masami Hagiya
+          affiliation: Tokyo, Japan
+        - name: Mark Hogarth
+          affiliation: Cambridge, UK
+        - name: Natasha Jonoska
+          affiliation: Tampa, FL, USA
+        - name: Lila Kari
+          affiliation: London, Ontario, Canada
+        - name: Julia Kempe
+          affiliation: Tel Aviv, Israel
+        - name: Yasser Omar
+          affiliation: Lisbon, Portugal
+        - name: Ferdinand Peper
+          affiliation: Kobe, Japan
+        - name: Mario J. Pérez-Jiménez
+          affiliation: Seville, Spain
+        - name: Petrus H. Potgieter
+          affiliation: Pretoria, South Africa
+        - name: Kai Salomaa
+          affiliation: Kingston, Canada
+        - name: Hava Siegelmann
+          affiliation: Massachusetts, USA
+        - name: Darko Stefanovic
+          affiliation: Albuquerque, USA
+        - name: Susan Stepney
+          affiliation: York, UK
+        - name: Christof Teuscher
+          affiliation: Portland, USA
+        - name: Jon Timmis
+          affiliation: York, UK
+  2010:
+    title: 9th International Conference on Unconventional Computation
+    when:
+      start: 2010-06-21
+      end: 2010-06-25
+    location: Tokyo, Japan
+    acronym: UC
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-13523-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-13523-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        notes:
+          - The overall figures refer to regular papers.
+        overall:
+          submitted: 26
+          accepted: 15
+    committees:
+      steering:
+        - name: Cristian S. Calude
+          affiliation: Auckland, New Zealand
+          role: cochair
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden, The Netherlands, and Boulder, Colorado, USA
+          role: cochair
+        - name: Thomas Bäck
+          affiliation: Leiden, The Netherlands
+        - name: Lov K. Grover
+          affiliation: Murray Hill, NJ, USA
+        - name: Jarkko Kari
+          affiliation: Turku, Finland
+        - name: Lila Kari
+          affiliation: London, Ontario, Canada
+        - name: Jan van Leeuwen
+          affiliation: Utrecht, The Netherlands
+        - name: Seth Lloyd
+          affiliation: Cambridge, MA, USA
+        - name: Gheorghe Păun
+          affiliation: Seville, Spain, and Bucharest, Romania
+        - name: Tommaso Toffoli
+          affiliation: Boston, MA, USA
+        - name: Carme Torras
+          affiliation: Barcelona, Spain
+        - name: Arto Salomaa
+          affiliation: Turku, Finland
+      program:
+        - name: Kenichi Morita
+          affiliation: Hiroshima, Japan
+          role: cochair
+        - name: Jonathan Timmis
+          affiliation: York, UK
+          role: cochair
+        - name: Andrew Adamatzky
+          affiliation: Bristol, UK
+        - name: Selim Akl
+          affiliation: Kingston, Canada
+        - name: Masashi Aono
+          affiliation: Wako, Japan
+        - name: Olivier Bournez
+          affiliation: Paris, France
+        - name: Cristian S. Calude
+          affiliation: Auckland, New Zealand
+        - name: Luca Cardelli
+          affiliation: Cambridge, UK
+        - name: David Corne
+          affiliation: Edinburgh, UK
+        - name: Nachum Dershowitz
+          affiliation: Tel Aviv, Israel
+        - name: Michael Dinneen
+          affiliation: Auckland, New Zealand
+        - name: Marco Dorigo
+          affiliation: Brussels, Belgium
+        - name: Masami Hagiya
+          affiliation: Tokyo, Japan
+        - name: Emma Hart
+          affiliation: Edinburgh, UK
+        - name: Gregg Jaeger
+          affiliation: Boston, USA
+        - name: Natasha Jonoska
+          affiliation: Tampa, USA
+        - name: Jarkko Kari
+          affiliation: Turku, Finland
+        - name: Viv Kendon
+          affiliation: Leeds, UK
+        - name: Vincenzo Manca
+          affiliation: Verona, Italy
+        - name: Jonathan Mills
+          affiliation: Bloomington, USA
+        - name: Ferdinand Peper
+          affiliation: Kobe, Japan
+        - name: Kai Salomaa
+          affiliation: Kingston, Canada
+        - name: Hava Siegelmann
+          affiliation: Amherst, USA
+        - name: Mike Stannett
+          affiliation: Sheffield, UK
+        - name: Darko Stefanovic
+          affiliation: Albuquerque, USA
+        - name: Susan Stepney
+          affiliation: York, UK
+        - name: Christof Teuscher
+          affiliation: Portland, USA
+        - name: Hiroshi Umeo
+          affiliation: Osaka, Japan
+        - name: Damien Woods
+          affiliation: Seville, Spain
+        - name: Xin Yao
+          affiliation: Birmingham, UK
+      organizing:
+        - name: Masami Hagiya
+          affiliation: Tokyo, Japan
+          role: chair
+        - name: Masashi Aono
+          affiliation: Wako, Japan
+          role: chair
+        - name: Satoshi Murata
+          affiliation: Tokyo, Japan
+          role: chair
+        - name: Ferdinand Peper
+          affiliation: Kobe, Japan
+          role: chair
+        - name: Fumiaki Tanaka
+          affiliation: Tokyo, Japan
+          role: chair
+  2011:
+    title: 10th International Conference on Unconventional Computation
+    when:
+      start: 2011-06-06
+      end: 2011-06-10
+    location: Turku, Finland
+    acronym: UC
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-21341-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-21341-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 33
+          accepted: 17
+    committees:
+      program:
+        - name: Selim Akl
+          affiliation: Queen’s University, Canada
+        - name: Olivier Bournez
+          affiliation: Ecole Polytechnique, France
+        - name: Thomas Bäck
+          affiliation: Leiden University, The Netherlands
+        - name: Adan Cabello
+          affiliation: University of Seville, Spain
+        - name: Barry Cooper
+          affiliation: University of Leeds, UK
+        - name: José Félix Costa
+          affiliation: IST – Technical University of Lisbon, Portugal
+        - name: Nachum Dershowitz
+          affiliation: Tel Aviv University, Israel
+        - name: Eric Goles
+          affiliation: Universidad Adolfo Ibáñez, Chile
+        - name: Shan He
+          affiliation: University of Birmingham, UK
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Giancarlo Mauri
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Kenichi Morita
+          affiliation: Hiroshima University, Japan
+        - name: Ion Petre
+          affiliation: ̊Abo Akademi University, Finland
+          role: cochair
+        - name: Kai Salomaa
+          affiliation: Queen’s University, Canada
+        - name: Hava Siegelmann
+          affiliation: University of Massachusetts Amherst, USA
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Fumiaki Tanaka
+          affiliation: University of Tokyo, Japan
+        - name: Jon Timmis
+          affiliation: University of York, UK
+      organizing:
+        - name: Mika Hirvensalo
+          affiliation: Arto Lepistö
+        - name: Timo Jolivet
+          affiliation: Ion Petre
+  2012:
+    title: 11th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2012-09-03
+      end: 2012-09-07
+    location: Orléans, France
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-32894-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-32894-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: additional poster acceptances
+            count: 7
+        notes:
+          - The acceptance column counts regular oral presentations.
+        overall:
+          submitted: 36
+          accepted: 14
+    committees:
+      program:
+        - name: Andrew Adamatsky
+          affiliation: University of Bristol, UK
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: José Félix Costa
+          affiliation: Technical University of Lisbon, Portugal
+        - name: David Doty
+          affiliation: Caltech, California
+        - name: Jérôme Durand-Lose
+          affiliation: Université d’Orléans, France — Co-chair
+        - name: Christine Eisenbeis
+          affiliation: Inria and Université Paris-Sud 11, France
+        - name: Rudolf Freund
+          affiliation: University of Vienna, Austria
+        - name: Pierre Guillon
+          affiliation: CNRS and Université de Aix-Marseille, France
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Tero Harju
+          affiliation: University of Turku, Finland
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+        - name: Oscar H. Ibarra
+          affiliation: University of California - Santa Barbara, USA
+        - name: Nataša Jonoska
+          affiliation: University of South Florida, US — Co-chair
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Satoshi Kobayashi
+          affiliation: University of Electro-Communications, Japan
+        - name: Giancarlo Mauri
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Jacques Mazoyer
+          affiliation: LIP-ENS Lyon, France
+        - name: Kenichi Morita
+          affiliation: University of Hiroshima, Japan
+        - name: Kae Nemoto
+          affiliation: National Institute of Informatics, Japan
+        - name: Gheorghe Păun
+          affiliation: Institute of Mathematics of the Romanian
+        - name: Igor Potapov
+          affiliation: University of Liverpool, UK
+        - name: Susan Stepney
+          affiliation: University of York, UK
+      steering:
+        - name: Thomas Bäck
+          affiliation: Leiden University, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Lov K. Grover
+          affiliation: Bell Labs, Murray Hill, New Jersey, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland — Co-chair
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Gheorghe Păun
+          affiliation: Institute of Mathematics of the Romanian
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands —
+        - name: Arto Salomaa
+          affiliation: University of Turku, Finland
+        - name: Tommaso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial
+        - name: Jan Van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      organizing:
+        - name: Florent Becker
+          affiliation: LIFO, Université d’Orléans — Chair
+        - name: Jérôme Durand-Lose
+          affiliation: LIFO, Université d’Orléans
+        - name: Bastien Le Gloannec
+          affiliation: LIFO, Université d’Orléans
+        - name: Mathieu Liedloff
+          affiliation: LIFO, Université d’Orléans
+        - name: Nicolas Ollinger
+          affiliation: LIFO, Université d’Orléans
+        - name: Anthony Perez
+          affiliation: LIFO, Université d’Orléans
+        - name: Maxime Senot
+          affiliation: LIFO, Université d’Orléans
+  2013:
+    title: 12th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2013-07-01
+      end: 2013-07-05
+    location: Milan, Italy
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-39074-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-39074-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 46
+          accepted: 20
+    committees:
+      program:
+        - name: Andrew Adamatzky
+          affiliation: University of the West of England, UK
+        - name: Selim G. Akl
+          affiliation: Queen’s University, Canada
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: José Félix Costa
+          affiliation: Techinical University of Lisbon, Portugal
+        - name: Erzsébet Csuhaj-Varjú
+          affiliation: Eötvös Loránd University, Hungary
+        - name: Alberto Dennunzio
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Michael J. Dinneen
+          affiliation: University of Auckland, New Zealand
+        - name: Marco Dorigo
+          affiliation: Université Libre de Bruxelles, Belgium
+        - name: Jérôme Durand-Lose
+          affiliation: Université d’Orléans, France
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Oscar H. Ibarra
+          affiliation: University of California, Santa Barbara, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Viv Kendon
+          affiliation: University of Leeds, UK
+        - name: Giancarlo Mauri
+          affiliation: University of Milano-Bicocca, Italy
+          role: chair
+        - name: Mario J. Pérez-Jiménez
+          affiliation: Universidad de Sevilla, Spain
+        - name: Kai Salomaa
+          affiliation: Queen’s University, Canada
+        - name: Hava Siegelmann
+          affiliation: University of Massachusetts Amherst, USA
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Hiroshi Umeo
+          affiliation: Osaka Electro-Communication University
+        - name: Leonardo Vanneschi
+          affiliation: Universidade Nova de Lisboa, Portugal
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+      steering:
+        - name: Thomas Back
+          affiliation: Leiden University, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Lov K. Grover
+          affiliation: Bell Labs, Murray Hill, New Jersey, USA
+        - name: Nataša Jonoska
+          affiliation: University of South Florida, USA
+          role: cochair
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Gheorghe Păun
+          affiliation: Institute of Mathematics of the Romanian
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+        - name: Arto Salooma
+          affiliation: University of Turku, Finland
+        - name: Tommaso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      organizing:
+        - name: Alberto Dennunzio
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Teresa Gallicchio
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Luca Manzoni
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Giancarlo Mauri
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Antonio E. Porreca
+          affiliation: University of Milano-Bicocca, Italy
+          role: chair
+        - name: Pamela Pravettoni
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Silvia Robaldo
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Mariella Talia
+          affiliation: University of Milano-Bicocca, Italy
+  2014:
+    title: 13th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2014-07-14
+      end: 2014-07-18
+    location: London, Ontario, Canada
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-08123-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-08123-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 79
+          accepted: 31
+    committees:
+      program:
+        - name: Andrew Adamatzky
+          affiliation: University of the West of England, UK
+        - name: Selim G. Akl
+          affiliation: Queen’s University, Canada
+        - name: Eshel Ben-Jacob
+          affiliation: Tel Aviv University, Israel
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: José Félix Costa
+          affiliation: IST University of Lisbon, Portugal
+        - name: Erzsébet Csuhaj-Varjú
+          affiliation: Eötvös Loránd University, Hungary
+        - name: Alberto Dennunzio
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Marco Dorigo
+          affiliation: Université Libre de Bruxelles, Belgium
+        - name: Jérôme Durand-Lose
+          affiliation: University of Orléans, France
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Oscar H. Ibarra
+          affiliation: University of California, Santa Barbara, USA
+        - name: Kazuo Iwama
+          affiliation: Kyoto University, Japan
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Viv Kendon
+          affiliation: University of Leeds, UK
+        - name: Kamala Krithivasan
+          affiliation: IIT Madras, India
+        - name: Giancarlo Mauri
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Yongli Mi
+          affiliation: Hong Kong University of Science and Technology, China
+        - name: Mario J. Pérez-Jiménez
+          affiliation: University of Seville, Spain
+        - name: Kai Salomaa
+          affiliation: Queen’s University, Canada
+        - name: Hava Siegelmann
+          affiliation: University of Massachusetts Amherst, USA
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+        - name: Byoung-Tak Zhang
+          affiliation: Seoul National University, Korea
+      steering:
+        - name: Thomas Bäck
+          affiliation: Leiden University, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Lov K. Grover
+          affiliation: Bell Labs, USA
+        - name: Nataša Jonoska
+          affiliation: University of South Florida, USA
+          role: cochair
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Gheorghe Păun
+          affiliation: Institute of Mathematics of the Romanian
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+        - name: Arto Salomaa
+          affiliation: University of Turku, Finland
+        - name: Tommaso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      organizing:
+        - name: Mark Daley
+          affiliation: University of Western Ontario, Canada
+        - name: Helmut Jürgensen
+          affiliation: University of Western Ontario, Canada
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+          role: chair
+        - name: Steffen Kopecki
+          affiliation: University of Western Ontario, Canada
+        - name: Stephen Watt
+          affiliation: University of Western Ontario, Canada
+        - name: Rallis Karamichalis
+          affiliation: University of Western Ontario, Canada
+        - name: Manasi Kulkarni
+          affiliation: University of Western Ontario, Canada
+        - name: Srujan Kumar Enaganti
+          affiliation: University of Western Ontario, Canada
+        - name: Amirhossein Simjour
+          affiliation: University of Western Ontario, Canada
+        - name: Tina Wu
+          affiliation: University of Western Ontario, Canada
+  2015:
+    title: 14th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2015-08-31
+      end: 2015-09-04
+    location: Auckland, New Zealand
+    notes:
+      - The organizers’ history gives August 31–September 4. The Springer date listing differs.
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-21819-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-21819-9/1
+        label: Proceedings front matter
+      - type: source
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/uc/uc.html
+        label: Organizer’s series history
+    counts:
+      submissions:
+        overall:
+          submitted: 38
+          accepted: 16
+    committees:
+      program:
+        - name: Martyn Amos
+          affiliation: Manchester Metropolitan University, UK
+        - name: Selim G. Akl
+          affiliation: Queens University, Canada
+        - name: Olivier Bournez
+          affiliation: École Politechnique, France
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+          role: cochair
+        - name: Nachum Dershowitz
+          affiliation: Tel Aviv University, Israel
+        - name: Michael J. Dinneen
+          affiliation: University of Auckland, New Zealand
+          role: cochair
+        - name: David Doty
+          affiliation: Caltech, USA
+        - name: Marian Gheorghe
+          affiliation: Sheffield University, UK
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Oscar H. Ibarra
+          affiliation: University of California, USA
+        - name: Kazuo Iwama
+          affiliation: Kyoto University, Japan
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, Tampa FL, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Viv Kendon
+          affiliation: Durham University, UK
+        - name: Fred Kroon
+          affiliation: University of Auckland, New Zealand
+        - name: Rossella Lupacchini
+          affiliation: University of Bologna, Italy
+        - name: Giancarlo Mauri
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Kenichi Morita
+          affiliation: Hiroshima University, Japan
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Ion Petre
+          affiliation: Åbo Akademi University, Finland
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Karl Svozil
+          affiliation: Vienna University of Technology, Austria
+        - name: H. Todd Wareham
+          affiliation: Memorial University of Newfoundland, Canada
+        - name: James Whiting
+          affiliation: UWE, Bristol, UK
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+      organizing:
+        - name: Elena Calude
+          affiliation: Massey University at Albany, Publicity Chair
+        - name: Ulrich Speidel
+          affiliation: University of Auckland
+          role: chair
+  2016:
+    title: 15th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2016-07-11
+      end: 2016-07-15
+    location: Manchester, United Kingdom
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-41312-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-41312-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 30
+          accepted: 15
+    committees:
+      steering:
+        - name: Thomas Bäck
+          affiliation: Leiden University, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand; Founding Chair
+        - name: Lov K. Grover
+          affiliation: Bell Labs, USA
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA; Co-chair
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland; Co-chair
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Gheorghe Paun
+          affiliation: Institute of Mathematics of the Romanian Academy, Romania
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands; Emeritus Chair
+        - name: Arto Salomaa
+          affiliation: University of Turku, Finland
+        - name: Tommaso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial Informatics, Spain
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      program:
+        - name: Andy Adamatzky
+          affiliation: University of the West of England, UK
+        - name: Martyn Amos
+          affiliation: Manchester Metropolitan University, UK; Co-chair
+        - name: Peter Banda
+          affiliation: University of Luxembourg
+        - name: Kobi Benenson
+          affiliation: ETH Zurich, Switzerland
+        - name: Cristian Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Anne Condon
+          affiliation: University of British Columbia, Canada; Co-chair
+        - name: Mark Daley
+          affiliation: University of Western Ontario, Canada
+        - name: Giuditta Franco
+          affiliation: University of Verona, Italy
+        - name: Àngel Goñi Moreno
+          affiliation: National Centre for Biotechnology, Spain
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Viv Kendon
+          affiliation: Durham University, UK
+        - name: Niall Murphy
+          affiliation: University of Cambridge, UK
+        - name: Turlough Neary
+          affiliation: University of Zurich/ETH Zurich, Switzerland
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Jennifer Padilla
+          affiliation: Boise State University, USA
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Scott Summers
+          affiliation: University of Wisconsin Oshkosh, USA
+      organizing:
+        - name: Martyn Amos
+          affiliation: Manchester Metropolitan University, UK; Co-chair
+        - name: James Charnock
+          affiliation: Manchester Metropolitan University, UK
+        - name: Matthew Crossley
+          affiliation: Manchester Metropolitan University, UK
+        - name: Rene Doursat
+          affiliation: Manchester Metropolitan University, UK; Co-chair
+        - name: Emma Norling
+          affiliation: Manchester Metropolitan University, UK
+  2017:
+    title: 16th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2017-06-05
+      end: 2017-06-09
+    location: Fayetteville, USA
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-58187-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-58187-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 21
+          accepted: 14
+    committees:
+      steering:
+        - name: Thomas Back
+          affiliation: Leiden University, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand (Founding Chair)
+        - name: Lov K. Grover
+          affiliation: Bell Labs, USA
+        - name: Nataša Jonoska
+          affiliation: University of South Florida, USA
+          role: cochair
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Gheorghe Paun
+          affiliation: Institute of Mathematics of the Romanian Academy
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands (Emeritus Chair)
+        - name: Arto Salomaa
+          affiliation: University of Turku, Finland
+        - name: Tommaso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial Informatics, Spain
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      program:
+        - name: Andy Adamatzky
+          affiliation: University of the West of England, UK
+        - name: Martyn Amos
+          affiliation: Manchester Metropolitan University, UK
+        - name: Peter Banda
+          affiliation: University of Luxembourg
+        - name: Cristian Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Matteo Cavaliere
+          affiliation: University of Edinburgh, UK
+        - name: Mark Daley
+          affiliation: University of Western Ontario, Canada
+        - name: Jérôme Durand-Lose
+          affiliation: Université d’Orléans, France
+        - name: Angel Goni-Moreno
+          affiliation: Centre for Synthetic Biology and Bioexploitation
+        - name: Newcastle University
+          affiliation: UK
+        - name: Jacob Hendricks
+          affiliation: University of Wisconsin-River Falls, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Viv Kendon
+          affiliation: Durham University, UK
+        - name: Niall Murphy
+          affiliation: University of Cambridge, UK
+        - name: Makato Naruse
+          affiliation: National Institute of Information and Communications
+        - name: Turlough Neary
+          affiliation: University of Zurich/ETH Zurich, Switzerland
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Matt Patitz
+          affiliation: University of Arkansas, USA
+          role: cochair
+        - name: Alfonso Rodriguez Patón
+          affiliation: Universidad Politécnica de Madrid, Spain
+        - name: Rebecca Schulman
+          affiliation: Johns Hopkins University, USA
+        - name: Mike Stannett
+          affiliation: University of Sheffield, UK
+          role: cochair
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Scott Summers
+          affiliation: University of Wisconsin Oshkosh, USA
+        - name: Sergey Verlan
+          affiliation: University Paris Est Créteil, France
+        - name: Damien Woods
+          affiliation: Inria Paris, France
+      organizing:
+        - name: Matthew J. Patitz
+          affiliation: University of Arkansas
+          role: chair
+        - name: Cindy Pickney
+          affiliation: University of Arkansas
+        - name: Jamie Stafford
+          affiliation: University of Arkansas
+        - name: George Holmes
+          affiliation: University of Arkansas
+        - name: Jason Crawley
+          affiliation: University of Arkansas
+  2018:
+    title: 17th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2018-06-25
+      end: 2018-06-29
+    location: Fontainebleau, France
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-92435-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-92435-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 22
+          accepted: 15
+    committees:
+      steering:
+        - name: Thomas Back
+          affiliation: Leiden University, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Lov K. Grover
+          affiliation: Bell Labs, USA
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+          role: cochair
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Gheorghe Păun
+          affiliation: Institue of Mathematics of the Romanian Academy
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+        - name: Arto Salomaa
+          affiliation: Univeresity of Turku, Finland
+        - name: Tommaso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial Informatics, Spain
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      program:
+        - name: Andy Adamatzky
+          affiliation: University of the West of England, UK
+        - name: Selim G. Akl
+          affiliation: Queens University, Canada
+        - name: Martyn Amos
+          affiliation: Manchester Metropolitan University, UK
+        - name: Pablo Arrighi
+          affiliation: University of Marseille, France
+        - name: Olivier Bournez
+          affiliation: LIX and Ecole Polytechnique, France
+        - name: Cristian Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Matteo Cavaliere
+          affiliation: University of Edinburgh, UK
+        - name: Erzsébet Csuhaj-Varjú
+          affiliation: Eötvös Loránd University, Hungary
+        - name: Alberto Dennunzio
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Michael J. Dinneen
+          affiliation: University of Auckland, New Zealand
+        - name: Rudolf Freund
+          affiliation: Vienna University of Technology, Austria
+        - name: Angel Goni-Moreno
+          affiliation: Newcastle University, UK
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Kazuo Iwama
+          affiliation: Kyoto University, Japan
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Viv Kendon
+          affiliation: Durham University, UK
+        - name: Giancarlo Mauri
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Ian McQuillan
+          affiliation: University of Saskatchewan, Canada
+        - name: Niall Murphy
+          affiliation: University of Cambridge, UK
+        - name: Turlough Neary
+          affiliation: University of Zurich/ETH Zurich, Switzerland
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Mario J. Pérez-Jiménez
+          affiliation: University of Seville, Spain
+        - name: Ion Petre
+          affiliation: Åbo Akademi University, Finland
+        - name: Kai Salomaa
+          affiliation: Queen’s University, Canada
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Tokyo, Japan
+        - name: Oron Shagrir
+          affiliation: Hebrew University of Jerusalem, Israel
+        - name: Hava Siegelmann
+          affiliation: University of Massachusetts Amherst, USA
+        - name: Susan Stepney
+          affiliation: University of York, UK
+          role: cochair
+        - name: Sergey Verlan
+          affiliation: University of Paris-Est Créteil, France
+          role: cochair
+        - name: Damien Woods
+          affiliation: Inria, France
+      organizing:
+        - name: Patrick Cégielski
+          affiliation: University of Paris-Est Créteil
+          role: cochair
+        - name: Julien Cervelle
+          affiliation: University of Paris-Est Créteil
+        - name: Luidnel Maignan
+          affiliation: University of Paris-Est Créteil
+        - name: Antoine Spicher
+          affiliation: University of Paris-Est Créteil
+        - name: Pierre Valarcher
+          affiliation: University of Paris-Est Créteil
+        - name: Pascal Vanier
+          affiliation: University of Paris-Est Créteil
+        - name: Sergey Verlan
+          affiliation: University of Paris-Est Créteil
+          role: cochair
+  2019:
+    title: 18th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2019-06-03
+      end: 2019-06-07
+    location: Tokyo, Japan
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-19311-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-19311-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 32
+          accepted: 19
+    committees:
+      program:
+        - name: Martyn Amos
+          affiliation: Northumbria University, UK
+        - name: Cristian S. Calude
+          affiliation: The University of Auckland, New Zealand
+        - name: Da-Jung Cho
+          affiliation: LRI, Université Paris-Sud, France
+        - name: Erzsébet Csuhaj-Varjú
+          affiliation: Eötvös Loránd University, Hungary
+        - name: David Doty
+          affiliation: University of California, Davis, USA
+        - name: Jérôme Durand-Lose
+          affiliation: Université d’Orléans, France
+        - name: Giuditta Franco
+          affiliation: University of Verona, Italy
+        - name: Rudolf Freund
+          affiliation: Vienna University of Technology, Austria
+        - name: Masami Hagiya
+          affiliation: The University of Tokyo, Japan
+        - name: Yo-Sub Han
+          affiliation: Yonsei University, Republic of Korea
+        - name: Jacob Hendricks
+          affiliation: University of Wisconsin River Falls, USA
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+        - name: Sergiu Ivanov
+          affiliation: Université d’Évry Val d’Essonne, France
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Ian McQuillan
+          affiliation: University of Saskatchewan, Canada
+        - name: Makoto Naruse
+          affiliation: The University of Tokyo, Japan
+        - name: Turlough Neary
+          affiliation: University of Zurich, Switzerland
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Kai Salomaa
+          affiliation: Queen’s University, Canada
+        - name: Shinnosuke Seki
+          affiliation: The University of Electro-Communications, Japan
+        - name: Martin Trefzer
+          affiliation: University of York, UK
+        - name: Gunnart Tufte
+          affiliation: Norwegian University of Science and Technology
+  2021:
+    title: 19th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2021-10-18
+      end: 2021-10-22
+    location: Espoo, Finland
+    notes:
+      - Held in hybrid format. The Vienna conference planned for 2020 was cancelled.
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-87993-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-87993-8/1
+        label: Proceedings front matter
+      - type: source
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8403251/
+        label: 2020 cancellation documented in the special-issue preface
+    counts:
+      submissions:
+        overall:
+          submitted: 17
+          accepted: 12
+    committees:
+      steering:
+        - name: Thomas Bäck
+          affiliation: Leiden University, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Lov K. Grover
+          affiliation: Bell Labs, USA
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+          role: cochair
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Gheorghe Păun
+          affiliation: Institute of Mathematics of the Romanian Academy
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+        - name: Arto Salomaa
+          affiliation: University of Turku, Finland
+        - name: Tommaso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial Informatics, Spain
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      program:
+        - name: Selim G. Akl
+          affiliation: Queen’s University, Canada
+        - name: Pablo Arrighi
+          affiliation: University of Marseille, France
+        - name: Peter Banda
+          affiliation: University of Luxembourg, Luxembourg
+        - name: Daniela Besozzi
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Julien Bourgeois
+          affiliation: University of Franche-Comte, France
+        - name: Olivier Bournez
+          affiliation: École Polytechnique, France
+        - name: Cristian Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Matteo Cavaliere
+          affiliation: Manchester Metropolitan University, UK
+        - name: Jerome Durand-Lose
+          affiliation: Université d’Orléans, France
+        - name: Angel Goni-Morero
+          affiliation: Technical University of Madrid, Spain
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Irina Kostitsyna
+          affiliation: TU Eindhoven, The Netherlands
+          role: cochair
+        - name: Robert Legenstein
+          affiliation: TU Graz, Austria
+        - name: Makoto Naruse
+          affiliation: University of Tokyo, Japan
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+          role: cochair
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Christian Scheideler
+          affiliation: Paderborn University, Germany
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Gunnar Tufte
+          affiliation: Norwegian University of Science and Technology
+  2023:
+    title: 20th International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2023-03-13
+      end: 2023-03-17
+    location: Jacksonville, Florida, USA
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-34034-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-34034-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 24
+          accepted: 13
+    committees:
+      steering:
+        - name: Thomas Bäck
+          affiliation: Leiden University, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+          role: founding chair
+        - name: Enrico Formenti
+          affiliation: Université Côte d’Azur, France
+          role: cochair
+        - name: Lov K. Grover
+          affiliation: Bell Labs, USA
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Gheorghe Păun
+          affiliation: Institute of Mathematics of the Romanian
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+          role: emeritus chair
+        - name: Arto Salomaa
+          affiliation: University of Turku, Finland
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Japan
+          role: cochair
+        - name: Tommaso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial Informatics
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      program:
+        - name: Selim Akl
+          affiliation: Queens University, Canada
+        - name: Cristian S. Calude
+          affiliation: The University of Auckland, New Zealand
+        - name: Matteo Cavaliere
+          affiliation: Manchester Metropolitan University, UK
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University, Taiwan
+        - name: Jérôme Durand-Lose
+          affiliation: Université d’Orléans, France
+        - name: Enrico Formenti
+          affiliation: Université Côte d’Azur, France
+        - name: Giuditta Franco
+          affiliation: University of Verona, Italy
+        - name: Daniela Genova
+          affiliation: University of North Florida, USA
+          role: cochair
+        - name: Yo-Sub Han
+          affiliation: Yonsei University, South Korea
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+        - name: Hendrik Jan Hoogeboom
+          affiliation: Leiden University, The Netherlands
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Jongmin Kim
+          affiliation: Harvard University, USA
+        - name: Jetty Kleijn
+          affiliation: Leiden University, The Netherlands
+        - name: Kalpana Mahalingam
+          affiliation: Indian Institute of Technology Madras, India
+        - name: Ian McQuillan
+          affiliation: University of Saskatchewan, Canada
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Zornitza Prodanoff
+          affiliation: University of North Florida, USA
+        - name: Christian Scheideler
+          affiliation: University of Paderborn, Germany
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Japan
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Gunnart Tufte
+          affiliation: Norwegian University of Science and Technology
+        - name: Giovanni Viglietta
+          affiliation: Japan Advanced Institute of Science and Technology, Japan
+      organizing:
+        - name: Brendan Chamberlain
+          affiliation: Nazmul Kazi
+        - name: Daniela Genova
+          affiliation: Co-chair
+        - name: Zornitza Prodanoff
+          affiliation: Co-chair
+        - name: Hemani Kaushal
+          affiliation: Dylan Strickley
+  2024:
+    title: 21st International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2024-06-17
+      end: 2024-06-21
+    location: Pohang, South Korea
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-63742-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-63742-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 27
+          accepted: 19
+    committees:
+      steering:
+        - name: Thomas Bäck
+          affiliation: Leiden University, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Enrico Formenti
+          affiliation: Université Côte d’Azur, France
+          role: cochair
+        - name: Lov K. Grover
+          affiliation: Bell Labs, USA
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Gheorghe Paun
+          affiliation: Institute of Mathematics of the Romanian Academy
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+        - name: Arto Salomaa
+          affiliation: University of Turku, Finland
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Japan
+          role: cochair
+        - name: Tomasso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial Informatics, Spain
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      program:
+        - name: Thomas Bäck
+          affiliation: Leiden University, The Netherlands
+        - name: Daniela Besozzi
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University, Taiwan
+        - name: Da-Jung Cho
+          affiliation: Ajou University, Republic of Korea
+          role: cochair
+        - name: Benjamin Doerr
+          affiliation: École Polytechnique, France
+        - name: David Doty
+          affiliation: University of California, Davis, USA
+        - name: Jérôme Durand-Lose
+          affiliation: LIFO, Université d’Orléans, France
+        - name: Matthias Függer
+          affiliation: CNRS & LMF, ENS Paris-Saclay, France
+        - name: Cody Geary
+          affiliation: Aarhus University, Denmark
+        - name: Daniela Genova
+          affiliation: University of North Florida, USA
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Yo-Sub Han
+          affiliation: Yonsei University, Republic of Korea
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Jongmin Kim
+          affiliation: Pohang University of Science and Technology
+          role: cochair
+        - name: Andreas Malcher
+          affiliation: University of Giessen, Germany
+        - name: Luca Mariot
+          affiliation: University of Twente, The Netherlands
+        - name: Ian McQuillan
+          affiliation: University of Saskatchewan, Canada
+        - name: Pekka Orponen
+          affiliation: Aalto University, Finland
+        - name: Matthew Patitz
+          affiliation: University of Arkansas, USA
+        - name: Zornitza Prodanoff
+          affiliation: University of North Florida, USA
+        - name: Christian Scheideler
+          affiliation: University of Paderborn, Germany
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Japan
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Damien Woods
+          affiliation: Maynooth University, Ireland
+        - name: Abuzer Yakaryilmaz
+          affiliation: University of Latvia, Latvia
+      organizing:
+        - name: Da-Jung Cho
+          affiliation: Ajou University, Republic of Korea
+        - name: Yunjeong Choi
+          affiliation: Pohang University of Science and Technology
+        - name: Seongho Hong
+          affiliation: Pohang University of Science and Technology
+        - name: Jongmin Kim
+          affiliation: Pohang University of Science and Technology
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Japan
+  2025:
+    title: 22nd International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2025-09-01
+      end: 2025-09-05
+    location: Nice, France
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-032-15641-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-15641-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: regular papers accepted
+            count: 24
+          - label: short papers accepted
+            count: 5
+        overall:
+          submitted: 43
+          accepted: 29
+    committees:
+      steering:
+        - name: Thomas Bäck
+          affiliation: University of Leiden, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Enrico Formenti
+          affiliation: Université Côte d’Azur, France
+          role: cochair
+        - name: Lov K. Grover
+          affiliation: Bell Labs, USA
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Gheorghe Paun
+          affiliation: Institute of Mathematics of the Romanian
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands
+          role: emeritus chair
+        - name: Arto Salomaa
+          affiliation: University of Turku, Finland
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Japan
+          role: cochair
+        - name: Tomasso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial Informatics
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      program:
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University, Taiwan
+        - name: Da-Jung Cho
+          affiliation: Ajou University, South Korea
+        - name: Paola Flocchini
+          affiliation: University of Ottawa, Canada
+        - name: Enrico Formenti
+          affiliation: Université Côte d’Azur, France
+          role: cochair
+        - name: Giuditta Franco
+          affiliation: University of Verona, Italy
+        - name: Daniela Genova
+          affiliation: University of North Florida, USA
+        - name: Masami Hagiya
+          affiliation: University of Tokyo, Japan
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Jongmin Kim
+          affiliation: Pohang University of Science and Technology
+        - name: Ian McQuillan
+          affiliation: University of Saskatchewan, Canada
+        - name: Luca Manzoni
+          affiliation: University of Trieste, Italy
+          role: cochair
+        - name: Bruno Martin
+          affiliation: Université Côte d’Azur, France
+        - name: Ion Petre
+          affiliation: University of Turku, Finland
+        - name: Zornitza Prodanoff
+          affiliation: University of North Florida, USA
+        - name: Friedrich Simmel
+          affiliation: Technical University of Munich, Germany
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Yukiko Yamauchi
+          affiliation: Kyushu University, Japan
+      organizing:
+        - name: Kenza Benjelloun
+          affiliation: University of Trieste, Italy
+        - name: Filippo Dal Lago
+          affiliation: Université Côte d’Azur, France
+        - name: Enrico Formenti
+          affiliation: Université Côte d’Azur, France
+          role: chair
+        - name: Sandrine Julia
+          affiliation: Université Côte d’Azur, France
+        - name: Amélia Kunze
+          affiliation: Université Côte d’Azur, France
+        - name: Davide La Torre
+          affiliation: SKEMA Business School, France
+        - name: Bruno Martin
+          affiliation: Université Côte d’Azur, France
+  2026:
+    title: 23rd International Conference on Unconventional Computation and Natural Computation
+    when:
+      start: 2026-06-22
+      end: 2026-06-26
+    location: University of Trieste, Trieste, Italy
+    links:
+      - type: website
+        url: https://ucnc2026.units.it/
+      - type: source
+        url: https://ucnc2026.units.it/committees.html
+        label: Conference committees
+      - type: source
+        url: https://ucnc2026.units.it/dates.html
+        label: Important dates
+      - type: source
+        url: https://ucnc2026.units.it/program.html
+        label: Conference programme
+    counts:
+      submissions:
+        breakdown:
+          - label: regular papers in the programme
+            count: 16
+          - label: short papers in the programme
+            count: 2
+          - label: late-breaking abstracts and posters in the programme
+            count: 6
+    deadlines:
+      - milestone: submission
+        at: 2026-03-27
+        deliverable: paper
+        previous:
+          - at: 2026-03-13
+            reason: extended
+      - milestone: notification
+        at: 2026-05-08
+        deliverable: paper
+        previous:
+          - at: 2026-04-30
+            reason: extended
+      - milestone: camera-ready
+        at: 2026-05-19
+        deliverable: paper
+        previous:
+          - at: 2026-05-08
+            reason: extended
+          - at: 2026-05-15
+            reason: extended
+      - milestone: submission
+        at: 2026-05-15
+        deliverable: poster or late-breaking abstract
+        previous:
+          - at: 2026-05-08
+            reason: extended
+      - milestone: notification
+        at: 2026-05-29
+        deliverable: poster or late-breaking abstract
+      - milestone: camera-ready
+        at: 2026-06-05
+        deliverable: poster or late-breaking abstract
+      - milestone: registration
+        at: 2026-06-14
+        tier: early
+        previous:
+          - at: 2026-05-31
+            reason: extended
+    committees:
+      program:
+        - name: Abuzer Yakaryilmaz
+          affiliation: University of Latvia, Latvia
+        - name: Alberto Dennunzio
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Bruno Martin
+          affiliation: Univ. Côte d’Azur, France
+        - name: Da-Jung Cho
+          affiliation: Ajou University, Korea
+        - name: Daniela Genova
+          affiliation: University of North Florida, USA
+        - name: Enrico Formenti
+          affiliation: Univ. Côte d’Azur, France
+          role: cochair
+        - name: Franklin De Lima Marquezino
+          affiliation: Universidade Federal do Rio de Janeiro, Brazil
+        - name: Giuditta Franco
+          affiliation: University of Verona, Italy
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University, Taiwan
+        - name: Ian McQuillan
+          affiliation: University of Saskatchewan, Canada
+        - name: Ibuki Kawamata
+          affiliation: Tohoku University, Japan
+        - name: Ion Petre
+          affiliation: University of Turku, Finland
+        - name: Jongmin Kim
+          affiliation: Pohang University of Science and Technology, Korea
+        - name: Kamil Khadiev
+          affiliation: Kazan Federal University, Russia
+        - name: Kevin Perrot
+          affiliation: Aix-Marseille Université, France
+        - name: Loïc Paulevé
+          affiliation: CNRS/LaBRI, Bordeaux, France
+        - name: Luca Manzoni
+          affiliation: University of Trieste, Italy
+          role: cochair
+        - name: Marc Antonini
+          affiliation: CNRS, Université Côte d’Azur, France
+        - name: Masami Hagiya
+          affiliation: The University of Tokyo, Japan
+        - name: Matteo Cavaliere
+          affiliation: Università degli Studi di Modena e Reggio Emilia, Italy
+        - name: Matthew J. Patitz
+          affiliation: University of Arkansas, USA
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+        - name: Moreno Falaschi
+          affiliation: University of Siena, Italy
+        - name: Pedro Paulo Balbi De Oliveira
+          affiliation: Universidade Presbiteriana Mackenzie, Brazil
+        - name: Takaaki Mizuki
+          affiliation: Tohoku University, Japan
+        - name: Tim Wylie
+          affiliation: University of Texas Rio Grande Valley, USA
+        - name: Zornitza Prodanoff
+          affiliation: University of North Florida, USA
+      steering:
+        - name: Thomas Bäck
+          affiliation: University of Leiden, The Netherlands
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Enrico Formenti
+          affiliation: Université Côte d’Azur, France
+          role: cochair
+        - name: Lov K. Grover
+          affiliation: Bell Labs, USA
+        - name: Mika Hirvensalo
+          affiliation: University of Turku, Finland
+          role: cochair
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Seth Lloyd
+          affiliation: Massachusetts Institute of Technology, USA
+        - name: Giancarlo Mauri
+          affiliation: Università degli Studi di Milano-Bicocca, Italy
+        - name: Gheorghe Paun
+          affiliation: Institute of Mathematics of the Romanian Academy, Romania
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden University, The Netherlands (Emeritus chair)
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Japan
+          role: cochair
+        - name: Tomasso Toffoli
+          affiliation: Boston University, USA
+        - name: Carme Torras
+          affiliation: Institute of Robotics and Industrial Informatics, Spain
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University, The Netherlands
+      organizing:
+        - name: Luca Manzoni
+          affiliation: University of Trieste, Italy
+          role: cochair
+        - name: Rocco Ascone
+          affiliation: University of Trieste, Italy
+        - name: Iuliana Malina Grigore
+          affiliation: University of Trieste, Italy
+        - name: Gabriele Sbaiz
+          affiliation: University of Trieste, Italy
+  2027:
+    title: 24th International Conference on Unconventional Computation and Natural Computation
+    location: Durham, United Kingdom
+    notes:
+      - Announced for July 2027.
+    links:
+      - type: source
+        url: https://algorithmscomplexity.webspace.durham.ac.uk/2026/11/25/ucnc-in-durham-in-july-2027/
+        label: Host announcement
+    committees:
+      organizing:
+        - name: David Kutner
+          affiliation: Durham University
+        - name: Max Gadouleau
+          affiliation: Durham University
+        - name: Karl Southern
+          affiliation: Durham University
+links:
+  - type: source
+    url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/uc/uc.html
+    label: Series history
+  - type: source
+    url: https://link.springer.com/conference/uc
+    label: Springer proceedings archive

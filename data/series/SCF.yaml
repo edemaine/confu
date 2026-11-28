@@ -1,0 +1,1019 @@
+id: SCF
+acronym: SCF
+title: ACM Symposium on Computational Fabrication
+topics:
+  - fabrication
+editions:
+  2016:
+    title: Symposium on Computational Fabrication
+    when:
+      start: 2016-04-19
+      end: 2016-04-20
+    location: MIT, Cambridge, Massachusetts, USA
+    notes:
+      - The series archive includes the inaugural symposium. ACM’s proceedings numbering starts in 2017.
+    links:
+      - type: source
+        url: https://scf.acm.org/2026/about.html
+        label: Series archive
+      - type: source
+        url: https://berndbickel.com/news/2016/2/19/first-symposium-on-computational-fabrication
+        label: Organizer’s announcement
+      - type: website
+        url: https://web.archive.org/web/20170519045350id_/http://computationalfabrication.pages.ist.ac.at/
+      - type: source
+        url: https://web.archive.org/web/20160418065520id_/http://computationalfabrication.pages.ist.ac.at/schedule/
+        label: Conference schedule
+    committees:
+      organizing:
+        - name: Wojciech Matusik
+          affiliation: MIT
+          role: cochair
+        - name: Bernd Bickel
+          affiliation: IST Austria
+          role: cochair
+        - name: Daniela Rus
+          affiliation: MIT
+          role: cochair
+  2017:
+    title: 1st Annual ACM Symposium on Computational Fabrication
+    when:
+      start: 2017-06-12
+      end: 2017-06-13
+    location: MIT, Cambridge, Massachusetts, USA
+    links:
+      - type: website
+        url: https://scf.acm.org/2017
+      - type: proceedings
+        url: https://doi.org/10.1145/3083157
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3083157
+        label: Proceedings front matter
+    counts:
+      submissions:
+        notes:
+          - Submission total inferred from the acceptance count and percentage reported in the proceedings.
+        overall:
+          submitted: 22
+          accepted: 7
+        breakdown:
+          - label: invited posters
+            count: 24
+    deadlines:
+      - milestone: submission
+        at: 2017-01-31
+        deliverable: paper
+        track: Round 1
+        id: round-1-submission
+      - milestone: notification
+        at: 2017-02-17
+        deliverable: paper
+        track: Round 1
+        id: round-1-notification
+      - milestone: camera-ready
+        at: 2017-03-03
+        deliverable: paper
+        track: Round 1
+        id: round-1-camera-ready
+      - milestone: submission
+        at: 2017-04-10
+        deliverable: paper
+        track: Round 2
+        id: round-2-submission
+      - milestone: notification
+        at: 2017-04-19
+        deliverable: paper
+        track: Round 2
+        id: round-2-notification
+      - milestone: camera-ready
+        at: 2017-05-03
+        deliverable: paper
+        track: Round 2
+        id: round-2-camera-ready
+    committees:
+      organizing:
+        - name: Stefanie Mueller
+          affiliation: MIT CSAIL
+          role: cochair
+        - name: Stelian Coros
+          affiliation: CMU RI
+          role: cochair
+        - name: Nicholas Fang
+          affiliation: MIT MechE
+          role: cochair
+      steering:
+        - name: Wojciech Matusik
+          affiliation: MIT CSAIL
+        - name: Bernd Bickel
+          affiliation: IST Austria
+        - name: Daniela Rus
+          affiliation: MIT CSAIL
+      program:
+        - name: Moritz Baecher
+          affiliation: Disney Research Zurich
+        - name: Patrick Baudisch
+          affiliation: HPI
+        - name: Sam Felton
+          affiliation: Northeastern
+        - name: Bjoern Hartmann
+          affiliation: UC Berkeley
+        - name: Scott Hudson
+          affiliation: CMU
+        - name: Alec Jacobson
+          affiliation: University of Toronto
+        - name: Wilmot Li
+          affiliation: Adobe Research
+        - name: Ankur Mehta
+          affiliation: UCLA
+        - name: Karthik Ramani
+          affiliation: Purdue
+        - name: Kristina Shea
+          affiliation: ETH Zurich
+        - name: Cynthia Sung
+          affiliation: UPenn
+        - name: Amit Zoran
+          affiliation: Hebrew University of Jerusalem
+  2018:
+    title: 2nd Annual ACM Symposium on Computational Fabrication
+    when:
+      start: 2018-06-17
+      end: 2018-06-19
+    location: MIT, Cambridge, Massachusetts, USA
+    links:
+      - type: website
+        url: https://scf.acm.org/2018
+      - type: proceedings
+        url: https://doi.org/10.1145/3213512
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3213512
+        label: Proceedings front matter
+    counts:
+      submissions:
+        notes:
+          - Submission total inferred from the acceptance count and percentage reported in the proceedings.
+        overall:
+          submitted: 19
+          accepted: 6
+        breakdown:
+          - label: posters
+            count: 9
+          - label: late-breaking extended abstracts
+            count: 4
+    deadlines:
+      - milestone: submission
+        at: 2018-04-12
+        deliverable: paper
+        previous:
+          - at: 2018-04-05
+            reason: extended
+      - milestone: notification
+        at: 2018-04-23
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2018-05-07
+        deliverable: paper
+    committees:
+      organizing:
+        - name: Neil Gershenfeld
+          affiliation: MIT Media Lab Center for Bits and Atoms
+          role: cochair
+        - name: David I.W. Levin
+          affiliation: University of Toronto
+          role: cochair
+        - name: Rob MacCurdy
+          affiliation: University of Colorado, Boulder
+          role: cochair
+      steering:
+        - name: Wojciech Matusik
+          affiliation: MIT CSAIL
+        - name: Bernd Bickel
+          affiliation: IST Austria
+        - name: Daniela Rus
+          affiliation: MIT CSAIL
+        - name: Stefanie Mueller
+          affiliation: MIT CSAIL
+        - name: Stelian Coros
+          affiliation: ETH Zurich
+      program:
+        - name: Emily Whiting
+          affiliation: Boston University
+          role: area chair
+        - name: Chris Harrison
+          affiliation: CMU
+          role: area chair
+        - name: Rob Shepherd
+          affiliation: Cornell University
+          role: area chair
+        - name: Daniel Aukes
+          affiliation: Arizona State University
+          role: area chair
+        - name: Laura Devendorf
+          affiliation: University of Colorado, Boulder
+          role: area chair
+        - name: Adam Bargteil
+          affiliation: University of Maryland, Baltimore County
+          role: cochair
+        - name: Kenny Mitchell
+          affiliation: Disney Research and Edinburgh Napier University
+          role: cochair
+  2019:
+    title: 4th ACM Symposium on Computational Fabrication
+    when:
+      start: 2019-06-16
+      end: 2019-06-18
+    location: Carnegie Mellon University, Pittsburgh, Pennsylvania, USA
+    links:
+      - type: website
+        url: https://scf.acm.org/2019/
+      - type: proceedings
+        url: https://doi.org/10.1145/3328939
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3328939
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 18
+          accepted: 9
+    deadlines:
+      - milestone: submission
+        at: 2019-04-19T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2019-04-26
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2019-05-06
+        deliverable: paper
+    committees:
+      organizing:
+        - name: James McCann
+          affiliation: Carnegie Mellon
+          role: cochair
+        - name: Lining Yao
+          affiliation: Carnegie Mellon
+          role: cochair
+        - name: Nadya Peek
+          affiliation: University of Washington
+          role: late breaking chair
+        - name: Vidya Narayanan
+          affiliation: Carnegie Mellon
+          role: posters chair
+      program:
+        - name: Maria Yablonina
+          affiliation: University of Stuttgart
+          role: Architecture area chair
+        - name: Bjoern Hartmann
+          affiliation: UC Berkeley
+          role: HCI area chair
+        - name: Takeo Igarashi
+          affiliation: University of Tokyo
+          role: Graphics area chair
+        - name: Kirstin Petersen
+          affiliation: Cornell University
+          role: Robotics area chair
+        - name: Shu Yang
+          affiliation: University of Pennsylvania
+          role: Materials Science area chair
+        - name: Shawn Douglas
+          affiliation: UC San Francisco
+          role: Biology area chair
+      steering:
+        - name: Wojciech Matusik
+          affiliation: MIT CSAIL
+        - name: Bernd Bickel
+          affiliation: IST Austria
+        - name: Daniela Rus
+          affiliation: MIT CSAIL
+        - name: Stefanie Mueller
+          affiliation: MIT CSAIL
+        - name: Stelian Coros
+          affiliation: ETH Zurich
+        - name: Robert MacCurdy
+          affiliation: University of Colorado, Boulder
+        - name: David Levin
+          affiliation: University of Toronto
+  2020:
+    title: 5th ACM Symposium on Computational Fabrication
+    when:
+      start: 2020-11-05
+      end: 2020-11-06
+    location: Online
+    notes:
+      - The conference was held online, hosted by the Boston University organizers with co-chairs from MIT and the University of Pennsylvania.
+    links:
+      - type: website
+        url: https://scf.acm.org/2020/
+      - type: source
+        url: https://scf.acm.org/2020/submissions.html
+        label: Call for contributions
+      - type: source
+        url: https://scf.acm.org/2020/schedule.html
+        label: Conference schedule
+      - type: proceedings
+        url: https://doi.org/10.1145/3424630
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3424630
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 26
+          accepted: 14
+    deadlines:
+      - milestone: submission
+        at: 2020-08-11
+        deliverable: paper
+      - milestone: notification
+        at: 2020-09-14
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2020-09-28
+        deliverable: paper
+    committees:
+      program:
+        - name: Nadya Peek
+          affiliation: University of Washington
+          role: HCI area chair
+        - name: Masoud Akbarzadeh
+          affiliation: University of Pennsylvania
+          role: Architecture area chair
+        - name: Dan Aukes
+          affiliation: Arizona State University
+          role: Robotics area chair
+        - name: Adriana Schulz
+          affiliation: University of Washington
+          role: Graphics area chair
+        - name: Hayden Taylor
+          affiliation: UC Berkeley
+          role: Manufacturing area chair
+      organizing:
+        - name: Liane Makatura
+          affiliation: MIT
+        - name: Skye Tse
+          affiliation: Boston University
+        - name: Andrew Spielberg
+          affiliation: MIT
+        - name: Emily Whiting
+          affiliation: Boston University
+          role: cochair
+        - name: John Hart
+          affiliation: MIT
+          role: cochair
+        - name: Cynthia Sung
+          affiliation: University of Pennsylvania
+          role: cochair
+  2021:
+    title: 6th ACM Symposium on Computational Fabrication
+    when:
+      start: 2021-10-28
+      end: 2021-10-29
+    location: Online
+    links:
+      - type: website
+        url: https://scf.acm.org/2021/
+      - type: source
+        url: https://scf.acm.org/2021/organizers.html
+        label: Conference organizers
+      - type: source
+        url: https://scf.acm.org/2021/submissions.html
+        label: Call for contributions
+      - type: source
+        url: https://scf.acm.org/2021/schedule.html
+        label: Conference schedule
+      - type: proceedings
+        url: https://doi.org/10.1145/3485114
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3485114
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 17
+          accepted: 9
+    committees:
+      organizing:
+        - name: Emily Whiting
+          affiliation: Boston University
+          role: cochair
+        - name: John Hart
+          affiliation: MIT
+          role: cochair
+        - name: Cynthia Sung
+          affiliation: University of Pennsylvania
+          role: cochair
+        - name: Nadya Peek
+          affiliation: University of Washington
+          role: demos chair
+        - name: Liane Makatura
+          affiliation: MIT
+        - name: Skye Tse
+          affiliation: Boston University
+      program:
+        - name: Faez Ahmed
+          affiliation: MIT
+          role: Mechanical Engineering area chair
+        - name: Vishu Bhooshan
+          affiliation: Zaha Hadid Architects
+          role: Architecture area chair
+        - name: Josephine Carstensen
+          affiliation: MIT
+          role: Materials area chair
+        - name: Jeeeun Kim
+          affiliation: Texas A&M
+          role: HCI area chair
+        - name: Caitlin Mueller
+          affiliation: MIT
+          role: Architecture area chair
+        - name: Mark Plecnik
+          affiliation: University of Notre Dame
+          role: Robotics/Mechanisms area chair
+        - name: Bernhard Thomaszewski
+          affiliation: Université de Montréal
+          role: Graphics area chair
+        - name: Cesar Torres
+          affiliation: The University of Texas at Arlington
+          role: HCI area chair
+        - name: Nobuyuki Umetani
+          affiliation: University of Tokyo
+          role: Graphics area chair
+        - name: Rayne Zheng
+          affiliation: UCLA
+          role: Materials area chair
+        - name: James McCann
+          affiliation: Carnegie Mellon University
+          role: papers chair
+      steering:
+        - name: Bernd Bickel
+          affiliation: IST Austria
+        - name: Stelian Coros
+          affiliation: ETH Zurich
+        - name: David I.W. Levin
+          affiliation: University of Toronto
+        - name: Robert MacCurdy
+          affiliation: University of Colorado, Boulder
+        - name: Wojciech Matusik
+          affiliation: MIT
+        - name: Stefanie Mueller
+          affiliation: MIT
+        - name: Daniela Rus
+          affiliation: MIT
+  2022:
+    title: 7th ACM Symposium on Computational Fabrication
+    when:
+      start: 2022-10-26
+      end: 2022-10-28
+    location: University of Washington, Seattle, Washington, USA
+    links:
+      - type: website
+        url: https://scf.acm.org/2022/
+      - type: source
+        url: https://scf.acm.org/2022/organizers.html
+        label: Conference organizers
+      - type: source
+        url: https://scf.acm.org/2022/submissions.html
+        label: Call for contributions
+      - type: source
+        url: https://scf.acm.org/2022/schedule.html
+        label: Conference schedule
+      - type: proceedings
+        url: https://doi.org/10.1145/3559400
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3559400
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 12
+        breakdown:
+          - label: juried demonstrations
+            count: 20
+    committees:
+      organizing:
+        - name: Adriana Schulz
+          affiliation: University of Washington
+          role: cochair
+        - name: Jeff Lipton
+          affiliation: University of Washington
+          role: cochair
+        - name: Nadya Peek
+          affiliation: University of Washington
+          role: cochair
+        - name: Liane Makatura
+          affiliation: MIT
+        - name: Skye Tse
+          affiliation: Boston University
+      program:
+        - name: Dina El-Zanfaly
+          affiliation: CMU
+          role: Design area chair
+        - name: Alexandra Ion
+          affiliation: CMU
+          role: HCI area chair
+        - name: Jennifer Jacobs
+          affiliation: UC Santa Barbara
+          role: HCI area chair
+        - name: Mina Konaković Luković
+          affiliation: MIT
+          role: Computer Graphics area chair
+        - name: Ankur Mehta
+          affiliation: UCLA
+          role: Robotics area chair
+        - name: Tomás Méndez Echenagucia
+          affiliation: University of Washington
+          role: Architecture area chair
+        - name: Lucas R. Meza
+          affiliation: University of Washington
+          role: Mechanical Engineering area chair
+        - name: Alshakim Nelson
+          affiliation: University of Washington
+          role: Materials Science area chair
+        - name: Ryan Landon Truby
+          affiliation: Northwestern University
+          role: Robotics area chair
+      steering:
+        - name: Bernd Bickel
+          affiliation: IST Austria
+        - name: Stelian Coros
+          affiliation: ETH Zurich
+        - name: David I.W. Levin
+          affiliation: University of Toronto
+        - name: Robert MacCurdy
+          affiliation: University of Colorado, Boulder
+        - name: Wojciech Matusik
+          affiliation: MIT
+        - name: Stefanie Mueller
+          affiliation: MIT
+        - name: Daniela Rus
+          affiliation: MIT
+  2023:
+    title: 8th ACM Symposium on Computational Fabrication
+    when:
+      start: 2023-10-08
+      end: 2023-10-10
+    location: Cornell Tech, New York, New York, USA
+    links:
+      - type: website
+        url: https://scf.acm.org/2023/
+      - type: source
+        url: https://scf.acm.org/2023/organizers.html
+        label: Conference organizers
+      - type: source
+        url: https://scf.acm.org/2023/submissions.html
+        label: Call for contributions
+      - type: source
+        url: https://scf.acm.org/2023/schedule.html
+        label: Conference schedule
+      - type: proceedings
+        url: https://doi.org/10.1145/3623263
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3623263
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 12
+    committees:
+      organizing:
+        - name: Thijs Roumen
+          affiliation: Cornell Tech
+          role: cochair
+        - name: Cindy (Hsin-Liu) Kao
+          affiliation: Cornell University
+          role: cochair
+        - name: Sasa Zivkovic
+          affiliation: Cornell University
+          role: cochair
+        - name: Sriramya Duddukuri Nair
+          affiliation: Cornell University
+          role: cochair
+      program:
+        - name: Jeeeun Kim
+          affiliation: Texas A&M
+          role: CS/HCI area chair
+        - name: Donald Degraen
+          affiliation: Saarland University
+          role: CS/HCI area chair
+        - name: Nadya Peek
+          affiliation: University of Washington
+          role: CS/HCI area chair
+        - name: Leah Buechley
+          affiliation: University of New Mexico
+          role: Design area chair
+        - name: Yasuaki Kakehi
+          affiliation: University of Tokyo
+          role: Design area chair
+        - name: Jochen Mueller
+          affiliation: Johns Hopkins University
+          role: Civil Engineering area chair
+        - name: Tsz Yan Ng
+          affiliation: University of Michigan
+          role: Architecture area chair
+        - name: David Costanza
+          affiliation: Cornell University
+          role: Architecture area chair
+        - name: Stefana Parascho
+          affiliation: "&Eacutecole Polytechnique F&eacuted&eacuterale de Lausanne, EPFL"
+          role: Robotics area chair
+        - name: Thijs Roumen
+          affiliation: Cornell Tech
+          role: chair
+      steering:
+        - name: Stefanie Mueller
+          affiliation: MIT
+        - name: Robert MacCurdy
+          affiliation: University of Colorado, Boulder
+        - name: Emily Whiting
+          affiliation: Boston University
+        - name: James McCann
+          affiliation: Carnegie Mellon University
+        - name: Adriana Schulz
+          affiliation: University of Washington
+        - name: Nadya Peek
+          affiliation: University of Washington
+        - name: Jeff Lipton
+          affiliation: University of Washington
+        - name: Daniela Rus
+          affiliation: MIT
+        - name: Wojciech Matusik
+          affiliation: MIT
+        - name: Thijs Roumen
+          affiliation: Cornell Tech
+        - name: Cindy (Hsin-Liu) Kao
+          affiliation: Cornell University
+        - name: Sasa Zivkovic
+          affiliation: Cornell University
+        - name: Sriramya Duddukuri Nair
+          affiliation: Cornell University
+        - name: Michael Wessely
+          affiliation: Aarhus University
+        - name: Valkyrie Savage
+          affiliation: University of Copenhagen
+  2024:
+    title: 9th ACM Symposium on Computational Fabrication
+    when:
+      start: 2024-07-07
+      end: 2024-07-09
+    location: Aarhus University, Aarhus, Denmark
+    links:
+      - type: website
+        url: https://scf.acm.org/2024/
+      - type: source
+        url: https://scf.acm.org/2024/organizers.html
+        label: Conference organizers
+      - type: source
+        url: https://scf.acm.org/2024/submissions.html
+        label: Call for contributions
+      - type: source
+        url: https://scf.acm.org/2024/schedule.html
+        label: Conference schedule
+      - type: proceedings
+        url: https://doi.org/10.1145/3639473
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3639473
+        label: Proceedings front matter
+      - type: proceedings
+        url: https://doi.org/10.1145/3665662
+        label: Adjunct proceedings
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3665662
+        label: Adjunct proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 7
+        breakdown:
+          - label: contributions in the adjunct proceedings
+            count: 16
+    deadlines:
+      - milestone: submission
+        at: 2024-04-08T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-05-08T23:59:00-12:00
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2024-05-22T23:59:00-12:00
+        deliverable: paper
+    committees:
+      organizing:
+        - name: Michael Wessely
+          affiliation: Aarhus University
+          role: cochair
+        - name: Valkyrie Savage
+          affiliation: University of Copenhagen
+          role: cochair
+        - name: Piotr Didyk
+          affiliation: Universita della Svizzera italiana
+          role: cochair
+      program:
+        - name: Sid Kumar
+          affiliation: TU Delft
+          role: Materials area chair
+        - name: Julian Panetta
+          affiliation: UC Davis
+          role: Computer Graphics area chair
+        - name: Michal Piovarci
+          affiliation: ETH Zurich
+          role: Computer Graphics/Fabrication area chair
+        - name: Melina Skouras
+          affiliation: Inria Grenoble
+          role: Computer Graphics/Fabrication area chair
+        - name: Jennifer Jacobs
+          affiliation: UC Santa Barbaba
+          role: Design/HCI area chair
+        - name: Mackenzie Leake
+          affiliation: Adobe
+          role: Design area chair
+        - name: Rong-Hao Liang
+          affiliation: TU Eindhoven
+          role: Design/HCI area chair
+        - name: Markus Hudert
+          affiliation: Aarhus University
+          role: Architecture area chair
+        - name: Mariana Popescu
+          affiliation: TU Delft
+          role: Architecture area chair
+        - name: Jonas Martinez
+          affiliation: Inria
+          role: chair
+      steering:
+        - name: Stefanie Mueller
+          affiliation: MIT
+        - name: Robert MacCurdy
+          affiliation: University of Colorado, Boulder
+        - name: Emily Whiting
+          affiliation: Boston University
+        - name: James McCann
+          affiliation: Carnegie Mellon University
+        - name: Adriana Schulz
+          affiliation: University of Washington
+        - name: Nadya Peek
+          affiliation: University of Washington
+        - name: Jeff Lipton
+          affiliation: University of Washington
+        - name: Daniela Rus
+          affiliation: MIT
+        - name: Wojciech Matusik
+          affiliation: MIT
+        - name: Thijs Roumen
+          affiliation: Cornell Tech
+        - name: Cindy (Hsin-Liu) Kao
+          affiliation: Cornell University
+        - name: Sasa Zivkovic
+          affiliation: Cornell University
+        - name: Sriramya Duddukuri Nair
+          affiliation: Cornell University
+  2025:
+    title: 10th ACM Symposium on Computational Fabrication
+    when:
+      start: 2025-11-20
+      end: 2025-11-21
+    location: MIT, Cambridge, Massachusetts, USA
+    links:
+      - type: website
+        url: https://scf.acm.org/2025/
+      - type: source
+        url: https://scf.acm.org/2025/organizers.html
+        label: Conference organizers
+      - type: source
+        url: https://scf.acm.org/2025/submissions.html
+        label: Call for contributions
+      - type: source
+        url: https://scf.acm.org/2025/schedule.html
+        label: Conference schedule
+      - type: proceedings
+        url: https://doi.org/10.1145/3745778
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3745778
+        label: Proceedings front matter
+      - type: proceedings
+        url: https://doi.org/10.1145/3774746
+        label: Adjunct proceedings
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3774746
+        label: Adjunct proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 27
+        breakdown:
+          - label: contributions in the adjunct proceedings
+            count: 28
+    deadlines:
+      - milestone: submission
+        at: 2025-07-17T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-08-29T23:59:00-12:00
+        deliverable: paper
+    committees:
+      organizing:
+        - name: Mariana Popescu
+          affiliation: MIT
+          role: cochair
+        - name: Ben Jones
+          affiliation: MIT
+          role: cochair
+        - name: Josephine Voigt Carstensen
+          affiliation: MIT
+          role: cochair
+      program:
+        - name: Kunal Masania
+          affiliation: TU Delft
+          role: Materials area chair
+        - name: Jenny Lin
+          affiliation: University of Utah
+          role: Graphics area chair
+        - name: Ed Chien
+          affiliation: Boston University
+          role: Graphics area chair
+        - name: Edvard Bruun
+          affiliation: Georgia Tech
+          role: Robotic Fabrication area chair
+        - name: Yu Zhang
+          affiliation: University of Cambridge
+          role: Architecture area chair
+        - name: Jun Wu
+          affiliation: TU Delft
+          role: Design/Mech area chair
+        - name: Bernd Bickel
+          affiliation: ETH
+          role: Architecture area chair
+        - name: Markus J. Buehler
+          affiliation: MIT
+          role: Materials area chair
+        - name: Etienne Vouga
+          affiliation: UT Austin
+          role: cochair
+        - name: Mina Konaković Luković
+          affiliation: MIT
+          role: cochair
+  2026:
+    title: 11th ACM Symposium on Computational Fabrication
+    when:
+      start: 2026-12-06
+      end: 2026-12-08
+    location: University of Tokyo, Tokyo, Japan
+    links:
+      - type: website
+        url: https://scf.acm.org/2026/
+      - type: source
+        url: https://scf.acm.org/2026/organizers.html
+        label: Conference organizers
+      - type: source
+        url: https://scf.acm.org/2026/submissions.html
+        label: Call for contributions
+      - type: source
+        url: https://scf.acm.org/2026/program.html
+        label: Conference programme
+      - type: source
+        url: https://scf.acm.org/2026/papers.html
+        label: Papers
+      - type: proceedings
+        url: https://doi.org/10.1145/3828611
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3828611
+        label: Proceedings front matter
+      - type: proceedings
+        url: https://doi.org/10.1145/3828643
+        label: Adjunct proceedings
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3828643
+        label: Adjunct proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 74
+          accepted: 26
+        breakdown:
+          - label: contributions in the adjunct proceedings
+            count: 43
+        by-track:
+          Demos:
+            submitted: 41
+            accepted: 25
+          Posters:
+            submitted: 46
+            accepted: 32
+          Sketches:
+            submitted: 4
+            accepted: 4
+        notes:
+          - The overall totals refer to full papers. Demo, poster, and sketch totals include non-archival presentations.
+    deadlines:
+      - milestone: submission
+        at: 2026-07-26T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2026-07-24T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2026-08-28T23:59:00-12:00
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2026-10-02T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2026-09-18T23:59:00-12:00
+        deliverable: demo, poster, or sketch
+      - milestone: notification
+        at: 2026-10-06T23:59:00-12:00
+        deliverable: demo, poster, or sketch
+    committees:
+      organizing:
+        - name: Koya Narumi
+          affiliation: Keio University
+          role: cochair
+        - name: Yuki Koyama
+          affiliation: The University of Tokyo
+          role: cochair
+        - name: Mustafa Doga Dogan
+          affiliation: Adobe Research
+          role: cochair
+      program:
+        - name: Jennifer Jacobs
+          affiliation: UC Santa Barbara
+          role: chair
+        - name: Kenji Tojo
+          affiliation: ETH Zürich
+          role: chair
+        - name: Benjamin Ancho
+          affiliation: UC Santa Barbara
+          role: chair
+        - name: Ilan Moyer
+          affiliation: Massachusetts Institute of Technology
+          role: Mechanical Engineering area chair
+        - name: Emilie Yu
+          affiliation: UC Santa Barbara
+          role: Graphics area chair
+        - name: Andrea Bianchi
+          affiliation: KAIST
+          role: Human Computer Interaction area chair
+        - name: Daniela Mitterberger
+          affiliation: ETH Zürich
+          role: Architecture area chair
+        - name: Fiona Bell
+          affiliation: University of Maryland, Baltimore County
+          role: Materials area chair
+        - name: Maria Yablonina
+          affiliation: University of Toronto
+          role: Robotics area chair
+        - name: Yuxuan Mei
+          affiliation: Wesleyan University
+          role: Graphics area chair
+        - name: Jiaji Li
+          affiliation: Massachusetts Institute of Technology
+          role: Human Computer Interaction area chair
+        - name: Hannah Twigg-Smith
+          affiliation: Topologic
+          role: Textiles area chair
+        - name: Lee Jones
+          affiliation: Queen’s University
+          role: Textiles area chair
+        - name: Justin Moon
+          affiliation: National University of Singapore
+          role: Design area chair
+        - name: Uday Kusupati
+          affiliation: New York University
+          role: Graphics area chair
+      steering:
+        - name: Rob MacCurdy
+          affiliation: University of Colorado, Boulder
+        - name: Nadya Peek
+          affiliation: University of Washington
+        - name: Michael Wessely
+          affiliation: Aarhus University
+        - name: Valkyrie Savage
+          affiliation: University of Copenhagen
+        - name: Piotr Didyk
+          affiliation: Università della Svizzera italiana
+        - name: Josephine V Carstensen
+          affiliation: MIT
+        - name: Ben Jones
+          affiliation: MIT
+        - name: Mariana Popescu
+          affiliation: TU Delft
+        - name: Thijs Roumen
+          affiliation: Cornell University
+        - name: Emily Whiting
+          affiliation: Boston University
+        - name: Jim McCann
+          affiliation: Carnegie Mellon University
+        - name: Adriana Schulz
+          affiliation: University of Washington
+        - name: Jeffrey Lipton
+          affiliation: Northeastern University
+        - name: Stefanie Mueller
+          affiliation: MIT
+        - name: Daniela Rus
+          affiliation: MIT
+        - name: Wojciech Matusik
+          affiliation: MIT
+links:
+  - type: website
+    url: https://scf.acm.org/
+    label: Series website
+  - type: source
+    url: https://scf.acm.org/2026/about.html
+    label: Series archive
