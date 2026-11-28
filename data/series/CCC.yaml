@@ -22,6 +22,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-39825-7/1
         label: Proceedings preface
+      - type: cfp
+        url: https://www.dropbox.com/s/rij1f2odazjisuz/callstruct1_1985_838.pdf?dl=0
     committees:
       program:
         - name: Ron Book
@@ -47,6 +49,14 @@ editions:
         overall:
           submitted: 59
           accepted: 25
+    deadlines:
+      - milestone: submission
+        at: 1985-11-29
+        deliverable: paper
+      - milestone: notification
+        at: 1986-01-31
+      - milestone: camera-ready
+        at: 1986-03-21
   1987:
     title: 2nd Structure in Complexity Theory Conference
     location: Cornell University, Ithaca, New York, USA
@@ -63,6 +73,9 @@ editions:
       - type: source
         url: https://doi.org/10.1109/PSCT.1987.10319243
         label: Proceedings foreword
+      - type: source
+        label: Deadline source
+        url: https://www.ams.org/journals/notices/198611/198611FullIssue.pdf
     committees:
       program:
         - name: Stephen Mahaney
@@ -82,6 +95,10 @@ editions:
         overall:
           submitted: 48
           accepted: 23
+    deadlines:
+      - milestone: submission
+        at: 1986-11-28
+        deliverable: paper
   1988:
     title: 3rd Structure in Complexity Theory Conference
     location: Georgetown University, Washington, District of Columbia, USA
@@ -161,6 +178,11 @@ editions:
         label: Conference history
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/364/proceeding
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=711022
+      - type: source
+        label: Deadline source
+        url: https://usenet.trashworldnews.com/?thread=710380
     committees:
       program:
         - name: Neil Immerman
@@ -170,6 +192,17 @@ editions:
         breakdown:
           - label: published contributions
             count: 38
+    deadlines:
+      - milestone: submission
+        at: 1991-01-23
+        deliverable: paper
+      - milestone: notification
+        at: 1991-03-12
+      - milestone: camera-ready
+        at: 1991-04-15
+      - milestone: registration
+        at: 1991-05-31
+        tier: early
   1992:
     title: 7th Structure in Complexity Theory Conference
     location: Boston University, Boston, Massachusetts, USA
@@ -183,6 +216,9 @@ editions:
         label: Conference history
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/430/proceeding
+      - type: source
+        label: Deadline source
+        url: https://www.ams.org/journals/notices/199111/199111FullIssue.pdf
     committees:
       program:
         - name: Timothy Long
@@ -192,6 +228,10 @@ editions:
         breakdown:
           - label: published contributions
             count: 34
+    deadlines:
+      - milestone: submission
+        at: 1992-01-21
+        deliverable: paper
   1993:
     title: 8th Structure in Complexity Theory Conference
     location: San Diego, California, USA
@@ -227,6 +267,9 @@ editions:
         label: Conference history
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/967/proceeding
+      - type: source
+        label: Deadline source
+        url: https://ercim-news.ercim.eu/images/stories/01-18/ERCIM_NEWS_15.pdf
     committees:
       program:
         - name: Uwe Schöning
@@ -236,6 +279,10 @@ editions:
         breakdown:
           - label: published contributions
             count: 37
+    deadlines:
+      - milestone: submission
+        at: 1993-12-01
+        deliverable: paper
   1995:
     title: 10th Structure in Complexity Theory Conference
     location: Minneapolis, Minnesota, USA
@@ -499,7 +546,8 @@ editions:
     title: 16th Annual IEEE Conference on Computational Complexity
     deadlines:
       - milestone: submission
-        at: 2000-12-08
+        at: 2000-12-08T17:00:00-05:00
+        deliverable: paper
       - milestone: notification
         at: 2001-02-19
       - milestone: camera-ready
@@ -677,6 +725,8 @@ editions:
         at: 2003-11-26T23:59:00-05:00
       - milestone: notification
         at: 2004-02-13
+      - milestone: camera-ready
+        at: 2004-04-09
     when:
       start: 2004-06-21
       end: 2004-06-24
@@ -738,6 +788,8 @@ editions:
         at: 2004-11-18T23:59:00-05:00
       - milestone: notification
         at: 2005-02-18
+      - milestone: camera-ready
+        at: 2005-04-01
     when:
       start: 2005-06-12
       end: 2005-06-15
@@ -1257,6 +1309,9 @@ editions:
           submitted: 119
           accepted: 34
     deadlines:
+      - milestone: submission
+        at: 2011-12-08T19:59:00-05:00
+        deliverable: paper
       - milestone: notification
         at: 2012-02-17
       - milestone: registration
@@ -1313,6 +1368,18 @@ editions:
         overall:
           submitted: 90
           accepted: 29
+    deadlines:
+      - milestone: submission
+        at: 2012-11-30T17:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2013-02-07
+      - milestone: registration
+        at: 2013-05-10
+        tier: early
+        previous:
+          - at: 2013-05-03
+            reason: extended
   2014:
     title: 29th IEEE Conference on Computational Complexity
     location: Vancouver, British Columbia, Canada
@@ -1367,6 +1434,16 @@ editions:
         breakdown:
           - label: invited survey articles
             count: 2
+    deadlines:
+      - milestone: submission
+        at: 2013-11-27T23:59:00-05:00
+        deliverable: paper
+      - milestone: registration
+        at: 2014-05-22
+        tier: early
+        previous:
+          - at: 2014-05-17
+            reason: extended
   2015:
     title: 30th Computational Complexity Conference
     location: Portland, Oregon, USA
@@ -1420,6 +1497,15 @@ editions:
         overall:
           submitted: 110
           accepted: 30
+    deadlines:
+      - milestone: submission
+        at: 2014-11-26T19:00:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-02-06
+      - milestone: registration
+        at: 2015-05-18
+        tier: early
   2016:
     title: 31st Computational Complexity Conference
     location: Tokyo, Japan
@@ -1473,6 +1559,12 @@ editions:
         overall:
           submitted: 91
           accepted: 34
+    deadlines:
+      - milestone: submission
+        at: 2015-11-23T17:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-02-06
   2017:
     title: 32nd Computational Complexity Conference
     location: Riga, Latvia
@@ -1527,6 +1619,18 @@ editions:
         overall:
           submitted: 98
           accepted: 33
+    deadlines:
+      - milestone: submission
+        at: 2017-02-15T17:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-04-19
+        previous:
+          - at: 2017-04-26
+            reason: rescheduled
+      - milestone: registration
+        at: 2017-06-04
+        tier: early
   2018:
     title: 33rd Computational Complexity Conference
     location: San Diego, California, USA
@@ -1581,6 +1685,15 @@ editions:
         overall:
           submitted: 74
           accepted: 28
+    deadlines:
+      - milestone: submission
+        at: 2018-01-24T17:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-04-04
+      - milestone: registration
+        at: 2018-05-31
+        tier: early
   2019:
     title: 34th Computational Complexity Conference
     location: New Brunswick, New Jersey, USA
@@ -1635,6 +1748,15 @@ editions:
         overall:
           submitted: 99
           accepted: 32
+    deadlines:
+      - milestone: submission
+        at: 2019-02-19T17:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-04-30
+      - milestone: registration
+        at: 2019-06-26
+        tier: early
   2020:
     title: 35th Computational Complexity Conference
     location: Online
@@ -1689,6 +1811,15 @@ editions:
         overall:
           submitted: 101
           accepted: 38
+    deadlines:
+      - milestone: submission
+        at: 2020-02-17T17:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-05-07
+        previous:
+          - at: 2020-04-30
+            reason: extended
   2021:
     title: 36th Computational Complexity Conference
     location: Online
@@ -1745,6 +1876,12 @@ editions:
         overall:
           submitted: 116
           accepted: 41
+    deadlines:
+      - milestone: submission
+        at: 2021-02-15T17:00:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-04-30
   2022:
     title: 37th Computational Complexity Conference
     location: Philadelphia, Pennsylvania, USA
@@ -1799,6 +1936,15 @@ editions:
         overall:
           submitted: 89
           accepted: 38
+    deadlines:
+      - milestone: submission
+        at: 2022-02-14T17:00:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-04-30
+      - milestone: registration
+        at: 2022-06-26
+        tier: early
   2023:
     title: 38th Computational Complexity Conference
     location: Warwick, England, UK
@@ -1856,9 +2002,17 @@ editions:
           submitted: 74
           accepted: 36
     deadlines:
+      - milestone: submission
+        at: 2023-02-10T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2023-05-01
       - milestone: registration
         at: 2023-06-16
         tier: early
+      - milestone: registration
+        at: 2023-07-10
+        tier: regular
   2024:
     title: 39th Computational Complexity Conference
     location: Ann Arbor, Michigan, USA
@@ -1917,6 +2071,15 @@ editions:
         overall:
           submitted: 105
           accepted: 36
+    deadlines:
+      - milestone: submission
+        at: 2024-02-16T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-05-05
+      - milestone: registration
+        at: 2024-06-30
+        tier: early
   2025:
     title: 40th Computational Complexity Conference
     location: Toronto, Ontario, Canada
@@ -1975,8 +2138,10 @@ editions:
           accepted: 36
     deadlines:
       - milestone: submission
-        at: 2025-02-07
+        at: 2025-02-07T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at: 2025-05-02
   2026:
     title: 41st Computational Complexity Conference
     location: Lisbon, Portugal
@@ -2037,8 +2202,10 @@ editions:
           accepted: 42
     deadlines:
       - milestone: submission
-        at: 2026-02-06
+        at: 2026-02-06T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at: 2026-05-01
   2027:
     title: 42nd Computational Complexity Conference
     location: Seattle, Washington, USA
@@ -2099,3 +2266,7 @@ editions:
       - milestone: submission
         at: 2027-02-05T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at: 2027-04-30
+      - milestone: camera-ready
+        at: 2027-05-30

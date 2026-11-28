@@ -241,6 +241,12 @@ editions:
         - name: Adam Smith
         - name: Santosh Vempala
         - name: Andrew Yao
+    deadlines:
+      - milestone: submission
+        at: 2012-08-13T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2012-10-22T23:59:00-07:00
   2014:
     title: 5th Symposium on Innovations in Theoretical Computer Science
     deadlines:
@@ -361,6 +367,14 @@ editions:
         - name: Thomas Vidick
         - name: Nisheeth Vishnoi
         - name: Mihalis Yannakakis
+    deadlines:
+      - milestone: submission
+        at: 2014-08-08T17:00:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2014-10-20
+      - milestone: camera-ready
+        at: 2014-11-24
   2016:
     title: 7th Innovations in Theoretical Computer Science Conference
     when:
@@ -452,6 +466,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2018.0
         label: Proceedings preface
+      - type: cfp
+        url: https://itcs-conf.org/itcs18/itcs18-cfp.html
     counts:
       submissions:
         overall:
@@ -529,6 +545,12 @@ editions:
           affiliation: CMU
         - name: Yuan Zhou
           affiliation: Indiana
+    deadlines:
+      - milestone: submission
+        at: 2017-09-08T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-10-30
   2019:
     title: 10th Innovations in Theoretical Computer Science Conference (ITCS 2019)
     when:
@@ -541,6 +563,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2019.0
         label: Proceedings preface
+      - type: cfp
+        url: https://itcs-conf.org/itcs19/itcs19-cfp.html
     counts:
       submissions:
         overall:
@@ -626,6 +650,12 @@ editions:
           affiliation: Columbia University
         - name: Shengyu Zhang
           affiliation: CUHK and Tencent
+    deadlines:
+      - milestone: submission
+        at: 2018-09-07T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-10-31
   2020:
     title: 11th Innovations in Theoretical Computer Science Conference (ITCS 2020)
     when:
@@ -638,6 +668,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2020.0
         label: Proceedings preface
+      - type: cfp
+        url: https://itcs-conf.org/itcs20/itcs20-cfp.html
     counts:
       submissions:
         overall:
@@ -709,6 +741,12 @@ editions:
           affiliation: CWI and University of Amsterdam
         - name: David Woodruff
           affiliation: Carnegie Mellon University
+    deadlines:
+      - milestone: submission
+        at: 2019-09-09T17:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-10-31
   2021:
     title: 12th Innovations in Theoretical Computer Science Conference (ITCS 2021)
     when:
@@ -721,6 +759,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2021.0
         label: Proceedings preface
+      - type: cfp
+        url: https://itcs-conf.org/itcs21/itcs21-cfp.html
     counts:
       submissions:
         overall:
@@ -802,15 +842,29 @@ editions:
           affiliation: Technion
         - name: Mark Zhandry
           affiliation: Princeton and NTT Research
+    deadlines:
+      - milestone: submission
+        at: 2020-09-08T17:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-11-01
   2022:
     title: 13th Innovations in Theoretical Computer Science Conference (ITCS 2022)
     deadlines:
       - milestone: submission-registration
-        at: 2021-09-06T23:59:59Z
+        at: 2021-09-06T19:59:00-04:00
         deliverable: abstract
+        previous:
+          - at: 2021-09-05T19:59:00-04:00
+            reason: extended
       - milestone: submission
-        at: 2022-01-14T00:59:59Z
+        at: 2021-09-13T19:59:00-04:00
         deliverable: paper
+        previous:
+          - at: 2021-09-09T19:59:00-04:00
+            reason: extended
+      - milestone: notification
+        at: 2021-11-01
     when:
       start: 2022-01-31
       end: 2022-02-03
@@ -826,6 +880,8 @@ editions:
         label: Program committee
       - type: submission
         url: https://itcs22.hotcrp.com/
+      - type: cfp
+        url: https://itcs-conf.org/itcs22/itcs22-cfp.html
     counts:
       submissions:
         overall:
@@ -963,6 +1019,8 @@ editions:
       - milestone: submission
         at: 2022-09-08T21:59:00Z
         deliverable: paper
+      - milestone: notification
+        at: 2022-11-01
     when:
       start: 2023-01-10
       end: 2023-01-13
@@ -978,6 +1036,8 @@ editions:
         label: Program committee
       - type: submission
         url: https://itcs23.hotcrp.com/
+      - type: cfp
+        url: https://itcs-conf.org/itcs23/itcs23-cfp.html
     counts:
       submissions:
         overall:
@@ -1077,6 +1137,8 @@ editions:
       - milestone: submission
         at: 2023-09-08T23:59:00Z
         deliverable: paper
+      - milestone: notification
+        at: 2023-11-08
     when:
       start: 2024-01-30
       end: 2024-02-02
@@ -1092,6 +1154,8 @@ editions:
         label: Program committee
       - type: submission
         url: https://itcs24.hotcrp.com/
+      - type: cfp
+        url: https://itcs-conf.org/itcs24/itcs24-cfp.html
     counts:
       submissions:
         overall:
@@ -1190,11 +1254,13 @@ editions:
     title: 16th Innovations in Theoretical Computer Science Conference (ITCS 2025)
     deadlines:
       - milestone: submission-registration
-        at: 2024-09-04T00:59:59Z
+        at: 2024-09-03T16:59:00-07:00
         deliverable: abstract
       - milestone: submission
-        at: 2024-09-06T00:59:59Z
+        at: 2024-09-05T16:59:00-07:00
         deliverable: paper
+      - milestone: notification
+        at: 2024-11-02
     when:
       start: 2025-01-07
       end: 2025-01-10
@@ -1210,6 +1276,8 @@ editions:
         label: Program committee
       - type: submission
         url: https://itcs25.hotcrp.com/
+      - type: cfp
+        url: https://itcs-conf.org/itcs25/itcs25-cfp.html
     counts:
       submissions:
         overall:
@@ -1305,6 +1373,8 @@ editions:
       - milestone: submission
         at: 2025-09-06T23:59:59Z
         deliverable: paper
+      - milestone: notification
+        at: 2025-11-10
     when:
       start: 2026-01-27
       end: 2026-01-30
@@ -1320,6 +1390,8 @@ editions:
         label: Program committee
       - type: submission
         url: https://itcs26.hotcrp.com/
+      - type: cfp
+        url: https://itcs-conf.org/itcs26/itcs26-cfp.html
     counts:
       submissions:
         overall:
