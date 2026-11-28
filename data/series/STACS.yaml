@@ -1778,6 +1778,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2022.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://stacs2022.sciencesconf.org/index9ed2.html?lang=en
     counts:
       submissions:
         overall:
@@ -1851,6 +1854,14 @@ editions:
           affiliation: University of Leeds, United Kingdom
         - name: Osamu Watanabe
           affiliation: Tokyo Institute of Technology, Japan
+    deadlines:
+      - milestone: submission
+        at: 2021-10-01T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-12-20
+      - milestone: camera-ready
+        at: 2022-01-17
   2023:
     title: 40th International Symposium on Theoretical Aspects of Computer Science (STACS 2023)
     when:
@@ -1865,6 +1876,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2023.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://www.conferences.uni-hamburg.de/event/272/page/156-call-for-papers
     counts:
       submissions:
         overall:
@@ -1988,6 +2002,14 @@ editions:
         - name: James Worrell
           track: B
           affiliation: University of Oxford, UK
+    deadlines:
+      - milestone: submission
+        at: 2022-09-25T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-12-04
+      - milestone: camera-ready
+        at: 2023-01-08
   2024:
     title: 41st International Symposium on Theoretical Aspects of Computer Science (STACS 2024)
     when:
@@ -2002,6 +2024,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2024.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://stacs2024.limos.fr/cfp.html
     counts:
       submissions:
         overall:
@@ -2131,6 +2156,17 @@ editions:
         - name: Anthony Widjaja Lin
           track: B
           affiliation: The University of Edinburgh, UK
+    deadlines:
+      - milestone: submission
+        at: 2023-09-29T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2023-09-28T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2023-12-13
+      - milestone: camera-ready
+        at: 2024-01-18
   2025:
     title: 42nd International Symposium on Theoretical Aspects of Computer Science (STACS 2025)
     when:
@@ -2147,7 +2183,7 @@ editions:
         label: Proceedings preface
       - type: cfp
         label: Call for research papers
-        url: https://www.stacs2025.de/dates/
+        url: https://www.stacs2025.de/cfp/
     counts:
       submissions:
         overall:
@@ -2282,7 +2318,7 @@ editions:
           affiliation: Radboud University, Nijmegen
     deadlines:
       - milestone: submission
-        at: 2024-09-26
+        at: 2024-09-26T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2024-12-16
@@ -2467,7 +2503,7 @@ editions:
           affiliation: The Australian National University
     deadlines:
       - milestone: submission
-        at: 2025-09-25
+        at: 2025-09-25T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2025-12-12
@@ -2488,7 +2524,7 @@ editions:
         label: Program committee
       - type: cfp
         label: Call for research papers
-        url: https://stacs2026.imag.fr/slides/STACS2027.pdf
+        url: https://events.gwdg.de/event/1460/
     committees:
       program:
         - name: Akanksha Agrawal
@@ -2770,7 +2806,7 @@ editions:
           affiliation: Université Paris Cité
     deadlines:
       - milestone: submission
-        at: 2026-09-24
+        at: 2026-10-11T23:59:00-12:00
         deliverable: paper
       - milestone: notification
-        at: 2026-12-14
+        at: 2026-12-22

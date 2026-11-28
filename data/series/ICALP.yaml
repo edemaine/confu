@@ -4054,6 +4054,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2022.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://icalp2022.irif.fr/
     counts:
       submissions:
         overall:
@@ -4271,6 +4274,14 @@ editions:
         - name: Lidia Tendera
           track: B
           affiliation: University of Opole
+    deadlines:
+      - milestone: submission
+        at: 2022-02-10T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-04-11
+      - milestone: camera-ready
+        at: 2022-04-25
   2023:
     title: 50th International Colloquium on Automata, Languages, and Programming (ICALP 2023)
     when:
@@ -4492,6 +4503,9 @@ editions:
           track: B
           affiliation: University of Illinois Urbana-Champaign, USA
     deadlines:
+      - milestone: submission
+        at: 2023-02-11T11:00:00+01:00
+        deliverable: paper
       - milestone: notification
         at: 2023-04-21
       - milestone: camera-ready
@@ -4510,6 +4524,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2024.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://compose.ioc.ee/icalp2024/
     counts:
       submissions:
         overall:
@@ -4748,6 +4765,14 @@ editions:
         - name: Martin Ziegler
           track: B
           affiliation: KAIST
+    deadlines:
+      - milestone: submission
+        at: 2024-02-14T13:00:00+01:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-04-14
+      - milestone: camera-ready
+        at: 2024-04-28
   2025:
     title: 52nd International Colloquium on Automata, Languages, and Programming (ICALP 2025)
     when:
@@ -5027,6 +5052,9 @@ editions:
           track: B
           affiliation: Institute of Software Chinese Academy of Sciences
     deadlines:
+      - milestone: submission
+        at: 2025-02-08T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
         at: 2025-04-14
       - milestone: camera-ready
@@ -5045,6 +5073,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2026.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/
     counts:
       submissions:
         overall:
@@ -5420,6 +5451,17 @@ editions:
         - name: Victor Dalmau
           track: B
           affiliation: Universitat Pompeu Fabra, Spain
+    deadlines:
+      - milestone: submission-registration
+        at: 2026-02-03T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2026-02-06T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2026-04-20
+      - milestone: camera-ready
+        at: 2026-05-11
   2027:
     title: 54th International Colloquium on Automata, Languages, and Programming
     when:
@@ -5435,6 +5477,9 @@ editions:
       - type: source
         url: https://icalp.uj.edu.pl/committees/
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://icalp.uj.edu.pl/track-b/
     committees:
       program:
         - name: Saket Saurabh
@@ -5569,3 +5614,13 @@ editions:
           track: B
     notes:
       - The conference has announced the Track A co-chairs and the Track B committee.
+    deadlines:
+      - milestone: submission
+        at: 2026-09-15T23:59:00-12:00
+        deliverable: paper
+        tracks:
+          - Track B, round 1
+      - milestone: notification
+        at: 2026-12-08
+        tracks:
+          - Track B, round 1
