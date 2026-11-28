@@ -1,9 +1,121 @@
 id: CiE
 acronym: CiE
-title: "Computability in Europe 2008: Logic and Theory of Algorithms"
+title: "Conference on Computability in Europe"
 topics:
   - theory
 editions:
+  2005:
+    title: "Computability in Europe 2005: New Computational Paradigms"
+    when:
+      start: 2005-06-08
+      end: 2005-06-12
+    location: Amsterdam, Netherlands
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b136981
+    counts:
+      submissions:
+        notes:
+          - Contributed talks accepted for presentation. Publication acceptance was 47.2% of submitted papers.
+        overall:
+          accepted: 62
+    committees:
+      program:
+        - name: K. Ambos-Spies
+          affiliation: Heidelberg
+        - name: A. Atserias
+          affiliation: Barcelona
+        - name: J. van Benthem
+          affiliation: Amsterdam
+        - name: B. Cooper
+          affiliation: Leeds
+          role: chair
+        - name: P. van Emde Boas
+          affiliation: Amsterdam
+        - name: S. Goncharov
+          affiliation: Novosibirsk
+        - name: B. Löwe
+          affiliation: Amsterdam
+          role: chair
+        - name: D. Normann
+          affiliation: Oslo
+        - name: H. Schwichtenberg
+          affiliation: Munich
+        - name: A. Sorbi
+          affiliation: Siena
+        - name: I. Soskov
+          affiliation: Sofia
+        - name: L. Torenvliet
+          affiliation: Amsterdam
+        - name: J. Tucker
+          affiliation: Swansea
+        - name: J. Wiedermann
+          affiliation: Prague
+  2006:
+    title: "Computability in Europe 2006: Logical Approaches to Computational Barriers"
+    when:
+      start: 2006-06-30
+      end: 2006-07-05
+    location: Swansea, UK
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11780342
+    counts:
+      submissions:
+        notes:
+          - Contributed papers published, excluding 30 invited contributions.
+        overall:
+          accepted: 31
+    committees:
+      program:
+        - name: Samson Abramsky
+          affiliation: Oxford
+        - name: Klaus Ambos-Spies
+          affiliation: Heidelberg
+        - name: Arnold Beckmann
+          affiliation: Swansea
+          role: cochair
+        - name: Ulrich Berger
+          affiliation: Swansea
+        - name: Olivier Bournez
+          affiliation: Nancy
+        - name: S. Barry Cooper
+          affiliation: Leeds
+        - name: Laura Crosilla
+          affiliation: Firenze
+        - name: Costas Dimitracopoulos
+          affiliation: Athens
+        - name: Abbas Edalat
+          affiliation: London
+        - name: Fernando Ferreira
+          affiliation: Lisbon
+        - name: Ricard Gavaldà
+          affiliation: Barcelona
+        - name: Giuseppe Longo
+          affiliation: Paris
+        - name: Benedikt Löwe
+          affiliation: Amsterdam
+        - name: Yuri Matiyasevich
+          affiliation: St.Petersburg
+        - name: Dag Normann
+          affiliation: Oslo
+        - name: Giovanni Sambin
+          affiliation: Padova
+        - name: Uwe Schöning
+          affiliation: Ulm
+        - name: Andrea Sorbi
+          affiliation: Siena
+        - name: Ivan N. Soskov
+          affiliation: Sofia
+        - name: Leen Torenvliet
+          affiliation: Amsterdam
+        - name: John V. Tucker
+          affiliation: Swansea
+          role: cochair
+        - name: Peter van Emde Boas
+          affiliation: Amsterdam
+        - name: Klaus Weihrauch
+          affiliation: Hagen
   2007:
     title: "Computability in Europe 2007: Computation and Logic in the Real World"
     deadlines:
@@ -26,14 +138,92 @@ editions:
     when:
       start: 2007-06-18
       end: 2007-06-23
-    location: University of Siena, Sienna, Italy
+    location: Siena, Italy
     links:
       - type: website
         url: http://www.mat.unisi.it/newsito/cie07.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-73001-9
     relationships:
       - type: before
         series: CCA
         edition: 2007
+    counts:
+      submissions:
+        notes:
+          - Contributed papers published, excluding 36 invited contributions.
+        overall:
+          accepted: 51
+    committees:
+      program:
+        - name: Manindra Agrawal
+          affiliation: Kanpur
+        - name: Marat M. Arslanov
+          affiliation: Kazan
+        - name: Giorgio Ausiello
+          affiliation: Rome
+        - name: Andrej Bauer
+          affiliation: Ljubljana
+        - name: Arnold Beckmann
+          affiliation: Swansea
+        - name: Ulrich Berger
+          affiliation: Swansea
+        - name: Paola Bonizzoni
+          affiliation: Milan
+        - name: Andrea Cantini
+          affiliation: Florence
+        - name: S. Barry Cooper
+          affiliation: Leeds
+          role: cochair
+        - name: Laura Crosilla
+          affiliation: Leeds
+        - name: Josep Diaz
+          affiliation: Barcelona
+        - name: Costas Dimitracopoulos
+          affiliation: Athens
+        - name: Fernando Ferreira
+          affiliation: Lisbon
+        - name: Sergei S. Goncharov
+          affiliation: Novosibirsk
+        - name: Peter Grünwald
+          affiliation: Amsterdam
+        - name: David Harel
+          affiliation: Jerusalem
+        - name: Andrew Hodges
+          affiliation: Oxford
+        - name: Julia Kempe
+          affiliation: Paris
+        - name: Giuseppe Longo
+          affiliation: Paris
+        - name: Benedikt Löwe
+          affiliation: Amsterdam
+        - name: Johann A. Makowsky
+          affiliation: Haifa
+        - name: Elvira Mayordomo Cámara
+          affiliation: Zaragoza
+        - name: Wolfgang Merkle
+          affiliation: Heidelberg
+        - name: Franco Montagna
+          affiliation: Siena
+        - name: Dag Normann
+          affiliation: Oslo
+        - name: Thanases C. Pheidas
+          affiliation: Iraklion, Crete
+        - name: Grzegorz Rozenberg
+          affiliation: Leiden
+        - name: Giovanni Sambin
+          affiliation: Padova
+        - name: Helmut Schwichtenberg
+          affiliation: Munich
+        - name: Wilfried Sieg
+          affiliation: Pittsburgh
+        - name: Andrea Sorbi
+          affiliation: Siena
+          role: cochair
+        - name: Ivan N. Soskov
+          affiliation: Sofia
+        - name: Peter van Emde Boas
+          affiliation: Amsterdam
   2008:
     deadlines:
       - milestone: submission
@@ -48,7 +238,1797 @@ editions:
     when:
       start: 2008-06-15
       end: 2008-06-20
-    location: University of Athens, Athens, Greece
+    location: Athens, Greece
     links:
       - type: website
         url: http://www.cs.swan.ac.uk/cie08/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-69407-6
+    title: "Computability in Europe 2008: Logic and Theory of Algorithms"
+    counts:
+      submissions:
+        notes:
+          - Contributed papers published, excluding 25 invited contributions.
+        overall:
+          accepted: 36
+    committees:
+      program:
+        - name: Luigia Aiello
+          affiliation: Rome
+        - name: Thorsten Altenkirch
+          affiliation: Nottingham
+        - name: Klaus Ambos-Spies
+          affiliation: Heidelberg
+        - name: Giorgio Ausiello
+          affiliation: Rome
+        - name: Arnold Beckmann
+          affiliation: Swansea
+          role: cochair
+        - name: Lev Beklemishev
+          affiliation: Moscow
+        - name: Paola Bonizzoni
+          affiliation: Milan
+        - name: Stephen A. Cook
+          affiliation: Toronto ON
+        - name: Barry Cooper
+          affiliation: Leeds
+        - name: Costas Dimitracopoulos
+          affiliation: Athens
+          role: cochair
+        - name: Rod Downey
+          affiliation: Wellington
+        - name: Elias Koutsoupias
+          affiliation: Athens
+        - name: Orna Kupferman
+          affiliation: Jerusalem
+        - name: Sophie Laplante
+          affiliation: Orsay
+        - name: Hannes Leitgeb
+          affiliation: Bristol
+        - name: Benedikt Löwe
+          affiliation: Amsterdam
+        - name: Elvira Mayordomo
+          affiliation: Zaragoza
+        - name: Franco Montagna
+          affiliation: Siena
+        - name: Michael Mytilinaios
+          affiliation: Athens
+        - name: Mogens Nielsen
+          affiliation: Aarhus
+        - name: Isabel Oitavem
+          affiliation: Lisbon
+        - name: Catuscia Palamidessi
+          affiliation: Palaiseau
+        - name: Thanases Pheidas
+          affiliation: Heraklion
+        - name: Ramanujam
+          affiliation: Chennai
+        - name: Andrea Schalk
+          affiliation: Manchester
+        - name: Uwe Schöning
+          affiliation: Ulm
+        - name: Helmut Schwichtenberg
+          affiliation: Munch
+        - name: Alan Selman
+          affiliation: Buffalo NY
+        - name: Andrea Sorbi
+          affiliation: Siena
+        - name: Ivan Soskov
+          affiliation: Sofia
+        - name: Christopher Timpson
+          affiliation: Oxford
+        - name: Stathis Zachos
+          affiliation: Athens and New York NY
+  2009:
+    title: "Computability in Europe 2009: Mathematical Theory and Computational Practice"
+    when:
+      start: 2009-07-19
+      end: 2009-07-24
+    location: Heidelberg, Germany
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-03073-4
+    counts:
+      submissions:
+        notes:
+          - Contributed papers published, excluding 17 invited contributions.
+        overall:
+          accepted: 34
+    committees:
+      program:
+        - name: Klaus Ambos-Spies
+          affiliation: Heidelberg
+          role: chair
+        - name: Giorgio Ausiello
+          affiliation: Rome
+        - name: Andrej Bauer
+          affiliation: Ljubljana
+        - name: Arnold Beckmann
+          affiliation: Swansea
+        - name: Olivier Bournez
+          affiliation: Palaiseau
+        - name: Vasco Brattka
+          affiliation: Cape Town
+        - name: Barry Cooper
+          affiliation: Leeds
+        - name: Anuj Dawar
+          affiliation: Cambridge
+        - name: Jacques Duparc
+          affiliation: Lausanne
+        - name: Pascal Hitzler
+          affiliation: Karlsruhe
+        - name: Rosalie Iemhoff
+          affiliation: Utrecht
+        - name: Margarita Korovina
+          affiliation: Novosibirsk
+        - name: Hannes Leitgeb
+          affiliation: Bristol
+        - name: Daniel Leivant
+          affiliation: Bloomington
+        - name: Benedikt Löwe
+          affiliation: Amsterdam
+        - name: Giancarlo Mauri
+          affiliation: Milan
+        - name: Elvira Mayordomo
+          affiliation: Zaragoza
+        - name: Wolfgang Merkle
+          affiliation: Heidelberg
+          role: chair
+        - name: Andrei Morozov
+          affiliation: Novosibirsk
+        - name: Dag Normann
+          affiliation: Oslo
+        - name: Isabel Oitavem
+          affiliation: Lisbon
+        - name: Luke Ong
+          affiliation: Oxford
+        - name: Martin Otto
+          affiliation: Darmstadt
+        - name: Prakash Panangaden
+          affiliation: Montréal
+        - name: Ivan Soskov
+          affiliation: Sofia
+        - name: Viggo Stoltenberg-Hansen
+          affiliation: Uppsala
+        - name: Peter van Emde Boas
+          affiliation: Amsterdam
+        - name: Jan van Leeuwen
+          affiliation: Utrecht
+        - name: Philip Welch
+          affiliation: Bristol
+        - name: Richard Zach
+          affiliation: Calgary
+  2010:
+    title: "Computability in Europe 2010: Programs, Proofs, Processes"
+    when:
+      start: 2010-06-30
+      end: 2010-07-04
+    location: Ponta Delgada, Azores, Portugal
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-13962-8
+    counts:
+      submissions:
+        notes:
+          - Contributed papers published, excluding 20 invited contributions.
+        overall:
+          accepted: 28
+    committees:
+      program:
+        - name: Klaus Ambos-Spies
+          affiliation: Heidelberg
+        - name: Luís Antunes
+          affiliation: Porto
+        - name: Arnold Beckmann
+          affiliation: Swansea
+        - name: Paola Bonizzoni
+          affiliation: Milan
+        - name: Alessandra Carbone
+          affiliation: Paris
+        - name: Steve Cook
+          affiliation: Toronto ON
+        - name: Barry Cooper
+          affiliation: Leeds
+        - name: Erzsébet Csuhaj-Varjú
+          affiliation: Budapest
+        - name: Fernando Ferreira
+          affiliation: Lisbon
+          role: chair
+        - name: Nicola Galesi
+          affiliation: Rome
+        - name: Rosalie Iemhoff
+          affiliation: Utrecht
+        - name: Achim Jung
+          affiliation: Birmingham
+        - name: Michael Kaminski
+          affiliation: Haifa
+        - name: Jarkko Kari
+          affiliation: Turku
+        - name: Viv Kendon
+          affiliation: Leeds
+        - name: James Ladyman
+          affiliation: Bristol
+        - name: Kamal Lodaya
+          affiliation: Chennai
+        - name: Giuseppe Longo
+          affiliation: Paris
+        - name: Benedikt Löwe
+          affiliation: Amsterdam
+        - name: Elvira Mayordomo
+          affiliation: Zaragoza
+          role: chair
+        - name: Luís Mendes Gomes
+          affiliation: Ponta Delgada
+        - name: Wolfgang Merkle
+          affiliation: Heidelberg
+        - name: Russell Miller
+          affiliation: New York NY
+        - name: Dag Normann
+          affiliation: Oslo
+        - name: Isabel Oitavem
+          affiliation: Lisbon
+        - name: Jo ̃ao Rasga
+          affiliation: Lisbon
+        - name: Nicole Schweikardt
+          affiliation: Frankfurt
+        - name: Alan Selman
+          affiliation: Buffalo NY
+        - name: Peter van Emde Boas
+          affiliation: Amsterdam
+        - name: Albert Visser
+          affiliation: Utrecht
+  2011:
+    title: "Computability in Europe 2011: Models of Computation in Context"
+    when:
+      start: 2011-06-27
+      end: 2011-07-02
+    location: Sofia, Bulgaria
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-21875-0
+      - type: website
+        url: https://cie2011.fmi.uni-sofia.bg/
+    counts:
+      submissions:
+        notes:
+          - Contributed papers published, excluding 11 invited contributions.
+        overall:
+          accepted: 22
+    committees:
+      program:
+        - name: Selim Akl
+          affiliation: Kingston
+        - name: Albert Atserias
+          affiliation: Barcelona
+        - name: Anthony Beavers
+          affiliation: Evansville
+        - name: Arnold Beckmann
+          affiliation: Swansea
+        - name: Paola Bonizzoni
+          affiliation: Milan
+        - name: Anne Condon
+          affiliation: Vancouver
+        - name: Thierry Coquand
+          affiliation: Gothenburg
+        - name: Anuj Dawar
+          affiliation: Cambridge
+        - name: Fernando Ferreira
+          affiliation: Lisbon
+        - name: Denis Hirschfeldt
+          affiliation: Chicago
+        - name: Radha Jagadeesan
+          affiliation: Chicago
+        - name: Neil Jones
+          affiliation: Copenhagen
+        - name: Natasha Jonoska
+          affiliation: New York
+        - name: Achim Jung
+          affiliation: Birmingham
+        - name: Viv Kendon
+          affiliation: Leeds
+        - name: Julia Knight
+          affiliation: Notre Dame
+        - name: Phokion Kolaitis
+          affiliation: Santa Cruz
+        - name: Benedikt Löwe
+          affiliation: Amsterdam
+        - name: Elvira Mayordomo
+          affiliation: Zaragoza
+        - name: Jan-Willem Romeijn
+          affiliation: Groningen
+        - name: Marie-France Sagot
+          affiliation: Lyon
+        - name: Dirk Schlimm
+          affiliation: Montreal
+        - name: Tony Seda
+          affiliation: Cork
+        - name: Nir Shavit
+          affiliation: Tel Aviv
+        - name: Alexandra Soskova
+          affiliation: Sofia
+        - name: Sarah Teichmann
+          affiliation: Cambridge
+        - name: Peter Van Emde Boas
+          affiliation: Amsterdam
+        - name: Jan Van Leeuwen
+          affiliation: Utrecht
+        - name: Klaus Wagner
+          affiliation: Würzburg
+        - name: Andreas Weiermann
+          affiliation: Ghent
+        - name: Dag Normann
+          affiliation: Oslo
+          role: cochair
+        - name: Ivan Soskov
+          affiliation: Sofia
+          role: cochair
+  2012:
+    title: "Computability in Europe 2012: How the World Computes"
+    when:
+      start: 2012-06-18
+      end: 2012-06-23
+    location: Cambridge, UK
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-30870-3
+    counts:
+      submissions:
+        overall:
+          submitted: 178
+          accepted: 53
+    committees:
+      program:
+        - name: Samson Abramsky
+          affiliation: Oxford
+        - name: Pieter Adriaans
+          affiliation: Amsterdam
+        - name: Franz Baader
+          affiliation: Dresden
+        - name: Arnold Beckmann
+          affiliation: Swansea
+        - name: Mark Bishop
+          affiliation: London
+        - name: Paola Bonizzoni
+          affiliation: Milan
+        - name: Douglas A. Cenzer
+          affiliation: Gainesville FL
+        - name: S. Barry Cooper
+          affiliation: Leeds
+        - name: Ann Copestake
+          affiliation: Cambridge
+        - name: Anuj Dawar
+          affiliation: Cambridge
+        - name: Solomon Feferman
+          affiliation: Stanford CA
+        - name: Bernold Fiedler
+          affiliation: Berlin
+        - name: Luciano Floridi
+          affiliation: Oxford
+        - name: Marcus Hutter
+          affiliation: Canberra
+        - name: Martin Hyland
+          affiliation: Cambridge
+        - name: Viv Kendon
+          affiliation: Leeds
+        - name: Stephan Kreutzer
+          affiliation: Berlin
+        - name: Ming Li
+          affiliation: Waterloo ON
+        - name: Benedikt Löwe
+          affiliation: Amsterdam and Hamburg
+        - name: Angus Macintyre
+          affiliation: Edinburgh
+        - name: Philip Maini
+          affiliation: Oxford
+        - name: Larry Moss
+          affiliation: Bloomington IN
+        - name: Amitabha Mukerjee
+          affiliation: Kanpur
+        - name: Damian Niwinski
+          affiliation: Warsaw
+        - name: Dag Normann
+          affiliation: Oslo
+        - name: Prakash Panangaden
+          affiliation: Montréal QC
+        - name: JeffParis
+          affiliation: Manchester
+        - name: Brigitte Pientka
+          affiliation: Montréal QC
+        - name: Helmut Schwichtenberg
+          affiliation: Munich
+        - name: Wilfried Sieg
+          affiliation: Pittsburgh PA
+        - name: Mariya Soskova
+          affiliation: Sofia
+        - name: Bettina Speckmann
+          affiliation: Eindhoven
+        - name: Christof Teuscher
+          affiliation: Portland OR
+        - name: Peter Van Emde Boas
+          affiliation: Amsterdam
+        - name: Jan Van Leeuwen
+          affiliation: Utrecht
+        - name: Rineke Verbrugge
+          affiliation: Groningen
+  2013:
+    title: "Computability in Europe 2013: The Nature of Computation: Logic, Algorithms, Applications"
+    when:
+      start: 2013-07-01
+      end: 2013-07-05
+    location: Milan, Italy
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-39053-1
+      - type: website
+        url: https://cie2013.wordpress.com/
+    counts:
+      submissions:
+        overall:
+          submitted: 82
+          accepted: 26
+    committees:
+      program:
+        - name: Gerard Alberts
+          affiliation: Amsterdam
+        - name: Luís Antunes
+          affiliation: Porto
+        - name: Arnold Beckmann
+          affiliation: Swansea
+        - name: Laurent Bienvenu
+          affiliation: Paris
+        - name: Paola Bonizzoni
+          affiliation: Milan, Co-chair
+        - name: Vasco Brattka
+          affiliation: Munich and Cape Town, Co-chair
+        - name: Cameron Buckner
+          affiliation: Houston TX
+        - name: Bruno Codenotti
+          affiliation: Pisa
+        - name: Stephen Cook
+          affiliation: Toronto ON
+        - name: Barry Cooper
+          affiliation: Leeds
+        - name: Ann Copestake
+          affiliation: Cambridge
+        - name: Erzsébet Csuhaj-Varjú
+          affiliation: Budapest
+        - name: Anuj Dawar
+          affiliation: Cambridge
+        - name: Gianluca Della Vedova
+          affiliation: Milan
+        - name: Liesbeth De Mol
+          affiliation: Ghent
+        - name: Jérôme Durand-Lose
+          affiliation: Orléans
+        - name: Viv Kendon
+          affiliation: Leeds
+        - name: Bjørn Kjos-Hanssen
+          affiliation: Honolulu HI
+        - name: Antonina Kolokolova
+          affiliation: St. John’s NF
+        - name: Benedikt Löwe
+          affiliation: Amsterdam and Hamburg
+        - name: Giancarlo Mauri
+          affiliation: Milan
+        - name: Rolf Niedermeier
+          affiliation: Berlin
+        - name: Geoffrey Pullum
+          affiliation: Providence RI and Edinburgh
+        - name: Nicole Schweikardt
+          affiliation: Frankfurt
+        - name: Sonja Smets
+          affiliation: Amsterdam
+        - name: Susan Stepney
+          affiliation: York
+        - name: S.P. Suresh
+          affiliation: Chennai
+        - name: Peter van Emde Boas
+          affiliation: Amsterdam
+        - name: Special Sessions
+        - name: Algorithmic Randomness
+        - name: Computation in Nature
+        - name: Data Streams and Compression
+  2014:
+    title: "Computability in Europe 2014: Language, Life, Limits"
+    when:
+      start: 2014-06-23
+      end: 2014-06-27
+    location: Budapest, Hungary
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-08019-2
+    counts:
+      submissions:
+        overall:
+          submitted: 78
+          accepted: 27
+    committees:
+      program:
+        - name: Gerard Alberts
+          affiliation: Amsterdam
+        - name: Sandra Alves
+          affiliation: Porto
+        - name: Hajnal Andréka
+          affiliation: Budapest
+        - name: Luís Antunes
+          affiliation: Porto
+        - name: Arnold Beckmann
+          affiliation: Swansea
+        - name: Laurent Bienvenu
+          affiliation: Paris
+        - name: Paola Bonizzoni
+          affiliation: Milan
+        - name: Olivier Bournez
+          affiliation: Palaiseau
+        - name: Vasco Brattka
+          affiliation: Munich
+        - name: Bruno Codenotti
+          affiliation: Pisa
+        - name: S. Barry Cooper
+          affiliation: Leeds
+        - name: Erzsébet Csuhaj-Varjú
+          affiliation: Budapest
+        - name: Michael J. Dinneen
+          affiliation: Auckland
+        - name: Erich Grädel
+          affiliation: Aachen
+        - name: Marie Hicks
+          affiliation: Chicago
+        - name: Natasha Jonoska
+          affiliation: Tampa
+        - name: Jarkko Kari
+          affiliation: Turku
+        - name: Elham Kashefi
+          affiliation: Edinburgh
+        - name: Viv Kendon
+          affiliation: Leeds
+        - name: Satoshi Kobayashi
+          affiliation: Tokyo
+        - name: András Kornai
+          affiliation: Budapest
+        - name: Marcus Kracht
+          affiliation: Bielefeld
+        - name: Benedikt Löwe
+          affiliation: Amsterdam &
+        - name: Klaus Meer
+          affiliation: Cottbus ()
+          role: cochair
+        - name: Joseph Mileti
+          affiliation: Grinnell
+        - name: Georg Moser
+          affiliation: Innsbruck
+        - name: Benedek Nagy
+          affiliation: Debrecen
+        - name: Sara Negri
+          affiliation: Helsinki
+        - name: Thomas Schwentick
+          affiliation: Dortmund
+        - name: Neil Thapen
+          affiliation: Prague
+        - name: Peter van Emde Boas
+          affiliation: Amsterdam
+        - name: Xizhong Zheng
+          affiliation: Glenside
+      organizing:
+        - name: Erzsébet Csuhaj-Varjú
+          affiliation: Eötvös Loránd University
+          role: chair
+        - name: Zsolt Gazdag
+        - name: Katalin Anna Lázár
+        - name: Krisztián Tichler
+  2015:
+    title: "Computability in Europe 2015: Evolving Computability"
+    when:
+      start: 2015-06-29
+      end: 2015-07-03
+    location: Bucharest, Romania
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-20028-6
+    counts:
+      submissions:
+        overall:
+          submitted: 64
+          accepted: 27
+    committees:
+      program:
+        - name: Marat Arslanov
+          affiliation: Kazan
+        - name: Jeremy Avigad
+          affiliation: Pittsburgh
+        - name: Veronica Becher
+          affiliation: Buenos Aires
+        - name: Arnold Beckmann
+          affiliation: Swansea
+        - name: Laurent Bienvenu
+          affiliation: Paris
+        - name: Alessandra Carbone
+          affiliation: Paris
+        - name: S. Barry Cooper
+          affiliation: Leeds
+        - name: Laura Crosilla
+          affiliation: Leeds
+        - name: Liesbeth De Mol
+          affiliation: Ghent
+        - name: Walter Dean
+          affiliation: Warwick
+        - name: Volker Diekert
+          affiliation: Stuttgart
+        - name: Damir Dzhafarov
+          affiliation: Storrs, Connecticut
+        - name: Peter van Emde Boas
+          affiliation: Amsterdam
+        - name: Rachel Epstein
+          affiliation: Harvard
+        - name: Johanna Franklin
+          affiliation: Hempstead, NY
+        - name: Neil Ghani
+          affiliation: Glasgow
+        - name: Joel David Hamkins
+          affiliation: New York
+        - name: Rosalie Iemhoff
+          affiliation: Utrecht
+        - name: Emmanuel Jeandel
+          affiliation: LORIA
+        - name: Natasha Jonoska
+          affiliation: Tampa, FL
+        - name: Antonina Kolokolova
+          affiliation: St. John’s, NL
+        - name: Antonin Kucera
+          affiliation: Prague
+        - name: Oliver Kutz
+          affiliation: Bolzano
+        - name: Benedikt Löwe
+          affiliation: Hamburg and Amsterdam
+        - name: Jack Lutz
+          affiliation: Ames, IA
+        - name: Florin Manea
+          affiliation: Kiel
+        - name: Alberto Marcone
+          affiliation: Udine
+        - name: Radu Mardare
+          affiliation: Aalborg
+        - name: Joe Miller
+          affiliation: Madison, WI
+        - name: Russell Miller
+          affiliation: Flushing, NY
+        - name: Mia Minnes
+          affiliation: La Jolla, CA
+        - name: Victor Mitrana
+          affiliation: Bucharest
+          role: cochair
+        - name: Dag Normann
+          affiliation: Oslo
+        - name: Ian Pratt-Hartmann
+          affiliation: Manchester
+        - name: Mehrnoosh Sadrzadeh
+          affiliation: London
+        - name: Anne Smith
+          affiliation: St. Andrews
+        - name: Mariya Soskova
+          affiliation: Sofia
+          role: cochair
+        - name: Paul Spirakis
+          affiliation: Patras and Liverpool
+        - name: Susan Stepney
+          affiliation: York
+        - name: Jacobo Toran
+          affiliation: Ulm
+        - name: Marius Zimand
+          affiliation: Towson, MD
+      organizing:
+        - name: Radu Gramatovici
+          affiliation: University of Bucharest
+        - name: Liviu Marin
+          affiliation: University of Bucharest
+  2016:
+    title: "Computability in Europe 2016: Pursuit of the Universal"
+    when:
+      start: 2016-06-27
+      end: 2016-07-01
+    location: Paris, France
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-40189-8
+    counts:
+      submissions:
+        overall:
+          submitted: 40
+          accepted: 18
+    committees:
+      program:
+        - name: Marcella Anselmo
+          affiliation: University of Salerno, Italy
+        - name: Nathalie Aubrun
+          affiliation: CNRS, Inria, UCBL, Université de Lyon, France
+        - name: Georgios Barmpalias
+          affiliation: Chinese Academy of Sciences, China
+        - name: Marie-Pierre Béal
+          affiliation: Université Paris-Est, France
+        - name: Arnold Beckmann
+          affiliation: Swansea University, UK
+        - name: Laurent Bienvenu
+          affiliation: LIAFA, CNRS, Université de Paris 7, France
+        - name: Paola Bonizzoni
+          affiliation: Università di Milano-Bicocca, Italy
+        - name: Alessandra Carbone
+          affiliation: Université Pierre et Marie Curie, France
+        - name: Douglas Cenzer
+          affiliation: University of Florida, USA
+        - name: Liesbeth De-Mol
+          affiliation: CNRS, Université de Lille 3, France
+        - name: Volker Diekert
+          affiliation: University of Stuttgart, Germany
+        - name: David Doty
+          affiliation: California Institute of Technology, USA
+        - name: Jérôme Durand-Lose
+          affiliation: LIFO, Université D’Orléans, France
+        - name: Martin Escardo
+          affiliation: University of Birmingham, UK
+        - name: François Fages
+          affiliation: Inria Paris-Rocquencourt, France
+        - name: Enrico Formenti
+          affiliation: Nice Sophia Antipolis University, France
+        - name: Daniela Genova
+          affiliation: University of North Florida, USA
+        - name: Noam Greenberg
+          affiliation: Victoria University of Wellington, New Zealand
+        - name: Hajime Ishihara
+          affiliation: JAIST, Japan
+        - name: Paulin Jacobé De Naurois
+          affiliation: CNRS, LIPN, Université Paris 13, France
+        - name: Nataša Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Western Ontario, Canada
+        - name: Margarita Korovina
+          affiliation: A.P. Ershov Institute of Informatics Systems, Russia
+        - name: Marta Kwiatkowska
+          affiliation: University of Oxford, UK
+        - name: Karen Lange
+          affiliation: Wellesley College, USA
+        - name: Benedikt Löwe
+          affiliation: Universiteit van Amsterdam, The Netherlands
+        - name: Florin Manea
+          affiliation: Christian-Albrechts-Universität zu Kiel, Germany
+        - name: Keng Meng Selwyn Ng
+          affiliation: Nanyang Technological University, Singapore
+        - name: Arno Pauly
+          affiliation: University of Cambridge, UK
+        - name: Mario Perez-Jimenez
+          affiliation: University of Seville, Spain
+        - name: Ion Petre
+          affiliation: Åbo Akademi University, Finland
+        - name: Alexis Saurin
+          affiliation: PPS and Inria Pi.R2, France
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Tokyo, Japan
+        - name: Paul Shafer
+          affiliation: Ghent University, Belgium
+        - name: Alexander Shen
+          affiliation: LIRMM CNRS and University of Montpellier 2, France
+        - name: Alexandra Soskova
+          affiliation: Sofia University, Bulgaria
+        - name: Mariya Soskova
+          affiliation: Sofia University, Bulgaria
+        - name: Peter van Emde Boas
+          affiliation: ILLC-FNWI-Universiteit van Amsterdam, The Netherlands
+  2017:
+    title: "Computability in Europe 2017: Unveiling Dynamics and Complexity"
+    when:
+      start: 2017-06-12
+      end: 2017-06-16
+    location: Turku, Finland
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-58741-7
+      - type: website
+        url: https://math.utu.fi/cie2017/
+    counts:
+      submissions:
+        overall:
+          submitted: 52
+          accepted: 25
+    committees:
+      program:
+        - name: Andrew Arana
+          affiliation: University of Illinois at Urbana-Champaign, USA
+        - name: Arnold Beckmann
+          affiliation: Swansea University, UK
+        - name: Paola Bonizzoni
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Olivier Bournez
+          affiliation: LIX and Ecole Polytechnique, France
+        - name: Vasco Brattka
+          affiliation: Universität der Bundeswehr München, Germany
+        - name: Cristian S. Calude
+          affiliation: University of Auckland, New Zealand
+        - name: Ann Copestake
+          affiliation: University of Cambridge, UK
+        - name: Liesbeth De Mol
+          affiliation: CNRS UMR8163 Savoirs, Textes, Language Université de Lille 3, France
+        - name: Ekaterina Fokina
+          affiliation: Vienna University of Technology, Austria
+        - name: Tero Harju
+          affiliation: University of Turku, Finland
+        - name: Emmanuel Jeandel
+          affiliation: Laboratoire Lorrain de Recherche en Informatique et ses Applications (LORIA), France
+        - name: Emil Jebek
+          affiliation: Institute of Mathematics of the Czech Academy of Sciences, Czech Republic
+        - name: Natasha Jonoska
+          affiliation: University of South Florida, USA
+        - name: Jarkko Kari
+          affiliation: University of Turku (Co-chair), Finland
+        - name: Viv Kendon
+          affiliation: Durham University, UK
+        - name: Takayuki Kihara
+          affiliation: University of California, Berkeley
+        - name: Florin Manea
+          affiliation: Institut für Informatik, Christian-Albrechts-Universität
+        - name: Klaus Meer
+          affiliation: Brandenburgische Technische Universität Cottbus Senftenberg, Germany
+        - name: Russell Miller
+          affiliation: Queens College and The Graduate Center, CUNY, USA
+        - name: Bernard Moret
+          affiliation: EPFL, Switzerland
+        - name: Rolf Niedermeier
+          affiliation: TU Berlin, Germany
+        - name: Dag Normann
+          affiliation: University of Oslo, Norway
+        - name: Dirk Nowotka
+          affiliation: Christian-Albrechts-Universität zu Kiel, Germany
+        - name: Isabel Oitavem
+          affiliation: CMAF
+        - name: Ion Petre
+          affiliation: Abo Akademi (Co-chair), Finland
+        - name: Kai Salomaa
+          affiliation: Queens University
+        - name: Reed Solomon
+          affiliation: University of Connecticut, USA
+        - name: Mariya Soskova
+          affiliation: Sofia University, Bulgaria
+        - name: Susan Stepney
+          affiliation: University of York, UK
+        - name: Peter Van Emde Boas
+          affiliation: ILLC-FNWI-Universiteit van Amsterdam (Emeritus), The Netherlands
+        - name: Philip Welch
+          affiliation: University of Bristol, UK
+        - name: Damien Woods
+          affiliation: California Institute of Technology, USA
+      organizing:
+        - name: Christel Engblom
+        - name: Joonatan Jalonen
+        - name: Jarkko Kari
+        - name: Ion Petre
+        - name: Susanne Ramstedt
+        - name: Ville Salo
+  2018:
+    title: "Computability in Europe 2018: Sailing Routes in the World of Computation"
+    when:
+      start: 2018-07-30
+      end: 2018-08-03
+    location: Kiel, Germany
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-94418-0
+    counts:
+      submissions:
+        overall:
+          submitted: 55
+          accepted: 26
+    committees:
+      program:
+        - name: Eric Allender
+          affiliation: Rutgers University, USA
+        - name: Arnold Beckmann
+          affiliation: Swansea University, UK
+        - name: Marco Benini
+          affiliation: Università degli Studi dell’Insubria, Italy
+        - name: Olaf Beyersdorff
+          affiliation: University of Leeds, UK
+        - name: Patricia Bouyer
+          affiliation: LSV, CNRS and ENS Cachan, Université Paris Saclay, France
+        - name: Alessandra Carbone
+          affiliation: Sorbonne Université, France
+        - name: Barbara Csima
+          affiliation: University of Waterloo, Canada
+        - name: Anuj Dawar
+          affiliation: University of Cambridge, UK
+        - name: Ekaterina Fokina
+          affiliation: Vienna University of Technology, Austria
+        - name: Peter Høyer
+          affiliation: University of Calgary, Canada
+        - name: Georgiana Ifrim
+          affiliation: University College Dublin, Ireland
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Karen Lange
+          affiliation: Wellesley College, USA
+        - name: Benedikt Löwe
+          affiliation: University of Amsterdam, The Netherlands
+        - name: Florin Manea
+          affiliation: Kiel University, Germany
+        - name: Barnaby Martin
+          affiliation: Durham University, UK
+        - name: Klaus Meer
+          affiliation: BTU Cottbus-Senftenberg, Germany
+        - name: Russell Miller
+          affiliation: Queens College and The Graduate Center, CUNY, USA
+        - name: Angelo Montanari
+          affiliation: University of Udine, Italy
+        - name: Andrey Morozov
+          affiliation: Sobolev Institute of Mathematics, Russia
+        - name: Anca Muscholl
+          affiliation: LaBRI, Université de Bordeaux, France
+        - name: Dirk Nowotka
+          affiliation: Kiel University, Germany
+        - name: Arno Pauly
+          affiliation: Swansea University, UK
+        - name: Giuseppe Primiero
+          affiliation: Middlesex University, UK
+        - name: Henning Schnoor
+          affiliation: Kiel University, Germany
+        - name: Monika Seisenberger
+          affiliation: Swansea University, UK
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Japan
+        - name: Mariya Soskova
+          affiliation: Sofia University, Bulgaria
+        - name: Peter Van Emde Boas
+          affiliation: ILLC-FNWI-Universiteit van Amsterdam (Emeritus), The Netherlands
+        - name: Heribert Vollmer
+          affiliation: Leibniz Universität Hannover, Germany
+      organizing:
+        - name: Joel D. Day
+        - name: Karoliina Lehtinen
+        - name: Florin Manea
+        - name: Dirk Nowotka
+          role: chair
+        - name: Anneke Twardzik
+  2019:
+    title: "Computability in Europe 2019: Computing with Foresight and Industry"
+    when:
+      start: 2019-07-15
+      end: 2019-07-19
+    location: Durham, UK
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-22996-2
+    counts:
+      submissions:
+        overall:
+          submitted: 35
+          accepted: 20
+    committees:
+      program:
+        - name: Erika Ábrahám
+          affiliation: RWTH Aachen University, Germany
+        - name: Merlin Carl
+          affiliation: University of Konstanz, Germany
+        - name: Erzsébet Csuhaj-Varjú
+          affiliation: Eötvös Loránd University, Hungary
+        - name: Liesbeth De Mol
+          affiliation: University of Lille, France
+        - name: Valeria de Paiva
+          affiliation: Nuance Communications, USA
+        - name: Walter Dean
+          affiliation: The University of Warwick, UK
+        - name: Gianluca Della Vedova
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Alessandra Di Pierro
+          affiliation: University of Verona, Italy
+        - name: Henning Fernau
+          affiliation: University of Trier, Germany
+        - name: Johanna Franklin
+          affiliation: Hofstra University, USA
+        - name: Paweł Gawrychowski
+          affiliation: University of Wrocław, Poland
+        - name: Pinar Heggernes
+          affiliation: University of Bergen, Norway
+        - name: Mathieu Hoyrup
+          affiliation: LORIA, France
+        - name: Peter Jonsson
+          affiliation: Linköping University, Sweden
+        - name: Dietrich Kuske
+          affiliation: TU Ilmenau, Germany
+        - name: Stéphane Le Roux
+          affiliation: ENS Paris-Saclay, France
+        - name: Benedikt Löwe
+          affiliation: University of Amsterdam, The Netherlands
+        - name: Florin Manea
+          affiliation: Christian Albrechts University, Germany
+        - name: Barnaby Martin
+          affiliation: Durham University, UK
+        - name: Elvira Mayordomo
+          affiliation: University of Zaragoza, Spain
+        - name: Klaus Meer
+          affiliation: BTU Cottbus-Senftenberg, Germany
+        - name: Dirk Nowotka
+          affiliation: Christian Albrechts University, Germany
+        - name: Daniël Paulusma
+          affiliation: Durham University, UK
+        - name: Arno Pauly
+          affiliation: Swansea University, UK
+        - name: Daniela Petrisan
+          affiliation: Paris Diderot University, France
+        - name: Giuseppe Primiero
+          affiliation: University of Milan, Italy
+        - name: Christine Tasson
+          affiliation: Paris Diderot University, France
+        - name: Hélène Touzet
+          affiliation: University of Lille, France
+        - name: Peter Van Emde Boas
+          affiliation: University of Amsterdam, The Netherlands
+        - name: Georg Zetzsche
+          affiliation: Max Planck Institute for Software Systems, Germany
+      organizing:
+        - name: Matthew Johnson
+        - name: Barnaby Martin
+        - name: Daniël Paulusma
+          role: chair
+        - name: Giuseppe Primiero
+  2020:
+    title: "Computability in Europe 2020: Beyond the Horizon of Computability"
+    when:
+      start: 2020-06-29
+      end: 2020-07-03
+    location: Online (hosted by University of Salerno, Fisciano, Italy)
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-51466-2
+      - type: website
+        url: https://cie2020.wordpress.com
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 23
+    committees:
+      program:
+        - name: Marcella Anselmo
+        - name: Veronica Becher
+          affiliation: Universidad de Buenos Aires, Argentina
+        - name: Paola Bonizzoni
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Laura Crosilla
+          affiliation: University of Oslo, Norway
+        - name: Liesbeth De Mol
+          affiliation: University of Lille, France
+        - name: Gianluca Della Vedova
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Jerôme Durand-Lose
+          affiliation: Université d’Orléans, France
+        - name: Paweł Gawrychowski
+          affiliation: University of Wroclaw, Poland
+        - name: Mathieu Hoyrup
+          affiliation: LORIA, France
+        - name: Juliette Kennedy
+          affiliation: University of Helsinki, Finland
+        - name: Karoliina Lehtinen
+          affiliation: The University of Liverpool, UK
+        - name: Benedikt Löwe
+          affiliation: University of Amsterdam, The Netherlands
+        - name: Florin Manea
+          affiliation: Universität Göttingen, Germany
+        - name: Timothy McNicholl
+          affiliation: Iowa State University, USA
+        - name: Klaus Meer
+          affiliation: BTU Cottbus-Senftenberg, Germany
+        - name: Turlough Neary
+          affiliation: University of Zurich, Switzerland
+        - name: Daniel Paulusma
+          affiliation: Durham University, UK
+        - name: Arno Pauly
+          role: cochair
+          affiliation: Swansea University, UK
+        - name: Karin Quaas
+          affiliation: University of Leipzig, Germany
+        - name: Viola Schiaffonati
+          affiliation: Politecnico di Milano, Italy
+        - name: Markus L. Schmid
+          affiliation: Humboldt University Berlin, Germany
+        - name: Thomas Schwentick
+          affiliation: Technical University of Dortmund, Germany
+        - name: Marinella Sciortino
+          affiliation: University of Palermo, Italy
+        - name: Victor Selivanov
+          affiliation: Novosibirsk State University, Russia
+        - name: Mariya Soskova
+          affiliation: University of Wisconsin–Madison, USA
+        - name: Peter Van Emde Boas
+          affiliation: University of Amsterdam, The Netherlands
+        - name: Linda Brown Westrick
+          affiliation: Penn State University, USA
+      organizing:
+        - name: Marcella Anselmo
+          role: cochair
+        - name: Gianluca Della Vedova
+          role: cochair
+        - name: Manuela Flores
+        - name: Rocco Zaccagnino
+        - name: Rosalba Zizza
+  2021:
+    title: "Computability in Europe 2021: Connecting with Computability"
+    when:
+      start: 2021-07-05
+      end: 2021-07-09
+    location: Online (hosted by Ghent University, Ghent, Belgium)
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-80049-9
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 28
+    committees:
+      program:
+        - name: Marianna Antonutti Marfori
+          affiliation: Ludwig Maximilian University of Munich, Germany
+        - name: Nathalie Aubrun
+          affiliation: ENS de Lyon, CNRS, Inria, and UCBL, France
+        - name: Christel Baier
+          affiliation: TU Dresden, Germany
+        - name: Nikolay Bazhenov
+          affiliation: Sobolev Institute of Mathematics, Russia
+        - name: Arnold Beckmann
+          affiliation: Swansea University, UK
+        - name: David Belanger
+          affiliation: Ghent University, Belgium
+        - name: Marie-Pierre Béal
+          affiliation: Université Gustave Eiffel, France
+        - name: Joel Day
+          affiliation: Loughborough University, UK
+        - name: Liesbeth De Mol
+          role: cochair
+          affiliation: CNRS and Université de Lille, France
+        - name: Carola Doerr
+          affiliation: Sorbonne University and CNRS, France
+        - name: Jérôme Durand-Lose
+          affiliation: LIFO and Université d’Orléans, France
+        - name: David Fernández-Duque
+          affiliation: Ghent University, Belgium
+        - name: Zuzana Hanikova
+          affiliation: Institute of Computer Science, Czech Academy of Sciences, Czech Republic
+        - name: Mathieu Hoyrup
+          affiliation: Loria, France
+        - name: Assia Mahboubi
+          affiliation: Inria, France
+        - name: Florin Manea
+          affiliation: University of Göttingen, Germany
+        - name: Irène Marcovici
+          affiliation: Université de Lorraine, France
+        - name: Klaus Meer
+          affiliation: BTU Cottbus-Senftenberg, Germany
+        - name: Ludovic Patey
+          affiliation: Institut Camille Jordan, France
+        - name: Cinzia Pizzi
+          affiliation: University of Padova, Italy
+        - name: Giuseppe Primiero
+          affiliation: University of Milan, Italy
+        - name: Simona Ronchi Della Rocca
+          affiliation: Universita’ di Torino, Italy
+        - name: Svetlana Selivanova
+          affiliation: KAIST, South Korea
+        - name: Paul Shafer
+          affiliation: University of Leeds, UK
+        - name: Alexander Shen
+          affiliation: LIRMM CNRS and Université de Montpellier, France
+        - name: Alexandra Soskova
+          affiliation: Sofia University, Bulgaria
+        - name: Mariya Soskova
+          affiliation: University of Wisconsin-Madison, USA
+        - name: Frank Stephan
+          affiliation: National University of Singapore, Singapore
+        - name: Peter Van Emde Boas
+          affiliation: Universiteit van Amsterdam, The Netherlands
+        - name: Sergey Verlan
+          affiliation: Université Paris-Est Créteil, France
+        - name: Andreas Weiermann
+        - name: Damien Woods
+          affiliation: Maynooth University, Ireland
+      organizing:
+        - name: David Fernández-Duque
+        - name: Juan Pablo Aguilera
+          affiliation: Ghent University, Belgium
+        - name: David Belanger
+          affiliation: Ghent University, Belgium
+        - name: Ana Borges
+          affiliation: University of Barcelona, Spain
+        - name: Liesbeth De Mol
+          affiliation: CNRS and Université de Lille, France
+        - name: Andreas Debrouwere
+          affiliation: Ghent University, Belgium
+        - name: Lorenz Demey
+          affiliation: Catholic University of Leuven, Belgium
+        - name: Oriola Gjetaj
+          affiliation: Ghent University, Belgium
+        - name: Eduardo Hermo-Reyes
+          affiliation: University of Barcelona, Spain
+        - name: Brett McLean
+          affiliation: Ghent University, Belgium
+        - name: Christian Michaux
+          affiliation: University of Mons, Belgium
+        - name: Fedor Pakhomov
+          affiliation: Ghent University, Belgium
+        - name: Konstantinos Papafilippou
+          affiliation: Ghent University, Belgium
+        - name: Pawl Pawlowsky
+          affiliation: Ghent University, Belgium
+        - name: Frederik Van De Putte
+          affiliation: Ghent University, Belgium, Erasmus University of Rotterdam, The Netherlands
+        - name: Peter Verdée
+          affiliation: Catholic University of Leuven, Belgium
+        - name: Andreas Weiermann
+          affiliation: Ghent University, Belgium
+  2022:
+    title: "Computability in Europe 2022: Revolutions and Revelations in Computability"
+    when:
+      start: 2022-07-11
+      end: 2022-07-15
+    location: Swansea, UK
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-08740-0
+    counts:
+      submissions:
+        overall:
+          submitted: 34
+          accepted: 19
+    committees:
+      program:
+        - name: Marcella Anselmo
+          affiliation: University of Salerno, Italy
+        - name: Verónica Becher
+          affiliation: University of Buenos Aires, Argentina
+        - name: Ulrich Berger
+          role: cochair
+          affiliation: Swansea University, UK
+        - name: Katie Brodhead
+          affiliation: Florida State University, USA
+        - name: Laura Crosilla
+          affiliation: University of Oslo, Norway
+        - name: Joel Day
+          affiliation: Loughborough University, UK
+        - name: Gianluca Della Vedova
+          affiliation: University of Milan, Italy
+        - name: Leah Epstein
+          affiliation: University of Haifa, Israel
+        - name: Maribel Fernández
+          affiliation: King’s College London, UK
+        - name: Ekaterina Fokina
+          affiliation: TU Wien, Austria
+        - name: Johanna Franklin
+          role: cochair
+          affiliation: Hofstra University, USA
+        - name: Lorenzo Galeotti
+          affiliation: Amsterdam University College, The Netherlands
+        - name: Sandra Kiefer
+          affiliation: RWTH Aachen University, Germany
+        - name: Susana Ladra
+          affiliation: University of Coruna, Spain
+        - name: Maria Emilia Maietti
+          affiliation: University of Padua, Italy
+        - name: Florin Manea
+          affiliation: University of Göttingen, Germany
+        - name: Klaus Meer
+          affiliation: Brandenburg University of Technology Cottbus-Senftenberg, Germany
+        - name: Dale Miller
+          affiliation: LIX, École Polytechnique, France
+        - name: Russell Miller
+          affiliation: Queens College, CUNY, USA
+        - name: Arno Pauly
+          role: cochair
+          affiliation: Swansea University, UK
+        - name: Nadia Pisanti
+          affiliation: University of Pisa, Italy
+        - name: Solon Pissis
+          affiliation: CWI Amsterdam, The Netherlands
+        - name: Giuseppe Primiero
+          affiliation: University of Milan, Italy
+        - name: Ramyaa Ramyaa
+          affiliation: New Mexico Tech, USA
+        - name: Monika Seisenberger
+          affiliation: Swansea University, UK
+        - name: Anton Setzer
+          affiliation: Swansea University, UK
+        - name: Alexandra Shlapentokh
+          affiliation: East Carolina University, USA
+        - name: Reed Solomon
+          affiliation: University of Connecticut, USA
+        - name: Mariya Soskova
+          affiliation: University of Wisconsin-Madison, USA
+        - name: Peter Van Emde Boas
+          affiliation: University of Amsterdam, The Netherlands
+        - name: Andreas Weiermann
+          affiliation: Ghent University, Belgium
+        - name: Andreas Wichert
+          affiliation: University of Lisbon, Portugal
+      organizing:
+        - name: Troy Astarte
+          affiliation: Swansea University, UK
+        - name: Arnold Beckmann
+          affiliation: Swansea University, UK
+        - name: Ulrich Berger
+          affiliation: Swansea University, UK
+        - name: Tonicha Crook
+          affiliation: Swansea University, UK
+        - name: Faron Moller
+          affiliation: Swansea University, UK
+        - name: Bertie Mueller
+          affiliation: Swansea University, UK
+        - name: Arno Pauly
+          affiliation: Swansea University, UK
+        - name: Olga Petrovska
+          affiliation: Swansea University, UK
+        - name: Markus Roggenbach
+          affiliation: Swansea University, UK
+        - name: Monika Seisenberger
+          affiliation: Swansea University, UK
+        - name: Anton Setzer
+          affiliation: Swansea University, UK
+        - name: John Tucker
+          affiliation: Swansea University, UK
+  2023:
+    title: "Computability in Europe 2023: Unity of Logic and Computation"
+    when:
+      start: 2023-07-24
+      end: 2023-07-28
+    location: Batumi, Georgia
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-36978-0
+      - type: website
+        url: https://www.viam.science.tsu.ge/cie2023/
+    counts:
+      submissions:
+        overall:
+          submitted: 36
+          accepted: 21
+    committees:
+      program:
+        - name: Gianluca Della Vedova
+          role: cochair
+        - name: Steffen Lempp
+          role: cochair
+          affiliation: University of Wisconsin–Madison, USA
+        - name: Nikolay Bazhenov
+          affiliation: Novosibirsk State University, Russia
+        - name: Manuel Bodirsky
+          affiliation: TU Dresden, Germany
+        - name: Vasco Brattka
+          affiliation: University of the Bundeswehr Munich, Germany
+        - name: Liesbeth De Mol
+          affiliation: University of Lille, France
+        - name: Besik Dundua
+          affiliation: Kutaisi International University, Georgia
+        - name: Juan Luis Gastaldi
+          affiliation: ETH Zurich, Switzerland
+        - name: Thomas Graf
+          affiliation: Stony Brook University, USA
+        - name: Delaram Kahrobaei
+          affiliation: City University of New York, USA
+        - name: Ekaterina Komendantskaya
+          affiliation: Heriot-Watt University, UK
+        - name: Florin Manea
+          affiliation: Göttingen University, Germany
+        - name: Klaus Meer
+          affiliation: Cottbus University, Germany
+        - name: Isabel Oitavem
+          affiliation: Nova University Lisbon, Portugal
+        - name: Roland Omanadze
+          affiliation: Ivane Javakhishvili Tbilisi State University, Georgia
+        - name: Daniel Paulusma
+          affiliation: Durham University, UK
+        - name: Elaine Pimentel
+          affiliation: University College London, UK
+        - name: Markus Schmid
+          affiliation: Humboldt University Berlin, Germany
+        - name: Shinnosuke Seki
+          affiliation: University of Electro-Communications, Tokyo, Japan
+        - name: Sebastiaan Terwijn
+          affiliation: Radboud University Nijmegen, The Netherlands
+        - name: Dan Turetsky
+          affiliation: Victoria University of Wellington, New Zealand
+        - name: Linda Westrick
+          affiliation: Pennsylvania State University, USA
+      organizing:
+        - name: Anzor Beridze
+          affiliation: Batumi Shota Rustaveli State University, Georgia
+        - name: Mikheil Donadze
+          affiliation: Batumi Shota Rustaveli State University, Georgia
+        - name: Besik Dundua
+          role: chair
+          affiliation: Kutaisi International University and Institute of Applied Mathematics, Tbilisi State University, Georgia
+        - name: Mikheil Rukhaia
+          role: cochair
+          affiliation: Institute of Applied Mathematics, Tbilisi State University, Georgia
+        - name: Lela Turmanidze
+          affiliation: Batumi Shota Rustaveli State University, Georgia
+  2024:
+    title: "Computability in Europe 2024: Twenty Years of Theoretical and Practical Synergies"
+    when:
+      start: 2024-07-08
+      end: 2024-07-12
+    location: Amsterdam, Netherlands
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-64309-5
+      - type: website
+        url: https://archive.illc.uva.nl/CiE/CiE2024/index.html
+    counts:
+      submissions:
+        overall:
+          submitted: 43
+          accepted: 26
+    committees:
+      program:
+        - name: Ludovic Levy Patey
+          role: cochair
+          affiliation: Université Paris-Cité, France
+        - name: Elaine Pimentel
+          role: cochair
+          affiliation: University College London, UK
+        - name: Bahareh Afshari
+          affiliation: University of Gothenburg, Sweden
+        - name: Nathalie Aubrun
+          affiliation: CNRS, Université Paris-Saclay, France
+        - name: Marie-Pierre Béal
+          affiliation: Université Gustave Eiffel, France
+        - name: Benno van den Berg
+          affiliation: University of Amsterdam, The Netherlands
+        - name: Sebastian Berndt
+          affiliation: University of Lübeck, Germany
+        - name: Patricia Bouyer-Decitre
+          affiliation: CNRS, France
+        - name: Jin-Yi Cai
+          affiliation: University of Wisconsin-Madison, USA
+        - name: Barbara Csima
+          affiliation: University of Waterloo, Canada
+        - name: Gianluca Della Vedova
+          affiliation: University of Milano-Bicocca, Italy
+        - name: Leah Epstein
+          affiliation: University of Haifa, Israel
+        - name: Gilda Ferreira
+          affiliation: Universidade Aberta, Portugal
+        - name: Yannick Forster
+          affiliation: Inria, France
+        - name: Lorenzo Galeotti
+          affiliation: University of Amsterdam, Amsterdam University College, The Netherlands
+        - name: Mathieu Hoyrup
+          affiliation: Inria, LORIA, France
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Julia Knight
+          affiliation: University of Notre Dame, USA
+        - name: Susana Ladra
+          affiliation: Universidade da Coruña, Spain
+        - name: Timo Lang
+          affiliation: University College London, UK
+        - name: Karen Lange
+          affiliation: Wellesley College, USA
+        - name: Florin Manea
+          affiliation: University of Göttingen, Germany
+        - name: Alexander Melnikov
+          affiliation: Victoria University of Wellington, New Zealand
+        - name: Alberto Naibo
+          affiliation: Université Paris 1 Panthéon-Sorbonne, France
+        - name: Cristobal Rojas
+          affiliation: Universidad Católica, Chile
+        - name: Viola Schiaffonati
+          affiliation: Politecnico di Milano, Italy
+        - name: Paul Shafer
+          affiliation: University of Leeds, UK
+        - name: Reed Solomon
+          affiliation: University of Connecticut, USA
+        - name: Andreas Weiermann
+          affiliation: Ghent University, Belgium
+      organizing:
+        - name: Lorenzo Galeotti
+          role: chair
+          affiliation: Amsterdam University College, The Netherlands
+        - name: Bahareh Afshari
+          affiliation: University of Gothenburg, Sweden
+        - name: Luis Aguilar Suarez
+          affiliation: Amsterdam University College, The Netherlands
+        - name: Benno van den Berg
+          affiliation: Universiteit van Amsterdam, The Netherlands
+        - name: Andrea De Domenico
+          affiliation: Vrije Universiteit Amsterdam, The Netherlands
+        - name: Tamara Dobler
+          affiliation: Vrije Universiteit Amsterdam, The Netherlands
+        - name: Yurii Khomskii
+          affiliation: Amsterdam University College, The Netherlands
+        - name: Mattia Panettiere
+          affiliation: Vrije Universiteit Amsterdam, The Netherlands
+        - name: Benjamin Rin
+          affiliation: Universiteit Utrecht, The Netherlands
+        - name: Administrative Staff
+        - name: Ingrid van Loon
+          affiliation: AUC, The Netherlands
+        - name: Peter van Ormondt
+          affiliation: ILLC, The Netherlands
+        - name: Marcus Smit
+          affiliation: AUC, The Netherlands
+        - name: Belinda Stratton
+          affiliation: AUC, The Netherlands
+        - name: Marco Vervoort
+          affiliation: GreenLight Solutions, The Netherlands
+        - name: Alexandra Zieglerová
+          affiliation: ILLC, The Netherlands
+  2025:
+    title: "Computability in Europe 2025: Crossroads of Computability and Logic: Insights, Inspirations, and Innovations"
+    when:
+      start: 2025-07-14
+      end: 2025-07-18
+    location: Lisbon, Portugal
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-95908-0
+      - type: website
+        url: https://sites.google.com/view/cie2025-computabilityineurope/home
+    counts:
+      submissions:
+        overall:
+          submitted: 49
+          accepted: 27
+    committees:
+      program:
+        - name: Arnold Beckmann
+          role: cochair
+          affiliation: Swansea University, UK
+        - name: Isabel Oitavem
+          role: cochair
+          affiliation: NOVA University Lisbon, Portugal
+        - name: Christel Baier
+          affiliation: Dresden University of Technology, Germany
+        - name: Laurent Bienvenu
+          affiliation: University of Bordeaux, France
+        - name: Giuseppa Castiglione
+          affiliation: University of Palermo, Italy
+        - name: Benjamin Doerr
+          affiliation: École Polytechnique, France
+        - name: Fernando Ferreira
+          affiliation: University of Lisbon, Portugal
+        - name: Gilda Ferreira
+          affiliation: Universidade Aberta, Portugal
+        - name: Ekaterina Fokina
+          affiliation: Vienna University of Technology, Austria
+        - name: Lorenzo Galeotti
+          affiliation: Amsterdam University College, The Netherlands
+        - name: Jun Le Goh
+          affiliation: National University of Singapore, Singapore
+        - name: Angeliki Koutsoukou-Argyraki
+          affiliation: University of Cambridge, UK
+        - name: Ludovic Levy Patey
+          affiliation: Mathematics Institute of Jussieu-Paris Rive Gauche, France
+        - name: Zsuzsanna Lipták
+          affiliation: University of Verona, Italy
+        - name: Florin Manea
+          affiliation: University of Göttingen, Germany
+        - name: Simone Martini
+          affiliation: University of Bologna, Italy
+        - name: Russell Miller
+          affiliation: City University of New York, USA
+        - name: Georg Moser
+          affiliation: University of Innsbruck, Austria
+        - name: Paolo Pistone
+          affiliation: Claude Bernard University Lyon 1, France
+        - name: Romain Péchoux
+          affiliation: University of Lorraine, France
+        - name: Dino Rossegger
+          affiliation: Vienna University of Technology, Austria
+        - name: Stefan Vatev
+          affiliation: Sofia University, Bulgaria
+        - name: Damien Woods
+          affiliation: Maynooth University, Ireland
+      organizing:
+        - name: Gilda Ferreira
+          role: chair
+          affiliation: Universidade Aberta & CEMS.UL, Portugal
+        - name: Bruno Dinis
+          affiliation: University of Évora & CIMA, Portugal
+        - name: José Espírito Santo
+          affiliation: University of Minho & CMAT, Portugal
+        - name: Manuel Martins
+          affiliation: University of Aveiro & CIDMA, Portugal
+        - name: Isabel Oitavem
+          affiliation: NOVA University Lisbon & NOVAMath, Portugal
+        - name: Pedro Quaresma
+          affiliation: University of Coimbra & CISUC, Portugal
+        - name: João Rasga
+          affiliation: University of Lisbon & IT, Portugal
+        - name: Alexandra Sofia Rodrigues
+          affiliation: NOVA University Lisbon & CICS.NOVA, Portugal
+        - name: Paulo Guilherme Santos
+          affiliation: Polytechnic University of Lisbon & CEMS.UL, Portugal
+        - name: André Souto
+          affiliation: University of Lisbon & LASIGE, Portugal
+        - name: Maria Manuel Torres
+          affiliation: University of Lisbon & CEMS.UL, Portugal
+  2026:
+    title: "Computability in Europe 2026: Timeless Machines: Computability Across Eras"
+    when:
+      start: 2026-07-27
+      end: 2026-07-31
+    location: Trier, Germany
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-032-31348-5
+      - type: website
+        url: https://www.cie-2026.uni-trier.de
+    counts:
+      submissions:
+        overall:
+          submitted: 57
+          accepted: 30
+    committees:
+      program:
+        - name: Vasco Brattka
+          role: cochair
+          affiliation: Universität der Bundeswehr Munich, Germany
+        - name: Henning Fernau
+          role: cochair
+          affiliation: Trier University, Germany
+        - name: Verónica Becher
+          affiliation: Universidad de Buenos Aires, Argentina
+        - name: Paola Bonizzoni
+          affiliation: Università di Milano-Bicocca, Italy
+        - name: Rod Downey
+          affiliation: Victoria University of Wellington, New Zealand
+        - name: Damir D. Dzhafarov
+          affiliation: University of Connecticut, USA
+        - name: Gilda Ferreira
+          affiliation: Universidade Aberta, Portugal
+        - name: Lorenzo Galeotti
+          affiliation: University of Amsterdam, The Netherlands
+        - name: Daniel Graça
+          affiliation: University of Algarve, Portugal
+        - name: Gabriel Istrate
+          affiliation: University of Bucharest, Romania
+        - name: Jarkko Kari
+          affiliation: University of Turku, Finland
+        - name: Lila Kari
+          affiliation: University of Waterloo, Canada
+        - name: Akitoshi Kawamura
+          affiliation: Kyoto University, Japan
+        - name: Takayuki Kihara
+          affiliation: Nagoya University, Japan
+        - name: Alberto Marcone
+          affiliation: Università di Udine, Italy
+        - name: Elvira Mayordomo
+          affiliation: Universidad de Zaragoza, Spain
+        - name: Wolfgang Merkle
+          affiliation: Universität Heidelberg, Germany
+        - name: Cécilia Pradic
+          affiliation: Swansea University, UK
+        - name: Giuseppe Primero
+          affiliation: University of Milan, Italy
+        - name: Paul Shafer
+          affiliation: University of Leeds, UK
+        - name: Tomasz Steifer
+          affiliation: Polish Academy of Sciences, Poland
+        - name: Frank Stephan
+          affiliation: National University of Singapore, Singapore
+        - name: Manlio Valenti
+          affiliation: Swansea University, UK
+        - name: Serghei Verlan
+          affiliation: University Paris-Est Créteil, LACL, France
+        - name: Andreas Weiermann
+          affiliation: Ghent University, Belgium
+        - name: Tomoyuki Yamakami
+          affiliation: Fukui University, Japan
+      organizing:
+        - name: Henning Fernau
+          role: chair
+          affiliation: Trier University, Germany
+  2027:
+    title: Computability in Europe 2027
+    when:
+      start: 2027-06-07
+      end: 2027-06-11
+    location: West University of Timișoara, Timișoara, Romania
+    plenary:
+      - name: Timothy McNicholl
+        affiliation: Iowa State University
+        role: tutorial
+      - name: Isaac Goldbring
+        affiliation: University of California, Irvine
+      - name: Rosalie Iemhoff
+        affiliation: Utrecht University
+      - name: Isabella Scott
+        affiliation: University of Wisconsin–Madison
+    links:
+      - type: cfp
+        url: https://resources.illc.uva.nl/LogicList/newsitem.php?id=12672
+        label: Call for papers
+    deadlines:
+      - milestone: submission
+        at: 2027-01-10T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2027-01-17T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2027-03-25
+      - milestone: camera-ready
+        at: 2027-04-07
+      - milestone: submission
+        at: 2027-04-19T23:59:00-12:00
+        id: informal-submission
+        deliverable: informal presentation
+    committees:
+      program:
+        - name: Uri Andrews
+          affiliation: University of Wisconsin–Madison
+        - name: Marcella Anselmo
+          affiliation: University of Salerno
+        - name: Nikolay Bazhenov
+          affiliation: Sobolev Institute of Mathematics
+        - name: Verónica Becher
+          affiliation: Universidad de Buenos Aires
+        - name: Manon Blanc
+          affiliation: IT University of Copenhagen
+        - name: Cosmin Bonchis
+          affiliation: West University of Timișoara
+        - name: Olivier Bournez
+          affiliation: Institut Polytechnique de Paris, École Polytechnique
+        - name: Leah Epstein
+          affiliation: University of Haifa
+        - name: Gilda Ferreira
+          affiliation: Universidade Aberta
+        - name: Ekaterina Fokina
+          affiliation: Technische Universität Wien
+        - name: Johanna Franklin
+          affiliation: Hofstra University
+        - name: Lorenzo Galeotti
+          affiliation: Amsterdam University College
+        - name: David Gonzalez
+          affiliation: University of Notre Dame
+        - name: Hajo Greif
+          affiliation: Warsaw University of Technology
+        - name: Gabriel Istrate
+          affiliation: University of Bucharest
+          role: cochair
+        - name: Liling Ko
+          affiliation: Technische Universität Wien
+        - name: Elvira Mayordomo
+          affiliation: University of Zaragoza
+        - name: Alexander Melnikov
+          affiliation: Victoria University of Wellington
+        - name: Keng Meng Ng
+          affiliation: Nanyang Technological University
+        - name: Paulo Oliva
+          affiliation: Queen Mary University of London
+        - name: Cecilia Pradic
+        - name: Giuseppe Primiero
+          affiliation: University of Milan
+        - name: Monika Seisenberger
+          affiliation: Swansea University
+        - name: Paul Shafer
+          affiliation: University of Leeds
+        - name: Reed Solomon
+          affiliation: University of Connecticut
+        - name: Mariya Soskova
+          affiliation: University of Wisconsin–Madison
+        - name: Manlio Valenti
+          affiliation: Swansea University
+          role: cochair
+        - name: Tomoyuki Yamakami
+          affiliation: Fukui University
+      organizing:
+        - name: Cosmin Bonchis
+          affiliation: West University of Timișoara
+          role: cochair
+        - name: Gabriel Istrate
+          affiliation: University of Bucharest
+          role: cochair
+links:
+  - type: source
+    url: https://link.springer.com/conference/cie
+    label: Proceedings archive
+  - type: website
+    url: https://www.acie.eu/cie-conference-series/
+    label: Series website
