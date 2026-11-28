@@ -1,3 +1,12 @@
+positionTooltip := (plot, tooltip, point) ->
+  bounds := plot.getBoundingClientRect()
+  {left, top, bottom, width} := point.getBoundingClientRect()
+  margin := 6
+  x := left + width / 2 - bounds.left - tooltip.offsetWidth / 2
+  y := top - bounds.top - tooltip.offsetHeight - margin
+  tooltip.style.left = `${Math.max(margin, Math.min(x, plot.clientWidth - tooltip.offsetWidth - margin))}px`
+  tooltip.style.top = `${y >= margin ? y : bottom - bounds.top + margin}px`
+
 for plot of document.querySelectorAll('.history-plot')
   tooltip := plot.querySelector('.plot-tooltip')
   [title, value] := tooltip.children
@@ -10,13 +19,7 @@ for plot of document.querySelectorAll('.history-plot')
       return
     title.textContent = point.dataset.plotEvent
     value.textContent = point.dataset.plotValue
-    bounds := plot.getBoundingClientRect()
-    {left, top, bottom, width} := point.getBoundingClientRect()
-    margin := 6
-    x := left + width / 2 - bounds.left - tooltip.offsetWidth / 2
-    y := top - bounds.top - tooltip.offsetHeight - margin
-    tooltip.style.left = `${Math.max(margin, Math.min(x, plot.clientWidth - tooltip.offsetWidth - margin))}px`
-    tooltip.style.top = `${y >= margin ? y : bottom - bounds.top + margin}px`
+    positionTooltip(plot, tooltip, point)
 
   plot.addEventListener 'pointerover', (event) ->
     point := event.target.closest('[data-plot-value]')
@@ -37,3 +40,91 @@ for plot of document.querySelectorAll('.history-plot')
   document.addEventListener 'keydown', (event) ->
     if event.key === 'Escape' && !tooltip.hidden
       show(null)
+
+for map of document.querySelectorAll('.location-map')
+  popup := map.querySelector('.plot-tooltip')
+  [title, years] := popup.children
+  let marker = null
+  let pinned = false
+  let closeTimer
+
+  withinPopup := (target) -> marker?.contains(target) || popup.contains(target)
+
+  close := ->
+    clearTimeout(closeTimer)
+    marker?.setAttribute('aria-expanded', 'false')
+    marker = null
+    pinned = false
+    popup.hidden = true
+
+  show := (point) ->
+    clearTimeout(closeTimer)
+    if marker === point
+      return
+    marker?.setAttribute('aria-expanded', 'false')
+    marker = point
+    marker.setAttribute('aria-expanded', 'true')
+    title.textContent = marker.dataset.plotEvent
+    years.replaceChildren()
+    for {href, label, title, current}, index of JSON.parse(marker.dataset.locationEvents)
+      link := document.createElement('a')
+      link.href = href
+      link.textContent = label
+      link.title = title
+      if current
+        link.setAttribute('aria-current', 'page')
+      if index
+        years.append(', ')
+      years.append(link)
+    popup.hidden = false
+    positionTooltip(map, popup, marker)
+
+  map.addEventListener 'pointerover', (event) ->
+    if event.pointerType !== 'touch' && !pinned && !popup.contains(document.activeElement)
+      if point := event.target.closest('.location-marker')
+        show(point)
+
+  map.addEventListener 'pointerout', (event) ->
+    if marker && !pinned && !popup.contains(document.activeElement) && withinPopup(event.target) && !withinPopup(event.relatedTarget)
+      // Let the pointer cross the gap between the marker and the popup.
+      closeTimer = setTimeout(close, 250)
+
+  popup.addEventListener 'pointerenter', -> clearTimeout(closeTimer)
+
+  map.addEventListener 'focusin', (event) ->
+    if point := event.target.closest('.location-marker')
+      if point !== marker
+        pinned = false
+      show(point)
+    else if popup.contains(event.target)
+      clearTimeout(closeTimer)
+
+  map.addEventListener 'focusout', (event) ->
+    if marker && withinPopup(event.target) && !withinPopup(event.relatedTarget)
+      close()
+
+  map.addEventListener 'click', (event) ->
+    if point := event.target.closest('.location-marker')
+      if pinned && point === marker
+        close()
+      else
+        show(point)
+        pinned = true
+
+  map.addEventListener 'keydown', (event) ->
+    point := event.target.closest('.location-marker')
+    if point && (event.key === 'Enter' || event.key === ' ')
+      event.preventDefault()
+      show(point)
+      pinned = true
+      years.querySelector('a').focus()
+
+  document.addEventListener 'pointerdown', (event) ->
+    if marker && !withinPopup(event.target) && !event.target.closest('.location-marker')
+      close()
+
+  document.addEventListener 'keydown', (event) ->
+    if event.key === 'Escape' && marker
+      if popup.contains(document.activeElement)
+        marker.focus()
+      close()

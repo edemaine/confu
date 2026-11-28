@@ -120,7 +120,14 @@ export default function Edition({series, edition, relationships, children})
         </Show>
       </div>
       <dl class="overview-list">
-        <dt class="detail-label">When</dt><dd><Show when={edition.dates.length} fallback="Date pending"><For each={edition.dates}>{(span) => <div><CalendarLink date={span.start} end={span.end}>{dateSpan(span)}</CalendarLink></div>}</For></Show></dd>
+        <Show when={edition.dates.length}>
+          <dt class="detail-label">When</dt>
+          <dd>
+            <For each={edition.dates}>{(span) =>
+              <div><CalendarLink date={span.start} end={span.end}>{dateSpan(span)}</CalendarLink></div>
+            }</For>
+          </dd>
+        </Show>
         <Show when={edition.location}>
           <dt class="detail-label">Where</dt>
           <dd><LocationLinks location={edition.location} /></dd>

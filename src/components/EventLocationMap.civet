@@ -1,0 +1,42 @@
+"civet solid"
+import {For} from 'solid-js'
+import {humanEdition} from '../lib/format.civet'
+import {seriesLocationMap} from '../lib/location-map.civet'
+
+export default function EventLocationMap({series, edition})
+  map := seriesLocationMap(series)
+  if !map
+    return null
+
+  {width, height} := map
+  markers := map.markers.map((marker) => ({...marker, current: [...marker.editions].some((event) => event.key === edition?.key)}))
+    .sort((a, b) => Number(a.current) - Number(b.current))
+  <section id="locations" class="detail-card location-map" aria-label="Locations">
+    <h2>Locations</h2>
+    <svg class="location-svg" viewBox={`0 0 ${width} ${height}`} aria-label="Mapped event locations">
+      <defs>
+        <mask id="location-map-land" maskUnits="userSpaceOnUse" x="0" y="0" width={width} height={height}>
+          <image href={`/maps/${series.slug}.svg`} width={width} height={height} />
+        </mask>
+      </defs>
+      <rect class="location-land" aria-hidden="true" width={width} height={height} mask="url(#location-map-land)" />
+      <For each={markers}>{({label, editions, position: [x, y], current}) =>
+        events := [...editions].map((event) =>
+          name := humanEdition(event)
+          {
+            href: event.href
+            label: event.year ? event.key : name
+            title: name
+            current: event.key === edition?.key
+          }
+        )
+        years := events.map((event) => event.label).join(', ')
+        <g class="location-marker" classList={{'location-current': current}} role="button" tabindex="0" aria-label={`${label}: ${years}${current ? '. Selected event.' : ''}`} aria-expanded="false" aria-controls="location-map-popup" data-plot-event={label} data-location-events={JSON.stringify(events)}>
+          <circle class="plot-hit-area" cx={x} cy={y} r="11" />
+          <circle class="location-dot" cx={x} cy={y} r={current ? 6 : 4} />
+        </g>
+      }</For>
+    </svg>
+    <div id="location-map-popup" class="plot-tooltip" role="group" aria-labelledby="location-map-popup-title" hidden><strong id="location-map-popup-title" /><span /></div>
+    <p class="location-map-credit">Countries via <a href="https://www.naturalearthdata.com/">Natural Earth</a> · Locations via <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</p>
+  </section>

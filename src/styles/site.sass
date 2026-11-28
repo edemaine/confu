@@ -772,6 +772,55 @@ thead
   &:only-child
     grid-column: 1 / -1
 
+.location-map
+  position: relative
+  margin-top: .65rem
+
+.location-svg, .location-map-credit
+  width: 100%
+  max-width: 49.5rem
+  margin-inline: auto
+
+.location-svg
+  display: block
+  max-height: 22rem
+  margin-top: .35rem
+  background: var(--background)
+
+.location-land
+  fill: var(--muted)
+
+.location-marker
+  cursor: pointer
+
+.location-dot
+  fill: var(--plot-submitted)
+  stroke: var(--background)
+  stroke-width: 1.5
+  vector-effect: non-scaling-stroke
+
+.location-current .location-dot
+  fill: var(--accent)
+  stroke: var(--ink)
+
+.location-marker:hover .location-dot, .location-marker:focus-visible .location-dot
+  stroke: var(--ink)
+  stroke-width: 2
+
+.location-map-credit
+  margin-top: .25rem
+  color: var(--muted)
+  font-size: .75rem
+  text-align: right
+
+.location-unmapped
+  display: inline-block
+  padding-inline: .3em
+  border: 1px dashed var(--line)
+  border-radius: .25em
+  color: var(--muted)
+  font-size: .78em
+
 .history-svg
   display: block
   width: 100%
@@ -856,6 +905,9 @@ thead
   span
     display: block
     color: var(--muted)
+
+.location-map .plot-tooltip
+  pointer-events: auto
 
 .history-heading
   display: flex

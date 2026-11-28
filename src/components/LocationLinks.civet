@@ -1,11 +1,11 @@
 "civet solid"
 import {For, Show} from 'solid-js'
+import {isPhysicalLocation, locationCoordinates, splitLocations} from '../lib/locations.civet'
 
 nonPhysical := /^(?:online|virtual|remote)(?: (?:event|conference|only))?$|^(?:tbd|tba)$/i
 
 export default function LocationLinks({location})
-  // Commas and semicolons inside venue notes are part of the note.
-  places := location.split(/;(?![^()]*\))/).map((place) => place.trim()).filter(Boolean)
+  places := splitLocations(location)
   <For each={places}>{(place, placeIndex) =>
     [, address, note] := /^(.*?)\s+(\([^()]*\))$/.exec(place) ?? [null, place]
     parts := address.split(/,(?![^()]*\))/).map((part) => part.trim()).filter(Boolean)
@@ -20,5 +20,8 @@ export default function LocationLinks({location})
         </Show></>
       }</For>
       {annotation}
+      <Show when={isPhysicalLocation(place) && !locationCoordinates(place)}>
+        {' '}<span class="location-unmapped">Not on map</span>
+      </Show>
     </>
   }</For>

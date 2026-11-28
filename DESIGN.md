@@ -132,6 +132,8 @@ During the build, look up the exact series ID and edition key. If the edition is
 
 Support optional sections for proceedings, committees, counts, fees, and notes. Store the edition's venue as a single `location` description. For committee members and speakers, record a person's `role`, `track`, and `affiliation` separately where available. A person with multiple affiliations can use a list in `affiliation`. Show richer sections on the edition page when populated.
 
+When adding or editing event locations, check `pnpm build` output for `WARN [locations]`. Each warning gives the event URL and the place missing from the map. Add a verified place or alias to `data/location-coordinates.yaml` when the location can be identified.
+
 Keep reported count totals and breakdowns as separate facts. Plot rates only when the numerator and denominator describe the same cohort. Treat a missing value as a gap and preserve a reported zero. A track may have an accepted count with no submitted count, and registration breakdowns can overlap. Avoid deriving a total from parts unless the source establishes that they are exhaustive and disjoint.
 
 Use `submissions.by-track` for counts explicitly scoped to a track or submission stream. Use `submissions.acceptedAs` for post-review outcomes such as papers accepted as full or short. Keep these outcome categories separate from the tracks papers were submitted to. Use `submissions.notes` for context such as how many papers remained after accepted submissions were merged. Use `submissions.breakdown` for other reported counts, keeping the original label and number. Exclude these from rate calculations unless their meaning is established.

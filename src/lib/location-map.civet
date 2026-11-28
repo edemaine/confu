@@ -1,0 +1,77 @@
+import {geoNaturalEarth1, geoPath} from 'd3-geo'
+import {feature, mesh} from 'topojson-client'
+import detailedWorld from 'world-atlas/countries-50m.json'
+import overviewWorld from 'world-atlas/countries-110m.json'
+import {isPhysicalLocation, locationCoordinates, splitLocations} from './locations.civet'
+
+export warnUnmappedLocations := (editions) ->
+  for edition of editions
+    for place of new Set(splitLocations(edition.location))
+      if isPhysicalLocation(place) && !locationCoordinates(place)
+        console.warn(`WARN [locations] ${edition.href} has no map coordinates for ${JSON.stringify(place)}`)
+
+worldLayers := (world) -> {
+  land: feature(world, world.objects.land)
+  borders: mesh(world, world.objects.countries, (a, b) => a !== b)
+}
+overview := worldLayers(overviewWorld)
+detailed := worldLayers(detailedWorld)
+width := 720
+height := 320
+
+// Put the projection seam in the largest gap between mapped longitudes.
+centerLongitude := (coordinates) ->
+  longitudes := coordinates.map(([longitude]) => longitude).sort((a, b) => a - b)
+  let gap = -1
+  let center = 0
+  for longitude, index of longitudes
+    next := longitudes[index + 1] ?? longitudes[0] + 360
+    if next - longitude > gap
+      gap = next - longitude
+      center = (next + longitude) / 2 - 180
+  center
+
+const cache = new WeakMap()
+
+export seriesLocationMap := (series) ->
+  if cache.has(series)
+    return cache.get(series)
+
+  points := new Map()
+  for edition of series.editions
+    for place of splitLocations(edition.location)
+      match := locationCoordinates(place)
+      if !match
+        continue
+      [longitude, latitude, label] := match
+      key := `${longitude},${latitude}`
+      if !points.has(key)
+        points.set(key, {label, coordinates: [longitude, latitude], editions: new Set()})
+      points.get(key).editions.add(edition)
+
+  markers := [...points.values()]
+  if !markers.length
+    cache.set(series, null)
+    return null
+
+  coordinates := markers.map((marker) => marker.coordinates)
+  projection := geoNaturalEarth1().rotate([-centerLongitude(coordinates), 0]).scale(1).translate([0, 0])
+  projected := coordinates.map((coordinates) => projection(coordinates))
+  xs := projected.map(([x]) => x)
+  ys := projected.map(([, y]) => y)
+  [left, right] := [Math.min(...xs), Math.max(...xs)]
+  [top, bottom] := [Math.min(...ys), Math.max(...ys)]
+  padding := 32
+  scale := Math.min((width - 2 * padding) / (right - left), (height - 2 * padding) / (bottom - top), 2400)
+  projection.scale(scale)
+    .translate([(width - scale * (left + right)) / 2, (height - scale * (top + bottom)) / 2])
+    .clipExtent([[0, 0], [width, height]])
+  path := geoPath(projection).digits(1)
+  {land, borders} := scale < 420 ? overview : detailed
+  map := {
+    width, height
+    background: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}"><path fill="#fff" opacity=".5" d="${path(land) ?? ''}"/><path fill="none" stroke="#fff" stroke-width=".7" d="${path(borders) ?? ''}"/></svg>`
+    markers: markers.map((marker) => ({...marker, position: projection(marker.coordinates)}))
+  }
+  cache.set(series, map)
+  map
