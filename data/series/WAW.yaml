@@ -1,0 +1,1450 @@
+id: WAW
+acronym: WAW
+title: Workshop on Modelling and Mining Networks
+topics:
+  - algorithms
+  - graphs
+links:
+  - type: website
+    url: https://math.torontomu.ca/waw2026/organization.html
+    label: Series website
+editions:
+  2002:
+    title: 1st Workshop on Algorithms and Models for the Web-Graph
+    when:
+      start: 2002-11-16
+      end: 2002-11-16
+    location: Vancouver, British Columbia, Canada
+    links:
+      - type: website
+        url: https://ieee-focs.org/focs2002/waw/waw.html
+      - type: source
+        url: https://ieee-focs.org/focs2002/focs-schedule.html
+        label: FOCS schedule
+      - type: source
+        url: https://ieee-focs.org/focs2002/waw/waw-cfp.html
+        label: Conference call for papers and program committee
+    committees:
+      program:
+        - name: Bela Bollobas
+          affiliation: Memphis and Cambridge
+        - name: Andrei Broder
+          affiliation: IBM T. J. Watson
+          role: chair
+        - name: Guido Caldarelli
+          affiliation: U. di Roma
+        - name: Fan Chung Graham
+          affiliation: UC San Diego
+        - name: Alan Frieze
+          affiliation: CMU
+        - name: Lee Giles
+          affiliation: Penn. State
+        - name: Jon Kleinberg
+          affiliation: Cornell
+        - name: Ravi Kumar
+          affiliation: IBM Almaden
+        - name: Michael Mitzenmacher
+          affiliation: Harvard
+        - name: Christos Papadimitriou
+          affiliation: UC Berkeley
+        - name: Prabhakar Raghavan
+          affiliation: Verity Inc.
+        - name: Andrew Tomkins
+          affiliation: IBM Almaden
+        - name: Eli Upfal
+          affiliation: Brown
+    relationships:
+      - type: before
+        series: FOCS
+        edition: 2002
+  2003:
+    title: 2nd Workshop on Algorithms and Models for the Web-Graph
+    when:
+      start: 2003-05-20
+      end: 2003-05-20
+    location: Budapest, Hungary
+    links:
+      - type: website
+        url: https://web.archive.org/web/20050305090306/http://www.almaden.ibm.com/cs/people/ravi/waw2003/waw2003-cfp.html
+    committees:
+      program:
+        - name: Lada Adamic
+          affiliation: HP Labs
+        - name: Ricardo Baeza-Yates
+          affiliation: University of Chile
+        - name: Bela Bollobas
+          affiliation: Memphis and Cambridge
+          role: cochair
+        - name: Andrei Broder
+          affiliation: IBM Research
+          role: cochair
+        - name: Guido Caldarelli
+          affiliation: University of Rome
+        - name: Jennifer Chayes
+          affiliation: Microsoft Research
+        - name: Gary Flake
+          affiliation: Overture
+        - name: Monika Henzinger
+          affiliation: Google
+        - name: Ravi Kumar
+          affiliation: IBM Almaden
+        - name: Stefano Leonardi
+          affiliation: University of Rome
+        - name: Rajan Lukose
+          affiliation: HP Labs
+        - name: Michael Mitzenmacher
+          affiliation: Harvard
+        - name: Marc Najork
+          affiliation: Microsoft Research
+        - name: Prabhakar Raghavan
+          affiliation: Verity Inc.
+          role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2003-03-15
+        deliverable: abstract
+      - milestone: notification
+        at: 2003-03-28
+      - milestone: camera-ready
+        at: 2003-04-11
+    relationships:
+      - type: concurrent-with
+        series: WWW
+        edition: 2003
+  2004:
+    when:
+      start: 2004-10-16
+      end: 2004-10-16
+    location: Rome, Italy
+    title: 3rd Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: http://ieee-focs.org/focs2004/waw2004/waw2004.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b101552
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-30216-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 31
+          accepted: 14
+    committees:
+      program:
+        - name: Dimitris Achlioptas
+          affiliation: Microsoft Research
+        - name: Lada Adamic
+          affiliation: HP Labs
+        - name: Jennifer Chayes
+          affiliation: Microsoft Research
+        - name: Fan Chung Graham
+          affiliation: UC San Diego
+        - name: Taher Haveliwala
+          affiliation: Stanford University and Google
+        - name: Elias Koutsoupias
+          affiliation: Univ. of Athens
+        - name: Ronny Lempel
+          affiliation: IBM Research
+        - name: Stefano Leonardi
+          affiliation: Univ. of Rome “La Sapienza”
+          role: chair
+        - name: Mark Manasse
+          affiliation: Microsoft Research
+        - name: Kevin McCurley
+          affiliation: IBM Research
+        - name: Dragomir Radev
+          affiliation: Univ. of Michigan
+        - name: Sridhar Rajagopalan
+          affiliation: IBM Research
+        - name: Oliver Riordan
+          affiliation: Cambridge University
+        - name: D. Sivakumar
+          affiliation: IBM Research
+        - name: Panayotis Tsaparas
+          affiliation: Univ. of Helsinki
+        - name: Eli Upfal
+          affiliation: Brown University
+        - name: Alessandro Vespignani
+          affiliation: Univ. of Paris Sud
+  2006:
+    when:
+      start: 2006-11-30
+      end: 2006-12-01
+    location: Banff, AB, Canada
+    title: 4th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://www.mathstat.dal.ca/~waw2006/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-78808-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-78808-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 28
+          accepted: 12
+        notes:
+          - The program committee selected 12 submitted abstracts for contributed talks and 12 for posters. Three posters were subsequently invited to submit papers to the proceedings.
+    committees:
+      organizing:
+        - name: William Aiello
+          affiliation: University of British Columbia
+        - name: Andrei Broder
+          affiliation: Yahoo! Inc.
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University
+        - name: Evangelos Milios
+          affiliation: Dalhousie University
+  2007:
+    when:
+      start: 2007-12-11
+      end: 2007-12-12
+    location: San Diego, CA, USA
+    title: 5th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://mathweb.ucsd.edu/~wawnwine/waw2007/GeneralInfo.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-77004-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-77004-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 18
+        notes:
+          - The proceedings contained 13 full papers and five short papers.
+    committees:
+      program:
+        - name: Dimitris Achlioptas
+          affiliation: University of California, Santa Cruz, USA
+        - name: Colin Cooper
+          affiliation: King’s College London, UK
+        - name: Anthony Bonato
+          affiliation: Wilfrid Laurier University, Canada
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Michael Goodrich
+          affiliation: University of California, Irvine, USA
+        - name: Fan Chung Graham
+          affiliation: University of California, San Diego, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Tara Javidi
+          affiliation: University of California, San Diego, USA
+        - name: Ravi Kumar
+          affiliation: Yahoo! Research, USA
+        - name: Kevin Lang
+          affiliation: Yahoo! Research, USA
+        - name: Stefano Leonardi
+          affiliation: Università di Roma, Italy
+        - name: Lincoln Lu
+          affiliation: University of South Carolina, USA
+        - name: Milena Mihail
+          affiliation: Georgia Institute of Technology, USA
+        - name: Michael Mitzenmacher
+          affiliation: Harvard University, USA
+        - name: Muthu Muthukrishnan
+          affiliation: Rutgers University and Google Inc., USA
+        - name: Joel Spencer
+          affiliation: New York University, USA
+        - name: Walter Willinger
+          affiliation: AT&T Research, USA
+      organizing:
+        - name: Andrei Broder
+          affiliation: Yahoo! Research
+        - name: Fan Chung Graham
+          affiliation: University of California, San Diego
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University
+        - name: Tara Javidi
+          affiliation: University of California, San Diego
+        - name: Lincoln Lu
+          affiliation: University of South Carolina
+  2009:
+    when:
+      start: 2009-02-12
+      end: 2009-02-13
+    location: Barcelona, Spain
+    title: 6th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://web.archive.org/web/20090222044457/http://waw2009.ewi.utwente.nl/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-95995-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-95995-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 14
+    committees:
+      program:
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Guido Caldarelli
+          affiliation: Centre Statistical Mechanics and Complexity CNR-INFM, Italy
+        - name: Fan Chung Graham
+          affiliation: University of California, San Diego, USA
+        - name: Vladimir Dobrynin
+          affiliation: St. Petersburg State University, Russia
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Ravi Kumar
+          affiliation: Yahoo! Research, USA
+        - name: Amy N. Langville
+          affiliation: College of Charleston, USA
+        - name: Stefano Leonardi
+          affiliation: Sapienza University of Rome, Italy
+        - name: David Liben-Nowell
+          affiliation: Carleton College, USA
+        - name: Mark Manasse
+          affiliation: Microsoft Research, USA
+        - name: Kevin McCurley
+          affiliation: Google Inc., USA
+        - name: Igor Nekrestyanov
+          affiliation: St. Petersburg State University, Russia
+        - name: Remco van der Hofstad
+          affiliation: TU Eindhoven, The Netherlands
+        - name: Laurent Viennot
+          affiliation: INRIA, France
+        - name: Sebastiano Vigna
+          affiliation: University of Milan, Italy
+        - name: Dorothea Wagner
+          affiliation: Karlsruhe University, Germany
+        - name: Walter Willinger
+          affiliation: AT&T Research, USA
+        - name: Alexander Zelikovsky
+          affiliation: Georgia State University, USA
+  2010:
+    when:
+      start: 2010-12-13
+      end: 2010-12-14
+    location: Stanford, CA, USA
+    title: 7th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://web.archive.org/web/20101206091127/http://www.stanford.edu/group/waw/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-18009-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-18009-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 19
+          accepted: 13
+    committees:
+      program:
+        - name: Lars Backstrom
+          affiliation: Facebook
+        - name: Tanya Berger-Wolf
+          affiliation: University of Illinois, Chicago
+        - name: Anthony Bonato
+          affiliation: Ryerson University
+        - name: Anirban Dasgupta
+          affiliation: Yahoo! Labs
+        - name: Luca de Alfaro
+          affiliation: Google and University of California, Santa Cruz
+        - name: Abraham Flaxman
+          affiliation: University of Washington
+        - name: Ashish Goel
+          affiliation: Stanford University and Twitter
+        - name: David Kempe
+          affiliation: University of Southern California
+        - name: Jure Leskovec
+          affiliation: Stanford University
+        - name: Lincoln Lu
+          affiliation: University of South Carolina
+        - name: Frank McSherry
+          affiliation: Microsoft Research
+        - name: Jennifer Neville
+          affiliation: Purdue University
+        - name: Alessandro Panconesi
+          affiliation: Sapienza University, Rome
+        - name: Amin Saberi
+          affiliation: Stanford University
+        - name: Yinyu Ye
+          affiliation: Stanford University
+  2011:
+    when:
+      start: 2011-05-27
+      end: 2011-05-29
+    location: Atlanta, GA, USA
+    title: 8th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://web.archive.org/web/20110425030653/http://waw2011.math.wvu.edu/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-21286-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-21286-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 19
+          accepted: 10
+    committees:
+      program:
+        - name: Dimitris Achlioptas
+          affiliation: UC Santa Cruz, USA
+        - name: Luca de Alfaro
+          affiliation: Google and University of California Santa Cruz, USA
+        - name: Tanya Berger-Wolf
+          affiliation: University of Illinois, USA
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Christian Borgs
+          affiliation: Microsoft Research, USA
+        - name: Andrei Broder
+          affiliation: Yahoo! Research, USA
+        - name: Jennifer Tour Chayes
+          affiliation: Microsoft Research, USA
+        - name: Colin Cooper
+          affiliation: King’s College, UK
+        - name: Anirban Dasgupta
+          affiliation: Yahoo! Research, USA
+        - name: Alessandro Flammini
+          affiliation: Indiana University, USA
+        - name: Abraham Flaxman
+          affiliation: University of Washington, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Michael Goodrich
+          affiliation: UC Irvine, USA
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA
+        - name: Adam Henry
+          affiliation: West Virginia University, USA
+        - name: Paul Horn
+          affiliation: Emory University, USA
+        - name: Kevin Lang
+          affiliation: Yahoo! Research, USA
+        - name: Silvio Lattanzi
+          affiliation: Google, USA
+        - name: Stefano Leonardi
+          affiliation: Sapienza, University of Rome, Italy
+        - name: Jure Leskovec
+          affiliation: Stanford University, USA
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Lincoln Lu
+          affiliation: University of South Carolina, USA
+        - name: Milena Mihail
+          affiliation: Georgia Tech, USA
+        - name: Michael Mitzenmacher
+          affiliation: Harvard University, USA
+        - name: Muthu Muthukrishnan
+          affiliation: Rutgers University, USA
+        - name: Alessandro Panconesi
+          affiliation: Sapienza, University of Rome, Italy
+        - name: Josep M. Pujol
+          affiliation: Telefonica Research, Spain
+        - name: D. Sivakumar
+          affiliation: Yahoo! Research, USA
+        - name: Joel Spencer
+          affiliation: NYU, USA
+  2012:
+    when:
+      start: 2012-06-22
+      end: 2012-06-23
+    location: Halifax, NS, Canada
+    title: 9th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://web.archive.org/web/20150912084430/https://www.mathstat.dal.ca/~mominis/WAW2012/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-30541-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-30541-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 13
+  2013:
+    when:
+      start: 2013-12-14
+      end: 2013-12-15
+    location: Cambridge, MA, USA
+    title: 10th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://math.ryerson.ca/waw2013/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-03536-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-03536-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 17
+    committees:
+      program:
+        - name: Dimitris Achlioptas
+          affiliation: UC Santa Cruz, USA
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Paolo Boldi
+          affiliation: University of Milano, Italy
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Milan Bradonjic
+          affiliation: Bell Laboratories, USA
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA
+        - name: Colin Cooper
+          affiliation: King’s College, UK
+        - name: Anirban Dasgupta
+          affiliation: Yahoo! Research
+        - name: Luca de Alfaro
+          affiliation: UC Santa Cruz, USA
+        - name: Raissa D’Souza
+          affiliation: UC Davis, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: David Gleich
+          affiliation: Purdue University, USA
+        - name: Adam Henry
+          affiliation: University of Arizona, USA
+        - name: Paul Horn
+          affiliation: Harvard University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Ravi Kumar
+          affiliation: Google Research
+        - name: Stefano Leonardi
+          affiliation: University of Rome, Italy
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Michael Mitzenmacher
+          affiliation: Harvard University, USA
+        - name: Peter Morters
+          affiliation: University of Bath, UK
+        - name: Mariana Olvera-Cravioto
+          affiliation: Columbia University, USA
+        - name: Allon Percus
+          affiliation: Claremont Graduate University, USA
+        - name: Pawel Pralat
+          affiliation: Ryerson University, Canada
+        - name: D. Sivakumar
+          affiliation: Google Research
+        - name: Stephen Young
+          affiliation: University of Louisville, USA
+  2014:
+    when:
+      start: 2014-12-17
+      end: 2014-12-18
+    location: Beijing, China
+    title: 11th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://math.ryerson.ca/waw2014/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-13123-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-13123-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 12
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Ayse Bener
+          affiliation: Ryerson University, Canada
+        - name: Paolo Boldi
+          affiliation: University of Milano, Italy
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Milan Bradonjic
+          affiliation: Bell Laboratories, USA
+        - name: Fan Chung Graham
+          affiliation: University of California, San Diego, USA
+        - name: Collin Cooper
+          affiliation: King’s College London, UK
+        - name: Artur Czumaj
+          affiliation: University of Warwick, UK
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: David Gleich
+          affiliation: Purdue University, USA
+        - name: Adam Henry
+          affiliation: University of Arizona, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Evangelos Kranakis
+          affiliation: Carleton University, Canada
+        - name: Ravi Kumar
+          affiliation: Google, USA
+        - name: Stefano Leonardi
+          affiliation: Sapienza University of Rome, Italy
+        - name: Marek Lipczak
+          affiliation: Dalhousie University, Canada
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Linyuan Lu
+          affiliation: University of South Carolina, USA
+        - name: Michael Mahoney
+          affiliation: UC Berkeley, USA
+        - name: Oliver Mason
+          affiliation: NUI Maynooth, Ireland
+        - name: Dieter Mitsche
+          affiliation: Universit ́e de Nice Sophia-Antipolis, France
+        - name: Peter Morters
+          affiliation: University of Bath, UK
+        - name: Tobias Mueller
+          affiliation: Utrecht University, The Netherlands
+        - name: JP Onnela
+          affiliation: Harvard University, USA
+        - name: Liudmila Ostroumova
+          affiliation: Yandex, Russia
+        - name: Pan Peng
+          affiliation: TU Dortmund, Germany
+        - name: Paweł Prałat
+          affiliation: Ryerson University, Canada
+        - name: Stephen Young
+          affiliation: University of Louisville, USA
+  2015:
+    when:
+      start: 2015-12-10
+      end: 2015-12-11
+    location: Eindhoven, The Netherlands
+    title: 12th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://www.cs.purdue.edu/waw2015/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-26784-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-26784-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 24
+          accepted: 15
+    committees:
+      program:
+        - name: Konstantin Avrachenkov
+          affiliation: Inria Sophia Antipolis, France
+        - name: Paolo Boldi
+          affiliation: Università degli Studi di Milano, Italy
+        - name: Anthony Bonato
+          affiliation: Ryerson University, USA
+        - name: Colin Cooper
+          affiliation: King’s College London, UK
+        - name: Debora Donato
+          affiliation: StumbleUpon Inc., USA
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: David F. Gleich
+          affiliation: Purdue University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Júlia Komjáthy
+          affiliation: Eindhoven University of Technology, The Netherlands
+        - name: Evangelos Kranakis
+          affiliation: Carleton University, Canada
+        - name: Gábor Kun
+          affiliation: Eötvös Loránd University, Hungary
+        - name: Silvio Lattanzi
+          affiliation: Google, New York, USA
+        - name: Marc Lelarge
+          affiliation: Inria-ENS, France
+        - name: Stefano Leonardi
+          affiliation: University of Rome La Sapienza, Italy
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Oliver Mason
+          affiliation: National University of Ireland, Maynooth, Ireland
+        - name: Tobias Mueller
+          affiliation: Utrecht University, The Netherlands
+        - name: Animesh Mukherjee
+          affiliation: Indian Institute of Technology, Kharagpur, India
+        - name: Peter Mörters
+          affiliation: University of Bath, UK
+        - name: Mariana Olvera-Cravioto
+          affiliation: Columbia University, NY, USA
+        - name: Liudmila Ostroumova
+          affiliation: Yandex, Russia Prokhorenkova
+        - name: Pan Peng
+          affiliation: TU Dortmund, Germany
+        - name: Mason Porter
+          affiliation: University of Oxford, UK
+        - name: Paweł Prałat
+          affiliation: Ryerson University, USA
+        - name: Sergei Vassilvitskii
+          affiliation: Google, New York, USA
+        - name: Yana Volkovich
+          affiliation: Barcelona Media – Innovation Centre, Spain
+        - name: Stephen J. Young
+          affiliation: University of California, San Diego, USA
+  2016:
+    when:
+      start: 2016-12-14
+      end: 2016-12-15
+    location: Montreal, Canada
+    title: 13th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://math.ryerson.ca/waw2016/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-49787-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-49787-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 13
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Milan Bradonjic
+          affiliation: Bell Laboratories, USA
+        - name: Michael Brautbar
+          affiliation: Toast, Inc., USA
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA
+        - name: Collin Cooper
+          affiliation: King’s College London, UK
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: David Gleich
+          affiliation: Purdue University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Julia Komjathy
+          affiliation: Eindhoven University of Technology, The Netherlands
+        - name: Ravi Kumar
+          affiliation: Google, USA
+        - name: Silvio Lattanzi
+          affiliation: Google, USA
+        - name: Marc Lelarge
+          affiliation: Inria, France
+        - name: Stefano Leonardi
+          affiliation: Sapienza University of Rome, Italy
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Michael Mahoney
+          affiliation: UC Berkeley, USA
+        - name: Dieter Mitsche
+          affiliation: University of Nice Sophia-Antipolis, France
+        - name: Peter Morters
+          affiliation: University of Bath, UK
+        - name: Tobias Mueller
+          affiliation: Utrecht University, The Netherlands
+        - name: Liudmila Ostroumova
+          affiliation: Yandex, Russia
+        - name: Pan Peng
+          affiliation: TU Dortmund, Germany
+        - name: Xavier Perez-Gimenez
+          affiliation: University of Nebraska-Lincoln, USA
+        - name: Paweł Prałat
+          affiliation: Ryerson University, Canada
+        - name: Yana Volkovich
+          affiliation: AppNexus, USA
+        - name: Stephen Young
+          affiliation: Pacific Northwest National Laboratory, USA
+  2017:
+    when:
+      start: 2017-06-15
+      end: 2017-06-16
+    location: Toronto, Canada
+    title: 14th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://math.ryerson.ca/waw2017/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-67810-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-67810-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 7
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Milan Bradonjic
+          affiliation: Bell Laboratories
+        - name: Michael Brautbar
+          affiliation: Toast, Inc.
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA King’s College London, UK
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Aristides Gionis
+          affiliation: Aalto University, Finland
+        - name: David Gleich
+          affiliation: Purdue University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Julia Komjathy
+          affiliation: Eindhoven University of Technology, The Netherlands
+        - name: Ravi Kumar
+          affiliation: Google
+        - name: Silvio Lattanzi
+          affiliation: Google
+        - name: Stefano Leonardi
+          affiliation: Sapienza University of Rome, Italy
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Michael Mahoney
+          affiliation: UC Berkeley, USA
+        - name: Oliver Mason
+          affiliation: NUI Maynooth, Ireland Université de Nice Sophia-Antipolis, France
+        - name: Peter Morters
+          affiliation: University of Bath, UK
+        - name: Tobias Mueller
+          affiliation: Utrecht University, The Netherlands
+        - name: Liudmila Ostroumova
+          affiliation: Yandex
+        - name: Pan Peng
+          affiliation: TU Dortmund, Germany
+        - name: Xavier Perez-Gimenez
+          affiliation: University of Nebraska-Lincoln, USA
+        - name: Pawel Pralat
+          affiliation: Ryerson University, Canada
+        - name: Yana Volkovich
+          affiliation: AppNexus
+        - name: Stephen Young
+          affiliation: Pacific Northwest National Laboratory, USA
+  2018:
+    when:
+      start: 2018-05-17
+      end: 2018-05-18
+    location: Moscow, Russia
+    title: 15th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://math.ryerson.ca/waw2018/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-92871-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-92871-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 11
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Milan Bradonjic
+          affiliation: Bell, USA
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA King’s College London, UK
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Aristides Gionis
+          affiliation: Aalto University, Finland
+        - name: David Gleich
+          affiliation: Purdue University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Bogumil Kaminski
+          affiliation: Warsaw School of Economics, Poland
+        - name: Ravi Kumar
+          affiliation: Google Research, USA
+        - name: Silvio Lattanzi
+          affiliation: Google Research, USA
+        - name: Marc Lelarge
+          affiliation: Inria, France
+        - name: Stefano Leonardi
+          affiliation: Sapienza University of Rome, Italy
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Michael Mahoney
+          affiliation: UC Berkeley, USA
+        - name: Oliver Mason
+          affiliation: NUI Maynooth, Ireland
+        - name: Dieter Mitsche
+          affiliation: Université de Nice Sophia-Antipolis, France
+        - name: Peter Morters
+          affiliation: University of Bath, UK
+        - name: Tobias Mueller
+          affiliation: Utrecht University, The Netherlands
+        - name: Liudmila Ostroumova
+          affiliation: Yandex, Russia
+        - name: Pan Peng
+          affiliation: TU Dortmund, Germany
+        - name: Xavier Perez-Gimenez
+          affiliation: University of Nebraska-Lincoln, USA
+        - name: Pawel Pralat
+          affiliation: Ryerson University, Canada
+        - name: Yana Volkovich
+          affiliation: AppNexus, USA
+        - name: Stephen Young
+          affiliation: Pacific Northwest National Laboratory, USA
+  2019:
+    when:
+      start: 2019-07-06
+      end: 2019-07-07
+    location: Brisbane, QLD, Australia
+    title: 16th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://math.ryerson.ca/waw2019/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-25070-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-25070-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 9
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Milan Bradonjic
+          affiliation: Bell Laboratories, USA
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA King’s College London, UK
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: David Gleich
+          affiliation: Purdue University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Bogumil Kaminski
+          affiliation: Warsaw School of Economics, Poland
+        - name: Ravi Kumar
+          affiliation: Google, USA
+        - name: Marc Lelarge
+          affiliation: Inria, France
+        - name: Stefano Leonardi
+          affiliation: Sapienza University of Rome, Italy
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Michael Mahoney
+          affiliation: UC Berkeley, USA
+        - name: Oliver Mason
+          affiliation: NUI Maynooth, Ireland
+        - name: Peter Morters
+          affiliation: University of Bath, UK
+        - name: Tobias Mueller
+          affiliation: Utrecht University, The Netherlands
+        - name: Liudmila Ostroumova
+          affiliation: Yandex, Russia
+        - name: Pan Peng
+          affiliation: TU Dortmund, Germany
+        - name: Xavier Perez-Gimenez
+          affiliation: University of Nebraska-Lincoln, USA
+        - name: Pawel Pralat
+          affiliation: Ryerson University, Canada
+        - name: Vittorio Scarano
+          affiliation: University of Salerno, Italy
+        - name: Przemyslaw Szufel
+          affiliation: SGH Warsaw School of Economics, Poland
+        - name: Yana Volkovich
+          affiliation: AppNexus, USA
+        - name: Nan Ye
+          affiliation: The University of Queensland, Australia
+        - name: Stephen Young
+          affiliation: Pacific Northwest National Laboratory, USA
+  2020:
+    when:
+      start: 2020-09-21
+      end: 2020-09-22
+    location: Online (organized from Warsaw, Poland)
+    title: 17th Workshop on Algorithms and Models for the Web-Graph
+    links:
+      - type: website
+        url: https://math.ryerson.ca/waw2020/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-48478-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-48478-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 12
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Mindaugas Bloznelis
+          affiliation: Vilnius University, Lithuania
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Ryerson University, Canada
+        - name: Milan Bradonjic
+          affiliation: Apprentice.io, USA
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA King’s College London, UK
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada Pacific Northwest National Laboratory, USA
+        - name: Bogumil Kaminski
+          affiliation: SGH Warsaw School of Economics, Poland
+        - name: Ravi Kumar
+          affiliation: Google, USA
+        - name: Marc Lelarge
+          affiliation: Inria, France
+        - name: Stefano Leonardi
+          affiliation: Sapienza University of Rome, Italy
+        - name: Lasse Leskela
+          affiliation: Aalto University, Finland
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Michael Mahoney
+          affiliation: UC Berkeley, USA
+        - name: Dieter Mitsche
+          affiliation: The Camille Jordan Institute, France
+        - name: Peter Morters
+          affiliation: University of Bath, UK
+        - name: Tobias Muller
+          affiliation: Groningen University, The Netherlands
+        - name: Mariana Olvera-Cravioto
+          affiliation: University of North Carolina at Chapel Hill, USA
+        - name: Liudmila Ostroumova
+          affiliation: Yandex, Russia
+        - name: Pan Peng
+          affiliation: TU Dortmund, Germany
+        - name: Xavier Perez-Gimenez
+          affiliation: University of Nebraska-Lincoln, USA
+        - name: Pawel Pralat
+          affiliation: Ryerson University, Canada
+        - name: Andrei Raigorodskii
+          affiliation: Yandex, Russia
+        - name: Katarzyna Rybarczyk
+          affiliation: Adam Mickiewicz University, Poland
+        - name: Vittorio Scarano
+          affiliation: University of Salerno, Italy
+        - name: Przemyslaw Szufel
+          affiliation: SGH Warsaw School of Economics, Poland
+        - name: Francois Theberge
+          affiliation: Tutte Institute for Mathematics and Computing, Canada
+        - name: Yana Volkovich
+          affiliation: AppNexus, USA
+        - name: Nan Ye
+          affiliation: The University of Queensland, Australia
+        - name: Stephen Young
+          affiliation: Pacific Northwest National Laboratory, USA
+  2023:
+    when:
+      start: 2023-05-23
+      end: 2023-05-26
+    location: Toronto, ON, Canada
+    title: 18th Workshop on Algorithms and Models for the Web Graph
+    links:
+      - type: website
+        url: https://math.ryerson.ca/waw2023/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-32296-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-32296-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 12
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Mindaugas Bloznelis
+          affiliation: Vilnius University, Lithuania
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Toronto Metropolitan University, Canada
+        - name: Ulrik Brandes
+          affiliation: ETH Zürich, Switzerland
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA
+        - name: Collin Cooper
+          affiliation: King’s College London, UK
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Cliff Joslyn
+          affiliation: Pacific Northwest National Laboratory, USA
+        - name: Ravi Kumar
+          affiliation: Google, USA
+        - name: Lasse Leskela
+          affiliation: Aalto University, Finland
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Oliver Mason
+          affiliation: NUI Maynooth, Ireland
+        - name: Paweł Misiorek
+          affiliation: Poznan University of Technology, Poland
+        - name: Dieter Mitsche
+          affiliation: Université de Nice Sophia-Antipolis, France
+        - name: Peter Morters
+          affiliation: University of Cologne, Germany
+        - name: Tobias Mueller
+          affiliation: Groningen University, The Netherlands
+        - name: Mariana Olvera-Cravioto
+          affiliation: University of North Carolina at Chapel Hill, USA
+        - name: Pan Peng
+          affiliation: University of Science and Technology of China, China
+        - name: Xavier Perez-Gimenez
+          affiliation: University of Nebraska-Lincoln, USA
+        - name: Paweł Prałat
+          affiliation: Toronto Metropolitan University, Canada
+        - name: Katarzyna Rybarczyk
+          affiliation: Adam Mickiewicz University, Poland
+        - name: Vittorio Scarano
+          affiliation: University of Salerno, Italy
+        - name: Przemysław Szufel
+          affiliation: SGH Warsaw School of Economics, Poland
+        - name: François Théberge
+          affiliation: Tutte Institute for Mathematics and Computing, Canada
+        - name: Yana Volkovich
+          affiliation: Microsoft, USA
+        - name: Nan Ye
+          affiliation: University of Queensland, Australia
+        - name: Stephen Young
+          affiliation: Pacific Northwest National Laboratory, USA
+  2024:
+    when:
+      start: 2024-06-03
+      end: 2024-06-06
+    location: Warsaw, Poland
+    title: 19th Workshop on Modelling and Mining Networks
+    links:
+      - type: website
+        url: https://math.ryerson.ca/waw2024/index.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-59205-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-59205-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 12
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Leman Akoglu
+          affiliation: Carnegie Mellon University, USA
+        - name: Mindaugas Bloznelis
+          affiliation: Vilnius University, Lithuania
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Toronto Metropolitan University, Canada
+        - name: Ulrik Brandes
+          affiliation: ETH Zürich, Switzerland
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA
+        - name: Collin Cooper
+          affiliation: King’s College London, UK Canada
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Cliff Joslyn
+          affiliation: Pacific Northwest National Laboratory, USA
+        - name: Julia Komjathy
+          affiliation: Delft University of Technology, The Netherlands
+        - name: Ravi Kumar
+          affiliation: Google, USA
+        - name: Nicolas Landry
+          affiliation: University of Vermont, USA
+        - name: Marc Lelarge
+          affiliation: Inria, France
+        - name: Lasse Leskela
+          affiliation: Aalto University, Finland
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Oliver Mason
+          affiliation: NUI Maynooth, Ireland
+        - name: Paweł Misiorek
+          affiliation: Pozna ́n University of Technology, Poland
+        - name: Dieter Mitsche
+          affiliation: Universitat Politecnica de Catalunya, Spain
+        - name: Peter Morters
+          affiliation: University of Cologne, Germany
+        - name: Tobias Müller
+          affiliation: Groningen University, The Netherlands
+        - name: Mariana Olvera-Cravioto
+          affiliation: University of North Carolina at Chapel Hill, USA
+        - name: Pan Peng
+          affiliation: University of Science and Technology of China, China
+        - name: Xavier Perez-Gimenez
+          affiliation: University of Nebraska-Lincoln, USA
+        - name: Paweł Prałat
+          affiliation: Toronto Metropolitan University, Canada
+        - name: Katarzyna Rybarczyk
+          affiliation: Adam Mickiewicz University, Poland
+        - name: Przemysław Szufel
+          affiliation: SGH Warsaw School of Economics, Poland
+        - name: François Théberge
+          affiliation: Tutte Institute for Mathematics and Computing, Canada
+        - name: Remco van der Hofstad
+          affiliation: Eindhoven University of Technology, The Netherlands
+        - name: Yana Volkovich
+          affiliation: Microsoft, USA
+        - name: Stephen Young
+          affiliation: Pacific Northwest National Laboratory, USA
+        - name: Yue Zhao
+          affiliation: University of Southern California, USA
+  2025:
+    when:
+      start: 2025-06-30
+      end: 2025-07-03
+    location: Vilnius, Lithuania
+    title: 20th Workshop on Modelling and Mining Networks
+    links:
+      - type: website
+        url: https://math.torontomu.ca/waw2025/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-92898-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-92898-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 13
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: Inria, France
+        - name: Leman Akoglu
+          affiliation: Carnegie Mellon University, USA
+        - name: Mindaugas Bloznelis
+          affiliation: Vilnius University, Lithuania
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Toronto Metropolitan University, Canada Wrocław University of Science and Technology,
+        - name: Piotr Brodka
+          affiliation: Poland
+        - name: Hocine Cherifi
+          affiliation: University of Burgundy, France
+        - name: Fan Chung Graham
+          affiliation: UC San Diego, USA
+        - name: Collin Cooper
+          affiliation: King’s College London, UK
+        - name: Megan Dewar
+          affiliation: Tutte Institute for Mathematics and Computing, Canada
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University, Canada
+        - name: Cliff Joslyn
+          affiliation: Pacific Northwest National Laboratory, USA
+        - name: Bogumił Kamiński
+          affiliation: SGH Warsaw School of Economics, Poland
+        - name: Julia Komjathy
+          affiliation: Delft University of Technology, The Netherlands
+        - name: Ravi Kumar
+          affiliation: Google, USA
+        - name: Nicolas Landry
+          affiliation: University of Vermont, USA
+        - name: Marc Lelarge
+          affiliation: Inria, France
+        - name: Lasse Leskela
+          affiliation: Aalto University, Finland
+        - name: Nelly Litvak
+          affiliation: University of Twente, The Netherlands
+        - name: Oliver Mason
+          affiliation: NUI Maynooth, Ireland
+        - name: Paweł Misiorek
+          affiliation: Poznań University of Technology, Poland
+        - name: Dieter Mitsche
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Peter Morters
+          affiliation: University of Cologne, Germany
+        - name: Tobias Mueller
+          affiliation: Groningen University, The Netherlands
+        - name: Mariana Olvera-Cravioto
+          affiliation: University of North Carolina at Chapel Hill, USA
+        - name: Pan Peng
+          affiliation: University of Science and Technology of China, China
+        - name: Xavier Perez-Gimenez
+          affiliation: University of Nebraska-Lincoln, USA
+        - name: Paweł Prałat
+          affiliation: Toronto Metropolitan University, Canada
+        - name: Katarzyna Rybarczyk
+          affiliation: Adam Mickiewicz University, Poland
+        - name: Clara Stegehuis
+          affiliation: University of Twente, The Netherlands
+        - name: Przemysław Szufel
+          affiliation: SGH Warsaw School of Economics, Poland
+        - name: François Théberge
+          affiliation: Tutte Institute for Mathematics and Computing, Canada
+        - name: Remco van der Hofstad
+          affiliation: Eindhoven University of Technology, The Netherlands
+        - name: Yana Volkovich
+          affiliation: Microsoft, USA
+        - name: Stephen Young
+          affiliation: Pacific Northwest National Laboratory, USA
+        - name: Yue Zhao
+          affiliation: University of Southern California, USA
+  2026:
+    when:
+      start: 2026-06-15
+      end: 2026-06-19
+    location: Toronto, ON, Canada
+    title: 21st Workshop on Modelling and Mining Networks
+    links:
+      - type: website
+        url: https://math.torontomu.ca/waw2026/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-032-27193-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-27193-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 7
+    committees:
+      program:
+        - name: Konstantin Avratchenkov
+          affiliation: INRIA,France
+        - name: Leman Akoglu
+          affiliation: Carnegie Mellon University,USA
+        - name: Mindaugas Bloznelis
+          affiliation: Vilnius University,Lithuania
+        - name: Paolo Boldi
+          affiliation: University of Milan, Italy
+        - name: Anthony Bonato
+          affiliation: Toronto Metropolitan University, Canada
+        - name: Ulrik Brandes
+          affiliation: ETH Zürich, Switzerland Wrocław University of Science and Technology,
+        - name: Piotr Bródka
+          affiliation: Poland
+        - name: Hocine Cherifi
+          affiliation: University of Burgundy, France
+        - name: Fan Chung Graham
+          affiliation: University of California San Diego, USA
+        - name: Colin Cooper
+          affiliation: King’s College London,UK
+        - name: Megan Dewar
+          affiliation: Tutte Institute for Mathematics and Computing,Canada
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University, USA
+        - name: Jeannette Janssen
+          affiliation: Dalhousie University,Canada
+        - name: Cliff Joslyn
+          affiliation: Pacific Northwest National Laboratory, USA
+        - name: Bogumił Kamiński
+          affiliation: SGH Warsaw School of Economics, Poland
+        - name: Fariba Karimi
+          affiliation: Graz University of Technology, Austria
+        - name: Julia Komjathy
+          affiliation: Delft University of Technology, The Netherlands
+        - name: Ravi Kumar
+          affiliation: Google, USA
+        - name: Nicolas Landry
+          affiliation: University of Virginia, USA
+        - name: Marc Lelarge
+          affiliation: INRIA, France
+        - name: Lasse Leskela
+          affiliation: Aalto University, Finland
+        - name: Nelly Litvak
+          affiliation: Eindhoven University of Technology, The Netherlands
+        - name: Oliver Mason
+          affiliation: Maynooth University, Ireland
+        - name: Paweł Misiorek
+          affiliation: Poznań University of Technology, Poland
+        - name: Dieter Mitsche
+          affiliation: Pontificia Universidad Católica de Chile, Chile
+        - name: Peter Morters
+          affiliation: University of Cologne, Germany
+        - name: Tobias Müller
+          affiliation: Groningen University, The Netherlands
+        - name: Mariana Olvera-Cravioto
+          affiliation: University of North Carolina at Chapel Hill, USA
+        - name: Pan Peng
+          affiliation: University of Science and Technology of China, China
+        - name: Xavier Perez-Gimenez
+          affiliation: University of Nebraska-Lincoln, USA
+        - name: Mason Porter
+          affiliation: University of California Los Angeles, USA
+        - name: Paweł Prałat
+          affiliation: Toronto Metropolitan University, Canada
+        - name: Katarzyna Rybarczyk
+          affiliation: Adam Mickiewicz University, Poland
+        - name: Fiona Skerman
+          affiliation: Uppsala University, Sweden
+        - name: Aaron Smith
+          affiliation: University of Ottawa, Canada
+        - name: Clara Stegehuis
+          affiliation: Twente Universty, The Netherlands
+        - name: Przemysław Szufel
+          affiliation: SGH Warsaw School of Economics, Poland
+        - name: François Théberge
+          affiliation: Tutte Institute for Mathematics and Computing, Canada
+        - name: Remco van der Hofstad
+          affiliation: Eindhoven University of Technology, The Netherlands
+        - name: Yana Volkovich
+          affiliation: Microsoft, USA
+        - name: Stephen Young
+          affiliation: Pacific Northwest National Laboratory, USA
+        - name: Yue Zhao
+          affiliation: University of Southern California, USA
+    deadlines:
+      - milestone: submission
+        at: 2026-02-01
+        deliverable: paper
+      - milestone: notification
+        at: 2026-03-01

@@ -16,6 +16,25 @@ editions:
       - type: source
         url: https://www.isc.meiji.ac.jp/~kokichis/personal/sugilist.html
         label: Kokichi Sugihara’s publications
+      - type: source
+        url: https://cccg.ca/proceedings/1989/Foreword.pdf
+        label: Proceedings foreword
+    plenary:
+      - name: Paul Erdős
+      - name: Joseph O’Rourke
+    counts:
+      submissions:
+        overall:
+          accepted: 49
+        notes:
+          - Counted the numbered abstracts in the proceedings archive.
+    committees:
+      program:
+        - name: David Avis
+        - name: Luc Devroye
+        - name: Hossam ElGindy
+        - name: Godfried Toussaint
+        - name: Sue Whitesides
   1990:
     title: 2nd Canadian Conference on Computational Geometry
     location: Ottawa, Ontario, Canada
@@ -28,9 +47,41 @@ editions:
       - type: source
         url: https://jeff.cs.mcgill.ca/~godfried/cv/professional.html
         label: Godfried Toussaint’s professional experience
+      - type: source
+        url: https://cccg.ca/proceedings/1990/Foreword.pdf
+        label: Proceedings foreword
+    plenary:
+      - name: Selim Akl
+        affiliation: Queen’s University
+      - name: Herbert Edelsbrunner
+        affiliation: University of Illinois at Urbana-Champaign
+      - name: Franco Preparata
+        affiliation: University of Illinois at Urbana-Champaign
+      - name: Godfried Toussaint
+        affiliation: McGill University
+    counts:
+      submissions:
+        overall:
+          accepted: 80
+    committees:
+      organizing:
+        - name: Jurek Czyzowicz
+          affiliation: Université du Québec à Hull
+        - name: Frank Dehne
+          affiliation: Carleton University
+        - name: Eduardo Rivera Campo
+          affiliation: Universidad Autónoma Metropolitana
+        - name: Jörg-Rüdiger Sack
+          affiliation: Carleton University
+        - name: Ivan Stojmenović
+          affiliation: University of Ottawa
+        - name: Godfried Toussaint
+          affiliation: McGill University
+        - name: Jorge Urrutia
+          affiliation: University of Ottawa
   1991:
     title: 3rd Canadian Conference on Computational Geometry
-    location: Burnaby, British Columbia, Canada
+    location: Simon Fraser University, Harbour Centre, Vancouver, British Columbia, Canada
     when:
       start: 1991-08-06
       end: 1991-08-10
@@ -40,6 +91,34 @@ editions:
       - type: source
         url: https://www.cs.miami.edu/home/vjm/vita.pdf
         label: Victor Milenkovic’s CV
+      - type: source
+        url: https://cccg.ca/proceedings/1991/Foreword.pdf
+        label: Proceedings foreword
+    plenary:
+      - name: David Avis
+        affiliation: McGill University
+      - name: Hiroshi Imai
+        affiliation: University of Tokyo
+      - name: Michael Fellows
+        affiliation: University of Victoria
+    counts:
+      submissions:
+        overall:
+          accepted: 59
+    committees:
+      organizing:
+        - name: Binay Bhattacharya
+          affiliation: Simon Fraser University
+        - name: Joseph Culberson
+          affiliation: University of Alberta
+        - name: Jurek Czyzowicz
+          affiliation: Université du Québec à Hull
+        - name: Michael Houle
+        - name: Mark Keil
+          affiliation: University of Saskatchewan
+        - name: Thomas Shermer
+          affiliation: Simon Fraser University
+          role: chair
   1992:
     title: 4th Canadian Conference on Computational Geometry
     location: St. John's, Newfoundland, Canada
@@ -52,6 +131,29 @@ editions:
       - type: source
         url: https://www.isc.meiji.ac.jp/~kokichis/personal/sugilist.html
         label: Kokichi Sugihara’s publications
+      - type: source
+        url: https://cccg.ca/proceedings/1992/Foreword.pdf
+        label: Proceedings foreword
+    counts:
+      submissions:
+        overall:
+          accepted: 60
+    committees:
+      program:
+        - name: Anna Lubiw
+          affiliation: University of Waterloo
+        - name: David Rappaport
+          affiliation: Queen’s University
+        - name: Jorge Urrutia
+          affiliation: University of Ottawa
+        - name: Sue Whitesides
+          affiliation: McGill University
+        - name: Derick Wood
+          affiliation: University of Western Ontario
+        - name: Cao An Wang
+          affiliation: Memorial University of Newfoundland
+    notes:
+      - The foreword describes a joint organizing and program committee.
   1993:
     title: 5th Canadian Conference on Computational Geometry
     location: Waterloo, Ontario, Canada
@@ -68,6 +170,22 @@ editions:
       - type: source
         url: https://www.gbv.de/dms/tib-ub-hannover/18441332X.pdf
         label: Proceedings front matter
+    committees:
+      organizing:
+        - name: David Avis
+          affiliation: McGill University
+        - name: Michael Dillencourt
+          affiliation: University of California, Irvine
+        - name: Hazel Everett
+          affiliation: Université du Québec à Montréal
+        - name: Anna Lubiw
+          affiliation: University of Waterloo
+          role: cochair
+        - name: Jörg-Rüdiger Sack
+          affiliation: Carleton University
+        - name: Jorge Urrutia
+          affiliation: University of Ottawa
+          role: cochair
   1994:
     title: 6th Canadian Conference on Computational Geometry
     location: Saskatoon, Saskatchewan, Canada
@@ -76,6 +194,11 @@ editions:
         overall:
           submitted: 61
           accepted: 55
+        breakdown:
+          - label: contributed abstracts in the proceedings
+            count: 65
+        notes:
+          - The advance program reported 61 submissions and 55 acceptances. The proceedings foreword reports 65 contributed abstracts.
     when:
       start: 1994-08-02
       end: 1994-08-06
@@ -85,6 +208,9 @@ editions:
       - type: source
         url: https://groups.google.com/g/info.theorynt/c/spRdjDyMThI
         label: Conference program announcement
+      - type: source
+        url: https://cccg.ca/proceedings/1994/Foreword.pdf
+        label: Proceedings foreword
     committees:
       program:
         - name: Binay Bhattacharya
@@ -113,16 +239,42 @@ editions:
       - type: source
         url: https://cgm.cs.mcgill.ca/~godfried/cv/proceedings.html
         label: Godfried Toussaint’s conference papers
+      - type: source
+        url: https://cccg.ca/proceedings/1995/Foreword.pdf
+        label: Proceedings foreword
     counts:
       submissions:
         overall:
-          accepted: 30
+          accepted: 50
     when:
       start: 1995-08-10
-      end: 1995-08-14
+      end: 1995-08-13
+    plenary:
+      - name: Barry Boots
+        affiliation: Wilfrid Laurier University
+      - name: Jack Snoeyink
+        affiliation: University of British Columbia
+    committees:
+      program:
+        - name: Jurek Czyzowicz
+          affiliation: Université du Québec à Hull
+        - name: Olivier Devillers
+          affiliation: INRIA Sophia Antipolis
+        - name: Hazel Everett
+          affiliation: Université du Québec à Montréal
+        - name: Christopher Gold
+          affiliation: Université Laval
+          role: conference chair
+        - name: Henk Meijer
+          affiliation: Queen’s University
+        - name: Jean-Marc Robert
+          affiliation: Université du Québec à Chicoutimi
+          role: chair
+        - name: Rephael Wenger
+          affiliation: Ohio State University
   1996:
     title: 8th Canadian Conference on Computational Geometry
-    location: Ottawa, Ontario, Canada
+    location: Carleton University, Ottawa, Ontario, Canada
     links:
       - type: website
         url: http://www.cccg.ca/proceedings/1996/
@@ -130,13 +282,40 @@ editions:
         url: https://dblp.org/rec/conf/cccg/1996
       - type: proceedings
         url: https://cccg.ca/proceedings/1996/
+      - type: source
+        url: https://doi.org/10.1515/9780773591134
+        label: Proceedings
     counts:
       submissions:
         overall:
-          accepted: 57
+          submitted: 61
+          accepted: 55
     when:
       start: 1996-08-12
       end: 1996-08-15
+    plenary:
+      - name: Roberto Tamassia
+      - name: Chandrajit L. Bajaj
+      - name: Prabhakar Raghavan
+    committees:
+      program:
+        - name: Jurek Czyzowicz
+          affiliation: Université du Québec à Hull
+        - name: Frank Fiala
+          affiliation: Carleton University
+          role: conference chair
+        - name: Evangelos Kranakis
+          affiliation: Carleton University
+          role: cochair
+        - name: Anil Maheshwari
+          affiliation: TIFR and Carleton University
+        - name: David Rappaport
+          affiliation: Queen’s University
+        - name: Jörg-Rüdiger Sack
+          affiliation: Carleton University
+          role: cochair
+        - name: Jorge Urrutia
+          affiliation: University of Ottawa
   1997:
     title: 9th Canadian Conference on Computational Geometry
     location: Kingston, Ontario, Canada
@@ -149,6 +328,9 @@ editions:
         url: https://dblp.org/rec/conf/cccg/1997
       - type: proceedings
         url: https://cccg.ca/proceedings/1997/
+      - type: source
+        url: https://cccg.ca/proceedings/1997/cccg1997.pdf
+        label: Proceedings foreword
     counts:
       submissions:
         overall:
@@ -156,6 +338,43 @@ editions:
     when:
       start: 1997-08-11
       end: 1997-08-14
+    plenary:
+      - name: Jin Akiyama
+        affiliation: Tokai University
+      - name: Wolfgang Haken
+        affiliation: University of Illinois
+      - name: Eugene Fiume
+        affiliation: University of Toronto
+      - name: Joseph Mitchell
+        affiliation: SUNY Stony Brook
+    committees:
+      program:
+        - name: David Avis
+          affiliation: McGill University
+        - name: Prosenjit Bose
+          affiliation: Université du Québec à Trois-Rivières
+        - name: Henk Meijer
+          affiliation: Queen’s University
+        - name: David Rappaport
+          affiliation: Queen’s University
+          role: conference chair
+        - name: Thomas Shermer
+          affiliation: Simon Fraser University
+        - name: James Stewart
+          affiliation: University of Toronto
+        - name: Cao An Wang
+          affiliation: Memorial University of Newfoundland
+      organizing:
+        - name: Selim Akl
+          affiliation: Queen’s University
+        - name: Nancy Barker
+          affiliation: Queen’s University
+        - name: Robin Dawes
+          affiliation: Queen’s University
+        - name: Henk Meijer
+          affiliation: Queen’s University
+        - name: David Rappaport
+          affiliation: Queen’s University
   1998:
     title: 10th Canadian Conference on Computational Geometry
     when:
@@ -171,10 +390,23 @@ editions:
         url: https://dblp.org/rec/conf/cccg/1998
       - type: proceedings
         url: https://cccg.ca/proceedings/1998/
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg00002.html
+        label: Conference announcement
     counts:
       submissions:
         overall:
           accepted: 57
+    committees:
+      program:
+        - name: David Avis
+        - name: Therese Biedl
+        - name: Luc Devroye
+        - name: Sylvain Lazard
+        - name: Godfried Toussaint
+        - name: Sue Whitesides
+    notes:
+      - The conference announcement lists a joint organizing and program committee.
   1999:
     title: 11th Canadian Conference on Computational Geometry
     deadlines:
@@ -197,6 +429,9 @@ editions:
         url: https://dblp.org/rec/conf/cccg/1999
       - type: proceedings
         url: https://cccg.ca/proceedings/1999/
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg00248.html
+        label: Conference announcement
     counts:
       submissions:
         overall:
@@ -245,12 +480,37 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2000
       - type: proceedings
         url: https://cccg.ca/proceedings/2000/
+      - type: source
+        url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2000-February/000174.html
+        label: Conference call for papers
     specialIssues:
       - "Computational Geometry: Theory and Applications"
     counts:
       submissions:
         overall:
           accepted: 39
+    committees:
+      program:
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: David Bremner
+          affiliation: University of New Brunswick
+        - name: Claudia Iturriaga
+          affiliation: University of New Brunswick
+        - name: Mark Keil
+          affiliation: University of Saskatchewan
+        - name: Alex Lopez-Ortiz
+          affiliation: University of New Brunswick
+        - name: Anna Lubiw
+          affiliation: University of Waterloo
+        - name: Barry Monson
+          affiliation: University of New Brunswick
+        - name: David Rappaport
+          affiliation: Queen's University
+        - name: Godfried Toussaint
+          affiliation: McGill University
+        - name: Stephen Wismath
+          affiliation: University of Lethbridge
   2001:
     title: 13th Canadian Conference on Computational Geometry
     deadlines:
@@ -287,11 +547,30 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2001
       - type: proceedings
         url: https://cccg.ca/proceedings/2001/
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg00391.html
+        label: Conference call for papers
     counts:
       submissions:
         overall:
           submitted: 47
           accepted: 47
+    committees:
+      program:
+        - name: Therese Biedl
+          affiliation: Univ. of Waterloo
+        - name: Timothy Chan
+          affiliation: Univ. of Waterloo
+        - name: Erik Demaine
+          affiliation: Univ. of Waterloo
+        - name: David Kirkpatrick
+          affiliation: Univ. of British Columbia
+        - name: Anna Lubiw
+          affiliation: Univ. of Waterloo
+        - name: Joseph O'Rourke
+          affiliation: Smith College
+        - name: Godfried Toussaint
+          affiliation: McGill University
   2002:
     title: 14th Canadian Conference on Computational Geometry
     deadlines:
@@ -319,10 +598,31 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2002
       - type: proceedings
         url: https://cccg.ca/proceedings/2002/
+      - type: source
+        url: https://www.cs.uleth.ca/~wismath/cccg/pcoc.html
+        label: Program committee
     counts:
       submissions:
         overall:
           accepted: 42
+    committees:
+      program:
+        - name: Therese Biedl
+          affiliation: U. Waterloo
+        - name: David Bremner
+          affiliation: U. New Brunswick and Technische U. München
+        - name: Hazel Everett
+          affiliation: U. Nancy and LORIA
+        - name: Mark Keil
+          affiliation: U. Sask.
+        - name: Alex Lopez-Ortiz
+          affiliation: U. Waterloo
+        - name: Tom Shermer
+          affiliation: SFU.
+        - name: Sue Whitesides
+          affiliation: McGill U.
+        - name: Steve Wismath
+          affiliation: U. of Lethbridge
   2003:
     title: 15th Canadian Conference on Computational Geometry
     deadlines:
@@ -345,10 +645,36 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2003
       - type: proceedings
         url: https://cccg.ca/proceedings/2003/
+      - type: source
+        url: https://web.cs.dal.ca/~cccg/docs/call.pdf
+        label: Conference call for papers
+      - type: source
+        url: https://web.cs.dal.ca/~cccg/program.html
+        label: Conference program
     counts:
       submissions:
         overall:
           accepted: 41
+    committees:
+      program:
+        - name: Therese Biedl
+          affiliation: Univ. of Waterloo
+        - name: Mark Keil
+          affiliation: Univ. of Saskatchewan
+        - name: Alex Lopez-Ortiz
+          affiliation: Univ. of Waterloo
+        - name: Michael McAllister
+          affiliation: Dalhousie Univ.
+        - name: Henk Meijer
+          affiliation: Queen’s University
+        - name: Tom Shermer
+          affiliation: Simon Fraser University
+        - name: Bettina Speckmann
+          affiliation: ETH Zurich
+        - name: Cao-An Wang
+          affiliation: Memorial Univ.
+        - name: Stephen Wismath
+          affiliation: Univ. of Lethbridge
   2004:
     title: 16th Canadian Conference on Computational Geometry
     deadlines:
@@ -371,10 +697,33 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2004
       - type: proceedings
         url: https://cccg.ca/proceedings/2004/
+      - type: source
+        url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2004-March/000900.html
+        label: Conference call for papers
     counts:
       submissions:
         overall:
           accepted: 48
+    committees:
+      program:
+        - name: Anna Lubiw
+          affiliation: University of Waterloo
+        - name: Michael McAllister
+          affiliation: Dalhousie University
+        - name: Henk Meijer
+          affiliation: Queen's University
+        - name: Pat Morin
+          affiliation: Carleton University
+        - name: David Rappaport
+          affiliation: Queen's University
+        - name: Tom Shermer
+          affiliation: Simon Fraser University
+        - name: Godfried Toussaint
+          affiliation: McGill University
+        - name: Cao-An Wang
+          affiliation: Memorial University
+        - name: Sue Whitesides
+          affiliation: McGill University
   2005:
     title: 17th Canadian Conference on Computational Geometry
     deadlines:
@@ -397,10 +746,37 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2005
       - type: proceedings
         url: https://cccg.ca/proceedings/2005/
+      - type: source
+        url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2005-February/001038.html
+        label: Conference call for papers
     counts:
       submissions:
         overall:
           accepted: 75
+    committees:
+      program:
+        - name: Binay Bhattacharya
+          affiliation: Simon Fraser University
+        - name: Jit Bose
+          affiliation: Carleton University
+        - name: Timothy Chan
+          affiliation: University of Waterloo
+        - name: William Evans
+          affiliation: University of British Columbia
+        - name: Thomas Fevens
+          affiliation: Concordia University
+        - name: Mark Keil
+          affiliation: University of Saskatchewan
+        - name: Anil Maheshwari
+          affiliation: Carleton University
+        - name: Asish Mukhopadhyay
+          affiliation: University of Windsor
+        - name: Godfried Toussaint
+          affiliation: McGill University
+        - name: Peter Tsin
+          affiliation: University of Windsor
+        - name: Stephen Wismath
+          affiliation: University of Lethbridge
   2006:
     title: 18th Canadian Conference on Computational Geometry
     deadlines:
@@ -424,6 +800,11 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2006
       - type: proceedings
         url: https://cccg.ca/proceedings/2006/
+      - type: source
+        url: https://research.cs.queensu.ca/cccg/Call4Papers.htm
+        label: Conference call for papers
+      - type: program
+        url: https://research.cs.queensu.ca/cccg/Program.htm
     counts:
       registrations:
         total: 76
@@ -431,6 +812,39 @@ editions:
         overall:
           submitted: 49
           accepted: 44
+    plenary:
+      - name: Erik D. Demaine
+        affiliation: MIT
+    committees:
+      program:
+        - name: Binay Bhattacharya
+          affiliation: Simon Fraser University
+        - name: Sándor Fekete
+          affiliation: Technische Universität Braunschweig
+        - name: Thomas Fevens
+          affiliation: Concordia University
+        - name: John Iacono
+          affiliation: Polytechnic University
+        - name: Mark Keil
+          affiliation: University of Saskatchewan
+        - name: Stefan Langerman
+          affiliation: Université Libre de Bruxelles
+        - name: Henk Meijer
+          affiliation: Queen's University
+        - name: Pat Morin
+          affiliation: Carleton University
+        - name: Jason Morrison
+          affiliation: University of Manitoba
+        - name: Asish Mukhopadhyay
+          affiliation: University of Windsor
+        - name: David Rappaport
+          affiliation: Queen's University
+        - name: Carlos Seara
+          affiliation: Universitat Politècnica de Catalunya (UPC)
+        - name: Bettina Speckmann
+          affiliation: Technische Universiteit Eindhoven
+        - name: Godfried Toussaint
+          affiliation: McGill University
   2007:
     title: 19th Canadian Conference on Computational Geometry
     deadlines:
@@ -1291,11 +1705,83 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2015
       - type: proceedings
         url: https://cccg.ca/proceedings/2015/
+      - type: source
+        url: https://research.cs.queensu.ca/cccg2015/
+        label: Conference website
     counts:
       submissions:
         overall:
           submitted: 50
           accepted: 43
+    committees:
+      program:
+        - name: Mohammad Ali Abam
+          affiliation: Sharif University
+        - name: Oswin Aichholzer
+          affiliation: University of Technology Graz
+        - name: Greg Aloupis
+          affiliation: Tufts University
+        - name: Binay Bhattacharya
+          affiliation: Simon Fraser University
+        - name: Therese Biedl
+          affiliation: University of Waterloo
+        - name: Paz Carmi
+          affiliation: Ben-Gurion University
+        - name: Mirela Damian
+          affiliation: Villanova University
+        - name: Stephane Durocher
+          affiliation: University of Manitoba
+        - name: William Evans
+          affiliation: University of British Columbia
+        - name: Robin Flatland
+          affiliation: Siena College
+        - name: Joachim Gudmundsson
+          affiliation: University of Sydney
+        - name: Meng He
+          affiliation: Dalhousie University
+        - name: John Howat
+          affiliation: Carleton University
+        - name: John Iacono
+          affiliation: New York University
+        - name: Hiro Ito
+          affiliation: The University of Electro-Communications (UEC)
+        - name: Matias Korman
+          affiliation: National Institute of Informatics
+        - name: Alejandro López-Ortiz
+          affiliation: University of Waterloo
+        - name: Anil Maheshwari
+          affiliation: Carleton University
+        - name: Pat Morin
+          affiliation: Carleton University
+        - name: Asish Mukhopadhyay
+          affiliation: University of Windsor
+        - name: David Rappaport
+          affiliation: Queen's University
+          role: chair
+        - name: Carlos Seara
+          affiliation: Universitat Politècnica de Catalunya (UPC)
+        - name: Ryuhei Uehara
+          affiliation: Japan Advanced Institute of Science and Technology (JAIST)
+        - name: Stephen Wismath
+          affiliation: University of Lethbridge
+        - name: Norbert Zeh
+          affiliation: Dalhousie University
+      organizing:
+        - name: Benjamin Cecchetto
+          affiliation: Queen's University
+        - name: Daniel Goc
+          affiliation: Queen's University
+        - name: Bahram Kouhestani
+          affiliation: Queen's University
+        - name: Timothy Ng
+          affiliation: Queen's University
+        - name: David Rappaport
+          affiliation: Queen's University
+          role: chair
+        - name: Kai Salomaa
+          affiliation: Queen's University
+        - name: Thomas Vaughan
+          affiliation: Queen's University
   2016:
     title: 28th Canadian Conference on Computational Geometry
     deadlines:
@@ -1317,12 +1803,64 @@ editions:
         url: https://dblp.org/rec/conf/cccg/2016
       - type: proceedings
         url: https://cccg.ca/proceedings/2016/proceedings2016.pdf
+      - type: source
+        url: https://www.sfu.ca/~shermer/CCCG2016/
+        label: Conference website
     counts:
       submissions:
         overall:
           submitted: 55
           accepted: 43
           withdrawn: 3
+    committees:
+      program:
+        - name: Binay Bhattacharya
+          affiliation: Simon Fraser University
+        - name: Prosenjit Bose
+          affiliation: Carleton University
+        - name: David Bremner
+          affiliation: University of New Brunswick
+        - name: Jean Cardinal
+          affiliation: Université Libre de Bruxelles
+        - name: Erin Chambers
+          affiliation: St. Louis University
+        - name: Mirela Damian
+          affiliation: Villanova University
+        - name: Vida Dujmovic
+          affiliation: University of Ottawa
+        - name: Stephane Durocher
+          affiliation: University of Manitoba
+        - name: William Evans
+          affiliation: University of British Columbia
+        - name: Marina Gavrilova
+          affiliation: University of Calgary
+        - name: Alejandro López-Ortiz
+          affiliation: University of Waterloo
+        - name: Lata Narayanan
+          affiliation: Concordia University
+        - name: Belén Palop
+          affiliation: Universidad de Valladolid
+        - name: Suneeta Ramaswami
+          affiliation: Rutgers University
+        - name: David Rappaport
+          affiliation: Queen's University
+        - name: André van Renssen
+          affiliation: National Institute of Informatics (Japan)
+        - name: Maria Saumell
+          affiliation: University of West Bohemia
+        - name: Thomas Shermer
+          affiliation: Simon Fraser University
+          role: chair
+        - name: Rodrigo Silveira
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Bettina Speckmann
+          affiliation: Technische Universiteit Eindhoven
+        - name: Ileana Streinu
+          affiliation: Smith College
+        - name: Hamid Zarrabi-Zadeh
+          affiliation: Sharif University of Technology
+    notes:
+      - The surviving conference website labels its program committee roster as partial.
   2017:
     title: 29th Canadian Conference on Computational Geometry
     deadlines:
