@@ -5,15 +5,163 @@ topics:
   - algebra
   - scientific
 editions:
+  1998:
+    title: 1st International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 1998-04-20
+      end: 1998-04-24
+    location: Saint Petersburg, Russia
+    links:
+      - type: source
+        url: https://www.casc-conference.org/bibliography.html
+        label: Conference bibliography
+      - type: website
+        url: https://casc-conference.org/1998/
+      - type: source
+        url: https://casc-conference.org/1998/f.html
+        label: Conference announcement
+      - type: source
+        url: https://casc-conference.org/1998/prog1.html
+        label: Workshop programme
+      - type: source
+        url: https://link.springer.com/journal/10958/volumes-and-issues/108-6
+        label: English translation of the proceedings
+      - type: source
+        url: https://www.pdmi.ras.ru/~rtheory/acte.html
+        label: Steklov Institute proceedings bibliography
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the English translation of the proceedings
+            count: 19
+    deadlines:
+      - milestone: submission
+        at: 1998-02-01
+      - milestone: notification
+        at: 1998-03-15
+      - milestone: camera-ready
+        at: 1998-05-20
+    committees:
+      program:
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Christoph Zenger
+          affiliation: Munich
+          role: cochair
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Victor Ganzha
+          affiliation: Munich
+        - name: Gaston Gonnet
+          affiliation: Zurich
+        - name: Gert-Martin Greuel
+          affiliation: Kaiserslautern
+        - name: Stanly Steinberg
+          affiliation: Albuquerque
+        - name: Yuri Matiyasevich
+          affiliation: St.Petersburg
+        - name: Vitaliy Mysovskikh
+          affiliation: St.Petersburg
+        - name: Alexander Skopin
+          affiliation: St.Petersburg
+        - name: Nikolay Vassiliev
+          affiliation: St.Petersburg
+        - name: Volker Weispfenning
+          affiliation: Passau
+      organizing:
+        - name: Vladimir Gerdt
+          affiliation: Dubna
+          role: cochair
+        - name: Ernst W. Mayr
+          affiliation: Munich
+          role: cochair
+        - name: Alexander Skopin
+          affiliation: Saint Petersburg
+          role: local cochair
+        - name: Nikolay Vassiliev
+          affiliation: Saint Petersburg
+          role: local cochair
+        - name: Sergey Baranov
+        - name: Vitaliy Mysovskikh
+        - name: Elena Novikova
+          role: secretary
+  1999:
+    title: 2nd International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 1999-05-31
+      end: 1999-06-04
+    location: Munich, Germany
+    links:
+      - type: source
+        url: https://www.casc-conference.org/bibliography.html
+        label: Conference bibliography
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-60218-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-60218-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the proceedings
+            count: 38
+    committees:
+      organizing:
+        - name: Vladimir Gerdt
+          affiliation: JINR, Dubna, Russia
+          role: cochair
+        - name: Ernst W. Mayr
+          affiliation: TU Munchen, Germany
+          role: cochair
+        - name: Victor Ganzha
+          affiliation: TU Munchen, Germany
+        - name: Herbert Fischer
+          affiliation: TU Munchen, Germany
+        - name: Michal Mnuk
+          affiliation: TU Munchen, Germany - secretary
+      program:
+        - name: Victor Ganzha
+          affiliation: TU Munchen, Germany
+          role: cochair
+        - name: Evgenii Vorozhtsov
+          affiliation: ITAM, Novosibirsk, Russia
+          role: cochair
+        - name: Victor Edneral
+          affiliation: Moscow State University, Moscow, Russia
+        - name: Marc Gaetano
+          affiliation: INRIA, Sophia, France
+        - name: Richard Liska
+          affiliation: Czech Technical University in Prague, Czech Republic
+        - name: Roman Maeder
+          affiliation: MathConsult, Wollerau, Switzerland
+        - name: Yuri Matiyasevich
+          affiliation: EIMI, St. Petersburg, Russia
+        - name: Stanly Steinberg
+          affiliation: University of New Mexico, Albuquerque, USA
+        - name: Nikolay Vassiliev
+          affiliation: EIMI, St. Petersburg, Russia
+        - name: Paul Wang
+          affiliation: Kent State Univer'sity, Kent, USA
+        - name: Volker Weispfenning
+          affiliation: Universitiit Passau, Passau, Germany
+        - name: Christoph Zenger
+          affiliation: TU Munchen, Germany
   2000:
     title: 3rd International Workshop on Computer Algebra in Scientific Computing
     deadlines:
-      - milestone: submission
-        at: 2000-03-25
       - milestone: notification
         at: 2000-06-10
       - milestone: camera-ready
         at: 2000-07-15
+      - milestone: submission
+        at: 2000-04-16
+        previous:
+          - at: 2000-03-25
+            reason: extended
+      - milestone: registration
+        at: 2000-09-01
+        tier: early
     when:
       start: 2000-10-05
       end: 2000-10-09
@@ -21,3 +169,2054 @@ editions:
     links:
       - type: website
         url: http://wwwmayr.informatik.tu-muenchen.de/konferenzen/CASC2000/
+      - type: source
+        url: https://www.casc-conference.org/bibliography.html
+        label: Conference bibliography
+      - type: website
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2000/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-57201-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-57201-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the proceedings
+            count: 32
+    committees:
+      organizing:
+        - name: Vladimir Gerdt
+          affiliation: JINR, Dubna
+          role: cochair
+        - name: Ernst W. Mayr
+          affiliation: TU Miinchen
+          role: cochair
+        - name: Michal Mnuk
+          affiliation: Munich
+          role: chair
+        - name: Shavgat Ayupov
+          affiliation: Samarkand
+        - name: Annelies Schmidt
+          affiliation: Munich
+        - name: Ulugbek Narzullaev
+          affiliation: Samarkand
+        - name: Klaus Wimmer
+          affiliation: Munich
+        - name: Akhmadjon Soleev
+          affiliation: Samarkand
+      program:
+        - name: Laurent Bernardin
+          affiliation: Zurich
+        - name: Werner Seiler
+          affiliation: Mannheim
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Akhmadjon Soleev
+          affiliation: Samarkand
+        - name: Victor Ganzha
+          affiliation: Munich
+          role: cochair
+        - name: Stanly Steinberg
+          affiliation: Albuquerque
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Nikolay Vassiliev
+          affiliation: St. Petersburg
+        - name: Simon Gray
+          affiliation: Ashland
+        - name: Ilias Kotsireas
+          affiliation: London Ontario
+        - name: Robert Kragler
+          affiliation: Weingarten
+        - name: Volker Weispfenning
+          affiliation: Passau
+        - name: Michal Mnuk
+          affiliation: Munich
+        - name: Andreas Weber
+          affiliation: Tubingen
+        - name: Bernard Mourrain
+          affiliation: Sophia-Antipolis
+        - name: Franz Winkler
+          affiliation: Linz
+        - name: Hirokazu Murao
+          affiliation: Tokyo
+        - name: Christoph Zenger
+          affiliation: Munich
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+  2001:
+    title: 4th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2001-09-22
+      end: 2001-09-26
+    location: Konstanz, Germany
+    links:
+      - type: source
+        url: https://www.casc-conference.org/bibliography.html
+        label: Conference bibliography
+      - type: website
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2001/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-56666-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-56666-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the proceedings
+            count: 41
+    committees:
+      organizing:
+        - name: Vladimir Gerdt
+          affiliation: JINR, Dubna
+          role: cochair
+        - name: Ernst W. Mayr
+          affiliation: TV Miinchen
+          role: cochair
+        - name: Werner Meixner
+          affiliation: Munich
+          role: chair
+        - name: Elke-Dagmar Heinrich
+          affiliation: Konstanz
+        - name: Annelies Schmidt
+          affiliation: Munich, secretary
+        - name: Robert Kragler
+          affiliation: Weingarten
+          role: chair
+      program:
+        - name: Alkiviadis G. Akkritas
+          affiliation: Volos
+        - name: Richard Liska
+          affiliation: Prag
+        - name: Gerd Baumann
+          affiliation: Munich
+        - name: Michal Mnuk
+          affiliation: Munich
+        - name: Stefan Braun
+          affiliation: Munich
+        - name: Werner Seiler
+          affiliation: Mannheim
+        - name: Hans-Joachim Bungartz
+          affiliation: Augsburg
+        - name: . Akhmadjon Soleev
+          affiliation: Samarkand
+        - name: Andreas Dolzmann
+          affiliation: Passau
+        - name: Stanley Steinberg
+          affiliation: Albuquerque
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Nikolay Vassiliev
+          affiliation: St. Petersburg
+        - name: Victor Ganzha
+          affiliation: Munich
+          role: cochair
+        - name: Gilles Villard
+          affiliation: Grenoble
+        - name: Simon Gray
+          affiliation: Ashland
+        - name: Evgenii Grebenikov
+          affiliation: Moscow
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Andreas Weber
+          affiliation: Tubingen
+        - name: Ilias Kotsireas
+          affiliation: London, Ontario
+        - name: Franz Winkler
+          affiliation: Linz
+        - name: Robert Kragler
+          affiliation: Weingarten
+        - name: Christoph Zenger
+          affiliation: Munich
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+  2002:
+    title: 5th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2002-09-20
+      end: 2002-09-27
+    location: Yalta, Ukraine
+    links:
+      - type: source
+        url: https://www.casc-conference.org/bibliography.html
+        label: Conference bibliography
+      - type: website
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2002/
+      - type: proceedings
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2002/proceedings.html
+        label: Proceedings table of contents
+      - type: source
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2002/announcement.html
+        label: Conference announcement
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the proceedings
+            count: 30
+    committees:
+      program:
+        - name: Alkiviadis G. Akritas
+          affiliation: Volos
+        - name: Gerd Baumann
+          affiliation: Munich
+        - name: Hans-Joachim Bungartz
+          affiliation: Stuttgart
+        - name: Andreas Dolzmann
+          affiliation: Passau
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Victor Ganzha
+          affiliation: Munich
+          role: cochair
+        - name: Simon Gray
+          affiliation: Ashland
+        - name: Evgenii Grebenikov
+          affiliation: Moscow
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Ilias Kotsireas
+          affiliation: Waterloo, Ontario
+        - name: Robert Kragler
+          affiliation: Weingarten
+        - name: Richard Liska
+          affiliation: Prag
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Michal Mnuk
+          affiliation: Munich
+        - name: Werner Seiler
+          affiliation: Mannheim
+        - name: Akhmadjon Soleev
+          affiliation: Samarkand
+        - name: Stanly Steinberg
+          affiliation: Albuquerque
+        - name: Nikolay Vassiliev
+          affiliation: St. Petersburg
+        - name: Gilles Villard
+          affiliation: Grenoble
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Christoph Zenger
+          affiliation: Munich
+      organizing:
+        - name: Vladimir Gerdt
+          affiliation: Dubna
+          role: cochair
+        - name: Ernst W. Mayr
+          affiliation: Munich
+          role: cochair
+  2003:
+    title: 6th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2003-09-20
+      end: 2003-09-26
+    location: Passau, Germany
+    links:
+      - type: source
+        url: https://www.casc-conference.org/bibliography.html
+        label: Conference bibliography
+      - type: website
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2003/
+      - type: source
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2003/acceptedpapers.html
+        label: Accepted papers
+      - type: source
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2003/announcement.html
+        label: Conference announcement
+    counts:
+      submissions:
+        notes:
+          - Counted from the organizers’ accepted-papers list.
+        overall:
+          accepted: 38
+    committees:
+      program:
+        - name: Alkiviadis G. Akritas
+          affiliation: Volos
+        - name: Gerd Baumann
+          affiliation: Munich
+        - name: Hans-Joachim Bungartz
+          affiliation: Stuttgart
+        - name: Andreas Dolzmann
+          affiliation: Passau
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Victor Ganzha
+          affiliation: Munich
+          role: cochair
+        - name: Simon Gray
+          affiliation: Wooster
+        - name: Evgenii Grebenikov
+          affiliation: Moscow
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Ilias Kotsireas
+          affiliation: Waterloo, Ontario
+        - name: Robert Kragler
+          affiliation: Weingarten
+        - name: Richard Liska
+          affiliation: Prag
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Michal Mnuk
+          affiliation: Munich
+        - name: Werner Seiler
+          affiliation: Heidelberg
+        - name: Akhmadjon Soleev
+          affiliation: Samarkand
+        - name: Stanly Steinberg
+          affiliation: Albuquerque
+        - name: Nikolay Vassiliev
+          affiliation: St. Petersburg
+        - name: Gilles Villard
+          affiliation: Lyon
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Christoph Zenger
+          affiliation: Munich
+      organizing:
+        - name: Vladimir Gerdt
+          affiliation: Dubna
+          role: cochair
+        - name: Ernst W. Mayr
+          affiliation: Munich
+          role: cochair
+  2004:
+    title: 7th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2004-07-12
+      end: 2004-07-19
+    location: Saint Petersburg, Russia
+    links:
+      - type: source
+        url: https://www.casc-conference.org/bibliography.html
+        label: Conference bibliography
+      - type: website
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2004/
+      - type: source
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2004/ann2.html
+        label: Conference announcement
+      - type: source
+        url: https://wwwmayr.in.tum.de/konferenzen/CASC2004/Schedule.html
+        label: Workshop programme
+    counts:
+      submissions:
+        breakdown:
+          - label: contributed presentations in the workshop programme
+            count: 48
+    committees:
+      program:
+        - name: Vladimir Gerdt
+          affiliation: Dubna
+        - name: Alkiviadis G. Akritas
+          affiliation: Volos
+        - name: Gerd Baumann
+          affiliation: Munich
+        - name: Hans-Joachim Bungartz
+          affiliation: Stuttgart
+        - name: Andreas Dolzmann
+          affiliation: Passau
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Victor Ganzha
+          affiliation: Munich
+          role: cochair
+        - name: Simon Gray
+          affiliation: Wooster
+        - name: Evgenii Grebenikov
+          affiliation: Moscow
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Ilias Kotsireas
+          affiliation: Waterloo, Ontario
+        - name: Robert Kragler
+          affiliation: Weingarten
+        - name: Richard Liska
+          affiliation: Prag
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Patrick O’Leary
+          affiliation: Galway
+        - name: Yosuke Sato
+          affiliation: Tokyo
+        - name: Werner Seiler
+          affiliation: Heidelberg
+        - name: Akhmadjon Soleev
+          affiliation: Samarkand
+        - name: Stanly Steinberg
+          affiliation: Albuquerque
+        - name: Nikolay Vassiliev
+          affiliation: St. Petersburg
+        - name: Gilles Villard
+          affiliation: Lyon
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Christoph Zenger
+          affiliation: Munich
+      organizing:
+        - name: Vladimir Gerdt
+          affiliation: Dubna
+          role: cochair
+        - name: Ernst W. Mayr
+          affiliation: Munich
+          role: cochair
+  2005:
+    title: 8th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2005-09-12
+      end: 2005-09-16
+    location: Kalamata, Greece
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11555964
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-32070-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 75
+          accepted: 39
+    committees:
+      program:
+        - name: Gerd Baumann
+          affiliation: Cairo
+        - name: Richard Liska
+          affiliation: Prague
+        - name: Laurent Bernardin
+          affiliation: Waterloo
+        - name: Bernard Mourrain
+          affiliation: Sophia Antipolis
+        - name: Hans-Joachim Bungartz
+          affiliation: Munich
+        - name: Patrick O’Leary
+          affiliation: Galway
+        - name: Andreas Dolzmann
+          affiliation: Passau
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Yosuke Sato
+          affiliation: Tokyo
+        - name: Ioannis Emiris
+          affiliation: Athens
+        - name: Werner Seiler
+          affiliation: Heidelberg
+        - name: Jean-Charles Faugere
+          affiliation: Paris
+        - name: Stanly Steinberg
+          affiliation: Albuquerque
+        - name: Victor Ganzha
+          affiliation: Munich
+          role: cochair
+        - name: Nikolay Vassiliev
+          affiliation: St. Petersburg
+        - name: Laureano Gonzalez-Vega
+          affiliation: Santander
+        - name: Gilles Villard
+          affiliation: Lyon
+        - name: Evgenii Grebenikov
+          affiliation: Moscow
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Ilias Kotsireas
+          affiliation: Waterloo
+        - name: Michael N. Vrahatis
+          affiliation: Patras
+        - name: Robert Kragler
+          affiliation: Weingarten
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+      organizing:
+        - name: I.Z. Emiris
+          affiliation: Athens
+        - name: I.S. Kotsireas
+          affiliation: Waterloo
+        - name: M.N. Vrahatis
+          affiliation: Patras
+        - name: Werner Meixner
+          affiliation: Munich
+          role: chair
+        - name: Annelies Schmidt
+          affiliation: Munich, secretary
+  2006:
+    title: 9th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2006-09-11
+      end: 2006-09-15
+    location: Chișinău, Moldova
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11870814
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45195-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 25
+    committees:
+      program:
+        - name: Alkis Akritas
+          affiliation: Volos
+        - name: Richard Liska
+          affiliation: Prague
+        - name: Gerd Baumann
+          affiliation: Cairo
+        - name: Bernard Mourrain
+          affiliation: Sophia Antipolis
+        - name: Hans-Joachim Bungartz
+          affiliation: Munich
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Andreas Dolzmann
+          affiliation: Passau
+        - name: Yosuke Sato
+          affiliation: Tokyo
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Werner Seiler
+          affiliation: Heidelberg
+        - name: M’hammed El Kahoui
+          affiliation: Marrakech
+        - name: Stanly Steinberg
+          affiliation: Albuquerque
+        - name: Ioannis Emiris
+          affiliation: Athens
+        - name: Serguei Tsarev
+          affiliation: Krasnoyarsk
+        - name: Victor Ganzha
+          affiliation: Munich
+          role: cochair
+        - name: Evgenii Grebenikov
+          affiliation: Moscow
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Michael N. Vrahatis
+          affiliation: Patras
+        - name: Ilias Kotsireas
+          affiliation: Waterloo
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Robert Kragler
+          affiliation: Weingarten
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+      organizing:
+        - name: Valerian Dorogan
+          affiliation: Chişinău
+          role: chair
+        - name: Mihai Izman
+          affiliation: Chişinău
+        - name: Vladimir Dragan
+          affiliation: Chişinău
+        - name: Werner Meixner
+          affiliation: Munich
+          role: chair
+        - name: Annelies Schmidt
+          affiliation: Munich, secretary
+  2007:
+    title: 10th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2007-09-16
+      end: 2007-09-20
+    location: Bonn, Germany
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-75187-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-75187-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 34
+    committees:
+      program:
+        - name: Alkis Akritas
+          affiliation: Volos
+        - name: Bernard Mourrain
+          affiliation: Sophia Antipolis
+        - name: Gerd Baumann
+          affiliation: Cairo
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Hans-Joachim Bungartz
+          affiliation: Munich
+        - name: Yosuke Sato
+          affiliation: Tokyo
+        - name: Andreas Dolzmann
+          affiliation: Passau
+        - name: Werner Seiler
+          affiliation: Kassel
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: M’hammed El Kahoui
+          affiliation: Marrakech
+        - name: Stanly Steinberg
+          affiliation: Albuquerque
+        - name: Ioannis Emiris
+          affiliation: Athens
+        - name: Serguei Tsarev
+          affiliation: Krasnoyarsk
+        - name: Victor Ganzha
+          affiliation: Munich
+          role: cochair
+        - name: Evgenii Grebenikov
+          affiliation: Moscow
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Robert Kragler
+          affiliation: Weingarten
+        - name: Song Yan
+          affiliation: Coventry
+        - name: Richard Liska
+          affiliation: Prague
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+      organizing:
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Joachim von zur Gathen
+          affiliation: Bonn
+        - name: Werner Meixner
+          affiliation: Munich
+          role: chair
+        - name: Annelies Schmidt
+          affiliation: Munich, Secretary
+  2009:
+    title: 11th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2009-09-13
+      end: 2009-09-17
+    location: Kobe, Japan
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-04103-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-04103-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the proceedings
+            count: 31
+    committees:
+      program:
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: chair
+        - name: Alkis Akritas
+          affiliation: Volos
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Gerd Baumann
+          affiliation: Cairo
+        - name: Markus Rosenkranz
+          affiliation: Linz
+        - name: Hans-Joachim Bungartz
+          affiliation: Munich
+        - name: Mohab Safey El Din
+          affiliation: Paris
+        - name: Andreas Dolzmann
+          affiliation: Passau
+        - name: Yosuke Sato
+          affiliation: Tokyo
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Werner Seiler
+          affiliation: Kassel
+        - name: Ioannis Emiris
+          affiliation: Athens
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Stanly Steinberg
+          affiliation: Albuquerque
+        - name: Robert Kragler
+          affiliation: Weingarten
+        - name: Serguei P. Tsarev
+          affiliation: Krasnoyarsk
+        - name: Richard Liska
+          affiliation: Prague
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Marc Moreno Maza
+          affiliation: London, Ontario
+        - name: Song Yan
+          affiliation: Cambridge, Mass.
+        - name: K. Nagasaka
+          affiliation: Kobe Univversity
+        - name: T. Kitamoto
+          affiliation: Ymaguchi University
+  2010:
+    title: 12th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2010-09-06
+      end: 2010-09-12
+    location: Tsakhkadzor, Armenia
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-15274-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-15274-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the proceedings
+            count: 26
+    committees:
+      program:
+        - name: Wolfram Koepf
+          affiliation: Kassel
+          role: chair
+        - name: Evgenii Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Sergei Abramov
+          affiliation: Moscow
+        - name: Marc Moreno Maza
+          affiliation: London, Ontario
+        - name: Alkis Akritas
+          affiliation: Volos
+        - name: Markus Rosenkranz
+          affiliation: Canterbury
+        - name: Gerd Baumann
+          affiliation: Cairo
+        - name: Mohab Safey El Din
+          affiliation: Paris
+        - name: Hans-Joachim Bungartz
+          affiliation: Munich
+        - name: Yosuke Sato
+          affiliation: Tokyo
+        - name: Andreas Dolzmann
+          affiliation: Saarbrücken
+        - name: Werner Seiler
+          affiliation: Kassel
+        - name: Victor Edneral
+          affiliation: Moscow
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: Ioannis Emiris
+          affiliation: Athens
+        - name: Serguei P. Tsarev
+          affiliation: Krasnoyarsk
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Richard Liska
+          affiliation: Prague
+        - name: Eva Zerz
+          affiliation: Aachen
+        - name: Vladimir Sahakyan
+          affiliation: IIAP, Yerevan
+        - name: Mariam Haroutunyan
+          affiliation: IIAP, Yerevan
+  2011:
+    title: 13th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2011-09-05
+      end: 2011-09-09
+    location: Kassel, Germany
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-23568-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-23568-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 26
+    committees:
+      program:
+        - name: Wolfram Koepf
+          affiliation: Kassel
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Sergei Abramov
+          affiliation: Moscow
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Alkis Akritas
+          affiliation: Volos
+        - name: Valery Romanovski
+          affiliation: Maribor
+        - name: Hans-Joachim Bungartz
+          affiliation: Munich
+        - name: Markus Rosenkranz
+          affiliation: Canterbury
+        - name: Andreas Dolzmann
+          affiliation: Saarbrücken
+        - name: Mohab Safey El Din
+          affiliation: Paris
+        - name: Victor F. Edneral
+          affiliation: Moscow
+        - name: Yosuke Sato
+          affiliation: Tokyo
+        - name: Ioannis Z. Emiris
+          affiliation: Athens
+        - name: Werner M. Seiler
+          affiliation: Kassel
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: Richard Liska
+          affiliation: Prague
+        - name: Stephen M. Watt
+          affiliation: W. Ontario, CAN
+        - name: Marc Moreno Maza
+          affiliation: London, Ontario
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Alexander Prokopenya
+          affiliation: Brest, BLR
+        - name: Eva Zerz
+          affiliation: Aachen
+  2012:
+    title: 14th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2012-09-03
+      end: 2012-09-06
+    location: Maribor, Slovenia
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-32973-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-32973-9/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 28
+    committees:
+      program:
+        - name: Wolfram Koepf
+          affiliation: Kassel
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Sergei Abramov
+          affiliation: Moscow
+        - name: Valery Romanovski
+          affiliation: Maribor
+        - name: François Boulier
+          affiliation: Lille
+        - name: Markus Rosenkranz
+          affiliation: Canterbury
+        - name: Hans-Joachim Bungartz
+          affiliation: Munich
+        - name: Mohab Safey El Din
+          affiliation: Paris
+        - name: Victor F. Edneral
+          affiliation: Moscow
+        - name: Yosuke Sato
+          affiliation: Tokyo
+        - name: Ioannis Z. Emiris
+          affiliation: Athens
+        - name: Werner M. Seiler
+          affiliation: Kassel
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: Victor Levandovskyy
+          affiliation: Aachen
+        - name: Thomas Sturm
+          affiliation: Saarbrücken
+        - name: Marc Moreno Maza
+          affiliation: London, CAN
+        - name: Agnes Szanto
+          affiliation: Raleigh
+        - name: Alexander Prokopenya
+          affiliation: Warsaw
+        - name: Stephen M. Watt
+          affiliation: W. Ontario, CAN
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Marko Petkovšek
+          affiliation: Ljubljana
+        - name: Marko Robnik
+          affiliation: Maribor
+  2013:
+    title: 15th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2013-09-09
+      end: 2013-09-13
+    location: Berlin, Germany
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-02297-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-02297-0/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 33
+    committees:
+      program:
+        - name: Wolfram Koepf
+          affiliation: Kassel
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Sergei Abramov
+          affiliation: Moscow
+        - name: Valery Romanovski
+          affiliation: Maribor
+        - name: François Boulier
+          affiliation: Lille
+        - name: Markus Rosenkranz
+          affiliation: Canterbury
+        - name: Hans-Joachim Bungart
+          affiliation: München
+        - name: Werner M. Seiler
+          affiliation: Kassel
+        - name: Victor F. Edneral
+          affiliation: Moscow
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: Ioannis Z. Emiris
+          affiliation: Athens
+        - name: Thomas Sturm
+          affiliation: Saarbrücken
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Agnes Szanto
+          affiliation: Raleigh
+        - name: Victor Levandovskyy
+          affiliation: Aachen
+        - name: Stephen M. Watt
+          affiliation: W. Ontario, CAN
+        - name: Marc Moreno Maza
+          affiliation: London, CAN
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Alexander Prokopenya
+          affiliation: Warsaw
+        - name: Kazuhiro Yokoyama
+          affiliation: Tokyo
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+  2014:
+    title: 16th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2014-09-08
+      end: 2014-09-12
+    location: Warsaw, Poland
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-10515-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-10515-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 33
+    committees:
+      program:
+        - name: Wolfram Koepf
+          affiliation: Kassel
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: François Boulier
+          affiliation: Lille
+        - name: Georg Regensburger
+          affiliation: Linz
+        - name: Hans-Joachim Bungartz
+          affiliation: Munich
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Jin-San Cheng
+          affiliation: Beijing
+        - name: Valery Romanovski
+          affiliation: Maribor
+        - name: Victor F. Edneral
+          affiliation: Moscow
+        - name: Markus Rosenkranz
+          affiliation: Canterbury
+        - name: Dima Grigoriev
+          affiliation: Lille
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Thomas Sturm
+          affiliation: Saarbrücken
+        - name: Sergey A. Gutnik
+          affiliation: Moscow
+        - name: Jan Verschelde
+          affiliation: Chicago
+        - name: Jeremy Johnson
+          affiliation: Philadelphia
+        - name: Victor Levandovskyy
+          affiliation: Aachen
+        - name: Marc Moreno Maza
+          affiliation: London, Canada
+        - name: Andreas Weber
+          affiliation: Bonn
+        - name: Alexander Prokopenya
+          affiliation: Warsaw
+        - name: Kazuhiro Yokoyama
+          affiliation: Tokyo
+        - name: Stephen M. Watt
+          affiliation: Western Ontario, Canada
+  2015:
+    title: 17th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2015-09-14
+      end: 2015-09-18
+    location: Aachen, Germany
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-24021-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-24021-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 33
+    committees:
+      program:
+        - name: Wolfram Koepf
+          affiliation: Kassel
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Moulay Barkatou
+          affiliation: Limoges
+        - name: Alexander Prokopenya
+          affiliation: Warsaw
+        - name: François Boulier
+          affiliation: Lille
+        - name: Georg Regensburger
+          affiliation: Linz
+        - name: Hans-Joachim Bungartz
+          affiliation: München
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Jin-San Cheng
+          affiliation: Beijing
+        - name: Valery Romanovski
+          affiliation: Maribor
+        - name: Victor F. Edneral
+          affiliation: Moscow
+        - name: Markus Rosenkranz
+          affiliation: Canterbury
+        - name: Dima Grigoriev
+          affiliation: Lille
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Thomas Sturm
+          affiliation: Saarbrücken
+        - name: Sergey A. Gutnik
+          affiliation: Moscow
+        - name: Jan Verschelde
+          affiliation: Chicago
+        - name: Jeremy Johnson
+          affiliation: Philadelphia
+        - name: Victor Levandovskyy
+          affiliation: Aachen
+        - name: W. Ontario
+          affiliation: Canada
+        - name: Marc Moreno Maza
+          affiliation: London, Canada
+        - name: Kazuhiro Yokoyama
+          affiliation: Tokyo
+  2016:
+    title: 18th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2016-09-19
+      end: 2016-09-23
+    location: Bucharest, Romania
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-45641-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-45641-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 30
+    committees:
+      program:
+        - name: Wolfram Koepf
+          affiliation: Kassel
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Moulay Barkatou
+          affiliation: Limoges
+        - name: François Boulier
+          affiliation: Lille
+        - name: Jin-San Cheng
+          affiliation: Beijing
+        - name: Victor F. Edneral
+          affiliation: Moscow
+        - name: Matthew England
+          affiliation: Coventry
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Sergey A. Gutnik
+          affiliation: Moscow
+        - name: Jeremy Johnson
+          affiliation: Philadelphia
+        - name: Victor Levandovskyy
+          affiliation: Aachen
+        - name: Marc Moreno Maza
+          affiliation: London, CAN
+        - name: Veronika Pillwein
+          affiliation: Linz
+        - name: Alexander Prokopenya
+          affiliation: Warsaw
+        - name: Georg Regensburger
+          affiliation: Linz
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Valery Romanovski
+          affiliation: Maribor
+        - name: Doru Ştefănescu
+          affiliation: Bucharest
+        - name: Thomas Sturm
+          affiliation: Nancy
+        - name: Elias Tsigaridas
+          affiliation: Paris
+        - name: Jan Verschelde
+          affiliation: Chicago
+        - name: Stephen M. Watt
+          affiliation: W. Ontario
+        - name: Kazuhiro Yokoyama
+          affiliation: Tokyo
+  2017:
+    title: 19th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2017-09-18
+      end: 2017-09-22
+    location: Beijing, China
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-66320-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-66320-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 26
+    committees:
+      program:
+        - name: Wolfram Koepf
+          affiliation: Kassel
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Moulay Barkatou
+          affiliation: Limoges
+        - name: François Boulier
+          affiliation: Lille
+        - name: Jin-San Cheng
+          affiliation: Beijing
+        - name: Victor F. Edneral
+          affiliation: Moscow
+        - name: Matthew England
+          affiliation: Coventry
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Sergey A. Gutnik
+          affiliation: Moscow
+        - name: Thomas Hahn
+          affiliation: Munich
+        - name: Jeremy Johnson
+          affiliation: Philadelphia
+        - name: Victor Levandovskyy
+          affiliation: Aachen
+        - name: Marc Moreno Maza
+          affiliation: London, Canada
+        - name: Veronika Pillwein
+          affiliation: Linz
+        - name: Alexander Prokopenya
+          affiliation: Warsaw
+        - name: Georg Regensburger
+          affiliation: Linz
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Valery Romanovski
+          affiliation: Maribor
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: Thomas Sturm
+          affiliation: Saarbrücken
+        - name: Akira Terui
+          affiliation: Tsukuba
+        - name: Elias Tsigaridas
+          affiliation: Paris
+        - name: Jan Verschelde
+          affiliation: Chicago
+        - name: Stephen M. Watt
+          affiliation: W. Ontario, Canada
+  2018:
+    title: 20th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2018-09-17
+      end: 2018-09-21
+    location: Lille, France
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-99639-4
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-99639-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 24
+    committees:
+      program:
+        - name: Wolfram Koepf
+          affiliation: Kassel, Germany
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk, Russia
+          role: cochair
+        - name: Moulay Barkatou
+          affiliation: Limoges, France
+        - name: Veronika Pillwein
+          affiliation: Linz, Austria
+        - name: François Boulier
+          affiliation: Lille, France
+          role: chair
+        - name: Alexander Prokopenya
+          affiliation: Warsaw, Poland
+        - name: Jin-San Cheng
+          affiliation: Beijing, China
+        - name: Georg Regensburger
+          affiliation: Linz, Austria
+        - name: Victor F. Edneral
+          affiliation: Moscow, Russia
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid, Spain
+        - name: Matthew England
+          affiliation: Coventry, UK
+        - name: Valery Romanovski
+          affiliation: Maribor, Slovenia
+        - name: Jaime Gutierrez
+          affiliation: Santander, Spain
+        - name: Timur Sadykov
+          affiliation: Moscow, Russia
+        - name: Sergey A. Gutnik
+          affiliation: Moscow, Russia
+        - name: Doru Stefanescu
+          affiliation: Bucharest, Romania
+        - name: Thomas Hahn
+          affiliation: Munich, Germany
+        - name: Thomas Sturm
+          affiliation: Nancy, France
+        - name: Jeremy Johnson
+          affiliation: Philadelphia, USA
+        - name: Akira Terui
+          affiliation: Tsukuba, Japan
+        - name: Victor Levandovskyy
+          affiliation: Aachen, Germany
+        - name: Elias Tsigaridas
+          affiliation: Paris, France
+        - name: Dominik Michels
+          affiliation: Jeddah, Saudi Arabia
+        - name: Jan Verschelde
+          affiliation: Chicago, USA
+        - name: Marc Moreno Maza
+          affiliation: London, Canada
+        - name: Stephen M. Watt
+          affiliation: Waterloo, Canada
+        - name: François Lemaire
+          affiliation: Lille, France
+        - name: Adrien Poteaux
+          affiliation: Lille, France
+  2019:
+    title: 21st International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2019-08-26
+      end: 2019-08-30
+    location: Moscow, Russia
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-26831-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-26831-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 28
+    committees:
+      program:
+        - name: Matthew England
+          affiliation: Coventry
+          role: cochair
+        - name: Wolfram Koepf
+          affiliation: Kassel
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Moulay Barkatou
+          affiliation: Limoges
+        - name: Veronika Pillwein
+          affiliation: Linz
+        - name: François Boulier
+          affiliation: Lille
+        - name: Alexander Prokopenya
+          affiliation: Warsaw
+        - name: Changbo Chen
+          affiliation: Chongqing
+        - name: Georg Regensburger
+          affiliation: Linz
+        - name: Jin-San Cheng
+          affiliation: Beijing
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Victor F. Edneral
+          affiliation: Moscow
+        - name: Valery Romanovski
+          affiliation: Maribor
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Timur M. Sadykov
+          affiliation: Moscow
+        - name: Sergey A. Gutnik
+          affiliation: Moscow
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: Thomas Hahn
+          affiliation: Munich
+        - name: Thomas Sturm
+          affiliation: Nancy
+        - name: Jeremy Johnson
+          affiliation: Philadelphia
+        - name: Akira Terui
+          affiliation: Tsukuba
+        - name: Dominik L. Michels
+          affiliation: Thuwal
+        - name: Elias Tsigaridas
+          affiliation: Paris
+        - name: Michael Monagan
+          affiliation: Burnaby, Canada
+        - name: Jan Verschelde
+          affiliation: Chicago
+        - name: Marc Moreno Maza
+          affiliation: London, Canada
+        - name: Stephen M. Watt
+          affiliation: Waterloo, Canada
+        - name: Vitaly G. Minashkin
+          affiliation: Moscow
+        - name: Vitaly A. Krasikov
+          affiliation: Moscow
+        - name: Timur M. Bosenko
+          affiliation: Moscow
+        - name: Olga V. Kitova
+          affiliation: Moscow
+        - name: Dina E. Bortsova
+          affiliation: Moscow
+  2020:
+    title: 22nd International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2020-09-14
+      end: 2020-09-18
+    location: Online
+    notes:
+      - Hosted from Linz, Austria.
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-60026-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-60026-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 34
+    committees:
+      program:
+        - name: Matthew England
+          affiliation: Coventry
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Novosibirsk
+          role: cochair
+        - name: Changbo Chen
+          affiliation: Chongqing
+        - name: Chenqi Mou
+          affiliation: Beijing
+        - name: Jin-San Cheng
+          affiliation: Beijing
+        - name: Gleb Pogudin
+          affiliation: Paris
+        - name: Victor F. Edneral
+          affiliation: Moscow
+        - name: Alexander Prokopenya
+          affiliation: Warsaw
+        - name: Jaime Gutierrez
+          affiliation: Santander
+        - name: Eugenio Roanes-Lozano
+          affiliation: Madrid
+        - name: Sergey A. Gutnik
+          affiliation: Moscow
+        - name: Valery Romanovski
+          affiliation: Maribor
+        - name: Thomas Hahn
+          affiliation: Munich
+        - name: Timur M. Sadykov
+          affiliation: Moscow
+        - name: Hui Huang
+          affiliation: Waterloo, Canada
+        - name: Doru Stefanescu
+          affiliation: Bucharest
+        - name: François Lemaire
+          affiliation: Lille
+        - name: Thomas Sturm
+          affiliation: Nancy
+        - name: Victor Levandovskyy
+          affiliation: Aachen
+        - name: Akira Terui
+          affiliation: Tsukuba
+        - name: Dominik L. Michels
+          affiliation: Thuwal
+        - name: Elias Tsigaridas
+          affiliation: Paris
+        - name: Marc Moreno Maza
+          affiliation: London, Canada
+        - name: Jan Verschelde
+          affiliation: Chicago
+        - name: Johannes Middeke
+          affiliation: Linz
+        - name: Zafeirakis Zafeirakopoulos
+          affiliation: Gebze
+        - name: Gabriela Danter
+          affiliation: Johannes Kepler University, Linz, Austria
+        - name: Manuel Kauers
+          affiliation: Johannes Kepler University, Linz, Austria
+        - name: Monika Peterseil
+          affiliation: Johannes Kepler University, Linz, Austria
+        - name: Veronika Pillwein
+          affiliation: Johannes Kepler University, Linz, Austria
+        - name: Clemens Raab
+          affiliation: Johannes Kepler University, Linz, Austria
+        - name: Georg Regensburger
+          affiliation: Chair
+        - name: Johannes Kepler University
+          affiliation: Linz, Austria
+  2021:
+    title: 23rd International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2021-09-13
+      end: 2021-09-17
+    location: Sochi, Russia
+    notes:
+      - Held in hybrid format.
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-85165-1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-85165-1/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 23
+    committees:
+      program:
+        - name: Matthew England
+          affiliation: Research Centre for Computational Science &
+          role: cochair
+        - name: Mathematical Modelling
+          affiliation: UK
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Khristianovich Institute of Theoretical and Applied
+          role: cochair
+        - name: Changbo Chen
+          affiliation: Key Laboratory of Automated Reasoning and Cognition
+        - name: Jin-San Cheng
+          affiliation: KLMM, Institute of Systems Science, AMSS, Chinese
+        - name: Academy of Sciences
+          affiliation: China
+        - name: Victor F. Edneral
+          affiliation: Lomonosov Moscow State University, Russia
+        - name: Jaime Gutierrez
+          affiliation: Universidad de Cantabria, Spain
+        - name: Sergey A. Gutnik
+          affiliation: MGIMO University, Russia
+        - name: Amir Hashemi
+          affiliation: Isfahan University of Technology, Iran
+        - name: Hui Huang
+          affiliation: Dalian University of Technology, China
+        - name: François Lemaire
+          affiliation: Centre de Recherche en Informatique, Signal et
+        - name: Dominik L. Michels
+          affiliation: KAUST, Saudi Arabia
+        - name: Marc Moreno Maza
+          affiliation: University of Western Ontario, Canada
+        - name: Chenqi Mou
+          affiliation: Beihang University, China
+        - name: Gleb Pogudin
+          affiliation: Institute Polytechnqiue de Paris, France
+        - name: Alexander Prokopenya
+          affiliation: Warsaw University of Life Sciences – SGGW, Poland
+        - name: Hamid Rahkooy
+          affiliation: Max Planck Institute for Informatics, Germany
+        - name: Eugenio Roanes-Lozano
+          affiliation: Universidad Complutense de Madrid, Spain
+        - name: Timur M. Sadykov
+          affiliation: Plekhanov Russian University of Economics, Russia
+        - name: Doru Stefanescu
+          affiliation: †
+        - name: Thomas Sturm
+          affiliation: Lorraine Research Laboratory in Computer Science and its
+        - name: Akira Terui
+          affiliation: University of Tsukuba, Japan
+        - name: Elias Tsigaridas
+          affiliation: Inria Paris, France
+        - name: Jan Verschelde
+          affiliation: University of Illinois at Chicago, USA
+        - name: Vitaly Krasikov
+          affiliation: Plekhanov Russian University of Economics, Russia
+          role: chair
+        - name: Alexey Shchuplev
+          affiliation: Sirius Mathematics Center, Russia
+        - name: Peter Karpov
+          affiliation: Plekhanov Russian University of Economics, Russia
+        - name: Sergey Tikhomirov
+          affiliation: Yaroslavl State Pedagogical University, Russia
+        - name: Timur Zhukov
+          affiliation: Plekhanov Russian University of Economics, Russia
+  2022:
+    title: 24th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2022-08-22
+      end: 2022-08-26
+    location: Gebze, Turkey
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-14788-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-14788-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          accepted: 20
+    committees:
+      organizing:
+        - name: François Boulier
+          affiliation: Université de Lille, France
+          role: cochair
+        - name: Timur M. Sadykov
+          affiliation: Plekhanov Russian University of Economics
+          role: cochair
+      program:
+        - name: Matthew England
+          affiliation: Coventry University, UK
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Khristianovich Institute of Theoretical and
+          role: cochair
+        - name: Applied Mechanics
+          affiliation: Russia
+          role: cochair
+        - name: François Boulier
+          affiliation: University of Lille, France
+        - name: Changbo Chen
+          affiliation: Chinese Academy of Sciences, China
+        - name: Jin-San Cheng
+          affiliation: Academy of Mathematics and Systems Science
+        - name: Türkü Özlüm Çelik
+          affiliation: Boğaziçi University, Turkey
+        - name: Victor F. Edneral
+          affiliation: Lomonosov Moscow State University, Russia
+        - name: Jaime Gutierrez
+          affiliation: University of Cantabria, Spain
+        - name: Sergey Gutnik
+          affiliation: Moscow State Institute of International Relations
+        - name: Amir Hashemi
+          affiliation: Isfahan University of Technology, Iran
+        - name: Gabriela Jeronimo
+          affiliation: Universidad de Buenos Aires, Argentina
+        - name: Rui-Juan Jing
+          affiliation: Jinagsu University, China
+        - name: Wen-Shin Lee
+          affiliation: University of Stirling, UK
+        - name: François Lemaire
+          affiliation: University of Lille, France
+        - name: Viktor Levandovskyy
+          affiliation: University of Kassel, Germany
+        - name: Marc Moreno Maza
+          affiliation: University of Western Ontario, Canada
+        - name: Dominik L. Michels
+          affiliation: KAUST, Saudi Arabia
+        - name: Chenqi Mou
+          affiliation: Beihang University, China
+        - name: Sonia Perez-Diaz
+          affiliation: Universidad de Alcalá, Spain
+        - name: Veronika Pillwein
+          affiliation: JKU Linz, Austria
+        - name: Alexander Prokopenya
+          affiliation: Warsaw University of Life Sciences, Poland
+        - name: Hamid Rahkooy
+          affiliation: Max Planck Institute for Informatics, Germany
+        - name: Timur M. Sadykov
+          affiliation: Plekhanov Russian University of Economics
+        - name: Svetlana Selivanova
+          affiliation: KAIST, South Korea
+        - name: Ekaterina Shemyakova
+          affiliation: University of Toledo, USA
+        - name: Thomas Sturm
+          affiliation: CNRS, France
+        - name: Akira Terui
+          affiliation: University of Tsukuba, Japan
+        - name: Elias Tsigaridas
+          affiliation: Inria, France
+        - name: Ali Kemal Uncu
+          affiliation: University of Bath, UK, and RICAM, Austrian
+        - name: Academy of Sciences
+          affiliation: Austria
+        - name: Jan Verschelde
+          affiliation: University of Illinois, USA
+        - name: Zafeirakis Zafeirakopoulos
+          affiliation: Gebze Technical University, Turkey
+        - name: Tülay Ayyıldız Akoğlu
+          affiliation: Istanbul Technical University, Turkey
+        - name: Hadi Alizadeh
+          affiliation: Gebze Technical University, Turkey
+        - name: Hülya Öztürk
+          affiliation: Gebze Technical University, Turkey
+  2023:
+    title: 25th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2023-08-28
+      end: 2023-09-01
+    location: Havana, Cuba
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-41724-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-41724-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 29
+          accepted: 21
+    committees:
+      organizing:
+        - name: François Boulier
+          affiliation: Université de Lille, France
+          role: cochair
+        - name: Ilias Kotsireas
+          affiliation: Wilfrid Laurier University, Canada
+          role: cochair
+        - name: Timur M. Sadykov
+          affiliation: Plekhanov Russian University of Economics
+          role: cochair
+      program:
+        - name: Matthew England
+          affiliation: Coventry University, UK
+          role: cochair
+        - name: Chenqi Mou
+          affiliation: Beihang University, China
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Khristianovich Institute of Theoretical and
+          role: cochair
+        - name: Applied Mechanics
+          affiliation: Russia
+          role: cochair
+        - name: Tulay Ayyildiz Akoglu
+          affiliation: Karadeniz Technical University, Turkey
+        - name: François Boulier
+          affiliation: University of Lille, France
+        - name: Changbo Chen
+          affiliation: Chinese Academy of Sciences, China
+        - name: Jin-San Cheng
+          affiliation: Academy of Mathematics and Systems Science
+        - name: Victor F. Edneral
+          affiliation: Lomonosov Moscow State University, Russia
+        - name: Jaime Gutierrez
+          affiliation: University of Cantabria, Spain
+        - name: Sergey Gutnik
+          affiliation: Moscow State Inst. of International Relations
+        - name: Amir Hashemi
+          affiliation: Isfahan University of Technology, Iran
+        - name: Gabriela Jeronimo
+          affiliation: University of Buenos Aires, Argentina
+        - name: Rui-Juan Jing
+          affiliation: Jiangsu University, China
+        - name: Fatma Karaoglu
+          affiliation: Gebze Technical University, Turkey
+        - name: Ilias Kotsireas
+          affiliation: Wilfrid Laurier University, Canada
+        - name: Wen-Shin Lee
+          affiliation: University of Stirling, UK
+        - name: François Lemaire
+          affiliation: University of Lille, France
+        - name: Viktor Levandovskyy
+          affiliation: University of Kassel, Germany
+        - name: Marc Moreno Maza
+          affiliation: University of Western Ontario, Canada
+        - name: Dominik L. Michels
+          affiliation: KAUST, Saudi Arabia
+        - name: Sonia Perez-Diaz
+          affiliation: Universidad de Alcalá, Spain
+        - name: Veronika Pillwein
+          affiliation: JKU Linz, Austria
+        - name: Alexander Prokopenya
+          affiliation: Warsaw University of Life Sciences, Poland
+        - name: Hamid Rahkooy
+          affiliation: University of Oxford, UK
+        - name: Daniel Robertz
+          affiliation: RWTH Aachen, Germany
+        - name: Timur Sadykov
+          affiliation: Plekhanov Russian University, Russia
+        - name: Svetlana Selivanova
+          affiliation: KAIST, South Korea
+        - name: Ekaterina Shemyakova
+          affiliation: University of Toledo, USA
+        - name: Thomas Sturm
+          affiliation: CNRS, France
+        - name: Bertrand Teguia Tabuguia
+          affiliation: Max Planck Institute for Mathematics in the
+        - name: Akira Terui
+          affiliation: University of Tsukuba, Japan
+        - name: Ali Kemal Uncu
+          affiliation: University of Bath, UK, and Austrian Academy of
+        - name: Sciences RICAM
+          affiliation: Austria
+        - name: Jan Verschelde
+          affiliation: University of Illinois, USA
+        - name: Luis Ramiro Piñeiro Díaz
+          affiliation: University of Havana, Cuba
+        - name: Valentina Badía Albanés
+          affiliation: University of Havana, Cuba
+        - name: Alejandro Piad Morffis
+          affiliation: University of Havana, Cuba
+  2024:
+    title: 26th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2024-09-02
+      end: 2024-09-06
+    location: Rennes, France
+    notes:
+      - The proceedings give September 2–6 for the workshop. The publisher’s series index lists September 1–8.
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-69070-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-69070-9/1
+        label: Proceedings front matter
+      - type: website
+        url: https://www.casc-conference.org/2024/
+    counts:
+      submissions:
+        overall:
+          submitted: 23
+          accepted: 19
+    committees:
+      organizing:
+        - name: François Boulier
+          affiliation: Université de Lille, France
+          role: cochair
+        - name: Timur M. Sadykov
+          affiliation: Plekhanov Russian University of Economics
+          role: cochair
+      program:
+        - name: Chenqi Mou
+          affiliation: Beihang University, China
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Khristianovich Institute of Theoretical and
+          role: cochair
+        - name: Applied Mechanics
+          affiliation: Russia
+          role: cochair
+        - name: François Boulier
+          affiliation: Université de Lille, France
+        - name: David Bourqui
+          affiliation: Université de Rennes, France
+        - name: Michela Ceria
+          affiliation: Politecnico di Bari, Italy
+        - name: Changbo Chen
+          affiliation: Chinese Academy of Sciences, China
+        - name: Yairon Cid Ruiz
+          affiliation: KU Leuven, Belgium
+        - name: Ryoya Fukasaku
+          affiliation: Kyushu University, Japan
+        - name: Amir Hashemi
+          affiliation: Isfahan University of Technology, Iran
+        - name: Jonathan Hauenstein
+          affiliation: University of Notre Dame, USA
+        - name: Rui-Juan Jing
+          affiliation: Jinagsu University, China
+        - name: Viktor Levandovskyy
+          affiliation: Universität Kassel, Germany
+        - name: Dominik Michels
+          affiliation: KAUST, Saudi Arabia
+        - name: Michael Monagan
+          affiliation: Simon Fraser University, Canada
+        - name: Katsusuke Nabeshima
+          affiliation: Tokyo University of Science, Japan
+        - name: Alexey Ovchinnikov
+          affiliation: City University of New York, USA
+        - name: Sonia Perez-Diaz
+          affiliation: Universidad de Alcalá, Spain
+        - name: Gleb Pogudin
+          affiliation: Institut Polytechnique de Paris, France
+        - name: Yue Ren
+          affiliation: Durham University, UK
+        - name: Daniel Robertz
+          affiliation: RWTH Aachen University, Germany
+        - name: Timur Sadykov
+          affiliation: Plekhanov Russian University, Russia
+        - name: Éric Schost
+          affiliation: University of Waterloo, Canada
+        - name: Julien Sebag
+          affiliation: Université de Rennes, France
+        - name: Svetlana Selivanova
+          affiliation: KAIST, South Korea
+        - name: Thomas Sturm
+          affiliation: CNRS, France
+        - name: Nikolay Vassiliev
+          affiliation: Russian Academy of Sciences, Russia
+        - name: Ke Ye
+          affiliation: Chinese Academy of Sciences, China
+        - name: Delphine Boucher
+          affiliation: IRMAR, France
+  2025:
+    title: 27th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2025-11-24
+      end: 2025-11-28
+    location: Dubai, United Arab Emirates
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-032-09645-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-09645-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 36
+          accepted: 22
+    committees:
+      organizing:
+        - name: François Boulier
+          affiliation: Université de Lille, France
+          role: cochair
+        - name: Timur M. Sadykov
+          affiliation: Plekhanov Russian University of Economics
+          role: cochair
+      program:
+        - name: Chenqi Mou
+          affiliation: Beihang University, China
+          role: cochair
+        - name: Evgenii V. Vorozhtsov
+          affiliation: Khristianovich Institute of Theoretical and
+          role: cochair
+        - name: Applied Mechanics
+          affiliation: Russia
+          role: cochair
+        - name: François Boulier
+          affiliation: Université de Lille, France
+        - name: Michela Ceria
+          affiliation: Politecnico di Bari, Italy
+        - name: Changbo Chen
+          affiliation: Chinese Academy of Sciences, China
+        - name: Victor F. Edneral
+          affiliation: Lomonosov Moscow State University, Russia
+        - name: Matthew England
+          affiliation: Coventry University, UK
+        - name: Sergey Gutnik
+          affiliation: Moscow State Institute of International Relations
+        - name: Amir Hashemi
+          affiliation: Isfahan University of Technology, Iran
+        - name: Jonathan Hauenstein
+          affiliation: University of Notre Dame, USA
+        - name: Rui-Juan Jing
+          affiliation: Jiangsu University, China
+        - name: Michael Monagan
+          affiliation: Simon Fraser University, Canada
+        - name: Katsusuke Nabeshima
+          affiliation: Tokyo University of Science, Japan
+        - name: Alexey Ovchinnikov
+          affiliation: City University of New York, USA
+        - name: Sonia Perez-Diaz
+          affiliation: Universidad de Alcalá, Spain
+        - name: Gleb Pogudin
+          affiliation: Institut Polytechnique de Paris, France
+        - name: Daniel Robertz
+          affiliation: RWTH Aachen University, Germany
+        - name: Timur Sadykov
+          affiliation: Plekhanov Russian University, Russia
+        - name: Éric Schost
+          affiliation: University of Waterloo, Canada
+        - name: Thomas Sturm
+          affiliation: CNRS, France
+        - name: Sergue Vinitsky
+          affiliation: Joint Institute for Nuclear Research, Russia
+        - name: Svetlana Malkarova
+          affiliation: PRUE, Dubai, UAE
+        - name: Hasan Abu Ezza
+          affiliation: PRUE, Dubai, UAE
+        - name: Yojna Bansal
+          affiliation: PRUE, Dubai, UAE
+        - name: Ahmed Hamed
+          affiliation: PRUE, Dubai, UAE
+        - name: Anastasiya Medvedeva
+          affiliation: Plekhanov Russian University, Russia
+  2026:
+    title: 28th International Workshop on Computer Algebra in Scientific Computing
+    when:
+      start: 2026-08-31
+      end: 2026-09-04
+    location: Bath, United Kingdom
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-032-34586-8
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-34586-8/1
+        label: Proceedings front matter
+      - type: website
+        url: https://www.casc-conference.org/
+      - type: source
+        url: https://www.casc-conference.org/call.html
+        label: Call for papers
+    counts:
+      submissions:
+        overall:
+          submitted: 28
+          accepted: 21
+    deadlines:
+      - milestone: submission
+        at: 2026-04-24
+      - milestone: notification
+        at: 2026-05-29
+      - milestone: camera-ready
+        at: 2026-06-05
+    committees:
+      organizing:
+        - name: François Boulier
+          affiliation: Université de Lille, France
+          role: cochair
+        - name: Timur M. Sadykov
+          affiliation: Plekhanov Russian University of Economics
+          role: cochair
+      program:
+        - name: Chenqi Mou
+          affiliation: Beihang University, China
+          role: cochair
+        - name: Ali Kemal Uncu
+          affiliation: University of Bath, UK
+          role: cochair
+        - name: François Boulier
+          affiliation: Université de Lille, France
+        - name: Florent Bréhard
+          affiliation: Université de Lille, CNRS, CRIStAL, France
+        - name: Changbo Chen
+          affiliation: Chinese Academy of Sciences, China
+        - name: Victor F. Edneral
+          affiliation: Lomonosov Moscow State University, Russia
+        - name: Matthew England
+          affiliation: Coventry University, UK
+        - name: Sergey Gutnik
+          affiliation: Moscow State Institute of International Relations
+        - name: Jonathan Hauenstein
+          affiliation: University of Notre Dame, USA
+        - name: Yuki Ishihara
+          affiliation: Nihon University, Japan
+        - name: Rui-Juan Jing
+          affiliation: Jinagsu University, China
+        - name: François Lemaire
+          affiliation: Laboratoire CRIStAL, France
+        - name: Fatemeh Mohammadi
+          affiliation: KU Leuven, Belgium
+        - name: Michael Monagan
+          affiliation: Simon Fraser University, Canada
+        - name: Marc Moreno Maza
+          affiliation: Western University, Canada
+        - name: Katsusuke Nabeshima
+          affiliation: Tokyo University of Science, Japan
+        - name: Sonia Perez-Diaz
+          affiliation: Universidad de Alcalá, Spain
+        - name: Daniel Robertz
+          affiliation: RWTH Aachen University, Germany
+        - name: Timur Sadykov
+          affiliation: Plekhanov Russian University of Economics
+        - name: Éric Schost
+          affiliation: University of Waterloo, Canada
+        - name: Victor Selivanov
+          affiliation: Saint Petersburg State University, Russia
+        - name: Svetlana Selivanova
+          affiliation: Novosibirsk State University, Russia
+        - name: Thomas Sturm
+          affiliation: CNRS, France
+        - name: Akira Terui
+          affiliation: University of Tsukuba, Japan
+        - name: Sergue Vinitsky
+          affiliation: Joint Institute for Nuclear Research, Russia
+        - name: James Davenport
+          affiliation: University of Bath, UK
+links:
+  - type: website
+    url: https://www.casc-conference.org/
+    label: Series website
+  - type: source
+    url: https://www.casc-conference.org/bibliography.html
+    label: Proceedings bibliography
+  - type: source
+    url: https://link.springer.com/conference/casc
+    label: Springer proceedings archive
