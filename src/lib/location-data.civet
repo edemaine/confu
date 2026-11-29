@@ -1,0 +1,57 @@
+// Semicolons inside venue notes belong to the note.
+export splitLocations := (location) -> (location ?? '').split(/;(?![^()]*\))/).map((place) => place.trim()).filter(Boolean)
+
+export isPhysicalLocation := (place) ->
+  !/^(?:online|virtual|remote)(?: (?:event|conference|only))?(?=$|\s*[,(/])|^(?:tbd|tba|to be announced|to be determined)$|(?:,\s*|\(\s*)(?:online|virtual)\s*\)?$/i.test(place)
+
+addressParts := (place) -> place.replace(/\s+\([^()]*\)$/, '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase()
+  .split(/,(?![^()]*\))/).map((part) => part.trim()).filter(Boolean)
+
+export makeLocationLookup := ({places, aliases}) ->
+  const points = new Map(Object.entries(places).map(([label, position]) => [label, [...position, label]]))
+  const coordinates = new Map(points)
+  const suffixes = new Map()
+
+  for [address, label] of Object.entries(aliases)
+    if !points.has(label)
+      throw new Error(`Location alias ${JSON.stringify(address)} refers to unknown place ${JSON.stringify(label)}`)
+    coordinates.set(address, points.get(label))
+
+  for [address, point] of coordinates
+    key := addressParts(address).join(',')
+    if !suffixes.has(key)
+      suffixes.set(key, point)
+    else if suffixes.get(key) !== point
+      // Conflicting spellings require an exact match.
+      suffixes.set(key, null)
+
+  (place) ->
+    if !isPhysicalLocation(place)
+      return
+    if point := coordinates.get(place)
+      return point
+    parts := addressParts(place)
+    for let index = 0; index < parts.length - 1; index++
+      if point := suffixes.get(parts.slice(index).join(','))
+        return point
+    return undefined
+
+export validateLocations := (editions, locationCoordinates) ->
+  errors := []
+  for edition of editions
+    unmapped := new Set(splitLocations(edition.location).filter((place) => isPhysicalLocation(place) && !locationCoordinates(place)))
+    exceptions := edition.unmappedLocations
+    if exceptions !== undefined
+      if !exceptions || typeof exceptions !== 'object' || Array.isArray(exceptions)
+        errors.push(`${edition.href} unmappedLocations must map place names to reasons`)
+      else
+        for [place, reason] of Object.entries(exceptions)
+          if !unmapped.delete(place)
+            errors.push(`${edition.href} unmappedLocations lists ${JSON.stringify(place)}, which is not an unmapped physical location for this event`)
+          else if typeof reason !== 'string' || !reason.trim()
+            errors.push(`${edition.href} unmappedLocations needs a reason for ${JSON.stringify(place)}`)
+    for place of unmapped
+      errors.push(`${edition.href} has no map coordinates for ${JSON.stringify(place)}`)
+
+  if errors.length
+    throw new Error(`Invalid event locations:\n${errors.map((error) => `- ${error}`).join('\n')}\nAdd verified coordinates or record a reason in unmappedLocations.`)

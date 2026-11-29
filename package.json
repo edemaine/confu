@@ -7,6 +7,9 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "check:data": "civet scripts/check-data.civet",
+    "check:format": "prettier --check \"data/**/*.yaml\"",
+    "format:data": "prettier --write \"data/**/*.yaml\"",
     "import:legacy": "civet scripts/import-legacy.civet"
   },
   "dependencies": {
@@ -22,6 +25,9 @@
   "devDependencies": {
     "@danielx/civet": "^0.11.16",
     "@js-temporal/polyfill": "^0.5.1",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "prettier": "3.10.1",
     "sass": "^1.108.2"
   }
 }

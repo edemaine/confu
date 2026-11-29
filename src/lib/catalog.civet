@@ -1,41 +1,14 @@
-import {parse} from 'yaml'
-import {dateOf, legacyEditionLabel} from './format.civet'
+import {createDateIndex, loadSeries} from './catalog-data.civet'
+import {parseCatalogYaml} from './catalog-yaml.civet'
+import {legacyEditionLabel} from './format.civet'
 import {topicName} from './topics.civet'
-import {calendarEntryKey} from './ical.civet'
 import {sitePath} from './site-path.civet'
 
 files := import.meta.glob('../../data/series/*.yaml', {eager: true, query: '?raw', import: 'default'})
 
-slugify := (value) ->
-  value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '')
-
-slugs := new Set()
-editionOrder := new Intl.Collator('en', {numeric: true})
-export series := Object.entries(files).map ([file, source]) =>
-  record := parse(source, {stringKeys: true})
-  slug := record.id && slugify(record.id)
-  slugKey := slug?.toLowerCase()
-  if !/^[A-Z]/.test(slug ?? '')
-    throw new Error(`Series URL segment must start with an uppercase letter in ${file}`)
-  if slugs.has(slugKey) || !record.title || !record.editions
-    throw new Error(`Invalid or duplicate series in ${file}`)
-  slugs.add(slugKey)
-  href := sitePath(`/${slug}/`)
-  editions := Object.entries(record.editions).map ([key, edition]) =>
-    if !/^[\w-]+$/.test(key)
-      throw new Error(`Invalid edition key ${key} in ${file}`)
-    year := edition.year ?? key.match(/^\d{4}/)?.[0]
-    {
-      ...edition, key, year, seriesName: record.acronym
-      acronym: edition.acronym ?? record.acronym
-      title: edition.title ?? record.title
-      topics: edition.topics ?? record.topics ?? []
-      href: `${href}${key}/`
-      dates: [edition.when].flat().filter(Boolean)
-    }
-  editions.sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || editionOrder.compare(b.key, a.key))
-  { ...record, slug, href, editions }
-series.sort((a, b) => a.acronym.localeCompare(b.acronym, 'en', {numeric: true}))
+records := Object.fromEntries(Object.entries(files).map(([file, source]) => [file, parseCatalogYaml(source)]))
+export series := loadSeries(records, sitePath)
+slugs := new Set(series.map((item) => item.slug.toLowerCase()))
 
 export legacyRootPaths := ->
   paths := new Map()
@@ -98,24 +71,4 @@ export archiveIndex := series.map (item) =>
         title: title === item.title ? undefined : title, location, topics}))
   }
 
-export dateIndex := -> series.flatMap (item) =>
-  item.editions.flatMap (edition) =>
-    shared := {
-      acronym: edition.acronym, seriesName: edition.seriesName, formerIds: item.formerIds
-      seriesTitle: item.title === edition.title ? undefined : item.title
-      title: edition.title, year: edition.year, href: edition.href, topics: edition.topics, location: edition.location
-    }
-    meetings := edition.dates.map (span) =>
-      {...shared, kind: 'conferences', date: span.start, ends: span.end ?? span.start, span}
-    deadlines := (edition.deadlines ?? []).flatMap (deadline) =>
-      date := dateOf(deadline.at)
-      date ? [{...shared, kind: 'deadlines', date, ends: date, deadline}] : []
-    seen := new Map()
-    for entry of [...meetings, ...deadlines]
-      key := JSON.stringify([item.calendarId ?? item.id, edition.calendarId ?? edition.key, ...calendarEntryKey(entry)])
-      if existing := seen.get(key)
-        if JSON.stringify(existing) !== JSON.stringify(entry)
-          throw new Error(`Duplicate calendar entry ID at ${edition.href}. Give the distinct dates explicit ids.`)
-        continue
-      seen.set(key, entry)
-    [...seen].map(([key, entry]) => ({...entry, uid: `${encodeURIComponent(key)}@confu.org`}))
+export dateIndex := -> createDateIndex(series)

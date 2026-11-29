@@ -1,0 +1,67 @@
+import {dateOf} from './format.civet'
+
+slugify := (value) ->
+  value.normalize('NFKD').replace(/\p{M}/gu, '').replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '')
+
+editionOrder := new Intl.Collator('en', {numeric: true})
+export loadSeries := (records, pathFor = (path) => path) ->
+  slugs := new Set()
+  series := Object.entries(records).map ([file, record]) =>
+    slug := record.id && slugify(record.id)
+    slugKey := slug?.toLowerCase()
+    if !/^[A-Z]/.test(slug ?? '')
+      throw new Error(`Series URL segment must start with an uppercase letter in ${file}`)
+    if slugs.has(slugKey) || !record.title || !record.editions
+      throw new Error(`Invalid or duplicate series in ${file}`)
+    slugs.add(slugKey)
+    href := pathFor(`/${slug}/`)
+    editions := Object.entries(record.editions).map ([key, edition]) =>
+      if !/^[\w-]+$/.test(key)
+        throw new Error(`Invalid edition key ${key} in ${file}`)
+      year := edition.year ?? key.match(/^\d{4}/)?.[0]
+      dates := [edition.when].flat().filter(Boolean)
+      for {start, end} of dates when end && end < start
+        throw new Error(`Conference end date precedes its start in ${file}, edition ${key}`)
+      {
+        ...edition, key, year, seriesName: record.acronym
+        acronym: edition.acronym ?? record.acronym
+        title: edition.title ?? record.title
+        topics: edition.topics ?? record.topics ?? []
+        href: `${href}${key}/`
+        dates
+      }
+    editions.sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || editionOrder.compare(b.key, a.key))
+    { ...record, slug, href, editions }
+  series.sort((a, b) => a.acronym.localeCompare(b.acronym, 'en', {numeric: true}))
+
+calendarEntryKey := ({deadline, span}) ->
+  if deadline
+    return deadline.id ? ['deadline', 'id', deadline.id] :
+      ['deadline', deadline.milestone, deadline.deliverable, deadline.tier, deadline.label, [...(deadline.tracks ?? [])].sort()]
+  span.id ? ['conference', 'id', span.id] : ['conference', span.label]
+
+export createDateIndex := (series) ->
+  entries := series.flatMap (item) =>
+    item.editions.flatMap (edition) =>
+      shared := {
+        acronym: edition.acronym, seriesName: edition.seriesName, formerIds: item.formerIds
+        seriesTitle: item.title === edition.title ? undefined : item.title
+        title: edition.title, year: edition.year, href: edition.href, topics: edition.topics, location: edition.location
+      }
+      meetings := edition.dates.map (span) =>
+        {...shared, kind: 'conferences', date: span.start, ends: span.end ?? span.start, span}
+      deadlines := (edition.deadlines ?? []).flatMap (deadline) =>
+        date := dateOf(deadline.at)
+        date ? [{...shared, kind: 'deadlines', date, ends: date, deadline}] : []
+      seen := new Map()
+      for entry of [...meetings, ...deadlines]
+        key := JSON.stringify([item.calendarId ?? item.id, edition.calendarId ?? edition.key, ...calendarEntryKey(entry)])
+        if existing := seen.get(key)
+          if JSON.stringify(existing) !== JSON.stringify(entry)
+            throw new Error(`Duplicate calendar entry ID at ${edition.href}. Give the distinct dates explicit ids.`)
+          continue
+        seen.set(key, entry)
+      [...seen].map(([key, entry]) => ({...entry, uid: `${encodeURIComponent(key)}@confu.org`}))
+  if new Set(entries.map((entry) => entry.uid)).size !== entries.length
+    throw new Error('Duplicate calendar UIDs. Check series and edition calendarId values.')
+  entries

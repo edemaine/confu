@@ -1,0 +1,293 @@
+$schema: http://json-schema.org/draft-07/schema#
+title: Confu event series
+type: object
+required: [id, acronym, title, editions]
+additionalProperties: false
+properties:
+  id: { $ref: "#/definitions/text" }
+  acronym: { $ref: "#/definitions/text" }
+  title: { $ref: "#/definitions/text" }
+  calendarId: { $ref: "#/definitions/text" }
+  formerIds: { $ref: "#/definitions/textList" }
+  topics: { $ref: "#/definitions/textList" }
+  notes: { $ref: "#/definitions/textList" }
+  links: { $ref: "#/definitions/links" }
+  changelog:
+    type: array
+    items:
+      type: object
+      required: [pr, by, summary]
+      additionalProperties: false
+      properties:
+        pr: { type: integer, minimum: 1 }
+        by: { $ref: "#/definitions/text" }
+        summary: { $ref: "#/definitions/text" }
+        editions:
+          type: array
+          items: { $ref: "#/definitions/editionReference" }
+  editions:
+    type: object
+    minProperties: 1
+    propertyNames: { $ref: "#/definitions/editionKey" }
+    additionalProperties: { $ref: "#/definitions/edition" }
+
+definitions:
+  text: { type: string, minLength: 1 }
+  textList:
+    type: array
+    items: { $ref: "#/definitions/text" }
+  textOrList:
+    anyOf:
+      - { $ref: "#/definitions/text" }
+      - { $ref: "#/definitions/textList" }
+  editionKey: { type: string, pattern: "^[A-Za-z0-9_-]+$" }
+  year: { type: integer, minimum: 1000, maximum: 9999 }
+  editionReference:
+    anyOf:
+      - { $ref: "#/definitions/editionKey" }
+      - { $ref: "#/definitions/year" }
+  url: { type: string, format: uri, pattern: "^https?://" }
+  date: { type: string, format: date }
+  deadlineTime:
+    description: A calendar date, an exact time with an offset, or a local time with no known offset.
+    anyOf:
+      - { $ref: "#/definitions/date" }
+      - { type: string, format: date-time, pattern: "T" }
+      - type: object
+        required: [date, time]
+        additionalProperties: false
+        properties:
+          date: { $ref: "#/definitions/date" }
+          time:
+            {
+              type: string,
+              pattern: "^(?:[01][0-9]|2[0-3]):[0-5][0-9](?::[0-5][0-9])?$",
+            }
+  span:
+    type: object
+    required: [start]
+    additionalProperties: false
+    properties:
+      id: { $ref: "#/definitions/text" }
+      start: { $ref: "#/definitions/date" }
+      end: { $ref: "#/definitions/date" }
+      label: { $ref: "#/definitions/text" }
+  deadline:
+    type: object
+    required: [milestone]
+    additionalProperties: false
+    properties:
+      milestone:
+        enum:
+          [
+            submission,
+            submission-registration,
+            notification,
+            camera-ready,
+            registration,
+            hotel,
+            final,
+          ]
+      at: { $ref: "#/definitions/deadlineTime" }
+      id: { $ref: "#/definitions/text" }
+      label: { $ref: "#/definitions/text" }
+      deliverable: { $ref: "#/definitions/text" }
+      track: { $ref: "#/definitions/text" }
+      tracks: { $ref: "#/definitions/textList" }
+      tier: { enum: [early, regular, late] }
+      status: { enum: [tentative, postponed] }
+      notes: { $ref: "#/definitions/textList" }
+      reference: { $ref: "#/definitions/url" }
+      previous:
+        type: array
+        items:
+          type: object
+          required: [at]
+          additionalProperties: false
+          properties:
+            at: { $ref: "#/definitions/deadlineTime" }
+            reason: { $ref: "#/definitions/text" }
+  links:
+    type: array
+    items:
+      type: object
+      required: [type, url]
+      additionalProperties: false
+      properties:
+        type:
+          {
+            enum:
+              [
+                website,
+                proceedings,
+                source,
+                cfp,
+                program,
+                accepted-papers,
+                submission,
+              ],
+          }
+        url: { $ref: "#/definitions/url" }
+        label: { $ref: "#/definitions/text" }
+  relationship:
+    type: object
+    required: [type, series, edition]
+    additionalProperties: false
+    properties:
+      type:
+        {
+          enum:
+            [
+              after,
+              before,
+              concurrent-with,
+              part-of,
+              sibling,
+              successor,
+              predecessor,
+              merged-into,
+            ],
+        }
+      series: { $ref: "#/definitions/text" }
+      edition: { $ref: "#/definitions/editionReference" }
+      label: { $ref: "#/definitions/text" }
+      direction: { const: incoming }
+  people:
+    type: array
+    items:
+      type: object
+      required: [name]
+      additionalProperties: false
+      properties:
+        name: { $ref: "#/definitions/text" }
+        role: { $ref: "#/definitions/text" }
+        track: { $ref: "#/definitions/textOrList" }
+        affiliation: { $ref: "#/definitions/textOrList" }
+        notes: { $ref: "#/definitions/textList" }
+  count: { type: integer, minimum: 0 }
+  countMap:
+    type: object
+    additionalProperties: { $ref: "#/definitions/count" }
+  breakdown:
+    type: array
+    items:
+      type: object
+      required: [count, label]
+      additionalProperties: false
+      properties:
+        count: { $ref: "#/definitions/count" }
+        label: { $ref: "#/definitions/text" }
+  reviewTotals:
+    type: object
+    additionalProperties: false
+    properties:
+      submitted: { $ref: "#/definitions/count" }
+      accepted: { $ref: "#/definitions/count" }
+      rejected: { $ref: "#/definitions/count" }
+      invited: { $ref: "#/definitions/count" }
+      withdrawn: { $ref: "#/definitions/count" }
+  reviews:
+    type: object
+    additionalProperties: false
+    properties:
+      overall: { $ref: "#/definitions/reviewTotals" }
+      by-track:
+        type: object
+        additionalProperties: { $ref: "#/definitions/reviewTotals" }
+      acceptedAs: { $ref: "#/definitions/countMap" }
+      notes: { $ref: "#/definitions/textList" }
+      breakdown: { $ref: "#/definitions/breakdown" }
+  counts:
+    type: object
+    additionalProperties: false
+    properties:
+      submissions: { $ref: "#/definitions/reviews" }
+      videos: { $ref: "#/definitions/reviews" }
+      registrations:
+        type: object
+        additionalProperties: false
+        properties:
+          total: { $ref: "#/definitions/count" }
+          byAudience: { $ref: "#/definitions/countMap" }
+          breakdown: { $ref: "#/definitions/breakdown" }
+  registrationFees:
+    type: object
+    required: [rates]
+    additionalProperties: false
+    if:
+      properties:
+        rates:
+          type: array
+          contains:
+            type: object
+            required: [amount]
+            properties:
+              amount: { type: string, pattern: "[1-9]" }
+    then:
+      required: [currency]
+      properties:
+        currency: {}
+    properties:
+      currency: { type: string, pattern: "^[A-Z]{3}$" }
+      rates:
+        type: array
+        items:
+          type: object
+          required: [amount]
+          additionalProperties: false
+          properties:
+            amount: { type: string, pattern: '^[0-9]+(\.[0-9]+)?$' }
+            audience: { $ref: "#/definitions/text" }
+            tier: { enum: [early, regular, late] }
+            label: { $ref: "#/definitions/text" }
+  edition:
+    type: object
+    additionalProperties: false
+    properties:
+      acronym: { $ref: "#/definitions/text" }
+      title: { $ref: "#/definitions/text" }
+      year: { $ref: "#/definitions/year" }
+      calendarId: { $ref: "#/definitions/text" }
+      topics: { $ref: "#/definitions/textList" }
+      location: { $ref: "#/definitions/text" }
+      unmappedLocations:
+        type: object
+        additionalProperties: { type: string, pattern: '\S' }
+      when:
+        anyOf:
+          - { $ref: "#/definitions/span" }
+          - type: array
+            items: { $ref: "#/definitions/span" }
+      deadlines:
+        type: array
+        items: { $ref: "#/definitions/deadline" }
+      links: { $ref: "#/definitions/links" }
+      notes: { $ref: "#/definitions/textList" }
+      specialIssues: { $ref: "#/definitions/textList" }
+      relationships:
+        type: array
+        items: { $ref: "#/definitions/relationship" }
+      committees:
+        type: object
+        additionalProperties: { $ref: "#/definitions/people" }
+      plenary: { $ref: "#/definitions/people" }
+      counts: { $ref: "#/definitions/counts" }
+      fees:
+        type: object
+        additionalProperties: false
+        properties:
+          registration:
+            anyOf:
+              - { $ref: "#/definitions/registrationFees" }
+              - type: array
+                items: { $ref: "#/definitions/registrationFees" }
+      legacy:
+        description: Unresolved fields retained by the legacy importer.
+        type: array
+        items:
+          type: object
+          required: [field, text]
+          additionalProperties: false
+          properties:
+            field: { $ref: "#/definitions/text" }
+            text: { type: string }

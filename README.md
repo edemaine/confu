@@ -20,7 +20,7 @@ In Timeline or Calendar, open **iCalendar** to download the filtered dates as an
 - [x] Calendar downloads and subscriptions, venue maps, and historical plots.
 - [ ] Backfill missing historical dates and review topic assignments.
 - [x] Build and deploy to GitHub Pages on pushes to `main` and on a daily schedule.
-- [ ] Validate proposed data edits in CI before merge.
+- [x] Validate proposed data edits in CI before merge.
 - [ ] Add a submission form that opens pull requests for new events and corrections.
 - [ ] Show pending proposals and publish a changelog for each series.
 
@@ -48,7 +48,11 @@ The [Pages workflow](.github/workflows/pages.yml) publishes the site on pushes t
 
 ### Contributing event data
 
-Edit the relevant file in [data/series/](data/series/) and open a pull request. Each file holds shared information about a series and an `editions` mapping keyed by year or edition ID. Link to the source for new facts when available, such as a call for papers or proceedings preface. Run `pnpm build` to check the changes. If a new physical venue fails location validation, update [data/location-coordinates.yaml](data/location-coordinates.yaml) or record an explicit exception as described in [DESIGN.md](DESIGN.md).
+Edit the relevant file in [data/series/](data/series/) and open a pull request. Each file holds shared information about a series and an `editions` mapping keyed by year or edition ID. Link to the source for new facts when available, such as a call for papers or proceedings preface.
+
+Run `pnpm format:data` to format the YAML with Prettier and `pnpm check:data` to validate it against the [schemas](data/schema/), check calendar IDs, and verify that physical locations can be mapped. If a venue fails location validation, update [data/location-coordinates.yaml](data/location-coordinates.yaml) or record an explicit exception as described in [DESIGN.md](DESIGN.md).
+
+The [CI workflow](.github/workflows/check.yml) checks data and formatting on pull requests and pushes to `main`. Pull requests also build the site. Publishing runs separately and depends on the Pages build.
 
 ## Technology and layout
 
@@ -58,6 +62,7 @@ Astro builds the YAML catalog into a static site that can be hosted without a da
 | --- | --- |
 | [`data/series/`](data/series/) | One YAML file per event series |
 | [`data/location-coordinates.yaml`](data/location-coordinates.yaml) | Coordinates and aliases for venue maps |
+| [`data/schema/`](data/schema/) | JSON Schemas written in YAML for the catalog and coordinates |
 | [`src/pages/`](src/pages/) and [`src/layouts/`](src/layouts/) | Astro routes, layouts, and static endpoints |
 | [`src/components/`](src/components/) and [`src/styles/`](src/styles/) | Solid components written in Civet and Sass styles |
 | [`src/lib/`](src/lib/) | Catalog loading, indexing, search, calendar logic, and formatting |

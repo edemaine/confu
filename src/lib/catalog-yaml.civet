@@ -1,0 +1,11 @@
+import {parseDocument} from 'yaml'
+
+export parseCatalogDocument := (source, lineCounter?) ->
+  parseDocument(source, {version: '1.2', schema: 'core', stringKeys: true, lineCounter})
+
+export parseCatalogYaml := (source) ->
+  document := parseCatalogDocument(source)
+  issue := document.errors[0] ?? document.warnings[0]
+  if issue
+    throw issue
+  document.toJS()

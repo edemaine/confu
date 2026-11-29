@@ -2,12 +2,6 @@ import {announcedTime, deadlineLabel, exactTime, humanEdition, topicLabel} from 
 
 calendarOrigin := import.meta.env.SITE
 
-export calendarEntryKey := ({deadline, span}) ->
-  if deadline
-    return deadline.id ? ['deadline', 'id', deadline.id] :
-      ['deadline', deadline.milestone, deadline.deliverable, deadline.tier, deadline.label, [...(deadline.tracks ?? [])].sort()]
-  span.id ? ['conference', 'id', span.id] : ['conference', span.label]
-
 escapeText := (value) -> String(value).replaceAll('\\', '\\\\').replace(/\r\n?|\n/g, '\\n').replaceAll(',', '\\,').replaceAll(';', '\\;')
 encoder := new TextEncoder()
 

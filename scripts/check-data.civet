@@ -1,0 +1,63 @@
+import {readdirSync, readFileSync} from 'node:fs'
+import Ajv from 'ajv'
+import addFormats from 'ajv-formats'
+import {LineCounter} from 'yaml'
+import {createDateIndex, loadSeries} from '../src/lib/catalog-data.civet'
+import {parseCatalogDocument, parseCatalogYaml} from '../src/lib/catalog-yaml.civet'
+import {makeLocationLookup, validateLocations} from '../src/lib/location-data.civet'
+
+ajv := new Ajv({allErrors: true, strict: true})
+addFormats(ajv)
+
+compileSchema := (name) -> ajv.compile(parseCatalogYaml(readFileSync(`data/schema/${name}.yaml`, 'utf8')))
+validateSeries := compileSchema('series')
+validateCoordinates := compileSchema('location-coordinates')
+
+let failures = 0
+report := (message) ->
+  failures++
+  console.error(message)
+
+readValidated := (file, validate) ->
+  lines := new LineCounter()
+  document := parseCatalogDocument(readFileSync(file, 'utf8'), lines)
+  yamlIssues := [...document.errors, ...document.warnings]
+  if yamlIssues.length
+    for issue of yamlIssues
+      report(`${file}:${issue.message}`)
+    return
+
+  value := document.toJS()
+  if validate(value)
+    return value
+
+  for error of validate.errors
+    path := error.instancePath.split('/').slice(1).map((key) => key.replaceAll('~1', '/').replaceAll('~0', '~'))
+    field := error.params.additionalProperty ?? error.params.missingProperty
+    if field != null
+      path.push(field)
+    node := document.getIn(path, true) ?? document.getIn(path.slice(0, -1), true)
+    {line, col} := lines.linePos(node?.range?.[0] ?? 0)
+    report(`${file}:${line}:${col}: ${path.join('.') || '(root)'} ${error.message}`)
+
+main := ->
+  files := readdirSync('data/series').filter((name) => name.endsWith('.yaml')).sort()
+  records := Object.fromEntries(files.map (name) =>
+    file := `data/series/${name}`
+    [file, readValidated(file, validateSeries)])
+  coordinates := readValidated('data/location-coordinates.yaml', validateCoordinates)
+  if failures
+    return
+
+  series := loadSeries(records)
+  editions := series.flatMap((item) => item.editions)
+  validateLocations(editions, makeLocationLookup(coordinates))
+  createDateIndex(series)
+  console.log(`Checked ${series.length} series and ${editions.length} editions.`)
+
+try
+  main()
+catch error
+  report(error.message)
+if failures
+  process.exitCode = 1

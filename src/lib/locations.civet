@@ -1,38 +1,8 @@
-import {parse} from 'yaml'
 import coordinateSource from '../../data/location-coordinates.yaml?raw'
+import {parseCatalogYaml} from './catalog-yaml.civet'
+import {makeLocationLookup, validateLocations as validateMappedLocations} from './location-data.civet'
 
-const {places, aliases} = parse(coordinateSource)
-const points = new Map(Object.entries(places).map(([label, position]) => [label, [...position, label]]))
-const coordinates = new Map(points)
-const suffixes = new Map()
+export {isPhysicalLocation, splitLocations} from './location-data.civet'
 
-// Semicolons inside venue notes belong to the note.
-export splitLocations := (location) -> (location ?? '').split(/;(?![^()]*\))/).map((place) => place.trim()).filter(Boolean)
-
-export isPhysicalLocation := (place) ->
-  !/^(?:online|virtual|remote)(?: (?:event|conference|only))?(?=$|\s*[,(/])|^(?:tbd|tba|to be announced|to be determined)$|(?:,\s*|\(\s*)(?:online|virtual)\s*\)?$/i.test(place)
-
-addressParts := (place) -> place.replace(/\s+\([^()]*\)$/, '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase()
-  .split(/,(?![^()]*\))/).map((part) => part.trim()).filter(Boolean)
-
-for [address, label] of Object.entries(aliases)
-  coordinates.set(address, points.get(label))
-
-for [address, point] of coordinates
-  key := addressParts(address).join(',')
-  if !suffixes.has(key)
-    suffixes.set(key, point)
-  else if suffixes.get(key) !== point
-    // Conflicting spellings require an exact match.
-    suffixes.set(key, null)
-
-export locationCoordinates := (place) ->
-  if !isPhysicalLocation(place)
-    return
-  if point := coordinates.get(place)
-    return point
-  parts := addressParts(place)
-  for let index = 0; index < parts.length - 1; index++
-    if point := suffixes.get(parts.slice(index).join(','))
-      return point
-  return undefined
+export locationCoordinates := makeLocationLookup(parseCatalogYaml(coordinateSource))
+export validateLocations := (editions) -> validateMappedLocations(editions, locationCoordinates)

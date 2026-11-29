@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { editions, series } from '../../lib/catalog.civet';
-import { seriesLocationMap, validateLocations } from '../../lib/location-map.civet';
+import { seriesLocationMap } from '../../lib/location-map.civet';
+import { validateLocations } from '../../lib/locations.civet';
 
 export function getStaticPaths() {
   if (import.meta.env.PROD) validateLocations(editions);
