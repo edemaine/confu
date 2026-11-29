@@ -1,6 +1,7 @@
 ---
 import Site from './Site.astro';
 import EventHeader from '../components/EventHeader.civet';
+import EventDateHistory from '../components/EventDateHistory.civet';
 import EventHistory from '../components/EventHistory.civet';
 import EventLocationMap from '../components/EventLocationMap.civet';
 import { humanEdition } from '../lib/format.civet';
@@ -13,6 +14,7 @@ const pageUrl = new URL(edition?.href ?? series.href, Astro.site ?? Astro.url).h
   <EventHeader series={series} edition={edition} updatedOn={seriesUpdateDates.get(series.sourcePath)} pageUrl={pageUrl} />
   <slot />
   <EventLocationMap series={series} edition={edition} />
+  <EventDateHistory series={series} edition={edition} />
   <EventHistory series={series} edition={edition} />
   <script>import '../lib/plot-tooltip.civet';</script>
   <script>import '../lib/plot-breakdowns.civet';</script>

@@ -1,0 +1,126 @@
+"civet solid"
+import {For} from 'solid-js'
+import {announcedTime, dateOf, dateSpan, deadlineLabel, humanEdition, topicLabel} from '../lib/format.civet'
+
+kinds := [
+  {key: 'conference', label: 'Conference'}
+  {key: 'submission', label: 'Submission'}
+  {key: 'notification', label: 'Notification'}
+  {key: 'camera-ready', label: 'Camera ready'}
+  {key: 'other', label: 'Other deadlines'}
+]
+monthNames := ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+monthDays := [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+
+monthPosition := (date, year) ->
+  [dateYear, month, day] := date.split('-').map(Number)
+  (dateYear - year) * 12 + month - 1 + (day - 1) / monthDays[month - 1]
+
+monthLabel := (month) ->
+  name := monthNames[(month + 12) % 12]
+  if month < 0
+    return `${name} (prior year)`
+  month >= 12 ? `${name} (next year)` : name
+
+marksFor := (event) ->
+  meetings := event.dates.map (span) =>
+    {kind: 'conference', date: span.start, end: span.end ?? span.start, label: `Conference · ${dateSpan(span)}`}
+  deadlines := new Map()
+  for deadline of event.deadlines ?? []
+    date := dateOf(deadline.at)
+    if !date
+      continue
+    {milestone} := deadline
+    kind := if milestone === 'submission-registration'
+      'submission'
+    else if kinds.some((item) => item.key === milestone)
+      milestone
+    else
+      'other'
+    tracks := deadline.tracks ?? (deadline.track ? [deadline.track] : [])
+    milestoneLabel := deadlineLabel(deadline, {includeDeadline: false})
+    trackLabel := tracks.length ? ` (${tracks.map(topicLabel).join(', ')})` : ''
+    label := `${milestoneLabel}${trackLabel} · ${announcedTime(deadline.at)}`
+    day := deadlines.get(date) ?? new Map()
+    labels := day.get(kind) ?? new Set()
+    labels.add(label)
+    day.set(kind, labels)
+    deadlines.set(date, day)
+  [...meetings, ...[...deadlines].flatMap ([date, day]) =>
+    [...day].map ([kind, labels], index) =>
+      {kind, date, shift: (index - (day.size - 1) / 2) * 6, label: [...labels].join('\n')}
+  ]
+
+tickIndices := (count, limit) ->
+  size := Math.min(count, limit)
+  new Set(Array.from({length: size}, (_, index) => Math.round(index * (count - 1) / Math.max(1, size - 1))))
+
+export default function EventDateHistory({series, edition})
+  rows := series.editions.filter((event) => event.year).map((event) => ({event, marks: marksFor(event)}))
+    .filter(({marks}) => marks.length).reverse()
+  if rows.length < 2
+    return null
+  marks := rows.flatMap(({event, marks}) =>
+    marks.flatMap(({date, end}) => [date, end].filter(Boolean).map((day) => monthPosition(day, +event.year))))
+  ordinary := marks.filter((month) => month >= -12 && month < 24)
+  first := ordinary.length ? Math.floor(Math.min(...ordinary)) : 0
+  last := ordinary.length ? Math.floor(Math.max(...ordinary)) + 1 : 12
+  earlier := marks.some((month) => month < -12)
+  later := marks.some((month) => month >= 24)
+  top := first - Number(earlier)
+  bottom := last + Number(later)
+  y := (month) => `${100 * (month - top) / (bottom - top)}%`
+  position := (date, year) ->
+    month := monthPosition(date, year)
+    if month < -12
+      return first - .5
+    month >= 24 ? last + .5 : month
+
+  step := Math.ceil((last - first) / 10)
+  ticks := []
+  for let month = first; month < last; month++
+    if (month - first) % step === 0 || month === 0 || month === 12
+      ticks.push({month, label: monthLabel(month)})
+  if earlier
+    ticks.unshift({month: first - .5, label: 'Earlier'})
+  if later
+    ticks.push({month: last + .5, label: 'Later'})
+
+  ticksByEdition := tickIndices(rows.length, 9)
+  compactTicks := tickIndices(rows.length, 4)
+  visibleKinds := kinds.filter(({key}) => rows.some(({marks}) => marks.some(({kind}) => kind === key)))
+
+  <section id="date-history" class="detail-card history-plot date-history" aria-label="Dates by edition">
+    <div class="history-heading">
+      <h2>Dates</h2>
+      <div class="plot-legend">
+        <For each={visibleKinds}>{(kind) =>
+          <span class={`plot-key date-kind-${kind.key}`}><span class="date-history-swatch" aria-hidden="true" />{kind.label}</span>
+        }</For>
+      </div>
+    </div>
+    <div class="date-history-chart" style={{'--date-months': String(bottom - top)}}>
+      <For each={ticks}>{({month, label}) =>
+        <div classList={{'date-history-rule': true, 'year-boundary': month === 0 || month === 12}} style={{top: y(month)}} aria-hidden="true">
+          <span>{label}</span>
+        </div>
+      }</For>
+      <For each={rows}>{({event, marks}, index) =>
+        current := event.key === edition?.key
+        name := humanEdition(event)
+        <div class="date-history-column" classList={{current}} style={{left: `${100 * (index() + .5) / rows.length}%`}}>
+          <span class="date-history-year" aria-hidden="true"
+            data-tick={ticksByEdition.has(index()) ? '' : undefined}
+            data-compact-tick={compactTicks.has(index()) ? '' : undefined}>{event.year}</span>
+          <For each={marks}>{({kind, date, end, shift, label}) =>
+            start := position(date, +event.year)
+            finish := end ? position(end, +event.year) : start
+            <a class={`date-history-mark date-kind-${kind}`} href={event.href} aria-current={current ? 'page' : undefined}
+              style={{top: y(start), '--span': y(finish - start + top), '--shift': `${shift ?? 0}px`}}
+              aria-label={`${name} · ${label.replaceAll('\n', ' · ')}`} data-plot-event={name} data-plot-value={label} />
+          }</For>
+        </div>
+      }</For>
+    </div>
+    <div class="plot-tooltip" hidden aria-hidden="true"><strong></strong><span></span></div>
+  </section>

@@ -985,6 +985,97 @@ thead
     display: block
     color: var(--muted)
 
+.date-history
+  margin-top: .65rem
+
+  .plot-tooltip span
+    white-space: pre-line
+
+.date-history-chart
+  position: relative
+  height: clamp(15rem, calc(var(--date-months) * 2.25rem), 48rem)
+  margin: .85rem .7rem 1.6rem 6.2rem
+  border-inline-start: 1px solid var(--line)
+  border-bottom: 1px solid var(--muted)
+
+.date-history-rule
+  position: absolute
+  inset-inline: 0
+  border-top: 1px solid var(--line)
+
+  &.year-boundary
+    border-color: var(--muted)
+
+  span
+    position: absolute
+    inset-inline-end: calc(100% + .35rem)
+    transform: translateY(-50%)
+    color: var(--muted)
+    font-size: .73rem
+    white-space: nowrap
+
+.date-history-column
+  position: absolute
+  inset-block: 0
+  width: 0
+
+  &.current
+    border-left: 1px dashed var(--accent)
+
+.date-history-year
+  position: absolute
+  top: calc(100% + .18rem)
+  transform: translateX(-50%)
+  color: var(--muted)
+  font-size: .76rem
+  font-variant-numeric: tabular-nums
+
+.date-history-year:not([data-tick])
+  display: none
+
+.date-history-mark, .date-history-swatch
+  width: .49rem
+  height: .49rem
+  border-radius: 50%
+  background: var(--series-color)
+
+  &.date-kind-conference, .date-kind-conference &
+    border-radius: .15rem
+
+.date-history-mark
+  position: absolute
+  left: var(--shift)
+  transform: translate(-50%, -50%)
+  box-shadow: 0 0 0 1px var(--surface)
+
+  &.date-kind-conference
+    height: calc(var(--span) + .46rem)
+    transform: translate(-50%, -.23rem)
+
+  &::before
+    content: ''
+    position: absolute
+    inset: -.14rem
+
+  &:hover, &:focus-visible
+    z-index: 1
+    box-shadow: 0 0 0 1px var(--ink)
+
+.date-history .date-kind-submission
+  --series-color: var(--plot-submitted)
+
+.date-history .date-kind-notification
+  --series-color: var(--plot-blue)
+
+.date-history .date-kind-camera-ready
+  --series-color: var(--plot-yellow)
+
+.date-history .date-kind-other
+  --series-color: var(--muted)
+
+.date-history .date-kind-conference
+  --series-color: var(--accent)
+
 .location-map .plot-tooltip
   pointer-events: auto
 
@@ -1022,6 +1113,15 @@ thead
       block-size: .6rem
 
 @media (max-width: 43rem)
+  .date-history-year:not([data-compact-tick])
+    display: none
+
+  .date-history-year[data-compact-tick]
+    display: block
+
+  .date-history-chart
+    margin-inline: 5.6rem .5rem
+
   .primary-nav a
     padding-inline: .4rem
 
