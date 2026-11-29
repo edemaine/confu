@@ -1,16 +1,23 @@
 ---
 import Site from '../layouts/Site.astro';
 import { sitePath } from '../lib/site-path.civet';
+
+const repository = 'https://github.com/edemaine/confu';
 ---
 <Site title="About">
   <article class="about-page">
     <h1>About Confu / Erik Demaine’s List of Events</h1>
     <p>Confu tracks deadlines and other details of research conferences and workshops, with a current focus on theoretical computer science. Browse the <a href={sitePath('/')}>Timeline</a> or <a href={sitePath('/calendar/')}>Calendar</a> by date, or explore the <a href={sitePath('/events/')}>Events</a> archive by series.</p>
+    <nav class="about-links" aria-label="Project links">
+      <a class="control" href={`${repository}#using-confu`}>Documentation</a>
+      <a class="control" href={repository}>Source Code</a>
+      <a class="control" href={`${repository}/issues`}>Issues</a>
+    </nav>
 
     <h2>History</h2>
     <p>I started <em>Erik Demaine’s List of Events</em> as a personal reference so I could look up deadlines even when conference websites went down. I never intended to make it public. Originally, I entered the details by hand and served the site through <a href="https://github.com/edemaine/confu-old">a Perl CGI script, later ported to Python</a>. Over time the list grew into a historical archive, but its coverage grew spotty as it slowly fell out of date.</p>
     <p>The advent of Large Language Models inspired me to rewrite the site, both modernizing the code and making it easier to research and keep the event listings up to date.</p>
-    <p>Confu is open source. The <a href="https://github.com/edemaine/confu">source code is on GitHub</a> under the MIT License.</p>
+    <p>Confu is available under the <a href={`${repository}/blob/main/LICENSE`}>MIT License</a>.</p>
     <p class="about-signoff">— <a href="https://erikdemaine.org/">Erik Demaine</a></p>
   </article>
 </Site>
