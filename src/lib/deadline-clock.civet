@@ -1,5 +1,5 @@
 import {createSignal, onCleanup, onMount} from 'solid-js'
-import {dateOf, exactTime, localDateKey} from './format.civet'
+import {approximateDate, dateOf, exactTime, localDateKey} from './format.civet'
 
 export function useDeadlineClock(initial = null)
   [now, setNow] := createSignal(initial)
@@ -21,7 +21,7 @@ durationList := new Intl.ListFormat('en')
 units := (count, unit) -> `${count} ${unit}${count === 1 ? '' : 's'}`
 
 export function deadlineStatus(at, now)
-  if !at || now == null
+  if !at || now == null || approximateDate(at)
     return ''
   if !exactTime(at)
     today := localDateKey(new Date(now))

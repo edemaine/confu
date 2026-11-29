@@ -500,13 +500,14 @@ editions:
       - milestone: submission
         at: 2008-10-01T23:59:00-04:00
       - milestone: notification
-        at: 2008-11-15
-        notes:
-          - approximately
+        at:
+          month: 2008-11
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/alenex09/participation.php.html
       - milestone: camera-ready
-        at: 2008-12-15
-        notes:
-          - approximately
+        at:
+          month: 2008-12
+          part: mid
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/alenex09/participation.php.html
     when:
       start: 2009-01-03
       end: 2009-01-03
@@ -565,11 +566,21 @@ editions:
     deadlines:
       - milestone: submission
         at: 2009-10-01
+      - milestone: notification
+        at:
+          month: 2009-11
+          part: mid
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/alenex10/submissions.php.html
       - milestone: registration
         at: 2009-12-14
         tier: early
       - milestone: hotel
         at: 2009-12-14
+      - milestone: camera-ready
+        at:
+          month: 2009-12
+          part: mid
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/alenex10/submissions.php.html
     when:
       start: 2010-01-16
       end: 2010-01-16
@@ -636,6 +647,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 2010-10-05
+      - milestone: notification
+        at:
+          month: 2010-11
+          part: mid
       - milestone: registration
         at: 2010-12-20
         tier: early
@@ -769,6 +784,10 @@ editions:
       - milestone: submission
         at: 2011-10-03T23:59:00-04:00
         deliverable: paper
+      - milestone: notification
+        at:
+          month: 2011-11
+          part: mid
       - milestone: camera-ready
         at: 2011-12-12
   2013:
@@ -829,6 +848,17 @@ editions:
       - milestone: submission
         at: 2012-09-25T23:59:00-04:00
         deliverable: paper
+      - milestone: notification
+        at: 2012-10-22
+        reference: https://dmatheorynet.blogspot.com/2012/08/dmanet-alenex-2013-call-for-papers.html
+      - milestone: camera-ready
+        at: 2012-10-29
+        deliverable: title and abstract
+        reference: https://dmatheorynet.blogspot.com/2012/08/dmanet-alenex-2013-call-for-papers.html
+      - milestone: camera-ready
+        at: 2012-11-13
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2012/08/dmanet-alenex-2013-call-for-papers.html
   2014:
     title: 16th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -891,6 +921,9 @@ editions:
       - milestone: submission
         at: 2013-09-30T23:59:00-04:00
         deliverable: paper
+      - milestone: notification
+        at:
+          month: 2013-10
   2015:
     title: 17th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -951,6 +984,10 @@ editions:
       - milestone: submission
         at: 2014-09-22T23:59:00-04:00
         deliverable: paper
+      - milestone: notification
+        at:
+          month: 2014-10
+          part: late
   2016:
     title: 18th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1009,6 +1046,10 @@ editions:
       - milestone: submission
         at: 2015-09-02T23:59:00-04:00
         deliverable: paper
+      - milestone: notification
+        at:
+          month: 2015-10
+          part: late
   2017:
     title: 19th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1075,6 +1116,10 @@ editions:
       - milestone: submission
         at: 2016-08-15T23:00:00Z
         deliverable: paper
+      - milestone: notification
+        at:
+          month: 2016-10
+          part: early
   2018:
     title: 20th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1145,6 +1190,10 @@ editions:
       - milestone: submission
         at: 2017-08-18T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at:
+          month: 2017-10
+          part: early
   2019:
     title: 21st SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1217,6 +1266,10 @@ editions:
       - milestone: submission
         at: 2018-08-16T16:59:00-04:00
         deliverable: paper
+      - milestone: notification
+        at:
+          month: 2018-10
+          part: early
   2020:
     title: 22nd SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1557,6 +1610,10 @@ editions:
       - milestone: submission
         at: 2024-07-18T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at:
+          month: 2024-08
+          part: late
   2026:
     title: 28th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1632,6 +1689,10 @@ editions:
       - milestone: submission
         at: 2026-07-20T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at:
+          month: 2026-09
+          part: early
       - milestone: camera-ready
         at: 2026-10-19
       - milestone: registration

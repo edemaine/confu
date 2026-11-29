@@ -1,7 +1,7 @@
 "civet solid"
 import {createEffect, createSignal, For, onCleanup, Show} from 'solid-js'
 import {calendarMonths, monthNumber, monthWeeks, overlaps, shiftMonth, weekSpanRows} from '../lib/calendar.civet'
-import {announcedTime, calendarDate, calendarMonth, dateSpan, deadlineLabel, humanEdition} from '../lib/format.civet'
+import {announcedTime, approximateDate, calendarDate, calendarMonth, dateSpan, deadlineLabel, humanEdition} from '../lib/format.civet'
 import {peopleMatchLabel} from '../lib/search.civet'
 import CalendarLink from './CalendarLink.civet'
 
@@ -11,11 +11,12 @@ function CalendarEntry({entry, continuesBefore, continuesAfter, people})
   label := entry.deadline ? deadlineLabel(entry.deadline, {includeDeadline: false}) : entry.span.label ?? 'conference'
   multiDay := entry.date < entry.ends
   timing := entry.deadline ? announcedTime(entry.deadline.at) : multiDay && dateSpan({start: entry.date, end: entry.ends})
+  approximate := approximateDate(entry.deadline?.at)
   matchedPeople := -> peopleMatchLabel(people)
-  tooltip := -> [humanEdition(entry), label, timing, matchedPeople()].filter(Boolean).join(' · ')
+  tooltip := -> [humanEdition(entry), label, approximate ? `Approximate: ${timing}` : timing, matchedPeople()].filter(Boolean).join(' · ')
   classes := ['calendar-entry', entry.kind, multiDay && 'calendar-span', continuesBefore && 'continues-before', continuesAfter && 'continues-after'].filter(Boolean).join(' ')
   <a class={classes} data-milestone={entry.deadline?.milestone} href={entry.href} title={tooltip()} aria-label={tooltip()}>
-    <strong>{entry.acronym}</strong> <span>{entry.deadline ? label.toLowerCase() : label}</span>
+    <strong>{entry.acronym}</strong> <span>{entry.deadline ? label.toLowerCase() : label}<Show when={approximate}>{' '}<b aria-hidden="true">≈</b></Show></span>
     <Show when={matchedPeople()}>{(label) => <small class="calendar-people muted">{label()}</small>}</Show>
   </a>
 

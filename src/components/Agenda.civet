@@ -1,6 +1,6 @@
 "civet solid"
 import {batch, createEffect, createMemo, createSignal, For, onMount, Show, untrack} from 'solid-js'
-import {announcedClock, calendarMonth, compactDateSpan, dateSpan, deadlineLabel, exactTime, humanEdition, localClock, localDateKey, localTime, topicLabel} from '../lib/format.civet'
+import {announcedClock, announcedTime, approximateDate, calendarMonth, compactDateSpan, dateSpan, deadlineLabel, exactTime, humanEdition, localClock, localDateKey, localTime, topicLabel} from '../lib/format.civet'
 import {calendarLinkParams, calendarLinkState, monthBounds, overlaps} from '../lib/calendar.civet'
 import {dateHref, matchesTopics, query, queryFromParams, queryReady, selectedDateTypes, selectedTopics, showsDateType, updateUrl} from '../lib/filters.civet'
 import {peopleMatchLabel, useEventSearch} from '../lib/search.civet'
@@ -32,19 +32,23 @@ function AgendaList(props)
         <ul class="agenda-list">
           <For each={entries}>{(entry) =>
             {deadline} := entry
+            approximate := approximateDate(deadline?.at)
+            dateLabel := approximate ? announcedTime(deadline.at) : undefined
             kind := deadline ? deadlineLabel(deadline, {includeDeadline: false}) : 'Conference'
             metadata := deadline ? [deadline.tracks?.map(topicLabel).join(', '), announcedClock(deadline.at)] : [entry.location, entry.span?.label]
             details := metadata.filter(Boolean).join(' · ')
             localDeadline := exactTime(deadline?.at) && (localDateKey(new Date(deadline.at)) === entry.date ? localClock(deadline.at) : localTime(deadline.at))
             <li class="agenda-row" data-agenda-key={JSON.stringify([entry.href, entry.date, entry.ends, entry.deadline?.milestone, entry.deadline?.deliverable, entry.deadline?.tracks, entry.span?.label])}>
-              <CalendarLink class="agenda-date" date={entry.date} end={entry.ends}>
-                <time datetime={entry.date} aria-label={dateSpan({start: entry.date, end: entry.ends})}>{compactDateSpan(entry.date, entry.ends)}</time>
+              <CalendarLink class="agenda-date" date={entry.date} end={entry.ends} dateLabel={dateLabel}>
+                <Show when={approximate} fallback={<time datetime={entry.date} aria-label={dateSpan({start: entry.date, end: entry.ends})}>{compactDateSpan(entry.date, entry.ends)}</time>}>
+                  {dateLabel}
+                </Show>
               </CalendarLink>
               <a class="agenda-acronym" href={entry.href}>{humanEdition(entry)}</a>
               <strong class="agenda-kind">{kind}</strong>
               <div class="agenda-detail">
                 <div>{entry.title}</div>
-                <Show when={details || deadline}>
+                <Show when={details || deadline && !approximate}>
                   <div>{details}<Show when={props.mounted() && localDeadline}>{details ? ' · ' : ''}{localDeadline} your time</Show><Show when={props.mounted() && deadline}><i>{deadlineStatus(deadline.at, props.now())}</i></Show></div>
                 </Show>
                 <Show when={peopleMatchLabel(props.match(entry))}>{(label) => <div>{label()}</div>}</Show>
@@ -78,6 +82,8 @@ export default function Agenda(props)
   searching := search.active
   upcoming := (entry) ->
     at := entry.deadline?.at
+    if approximateDate(at)
+      return at.month >= today().slice(0, 7)
     exactTime(at) ? new Date(at).getTime() > now() : entry.ends >= today()
 
   onMount ->

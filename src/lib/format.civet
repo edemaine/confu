@@ -31,7 +31,19 @@ export compactDateSpan := (start, end) ->
     return dateSpan({start, end})
   start === end ? shortDate.format(utcDate(start)) : formatDateRange(shortDate, start, end)
 
-export dateOf := (at) -> typeof at === 'string' ? at.slice(0, 10) : at?.date
+export approximateDate := (at) -> typeof at === 'object' && !!at?.month
+
+export dateOf := (at) ->
+  if typeof at === 'string'
+    return at.slice(0, 10)
+  if !approximateDate(at)
+    return at?.date
+  {month, part} := at
+  date := utcDate(month + '-01')
+  date.setUTCMonth(date.getUTCMonth() + 1, 0)
+  lastDay := date.getUTCDate()
+  day := part === 'early' ? 1 : part === 'mid' ? Math.ceil(lastDay / 2) : lastDay
+  `${month}-${String(day).padStart(2, '0')}`
 
 export exactTime := (at) -> typeof at === 'string' && at.includes('T')
 
@@ -49,6 +61,11 @@ export announcedClock := (at) ->
 export announcedTime := (at) ->
   if !at
     return 'Date pending'
+  if approximateDate(at)
+    label := calendarMonth(at.month + '-01')
+    if at.part === 'mid'
+      return `Mid-${label}`
+    return at.part ? `${topicLabel(at.part)} ${label}` : label
   date := calendarDate(dateOf(at))
   time := announcedClock(at)
   time ? `${date}, ${time}` : exactTime(at) ? at : date

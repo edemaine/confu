@@ -8,4 +8,4 @@ export default function CalendarLink(props)
     date := props.date
     date ? calendarLinkParams(date.slice(0, 7), {date, ends: props.end ?? date}) : calendarLinkParams(props.month)
   label := -> props.date ? dateSpan({start: props.date, end: props.end}) : calendarMonth(props.month + '-01')
-  <a class={props.class ? `calendar-link ${props.class}` : 'calendar-link'} href={dateHref('/calendar/', dates())} title={`View ${label()} in calendar`} aria-label={props.label} aria-current={props.current}>{props.children}</a>
+  <a class={props.class ? `calendar-link ${props.class}` : 'calendar-link'} href={dateHref('/calendar/', dates())} title={`View ${props.dateLabel ?? label()} in calendar`} aria-label={props.label} aria-current={props.current}>{props.children}</a>

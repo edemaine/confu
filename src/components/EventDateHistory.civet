@@ -1,6 +1,6 @@
 "civet solid"
 import {For} from 'solid-js'
-import {announcedTime, dateOf, dateSpan, deadlineLabel, humanEdition, topicLabel} from '../lib/format.civet'
+import {announcedTime, approximateDate, dateOf, dateSpan, deadlineLabel, humanEdition, topicLabel} from '../lib/format.civet'
 
 kinds := [
   {key: 'conference', label: 'Conference'}
@@ -40,15 +40,17 @@ marksFor := (event) ->
     tracks := deadline.tracks ?? (deadline.track ? [deadline.track] : [])
     milestoneLabel := deadlineLabel(deadline, {includeDeadline: false})
     trackLabel := tracks.length ? ` (${tracks.map(topicLabel).join(', ')})` : ''
-    label := `${milestoneLabel}${trackLabel} · ${announcedTime(deadline.at)}`
+    approximate := approximateDate(deadline.at)
+    label := `${milestoneLabel}${trackLabel} · ${approximate ? 'Approximate: ' : ''}${announcedTime(deadline.at)}`
     day := deadlines.get(date) ?? new Map()
-    labels := day.get(kind) ?? new Set()
-    labels.add(label)
-    day.set(kind, labels)
+    key := approximate ? `≈${kind}` : kind
+    mark := day.get(key) ?? {kind, approximate, labels: new Set()}
+    mark.labels.add(label)
+    day.set(key, mark)
     deadlines.set(date, day)
   [...meetings, ...[...deadlines].flatMap ([date, day]) =>
-    [...day].map ([kind, labels], index) =>
-      {kind, date, shift: (index - (day.size - 1) / 2) * 6, label: [...labels].join('\n')}
+    [...day.values()].map ({kind, approximate, labels}, index) =>
+      {kind, date, approximate, shift: (index - (day.size - 1) / 2) * 6, label: [...labels].join('\n')}
   ]
 
 tickIndices := (count, limit) ->
@@ -112,10 +114,10 @@ export default function EventDateHistory({series, edition})
           <span class="date-history-year" aria-hidden="true"
             data-tick={ticksByEdition.has(index()) ? '' : undefined}
             data-compact-tick={compactTicks.has(index()) ? '' : undefined}>{event.year}</span>
-          <For each={marks}>{({kind, date, end, shift, label}) =>
+          <For each={marks}>{({kind, date, end, shift, label, approximate}) =>
             start := position(date, +event.year)
             finish := end ? position(end, +event.year) : start
-            <a class={`date-history-mark date-kind-${kind}`} href={event.href} aria-current={current ? 'page' : undefined}
+            <a class={`date-history-mark date-kind-${kind}`} classList={{'date-history-approximate': approximate}} href={event.href} aria-current={current ? 'page' : undefined}
               style={{top: y(start), '--span': y(finish - start + top), '--shift': `${shift ?? 0}px`}}
               aria-label={`${name} · ${label.replaceAll('\n', ' · ')}`} data-plot-event={name} data-plot-value={label} />
           }</For>

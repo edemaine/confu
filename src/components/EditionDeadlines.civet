@@ -1,13 +1,13 @@
 "civet solid"
 import {For, Show} from 'solid-js'
-import {announcedTime, dateOf, deadlineLabel, topicLabel} from '../lib/format.civet'
+import {announcedTime, approximateDate, dateOf, deadlineLabel, topicLabel} from '../lib/format.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
 import CalendarLink from './CalendarLink.civet'
 
 function DeadlineDate({at})
   date := dateOf(at)
   label := announcedTime(at)
-  date ? <CalendarLink date={date}>{label}</CalendarLink> : label
+  date ? <CalendarLink date={date} dateLabel={approximateDate(at) ? label : undefined}>{label}</CalendarLink> : label
 
 export default function EditionDeadlines({deadlines})
   now := useDeadlineClock()
