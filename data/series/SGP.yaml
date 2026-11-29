@@ -15,11 +15,29 @@ editions:
         url: http://www-i8.informatik.rwth-aachen.de/SGP/index.html
       - type: proceedings
         url: https://diglib.eg.org/collections/c008791e-95d4-45b8-923a-b68c9e3a982e
+      - type: source
+        label: Deadline source
+        url: https://archive.geometryprocessing.org/SGP-2003-Aachen/SGP/CFPPage/cfpInfo.htm
     counts:
       submissions:
         breakdown:
           - label: contributions in the proceedings
             count: 24
+    deadlines:
+      - milestone: submission
+        at: 2003-04-03
+        deliverable: abstract
+      - milestone: submission
+        at: 2003-04-06
+        deliverable: paper
+      - milestone: notification
+        at: 2003-05-12
+      - milestone: hotel
+        at: 2003-05-20
+      - milestone: registration
+        at: 2003-05-23
+      - milestone: camera-ready
+        at: 2003-06-02
   2004:
     title: 2nd Eurographics Symposium on Geometry Processing
     when:
@@ -116,11 +134,25 @@ editions:
         url: http://www.cg.tuwien.ac.at/events/SGP05/index.html
       - type: proceedings
         url: https://diglib.eg.org/collections/24d8350c-daf4-46cd-922e-43224a46d330
+      - type: source
+        label: Deadline source
+        url: https://www.cg.tuwien.ac.at/events/SGP05/dates.html
     counts:
       submissions:
         breakdown:
           - label: contributions in the proceedings
             count: 25
+    deadlines:
+      - milestone: submission
+        at: 2005-04-20
+        deliverable: abstract
+      - milestone: submission
+        at: 2005-04-27T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2005-05-23
+      - milestone: camera-ready
+        at: 2005-06-01
   2006:
     title: 4th Eurographics Symposium on Geometry Processing
     when:
@@ -135,6 +167,9 @@ editions:
       - type: source
         url: https://archive.geometryprocessing.org/SGP-2006-Sardinia/SGP06_overview.pdf
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://archive.geometryprocessing.org/SGP-2006-Sardinia/dates/index.html
     counts:
       submissions:
         overall:
@@ -150,6 +185,17 @@ editions:
           role: chair
         - name: Alla Sheffer
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2006-04-19
+        deliverable: abstract
+      - milestone: submission
+        at: 2006-04-26T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2006-05-17
+      - milestone: camera-ready
+        at: 2006-05-24
   2007:
     title: 5th Eurographics Symposium on Geometry Processing
     deadlines:
@@ -415,6 +461,9 @@ editions:
       - url: https://archive.geometryprocessing.org/SGP-2010-Lyon/committee.php.html
         type: source
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://archive.geometryprocessing.org/SGP-2010-Lyon/dates.php.html
     counts:
       submissions:
         breakdown:
@@ -485,6 +534,23 @@ editions:
         - name: Tino Weinkauf
         - name: Eugene Zhang
         - name: Richard Zhang
+    deadlines:
+      - milestone: submission
+        at: 2010-04-22
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-04-26
+        deliverable: paper
+      - milestone: notification
+        at: 2010-05-26
+      - milestone: camera-ready
+        at: 2010-06-10
+      - milestone: submission
+        at: 2010-06-17
+        deliverable: poster
+      - milestone: registration
+        at: 2010-06-22
+        tier: early
   2011:
     title: 9th Eurographics Symposium on Geometry Processing
     when:
@@ -499,11 +565,28 @@ editions:
       - type: source
         url: https://diglib.eg.org/items/a51afd3a-3e43-485c-9412-1f79228d13e8
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20200215045509/https://sgp2011-lgg.epfl.ch/Important_Dates.html
     counts:
       submissions:
         breakdown:
           - label: technical papers in the proceedings
             count: 22
+    deadlines:
+      - milestone: submission
+        at: 2011-04-18
+        deliverable: abstract
+      - milestone: submission
+        at: 2011-04-22
+        deliverable: paper
+      - milestone: notification
+        at: 2011-05-30
+      - milestone: notification
+        at: 2011-06-23
+        label: Final approval
+      - milestone: camera-ready
+        at: 2011-06-27
   2012:
     title: 10th Eurographics Symposium on Geometry Processing
     when:
@@ -518,11 +601,28 @@ editions:
       - type: source
         url: https://diglib.eg.org/items/4cfc00ca-decd-435d-9ec4-1c75cdf0d298
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20130825052457/http://www.ioc.ee/sgp12/index.php?location=dates
     counts:
       submissions:
         breakdown:
           - label: technical papers in the proceedings
             count: 22
+    deadlines:
+      - milestone: submission
+        at: 2012-04-20
+        deliverable: abstract
+      - milestone: submission
+        at: 2012-04-27
+        deliverable: paper
+      - milestone: notification
+        at: 2012-06-07
+      - milestone: notification
+        at: 2012-06-29
+        label: Final approval
+      - milestone: camera-ready
+        at: 2012-07-02
   2013:
     title: 11th Eurographics Symposium on Geometry Processing
     when:
@@ -542,6 +642,10 @@ editions:
         breakdown:
           - label: technical papers in the proceedings
             count: 23
+    deadlines:
+      - milestone: registration
+        at: 2013-06-10
+        tier: early
   2014:
     title: 12th Eurographics Symposium on Geometry Processing
     when:
@@ -674,6 +778,9 @@ editions:
       - url: https://doi.org/10.1111/cgf.12691
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.geometrie.tugraz.at/sgp2015/dates.php
     counts:
       submissions:
         overall:
@@ -759,6 +866,20 @@ editions:
         - name: Juyong Zhang
         - name: Richard Zhang
         - name: Denis Zorin
+    deadlines:
+      - milestone: submission
+        at: 2015-04-09
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-04-14
+        deliverable: paper
+      - milestone: notification
+        at: 2015-05-25
+      - milestone: submission
+        at: 2015-06-03
+        deliverable: revised paper
+      - milestone: camera-ready
+        at: 2015-06-12
   2016:
     title: 14th Eurographics Symposium on Geometry Processing
     when:
@@ -868,6 +989,16 @@ editions:
       - milestone: submission
         at: 2016-04-04
         deliverable: abstract
+      - milestone: submission
+        at: 2016-04-08
+        deliverable: paper
+      - milestone: notification
+        at: 2016-05-16
+      - milestone: submission
+        at: 2016-05-23
+        deliverable: revised paper
+      - milestone: camera-ready
+        at: 2016-05-30
   2017:
     title: 15th Eurographics Symposium on Geometry Processing
     when:
@@ -981,6 +1112,20 @@ editions:
         - name: Hao Zhang
         - name: Kun Zhou
         - name: Denis Zorin
+    deadlines:
+      - milestone: submission
+        at: 2017-04-10
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-05-21
+        deliverable: paper
+      - milestone: notification
+        at: 2017-06-11
+      - milestone: submission
+        at: 2017-06-23
+        deliverable: revised paper
+      - milestone: camera-ready
+        at: 2017-07-02
   2018:
     title: 16th Eurographics Symposium on Geometry Processing
     when:
@@ -1419,6 +1564,9 @@ editions:
       - url: https://doi.org/10.1111/cgf.14376
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sgp2021.github.io/submit/
     counts:
       submissions:
         breakdown:
@@ -1532,6 +1680,9 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2021-06-07
+      - milestone: submission
+        at: 2021-06-18T23:59:00Z
+        deliverable: revised paper
       - milestone: camera-ready
         at: 2021-06-27
   2022:
@@ -1551,6 +1702,9 @@ editions:
       - url: https://doi.org/10.1111/cgf.14612
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sgp2022.github.io/submit/
     counts:
       submissions:
         breakdown:
@@ -1655,6 +1809,9 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2022-05-30
+      - milestone: submission
+        at: 2022-06-10T23:59:00Z
+        deliverable: revised paper
       - milestone: camera-ready
         at: 2022-06-20
   2023:
@@ -1674,6 +1831,9 @@ editions:
       - url: https://doi.org/10.1111/cgf.14918
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sgp2023.github.io/submit/
     counts:
       submissions:
         breakdown:
@@ -1761,6 +1921,20 @@ editions:
         - name: Eugene Zhang
         - name: Hao Zhang
         - name: Qingnan Zhou
+    deadlines:
+      - milestone: submission
+        at: 2023-04-07T23:59:00Z
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-04-12T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2023-05-31
+      - milestone: submission
+        at: 2023-06-09T23:59:00Z
+        deliverable: revised paper
+      - milestone: camera-ready
+        at: 2023-06-20T23:59:00Z
   2024:
     title: 22nd Eurographics Symposium on Geometry Processing
     when:
@@ -1778,6 +1952,9 @@ editions:
       - url: https://doi.org/10.1111/cgf.15144
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sgp2024.github.io/submit/
     counts:
       submissions:
         breakdown:
@@ -1878,6 +2055,20 @@ editions:
         - name: Eugene Zhang
         - name: Haisen Zhao
         - name: Qingnan Zhou
+    deadlines:
+      - milestone: submission
+        at: 2024-04-10T23:59:00Z
+        deliverable: abstract
+      - milestone: submission
+        at: 2024-04-12T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2024-05-27T23:59:00Z
+      - milestone: submission
+        at: 2024-06-07T23:59:00Z
+        deliverable: revised paper
+      - milestone: camera-ready
+        at: 2024-06-14T23:59:00Z
   2025:
     title: 23rd Eurographics Symposium on Geometry Processing
     when:
@@ -1895,6 +2086,9 @@ editions:
       - url: https://doi.org/10.1111/cgf.70200
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sgp2025.my.canva.site/submit-page-sgp
     counts:
       submissions:
         breakdown:
@@ -1997,6 +2191,64 @@ editions:
         - name: Haisen Zhao
         - name: Qingnan Zhou
         - name: Daniel Zint
+    deadlines:
+      - milestone: submission
+        at: 2025-02-04T23:59:00Z
+        deliverable: abstract
+        tracks:
+          - first round
+      - milestone: submission
+        at: 2025-02-07T23:59:00Z
+        deliverable: paper
+        tracks:
+          - first round
+      - milestone: notification
+        at: 2025-03-15T23:59:00Z
+        tracks:
+          - first round
+      - milestone: submission
+        at: 2025-03-29T23:59:00Z
+        deliverable: revised paper
+        tracks:
+          - first round
+      - milestone: camera-ready
+        at: 2025-04-05T23:59:00Z
+        tracks:
+          - first round
+      - milestone: submission
+        at: 2025-04-08T23:59:00Z
+        deliverable: abstract
+        tracks:
+          - second round
+      - milestone: submission
+        at: 2025-04-11T23:59:00Z
+        deliverable: paper
+        tracks:
+          - second round
+      - milestone: notification
+        at: 2025-05-16T23:59:00Z
+        tracks:
+          - second round
+      - milestone: submission
+        at: 2025-05-30T23:59:00Z
+        deliverable: revised paper
+        tracks:
+          - second round
+      - milestone: submission
+        at: 2025-06-01
+        deliverable: poster
+      - milestone: notification
+        at: 2025-06-05
+        tracks:
+          - Posters
+      - milestone: camera-ready
+        at: 2025-06-06T23:59:00Z
+        tracks:
+          - second round
+      - milestone: camera-ready
+        at: 2025-06-15
+        tracks:
+          - Posters
   2026:
     title: 24th Eurographics Symposium on Geometry Processing
     when:
@@ -2018,6 +2270,11 @@ editions:
         at: 2026-03-16
         tracks:
           - first round
+      - milestone: submission
+        at: 2026-03-26
+        deliverable: revised paper
+        tracks:
+          - first round
       - milestone: camera-ready
         at: 2026-04-02
         tracks:
@@ -2036,13 +2293,18 @@ editions:
         at: 2026-05-25
         tracks:
           - second round
+      - milestone: submission
+        at: 2026-05-31
+        deliverable: poster
+      - milestone: submission
+        at: 2026-06-04
+        deliverable: revised paper
+        tracks:
+          - second round
       - milestone: camera-ready
         at: 2026-06-11
         tracks:
           - second round
-      - milestone: submission
-        at: 2026-05-31
-        deliverable: poster
     links:
       - type: website
         url: https://sgp26.org/
@@ -2170,37 +2432,65 @@ editions:
         deliverable: abstract
         tracks:
           - first round
+        status: tentative
+        reference: https://sgp2027.github.io/call-for-papers.html
       - milestone: submission
         at: 2027-02-04
         deliverable: paper
         tracks:
           - first round
+        status: tentative
+        reference: https://sgp2027.github.io/call-for-papers.html
       - milestone: notification
         at: 2027-03-16
         tracks:
           - first round
+        status: tentative
+        reference: https://sgp2027.github.io/call-for-papers.html
+      - milestone: submission
+        at: 2027-03-26
+        deliverable: revised paper
+        tracks:
+          - first round
+        status: tentative
       - milestone: camera-ready
         at: 2027-04-02
         tracks:
           - first round
+        status: tentative
+        reference: https://sgp2027.github.io/call-for-papers.html
       - milestone: submission
         at: 2027-04-06
         deliverable: abstract
         tracks:
           - second round
+        status: tentative
+        reference: https://sgp2027.github.io/call-for-papers.html
       - milestone: submission
         at: 2027-04-08
         deliverable: paper
         tracks:
           - second round
+        status: tentative
+        reference: https://sgp2027.github.io/call-for-papers.html
       - milestone: notification
         at: 2027-05-18
         tracks:
           - second round
+        status: tentative
+        reference: https://sgp2027.github.io/call-for-papers.html
+      - milestone: submission
+        at: 2027-06-01
+        deliverable: revised paper
+        tracks:
+          - second round
+        status: tentative
       - milestone: camera-ready
         at: 2027-06-07
         tracks:
           - second round
+        status: tentative
+        reference: https://sgp2027.github.io/call-for-papers.html
     notes:
       - Submission dates are preliminary.
     links:

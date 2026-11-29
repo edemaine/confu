@@ -92,6 +92,9 @@ editions:
       - type: proceedings
         url: https://web.archive.org/web/20170903133816id_/http://www.imr.sandia.gov/papers/imr5.html
         label: Sandia proceedings archive
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/96/v96n15.html
     counts:
       submissions:
         breakdown:
@@ -102,6 +105,14 @@ editions:
         - name: Scott Mitchell
           affiliation: Sandia National Laboratories
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1996-06-14
+        deliverable: paper
+      - milestone: notification
+        at: 1996-07-26
+      - milestone: camera-ready
+        at: 1996-08-23
   1997:
     title: 6th International Meshing Roundtable
     location: Park City, Utah, USA
@@ -115,6 +126,9 @@ editions:
       - type: proceedings
         url: https://web.archive.org/web/20170903133822id_/http://www.imr.sandia.gov/papers/imr6.html
         label: Sandia proceedings archive
+      - type: source
+        label: Deadline source
+        url: https://www.robertschneiders.de/meshgeneration/archiv.html
     counts:
       submissions:
         breakdown:
@@ -125,6 +139,13 @@ editions:
         - name: David White
           affiliation: Sandia National Laboratories
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1997-06-13
+        deliverable: paper
+      - milestone: submission
+        at: 1997-07-14
+        deliverable: abstract
   1998:
     title: 7th International Meshing Roundtable
     location: Dearborn, Michigan, USA
@@ -317,6 +338,9 @@ editions:
       - type: proceedings
         url: https://web.archive.org/web/20170903134042id_/http://www.imr.sandia.gov/papers/imr12.html
         label: Sandia proceedings archive
+      - type: source
+        label: Deadline source
+        url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2003-February/000715.html
     counts:
       submissions:
         breakdown:
@@ -327,6 +351,19 @@ editions:
         - name: Jason Shepherd
           affiliation: Sandia National Laboratories
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2003-05-01
+        deliverable: paper
+      - milestone: notification
+        at: 2003-07-01
+      - milestone: camera-ready
+        at: 2003-08-01
+      - milestone: registration
+        at: 2003-08-13
+        tier: early
+      - milestone: hotel
+        at: 2003-08-13
   2004:
     title: 13th International Meshing Roundtable
     location: Williamsburg, Virginia, USA
@@ -340,6 +377,9 @@ editions:
       - type: proceedings
         url: https://web.archive.org/web/20170903134047id_/http://www.imr.sandia.gov/papers/imr13.html
         label: Sandia proceedings archive
+      - type: source
+        label: Deadline source
+        url: https://www.robertschneiders.de/meshgeneration/new.html
     counts:
       submissions:
         breakdown:
@@ -350,6 +390,10 @@ editions:
         - name: Alper Üngör
           affiliation: University of Florida
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2004-05-01
+        deliverable: paper
   2005:
     title: 14th International Meshing Roundtable
     location: San Diego, California, USA
@@ -495,6 +539,12 @@ editions:
       - type: source
         url: https://web.archive.org/web/20210724105302id_/https://imr.sandia.gov/papers/imr17.html
         label: Sandia proceedings archive
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20080701000000/http://www.imr.sandia.gov/17imr/PaperSubmission.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20080801000000/http://www.imr.sandia.gov/17imr/
     counts:
       submissions:
         breakdown:
@@ -525,6 +575,21 @@ editions:
           affiliation: MSC Software, Santa Ana, CA
         - name: Jacqueline A. Hunter
           affiliation: Sandia National Laboratories, Albuquerque, NM
+    deadlines:
+      - milestone: submission
+        at: 2008-06-06
+        deliverable: paper
+      - milestone: notification
+        at: 2008-07-17
+      - milestone: camera-ready
+        at: 2008-07-27
+      - milestone: submission
+        at: 2008-07-31
+        deliverable: research note
+      - milestone: registration
+        at: 2008-08-30
+      - milestone: hotel
+        at: 2008-09-11
   2009:
     title: 18th International Meshing Roundtable
     location: Salt Lake City, Utah, USA
@@ -543,6 +608,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20170903134107id_/http://www.imr.sandia.gov/papers/imr18.html
         label: Sandia proceedings archive
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20090801000000/http://imr.sandia.gov/18imr/ImportantDates.html
     counts:
       submissions:
         breakdown:
@@ -575,6 +643,26 @@ editions:
           affiliation: NASA Langley Research Center, Hampton, VA
         - name: Jacqueline A. Hunter
           affiliation: Sandia National Laboratories, Albuquerque, NM
+    deadlines:
+      - milestone: submission
+        at: 2009-06-05
+        deliverable: paper
+      - milestone: notification
+        at: 2009-07-17
+      - milestone: camera-ready
+        at: 2009-07-27
+      - milestone: submission
+        at: 2009-08-07
+        deliverable: research note
+      - milestone: notification
+        at: 2009-08-15
+        tracks:
+          - Research notes
+      - milestone: registration
+        at: 2009-09-20
+        tier: early
+      - milestone: hotel
+        at: 2009-10-10
   2010:
     title: 19th International Meshing Roundtable
     location: Chattanooga, Tennessee, USA
@@ -593,6 +681,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20180614223157id_/http://imr.sandia.gov/papers/imr19.html
         label: Sandia proceedings archive
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/10/v10n22.html
     counts:
       submissions:
         breakdown:
@@ -605,6 +696,13 @@ editions:
         - name: Suzanne Shontz
           affiliation: Pennsylvania State University
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2010-06-11
+        deliverable: paper
+      - milestone: submission
+        at: 2010-08-06
+        deliverable: research note
   2011:
     title: 20th International Meshing Roundtable
     location: Paris, France
@@ -623,6 +721,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20171231234330id_/http://imr.sandia.gov/papers/imr20.html
         label: Sandia proceedings archive
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20110801000000/http://imr.sandia.gov/20imr/ImportantDates.html
     counts:
       submissions:
         breakdown:
@@ -651,6 +752,26 @@ editions:
           affiliation: Sandia National Laboratories, Albuquerque, NM
         - name: Elizabeth Lucero
           affiliation: Sandia National Laboratories, Albuquerque, NM
+    deadlines:
+      - milestone: submission
+        at: 2011-07-12T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2011-08-06
+      - milestone: submission
+        at: 2011-08-12
+        deliverable: research note
+      - milestone: camera-ready
+        at: 2011-08-15
+      - milestone: notification
+        at: 2011-08-23
+        tracks:
+          - Research notes
+      - milestone: hotel
+        at: 2011-09-01
+      - milestone: registration
+        at: 2011-09-17
+        tier: early
   2012:
     title: 21st International Meshing Roundtable
     location: San Jose, California, USA
@@ -666,6 +787,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-33573-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120801000000/http://imr.sandia.gov/21imr/ImportantDates.html
     counts:
       submissions:
         breakdown:
@@ -699,6 +823,29 @@ editions:
         - name: Jean-Christophe Weill
           affiliation: CEA, Bruyères le Châtel, France
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2012-06-08T23:59:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2012-06-01T23:59:00-05:00
+            reason: extended
+      - milestone: notification
+        at: 2012-07-17
+      - milestone: camera-ready
+        at: 2012-07-31
+      - milestone: submission
+        at: 2012-07-31
+        deliverable: research note
+      - milestone: notification
+        at: 2012-08-15
+        tracks:
+          - Research notes
+      - milestone: registration
+        at: 2012-09-07
+        tier: early
+      - milestone: hotel
+        at: 2012-09-16
   2013:
     title: 22nd International Meshing Roundtable
     location: Orlando, Florida, USA
@@ -714,6 +861,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-02335-9/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20130801000000/http://imr.sandia.gov/22imr/ImportantDates.html
     counts:
       submissions:
         breakdown:
@@ -747,6 +897,29 @@ editions:
         - name: Matthew Staten
           affiliation: Sandia National Laboratories, Albuquerque,
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2013-06-10T23:59:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2013-06-03T23:59:00-05:00
+            reason: extended
+      - milestone: notification
+        at: 2013-07-18
+      - milestone: camera-ready
+        at: 2013-07-31
+      - milestone: submission
+        at: 2013-07-31
+        deliverable: research note
+      - milestone: notification
+        at: 2013-08-15
+        tracks:
+          - Research notes
+      - milestone: registration
+        at: 2013-09-13
+        tier: early
+      - milestone: hotel
+        at: 2013-09-19
   2014:
     title: 23rd International Meshing Roundtable
     location: London, England, UK
@@ -757,11 +930,39 @@ editions:
       - type: source
         url: https://meshingroundtable.com/previous-imrs/
         label: Roundtable history
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20140801000000/http://imr.sandia.gov/23imr/ImportantDates.html
     committees:
       organizing:
         - name: Matthew L. Staten
           affiliation: Sandia National Laboratories
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2014-06-09T23:59:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2014-06-02T23:59:00-05:00
+            reason: extended
+      - milestone: camera-ready
+        at: 2014-07-31
+      - milestone: submission
+        at: 2014-07-31
+        deliverable: research note
+      - milestone: notification
+        at: 2014-08-13
+        tracks:
+          - Research notes
+      - milestone: registration
+        at: 2014-09-12
+        tier: early
+      - milestone: hotel
+        at: 2014-09-12
+      - milestone: submission
+        at: 2014-09-30
+        tracks:
+          - Meshing contest
   2015:
     title: 24th International Meshing Roundtable
     location: Austin, Texas, USA
@@ -772,11 +973,54 @@ editions:
       - type: source
         url: https://meshingroundtable.com/previous-imrs/
         label: Roundtable history
+      - type: source
+        label: Deadline source
+        url: https://www.sandia.gov/imr/ImportantDates.html
+      - type: source
+        label: Deadline source
+        url: https://www.sandia.gov/imr/PaperSubmission.html
     committees:
       organizing:
         - name: Franck Ledoux
           affiliation: CEA/DAM Ile de France
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2015-06-08T23:59:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2015-06-01
+            reason: extended
+      - milestone: notification
+        at: 2015-07-13
+        label: First notification
+      - milestone: submission
+        at: 2015-07-30
+        deliverable: revised paper
+      - milestone: notification
+        at: 2015-08-05
+      - milestone: submission
+        at: 2015-08-10
+        deliverable: research note
+        previous:
+          - at: 2015-08-07
+            reason: extended
+      - milestone: submission
+        at: 2015-08-10
+        deliverable: poster
+      - milestone: notification
+        at: 2015-08-14
+        tracks:
+          - Research notes
+      - milestone: notification
+        at: 2015-08-14
+        tracks:
+          - Posters
+      - milestone: registration
+        at: 2015-08-21
+        tier: early
+      - milestone: camera-ready
+        at: 2015-09-28
   2016:
     title: 25th International Meshing Roundtable
     location: Washington, District of Columbia, USA
@@ -787,11 +1031,53 @@ editions:
       - type: source
         url: https://meshingroundtable.com/previous-imrs/
         label: Roundtable history
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20160801000000/http://imr.sandia.gov/25imr/ImportantDates.html
     committees:
       organizing:
         - name: Scott Canann
           affiliation: CD Adapco
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2016-06-06T23:59:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2016-05-31T23:59:00-05:00
+            reason: extended
+      - milestone: notification
+        at: 2016-07-11
+        label: First notification
+      - milestone: submission
+        at: 2016-07-25
+        deliverable: revised paper
+      - milestone: submission
+        at: 2016-07-31
+        tracks:
+          - Meshing contest
+      - milestone: notification
+        at: 2016-08-01
+      - milestone: submission
+        at: 2016-08-15
+        deliverable: research note
+      - milestone: submission
+        at: 2016-08-15
+        deliverable: poster
+      - milestone: notification
+        at: 2016-08-22
+        tracks:
+          - Research notes
+      - milestone: registration
+        at: 2016-08-31
+        tier: early
+        previous:
+          - at: 2016-08-25
+            reason: extended
+      - milestone: hotel
+        at: 2016-08-31
+      - milestone: camera-ready
+        at: 2016-09-12
   2017:
     title: 26th International Meshing Roundtable
     location: Barcelona, Spain
@@ -802,11 +1088,45 @@ editions:
       - type: source
         url: https://meshingroundtable.com/previous-imrs/
         label: Roundtable history
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20170801000000/http://imr.sandia.gov/26imr/ImportantDates.html
     committees:
       organizing:
         - name: Steven Owen
           affiliation: Sandia National Laboratories
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2017-05-31T23:59:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2017-05-30
+            reason: extended
+      - milestone: notification
+        at: 2017-07-14
+        label: First notification
+      - milestone: submission
+        at: 2017-07-28
+        deliverable: revised paper
+      - milestone: notification
+        at: 2017-08-01
+      - milestone: camera-ready
+        at: 2017-08-08
+      - milestone: submission
+        at: 2017-08-08
+        deliverable: research note
+      - milestone: submission
+        at: 2017-08-08
+        deliverable: poster
+      - milestone: submission
+        at: 2017-08-08
+        tracks:
+          - Meshing contest
+      - milestone: notification
+        at: 2017-08-15
+        tracks:
+          - Research notes
   2018:
     title: 27th International Meshing Roundtable
     location: Albuquerque, New Mexico, USA
@@ -822,6 +1142,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-13992-6/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20180801000000/http://imr.sandia.gov/27imr/ImportantDates.html
     counts:
       submissions:
         overall:
@@ -831,6 +1154,42 @@ editions:
         - name: Xevi Roca
           affiliation: Barcelona Supercomputing Center
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2018-06-06T23:59:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2018-05-30
+            reason: extended
+      - milestone: notification
+        at: 2018-07-20
+        label: First notification
+      - milestone: submission
+        at: 2018-07-30
+        deliverable: revised paper
+      - milestone: notification
+        at: 2018-08-01
+      - milestone: submission
+        at: 2018-08-08
+        deliverable: research note
+      - milestone: submission
+        at: 2018-08-08
+        deliverable: poster
+      - milestone: submission
+        at: 2018-08-08
+        tracks:
+          - Meshing contest
+      - milestone: notification
+        at: 2018-08-15
+        tracks:
+          - Research notes
+      - milestone: registration
+        at: 2018-08-31
+        tier: early
+      - milestone: camera-ready
+        at: 2018-09-10
+      - milestone: hotel
+        at: 2018-09-17
   2019:
     title: 28th International Meshing Roundtable
     location: Buffalo, New York, USA
@@ -846,6 +1205,9 @@ editions:
       - type: source
         url: https://meshingroundtable.com/papers/
         label: Papers archive
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20190801000000/http://imr.sandia.gov/28imr/ImportantDates.html
     counts:
       submissions:
         breakdown:
@@ -856,6 +1218,29 @@ editions:
         - name: Suzanne Shontz
           affiliation: University of Kansas
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2019-06-21T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-07-19
+        label: First notification
+      - milestone: submission
+        at: 2019-08-06
+        deliverable: revised paper
+      - milestone: notification
+        at: 2019-08-09
+      - milestone: notification
+        at: 2019-08-20
+        tracks:
+          - Research notes
+      - milestone: registration
+        at: 2019-08-31
+        tier: early
+      - milestone: camera-ready
+        at: 2019-09-22
+      - milestone: hotel
+        at: 2019-09-23
   2021:
     title: 29th International Meshing Roundtable
     location: Online
@@ -898,6 +1283,15 @@ editions:
         label: Papers archive
       - type: website
         url: https://meshingroundtable.com/imr30/
+      - type: source
+        label: Deadline source
+        url: https://meshingroundtable.com/imr30/call/
+      - type: source
+        label: Deadline source
+        url: https://internationalmeshingroundtable.com/imr30/research-notes/
+      - type: source
+        label: Deadline source
+        url: https://internationalmeshingroundtable.com/imr30/poster/
     counts:
       submissions:
         breakdown:
@@ -908,6 +1302,36 @@ editions:
         - name: Trevor Robinson
           affiliation: Queen's University Belfast
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2021-10-15T23:59:00-06:00
+        deliverable: paper
+        previous:
+          - at: 2021-10-01T23:59:00-06:00
+            reason: extended
+      - milestone: submission
+        at: 2022-01-14T23:59:00-06:00
+        deliverable: research note
+        previous:
+          - at: 2022-01-07T23:59:00-06:00
+            reason: extended
+      - milestone: submission
+        at: 2022-01-14T23:59:00-06:00
+        deliverable: poster
+        previous:
+          - at: 2022-01-07T23:59:00-06:00
+            reason: extended
+      - milestone: notification
+        at: 2022-01-28T23:59:00-06:00
+      - milestone: notification
+        at: 2022-01-28T23:59:00-06:00
+        tracks:
+          - Research notes
+        previous:
+          - at: 2022-01-21T23:59:00-06:00
+            reason: extended
+      - milestone: camera-ready
+        at: 2022-02-04T23:59:00-06:00
   2023:
     title: SIAM International Meshing Roundtable Workshop 2023
     location: Amsterdam, Netherlands
@@ -927,6 +1351,12 @@ editions:
         url: https://meshingroundtable.com/imr31/
       - type: program
         url: https://meshingroundtable.com/imr31/program/
+      - type: source
+        label: Deadline source
+        url: https://meshingroundtable.com/imr31/call-for-papers/
+      - type: source
+        label: Deadline source
+        url: https://meshingroundtable.com/imr31/research-notes/
     counts:
       submissions:
         breakdown:
@@ -937,6 +1367,24 @@ editions:
         - name: David Moxey
           affiliation: King's College London
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2022-09-23T23:59:00-06:00
+        deliverable: paper
+        previous:
+          - at: 2022-09-16T23:59:00-06:00
+            reason: extended
+      - milestone: submission
+        at: 2023-01-13T23:59:00-07:00
+        deliverable: research note
+      - milestone: notification
+        at: 2023-01-27T23:59:00-07:00
+      - milestone: notification
+        at: 2023-01-27T23:59:00-07:00
+        tracks:
+          - Research notes
+      - milestone: camera-ready
+        at: 2023-02-17T23:59:00-07:00
   2024:
     title: SIAM International Meshing Roundtable Workshop 2024
     location: Baltimore, Maryland, USA
@@ -962,6 +1410,12 @@ editions:
       - type: source
         url: https://epubs.siam.org/doi/10.1137/1.9781611978001.fm
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://meshingroundtable.com/imr32/call-for-papers/
+      - type: source
+        label: Deadline source
+        url: https://meshingroundtable.com/imr32/research-notes/
     counts:
       submissions:
         breakdown:
@@ -997,6 +1451,27 @@ editions:
           role: cochair
         - name: Jessica Zhang
           role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2023-10-06T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2023-09-29T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2023-12-20T23:59:00-12:00
+        label: First notification
+      - milestone: submission
+        at: 2024-01-15T23:59:00-12:00
+        deliverable: research note
+      - milestone: notification
+        at: 2024-01-29T23:59:00-12:00
+      - milestone: notification
+        at: 2024-01-29T23:59:00-12:00
+        tracks:
+          - Research notes
+      - milestone: camera-ready
+        at: 2024-02-16T23:59:00-12:00
   2025:
     title: SIAM International Meshing Roundtable Workshop 2025
     location: Fort Worth, Texas, USA
@@ -1022,6 +1497,12 @@ editions:
       - type: source
         url: https://epubs.siam.org/doi/10.1137/1.9781611978575.fm
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://meshingroundtable.com/imr33/call-for-papers/
+      - type: source
+        label: Deadline source
+        url: https://meshingroundtable.com/imr33/research-notes/
     counts:
       submissions:
         breakdown:
@@ -1057,6 +1538,24 @@ editions:
           role: cochair
         - name: Hang Si
           role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2024-10-13T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-12-04T23:59:00-12:00
+        label: First notification
+      - milestone: submission
+        at: 2024-12-30T23:59:00-12:00
+        deliverable: research note
+      - milestone: notification
+        at: 2025-01-08T23:59:00-12:00
+      - milestone: notification
+        at: 2025-01-13T23:59:00-12:00
+        tracks:
+          - Research notes
+      - milestone: camera-ready
+        at: 2025-02-14T23:59:00-12:00
   2026:
     title: SIAM International Meshing Roundtable Workshop 2026
     location: Berlin, Germany
@@ -1085,6 +1584,9 @@ editions:
       - type: source
         url: https://meshingroundtable.com/imr34/call-for-papers/
         label: Call for papers
+      - type: source
+        label: Deadline source
+        url: https://meshingroundtable.com/imr34/research-notes/
     counts:
       submissions:
         breakdown:
@@ -1138,6 +1640,22 @@ editions:
           affiliation: King’s College London
         - name: Jessica Zhang
           affiliation: Carnegie Mellon University
+    deadlines:
+      - milestone: submission
+        at: 2025-10-01T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-12-15T23:59:00-12:00
+        label: First notification
+      - milestone: submission
+        at: 2026-01-04T23:59:00-12:00
+        deliverable: research note
+      - milestone: notification
+        at: 2026-01-15T23:59:00-12:00
+        tracks:
+          - Research notes
+      - milestone: camera-ready
+        at: 2026-02-01T23:59:00-12:00
   2027:
     title: SIAM International Meshing Roundtable Workshop 2027
     location: Pittsburgh, Pennsylvania, USA
@@ -1153,11 +1671,24 @@ editions:
       - type: source
         url: https://meshingroundtable.com/imr35/organizing-committee/
         label: Organizing committee
+      - type: source
+        label: Deadline source
+        url: https://meshingroundtable.com/imr35/research-notes/
     deadlines:
       - milestone: submission
         at: 2026-09-25T23:59:00-12:00
       - milestone: notification
+        at: 2026-11-16T23:59:00-12:00
+        label: First notification
+      - milestone: notification
         at: 2026-12-18T23:59:00-12:00
+      - milestone: submission
+        at: 2026-12-23T23:59:00-12:00
+        deliverable: research note
+      - milestone: notification
+        at: 2027-01-08T23:59:00-12:00
+        tracks:
+          - Research notes
       - milestone: camera-ready
         at: 2027-01-29T23:59:00-12:00
     committees:

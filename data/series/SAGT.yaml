@@ -76,6 +76,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-04645-2/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20090901000000/http://www.cs.ucy.ac.cy/~mavronic/sagt2009/SAGT%2009%20-%20dates.htm
     counts:
       submissions:
         overall:
@@ -108,6 +111,16 @@ editions:
         - name: Takashi Ui
         - name: Carmine Ventre
         - name: Bernhard von Stengel
+    deadlines:
+      - milestone: submission
+        at: 2009-04-25T21:00:00Z
+        deliverable: paper
+      - milestone: notification
+        at:
+          month: 2009-06
+      - milestone: camera-ready
+        at:
+          month: 2009-07
   2010:
     title: 3rd International Symposium on Algorithmic Game Theory
     when:
@@ -125,6 +138,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-16170-4/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sagt2010.cti.gr/
     counts:
       submissions:
         overall:
@@ -152,6 +168,20 @@ editions:
         - name: Michael Schapira
         - name: Paul G. Spirakis
         - name: Bernhard von Stengel
+    deadlines:
+      - milestone: submission
+        at: 2010-05-10T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2010-06-28
+      - milestone: camera-ready
+        at: 2010-07-27
+      - milestone: registration
+        at: 2010-09-30
+        tier: early
+      - milestone: registration
+        at: 2010-10-15
+        tier: late
   2011:
     title: 4th International Symposium on Algorithmic Game Theory
     when:
@@ -167,6 +197,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-24829-0/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20110701000000/http://sagt2011.dia.unisa.it/
     counts:
       submissions:
         overall:
@@ -195,6 +228,14 @@ editions:
         - name: Paul Spirakis
         - name: Berthold Vocking
         - name: Yinyu Ye
+    deadlines:
+      - milestone: submission
+        at: 2011-05-09T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2011-06-28
+      - milestone: camera-ready
+        at: 2011-07-24
   2012:
     title: 5th International Symposium on Algorithmic Game Theory
     when:
@@ -210,6 +251,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-33996-7/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120701000000/http://albcom.lsi.upc.edu/sagt2012/
     counts:
       submissions:
         overall:
@@ -234,6 +278,17 @@ editions:
         - name: Maria Serna
           role: chair
         - name: Carme Álvarez
+    deadlines:
+      - milestone: submission
+        at: 2012-06-02T23:59:00Z
+        deliverable: paper
+        previous:
+          - at: 2012-05-25
+            reason: extended
+      - milestone: notification
+        at: 2012-07-15
+      - milestone: camera-ready
+        at: 2012-07-27
   2013:
     title: 6th International Symposium on Algorithmic Game Theory
     when:
@@ -249,6 +304,12 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-41392-6/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20130701000000/http://algo.rwth-aachen.de/sagt2013/date.php
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2013/07/
     counts:
       submissions:
         overall:
@@ -275,6 +336,17 @@ editions:
         - name: Noam Nisan
         - name: Michael Schapira
         - name: Alexander Skopalik
+    deadlines:
+      - milestone: submission
+        at: 2013-05-22T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2013-07-17
+      - milestone: camera-ready
+        at: 2013-08-09
+      - milestone: registration
+        at: 2013-10-01
+        tier: early
   2014:
     title: 7th International Symposium on Algorithmic Game Theory
     when:
@@ -290,6 +362,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-662-44803-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20140801000000/http://sagt-2014.iew.technion.ac.il/submission/important-dates.html
     counts:
       submissions:
         overall:
@@ -326,6 +401,14 @@ editions:
         - name: Maria Polukarov
         - name: Chaitanya Swamy
         - name: Chris Wilkens
+    deadlines:
+      - milestone: submission
+        at: 2014-05-01T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2014-07-01
+      - milestone: camera-ready
+        at: 2014-07-11
   2015:
     title: 8th International Symposium on Algorithmic Game Theory
     when:
@@ -341,6 +424,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-662-48433-3/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20150701000000/http://sagt2015.mpi-inf.mpg.de/
     counts:
       submissions:
         overall:
@@ -373,6 +459,14 @@ editions:
         - name: Guido Schäfer
         - name: Alexander Skopalik
         - name: Vijay Vazirani
+    deadlines:
+      - milestone: submission
+        at: 2015-05-01T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2015-07-01
+      - milestone: camera-ready
+        at: 2015-07-12
   2016:
     title: 9th International Symposium on Algorithmic Game Theory
     when:
@@ -437,6 +531,10 @@ editions:
       - milestone: submission
         at: 2016-05-13
         deliverable: paper
+      - milestone: notification
+        at: 2016-07-01
+      - milestone: camera-ready
+        at: 2016-07-15
   2017:
     title: 10th International Symposium on Algorithmic Game Theory
     when:
@@ -452,6 +550,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-66700-3/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2017/04/dmanet-deadline-extension-sagt-2017-may.html?m=1
     counts:
       submissions:
         overall:
@@ -491,6 +592,14 @@ editions:
         - name: Vasilis Syrgkanis
         - name: Marc Uetz
         - name: Adrian Vetta
+    deadlines:
+      - milestone: submission
+        at: 2017-05-05
+        deliverable: paper
+      - milestone: notification
+        at: 2017-06-20
+      - milestone: camera-ready
+        at: 2017-07-06
   2018:
     title: 11th International Symposium on Algorithmic Game Theory
     when:
@@ -506,6 +615,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-99660-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20180701000000/http://aims.sjtu.edu.cn/SAGT_2018/
     counts:
       submissions:
         overall:
@@ -552,6 +664,17 @@ editions:
         - name: Jie Zhang
         - name: Weinan Zhang
         - name: Yair Zick
+    deadlines:
+      - milestone: submission
+        at: 2018-05-13T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-06-19
+      - milestone: submission
+        at: 2018-06-26
+        deliverable: poster
+      - milestone: camera-ready
+        at: 2018-07-05
   2019:
     title: 12th International Symposium on Algorithmic Game Theory
     when:
@@ -634,6 +757,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-57980-7/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2020/04/dmanet-sagt-2020-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -668,6 +794,14 @@ editions:
         - name: Christos Tzamos
         - name: Marc Uetz
         - name: Adrian Vetta
+    deadlines:
+      - milestone: submission
+        at: 2020-05-19
+        deliverable: extended abstract
+      - milestone: notification
+        at: 2020-07-01
+      - milestone: camera-ready
+        at: 2020-07-15
   2021:
     title: 14th International Symposium on Algorithmic Game Theory
     when:
@@ -683,6 +817,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-85947-3/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2021/04/dmanet-sagt-2021-call-for-papers-new.html?m=0
     counts:
       submissions:
         overall:
@@ -725,6 +862,14 @@ editions:
         - name: Nisarg Shah
         - name: Eric Sodomka
         - name: Adrian Vetta
+    deadlines:
+      - milestone: submission
+        at: 2021-05-11T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2021-06-23
+      - milestone: camera-ready
+        at: 2021-07-06
   2022:
     title: 15th International Symposium on Algorithmic Game Theory
     when:
@@ -789,6 +934,17 @@ editions:
         - name: Alexandros Voudouris
         - name: Anaëlle Wilczynski
         - name: Jie Zhang
+    deadlines:
+      - milestone: submission
+        at: 2022-05-16T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2022-05-10
+            reason: extended
+      - milestone: notification
+        at: 2022-07-01
+      - milestone: camera-ready
+        at: 2022-07-15
   2023:
     title: 16th International Symposium on Algorithmic Game Theory
     when:
@@ -864,6 +1020,12 @@ editions:
         - name: Vasilis Gkatzelis
         - name: Brendan Lucier
     deadlines:
+      - milestone: submission
+        at: 2023-05-12T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2023-05-04T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2023-07-01
       - milestone: camera-ready
@@ -939,10 +1101,19 @@ editions:
         - name: Anaëlle Wilczynski
     deadlines:
       - milestone: submission
-        at: 2024-05-22
+        at: 2024-05-22T23:59:00-12:00
         deliverable: abstract
+        reference: https://www.cwi.nl/en/research/networks-and-optimization/events/sagt-2024/
+      - milestone: submission
+        at: 2024-05-26T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2024-05-21T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2024-07-05
+      - milestone: camera-ready
+        at: 2024-07-15
   2025:
     title: 18th International Symposium on Algorithmic Game Theory
     when:
@@ -1031,6 +1202,20 @@ editions:
         - name: Hanrui Zhang
         - name: Jie Zhang
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2025-05-20T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-05-23T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-06-30T23:59:00-12:00
+      - milestone: camera-ready
+        at: 2025-07-07T23:59:00-12:00
+      - milestone: registration
+        at: 2025-08-15T23:59:00-12:00
+        tier: early
   2026:
     title: 19th International Symposium on Algorithmic Game Theory
     when:
