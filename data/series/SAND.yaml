@@ -10,9 +10,10 @@ editions:
     title: 1st Symposium on Algorithmic Foundations of Dynamic Networks
     deadlines:
       - milestone: submission
-        at: 2021-11-15
+        at: 2021-11-15T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
-        at: 2022-01-31
+        at: 2022-01-31T23:59:00-12:00
     when:
       start: 2022-03-28
       end: 2022-03-30
@@ -25,6 +26,8 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SAND.2022.0
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://sand2022.onrender.com/calls/papers
     counts:
       submissions:
         by-track:
@@ -71,10 +74,11 @@ editions:
       - milestone: submission
         at: 2023-01-30T23:59:00-12:00
         previous:
-          - at: 2023-01-23
+          - at: 2023-01-23T23:59:00-12:00
             reason: extended
+        deliverable: paper
       - milestone: notification
-        at: 2023-03-23
+        at: 2023-03-23T23:59:00-12:00
     when:
       start: 2023-06-19
       end: 2023-06-20
@@ -87,6 +91,8 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SAND.2023.0
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://sand2023-atzj.onrender.com/calls/papers
     counts:
       submissions:
         by-track:
@@ -139,6 +145,10 @@ editions:
         at: 2024-02-02T23:59:00-12:00
         notes:
           - extended
+        deliverable: paper
+        previous:
+          - at: 2024-01-23T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2024-03-20
       - milestone: camera-ready
@@ -155,6 +165,8 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SAND.2024.0
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2024/01/dmanet-sand-2024-extended-deadline.html
     counts:
       submissions:
         by-track:
@@ -208,6 +220,10 @@ editions:
         at: 2025-02-03T23:59:00-12:00
         notes:
           - extended
+        deliverable: paper
+        previous:
+          - at: 2025-01-21T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2025-03-28
       - milestone: camera-ready
@@ -224,6 +240,10 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SAND.2025.0
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://sand2025.csc.liv.ac.uk/cfp.html
+      - type: cfp
+        url: https://callforpaper.org/cfp/7b9da14f-1737-4c26-8239-fd94ad0ecc47/pdf
     counts:
       submissions:
         by-track:
@@ -291,6 +311,10 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SAND.2026.0
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://litis.univ-lehavre.fr/sand2026/cfp
+      - type: cfp
+        url: https://easychair.org/cfp/sand2026
     counts:
       submissions:
         by-track:
@@ -338,3 +362,81 @@ editions:
         - name: Paul G. Spirakis
         - name: Yukiko Yamauchi
         - name: Isabella Ziccardi
+    deadlines:
+      - milestone: submission
+        at: 2026-03-03T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2026-02-24
+            reason: extended
+      - milestone: notification
+        at: 2026-04-21
+      - milestone: camera-ready
+        at: 2026-05-02
+  2027:
+    title: 6th Symposium on Algorithmic Foundations of Dynamic Networks
+    deadlines:
+      - milestone: submission
+        at: 2026-12-08T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2027-02-26
+      - milestone: camera-ready
+        at: 2027-03-27
+    when:
+      start: 2027-06-30
+      end: 2027-07-02
+    location: Paderborn, Germany
+    links:
+      - type: website
+        url: https://sand2027.cs.upb.de/
+      - type: cfp
+        url: https://sand2027.cs.upb.de/cfp.php
+      - type: source
+        url: https://sand2027.cs.upb.de/committees.php
+        label: Committees
+    committees:
+      organizing:
+        - name: Christian Scheideler
+          role: chair
+        - name: Matthias Fischer
+          role: treasurer
+        - name: Petra Schäfermeyer
+        - name: Thomas Thissen
+      program:
+        - name: Thomas Erlebach
+          role: co-chair
+        - name: Stefan Schmid
+          role: co-chair
+        - name: Daniel Amir
+        - name: Thomas Bellitto
+        - name: Quentin Bramas
+        - name: Petra Berenbrink
+        - name: Keren Censor-Hillel
+        - name: Anya Chaturvedi
+        - name: Robert Elsässer
+        - name: Yuval Emek
+        - name: Jessica Enright
+        - name: Klaus-Tycho Foerster
+        - name: Sebastian Forster
+        - name: Olga Goussevskaia
+        - name: Kathrin Hanauer
+        - name: David Ilcinkas
+        - name: Frank Kammer
+        - name: Stefano Leucci
+        - name: Yannic Maus
+        - name: Othon Michail
+        - name: Hendrik Molter
+        - name: Nils Morawietz
+        - name: Thomas Nowak
+        - name: Fukuhito Ooshita
+        - name: Maria Potop-Butucaru
+        - name: Andrea Richa
+        - name: Ulrich Schmid
+        - name: Ana Silva
+        - name: George Skretas
+        - name: Jiri Srba
+        - name: John Sylvester
+        - name: Tegan Wilson
+        - name: Damien Woods
+        - name: Timothy R. Wylie

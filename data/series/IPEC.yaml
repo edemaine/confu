@@ -72,10 +72,11 @@ editions:
     title: 2nd International Workshop on Parameterized and Exact Computation
     deadlines:
       - milestone: submission
-        at: 2006-04-24
+        at: 2006-04-24T23:59:00Z
         previous:
           - at: 2006-04-19
             reason: extended
+        deliverable: paper
       - milestone: notification
         at: 2006-05-26
       - milestone: registration
@@ -98,6 +99,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-39101-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://algo06.inf.ethz.ch/iwpec/cfp
     counts:
       submissions:
         overall:
@@ -228,7 +231,8 @@ editions:
     title: 4th International Workshop on Parameterized and Exact Computation
     deadlines:
       - milestone: submission
-        at: 2009-06-07T23:59:00-05:00
+        at: 2009-06-07T23:59:00-04:00
+        deliverable: paper
       - milestone: notification
         at: 2009-07-03
     when:
@@ -248,6 +252,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-11269-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://people.engr.tamu.edu/j-chen3/iwpec2009/cfp.html
     committees:
       program:
         - name: Jianer Chen
@@ -451,6 +457,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2011
+    deadlines:
+      - milestone: submission-registration
+        at: 2011-06-20T17:00:00Z
+        deliverable: abstract
+      - milestone: submission
+        at: 2011-06-23T17:00:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2011-07-15
+      - milestone: camera-ready
+        at: 2011-10-20
   2012:
     title: 7th International Symposium on Parameterized and Exact Computation
     when:
@@ -466,6 +483,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-33293-7/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2012/06/dmanet-call-for-papers-7th.html
     counts:
       submissions:
         overall:
@@ -508,6 +527,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2012
+    deadlines:
+      - milestone: submission
+        at: 2012-06-19T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2012-07-15
+      - milestone: camera-ready
+        at: 2012-07-29
   2013:
     title: 8th International Symposium on Parameterized and Exact Computation
     when:
@@ -523,6 +550,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-03898-8/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2013/05/ipec-2013-call-for-papers-parameterized.html
     counts:
       submissions:
         overall:
@@ -564,6 +593,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2013
+    deadlines:
+      - milestone: submission
+        at: 2013-06-12
+        deliverable: abstract
+      - milestone: submission
+        at: 2013-06-15
+        deliverable: paper
+      - milestone: notification
+        at: 2013-07-13
+      - milestone: camera-ready
+        at: 2013-08-19
   2014:
     title: 9th International Symposium on Parameterized and Exact Computation
     when:
@@ -579,6 +619,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-13524-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://algo2014.ii.uni.wroc.pl/ipec/
     counts:
       submissions:
         overall:
@@ -620,6 +663,20 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2014
+    deadlines:
+      - milestone: submission
+        at: 2014-06-19
+        deliverable: abstract
+      - milestone: submission
+        at: 2014-06-21
+        deliverable: paper
+      - milestone: notification
+        at: 2014-07-18
+      - milestone: submission
+        at: 2014-07-20
+        deliverable: poster
+      - milestone: camera-ready
+        at: 2014-09-23
   2015:
     title: 10th International Symposium on Parameterized and Exact Computation
     when:
@@ -634,6 +691,11 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2015.i
         label: Proceedings preface
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2015/04/ipec-2015-call-for-papers.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20151206232232/http://algo2015.upatras.gr/ipec
     counts:
       submissions:
         overall:
@@ -675,6 +737,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2015
+    deadlines:
+      - milestone: submission
+        at: 2015-06-26T23:59:00Z
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-06-28T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2015-07-25
+      - milestone: camera-ready
+        at: 2015-09-30T23:59:00Z
   2016:
     title: 11th International Symposium on Parameterized and Exact Computation
     when:
@@ -689,6 +762,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2016.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://conferences.au.dk/algo16/ipec/
     counts:
       submissions:
         overall:
@@ -726,6 +802,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2016
+    deadlines:
+      - milestone: submission
+        at: 2016-06-12
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-06-15T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2016-07-25
+      - milestone: camera-ready
+        at: 2016-09-30
   2017:
     title: 12th International Symposium on Parameterized and Exact Computation
     when:
@@ -746,6 +833,9 @@ editions:
       - type: source
         url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=75.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=347.html
     counts:
       submissions:
         overall:
@@ -773,6 +863,15 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2017
+    deadlines:
+      - milestone: submission
+        at: 2017-06-25T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-06-28T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-07-25
   2018:
     title: 13th International Symposium on Parameterized and Exact Computation
     when:
@@ -787,6 +886,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2018.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://algo2018.hiit.fi/ipec/
     counts:
       submissions:
         overall:
@@ -824,6 +926,18 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2018
+    deadlines:
+      - milestone: submission-registration
+        at: 2018-05-14T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-05-17T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-07-01
+      - milestone: registration
+        at: 2018-07-30
+        tier: early
   2019:
     title: 14th International Symposium on Parameterized and Exact Computation
     when:
@@ -838,6 +952,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2019.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20190720175929/http://algo2019.ak.in.tum.de/index.php/menue-ipec/ipec-importantdates
     counts:
       submissions:
         overall:
@@ -879,6 +996,15 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2019
+    deadlines:
+      - milestone: submission-registration
+        at: 2019-05-29T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2019-06-01T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-07-15
   2020:
     title: 15th International Symposium on Parameterized and Exact Computation
     when:
@@ -893,6 +1019,10 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2020.0
         label: Proceedings preface
+      - type: cfp
+        url: https://easychair.org/cfp/ipec2020
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2020/06/
     counts:
       submissions:
         overall:
@@ -933,6 +1063,20 @@ editions:
       - type: concurrent-with
         series: ISAAC
         edition: 2020
+    deadlines:
+      - milestone: submission-registration
+        at: 2020-07-19T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2020-07-22T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2020-07-15T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2020-09-18
+      - milestone: camera-ready
+        at: 2020-09-30
   2021:
     title: 16th International Symposium on Parameterized and Exact Computation
     when:
@@ -952,6 +1096,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2021.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://algo2021.tecnico.ulisboa.pt/IPEC2021/
     counts:
       submissions:
         overall:
@@ -1001,6 +1148,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2021
+    deadlines:
+      - milestone: submission-registration
+        at: 2021-06-29T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-06-29T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-07-30
+      - milestone: camera-ready
+        at: 2021-10-10
   2022:
     title: 17th International Symposium on Parameterized and Exact Computation
     when:
@@ -1064,6 +1222,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2022
+    deadlines:
+      - milestone: submission
+        at: 2022-06-24T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-08-01
+      - milestone: camera-ready
+        at: 2022-10-09
   2023:
     title: 18th International Symposium on Parameterized and Exact Computation
     when:
@@ -1129,6 +1295,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2023
+    deadlines:
+      - milestone: submission-registration
+        at: 2023-06-27T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-06-30T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2023-08-01
+      - milestone: camera-ready
+        at: 2023-10-09
   2024:
     title: 19th International Symposium on Parameterized and Exact Computation
     when:
@@ -1198,6 +1375,15 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2024
+    deadlines:
+      - milestone: submission
+        at: 2024-06-26T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2024-06-30T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-08-05
   2025:
     title: 20th International Symposium on Parameterized and Exact Computation
     when:
@@ -1267,6 +1453,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2025
+    deadlines:
+      - milestone: submission-registration
+        at: 2025-06-27T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-06-30T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-08-07T23:59:00-12:00
+      - milestone: camera-ready
+        at: 2025-10-10T23:59:00-12:00
   2026:
     title: 21st International Symposium on Parameterized and Exact Computation
     deadlines:
