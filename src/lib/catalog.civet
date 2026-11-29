@@ -4,9 +4,9 @@ import {legacyEditionLabel} from './format.civet'
 import {topicName} from './topics.civet'
 import {sitePath} from './site-path.civet'
 
-files := import.meta.glob('../../data/series/*.yaml', {eager: true, query: '?raw', import: 'default'})
+files := import.meta.glob('/data/series/*.yaml', {eager: true, query: '?raw', import: 'default'})
 
-records := Object.fromEntries(Object.entries(files).map(([file, source]) => [file, parseCatalogYaml(source)]))
+records := Object.fromEntries(Object.entries(files).map(([file, source]) => [file.slice(1), parseCatalogYaml(source)]))
 export series := loadSeries(records, sitePath)
 slugs := new Set(series.map((item) => item.slug.toLowerCase()))
 

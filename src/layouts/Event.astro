@@ -4,11 +4,12 @@ import EventHeader from '../components/EventHeader.civet';
 import EventHistory from '../components/EventHistory.civet';
 import EventLocationMap from '../components/EventLocationMap.civet';
 import { humanEdition } from '../lib/format.civet';
+import { seriesUpdateDates } from '../lib/series-history.civet';
 
 const {series, edition} = Astro.props;
 ---
 <Site title={edition ? humanEdition(edition) : series.acronym}>
-  <EventHeader series={series} edition={edition} />
+  <EventHeader series={series} edition={edition} updatedOn={seriesUpdateDates.get(series.sourcePath)} />
   <slot />
   <EventLocationMap series={series} edition={edition} />
   <EventHistory series={series} edition={edition} />

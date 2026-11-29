@@ -101,19 +101,7 @@ main
     margin-top: .65rem
 
   .about-links
-    display: flex
-    flex-wrap: wrap
-    gap: .4rem
     margin-top: .65rem
-
-    a
-      display: inline-flex
-      align-items: center
-      color: var(--accent)
-      text-decoration: none
-
-      &:hover
-        background: var(--soft)
 
   .about-signoff
     text-align: right
@@ -210,6 +198,20 @@ main
   background: var(--surface)
   padding: .24rem .48rem
   font-size: .9rem
+
+.control-links
+  display: flex
+  flex-wrap: wrap
+  gap: .4rem
+
+  a
+    display: inline-flex
+    align-items: center
+    color: var(--accent)
+    text-decoration: none
+
+    &:hover
+      background: var(--soft)
 
 .topic-picker, .date-picker, .calendar-actions
   position: relative
@@ -600,8 +602,11 @@ main
   grid-template-columns: 1.6fr 1fr
 
 .event-heading
-  display: grid
-  gap: .3rem
+  display: flex
+  flex-wrap: wrap
+  align-items: center
+  justify-content: space-between
+  gap: .3rem .7rem
   margin-bottom: .48rem
 
 .event-title

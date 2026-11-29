@@ -31,7 +31,7 @@ export loadSeries := (records, pathFor = (path) => path) ->
         dates
       }
     editions.sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || editionOrder.compare(b.key, a.key))
-    { ...record, slug, href, editions }
+    { ...record, sourcePath: file, slug, href, editions }
   series.sort((a, b) => a.acronym.localeCompare(b.acronym, 'en', {numeric: true}))
 
 calendarEntryKey := ({deadline, span}) ->

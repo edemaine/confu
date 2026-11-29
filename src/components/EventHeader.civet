@@ -1,11 +1,18 @@
 "civet solid"
 import {For, Show} from 'solid-js'
-import {humanEdition} from '../lib/format.civet'
+import {calendarDate, humanEdition} from '../lib/format.civet'
 
-export default function EventHeader({series, edition})
+export default function EventHeader({series, edition, updatedOn})
+  source := series.sourcePath.split('/').map(encodeURIComponent).join('/')
+  repository := 'https://github.com/edemaine/confu'
   <>
     <header class="event-heading">
       <div class="event-title"><h1>{series.acronym}</h1><span>{series.title}</span></div>
+      <nav class="control-links" aria-label="Series data">
+        <a class="control" href={`${repository}/commits/main/${source}`} title={updatedOn ? `Series data last updated ${calendarDate(updatedOn)}` : undefined}>History</a>
+        <a class="control" href={`${repository}/blob/main/${source}`} title="View the YAML data file on GitHub">Raw</a>
+        <a class="control" href={`${repository}/edit/main/${source}`} title="Edit the YAML data file on GitHub">Edit</a>
+      </nav>
     </header>
     <Show when={series.notes?.length}>
       <aside class="series-note" aria-label="Series notes">
