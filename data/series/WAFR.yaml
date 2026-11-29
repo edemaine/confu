@@ -217,6 +217,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 2004-02-22
+        deliverable: paper
+        previous:
+          - at: 2004-02-13
+            reason: extended
       - milestone: notification
         at: 2004-05-07
       - milestone: camera-ready
@@ -235,6 +239,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-31506-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20040105063132id_/http://www.give.nl:80/wafr2004/
     counts:
       submissions:
         overall:
@@ -268,10 +275,17 @@ editions:
     deadlines:
       - milestone: submission
         at: 2006-02-24
+        deliverable: paper
+        previous:
+          - at: 2006-02-15
+            reason: extended
       - milestone: notification
         at: 2006-05-01
       - milestone: camera-ready
         at: 2006-06-15
+        previous:
+          - at: 2006-06-01
+            reason: extended
       - milestone: registration
         at: 2006-06-15
         tier: early
@@ -291,6 +305,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-68405-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20060209195748id_/http://www.wafr.org:80/
     committees:
       program:
         - name: O. Burchan Bayazit
@@ -435,6 +452,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-17452-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr2010/bigbird.comp.nus.edu.sg/pmwiki/farm/wafr/
     counts:
       submissions:
         overall:
@@ -458,6 +478,14 @@ editions:
         - name: Stéphane Redon
         - name: Daniela Rus
         - name: Katsu Yamane
+    deadlines:
+      - milestone: submission
+        at: 2010-07-15T23:59:00-11:00
+        deliverable: paper
+      - milestone: notification
+        at: 2010-09-14
+      - milestone: camera-ready
+        at: 2010-10-01
   2012:
     title: 10th International Workshop on the Algorithmic Foundations of Robotics
     when:
@@ -472,6 +500,12 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-36279-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120324211229id_/http://ares.lids.mit.edu/wafr/?page=main
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120202135300id_/http://ares.lids.mit.edu:80/wafr/
     counts:
       submissions:
         overall:
@@ -539,6 +573,23 @@ editions:
           affiliation: University of California, Santa Barbara
         - name: Jur Vandenberg
           affiliation: University of Utah
+    deadlines:
+      - milestone: submission
+        at: 2012-02-24
+        deliverable: paper
+        previous:
+          - at: 2012-02-15
+            reason: extended
+      - milestone: submission
+        at: 2012-02-26
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
+      - milestone: notification
+        at: 2012-04-15
+      - milestone: camera-ready
+        at: 2012-07-01
   2014:
     title: 11th International Workshop on the Algorithmic Foundations of Robotics
     when:
@@ -553,6 +604,13 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-16595-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg01972.html
+      - type: cfp
+        url: https://groups.google.com/g/networked-robots/c/_XNNgZ4ecps
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20140325144408id_/http://robot.cmpe.boun.edu.tr:80/wafr2014/
     counts:
       submissions:
         overall:
@@ -638,6 +696,22 @@ editions:
           affiliation: Utrecht University
         - name: Chee Yap
           affiliation: New York University
+    deadlines:
+      - milestone: submission
+        at: 2014-03-28T23:59:59-07:00
+        deliverable: paper
+        previous:
+          - at: 2014-03-10
+            reason: extended
+          - at: 2014-03-17
+            reason: extended
+      - milestone: notification
+        at: 2014-05-26
+        previous:
+          - at: 2014-05-12
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2014-09-01
   2016:
     title: 12th International Workshop on the Algorithmic Foundations of Robotics
     when:
@@ -808,6 +882,13 @@ editions:
       - milestone: submission
         at: 2016-07-13
         deliverable: abstract
+      - milestone: submission
+        at: 2016-07-17
+        deliverable: paper
+      - milestone: notification
+        at: 2016-09-08
+      - milestone: camera-ready
+        at: 2016-10-31
   2018:
     title: 13th International Workshop on the Algorithmic Foundations of Robotics
     when:
@@ -964,13 +1045,26 @@ editions:
         - name: Jingjin Yu
           affiliation: Rutgers University
     deadlines:
+      - milestone: submission-registration
+        at: 2018-07-18
+        label: Paper information
+      - milestone: submission
+        at: 2018-07-23
+        deliverable: paper
+        previous:
+          - at: 2018-07-16
+            reason: extended
       - milestone: notification
         at: 2018-09-05
       - milestone: camera-ready
         at: 2018-10-30
+        id: workshop-manuscript
+        label: Final manuscript for the workshop
       - milestone: registration
         at: 2018-11-26
         tier: early
+      - milestone: camera-ready
+        at: 2019-01-21
   2021:
     title: 14th International Workshop on the Algorithmic Foundations of Robotics
     when:
@@ -987,11 +1081,34 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-66723-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210731115133id_/http://robotics.cs.rutgers.edu/wafr2020/
     counts:
       submissions:
         overall:
           submitted: 59
           accepted: 33
+    deadlines:
+      - milestone: submission
+        at: 2020-01-31
+        deliverable: abstract
+      - milestone: submission
+        at: 2020-02-10
+        deliverable: paper
+        previous:
+          - at: 2020-02-05
+            reason: extended
+      - milestone: notification
+        at: 2020-03-31
+      - milestone: submission
+        at: 2020-05-15
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
+      - milestone: camera-ready
+        at: 2020-07-15
   2022:
     title: 15th International Workshop on the Algorithmic Foundations of Robotics
     when:
@@ -1149,11 +1266,17 @@ editions:
           affiliation: Baidu Research
     deadlines:
       - milestone: submission
-        at: 2022-02-04
+        at: 2022-02-04T23:59:00-12:00
         deliverable: abstract
+        previous:
+          - at: 2022-02-01T23:59:00-12:00
+            reason: extended
       - milestone: submission
-        at: 2022-02-14
+        at: 2022-02-14T23:59:00-12:00
         deliverable: paper
+        previous:
+          - at: 2022-02-07T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2022-03-31
   2024:
@@ -1180,6 +1303,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-032-09970-9/1
         label: Proceedings front matter (volume 2)
+      - type: cfp
+        url: https://archive.parasollab.web.illinois.edu/events/wafr2024/cfp.php
     counts:
       submissions:
         overall:
@@ -1348,11 +1473,27 @@ editions:
       - milestone: submission
         at: 2024-06-13
         deliverable: paper
+        previous:
+          - at: 2024-05-31
+            reason: extended
       - milestone: notification
         at: 2024-08-17
+        previous:
+          - at: 2024-07-31
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2024-09-18
+        id: website-manuscript
+        notes:
+          - Final manuscript for the conference website
+        previous:
+          - at: 2024-09-16
+            reason: extended
       - milestone: registration
         at: 2024-09-23
         tier: early
+      - milestone: camera-ready
+        at: 2024-12-09
   2026:
     title: 17th World Symposium on the Algorithmic Foundations of Robotics
     when:
@@ -1371,6 +1512,12 @@ editions:
         previous:
           - at: 2026-03-15T23:59:00-12:00
             reason: extended
+      - milestone: submission
+        at: 2026-05-15
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
       - milestone: camera-ready
         at: 2026-08-17
     links:

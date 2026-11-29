@@ -16,6 +16,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-47012-0/1
         label: Proceedings preface
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=710596
     counts:
       submissions:
         overall:
@@ -54,6 +56,14 @@ editions:
           affiliation: Rio de Janeiro, Brazil
         - name: William T. Trotter
           affiliation: Tempe
+    deadlines:
+      - milestone: submission
+        at: 1991-08-15
+        deliverable: paper
+      - milestone: notification
+        at: 1991-11-01
+      - milestone: camera-ready
+        at: 1991-12-31
   1995:
     location: Valparaíso, Chile
     when:
@@ -66,6 +76,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-49220-7/1
         label: Proceedings preface
+      - type: cfp
+        url: https://www.site.uottawa.ca/kaml/CFP/767314467.html
     counts:
       submissions:
         overall:
@@ -124,6 +136,14 @@ editions:
           affiliation: McGill, Canada
         - name: Nivio Ziviani
           affiliation: Minas Gerais, Brazil
+    deadlines:
+      - milestone: submission
+        at: 1994-09-01
+        deliverable: paper
+      - milestone: notification
+        at: 1994-11-02
+      - milestone: camera-ready
+        at: 1995-01-02
   1998:
     location: Campinas, Brazil
     when:
@@ -192,6 +212,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 1999-08-31
+      - milestone: notification
+        at: 1999-11-01
+      - milestone: camera-ready
+        at: 1999-12-01
     when:
       start: 2000-04-10
       end: 2000-04-14
@@ -204,6 +228,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-46415-0/1
         label: Proceedings preface
+      - type: cfp
+        url: https://web.archive.org/web/20001005143726id_/http://www.fing.edu.uy/~latin/cfp.txt
     notes:
       - Lecture Notes in Computer Science
     counts:
@@ -771,7 +797,11 @@ editions:
     title: 10th Latin American Symposium on Theoretical Informatics
     deadlines:
       - milestone: submission
-        at: 2011-09-23
+        at: 2011-09-30
+        deliverable: paper
+        previous:
+          - at: 2011-09-23
+            reason: extended
       - milestone: notification
         at: 2011-11-25
       - milestone: camera-ready
@@ -788,6 +818,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-29344-3/1
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://latin2012.cs.iastate.edu/
     plenary:
       - name: Scott Aaronson
         affiliation: Massachusetts Institute of Technology, USA
@@ -979,6 +1012,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-49529-2/1
         label: Proceedings preface
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg02173.html
     counts:
       submissions:
         overall:
@@ -1058,6 +1093,17 @@ editions:
           affiliation: National Autonomous University of Mexico, Mexico
         - name: Peter Widmayer
           affiliation: ETH Zurich, Switzerland
+    deadlines:
+      - milestone: submission
+        at: 2015-09-20
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-09-27
+        deliverable: paper
+      - milestone: notification
+        at: 2015-11-29
+      - milestone: camera-ready
+        at: 2015-12-13
   2018:
     location: Buenos Aires, Argentina
     when:
@@ -1070,6 +1116,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-77404-6/1
         label: Proceedings preface
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg02422.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20180116212517id_/http://latin2018.dc.uba.ar:80/
     counts:
       submissions:
         overall:
@@ -1203,6 +1254,17 @@ editions:
           affiliation: Kyushu University, Japan
         - name: Maxwell Young
           affiliation: Mississippi State University, USA
+    deadlines:
+      - milestone: submission
+        at: 2017-10-10T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-10-17T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-12-05
+      - milestone: camera-ready
+        at: 2017-12-20T23:59:00-12:00
   2020:
     location: São Paulo, Brazil (online)
     when:
@@ -1219,6 +1281,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-61792-9/1
         label: Proceedings preface
+      - type: cfp
+        url: https://easychair.org/cfp/latin2020
     counts:
       submissions:
         overall:
@@ -1322,6 +1386,20 @@ editions:
           affiliation: Ural Federal University, Russia
         - name: Raphael Yuster
           affiliation: University of Haifa, Israel
+    deadlines:
+      - milestone: submission
+        at: 2019-11-17T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2019-11-24T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-02-10
+      - milestone: camera-ready
+        at: 2020-03-09T23:59:00-12:00
+        previous:
+          - at: 2020-03-02T23:59:00-12:00
+            reason: extended
   2022:
     location: Guanajuato, Mexico
     when:
@@ -1334,6 +1412,10 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-20624-5/1
         label: Proceedings preface
+      - type: cfp
+        url: https://www.latintcs.org/loct/2022.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2022/05/dmanet-latin-2022-extended-deadlines.html
     counts:
       submissions:
         overall:
@@ -1448,6 +1530,31 @@ editions:
           affiliation: IRIF CNRS and Telecom ParisTech, France
         - name: Yoshiko Wakabayashi
           affiliation: Universidade de São Paulo, Brazil
+    deadlines:
+      - milestone: submission
+        at: 2022-05-27T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2022-05-20T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2022-05-30T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2022-05-22T23:59:00-12:00
+            reason: extended
+          - at: 2022-05-27T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2022-07-29
+        previous:
+          - at: 2022-07-25
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2022-08-19T23:59:00-12:00
+        previous:
+          - at: 2022-08-15T23:59:00-12:00
+            reason: extended
   2024:
     location: Puerto Varas, Chile
     when:
@@ -1460,6 +1567,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-55598-5/1
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://latin2024.cmm.uchile.cl/
+      - type: cfp
+        url: https://easychair.org/cfp/LATIN2024
     counts:
       submissions:
         overall:
@@ -1571,6 +1683,14 @@ editions:
         - name: Andreas Wiese
           role: co-chair
           affiliation: Technical University of Munich, Germany
+    deadlines:
+      - milestone: submission
+        at: 2023-10-09T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2023-12-20
+      - milestone: camera-ready
+        at: 2024-01-08T23:59:00-12:00
   2026:
     title: 17th Latin American Theoretical Informatics Symposium
     location: Florianópolis, Brazil

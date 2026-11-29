@@ -131,16 +131,30 @@ editions:
         url: https://doi.org/10.1007/3-540-61422-2
       - type: website
         url: https://staff.ru.is/mmh/swat96/
+      - type: cfp
+        url: https://magnusmh.is/swat96/swat_cfp.html
     counts:
       submissions:
         overall:
           submitted: 95
           accepted: 35
+    deadlines:
+      - milestone: submission
+        at: 1996-02-20
+        deliverable: paper
+      - milestone: notification
+        at: 1996-04-01
+      - milestone: camera-ready
+        at: 1996-04-25
   1998:
     title: 6th Scandinavian Workshop on Algorithm Theory
     deadlines:
       - milestone: submission
         at: 1998-02-15
+      - milestone: notification
+        at: 1998-03-25
+      - milestone: camera-ready
+        at: 1998-04-25
     when:
       start: 1998-07-08
       end: 1998-07-10
@@ -157,6 +171,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-69106-8/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.csc.kth.se/tcs/SWAT98/cfp_swat98.html
     counts:
       submissions:
         overall:
@@ -184,7 +200,7 @@ editions:
       - milestone: submission
         at: 2000-02-15
       - milestone: notification
-        at: 2000-03-25
+        at: 2000-03-24
       - milestone: camera-ready
         at: 2000-04-25
       - milestone: hotel
@@ -205,6 +221,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-44985-0/1
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20010620055259/http://www.ii.uib.no/swat2000/deadline/
     plenary:
       - name: Mikkel Thorup
       - name: Uriel Feige
@@ -241,7 +260,10 @@ editions:
           - at: 2002-02-11
             reason: extended
       - milestone: notification
-        at: 2002-03-20
+        at: 2002-03-21
+        previous:
+          - at: 2002-03-20
+            reason: rescheduled
       - milestone: camera-ready
         at: 2002-04-22
     when:
@@ -260,6 +282,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-45471-7/1
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: http://web.archive.org/web/20070112231130/http://www.cs.utu.fi/swat2002/submission.htm
+      - type: cfp
+        url: http://web.archive.org/web/20070112231149/http://www.cs.utu.fi/swat2002/cfp.htm
     plenary:
       - name: Torben Hagerup
       - name: Heikki Mannila
@@ -290,8 +317,9 @@ editions:
       - milestone: submission
         at: 2004-02-12T12:00:00Z
         previous:
-          - at: 2004-02-10
+          - at: 2004-02-10T12:00:00Z
             reason: extended
+        deliverable: paper
       - milestone: notification
         at: 2004-03-23
       - milestone: camera-ready
@@ -315,6 +343,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-27810-8/1
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20040208132940id_/http://swat.diku.dk:80/
     plenary:
       - name: Charles E. Leiserson
       - name: Gerth Stølting Brodal
@@ -701,6 +732,12 @@ editions:
         - name: R. Ravi
         - name: Mohammad Salavatipour
         - name: Emo Welzl
+    deadlines:
+      - milestone: submission
+        at: 2014-02-28T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2014-04-14
   2016:
     title: 15th Scandinavian Symposium and Workshops on Algorithm Theory (SWAT 2016)
     when:
@@ -793,6 +830,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SWAT.2018.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20200210161209id_/http://csconferences.mah.se/swat2018/submission.html
     counts:
       submissions:
         overall:
@@ -801,6 +841,12 @@ editions:
         breakdown:
           - label: Withdrawn
             count: 4
+    deadlines:
+      - milestone: submission
+        at: 2018-02-18T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-04-09
   2020:
     title: 17th Scandinavian Symposium and Workshops on Algorithm Theory (SWAT 2020)
     when:
@@ -817,6 +863,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SWAT.2020.0
         label: Proceedings preface
+      - type: cfp
+        url: https://easychair.org/cfp/swat2020
     counts:
       submissions:
         overall:
@@ -825,6 +873,14 @@ editions:
         breakdown:
           - label: Withdrawn
             count: 4
+    deadlines:
+      - milestone: submission
+        at: 2020-02-14T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-04-11
+      - milestone: camera-ready
+        at: 2020-04-23
   2022:
     title: 18th Scandinavian Symposium and Workshops on Algorithm Theory (SWAT 2022)
     when:
@@ -841,11 +897,19 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SWAT.2022.0
         label: Proceedings preface
+      - type: cfp
+        url: https://easychair.org/cfp/SWAT-2022
     counts:
       submissions:
         overall:
           submitted: 90
           accepted: 30
+    deadlines:
+      - milestone: submission
+        at: 2022-02-14T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-04-10
   2024:
     title: 19th Scandinavian Symposium and Workshops on Algorithm Theory (SWAT 2024)
     when:
@@ -927,6 +991,9 @@ editions:
         - name: Meirav Zehavi
           affiliation: Ben Gurion University, Israel
     deadlines:
+      - milestone: submission
+        at: 2024-02-07T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
         at: 2024-04-02
   2026:
@@ -948,6 +1015,8 @@ editions:
       - type: source
         url: https://swat2026.compute.dtu.dk/p/committees
         label: Program committee
+      - type: cfp
+        url: https://swat2026.compute.dtu.dk/p/call_for_papers
     counts:
       submissions:
         overall:
@@ -1021,15 +1090,15 @@ editions:
           affiliation: Academic College of Tel-Aviv-Yaffo, Israel
     deadlines:
       - milestone: submission
-        at: 2026-02-16
+        at: 2026-02-16T23:59:00-12:00
         deliverable: abstract
       - milestone: submission
-        at: 2026-02-20
+        at: 2026-02-20T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2026-04-10
       - milestone: camera-ready
-        at: 2026-04-17
+        at: 2026-04-17T23:59:00-12:00
       - milestone: registration
         at: 2026-05-12
         tier: early
