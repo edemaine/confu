@@ -182,6 +182,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-32022-7/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/uc05/uc05cfp.pdf
     relationships:
       - type: predecessor
         series: UCNC
@@ -231,6 +233,14 @@ editions:
           affiliation: Princeton, USA
         - name: T. Yokomori
           affiliation: Tokyo, Japan
+    deadlines:
+      - milestone: submission
+        at: 2005-04-15
+        deliverable: paper
+      - milestone: notification
+        at: 2005-06-01
+      - milestone: camera-ready
+        at: 2005-06-30
   2006:
     acronym: UC
     title: 5th International Conference on Unconventional Computation
@@ -246,6 +256,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-38594-3/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/uc/uc06cfp-1.pdf
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20060617125025/http://www.cs.york.ac.uk/nature/uc06/content/view/16/30/
     counts:
       submissions:
         overall:
@@ -300,6 +315,17 @@ editions:
           affiliation: York, UK
         - name: K. Svozil
           affiliation: Vienna, Austria
+    deadlines:
+      - milestone: submission
+        at: 2006-03-12
+        deliverable: paper
+      - milestone: notification
+        at: 2006-05-10
+      - milestone: camera-ready
+        at: 2006-06-05
+        previous:
+          - at: 2006-05-30
+            reason: rescheduled
   2007:
     acronym: UC
     title: 6th International Conference on Unconventional Computation
@@ -386,6 +412,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-85194-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.emcc.at/UC2008.php?content=paper
     counts:
       submissions:
         overall:
@@ -441,6 +470,23 @@ editions:
           affiliation: Cork, Ireland
         - name: Xin Yao
           affiliation: Birmingham, UK
+    deadlines:
+      - milestone: submission
+        at: 2008-04-28
+        deliverable: paper
+        previous:
+          - at: 2008-04-14
+            reason: extended
+      - milestone: notification
+        at: 2008-05-22
+        previous:
+          - at: 2008-05-12
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2008-06-06
+        previous:
+          - at: 2008-06-02
+            reason: rescheduled
   2009:
     title: 8th International Conference on Unconventional Computation
     when:
@@ -542,6 +588,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-13523-1/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20110716201104/http://arn.local.frs.riken.jp/UC10/change/index_main.html
     counts:
       submissions:
         notes:
@@ -656,6 +705,25 @@ editions:
         - name: Fumiaki Tanaka
           affiliation: Tokyo, Japan
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2010-02-08
+        deliverable: paper
+        previous:
+          - at: 2010-02-01
+            reason: extended
+      - milestone: notification
+        at: 2010-03-15
+        previous:
+          - at: 2010-03-08
+            reason: rescheduled
+          - at: 2010-03-13
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2010-04-05
+        previous:
+          - at: 2010-03-29
+            reason: rescheduled
   2011:
     title: 10th International Conference on Unconventional Computation
     when:
@@ -669,6 +737,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-21341-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120519090108/http://www.math.utu.fi/projects/uc2011/dates.html
     counts:
       submissions:
         overall:
@@ -723,6 +794,23 @@ editions:
           affiliation: Arto Lepistö
         - name: Timo Jolivet
           affiliation: Ion Petre
+    deadlines:
+      - milestone: submission
+        at: 2011-02-06
+        deliverable: paper
+        previous:
+          - at: 2011-01-31
+            reason: extended
+      - milestone: notification
+        at: 2011-03-04
+      - milestone: camera-ready
+        at: 2011-03-21
+      - milestone: submission
+        at: 2011-05-02
+        deliverable: poster
+        previous:
+          - at: 2011-04-18
+            reason: extended
   2012:
     title: 11th International Conference on Unconventional Computation and Natural Computation
     when:
@@ -735,6 +823,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-32894-7/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120521043846/http://www.univ-orleans.fr/lifo/events/UCNC2012/dates.php
     counts:
       submissions:
         breakdown:
@@ -833,6 +924,17 @@ editions:
           affiliation: LIFO, Université d’Orléans
         - name: Maxime Senot
           affiliation: LIFO, Université d’Orléans
+    deadlines:
+      - milestone: submission
+        at: 2012-04-09
+        deliverable: paper
+        previous:
+          - at: 2012-03-26
+            reason: extended
+      - milestone: notification
+        at: 2012-05-28
+      - milestone: camera-ready
+        at: 2012-06-25
   2013:
     title: 12th International Conference on Unconventional Computation and Natural Computation
     when:
@@ -845,6 +947,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-39074-6/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ucnc2013.wordpress.com/
     counts:
       submissions:
         overall:
@@ -946,6 +1051,17 @@ editions:
           affiliation: University of Milano-Bicocca, Italy
         - name: Mariella Talia
           affiliation: University of Milano-Bicocca, Italy
+    deadlines:
+      - milestone: submission
+        at: 2013-02-21
+        deliverable: paper
+        previous:
+          - at: 2013-02-02
+            reason: extended
+      - milestone: notification
+        at: 2013-03-25
+      - milestone: camera-ready
+        at: 2013-04-20
   2014:
     title: 13th International Conference on Unconventional Computation and Natural Computation
     when:
@@ -958,6 +1074,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-08123-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20140113214852/http://conferences.csd.uwo.ca/ucnc2014/call.php
     counts:
       submissions:
         overall:
@@ -1066,6 +1184,14 @@ editions:
           affiliation: University of Western Ontario, Canada
         - name: Tina Wu
           affiliation: University of Western Ontario, Canada
+    deadlines:
+      - milestone: submission
+        at: 2014-03-07
+        deliverable: paper
+      - milestone: notification
+        at: 2014-04-07
+      - milestone: camera-ready
+        at: 2014-04-27
   2015:
     title: 14th International Conference on Unconventional Computation and Natural Computation
     when:
@@ -1083,6 +1209,8 @@ editions:
       - type: source
         url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/uc/uc.html
         label: Organizer’s series history
+      - type: cfp
+        url: https://web.archive.org/web/20201021190407/https://ucnc15.wordpress.fos.auckland.ac.nz/ucnc-2015-call-for-papers/
     counts:
       submissions:
         overall:
@@ -1150,6 +1278,20 @@ editions:
         - name: Ulrich Speidel
           affiliation: University of Auckland
           role: chair
+    deadlines:
+      - milestone: notification
+        at: 2015-04-02
+      - milestone: submission
+        at: 2015-04-15
+        deliverable: poster
+        tracks:
+          - Posters
+      - milestone: camera-ready
+        at: 2015-05-01
+      - milestone: notification
+        at: 2015-05-01
+        tracks:
+          - Posters
   2016:
     title: 15th International Conference on Unconventional Computation and Natural Computation
     when:
@@ -1162,6 +1304,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-41312-9/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20160313141824/http://www.ucnc2016.org/call-for-papers.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20160312050754/http://www.ucnc2016.org/
     counts:
       submissions:
         overall:
@@ -1249,6 +1396,17 @@ editions:
           affiliation: Manchester Metropolitan University, UK; Co-chair
         - name: Emma Norling
           affiliation: Manchester Metropolitan University, UK
+    deadlines:
+      - milestone: submission
+        at: 2016-03-22
+        deliverable: paper
+        previous:
+          - at: 2016-03-15
+            reason: extended
+      - milestone: notification
+        at: 2016-04-22
+      - milestone: camera-ready
+        at: 2016-04-29
   2017:
     title: 16th International Conference on Unconventional Computation and Natural Computation
     when:
@@ -1261,6 +1419,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-58187-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.illc.uva.nl/NewsandEvents/Events/Conferences?displayMode=month&month=01&year=2017
     counts:
       submissions:
         overall:
@@ -1363,6 +1524,10 @@ editions:
           affiliation: University of Arkansas
         - name: Jason Crawley
           affiliation: University of Arkansas
+    deadlines:
+      - milestone: submission
+        at: 2017-01-23
+        deliverable: paper
   2018:
     title: 17th International Conference on Unconventional Computation and Natural Computation
     when:
@@ -1510,6 +1675,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-19311-9/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.ucnc2019.uec.ac.jp/
     counts:
       submissions:
         overall:
@@ -1567,6 +1735,26 @@ editions:
           affiliation: University of York, UK
         - name: Gunnart Tufte
           affiliation: Norwegian University of Science and Technology
+    deadlines:
+      - milestone: submission
+        at: 2019-01-28T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2019-01-14T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2019-03-05
+      - milestone: camera-ready
+        at: 2019-03-18
+      - milestone: submission
+        at: 2019-04-26
+        deliverable: poster
+        tracks:
+          - Posters
+      - milestone: notification
+        at: 2019-05-07
+        tracks:
+          - Posters
   2021:
     title: 19th International Conference on Unconventional Computation and Natural Computation
     when:
@@ -1584,6 +1772,10 @@ editions:
       - type: source
         url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8403251/
         label: 2020 cancellation documented in the special-issue preface
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2021/06/dmanet-ucnc-2021-new-deadline.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2021/09/dmanet-ucnc-2021-2nd-call-for.html
     counts:
       submissions:
         overall:
@@ -1668,6 +1860,32 @@ editions:
           affiliation: University of York, UK
         - name: Gunnar Tufte
           affiliation: Norwegian University of Science and Technology
+    deadlines:
+      - milestone: submission
+        at: 2021-06-17T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2021-05-31
+            reason: extended
+      - milestone: notification
+        at: 2021-07-16
+        previous:
+          - at: 2021-07-09
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2021-08-02T23:59:00-12:00
+        previous:
+          - at: 2021-08-01
+            reason: rescheduled
+      - milestone: submission
+        at: 2021-09-19
+        deliverable: poster
+        tracks:
+          - Posters
+      - milestone: notification
+        at: 2021-09-21
+        tracks:
+          - Posters
   2023:
     title: 20th International Conference on Unconventional Computation and Natural Computation
     when:
@@ -1680,6 +1898,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-34034-5/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20241003203729/https://sites.google.com/view/ucnc2023/conference/call-for-papers
     counts:
       submissions:
         overall:
@@ -1786,6 +2006,32 @@ editions:
           affiliation: Co-chair
         - name: Hemani Kaushal
           affiliation: Dylan Strickley
+    deadlines:
+      - milestone: submission
+        at: 2022-11-11
+        deliverable: paper
+        previous:
+          - at: 2022-10-28
+            reason: extended
+      - milestone: notification
+        at: 2022-12-07
+        previous:
+          - at: 2022-11-28
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2022-12-16
+      - milestone: submission
+        at: 2022-12-19
+        deliverable: poster
+        tracks:
+          - Posters
+        previous:
+          - at: 2022-12-09
+            reason: extended
+      - milestone: notification
+        at: 2022-12-22
+        tracks:
+          - Posters
   2024:
     title: 21st International Conference on Unconventional Computation and Natural Computation
     when:
@@ -1798,6 +2044,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-63742-1/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sites.google.com/view/ucnc-2024/conference/submissions
     counts:
       submissions:
         overall:
@@ -1908,6 +2157,38 @@ editions:
           affiliation: Pohang University of Science and Technology
         - name: Shinnosuke Seki
           affiliation: University of Electro-Communications, Japan
+    deadlines:
+      - milestone: submission
+        at: 2024-03-11
+        deliverable: paper
+        previous:
+          - at: 2024-02-28
+            reason: extended
+      - milestone: notification
+        at: 2024-04-15
+        previous:
+          - at: 2024-03-28
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2024-04-24
+        previous:
+          - at: 2024-04-10
+            reason: rescheduled
+      - milestone: submission
+        at: 2024-05-08
+        deliverable: poster
+        tracks:
+          - Posters
+        previous:
+          - at: 2024-05-01
+            reason: extended
+      - milestone: notification
+        at: 2024-05-21
+        tracks:
+          - Posters
+        previous:
+          - at: 2024-05-15
+            reason: rescheduled
   2025:
     title: 22nd International Conference on Unconventional Computation and Natural Computation
     when:
@@ -1920,6 +2201,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-032-15641-9/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2025/04/dmanet-ucnc-2025-second-call-for-papers.html
+      - type: source
+        label: Deadline source
+        url: https://webusers.i3s.univ-cotedazur.fr/UCNC2025/submissions/
     counts:
       submissions:
         breakdown:
@@ -2027,6 +2313,23 @@ editions:
           affiliation: SKEMA Business School, France
         - name: Bruno Martin
           affiliation: Université Côte d’Azur, France
+    deadlines:
+      - milestone: submission
+        at: 2025-05-15
+        deliverable: paper
+      - milestone: submission
+        at: 2025-05-15
+        deliverable: poster
+        tracks:
+          - Posters and late-breaking abstracts
+      - milestone: notification
+        at: 2025-06-01
+        tracks:
+          - Posters and late-breaking abstracts
+      - milestone: notification
+        at: 2025-06-15
+      - milestone: camera-ready
+        at: 2025-07-01
   2026:
     title: 23rd International Conference on Unconventional Computation and Natural Computation
     when:

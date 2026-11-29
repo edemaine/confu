@@ -97,6 +97,8 @@ editions:
         url: http://web-ext.u-aizu.ac.jp/labs/is-bit/SMI99/
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/6058/proceeding
+      - type: cfp
+        url: https://web-ext.u-aizu.ac.jp/labs/is-bit/SMI99/
     committees:
       program:
         - name: Alexander Pasko
@@ -172,6 +174,14 @@ editions:
           affiliation: University of Calgary, Canada
         - name: G. Wyvill
           affiliation: University of Otago, New Zealand
+    deadlines:
+      - milestone: submission
+        at: 1998-09-15
+        deliverable: paper
+      - milestone: notification
+        at: 1998-10-30
+      - milestone: camera-ready
+        at: 1998-12-03
   2001:
     when:
       start: 2001-05-07
@@ -226,6 +236,22 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2004.pdf
         label: Conference foreword
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg00782.html
+    deadlines:
+      - milestone: submission
+        at: 2003-10-20
+        deliverable: abstract
+      - milestone: submission
+        at: 2003-11-15
+        deliverable: paper
+      - milestone: submission
+        at: 2003-12-15
+        deliverable: poster
+      - milestone: notification
+        at: 2004-01-15
+      - milestone: camera-ready
+        at: 2004-02-15
   2005:
     when:
       start: 2005-06-15
@@ -250,6 +276,24 @@ editions:
         overall:
           submitted: 80
           accepted: 40
+    deadlines:
+      - milestone: submission
+        at: 2004-12-01
+        deliverable: paper
+        tracks:
+          - Full papers
+        previous:
+          - at: 2004-11-01
+            reason: extended
+      - milestone: submission
+        at: 2004-12-15
+        deliverable: paper
+        tracks:
+          - Short papers
+      - milestone: notification
+        at: 2005-02-20
+      - milestone: camera-ready
+        at: 2005-03-20
   2006:
     when:
       start: 2006-06-14
@@ -267,6 +311,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.ifs.tohoku.ac.jp/SMI06/
+      - type: cfp
+        url: http://www.ifs.tohoku.ac.jp/SMI06/cfp.html
     counts:
       submissions:
         breakdown:
@@ -278,6 +324,19 @@ editions:
           submitted: 58
           accepted: 30
     deadlines:
+      - milestone: submission
+        at: 2005-11-22
+        deliverable: abstract
+      - milestone: submission
+        at: 2005-12-15
+        deliverable: paper
+        tracks:
+          - Full papers
+      - milestone: submission
+        at: 2005-12-20
+        deliverable: paper
+        tracks:
+          - Short papers
       - milestone: notification
         at: 2006-03-08
       - milestone: camera-ready
@@ -296,6 +355,8 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2007.pdf
         label: Conference foreword
+      - type: cfp
+        url: https://web.archive.org/web/20070212000424/http://smi07.liris.cnrs.fr/cfp.html
     counts:
       submissions:
         breakdown:
@@ -306,18 +367,40 @@ editions:
         overall:
           submitted: 62
           accepted: 27
+    deadlines:
+      - milestone: submission
+        at: 2006-11-22
+        deliverable: abstract
+      - milestone: submission
+        at: 2006-12-11
+        deliverable: paper
+      - milestone: notification
+        at: 2007-01-15
+        id: early-rejection
+        notes:
+          - Early rejection
+      - milestone: notification
+        at: 2007-03-08
+      - milestone: camera-ready
+        at: 2007-03-30
   2008:
     deadlines:
       - milestone: submission
         at: 2007-11-27
         deliverable: abstract
       - milestone: submission
-        at: 2007-12-04
+        at: 2007-12-09
         deliverable: paper
+        previous:
+          - at: 2007-12-04
+            reason: extended
       - milestone: notification
         at: 2008-01-31
       - milestone: camera-ready
-        at: 2008-03-01
+        at: 2008-04-01
+        previous:
+          - at: 2008-03-01
+            reason: rescheduled
     when:
       start: 2008-06-04
       end: 2008-06-06
@@ -332,6 +415,9 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2008.pdf
         label: Conference foreword
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20080517162639/http://www.cs.sunysb.edu/smi08/importantdates.html
     relationships:
       - type: before
         series: SPM
@@ -361,10 +447,32 @@ editions:
       - type: source
         url: https://doi.org/10.1109/SMI.2009.5170165
         label: Paper in the IEEE proceedings
+      - type: source
+        label: Deadline source
+        url: https://www.realtimerendering.com/kesen/conference2009.html
     counts:
       submissions:
         overall:
           submitted: 105
+    deadlines:
+      - milestone: submission
+        at: 2008-12-08
+        deliverable: paper
+      - milestone: notification
+        at: 2009-02-06
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2009-02-14
+        deliverable: paper
+        id: postal-submission
+        notes:
+          - Postal submission
+      - milestone: notification
+        at: 2009-02-16
+      - milestone: camera-ready
+        at: 2009-03-02
   2010:
     when:
       start: 2010-06-21
@@ -378,6 +486,11 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2010.pdf
         label: Conference foreword
+      - type: cfp
+        url: https://web.archive.org/web/20111123210829/http://www.smi2010.lsis.org/symposia/browse/SMI10/15/en
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20111125181206/http://www.smi2010.lsis.org/symposia/browse/SMI10/70/en
     counts:
       submissions:
         overall:
@@ -386,6 +499,31 @@ editions:
         breakdown:
           - label: extended abstracts
             count: 14
+    deadlines:
+      - milestone: submission
+        at: 2009-11-30
+        deliverable: abstract
+      - milestone: submission
+        at: 2009-12-04
+        deliverable: paper
+      - milestone: notification
+        at: 2010-01-22
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2010-02-12
+        deliverable: paper
+        id: postal-submission
+        notes:
+          - Postal submission
+      - milestone: notification
+        at: 2010-03-08
+      - milestone: camera-ready
+        at: 2010-03-26
+        previous:
+          - at: 2010-03-12
+            reason: rescheduled
   2011:
     when:
       start: 2011-06-22
@@ -397,6 +535,9 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2011.pdf
         label: Conference foreword
+      - type: source
+        label: Deadline source
+        url: https://www.realtimerendering.com/kesen/conference2011.html
     counts:
       submissions:
         overall:
@@ -504,6 +645,28 @@ editions:
         - name: Kun Zhou
         - name: Afra Zomorodian
         - name: Denis Zorin
+    deadlines:
+      - milestone: submission
+        at: 2010-12-03
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-12-10
+        deliverable: paper
+      - milestone: notification
+        at: 2011-01-24
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2011-02-13
+        deliverable: paper
+        id: postal-submission
+        notes:
+          - Postal submission
+      - milestone: notification
+        at: 2011-03-08
+      - milestone: camera-ready
+        at: 2011-03-14
   2012:
     when:
       start: 2012-05-22
@@ -517,6 +680,8 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2012.pdf
         label: Conference foreword
+      - type: cfp
+        url: https://web.archive.org/web/20210907003828/http://smi2012.viz.tamu.edu/11.html
     counts:
       submissions:
         breakdown:
@@ -527,6 +692,19 @@ editions:
         overall:
           submitted: 58
           accepted: 31
+    deadlines:
+      - milestone: submission
+        at: 2011-12-02
+        deliverable: paper
+      - milestone: notification
+        at: 2012-02-03
+        id: first-review
+        notes:
+          - First review
+      - milestone: notification
+        at: 2012-03-09
+      - milestone: camera-ready
+        at: 2012-03-16
   2013:
     when:
       start: 2013-07-10
@@ -736,6 +914,53 @@ editions:
           affiliation: Oregon State University, USA
         - name: Kun Zhou
           affiliation: Zhejiang University, China
+    deadlines:
+      - milestone: submission
+        at: 2013-03-18T23:59:00Z
+        deliverable: paper
+      - milestone: submission
+        at: 2013-04-01
+        deliverable: paper
+        tracks:
+          - Fabrication and Sculpting
+      - milestone: notification
+        at: 2013-04-12
+        id: first-review
+        notes:
+          - First review
+      - milestone: notification
+        at: 2013-04-21
+        tracks:
+          - Fabrication and Sculpting
+        id: fabrication-and-sculpting-first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2013-04-30
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+      - milestone: submission
+        at: 2013-05-07
+        deliverable: paper
+        tracks:
+          - Fabrication and Sculpting
+        id: fabrication-and-sculpting-revised-paper-submission
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2013-05-15
+      - milestone: notification
+        at: 2013-05-15
+        tracks:
+          - Fabrication and Sculpting
+      - milestone: camera-ready
+        at: 2013-05-29
+      - milestone: camera-ready
+        at: 2013-05-29
+        tracks:
+          - Fabrication and Sculpting
   2014:
     when:
       start: 2014-10-28
@@ -749,11 +974,51 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2014.pdf
         label: Conference foreword
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20161110092255/http://www.mae.cuhk.edu.hk/~smi2014/home/home-importantdates.html
     counts:
       submissions:
         overall:
           submitted: 93
           accepted: 33
+    deadlines:
+      - milestone: submission
+        at: 2014-07-08T12:00:00Z
+        deliverable: abstract
+        previous:
+          - at: 2014-06-30
+            reason: extended
+      - milestone: submission
+        at: 2014-07-08T12:00:00Z
+        deliverable: paper
+        previous:
+          - at: 2014-06-30
+            reason: extended
+      - milestone: notification
+        at: 2014-08-15
+        id: first-review
+        notes:
+          - First review
+        previous:
+          - at: 2014-08-08
+            reason: rescheduled
+      - milestone: submission
+        at: 2014-08-30
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+        previous:
+          - at: 2014-08-23
+            reason: extended
+      - milestone: notification
+        at: 2014-09-18
+        previous:
+          - at: 2014-09-15
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2014-09-30
   2015:
     when:
       start: 2015-06-24
@@ -767,6 +1032,9 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2015.pdf
         label: Conference foreword
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20150427021217/http://www-rech.telecom-lille.fr/smi2015/
     counts:
       submissions:
         breakdown:
@@ -777,6 +1045,34 @@ editions:
         overall:
           submitted: 45
           accepted: 22
+    deadlines:
+      - milestone: submission
+        at: 2015-03-12
+        deliverable: paper
+        previous:
+          - at: 2015-03-09
+            reason: extended
+      - milestone: notification
+        at: 2015-04-13
+        id: first-review
+        notes:
+          - First review
+        previous:
+          - at: 2015-04-06
+            reason: rescheduled
+      - milestone: submission
+        at: 2015-04-22
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+        previous:
+          - at: 2015-04-20
+            reason: extended
+      - milestone: notification
+        at: 2015-05-04
+      - milestone: camera-ready
+        at: 2015-05-15
   2016:
     when:
       start: 2016-06-20
@@ -793,12 +1089,31 @@ editions:
       - type: source
         label: Deadline source
         url: https://igs2016.mi.fu-berlin.de/smi2016/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20170821004555/http://igs2016.mi.fu-berlin.de/smi2016/
     counts:
       submissions:
         overall:
           submitted: 57
           accepted: 19
     deadlines:
+      - milestone: submission
+        at: 2016-03-14T22:00:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2016-04-18
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2016-04-25
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2016-05-06
       - milestone: camera-ready
         at: 2016-05-13
   2017:
@@ -814,6 +1129,9 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2017.pdf
         label: Conference foreword
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20171010143453/https://s3pm.icsi.berkeley.edu/s3pm/smi.html
     counts:
       submissions:
         overall:
@@ -977,6 +1295,28 @@ editions:
           affiliation: Zhejiang University
         - name: Denis Zorin
           affiliation: New York University
+    deadlines:
+      - milestone: submission
+        at: 2017-03-28T23:59:00Z
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-04-03T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2017-04-23
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2017-05-08
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2017-05-15
+      - milestone: camera-ready
+        at: 2017-05-20
   2018:
     when:
       start: 2018-06-06
@@ -1177,6 +1517,25 @@ editions:
           affiliation: UMass Boston
         - name: Ersin Yumer
           affiliation: Argo-AI
+    deadlines:
+      - milestone: submission
+        at: 2018-03-07T23:59:00Z
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-03-12T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2018-04-13T23:59:00Z
+        id: first-review
+        notes:
+          - First review
+      - milestone: notification
+        at: 2018-05-08T23:59:00Z
+      - milestone: submission
+        at: 2018-05-15T23:59:00Z
+        deliverable: poster
+      - milestone: camera-ready
+        at: 2018-05-15T23:59:00Z
   2019:
     when:
       start: 2019-06-17
@@ -1349,6 +1708,19 @@ editions:
       - milestone: submission
         at: 2019-03-19
         deliverable: paper
+      - milestone: notification
+        at: 2019-04-15
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2019-05-02
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2019-05-15
       - milestone: camera-ready
         at: 2019-05-20
   2020:
@@ -1514,8 +1886,24 @@ editions:
         - name: Cedric Zanni
           affiliation: University of Lorraine, LORIA
     deadlines:
+      - milestone: submission
+        at: 2020-03-11T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2020-04-06T23:59:00Z
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2020-04-20T23:59:00Z
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2020-04-29T23:59:00Z
       - milestone: camera-ready
-        at: 2020-05-04
+        at: 2020-05-04T23:59:00Z
   2021:
     when:
       start: 2021-11-14
@@ -1529,6 +1917,9 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2021.pdf
         label: Conference foreword
+      - type: source
+        label: Deadline source
+        url: https://smi2021.github.io/
     counts:
       submissions:
         overall:
@@ -1687,6 +2078,20 @@ editions:
         at: 2021-06-30
         deliverable: paper
       - milestone: notification
+        at: 2021-08-01
+        id: first-review
+        notes:
+          - First review
+        previous:
+          - at: 2021-07-28
+            reason: rescheduled
+      - milestone: submission
+        at: 2021-09-15
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+      - milestone: notification
         at: 2021-10-06
       - milestone: camera-ready
         at: 2021-10-20
@@ -1710,6 +2115,9 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2022.pdf
         label: Conference foreword
+      - type: source
+        label: Deadline source
+        url: https://smiconf.github.io/2022/
     counts:
       submissions:
         overall:
@@ -1863,13 +2271,29 @@ editions:
           affiliation: National University of Defense Technology
     deadlines:
       - milestone: submission
-        at: 2022-03-12
+        at: 2022-03-12T23:59:00Z
         deliverable: abstract
+        previous:
+          - at: 2022-03-08T23:59:00Z
+            reason: extended
       - milestone: submission
-        at: 2022-03-15
+        at: 2022-03-15T23:59:00Z
         deliverable: paper
+      - milestone: notification
+        at: 2022-04-10T23:59:00Z
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2022-04-24T23:59:00Z
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2022-05-03T23:59:00Z
       - milestone: camera-ready
-        at: 2022-05-10
+        at: 2022-05-10T23:59:00Z
   2023:
     when:
       start: 2023-07-04
@@ -2044,13 +2468,44 @@ editions:
           affiliation: Zhejiang University
     deadlines:
       - milestone: submission
-        at: 2023-03-23
+        at: 2023-03-23T23:59:00Z
         deliverable: abstract
+        previous:
+          - at: 2023-03-13T23:59:00Z
+            reason: extended
       - milestone: submission
-        at: 2023-03-30
+        at: 2023-03-30T23:59:00Z
         deliverable: paper
+        previous:
+          - at: 2023-03-20T23:59:00Z
+            reason: extended
+      - milestone: notification
+        at: 2023-04-30T23:59:00Z
+        id: first-review
+        notes:
+          - First review
+        previous:
+          - at: 2023-04-20T23:59:00Z
+            reason: rescheduled
+      - milestone: submission
+        at: 2023-05-18T23:59:00Z
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+        previous:
+          - at: 2023-05-08T23:59:00Z
+            reason: extended
+      - milestone: notification
+        at: 2023-06-01T23:59:00Z
+        previous:
+          - at: 2023-05-22T23:59:00Z
+            reason: rescheduled
       - milestone: camera-ready
-        at: 2023-06-15
+        at: 2023-06-15T23:59:00Z
+        previous:
+          - at: 2023-06-05T23:59:00Z
+            reason: rescheduled
   2024:
     when:
       start: 2024-07-12
@@ -2064,6 +2519,13 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2024.pdf
         label: Conference foreword
+      - type: source
+        label: Deadline source
+        url: https://smiconf.github.io/2024/
+      - type: cfp
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/thread/DOEOACHLTAEEHGBAPYMOKY3AJQ2EVVPE/
+      - type: cfp
+        url: https://asiagraphics.org/docs/AG-Newsletter-Issue10.pdf
     counts:
       submissions:
         overall:
@@ -2215,8 +2677,32 @@ editions:
           affiliation: Zhejiang University
     deadlines:
       - milestone: submission
-        at: 2024-03-29
+        at: 2024-03-29T23:59:00Z
         deliverable: abstract
+        previous:
+          - at: 2024-03-25T23:59:00Z
+            reason: extended
+      - milestone: submission
+        at: 2024-04-02T23:59:00Z
+        deliverable: paper
+        previous:
+          - at: 2024-03-29T23:59:00Z
+            reason: extended
+      - milestone: notification
+        at: 2024-05-06T23:59:00Z
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2024-05-20T23:59:00Z
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2024-06-10T23:59:00Z
+      - milestone: camera-ready
+        at: 2024-06-24T23:59:00Z
   2025:
     when:
       start: 2025-10-29
@@ -2237,6 +2723,9 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2025.pdf
         label: Conference foreword
+      - type: source
+        label: Deadline source
+        url: https://smiconf.github.io/2025/
     counts:
       submissions:
         overall:
@@ -2420,13 +2909,44 @@ editions:
           affiliation: Zhejiang University
     deadlines:
       - milestone: submission
-        at: 2025-04-14
+        at: 2025-04-14T23:59:00Z
         deliverable: abstract
+        previous:
+          - at: 2025-03-31T23:59:00Z
+            reason: extended
       - milestone: submission
-        at: 2025-04-22
+        at: 2025-04-22T23:59:00Z
         deliverable: paper
+        previous:
+          - at: 2025-04-07T23:59:00Z
+            reason: extended
+      - milestone: notification
+        at: 2025-05-26T23:59:00Z
+        id: first-review
+        notes:
+          - First review
+        previous:
+          - at: 2025-05-12T23:59:00Z
+            reason: rescheduled
+      - milestone: submission
+        at: 2025-06-23T23:59:00Z
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
+        previous:
+          - at: 2025-06-09T23:59:00Z
+            reason: extended
+      - milestone: notification
+        at: 2025-07-14T23:59:00Z
+        previous:
+          - at: 2025-06-30T23:59:00Z
+            reason: rescheduled
       - milestone: camera-ready
-        at: 2025-08-04
+        at: 2025-08-04T23:59:00Z
+        previous:
+          - at: 2025-07-21T23:59:00Z
+            reason: rescheduled
   2026:
     when:
       start: 2026-07-06
@@ -2437,6 +2957,9 @@ editions:
         url: https://smiconf.github.io/2026
       - type: proceedings
         url: https://www.sciencedirect.com/special-issue/10C28DXWKPM
+      - type: source
+        label: Deadline source
+        url: https://smiconf.github.io/2026/
     committees:
       program:
         - name: Valery Adzhiev
@@ -2589,29 +3112,35 @@ editions:
           affiliation: University of Tokyo
     deadlines:
       - milestone: submission
-        at: 2026-03-23
+        at: 2026-03-23T23:59:00Z
         deliverable: abstract
         previous:
-          - at: 2026-03-16
+          - at: 2026-03-16T23:59:00Z
             reason: extended
       - milestone: submission
-        at: 2026-03-30
+        at: 2026-03-30T23:59:00Z
         deliverable: paper
         previous:
-          - at: 2026-03-23
+          - at: 2026-03-23T23:59:00Z
             reason: extended
       - milestone: notification
-        at: 2026-04-27
+        at: 2026-04-27T23:59:00Z
         id: first-review
         notes:
           - First review
+      - milestone: submission
+        at: 2026-05-11T23:59:00Z
+        deliverable: paper
+        id: revised-paper-submission
+        notes:
+          - Revised paper
       - milestone: notification
-        at: 2026-05-25
+        at: 2026-05-25T23:59:00Z
         id: second-review
         notes:
           - Second review
       - milestone: camera-ready
-        at: 2026-06-08
+        at: 2026-06-08T23:59:00Z
   2027:
     when:
       start: 2027-06-21

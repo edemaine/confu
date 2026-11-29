@@ -199,6 +199,8 @@ editions:
     links:
       - type: website
         url: http://www.cs.brown.edu/cgc/cgc98/
+      - type: cfp
+        url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/1998-August/000022.html
     committees:
       program:
         - name: Pankaj K. Agarwal
@@ -228,12 +230,18 @@ editions:
         currency: USD
         rates:
           - amount: "35"
+    deadlines:
+      - milestone: submission
+        at: 1998-09-10
+        deliverable: abstract
+      - milestone: notification
+        at: 1998-09-18
   1999:
     acronym: CGC
     title: 4th CGC Workshop on Computational Geometry
     deadlines:
       - milestone: submission
-        at: 1999-09-17
+        at: 1999-09-17T17:00:00-04:00
         previous:
           - at: 1999-09-10
             reason: extended
@@ -248,6 +256,8 @@ editions:
     links:
       - type: website
         url: http://www.cs.jhu.edu/labs/cgc/cgc99
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg00097.html
     committees:
       program:
         - name: Pankaj K. Agarwal
@@ -440,6 +450,8 @@ editions:
         at: 2004-10-19
       - milestone: notification
         at: 2004-10-26
+      - milestone: camera-ready
+        at: 2004-11-02
     when:
       start: 2004-11-19
       end: 2004-11-20
@@ -628,14 +640,20 @@ editions:
         notes:
           - posters and multimedia
       - milestone: notification
-        at: 2008-09-29
+        at: 2008-10-06
         notes:
           - talks
+        previous:
+          - at: 2008-09-29
+            reason: rescheduled
       - milestone: notification
         id: alternate-notification
-        at: 2008-10-01
+        at: 2008-10-06
         notes:
-          - posters and multimedia
+          - Posters and multimedia
+        previous:
+          - at: 2008-10-01
+            reason: rescheduled
       - milestone: camera-ready
         at: 2008-10-16
       - milestone: registration
@@ -647,6 +665,9 @@ editions:
     links:
       - type: website
         url: http://www.cs.rpi.edu/fwcg2008/
+      - type: source
+        label: Deadline source
+        url: https://cs.rpi.edu/fwcg2008/important_dates.html
     committees:
       program:
         - name: W. Randolph Franklin
@@ -682,9 +703,9 @@ editions:
       - milestone: submission
         at: 2009-09-25
       - milestone: notification
-        at: 2009-10-19
+        at: 2009-10-09
       - milestone: camera-ready
-        at: 2009-10-26
+        at: 2009-10-19
       - milestone: hotel
         at: 2009-10-26
     when:
@@ -697,6 +718,9 @@ editions:
       - type: program
         url: https://www.cs.tufts.edu/research/geometry/FWCG09/program.html
         label: Program
+      - type: source
+        label: Deadline source
+        url: https://www.cs.tufts.edu/research/geometry/FWCG09/dates.html
     committees:
       program:
         - name: Esther M. Arkin
@@ -885,7 +909,9 @@ editions:
     title: 24th Annual Fall Workshop on Computational Geometry
     deadlines:
       - milestone: submission
-        at: 2014-10-03
+        at: 2014-10-03T23:59:00-12:00
+      - milestone: notification
+        at: 2014-10-10
     when:
       start: 2014-10-31
       end: 2014-11-01
@@ -893,6 +919,11 @@ editions:
     links:
       - type: website
         url: http://fwcg14.cse.uconn.edu
+      - type: cfp
+        url: https://web.archive.org/web/20141103124618/http://fwcg14.cse.uconn.edu/2014/08/15/call-for-papers
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20140928054236/http://fwcg14.cse.uconn.edu/submissions/
     fees:
       registration:
         rates:
@@ -919,6 +950,9 @@ editions:
       - type: source
         url: https://cse.buffalo.edu/fwcg2015/committee.html
         label: Committees
+      - type: source
+        label: Deadline source
+        url: https://cse.buffalo.edu/fwcg2015/submission.html
     counts:
       submissions:
         notes:
@@ -953,11 +987,24 @@ editions:
         - name: Jinhui Xu
           affiliation: State University of New York at Buffalo
           role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2015-09-25
+        deliverable: abstract
+      - milestone: notification
+        at: 2015-10-03
+      - milestone: camera-ready
+        at: 2015-10-12
   2016:
     title: 26th Fall Workshop on Computational Geometry
     deadlines:
       - milestone: submission
-        at: 2016-10-01T00:00:00-12:00
+        at: 2016-10-05T23:59:00-12:00
+        previous:
+          - at: 2016-09-30T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2016-10-07
     when:
       start: 2016-10-27
       end: 2016-10-28
@@ -968,6 +1015,11 @@ editions:
       - type: source
         url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
         label: Workshop history
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg02301.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20161004124417/http://matthewpjohnson.org/fwcg2016/
     fees:
       registration:
         rates:
@@ -1014,6 +1066,9 @@ editions:
       - type: program
         url: https://www.cs.qc.cuny.edu/goswami/Schedule.pdf
         label: Program
+      - type: source
+        label: Deadline source
+        url: https://www.cs.qc.cuny.edu/goswami/important_dates.html
     counts:
       submissions:
         notes:
@@ -1047,6 +1102,14 @@ editions:
         - name: Paul Cesaretti
         - name: James Kaczmarczyk
         - name: Rebecca Schley
+    deadlines:
+      - milestone: submission
+        at: 2018-09-28T23:59:00-12:00
+        deliverable: abstract
+      - milestone: notification
+        at: 2018-10-05
+      - milestone: camera-ready
+        at: 2018-10-12
   2019:
     title: 29th Fall Workshop on Computational Geometry
     when:
@@ -1091,6 +1154,8 @@ editions:
       - milestone: final
         at: 2021-10-12
       - milestone: registration
+        at: 2021-10-12
+      - milestone: camera-ready
         at: 2021-10-12
     committees:
       program:
@@ -1202,6 +1267,9 @@ editions:
         at: 2024-09-29
       - milestone: notification
         at: 2024-10-12
+        previous:
+          - at: 2024-10-11
+            reason: rescheduled
       - milestone: camera-ready
         at: 2024-10-29
     when:
@@ -1220,6 +1288,9 @@ editions:
       - type: proceedings
         url: https://www.cs.tufts.edu/research/geometry/FWCG24/papers/booklet.pdf
         label: Booklet of abstracts
+      - type: source
+        label: Deadline source
+        url: https://www.cs.tufts.edu/research/geometry/FWCG24/submissions.html
     plenary:
       - name: Justin Solomon
         affiliation: Massachusetts Institute of Technology
