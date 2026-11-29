@@ -1,0 +1,52 @@
+---
+import Site from '../layouts/Site.astro';
+import { topicDetails } from '../../data/topics.yaml';
+import { catalogTopics } from '../lib/catalog.civet';
+import { browseTopicGroups, topicHref, topicName } from '../lib/topics.civet';
+
+const groups = browseTopicGroups(catalogTopics);
+---
+<Site title="Topics">
+  <div class="topics-page">
+    <h1>Topics</h1>
+    <p>This page describes the scope of each topic Confu uses to classify events. Select a topic to see matching events, or follow an arXiv link to browse recent papers in a related category.</p>
+    <nav class="topics-jump" aria-label="Topic categories">
+      <span class="muted">Topic categories:</span>
+      {groups.map(({ id, name }) => <a href={`#${id}`}>{name}</a>)}
+    </nav>
+    {groups.map(({ id, name, topics: members }) => (
+      <section aria-labelledby={id}>
+        <h2 class="section-heading" id={id}>{name}</h2>
+        <table class="topic-directory" role="table" aria-labelledby={id}>
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Topic</th>
+              <th scope="col" role="columnheader" class="topic-description">Description</th>
+              <th scope="col" role="columnheader" class="topic-references">arXiv</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            {members.map((topic: string) => {
+              const { description, arxiv = [] } = topicDetails[topic] ?? {};
+              return (
+                <tr role="row">
+                  <th scope="row" role="rowheader"><a href={topicHref(topic)}>{topicName(topic)}</a></th>
+                  <td role="cell" class="topic-description">{description}</td>
+                  <td role="cell" class="topic-references">
+                    {arxiv.length > 0 && (
+                      <ul class="topic-arxiv" aria-label="Related arXiv categories">
+                        {arxiv.map((category: string) => (
+                          <li><a href={`https://arxiv.org/list/${category}/recent`} aria-label={`Recent arXiv papers in ${category}`}>{category}</a></li>
+                        ))}
+                      </ul>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </section>
+    ))}
+  </div>
+</Site>

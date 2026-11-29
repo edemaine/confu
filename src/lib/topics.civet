@@ -1,70 +1,21 @@
 import {topicLabel} from './format.civet'
 import {sitePath} from './site-path.civet'
+import {topicCategories, topicLabels} from '../../data/topics.yaml'
 
-topicGroups := {
-  'Theoretical CS': [
-    'algorithms', 'automata', 'complexity', 'cryptography', 'economics',
-    'games', 'geometry', 'graphs', 'logic', 'quantum', 'theory'
-  ]
-  'Other CS': [
-    'ai', 'biology', 'codes', 'cs', 'databases', 'fabrication',
-    'graphics', 'hci', 'ir', 'languages', 'networks', 'parallel',
-    'robotics', 'symbolic', 'vision'
-  ]
-  Math: [
-    'art', 'combinatorics', 'geometry', 'graphs', 'math', 'number-theory',
-    'numerical', 'optimization', 'statistics', 'topology'
-  ]
-}
-
-groupedTopics := new Set(Object.values(topicGroups).flat())
 generalTopics := new Set(['theory', 'cs', 'math'])
+browseCategories := (topic) -> topicLabels[topic]?.categories ?? ['other-cs']
 
 export browseTopicGroups := (topics: string[]) ->
-  for [name, members] of Object.entries(topicGroups)
-    groupTopics := topics.filter((topic) => members.includes(topic) || (name === 'Other CS' && !groupedTopics.has(topic)))
+  for [id, name] of Object.entries(topicCategories)
+    groupTopics := topics.filter((topic) => browseCategories(topic).includes(id))
     groupTopics.sort((a, b) =>
       Number(generalTopics.has(b)) - Number(generalTopics.has(a)) || browseTopicName(a).localeCompare(browseTopicName(b)))
-    {name, topics: groupTopics}
+    {id, name, topics: groupTopics}
 
-names := {
-  theory: 'General theory'
-  ai: 'AI'
-  ir: 'Web & information retrieval'
-  automata: 'Automata & formal languages'
-  codes: 'Information theory'
-  cs: 'General CS'
-  hci: 'Human–computer interaction'
-  languages: 'Programming languages'
-  logic: 'Logic & semantics'
-  math: 'General math'
-  numerical: 'Numerical analysis'
-  parallel: 'Parallel & distributed'
-  symbolic: 'Symbolic computation'
-}
-
-searchNames := {
-  ai: 'Artificial intelligence'
-  symbolic: 'Symbolic & algebraic computation'
-}
-
-aliases := new Map([
-  ['algebra', 'symbolic']
-  ['commerce', 'economics']
-  ['crypography', 'cryptography']
-  ['distributed-computing', 'parallel']
-  ['distributed', 'parallel']
-  ['economy', 'economics']
-  ['formal-languages', 'automata']
-  ['mathematics', 'math']
-  ['scientific', 'symbolic']
-  ['semantics', 'logic']
-  ['strings', 'algorithms']
-  ['web', 'ir']
-])
+aliases := new Map<string, string>()
 
 export canonicalTopic := (topic) -> aliases.get(topic) ?? topic
-export topicName := (topic) -> names[topic] ?? topicLabel(topic)
-export topicSearchName := (topic) -> searchNames[topic] ?? topicName(topic)
-export browseTopicName := (topic) -> topic === 'automata' ? 'Automata' : topicName(topic)
+export topicName := (topic) -> topicLabels[topic]?.label ?? topicLabel(topic)
+export topicSearchName := (topic) -> topicLabels[topic]?.searchLabel ?? topicName(topic)
+export browseTopicName := (topic) -> topicLabels[topic]?.shortLabel ?? topicName(topic)
 export topicHref := (topic) -> sitePath(`/events/?topics=${encodeURIComponent(topic)}`)

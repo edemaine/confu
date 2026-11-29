@@ -78,7 +78,10 @@ export default function BrowseControls(props)
       <details class="topic-picker" ref={picker} onKeyDown={closeOnEscape}>
         <summary class="control">My topics<Show when={selectedTopics()}>{(topics) => <span>{topics().length}</span>}</Show></summary>
         <div class="topic-menu">
-          <label class="topic-option"><input type="checkbox" checked={choices().length === props.topics.length} prop:indeterminate={choices().length > 0 && choices().length < props.topics.length} onChange={(event) => updateTopics(event.currentTarget.checked ? null : [])} /> All topics</label>
+          <div class="topic-menu-heading">
+            <label class="topic-option"><input type="checkbox" checked={choices().length === props.topics.length} prop:indeterminate={choices().length > 0 && choices().length < props.topics.length} onChange={(event) => updateTopics(event.currentTarget.checked ? null : [])} /> All topics</label>
+            <a href={sitePath('/topics/')}>Topic guide</a>
+          </div>
           <div class="topic-groups">
             <For each={groups}>{({name, topics}) =>
               count := createMemo(() => topics.filter((topic) => choices().includes(topic)).length)
