@@ -24,6 +24,8 @@ editions:
       - type: source
         url: https://web.archive.org/web/20160418065520id_/http://computationalfabrication.pages.ist.ac.at/schedule/
         label: Conference schedule
+      - type: cfp
+        url: https://web.archive.org/web/20160416232504/http://computationalfabrication.pages.ist.ac.at/posters/
     committees:
       organizing:
         - name: Wojciech Matusik
@@ -35,6 +37,14 @@ editions:
         - name: Daniela Rus
           affiliation: MIT
           role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2016-03-28T20:00:00-08:00
+        deliverable: poster
+      - milestone: notification
+        at: 2016-03-31
+        tracks:
+          - Posters
   2017:
     title: 1st Annual ACM Symposium on Computational Fabrication
     when:
@@ -49,6 +59,8 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3083157
         label: Proceedings front matter
+      - type: cfp
+        url: https://berndbickel.com/news/2016/11/7/call-for-papers-symposium-on-computational-fabrication-2017
     counts:
       submissions:
         notes:
@@ -80,16 +92,35 @@ editions:
         deliverable: paper
         track: Round 2
         id: round-2-submission
+        previous:
+          - at: 2017-03-24
+            reason: extended
       - milestone: notification
         at: 2017-04-19
         deliverable: paper
         track: Round 2
         id: round-2-notification
+        previous:
+          - at: 2017-04-10
+            reason: rescheduled
+      - milestone: submission
+        at: 2017-04-24
+        deliverable: abstract
+        tracks:
+          - Posters and demos
+      - milestone: notification
+        at: 2017-05-01
+        tracks:
+          - Posters and demos
       - milestone: camera-ready
         at: 2017-05-03
         deliverable: paper
         track: Round 2
         id: round-2-camera-ready
+      - milestone: camera-ready
+        at: 2017-05-08
+        tracks:
+          - Posters and demos
     committees:
       organizing:
         - name: Stefanie Mueller
@@ -147,6 +178,8 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3213512
         label: Proceedings front matter
+      - type: cfp
+        url: https://scf.acm.org/pdfs/call_for_papers.pdf
     counts:
       submissions:
         notes:
@@ -161,17 +194,28 @@ editions:
             count: 4
     deadlines:
       - milestone: submission
-        at: 2018-04-12
+        at: 2018-04-12T23:59:00Z
         deliverable: paper
         previous:
-          - at: 2018-04-05
+          - at: 2018-04-05T23:59:00Z
             reason: extended
       - milestone: notification
         at: 2018-04-23
         deliverable: paper
+        previous:
+          - at: 2018-04-19
+            reason: rescheduled
       - milestone: camera-ready
-        at: 2018-05-07
+        at: 2018-05-07T23:59:00Z
         deliverable: paper
+        previous:
+          - at: 2018-05-03T23:59:00Z
+            reason: extended
+      - milestone: submission
+        at: 2018-05-25T23:59:00Z
+        deliverable: abstract
+        tracks:
+          - Late-breaking results, posters, and demos
     committees:
       organizing:
         - name: Neil Gershenfeld
@@ -245,6 +289,19 @@ editions:
       - milestone: camera-ready
         at: 2019-05-06
         deliverable: paper
+      - milestone: submission
+        at: 2019-06-03T23:59:00Z
+        deliverable: abstract
+        tracks:
+          - Posters, demos, and short talks
+      - milestone: notification
+        at: 2019-06-07
+        tracks:
+          - Posters, demos, and short talks
+      - milestone: camera-ready
+        at: 2019-06-10
+        tracks:
+          - Posters, demos, and short talks
     committees:
       organizing:
         - name: James McCann
@@ -322,18 +379,14 @@ editions:
           accepted: 14
     deadlines:
       - milestone: submission
-        at: 2020-08-11
+        at: 2020-08-11T23:59:00-04:00
         deliverable: paper
       - milestone: notification
         at: 2020-09-14
         deliverable: paper
-      - milestone: notification
-        at: 2020-09-14
       - milestone: camera-ready
         at: 2020-09-28
         deliverable: paper
-      - milestone: camera-ready
-        at: 2020-09-28
     committees:
       program:
         - name: Nadya Peek
@@ -464,8 +517,23 @@ editions:
           affiliation: MIT
     deadlines:
       - milestone: submission
-        at: 2021-07-09
+        at: 2021-07-09T23:59:00-05:00
         deliverable: paper
+      - milestone: notification
+        at: 2021-08-27T23:59:00-05:00
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2021-09-15T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2021-10-05T23:59:00-05:00
+        deliverable: abstract
+        tracks:
+          - Demos
+      - milestone: notification
+        at: 2021-10-15T23:59:00-05:00
+        tracks:
+          - Demos
   2022:
     title: 7th ACM Symposium on Computational Fabrication
     when:
@@ -556,7 +624,22 @@ editions:
           affiliation: MIT
     deadlines:
       - milestone: submission
-        at: 2022-07-14
+        at: 2022-07-14T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-09-02T23:59:00-07:00
+        deliverable: paper
+      - milestone: submission
+        at: 2022-09-19T09:00:00-07:00
+        deliverable: abstract
+        tracks:
+          - Demos
+      - milestone: notification
+        at: 2022-09-24
+        tracks:
+          - Demos
+      - milestone: camera-ready
+        at: 2022-09-30T23:59:00-07:00
         deliverable: paper
   2023:
     title: 8th ACM Symposium on Computational Fabrication
@@ -663,8 +746,32 @@ editions:
           affiliation: University of Copenhagen
     deadlines:
       - milestone: submission
-        at: 2023-07-21
+        at: 2023-07-21T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at: 2023-09-02T23:59:00-12:00
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2023-09-22T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2023-09-22
+        deliverable: abstract
+        tracks:
+          - Demos
+      - milestone: submission
+        at: 2023-09-22
+        deliverable: abstract
+        tracks:
+          - Sketch talks
+      - milestone: notification
+        at: 2023-09-29
+        tracks:
+          - Demos
+      - milestone: notification
+        at: 2023-09-29
+        tracks:
+          - Sketch talks
   2024:
     title: 9th ACM Symposium on Computational Fabrication
     when:
@@ -708,11 +815,38 @@ editions:
       - milestone: notification
         at: 2024-05-08T23:59:00-12:00
         deliverable: paper
-      - milestone: notification
-        at: 2024-05-11
+        notes:
+          - The conference home page lists May 11.
+      - milestone: submission
+        at: 2024-05-17T23:59:00-12:00
+        deliverable: abstract
+        tracks:
+          - Demos
+      - milestone: submission
+        at: 2024-05-17T23:59:00-12:00
+        deliverable: abstract
+        tracks:
+          - Sketch talks
+      - milestone: submission
+        at: 2024-05-17T23:59:00-12:00
+        deliverable: poster
+        tracks:
+          - Posters
       - milestone: camera-ready
         at: 2024-05-22T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at: 2024-05-27T23:59:00-12:00
+        tracks:
+          - Demos
+      - milestone: notification
+        at: 2024-05-27T23:59:00-12:00
+        tracks:
+          - Sketch talks
+      - milestone: notification
+        at: 2024-05-27T23:59:00-12:00
+        tracks:
+          - Posters
     committees:
       organizing:
         - name: Michael Wessely
@@ -823,10 +957,21 @@ editions:
         at: 2025-07-17T23:59:00-12:00
         deliverable: paper
       - milestone: notification
-        at: 2025-08-29
-      - milestone: notification
         at: 2025-08-29T23:59:00-12:00
         deliverable: paper
+      - milestone: camera-ready
+        at: 2025-09-12T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2025-10-09
+        deliverable: abstract
+        tracks:
+          - Sketch talks
+      - milestone: submission
+        at: 2025-10-09
+        deliverable: abstract
+        tracks:
+          - Posters, demos, and lightning talks
     committees:
       organizing:
         - name: Mariana Popescu

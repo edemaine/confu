@@ -9,6 +9,8 @@ editions:
     deadlines:
       - milestone: submission
         at: 1998-02-28
+      - milestone: notification
+        at: 1998-04-15
     when:
       start: 1998-06-18
       end: 1998-06-20
@@ -22,6 +24,8 @@ editions:
       - type: source
         url: https://doi.org/10.4230/LIPIcs.FUN.2022.21
         label: Historical program committee dataset
+      - type: cfp
+        url: https://web.archive.org/web/19990224200730/http://www.di.unipi.it/fun98/general.html
     committees:
       program:
         - name: Giorgio Ausiello
@@ -213,7 +217,11 @@ editions:
     title: 5th International Conference on FUN with Algorithms
     deadlines:
       - milestone: submission
-        at: 2010-01-15
+        at: 2010-01-24
+        deliverable: paper
+        previous:
+          - at: 2010-01-15
+            reason: extended
       - milestone: notification
         at: 2010-02-20
       - milestone: camera-ready
@@ -227,6 +235,8 @@ editions:
         url: http://fun2010.dia.unisa.it/
       - type: proceedings
         url: https://doi.org/10.1007/978-3-642-13122-6
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/01/fun-with-algorithms-2010-deadline.html
     counts:
       submissions:
         overall:
@@ -632,9 +642,10 @@ editions:
     title: 10th International Conference on Fun with Algorithms
     deadlines:
       - milestone: submission
-        at: 2020-02-10
+        at: 2020-02-10T23:59:00-12:00
         notes:
           - AoE
+        deliverable: paper
       - milestone: notification
         at: 2020-03-23
     when:
@@ -657,6 +668,8 @@ editions:
       - type: source
         url: https://sites.google.com/view/fun2020/committees
         label: Conference committees
+      - type: cfp
+        url: https://mailman.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/2019/12/?page=8
     committees:
       program:
         - name: Flavia Bonomo
@@ -765,11 +778,12 @@ editions:
     title: 11th International Conference on Fun with Algorithms
     deadlines:
       - milestone: submission
-        at: 2022-02-18
+        at: 2022-02-18T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
-        at: 2022-03-22
+        at: 2022-03-22T23:59:00-12:00
       - milestone: camera-ready
-        at: 2022-03-30
+        at: 2022-03-30T23:59:00-12:00
     when:
       start: 2022-05-30
       end: 2022-06-03
@@ -785,6 +799,9 @@ editions:
       - type: source
         url: https://sites.google.com/view/fun2022/committees
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: https://sites.google.com/view/fun2022/important-dates
     counts:
       submissions:
         overall:
@@ -862,14 +879,15 @@ editions:
     title: 12th International Conference on Fun with Algorithms
     deadlines:
       - milestone: submission
-        at: 2024-02-27
+        at: 2024-02-27T23:59:00-12:00
         previous:
-          - at: 2024-02-20
+          - at: 2024-02-20T23:59:00-12:00
             reason: extended
+        deliverable: paper
       - milestone: notification
-        at: 2024-04-02
+        at: 2024-04-02T23:59:00-12:00
       - milestone: camera-ready
-        at: 2024-04-15
+        at: 2024-04-15T23:59:00-12:00
     when:
       start: 2024-06-04
       end: 2024-06-08
@@ -882,6 +900,9 @@ editions:
       - type: source
         label: Proceedings front matter
         url: https://doi.org/10.4230/LIPIcs.FUN.2024.0
+      - type: source
+        label: Deadline source
+        url: https://sites.google.com/unipi.it/fun2024/important-dates
     counts:
       submissions:
         overall:
@@ -956,6 +977,8 @@ editions:
         at: 2026-02-17
       - milestone: camera-ready
         at: 2026-03-03
+      - milestone: registration
+        at: 2026-05-01
     when:
       start: 2026-05-18
       end: 2026-05-22
@@ -971,6 +994,9 @@ editions:
       - type: source
         url: https://fun2026.limos.fr/commitees/
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: https://fun2026.limos.fr/
     counts:
       submissions:
         overall:
