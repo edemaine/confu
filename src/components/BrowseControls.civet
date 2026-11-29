@@ -1,7 +1,7 @@
 "civet solid"
 import {createMemo, createSignal, For, onCleanup, onMount, Show} from 'solid-js'
 import {dateHref, filteredHref, query, readFilters, searchPeople, selectedTopics, updateQuery, updateSearchPeople, updateTopics} from '../lib/filters.civet'
-import {theoryTopics, topicName} from '../lib/topics.civet'
+import {browseTopicGroups, browseTopicName} from '../lib/topics.civet'
 import {sitePath} from '../lib/site-path.civet'
 
 peopleHelp := 'Also search committee members and plenary speakers. Downloads a larger index.'
@@ -13,7 +13,7 @@ export default function BrowseControls(props)
   [optionsDismissed, setOptionsDismissed] := createSignal(false)
   hasQuery := -> !!(props.section ? query() : draft()).trim()
   choices := createMemo(() => selectedTopics() ?? props.topics)
-  theoryCount := createMemo(() => theoryTopics.filter((topic) => choices().includes(topic)).length)
+  groups := browseTopicGroups(props.topics)
 
   onMount ->
     readFilters(props.topics)
@@ -78,16 +78,18 @@ export default function BrowseControls(props)
       <details class="topic-picker" ref={picker} onKeyDown={closeOnEscape}>
         <summary class="control">My topics<Show when={selectedTopics()}>{(topics) => <span>{topics().length}</span>}</Show></summary>
         <div class="topic-menu">
-          <label class="topic-option"><input type="checkbox" checked={selectedTopics() === null} prop:indeterminate={choices().length > 0 && selectedTopics() !== null} onChange={(event) => updateTopics(event.currentTarget.checked ? null : [])} /> All topics</label>
-          <label class="topic-option theory-group"><input type="checkbox" checked={theoryCount() === theoryTopics.length} prop:indeterminate={theoryCount() > 0 && theoryCount() < theoryTopics.length} onChange={(event) => change(theoryTopics, event.currentTarget.checked)} /> Theory</label>
-          <div class="theory-options">
-            <For each={theoryTopics}>{(topic) =>
-              <label class="topic-option"><input type="checkbox" checked={choices().includes(topic)} onChange={(event) => change([topic], event.currentTarget.checked)} /> {topicName(topic)}</label>
-            }</For>
-          </div>
-          <div class="other-topics">
-            <For each={props.topics.filter((topic) => !theoryTopics.includes(topic))}>{(topic) =>
-              <label class="topic-option"><input type="checkbox" checked={choices().includes(topic)} onChange={(event) => change([topic], event.currentTarget.checked)} /> {topicName(topic)}</label>
+          <label class="topic-option"><input type="checkbox" checked={choices().length === props.topics.length} prop:indeterminate={choices().length > 0 && choices().length < props.topics.length} onChange={(event) => updateTopics(event.currentTarget.checked ? null : [])} /> All topics</label>
+          <div class="topic-groups">
+            <For each={groups}>{({name, topics}) =>
+              count := createMemo(() => topics.filter((topic) => choices().includes(topic)).length)
+              <div class="topic-group" role="group" aria-label={name}>
+                <label class="topic-option topic-group-label"><input type="checkbox" checked={count() === topics.length} prop:indeterminate={count() > 0 && count() < topics.length} onChange={(event) => change(topics, event.currentTarget.checked)} /> {name}</label>
+                <div class="topic-group-options">
+                  <For each={topics}>{(topic) =>
+                    <label class="topic-option"><input type="checkbox" checked={choices().includes(topic)} onChange={(event) => change([topic], event.currentTarget.checked)} /> {browseTopicName(topic)}</label>
+                  }</For>
+                </div>
+              </div>
             }</For>
           </div>
         </div>

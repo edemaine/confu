@@ -1,5 +1,6 @@
 import {createSignal} from 'solid-js'
 import {sitePath} from './site-path.civet'
+import {canonicalTopic} from './topics.civet'
 
 [query, setQuery] := createSignal('')
 [selectedTopics, setSelectedTopics] := createSignal(null)
@@ -20,13 +21,14 @@ export function readFilters(knownTopics)
     updateUrl({q: value.trim() || null, keywords: null})
   setSearchPeople(params.get('people') === '1')
   setQueryReady(true)
+  normalizeTopics := (topics) -> [...new Set(topics.map(canonicalTopic).filter((topic) => knownTopics.includes(topic)))]
   if params.has('topics')
-    setSelectedTopics(params.get('topics').split(',').filter((topic) => knownTopics.includes(topic)))
+    setSelectedTopics(normalizeTopics(params.get('topics').split(',')))
     return
   try
     saved := JSON.parse(localStorage.getItem('confu-topics') ?? 'null')
     if Array.isArray(saved)
-      setSelectedTopics(saved.filter((topic) => knownTopics.includes(topic)))
+      setSelectedTopics(normalizeTopics(saved))
   catch
     // Keep the default when storage is unavailable.
 

@@ -2,7 +2,7 @@ import {createMemo, createResource} from 'solid-js'
 import {topicLabel} from './format.civet'
 import {query, searchPeople} from './filters.civet'
 import {sitePath} from './site-path.civet'
-import {topicName} from './topics.civet'
+import {topicSearchName} from './topics.civet'
 
 normalize := (text) -> text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'")
 
@@ -23,7 +23,7 @@ matchEdition := (years, words, edition, series, people) ->
     return null
   text := normalize([series?.acronym ?? edition.seriesName, series?.title ?? edition.seriesTitle,
     ...(series?.formerIds ?? edition.formerIds ?? []), acronym, title, year, location,
-    ...topics, ...topics.map(topicName)].filter(Boolean).join(' '))
+    ...topics, ...topics.map(topicSearchName)].filter(Boolean).join(' '))
   missing := words.filter(({term}) => !text.includes(term))
   if !missing.length
     return []

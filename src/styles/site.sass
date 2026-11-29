@@ -259,6 +259,10 @@ main
 .topic-menu
   width: min(21rem, calc(100vw - 1.5rem))
 
+  @media (min-width: 52rem)
+    width: 43rem
+    max-height: min(34rem, 70vh)
+
 .date-menu, .calendar-actions-menu
   width: min(16rem, calc(100vw - 1.5rem))
 
@@ -319,20 +323,26 @@ main
     margin: .17rem 0 0
     accent-color: var(--accent)
 
-.theory-group
-  font-weight: 650
+.topic-groups
+  @media (min-width: 52rem)
+    display: grid
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+    column-gap: .55rem
+
+.topic-group
   border-top: 1px solid var(--line)
   margin-top: .2rem
 
-.theory-options
-  padding-inline-start: .9rem
+.topic-group-label
+  font-weight: 650
 
-.other-topics
+.topic-group-options
   display: grid
   grid-template-columns: repeat(2, minmax(0, 1fr))
-  margin-top: .25rem
-  padding-top: .25rem
-  border-top: 1px solid var(--line)
+  padding-inline-start: .9rem
+
+  @media (min-width: 52rem)
+    grid-template-columns: 1fr
 
 .header-actions
   display: flex
