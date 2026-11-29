@@ -1,0 +1,4 @@
+base := import.meta.env.BASE_URL.replace(/\/$/, '')
+
+// Prefix a root-relative app path with the base configured for this build.
+export sitePath := (path) -> base + path

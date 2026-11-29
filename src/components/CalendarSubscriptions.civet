@@ -1,7 +1,9 @@
 "civet solid"
+import {sitePath} from '../lib/site-path.civet'
+
 export default function CalendarSubscriptions()
   <div class="calendar-subscriptions">
-    <a href="/ical/feeds/all.ics">All dates</a>
-    <a href="/ical/feeds/conferences.ics">Conferences</a>
-    <a href="/ical/feeds/submissions.ics">Submission deadlines</a>
+    <a href={sitePath('/ical/feeds/all.ics')}>All dates</a>
+    <a href={sitePath('/ical/feeds/conferences.ics')}>Conferences</a>
+    <a href={sitePath('/ical/feeds/submissions.ics')}>Submission deadlines</a>
   </div>

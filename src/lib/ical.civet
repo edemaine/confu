@@ -1,6 +1,6 @@
 import {announcedTime, deadlineLabel, exactTime, humanEdition, topicLabel} from './format.civet'
 
-export calendarOrigin := 'https://confu.org'
+calendarOrigin := import.meta.env.SITE
 
 export calendarEntryKey := ({deadline, span}) ->
   if deadline

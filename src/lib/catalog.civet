@@ -2,6 +2,7 @@ import {parse} from 'yaml'
 import {dateOf, legacyEditionLabel} from './format.civet'
 import {topicName} from './topics.civet'
 import {calendarEntryKey} from './ical.civet'
+import {sitePath} from './site-path.civet'
 
 files := import.meta.glob('../../data/series/*.yaml', {eager: true, query: '?raw', import: 'default'})
 
@@ -19,7 +20,7 @@ export series := Object.entries(files).map ([file, source]) =>
   if slugs.has(slugKey) || !record.title || !record.editions
     throw new Error(`Invalid or duplicate series in ${file}`)
   slugs.add(slugKey)
-  href := `/${slug}/`
+  href := sitePath(`/${slug}/`)
   editions := Object.entries(record.editions).map ([key, edition]) =>
     if !/^[\w-]+$/.test(key)
       throw new Error(`Invalid edition key ${key} in ${file}`)

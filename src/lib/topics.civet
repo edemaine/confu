@@ -1,4 +1,5 @@
 import {topicLabel} from './format.civet'
+import {sitePath} from './site-path.civet'
 
 export theoryTopics := ['theory', 'algorithms', 'complexity', 'geometry']
 
@@ -9,4 +10,4 @@ names := {
 }
 
 export topicName := (topic) -> names[topic] ?? topicLabel(topic)
-export topicHref := (topic) -> `/events/?topics=${encodeURIComponent(topic)}`
+export topicHref := (topic) -> sitePath(`/events/?topics=${encodeURIComponent(topic)}`)

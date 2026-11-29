@@ -1,4 +1,5 @@
 import {createSignal} from 'solid-js'
+import {sitePath} from './site-path.civet'
 
 [query, setQuery] := createSignal('')
 [selectedTopics, setSelectedTopics] := createSignal(null)
@@ -65,7 +66,8 @@ export function filteredHref(href, values = {})
       params.set('people', '1')
   if tags := selectedTopics()
     params.set('topics', tags.join(','))
-  params.size ? `${href}?${params}` : href
+  path := sitePath(href)
+  params.size ? `${path}?${params}` : path
 
 export function dateHref(href, values = {})
   selected := selectedDateTypes()

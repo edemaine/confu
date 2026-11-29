@@ -4,6 +4,7 @@ import {announcedClock, calendarMonth, compactDateSpan, dateSpan, deadlineLabel,
 import {calendarLinkParams, calendarLinkState, monthBounds, overlaps} from '../lib/calendar.civet'
 import {dateHref, matchesTopics, query, queryReady, selectedDateTypes, selectedTopics, showsDateType, updateUrl} from '../lib/filters.civet'
 import {peopleMatchLabel, useEventSearch} from '../lib/search.civet'
+import {sitePath} from '../lib/site-path.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
 import MonthCalendar from './MonthCalendar.civet'
 import CalendarLink from './CalendarLink.civet'
@@ -94,7 +95,7 @@ export default function Agenda(props)
     setFailed(false)
     setLoading(true)
     try
-      response := await fetch('/dates.json')
+      response := await fetch(sitePath('/dates.json'))
       if !response.ok
         throw new Error('Date index unavailable')
       setHistory(await response.json())

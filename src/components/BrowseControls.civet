@@ -2,6 +2,7 @@
 import {createMemo, createSignal, For, onCleanup, onMount, Show} from 'solid-js'
 import {dateHref, filteredHref, query, readFilters, searchPeople, selectedTopics, updateQuery, updateSearchPeople, updateTopics} from '../lib/filters.civet'
 import {theoryTopics, topicName} from '../lib/topics.civet'
+import {sitePath} from '../lib/site-path.civet'
 
 peopleHelp := 'Also search committee members and plenary speakers. Downloads a larger index.'
 
@@ -62,7 +63,7 @@ export default function BrowseControls(props)
       <a href={filteredHref('/events/')} aria-current={props.section === 'events' ? 'page' : undefined}>Events</a>
     </nav>
     <div class="browse-controls">
-      <form class="search-control" role="search" action="/events/" onSubmit={submitSearch} onFocusIn={enterSearch} onKeyDown={closeSearchOptions}>
+      <form class="search-control" role="search" action={sitePath('/events/')} onSubmit={submitSearch} onFocusIn={enterSearch} onKeyDown={closeSearchOptions}>
         <input class="control" type="search" name="q" aria-label="Search events" placeholder="Search events" value={props.section ? query() : undefined} onInput={inputSearch} onClick={() => setOptionsDismissed(false)} />
         <Show when={hasQuery()}>
           <div class="search-options" hidden={optionsDismissed()}>

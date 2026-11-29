@@ -4,9 +4,10 @@ import '../styles/site.sass';
 import BrowseControls from '../components/BrowseControls.civet';
 import ConfuLogo from '../assets/confu-logo.svg';
 import { catalogTopics } from '../lib/catalog.civet';
+import { sitePath } from '../lib/site-path.civet';
 
 const { title, section } = Astro.props;
-const isAbout = Astro.url.pathname.replace(/\/$/, '') === '/about';
+const isAbout = Astro.url.pathname.replace(/\/$/, '') === sitePath('/about');
 const AboutControl = isAbout ? 'span' : 'a';
 ---
 <!doctype html>
@@ -15,7 +16,7 @@ const AboutControl = isAbout ? 'span' : 'a';
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Submission deadlines, conference dates, and an archive of conference series." />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={sitePath('/favicon.svg')} type="image/svg+xml" />
     <link rel="preload" href={interLatin} as="font" type="font/woff2" crossorigin="anonymous" />
     <title>Confu: {title}</title>
     <slot name="head" />
@@ -24,10 +25,10 @@ const AboutControl = isAbout ? 'span' : 'a';
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="wordmark" href="/" aria-label="Confu"><ConfuLogo aria-hidden="true" /></a>
+        <a class="wordmark" href={sitePath('/')} aria-label="Confu"><ConfuLogo aria-hidden="true" /></a>
         <BrowseControls section={section} topics={catalogTopics} client:load />
         <div class="header-actions">
-          <AboutControl class="about-control control" href={isAbout ? undefined : '/about/'} role={isAbout ? 'img' : undefined} aria-current={isAbout ? 'page' : undefined} aria-label="About Confu" title="About Confu">
+          <AboutControl class="about-control control" href={isAbout ? undefined : sitePath('/about/')} role={isAbout ? 'img' : undefined} aria-current={isAbout ? 'page' : undefined} aria-label="About Confu" title="About Confu">
             <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
               <circle cx="10" cy="10" r="7.5" />
               <path d="M10 9.5v4.2" stroke-linecap="round" />

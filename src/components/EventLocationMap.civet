@@ -2,6 +2,7 @@
 import {For} from 'solid-js'
 import {humanEdition} from '../lib/format.civet'
 import {seriesLocationMap} from '../lib/location-map.civet'
+import {sitePath} from '../lib/site-path.civet'
 
 export default function EventLocationMap({series, edition})
   map := seriesLocationMap(series)
@@ -16,7 +17,7 @@ export default function EventLocationMap({series, edition})
     <svg class="location-svg" viewBox={`0 0 ${width} ${height}`} aria-label="Mapped event locations">
       <defs>
         <mask id="location-map-land" maskUnits="userSpaceOnUse" x="0" y="0" width={width} height={height}>
-          <image href={`/maps/${series.slug}.svg`} width={width} height={height} />
+          <image href={sitePath(`/maps/${series.slug}.svg`)} width={width} height={height} />
         </mask>
       </defs>
       <rect class="location-land" aria-hidden="true" width={width} height={height} mask="url(#location-map-land)" />

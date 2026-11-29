@@ -1,5 +1,6 @@
 "civet solid"
 import {serializeCalendar} from '../lib/ical.civet'
+import {sitePath} from '../lib/site-path.civet'
 import CalendarSubscriptions from './CalendarSubscriptions.civet'
 
 export default function CalendarActions(props)
@@ -19,7 +20,7 @@ export default function CalendarActions(props)
       <div class="calendar-subscription-options">
         <strong>Subscribe</strong>
         <CalendarSubscriptions />
-        <a href="/ical/">iCalendar help</a>
+        <a href={sitePath('/ical/')}>iCalendar help</a>
       </div>
       <p class="muted">Copy a subscription link into your calendar app.</p>
     </div>

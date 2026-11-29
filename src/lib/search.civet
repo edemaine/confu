@@ -1,6 +1,7 @@
 import {createMemo, createResource} from 'solid-js'
 import {topicLabel} from './format.civet'
 import {query, searchPeople} from './filters.civet'
+import {sitePath} from './site-path.civet'
 import {topicName} from './topics.civet'
 
 normalize := (text) -> text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'")
@@ -42,7 +43,7 @@ export function useEventSearch(mounted)
   // Keep the download when People is unchecked or the query is cleared.
   requested := createMemo((started) => started || includePeople(), false)
   [index, {refetch}] := createResource requested, async ->
-    response := await fetch('/people.json')
+    response := await fetch(sitePath('/people.json'))
     if !response.ok
       throw new Error('People index unavailable')
     return response.json()

@@ -1,10 +1,11 @@
 ---
 import Site from '../../layouts/Site.astro';
 import CalendarSubscriptions from '../../components/CalendarSubscriptions.civet';
+import { sitePath } from '../../lib/site-path.civet';
 ---
 <Site title="iCalendar">
   <h1>iCalendar</h1>
   <p>Copy a feed link and add it as a subscription in your calendar app.</p>
   <div class="calendar-feed-list"><CalendarSubscriptions /></div>
-  <p>For a one-time import, use <strong>Download .ics</strong> in the <strong>iCalendar</strong> menu on <a href="/">Timeline</a> or <a href="/calendar/">Calendar</a>.</p>
+  <p>For a one-time import, use <strong>Download .ics</strong> in the <strong>iCalendar</strong> menu on <a href={sitePath('/')}>Timeline</a> or <a href={sitePath('/calendar/')}>Calendar</a>.</p>
 </Site>

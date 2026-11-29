@@ -1,25 +1,26 @@
 # Confu
 
-Confu helps researchers track upcoming conference and workshop deadlines and explore how these events have evolved over time. It currently focuses on theoretical computer science. The catalog is public on GitHub, where anyone can propose edits for review.
+[Confu](https://confu.org/) helps researchers track upcoming conference and workshop deadlines and explore how these events have evolved over time. It currently focuses on theoretical computer science. The catalog is public on GitHub, where anyone can propose edits for review.
 
-Confu is a rewrite of [Erik Demaine’s List of Events](https://confu.org/). The [original Perl and Python implementations and catalog](https://github.com/edemaine/confu-old) are archived separately.
+Confu is a rewrite of Erik Demaine’s List of Events. Read more [about Confu](https://confu.org/about/) or browse the archived [Perl and Python implementations and original catalog](https://github.com/edemaine/confu-old).
 
 ## Using Confu
 
-- **Timeline** lists upcoming conferences and deadlines. Use **Show** to select date types and **Show earlier dates** to browse the past.
-- **Calendar** shows the same dates one month at a time. Clicking a date in Timeline or on an event page opens it in Calendar.
-- **Events** lists series alphabetically. Open a series and choose a year for dates, venues, calls for papers, proceedings, committees, and plenary speakers where available. Series pages also show venue maps and plots of paper counts, acceptance rates, and registration counts when the data supports them.
+- **[Timeline](https://confu.org/)** lists upcoming conferences and deadlines. Use **Show** to select date types and **Show earlier dates** to browse the past.
+- **[Calendar](https://confu.org/calendar/)** shows the same dates one month at a time. Clicking a date in Timeline or on an event page opens it in Calendar.
+- **[Events](https://confu.org/events/)** lists series alphabetically. Open a series and choose a year for dates, venues, calls for papers, proceedings, committees, and plenary speakers where available. Series pages also show venue maps and plots of paper counts, acceptance rates, and registration counts when the data supports them.
 
 The search box matches event acronyms (including former ones), titles, years, locations, and topics. Check **People** beneath the search box while typing to also search committee members and plenary speakers. This loads a separate index on demand. **My topics** remembers your selected topics in your browser. Search and filter settings can be shared by copying the URL.
 
-In Timeline or Calendar, open **iCalendar** to download the filtered dates as an `.ics` file. Subscribe to one of the feeds on the `/ical/` page for updates in your calendar app. Feeds are available for all dates, conferences, and submission deadlines.
+In Timeline or Calendar, open **iCalendar** to download the filtered dates as an `.ics` file. Use the [iCalendar subscriptions page](https://confu.org/ical/) to subscribe to all dates, conferences, or submission deadlines in your calendar app.
 
 ## Roadmap
 
 - [x] Timeline, monthly calendar, and searchable archive with edition pages.
 - [x] Calendar downloads and subscriptions, venue maps, and historical plots.
 - [ ] Backfill missing historical dates and review topic assignments.
-- [ ] Add CI validation and automate publishing after approved changes and on a schedule.
+- [x] Build and deploy to GitHub Pages on pushes to `main` and on a daily schedule.
+- [ ] Validate proposed data edits in CI before merge.
 - [ ] Add a submission form that opens pull requests for new events and corrections.
 - [ ] Show pending proposals and publish a changelog for each series.
 
@@ -40,6 +41,10 @@ pnpm preview
 ```
 
 The build writes static pages, indexes, maps, and calendar feeds to `dist/`.
+
+### Deployment
+
+The [Pages workflow](.github/workflows/pages.yml) publishes the site on pushes to `main`, daily, or when run manually from the Actions tab. The build uses the domain and path reported by GitHub Pages, so it can run at [the project’s Pages URL](https://edemaine.github.io/confu/) or at the root of a custom domain. After configuring a custom domain in Pages and updating DNS, rerun the workflow to build for the new address.
 
 ### Contributing event data
 
