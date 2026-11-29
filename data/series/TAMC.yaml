@@ -26,6 +26,15 @@ editions:
       - type: source
         url: https://doi.org/10.1017/S0960129508007214
         label: Conference series history
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20050601000000/http://gcl.iscas.ac.cn/conferences/ACCL05/ACCL05.htm#dates
+    deadlines:
+      - milestone: submission
+        at: 2005-03-17
+        deliverable: abstract
+      - milestone: registration
+        at: 2005-05-17
   2006:
     title: 3rd Annual Conference on Theory and Applications of Models of Computation
     deadlines:
@@ -334,6 +343,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-02017-9
+      - type: source
+        label: Deadline source
+        url: https://people.engr.tamu.edu/j-chen3/TAMCCFP.pdf
     counts:
       submissions:
         overall:
@@ -437,6 +449,14 @@ editions:
           affiliation: Central South University, China
         - name: Beiji Zou
           affiliation: Central South University, China
+    deadlines:
+      - milestone: submission
+        at: 2009-02-01T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2009-03-01
+      - milestone: camera-ready
+        at: 2009-03-20
   2010:
     title: 7th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -451,6 +471,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://kam.mff.cuni.cz/conferences/TAMC/www/dates.html
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2010/02/dmanet-tamc-2010-extended-deadline.html?m=0
     counts:
       submissions:
         overall:
@@ -526,6 +549,12 @@ editions:
         - name: Angsheng Li
           affiliation: Chinese Academy of Sciences, Beijing, China
     deadlines:
+      - milestone: submission
+        at: 2010-02-15
+        deliverable: paper
+        previous:
+          - at: 2010-02-10
+            reason: extended
       - milestone: notification
         at: 2010-03-20
       - milestone: camera-ready
@@ -542,6 +571,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-20877-5
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2011/01/dmanet-tamc-2011-extended-deadline-to.html?m=0
     counts:
       submissions:
         overall:
@@ -613,6 +645,26 @@ editions:
           affiliation: Tokyo Institute of Technology, Japan
         - name: Katsuhisa Yamanaka
           affiliation: Iwate University, Japan
+    deadlines:
+      - milestone: submission
+        at: 2011-02-05T23:59:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2011-01-10
+            reason: extended
+      - milestone: notification
+        at: 2011-03-04
+        previous:
+          - at: 2011-02-18
+            reason: extended
+      - milestone: camera-ready
+        at: 2011-03-09
+        previous:
+          - at: 2011-03-07
+            reason: extended
+      - milestone: registration
+        at: 2011-03-28
+        tier: early
   2012:
     title: 9th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -622,6 +674,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-29952-0
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2011/10/turing-year-in-china-tamc-2012.html?m=0
     counts:
       submissions:
         overall:
@@ -720,6 +775,14 @@ editions:
           affiliation: ISCAS
         - name: Naijun Zhan
           affiliation: ISCAS
+    deadlines:
+      - milestone: submission
+        at: 2012-01-10T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2012-02-20
+      - milestone: camera-ready
+        at: 2012-03-10
   2013:
     title: 10th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -729,6 +792,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-38236-9
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2012/11/call-for-papers-10th-annual-conference.html
     counts:
       submissions:
         overall:
@@ -822,6 +888,10 @@ editions:
           affiliation: Hong Kong University of Science and Technology, SAR China
         - name: Qin Zhang
           affiliation: IBM Research and Indiana University, USA
+    deadlines:
+      - milestone: submission
+        at: 2013-01-11T23:59:00-05:00
+        deliverable: extended abstract
   2014:
     title: 11th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -831,6 +901,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-319-06089-7
+      - type: source
+        label: Deadline source
+        url: https://lics.siglog.org/newsletters/152.html#label8
     counts:
       submissions:
         overall:
@@ -913,6 +986,14 @@ editions:
           affiliation: State Key Laboratory of Computer Science, China
         - name: Xiaoming Sun
           affiliation: Institute of Computing Technology, Chinese Academy of Sciences, China
+    deadlines:
+      - milestone: submission
+        at: 2013-11-15T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2013-12-15
+      - milestone: camera-ready
+        at: 2014-01-15
   2015:
     title: 12th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -922,6 +1003,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-319-17142-5
+      - type: source
+        label: Deadline source
+        url: https://www.comp.nus.edu.sg/~fstephan/tamc2015/tamc2015.html
     counts:
       submissions:
         overall:
@@ -995,6 +1079,17 @@ editions:
         - name: Siew Foong Ho
           role: local arrangements chair
         - name: Pei Pei Teo
+    deadlines:
+      - milestone: submission
+        at: 2014-12-09T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2015-01-20
+      - milestone: camera-ready
+        at: 2015-02-03
+      - milestone: registration
+        at: 2015-04-02
+        tier: early
   2016:
     title: 13th Annual Conference on Theory and Applications of Models of Computation (canceled)
     notes:
@@ -1122,6 +1217,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-319-55911-7
+      - type: source
+        label: Deadline source
+        url: https://tamc2017.unibe.ch/dates.html
     counts:
       submissions:
         overall:
@@ -1223,6 +1321,28 @@ editions:
           affiliation: Hokkaido University, Japan
         - name: N. Zhan
           affiliation: Chinese Academy of Sciences, China
+    deadlines:
+      - milestone: submission
+        at: 2016-11-23
+        deliverable: paper
+        previous:
+          - at: 2016-10-31
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2016-12
+          part: late
+        previous:
+          - at: 2016-12-15
+            reason: extended
+      - milestone: camera-ready
+        at: 2017-01-22
+        previous:
+          - at: 2017-01-15
+            reason: extended
+      - milestone: registration
+        at: 2017-03-15
+        tier: early
   2019:
     title: 15th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -1232,6 +1352,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-030-14812-6
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2018/09/tamc-2019-call-for-papers.html?m=0
     counts:
       submissions:
         breakdown:
@@ -1313,6 +1436,14 @@ editions:
           affiliation: Hokkaido University, Japan
         - name: Naijun Zhan
           affiliation: Institute of Software, Chinese Academy of Sciences, China
+    deadlines:
+      - milestone: submission
+        at: 2018-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 2018-12-15
+      - milestone: camera-ready
+        at: 2019-01-15
   2020:
     title: 16th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -1322,6 +1453,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-030-59267-7
+      - type: source
+        label: Deadline source
+        url: https://tamc2020.csu.edu.cn/
     counts:
       submissions:
         overall:
@@ -1385,6 +1519,29 @@ editions:
           affiliation: University of Alabama in Huntsville, China
         - name: Martin Ziegler
           affiliation: KAIST, China
+    deadlines:
+      - milestone: submission
+        at: 2019-12-15T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2019-12-01T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2020-01-31
+        previous:
+          - at: 2020-01-20
+            reason: extended
+      - milestone: camera-ready
+        at: 2020-02-15
+        previous:
+          - at: 2020-02-10
+            reason: extended
+      - milestone: registration
+        at: 2020-02-15
+        deliverable: paper
+        previous:
+          - at: 2020-02-10
+            reason: extended
   2022:
     title: 17th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -1394,6 +1551,9 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-031-20350-3
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20220501000000/https://lxy.tjut.edu.cn/TAMC2022.htm
     counts:
       submissions:
         overall:
@@ -1481,6 +1641,26 @@ editions:
           affiliation: Zhejiang Normal University, China
         - name: Vassilis Zissimopoulos
           affiliation: National and Kapodistrian University of Athens, Greece
+    deadlines:
+      - milestone: submission
+        at: 2022-05-08
+        deliverable: abstract
+        previous:
+          - at: 2022-04-24
+            reason: extended
+      - milestone: submission
+        at: 2022-05-15
+        deliverable: paper
+        previous:
+          - at: 2022-05-01
+            reason: extended
+      - milestone: notification
+        at: 2022-06-30
+      - milestone: camera-ready
+        at: 2022-07-15
+      - milestone: registration
+        at: 2022-07-15
+        deliverable: paper
   2024:
     title: 18th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -1490,6 +1670,12 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-981-97-2340-9
+      - type: source
+        label: Deadline source
+        url: https://tamc2024.comp.polyu.edu.hk/
+      - type: source
+        label: Deadline source
+        url: https://tamc2024.comp.polyu.edu.hk/registration/
     counts:
       submissions:
         overall:
@@ -1571,6 +1757,15 @@ editions:
           affiliation: Nanjing University, China
         - name: Christos Zaroliagis
           affiliation: University of Patras, Greece
+    deadlines:
+      - milestone: submission
+        at: 2023-12-08T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-02-01
+      - milestone: registration
+        at: 2024-03-31
+        tier: early
   2025:
     title: 19th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -1580,6 +1775,12 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-981-95-4839-2
+      - type: source
+        label: Deadline source
+        url: https://login.easychair.org/cfp/TAMC2025
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20250901000000/http://www.maths.sdnu.edu.cn/TAMC2025.htm
     counts:
       submissions:
         overall:
@@ -1691,6 +1892,23 @@ editions:
           affiliation: Shandong Normal University, China
         - name: Martin Ziegler
           affiliation: KAIST, South Korea
+    deadlines:
+      - milestone: submission-registration
+        at: 2025-05-25
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-06-01
+        deliverable: paper
+        previous:
+          - at: 2025-05-25
+            reason: extended
+      - milestone: notification
+        at: 2025-07-01
+      - milestone: camera-ready
+        at: 2025-07-15
+      - milestone: registration
+        at: 2025-07-15
+        deliverable: paper
   2026:
     title: 20th Annual Conference on Theory and Applications of Models of Computation
     when:
@@ -1720,16 +1938,20 @@ editions:
         previous:
           - at: 2026-07-15
             reason: extended
+        deliverable: paper
+        reference: https://www.cs.sdu.edu.cn/tamc2026.htm
       - milestone: notification
         at: 2026-09-25
         previous:
           - at: 2026-08-31
             reason: extended
+        reference: https://www.cs.sdu.edu.cn/tamc2026.htm
       - milestone: camera-ready
         at: 2026-10-05
         previous:
           - at: 2026-09-15
             reason: extended
+        reference: https://www.cs.sdu.edu.cn/tamc2026.htm
     committees:
       organizing:
         - name: Xiaoming Sun

@@ -65,6 +65,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/sigecom/sigecom2001.html
         label: Proceedings table of contents
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20010401000000/http://www.acm.org/sigecom/EC01/ecom01cfp.html
     counts:
       submissions:
         breakdown:
@@ -95,6 +98,17 @@ editions:
           role: chair
         - name: Dan Suciu
         - name: Moshe Vardi
+    deadlines:
+      - milestone: submission-registration
+        at: 2001-04-15
+        deliverable: title page
+      - milestone: submission
+        at: 2001-04-22
+        deliverable: paper
+      - milestone: notification
+        at: 2001-06-01
+      - milestone: camera-ready
+        at: 2001-07-01
   2003:
     title: 4th ACM Conference on Electronic Commerce
     when:
@@ -112,6 +126,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/sigecom/sigecom2003.html
         label: Proceedings table of contents
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20170312185552/http://www.cs.gmu.edu/~menasce/ec03/s/ecom03-cfp.html
     counts:
       submissions:
         breakdown:
@@ -119,6 +136,17 @@ editions:
             count: 21
           - label: poster papers in the proceedings
             count: 49
+    deadlines:
+      - milestone: submission-registration
+        at: 2002-11-10
+        deliverable: title page
+      - milestone: submission
+        at: 2002-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 2003-01-15
+      - milestone: camera-ready
+        at: 2003-04-03
   2004:
     title: 5th ACM Conference on Electronic Commerce
     when:
@@ -136,6 +164,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/sigecom/sigecom2004.html
         label: Proceedings table of contents
+      - type: source
+        label: Deadline source
+        url: https://webdoc.sub.gwdg.de/edoc/aw/d-lib/dlib/october03/10clips.html
     counts:
       submissions:
         breakdown:
@@ -143,6 +174,10 @@ editions:
             count: 25
           - label: brief announcements in the proceedings
             count: 21
+    deadlines:
+      - milestone: submission
+        at: 2003-11-07
+        deliverable: paper
   2005:
     title: 6th ACM Conference on Electronic Commerce
     when:
@@ -160,6 +195,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1064009
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec05/key_dates.shtml
     counts:
       submissions:
         overall:
@@ -189,6 +227,17 @@ editions:
         - name: Sarah Spiekermann
         - name: Peter Stone
         - name: Clark Thomborson
+    deadlines:
+      - milestone: submission
+        at: 2004-12-07
+        deliverable: paper
+      - milestone: notification
+        at: 2005-02-18
+      - milestone: camera-ready
+        at: 2005-03-01
+      - milestone: registration
+        at: 2005-05-16
+        tier: early
   2006:
     title: 7th ACM Conference on Electronic Commerce
     when:
@@ -206,6 +255,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1134707
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20130630000000/http://www2.si.umich.edu/stietold/ec06/overview/key_dates.html
     counts:
       submissions:
         overall:
@@ -257,6 +309,17 @@ editions:
         - name: Rakesh Vohra
         - name: Alma Whitten
         - name: Makoto Yokoo
+    deadlines:
+      - milestone: submission
+        at: 2005-12-06
+        deliverable: paper
+      - milestone: notification
+        at: 2006-02-17
+      - milestone: camera-ready
+        at: 2006-03-22
+      - milestone: registration
+        at: 2006-05-16
+        tier: early
   2007:
     title: 8th ACM Conference on Electronic Commerce
     deadlines:
@@ -449,6 +512,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1566374
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec09/papers.html
     counts:
       submissions:
         overall:
@@ -504,6 +570,17 @@ editions:
         - name: Rudolf Muller
         - name: Kamesh Munagala
         - name: Seffi Naor
+    deadlines:
+      - milestone: submission
+        at: 2009-02-09T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2009-04-10
+      - milestone: camera-ready
+        at: 2009-05-01
+      - milestone: registration
+        at: 2009-06-12
+        tier: early
   2010:
     title: 11th ACM Conference on Electronic Commerce
     when:
@@ -521,6 +598,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1807342
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec10/papers.html
     counts:
       submissions:
         overall:
@@ -627,6 +707,17 @@ editions:
         - name: Michael Wellman
         - name: Jenn Wortman Vaughan
         - name: Hui Xiong
+    deadlines:
+      - milestone: submission
+        at: 2010-01-11T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2010-03-11
+      - milestone: camera-ready
+        at: 2010-03-31
+      - milestone: registration
+        at: 2010-05-06
+        tier: early
   2011:
     title: 12th ACM Conference on Electronic Commerce
     when:
@@ -644,6 +735,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1993574
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec11/papers.html
     counts:
       submissions:
         overall:
@@ -730,6 +824,17 @@ editions:
         - name: Michael Wooldridge
         - name: Yinyu Ye
         - name: Ali Yurukoglu
+    deadlines:
+      - milestone: submission
+        at: 2011-02-04T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2011-03-15
+      - milestone: camera-ready
+        at: 2011-04-01
+      - milestone: registration
+        at: 2011-05-16
+        tier: early
   2012:
     title: 13th ACM Conference on Electronic Commerce
     when:
@@ -747,6 +852,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2229012
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec12/callforpapers.html
     counts:
       submissions:
         overall:
@@ -884,6 +992,21 @@ editions:
         - name: M. Bumin Yenmez
         - name: Makoto Yokoo
         - name: Georgios Zervas
+    deadlines:
+      - milestone: submission
+        at: 2012-02-06T23:59:00-08:00
+        deliverable: paper
+      - milestone: submission
+        at: 2012-03-07
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2012-03-26
+      - milestone: camera-ready
+        at: 2012-04-16
+      - milestone: registration
+        at: 2012-05-15
+        tier: early
   2013:
     title: 14th ACM Conference on Electronic Commerce
     when:
@@ -901,6 +1024,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2492002
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec13/papers.html
+      - type: source
+        label: Deadline source
+        url: https://sigecom.org/ec13/index.html
     counts:
       submissions:
         overall:
@@ -1035,6 +1164,21 @@ editions:
         - name: Lirong Xia
         - name: M. Bumin Yenmez
         - name: Aviv Zohar
+    deadlines:
+      - milestone: submission
+        at: 2013-02-11T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2013-03-14
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2013-04-05
+      - milestone: camera-ready
+        at: 2013-04-28
+      - milestone: registration
+        at: 2013-05-29
+        tier: early
   2014:
     title: 15th ACM Conference on Economics and Computation
     when:
@@ -1052,6 +1196,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2600057
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec14/callforpapers.html
     counts:
       submissions:
         overall:
@@ -1193,6 +1340,21 @@ editions:
         - name: M. Bumin Yenmez
         - name: Georgios Zervas
         - name: Aviv Zohar
+    deadlines:
+      - milestone: submission
+        at: 2014-02-11T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2014-03-19
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2014-04-02
+      - milestone: camera-ready
+        at: 2014-04-19
+      - milestone: registration
+        at: 2014-05-15
+        tier: early
   2015:
     title: 16th ACM Conference on Economics and Computation
     when:
@@ -1210,6 +1372,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2764468
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec15/papers.html
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec15/callforpapers.html
     counts:
       submissions:
         overall:
@@ -1324,6 +1492,18 @@ editions:
         - name: Pinar Yildirim
         - name: Georgios Zervas
         - name: Aviv Zohar
+    deadlines:
+      - milestone: submission
+        at: 2015-02-10T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2015-04-01
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2015-04-16
+      - milestone: camera-ready
+        at: 2015-04-29
   2016:
     title: 17th ACM Conference on Economics and Computation
     when:
@@ -1341,6 +1521,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2940716
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec16/papers.html
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec16/callforpapers.html
     counts:
       submissions:
         overall:
@@ -1474,6 +1660,21 @@ editions:
         - name: Gabriel Weintraub
         - name: Jing Wang
         - name: Matt Weinberg
+    deadlines:
+      - milestone: submission
+        at: 2016-02-23T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2016-04-22
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2016-05-10
+      - milestone: camera-ready
+        at: 2016-05-30
+      - milestone: registration
+        at: 2016-05-30
+        tier: early
   2017:
     title: 18th ACM Conference on Economics and Computation
     when:
@@ -1491,6 +1692,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3033274
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec17/callforpapers.html
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec17/registration.html
     counts:
       submissions:
         overall:
@@ -1639,6 +1846,24 @@ editions:
         - name: Lirong Xia
         - name: Andy Zapechelnyuk
         - name: Yair Zick
+    deadlines:
+      - milestone: submission-registration
+        at: 2017-02-06T14:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-02-13T14:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2017-03-29
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2017-04-20
+      - milestone: camera-ready
+        at: 2017-05-06
+      - milestone: registration
+        at: 2017-05-20
+        tier: early
   2018:
     title: 19th ACM Conference on Economics and Computation
     when:
@@ -1656,6 +1881,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3219166
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec18/callforpapers.html
     counts:
       submissions:
         overall:
@@ -1823,6 +2051,16 @@ editions:
         - name: Georgios Zervas
         - name: Yair Zick
         - name: Aviv Zohar
+    deadlines:
+      - milestone: submission
+        at: 2018-02-15T23:59:00-08:00
+        deliverable: paper
+      - milestone: submission
+        at: 2018-03-29
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2018-04-20
   2019:
     title: 20th ACM Conference on Economics and Computation
     when:
@@ -1840,6 +2078,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3328526
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.sigecom.org/ec19/callforpapers.html
     counts:
       submissions:
         overall:
@@ -1995,6 +2236,18 @@ editions:
         - name: Haifeng Xu
         - name: Ming Yin
         - name: Fanyin Zheng
+    deadlines:
+      - milestone: submission
+        at: 2019-02-14T15:00:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2019-04-03
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2019-04-26
+      - milestone: camera-ready
+        at: 2019-05-06
   2020:
     title: 21st ACM Conference on Economics and Computation
     when:
@@ -2012,6 +2265,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3391403
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ec20.sigecom.org/call-for-contributions-acm/papers/index.html
     counts:
       submissions:
         overall:
@@ -2190,6 +2446,12 @@ editions:
         - name: Yair Zick
         - name: Bruno Zilotto
         - name: Song Zuo
+    deadlines:
+      - milestone: submission
+        at: 2020-02-12T15:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-05-06
   2021:
     title: 22nd ACM Conference on Economics and Computation
     when:
@@ -2207,6 +2469,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3465456
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ec21.sigecom.org/call-for-contributions-acm/papers/index.html
+      - type: source
+        label: Deadline source
+        url: https://ec21.sigecom.org/participation/registration/index.html
     counts:
       submissions:
         overall:
@@ -2392,6 +2660,25 @@ editions:
         - name: Yuqing Kong
         - name: Yusuke Narita
         - name: Zhiyi Huang
+    deadlines:
+      - milestone: submission-registration
+        at: 2021-02-10T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2021-02-12T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2021-04-15
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2021-05-07
+      - milestone: registration
+        at: 2021-07-06
+        tier: early
+      - milestone: registration
+        at: 2021-07-15
+        tier: regular
   2022:
     title: 23rd ACM Conference on Economics and Computation
     when:
@@ -2409,6 +2696,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3490486
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ec22.sigecom.org/call-for-contributions-acm/papers/index.html
+      - type: source
+        label: Deadline source
+        url: https://ec22.sigecom.org/participation/registration/index.html
     counts:
       submissions:
         overall:
@@ -2599,6 +2892,30 @@ editions:
         - name: Andy Zapechelnyuk
         - name: Mingfei Zhao
         - name: Juba Ziani
+    deadlines:
+      - milestone: submission
+        at: 2022-02-10T23:59:00-05:00
+        deliverable: paper
+      - milestone: submission
+        at: 2022-04-14T23:59:00-04:00
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2022-05-08
+      - milestone: camera-ready
+        at: 2022-05-22T23:59:00-04:00
+        previous:
+          - at: 2022-05-18
+            reason: extended
+      - milestone: registration
+        at: 2022-06-15
+        tier: early
+      - milestone: registration
+        at: 2022-07-08
+        tier: regular
+      - milestone: registration
+        at: 2022-07-15
+        tier: late
   2023:
     title: 24th ACM Conference on Economics and Computation
     when:
@@ -2622,6 +2939,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3580507
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ec23.sigecom.org/call-for-contributions-acm/papers/index.html
+      - type: source
+        label: Deadline source
+        url: https://ec23.sigecom.org/participation/registration/index.html
     counts:
       submissions:
         overall:
@@ -3016,6 +3339,35 @@ editions:
         - name: Angela Zhou
         - name: Juba Ziani
         - name: Song Zuo
+    deadlines:
+      - milestone: submission
+        at: 2023-01-20T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-01-27T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2023-02-22T23:59:00-12:00
+        deliverable: paper
+        tracks:
+          - Papers rejected from STOC
+      - milestone: notification
+        at: 2023-03-06
+        label: First notification
+      - milestone: submission
+        at: 2023-03-31T23:59:00-12:00
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2023-05-01
+      - milestone: camera-ready
+        at: 2023-05-19T23:59:00-12:00
+      - milestone: registration
+        at: 2023-06-16
+        tier: early
+      - milestone: registration
+        at: 2023-07-06
+        tier: late
   2024:
     title: 25th ACM Conference on Economics and Computation
     when:
@@ -3039,6 +3391,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3670865
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ec24.sigecom.org/call-for-contributions-acm/papers/index.html
+      - type: source
+        label: Deadline source
+        url: https://ec24.sigecom.org/participation/registration/index.html
     counts:
       submissions:
         overall:
@@ -3463,6 +3821,28 @@ editions:
         - name: Ziv Scully
         - name: Zoe Hitzig
         - name: Zun Li
+    deadlines:
+      - milestone: submission
+        at: 2024-02-05T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2024-02-12T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-03-28
+        label: First notification
+      - milestone: submission
+        at: 2024-04-26T23:59:00-12:00
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2024-05-18
+      - milestone: registration
+        at: 2024-06-24
+        tier: early
+      - milestone: registration
+        at: 2024-07-05
+        tier: late
   2025:
     title: 26th ACM Conference on Economics and Computation
     when:
@@ -3480,6 +3860,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3736252
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ec25.sigecom.org/call-for-contributions-acm/papers/
+      - type: source
+        label: Deadline source
+        url: https://ec25.sigecom.org/participation/registration/
     counts:
       submissions:
         overall:
@@ -4037,6 +4423,25 @@ editions:
         - name: Serena Wang
         - name: Shahin Jabbari
         - name: Weijie Zhong
+    deadlines:
+      - milestone: submission
+        at: 2025-02-03T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-02-10T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-03-27
+        label: First notification
+      - milestone: submission
+        at: 2025-04-25T23:59:00-12:00
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2025-05-17
+      - milestone: registration
+        at: 2025-06-19
+        tier: early
   2026:
     title: 27th ACM Conference on Economics and Computation
     when:
@@ -4055,6 +4460,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://ec26.sigecom.org/call-for-contributions-acm/papers/
+      - type: source
+        label: Deadline source
+        url: https://ec26.sigecom.org/participation/registration/
     counts:
       submissions:
         overall:
@@ -5015,15 +5423,26 @@ editions:
         - name: Zongsen Yang
     deadlines:
       - milestone: submission
-        at: 2026-02-02
+        at: 2026-02-02T23:59:00-12:00
         deliverable: abstract
+        reference: https://ec26.sigecom.org/call-for-contributions-acm/papers/
       - milestone: submission
-        at: 2026-02-09
+        at: 2026-02-09T23:59:00-12:00
         deliverable: paper
+        reference: https://ec26.sigecom.org/call-for-contributions-acm/papers/
       - milestone: notification
         at: 2026-03-26
-      - milestone: camera-ready
+        label: First notification
+        reference: https://ec26.sigecom.org/call-for-contributions-acm/papers/
+      - milestone: submission
+        at: 2026-04-25T23:59:00-12:00
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
         at: 2026-05-18
+      - milestone: registration
+        at: 2026-05-29
+        tier: early
   2027:
     title: 28th ACM Conference on Economics and Computation
     when:
@@ -5035,8 +5454,6 @@ editions:
         at: 2027-02-04T23:59:00-12:00
         deliverable: paper
       - milestone: notification
-        at: 2027-05-03
-      - milestone: camera-ready
         at: 2027-05-03
     links:
       - type: website
