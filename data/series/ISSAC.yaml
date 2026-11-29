@@ -302,6 +302,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac89.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/88/v88n51.html
     counts:
       submissions:
         breakdown:
@@ -314,6 +317,14 @@ editions:
       organizing:
         - name: Kamal Abdali
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1989-02-17
+        deliverable: paper
+      - milestone: notification
+        at: 1989-03-24
+      - milestone: camera-ready
+        at: 1989-04-24
   1990:
     title: 15th International Symposium on Symbolic and Algebraic Computation
     location: Tokyo, Japan
@@ -391,6 +402,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac92.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/91/v91n46.html
     counts:
       submissions:
         breakdown:
@@ -405,6 +419,16 @@ editions:
       organizing:
         - name: Erich Kaltofen
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1992-01-14
+        deliverable: paper
+      - milestone: notification
+        at:
+          month: 1992-03
+          part: late
+      - milestone: camera-ready
+        at: 1992-04-29
   1993:
     title: 18th International Symposium on Symbolic and Algebraic Computation
     location: Kyiv, Ukraine
@@ -532,6 +556,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac97.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://na-digest.coecis.cornell.edu/na-digest-html/96/v96n44.html
     counts:
       submissions:
         breakdown:
@@ -544,6 +571,10 @@ editions:
       organizing:
         - name: Bruce Char
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1997-01-15
+        deliverable: paper
   1998:
     title: 23rd International Symposium on Symbolic and Algebraic Computation
     location: Rostock, Germany
@@ -586,6 +617,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac99.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19991009082843id_/http://www.cecm.sfu.ca/ISSAC99/papers.html
     counts:
       submissions:
         breakdown:
@@ -598,6 +632,14 @@ editions:
       organizing:
         - name: Keith Geddes
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1999-01-17
+        deliverable: paper
+      - milestone: notification
+        at: 1999-03-02
+      - milestone: camera-ready
+        at: 1999-03-31
   2000:
     deadlines:
       - milestone: submission
@@ -605,6 +647,16 @@ editions:
         previous:
           - at: 1999-12-17
             reason: extended
+      - milestone: notification
+        at: 2000-03-31
+      - milestone: camera-ready
+        at: 2000-04-19
+      - milestone: submission
+        at: 2000-05-25
+        deliverable: poster
+      - milestone: registration
+        at: 2000-06-20
+        tier: early
     when:
       start: 2000-08-06
       end: 2000-08-10
@@ -620,6 +672,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac2000.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://www.sigsam.org/issac/2000/dates.html
     title: 25th International Symposium on Symbolic and Algebraic Computation
     notes:
       - The proceedings list the conference as August 6–10. The original catalog listed August 7–9.
@@ -650,6 +705,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac2001.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://www.sigsam.org/issac/2001/call_for_papers.html
     counts:
       submissions:
         breakdown:
@@ -662,6 +720,20 @@ editions:
       organizing:
         - name: Erich Kaltofen
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2001-01-22
+        deliverable: paper
+      - milestone: notification
+        at: 2001-03-19
+        previous:
+          - at: 2001-03-12
+            reason: extended
+      - milestone: camera-ready
+        at: 2001-04-05
+        previous:
+          - at: 2001-04-02
+            reason: extended
   2002:
     title: 27th International Symposium on Symbolic and Algebraic Computation
     location: Lille, France
@@ -677,6 +749,12 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac2002.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://www.sigsam.org/issac/2002/callpaper.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20060708071617id_/http://www.sigsam.org/issac/2002/
     counts:
       submissions:
         breakdown:
@@ -689,6 +767,20 @@ editions:
       organizing:
         - name: Marc Giusti
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2002-01-14
+        deliverable: paper
+        previous:
+          - at: 2002-01-07
+            reason: extended
+      - milestone: notification
+        at: 2002-03-07
+      - milestone: camera-ready
+        at: 2002-03-22
+      - milestone: registration
+        at: 2002-06-17
+        tier: early
   2003:
     title: 28th International Symposium on Symbolic and Algebraic Computation
     location: Philadelphia, Pennsylvania, USA
@@ -704,6 +796,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac2003.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://www.sigsam.org/issac/2003/call_for_papers.html
     counts:
       submissions:
         breakdown:
@@ -716,6 +811,17 @@ editions:
       organizing:
         - name: Hoon Hong
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2003-01-19
+        deliverable: paper
+      - milestone: notification
+        at: 2003-03-25
+      - milestone: camera-ready
+        at: 2003-05-12
+        previous:
+          - at: 2003-04-14
+            reason: extended
   2004:
     title: 29th International Symposium on Symbolic and Algebraic Computation
     location: Santander, Spain
@@ -749,9 +855,18 @@ editions:
         - name: Josef Schicho
           role: chair
     deadlines:
+      - milestone: submission
+        at: 2004-01-15T00:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2004-03-10
+      - milestone: camera-ready
+        at: 2004-05-01
       - milestone: registration
         at: 2004-06-04
         tier: early
+      - milestone: registration
+        at: 2004-06-20
   2005:
     title: 30th International Symposium on Symbolic and Algebraic Computation
     location: Beijing, China
@@ -767,6 +882,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac2005.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://www.sigsam.org/issac/2005/dates.html
     counts:
       submissions:
         breakdown:
@@ -781,6 +899,14 @@ editions:
           role: cochair
         - name: George Labahn
           role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2005-01-22T00:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2005-03-15
+      - milestone: camera-ready
+        at: 2005-05-12
   2006:
     title: 31st International Symposium on Symbolic and Algebraic Computation
     location: Genoa, Italy
@@ -796,6 +922,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac2006.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20060509015159id_/http://issac2006.dima.unige.it/call2.html
     counts:
       submissions:
         breakdown:
@@ -808,6 +937,17 @@ editions:
       organizing:
         - name: Barry Trager
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2006-01-19T00:00:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2006-01-11
+            reason: extended
+      - milestone: notification
+        at: 2006-03-17
+      - milestone: camera-ready
+        at: 2006-04-28
   2007:
     title: 32nd International Symposium on Symbolic and Algebraic Computation
     location: Waterloo, Ontario, Canada
@@ -825,6 +965,12 @@ editions:
         label: Proceedings index
       - type: website
         url: https://cs.uwaterloo.ca/conferences/issac2007/
+      - type: source
+        label: Deadline source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car40.pdf
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/07/v07n22.html
     counts:
       submissions:
         breakdown:
@@ -837,6 +983,26 @@ editions:
       organizing:
         - name: Dongming Wang
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2007-01-17
+        deliverable: paper
+      - milestone: notification
+        at: 2007-03-28
+      - milestone: submission
+        at: 2007-06-06T00:00:00-05:00
+        deliverable: abstract
+        tracks:
+          - Posters
+          - Software presentations
+      - milestone: notification
+        at: 2007-06-15
+        tracks:
+          - Posters
+          - Software presentations
+      - milestone: registration
+        at: 2007-07-01
+        tier: early
   2008:
     title: 33rd International Symposium on Symbolic and Algebraic Computation
     location: Hagenberg, Austria
@@ -852,6 +1018,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac2008.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://www3.risc.jku.at/conferences/issac2008/index.php?content=dates
     counts:
       submissions:
         breakdown:
@@ -864,6 +1033,15 @@ editions:
       organizing:
         - name: J. Rafael Sendra
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2008-01-22T00:00:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2008-01-15T00:00:00-05:00
+            reason: extended
+      - milestone: notification
+        at: 2008-03-24
   2009:
     title: 34th International Symposium on Symbolic and Algebraic Computation
     location: Seoul, South Korea
@@ -975,6 +1153,18 @@ editions:
           affiliation: München, Germany
           role: treasurer
     deadlines:
+      - milestone: submission-registration
+        at: 2010-01-14
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-01-21
+        deliverable: paper
+      - milestone: submission
+        at: 2010-03-31
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2010-04-08
       - milestone: camera-ready
         at: 2010-05-06
       - milestone: registration
@@ -1003,6 +1193,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://issac.hosting.acm.org/2011/callforpapers.html
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2011/
     counts:
       submissions:
         notes:
@@ -1083,11 +1276,17 @@ editions:
           role: webmaster
     deadlines:
       - milestone: submission
-        at: 2011-01-08
+        at: 2011-01-08T23:59:00-08:00
         deliverable: abstract
+        reference: https://www.issac-conference.org/2011/
       - milestone: submission
-        at: 2011-01-16
+        at: 2011-01-16T23:59:00-08:00
         deliverable: paper
+        reference: https://www.issac-conference.org/2011/
+      - milestone: notification
+        at: 2011-03-10
+      - milestone: camera-ready
+        at: 2011-03-31
   2012:
     title: 37th International Symposium on Symbolic and Algebraic Computation
     location: Grenoble, France
@@ -1108,6 +1307,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://issac.hosting.acm.org/2012/submission.html
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2012/
     committees:
       program:
         - name: Mark van Hoeij
@@ -1175,11 +1377,37 @@ editions:
           affiliation: U. Montpellier 2, France
           role: webmaster
     deadlines:
+      - milestone: submission-registration
+        at: 2012-01-09T23:59:00-08:00
+        deliverable: abstract
       - milestone: submission
-        at: 2012-01-09
+        at: 2012-01-16T23:59:00-08:00
         deliverable: paper
+        previous:
+          - at: 2012-01-09T23:59:00-08:00
+            reason: extended
+        reference: https://issac.hosting.acm.org/2012/submission.html
+      - milestone: notification
+        at: 2012-03-16
+      - milestone: submission
+        at: 2012-04-14
+        deliverable: abstract
+        tracks:
+          - Posters
+          - Software presentations
+      - milestone: camera-ready
+        at: 2012-04-30
+        reference: https://www.issac-conference.org/2012/
+      - milestone: notification
+        at: 2012-05-08
+        tracks:
+          - Posters
+          - Software presentations
       - milestone: camera-ready
         at: 2012-05-25
+        tracks:
+          - Posters
+          - Software presentations
   2013:
     title: 38th International Symposium on Symbolic and Algebraic Computation
     location: Boston, Massachusetts, USA
@@ -1200,6 +1428,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2013/papers.html
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2013/
     counts:
       submissions:
         notes:
@@ -1277,6 +1508,20 @@ editions:
         - name: Andy Novocin
           affiliation: University of Waterloo, Canada
           role: webmaster
+    deadlines:
+      - milestone: submission
+        at: 2013-01-21
+        deliverable: paper
+      - milestone: notification
+        at: 2013-03-22
+      - milestone: camera-ready
+        at: 2013-04-17
+      - milestone: registration
+        at: 2013-05-20
+        tier: early
+      - milestone: registration
+        at: 2013-06-23
+        tier: late
   2014:
     title: 39th International Symposium on Symbolic and Algebraic Computation
     location: Kobe, Japan
@@ -1297,6 +1542,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2014/papers.html
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2014/
     counts:
       submissions:
         notes:
@@ -1376,6 +1624,20 @@ editions:
         - name: Masaru Sanuki
           affiliation: University of Tsukuba, Japan
           role: webmaster
+    deadlines:
+      - milestone: submission-registration
+        at: 2014-01-12T23:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2014-01-19T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2014-03-30
+      - milestone: camera-ready
+        at: 2014-04-30
+      - milestone: registration
+        at: 2014-06-30T23:59:00+09:00
+        tier: early
   2015:
     title: 40th International Symposium on Symbolic and Algebraic Computation
     location: Bath, England, UK
@@ -1396,6 +1658,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2015/papers.html
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2015/
     counts:
       submissions:
         notes:
@@ -1470,6 +1735,23 @@ editions:
         - name: Matthew England
           affiliation: Coventry University, UK
           role: exhibitors chair / webmaster
+    deadlines:
+      - milestone: submission-registration
+        at: 2015-01-12T23:59:00-05:00
+        deliverable: abstract
+        previous:
+          - at: 2015-01-05
+            reason: extended
+      - milestone: submission
+        at: 2015-01-19T23:59:00-05:00
+        deliverable: paper
+        previous:
+          - at: 2015-01-12
+            reason: extended
+      - milestone: notification
+        at: 2015-03-27
+      - milestone: camera-ready
+        at: 2015-04-27
   2016:
     title: 41st International Symposium on Symbolic and Algebraic Computation
     location: Waterloo, Ontario, Canada
@@ -1490,6 +1772,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2016/papers.php
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2016/
     counts:
       submissions:
         notes:
@@ -1564,6 +1849,29 @@ editions:
         - name: Albert Heinle
           affiliation: University of Waterloo, Canada
           role: publicity chair / webmaster
+    deadlines:
+      - milestone: submission-registration
+        at: 2016-01-25
+        deliverable: abstract
+        previous:
+          - at: 2016-01-15
+            reason: extended
+      - milestone: submission
+        at: 2016-01-31
+        deliverable: paper
+        previous:
+          - at: 2016-01-22
+            reason: extended
+      - milestone: notification
+        at: 2016-04-06
+        previous:
+          - at: 2016-03-31
+            reason: extended
+      - milestone: camera-ready
+        at: 2016-04-30
+        previous:
+          - at: 2016-04-26
+            reason: extended
   2017:
     title: 42nd International Symposium on Symbolic and Algebraic Computation
     location: Kaiserslautern, Germany
@@ -1581,6 +1889,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2017/committees.php
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2017/
     committees:
       program:
         - name: Mohab Safey El Din
@@ -1649,6 +1960,29 @@ editions:
         - name: Michael Sagraloff
           affiliation: Max-Planck-Institute for Informatics, Germany
           role: publicity chair / webmaster
+    deadlines:
+      - milestone: submission-registration
+        at: 2017-01-28
+        deliverable: abstract
+        previous:
+          - at: 2017-01-21
+            reason: extended
+      - milestone: submission
+        at: 2017-02-04T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2017-01-28
+            reason: extended
+      - milestone: notification
+        at: 2017-04-13
+        previous:
+          - at: 2017-04-06
+            reason: extended
+      - milestone: camera-ready
+        at: 2017-05-29
+        previous:
+          - at: 2017-05-02
+            reason: extended
   2018:
     title: 43rd International Symposium on Symbolic and Algebraic Computation
     location: New York, New York, USA
@@ -1669,6 +2003,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2018/papers.php
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2018/
     counts:
       submissions:
         notes:
@@ -1746,6 +2083,22 @@ editions:
           affiliation: New York University, USA
           role: publicity chair
     deadlines:
+      - milestone: submission-registration
+        at: 2018-01-29
+        deliverable: abstract
+        previous:
+          - at: 2018-01-22
+            reason: extended
+      - milestone: submission
+        at: 2018-02-05
+        deliverable: paper
+        previous:
+          - at: 2018-01-29
+            reason: extended
+      - milestone: notification
+        at: 2018-04-13
+      - milestone: camera-ready
+        at: 2018-05-07
       - milestone: registration
         at: 2018-06-04
         tier: early
@@ -1766,6 +2119,12 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2019/committees.php
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2019/
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2019/CallForParticipation.txt
     committees:
       program:
         - name: Manuel Kauers
@@ -1836,6 +2195,26 @@ editions:
         - name: Russell Bradford
           affiliation: University of Bath, UK
           role: proceedings editor
+    deadlines:
+      - milestone: submission-registration
+        at: 2019-01-20
+        deliverable: abstract
+        previous:
+          - at: 2019-01-13
+            reason: extended
+      - milestone: submission
+        at: 2019-01-27
+        deliverable: paper
+        previous:
+          - at: 2019-01-20
+            reason: extended
+      - milestone: notification
+        at: 2019-04-03
+      - milestone: camera-ready
+        at: 2019-05-10
+      - milestone: registration
+        at: 2019-06-15
+        tier: early
   2020:
     title: 45th International Symposium on Symbolic and Algebraic Computation
     location: Online
@@ -1856,6 +2235,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2020/committees.php
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2020/
     counts:
       submissions:
         overall:
@@ -1935,15 +2317,27 @@ editions:
           role: poster chair
     deadlines:
       - milestone: submission
-        at: 2020-01-31
+        at: 2020-01-31T23:59:00-12:00
         deliverable: abstract
+        reference: https://www.issac-conference.org/2020/
       - milestone: submission
-        at: 2020-02-07
+        at: 2020-02-07T23:59:00-12:00
         deliverable: paper
+        reference: https://www.issac-conference.org/2020/
       - milestone: notification
         at: 2020-06-01
+        previous:
+          - at: 2020-04-24
+            reason: extended
+        reference: https://www.issac-conference.org/2020/
       - milestone: camera-ready
         at: 2020-06-15
+        previous:
+          - at: 2020-05-29
+            reason: extended
+        reference: https://www.issac-conference.org/2020/
+      - milestone: registration
+        at: 2020-07-15T23:45:00+03:00
   2021:
     title: 46th International Symposium on Symbolic and Algebraic Computation
     location: Online
@@ -1964,6 +2358,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2021/papers.php
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2021/
     counts:
       submissions:
         notes:
@@ -2042,13 +2439,23 @@ editions:
           role: short communications chair
     deadlines:
       - milestone: submission
-        at: 2021-01-29
+        at: 2021-01-29T23:59:00-12:00
         deliverable: abstract
+        reference: https://www.issac-conference.org/2021/
       - milestone: submission
-        at: 2021-02-05
+        at: 2021-02-05T23:59:00-12:00
         deliverable: paper
+        reference: https://www.issac-conference.org/2021/
       - milestone: notification
         at: 2021-04-20
+        label: First notification
+      - milestone: submission
+        at: 2021-05-04
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2021-05-11
+        reference: https://www.issac-conference.org/2021/
       - milestone: camera-ready
         at: 2021-05-18
   2022:
@@ -2071,6 +2478,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2022/papers.php
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2022/
     counts:
       submissions:
         notes:
@@ -2149,13 +2559,29 @@ editions:
           role: software presentations chair
     deadlines:
       - milestone: submission
-        at: 2022-02-07
+        at: 2022-02-07T23:59:00-12:00
         deliverable: abstract
+        previous:
+          - at: 2022-01-31T23:59:00-12:00
+            reason: extended
+        reference: https://www.issac-conference.org/2022/
       - milestone: submission
-        at: 2022-02-11
+        at: 2022-02-11T23:59:00-12:00
         deliverable: paper
+        previous:
+          - at: 2022-02-07T23:59:00-12:00
+            reason: extended
+        reference: https://www.issac-conference.org/2022/
       - milestone: notification
         at: 2022-04-17
+        label: First notification
+      - milestone: submission
+        at: 2022-05-01
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2022-05-08
+        reference: https://www.issac-conference.org/2022/
       - milestone: camera-ready
         at: 2022-05-15
   2023:
@@ -2176,6 +2602,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2023/papers.php
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2023/
     counts:
       submissions:
         notes:
@@ -2254,15 +2683,35 @@ editions:
           role: software presentations chair
     deadlines:
       - milestone: submission
-        at: 2023-01-31
+        at: 2023-01-31T23:59:00-12:00
         deliverable: abstract
+        previous:
+          - at: 2023-01-24T23:59:00-12:00
+            reason: extended
+        reference: https://www.issac-conference.org/2023/
       - milestone: submission
-        at: 2023-02-07
+        at: 2023-02-07T23:59:00-12:00
         deliverable: paper
+        previous:
+          - at: 2023-01-31T23:59:00-12:00
+            reason: extended
+        reference: https://www.issac-conference.org/2023/
       - milestone: notification
         at: 2023-04-18
+        label: First notification
+      - milestone: submission
+        at: 2023-04-25
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2023-05-02
+        reference: https://www.issac-conference.org/2023/
       - milestone: camera-ready
         at: 2023-05-29
+        previous:
+          - at: 2023-05-22
+            reason: extended
+        reference: https://www.issac-conference.org/2023/
   2024:
     title: 49th International Symposium on Symbolic and Algebraic Computation
     location: Raleigh, North Carolina, USA
@@ -2281,6 +2730,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2024/papers.php
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2024/
     counts:
       submissions:
         notes:
@@ -2356,6 +2808,42 @@ editions:
         - name: Silviana Amethyst
           affiliation: University of Wisconsin Eau Claire, USA
           role: software presentations chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2024-01-30T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2024-01-23T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2024-02-06T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2024-01-30T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2024-04-23T23:59:00-12:00
+        label: First notification
+        previous:
+          - at: 2024-04-16
+            reason: extended
+      - milestone: submission
+        at: 2024-05-04T23:59:00-12:00
+        deliverable: author response
+        label: Rebuttal deadline
+        previous:
+          - at: 2024-04-23
+            reason: extended
+      - milestone: notification
+        at: 2024-05-16T23:59:00-12:00
+        previous:
+          - at: 2024-04-30
+            reason: extended
+      - milestone: camera-ready
+        at: 2024-06-10
+        previous:
+          - at: 2024-05-21
+            reason: extended
   2025:
     title: 50th International Symposium on Symbolic and Algebraic Computation
     location: Guanajuato, Mexico
@@ -2374,6 +2862,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2025/papers.php
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2025/
     counts:
       submissions:
         notes:
@@ -2448,8 +2939,31 @@ editions:
           affiliation: University of Lille, France
           role: software presentations chair
     deadlines:
+      - milestone: submission-registration
+        at: 2025-01-30T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2025-01-23
+            reason: extended
+      - milestone: submission
+        at: 2025-02-06T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2025-01-30
+            reason: extended
       - milestone: notification
         at: 2025-04-23
+        label: First notification
+      - milestone: submission
+        at: 2025-05-04T23:59:00-12:00
+        deliverable: author response
+        label: Rebuttal deadline
+        previous:
+          - at: 2025-04-23
+            reason: extended
+      - milestone: notification
+        at: 2025-05-16
+        reference: https://www.issac-conference.org/2025/
   2026:
     title: 51st International Symposium on Symbolic and Algebraic Computation
     location: Oldenburg, Germany
@@ -2468,6 +2982,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2026/papers.php
         label: Accepted papers
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2026/
     counts:
       submissions:
         notes:
@@ -2487,6 +3004,13 @@ editions:
         previous:
           - at: 2026-01-30
             reason: extended
+      - milestone: notification
+        at: 2026-04-17
+        label: First notification
+      - milestone: submission
+        at: 2026-04-24
+        deliverable: author response
+        label: Rebuttal deadline
       - milestone: notification
         at: 2026-05-01
       - milestone: camera-ready
@@ -2574,6 +3098,9 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2027/committees.php
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: https://www.issac-conference.org/2027/
     deadlines:
       - milestone: submission
         at: 2027-01-16
@@ -2581,6 +3108,13 @@ editions:
       - milestone: submission
         at: 2027-01-23
         deliverable: paper
+      - milestone: notification
+        at: 2027-04-10
+        label: First notification
+      - milestone: submission
+        at: 2027-04-17
+        deliverable: author response
+        label: Rebuttal deadline
       - milestone: notification
         at: 2027-04-24
       - milestone: camera-ready

@@ -217,11 +217,24 @@ editions:
     links:
       - url: https://psc.fit.cvut.cz/event/2009/
         type: website
+      - type: source
+        label: Deadline source
+        url: https://listserv.linguistlist.org/pipermail/ln/2009-May/005214.html
     counts:
       submissions:
         by-track:
           regular:
             accepted: 23
+    deadlines:
+      - milestone: submission
+        at: 2009-05-18
+        deliverable: paper
+      - milestone: notification
+        at: 2009-06-26
+      - milestone: registration
+        at: 2009-07-12
+      - milestone: camera-ready
+        at: 2009-07-12
   2010:
     location: Prague, Czech Republic
     when:
@@ -232,6 +245,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2010.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2010/05/psc-2010-deadline-extended-submission.html
     counts:
       submissions:
         by-track:
@@ -255,6 +271,19 @@ editions:
         - name: Bruce W. Watson
         - name: Gabriela Andrejková
         - name: Yoan J. Pinzón
+    deadlines:
+      - milestone: submission
+        at: 2010-05-18
+        deliverable: paper
+        previous:
+          - at: 2010-05-11
+            reason: extended
+      - milestone: notification
+        at: 2010-06-26
+      - milestone: registration
+        at: 2010-07-12
+      - milestone: camera-ready
+        at: 2010-07-12
   2011:
     location: Prague, Czech Republic
     when:
@@ -405,6 +434,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2015.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2015-May/000172.html
     counts:
       submissions:
         by-track:
@@ -431,6 +463,17 @@ editions:
         - name: Gabriela Andrejková
         - name: Yoan J. Pinzón
         - name: Jan Žďárek
+    deadlines:
+      - milestone: submission
+        at: 2015-05-27
+        deliverable: paper
+      - milestone: notification
+        at: 2015-06-27
+      - milestone: registration
+        at: 2015-07-07
+        tier: early
+      - milestone: camera-ready
+        at: 2015-07-07
   2016:
     location: Prague, Czech Republic
     when:
@@ -441,6 +484,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2016.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20160811151348id_/http://www.stringology.org/event/2016/index.html
     counts:
       submissions:
         by-track:
@@ -466,6 +512,26 @@ editions:
         - name: Gabriela Andrejková
         - name: Yoan J. Pinzón
         - name: Jan Žďárek
+    deadlines:
+      - milestone: submission
+        at: 2016-05-26T22:00:00+02:00
+        deliverable: paper
+        previous:
+          - at: 2016-05-19
+            reason: extended
+      - milestone: notification
+        at: 2016-06-27
+        previous:
+          - at: 2016-06-20
+            reason: extended
+      - milestone: registration
+        at: 2016-07-14
+        tier: early
+      - milestone: camera-ready
+        at: 2016-07-20
+        previous:
+          - at: 2016-07-14
+            reason: extended
   2017:
     location: Prague, Czech Republic
     when:
@@ -476,6 +542,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2017.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://assoc-asl.net/21th-Prague-Stringology-Conference-2017
     counts:
       submissions:
         by-track:
@@ -501,6 +570,17 @@ editions:
         - name: Gabriela Andrejková
         - name: Yoan J. Pinzón
         - name: Jan Žďárek
+    deadlines:
+      - milestone: submission
+        at: 2017-05-12
+        deliverable: paper
+      - milestone: notification
+        at: 2017-06-20
+      - milestone: registration
+        at: 2017-07-07
+        tier: early
+      - milestone: camera-ready
+        at: 2017-07-07
   2018:
     location: Prague, Czech Republic
     when:
@@ -511,6 +591,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2018.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20180902201323id_/http://www.stringology.org/event/2018/index.html
     counts:
       submissions:
         by-track:
@@ -535,6 +618,29 @@ editions:
         - name: Gabriela Andrejková
         - name: Yoan J. Pinzón
         - name: Jan Žďárek
+    deadlines:
+      - milestone: submission
+        at: 2018-05-26
+        deliverable: paper
+        previous:
+          - at: 2018-05-12
+            reason: extended
+      - milestone: notification
+        at: 2018-06-27
+        previous:
+          - at: 2018-06-20
+            reason: extended
+      - milestone: registration
+        at: 2018-07-13
+        tier: early
+        previous:
+          - at: 2018-07-07
+            reason: extended
+      - milestone: camera-ready
+        at: 2018-07-13
+        previous:
+          - at: 2018-07-07
+            reason: extended
   2019:
     location: Prague, Czech Republic
     when:
@@ -545,6 +651,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2019.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20190830191904id_/http://stringology.org/event/2019/index.html
     counts:
       submissions:
         by-track:
@@ -569,6 +678,29 @@ editions:
         - name: Gabriela Andrejková
           role: chair
         - name: Jan Žďárek
+    deadlines:
+      - milestone: submission
+        at: 2019-05-26
+        deliverable: paper
+        previous:
+          - at: 2019-05-12
+            reason: extended
+      - milestone: notification
+        at: 2019-07-02
+        previous:
+          - at: 2019-06-20
+            reason: extended
+      - milestone: registration
+        at: 2019-07-12
+        tier: early
+        previous:
+          - at: 2019-07-07
+            reason: extended
+      - milestone: camera-ready
+        at: 2019-07-12
+        previous:
+          - at: 2019-07-07
+            reason: extended
   2020:
     location: Prague, Czech Republic
     when:
@@ -581,6 +713,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2020.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2020-May/000660.html
     counts:
       submissions:
         by-track:
@@ -605,6 +740,20 @@ editions:
         - name: Bruce W. Watson
         - name: Gabriela Andrejková
         - name: Jan Žďárek
+    deadlines:
+      - milestone: submission-registration
+        at: 2020-05-19
+        deliverable: abstract
+      - milestone: submission
+        at: 2020-05-26
+        deliverable: paper
+      - milestone: notification
+        at: 2020-06-27
+      - milestone: registration
+        at: 2020-07-14
+        tier: early
+      - milestone: camera-ready
+        at: 2020-07-14
   2021:
     location: Prague, Czech Republic
     when:
@@ -617,6 +766,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2021.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210623090839id_/http://stringology.org/event/2021/index.html
     counts:
       submissions:
         by-track:
@@ -638,6 +790,20 @@ editions:
         - name: Bruce W. Watson
         - name: Gabriela Andrejková
         - name: Jan Žďárek
+    deadlines:
+      - milestone: submission-registration
+        at: 2021-05-19
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-05-26
+        deliverable: paper
+      - milestone: notification
+        at: 2021-06-27
+      - milestone: registration
+        at: 2021-07-14
+        tier: early
+      - milestone: camera-ready
+        at: 2021-07-14
   2023:
     location: Prague, Czech Republic
     when:
@@ -648,6 +814,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2023.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2023/04/dmanet-psc-2023-call-for-papers.html
     counts:
       submissions:
         by-track:
@@ -672,6 +841,20 @@ editions:
         - name: Gabriela Andrejková
         - name: Jan Žďárek
         - name: Dominik Köppl
+    deadlines:
+      - milestone: submission-registration
+        at: 2023-05-16
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-05-23
+        deliverable: paper
+      - milestone: notification
+        at: 2023-06-23
+      - milestone: registration
+        at: 2023-07-14
+        tier: early
+      - milestone: camera-ready
+        at: 2023-07-14
   2024:
     location: Prague, Czech Republic
     when:
@@ -682,6 +865,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2024.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2024/04/dmanet-psc-2024-cfp.html
     counts:
       submissions:
         by-track:
@@ -705,6 +891,20 @@ editions:
         - name: Jan Žďárek
         - name: Dominik Köppl
           role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2024-05-16
+        deliverable: abstract
+      - milestone: submission
+        at: 2024-05-23
+        deliverable: paper
+      - milestone: notification
+        at: 2024-06-23
+      - milestone: registration
+        at: 2024-07-14
+        tier: early
+      - milestone: camera-ready
+        at: 2024-07-14
   2025:
     location: Prague, Czech Republic
     when:
@@ -715,6 +915,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2025.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2025/04/dmanet-psc-2025-cfp.html
     counts:
       submissions:
         by-track:
@@ -737,6 +940,20 @@ editions:
         - name: Gabriela Andrejková
         - name: Jan Žďárek
         - name: Dominik Köppl
+    deadlines:
+      - milestone: submission-registration
+        at: 2025-05-15
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-05-22
+        deliverable: paper
+      - milestone: notification
+        at: 2025-06-23
+      - milestone: registration
+        at: 2025-07-14
+        tier: early
+      - milestone: camera-ready
+        at: 2025-07-14
   2026:
     location: Prague, Czech Republic
     when:
@@ -747,6 +964,9 @@ editions:
         type: website
       - url: https://psc.fit.cvut.cz/papers/PSC2026.pdf
         type: proceedings
+      - type: source
+        label: Deadline source
+        url: https://fit.cvut.cz/en/life-at-fit/fit-live/events/22766-prague-stringology-conference-2025
     counts:
       submissions:
         by-track:
@@ -770,3 +990,17 @@ editions:
         - name: Solon Pissis
         - name: Giulia Punzi
         - name: Dominik Köppl
+    deadlines:
+      - milestone: submission-registration
+        at: 2026-05-10
+        deliverable: abstract
+      - milestone: submission
+        at: 2026-05-17
+        deliverable: paper
+      - milestone: notification
+        at: 2026-06-24
+      - milestone: registration
+        at: 2026-07-14
+        tier: early
+      - milestone: camera-ready
+        at: 2026-07-14
