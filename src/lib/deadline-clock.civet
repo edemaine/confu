@@ -16,6 +16,7 @@ export function useDeadlineClock(initial = null)
 day := 86_400_000
 hour := 3_600_000
 minute := 60_000
+durationList := new Intl.ListFormat('en')
 
 units := (count, unit) -> `${count} ${unit}${count === 1 ? '' : 's'}`
 
@@ -39,9 +40,8 @@ export function deadlineStatus(at, now)
     return ' (past)'
   days := Math.floor(remaining / day)
   hours := Math.floor(remaining % day / hour)
-  if days
-    return ` (in ${units(days, 'day')}${hours ? ` and ${units(hours, 'hour')}` : ''})`
-  if hours
-    return ` (in ${units(hours, 'hour')})`
-  minutes := Math.floor(remaining / minute)
-  minutes ? ` (in ${units(minutes, 'minute')})` : ' (in less than a minute)'
+  minutes := Math.floor(remaining % hour / minute)
+  parts := [[days, 'day'], [hours, 'hour'], [minutes, 'minute']]
+    .filter(([count]) => count > 0)
+    .map(([count, unit]) => units(count, unit))
+  parts.length ? ` (in ${durationList.format(parts)})` : ' (in less than a minute)'
