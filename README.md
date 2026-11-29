@@ -1,0 +1,61 @@
+# Confu
+
+Confu helps researchers track upcoming conference and workshop deadlines and explore how these events have evolved over time. It currently focuses on theoretical computer science. The catalog is public on GitHub, where anyone can propose edits for review.
+
+Confu is a rewrite of [Erik Demaine’s List of Events](https://confu.org/). The [original Perl and Python implementations and catalog](https://github.com/edemaine/confu-old) are archived separately.
+
+## Using Confu
+
+- **Timeline** lists upcoming conferences and deadlines. Use **Show** to select date types and **Show earlier dates** to browse the past.
+- **Calendar** shows the same dates one month at a time. Clicking a date in Timeline or on an event page opens it in Calendar.
+- **Events** lists series alphabetically. Open a series and choose a year for dates, venues, calls for papers, proceedings, committees, and plenary speakers where available. Series pages also show venue maps and plots of paper counts, acceptance rates, and registration counts when the data supports them.
+
+The search box matches event acronyms (including former ones), titles, years, locations, and topics. Check **People** beneath the search box while typing to also search committee members and plenary speakers. This loads a separate index on demand. **My topics** remembers your selected topics in your browser. Search and filter settings can be shared by copying the URL.
+
+In Timeline or Calendar, open **iCalendar** to download the filtered dates as an `.ics` file. Subscribe to one of the feeds on the `/ical/` page for updates in your calendar app. Feeds are available for all dates, conferences, and submission deadlines.
+
+## Roadmap
+
+- [x] Timeline, monthly calendar, and searchable archive with edition pages.
+- [x] Calendar downloads and subscriptions, venue maps, and historical plots.
+- [ ] Backfill missing historical dates and review topic assignments.
+- [ ] Add CI validation and automate publishing after approved changes and on a schedule.
+- [ ] Add a submission form that opens pull requests for new events and corrections.
+- [ ] Show pending proposals and publish a changelog for each series.
+
+## Development
+
+Use **Node.js 22.12 or later** and **pnpm 10.34.3**, the version pinned in [package.json](package.json).
+
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
+```
+
+Open http://localhost:4321 for the development site. Use these commands to generate and preview the production site.
+
+```sh
+pnpm build
+pnpm preview
+```
+
+The build writes static pages, indexes, maps, and calendar feeds to `dist/`.
+
+### Contributing event data
+
+Edit the relevant file in [data/series/](data/series/) and open a pull request. Each file holds shared information about a series and an `editions` mapping keyed by year or edition ID. Link to the source for new facts when available, such as a call for papers or proceedings preface. Run `pnpm build` to check the changes. If a new physical venue fails location validation, update [data/location-coordinates.yaml](data/location-coordinates.yaml) or record an explicit exception as described in [DESIGN.md](DESIGN.md).
+
+## Technology and layout
+
+Astro builds the YAML catalog into a static site that can be hosted without a database or application server. Interactive components use Solid, most application logic is written in Civet, and styles use Sass. The browser handles filtering and plots.
+
+| Path | Contents |
+| --- | --- |
+| [`data/series/`](data/series/) | One YAML file per event series |
+| [`data/location-coordinates.yaml`](data/location-coordinates.yaml) | Coordinates and aliases for venue maps |
+| [`src/pages/`](src/pages/) and [`src/layouts/`](src/layouts/) | Astro routes, layouts, and static endpoints |
+| [`src/components/`](src/components/) and [`src/styles/`](src/styles/) | Solid components written in Civet and Sass styles |
+| [`src/lib/`](src/lib/) | Catalog loading, indexing, search, calendar logic, and formatting |
+| [`scripts/import-legacy.civet`](scripts/import-legacy.civet) | Migration from the original catalog to YAML |
+
+[DESIGN.md](DESIGN.md) describes the data model, legacy import, and planned review and publishing workflow. The project is available under the [MIT License](LICENSE).
