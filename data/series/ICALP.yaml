@@ -338,11 +338,24 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-47516-3/1
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://usenet.trashworldnews.com/?thread=711177
     counts:
       submissions:
         overall:
           submitted: 198
           accepted: 54
+    deadlines:
+      - milestone: submission
+        at: 1990-11-15
+        deliverable: paper
+      - milestone: notification
+        at:
+          month: 1991-02
+          part: early
+      - milestone: camera-ready
+        at: 1991-04-01
   1992:
     title: 19th International Colloquium on Automata, Languages, and Programming
     when:
@@ -355,11 +368,18 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-47278-0/1
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://usenet.trashworldnews.com/?thread=710583
     counts:
       submissions:
         overall:
           submitted: 190
           accepted: 52
+    deadlines:
+      - milestone: submission
+        at: 1991-11-15
+        deliverable: paper
   1993:
     title: 20th International Colloquium on Automata, Languages, and Programming
     when:
@@ -454,6 +474,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-49425-6/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20031107143916/http://www.inf.u-szeged.hu:80/kutatas/konferenciak/icalp95/starten.xml
     counts:
       submissions:
         overall:
@@ -478,6 +501,19 @@ editions:
         - name: E. Shamir
         - name: U. Vishkin
         - name: D. Wood
+    deadlines:
+      - milestone: submission
+        at: 1994-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 1995-02-16
+      - milestone: camera-ready
+        at: 1995-04-05
+      - milestone: registration
+        at: 1995-05-15
+        tier: early
+      - milestone: registration
+        at: 1995-05-31
   1996:
     title: 23rd International Colloquium on Automata, Languages, and Programming
     when:
@@ -487,11 +523,22 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/3-540-61440-0
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19970719050903id_/http://www.uni-paderborn.de/~icalp96/CFP/cfp.txt
     counts:
       submissions:
         overall:
           submitted: 172
           accepted: 52
+    deadlines:
+      - milestone: submission
+        at: 1995-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 1996-02-16
+      - milestone: camera-ready
+        at: 1996-04-01
   1997:
     title: 24th International Colloquium on Automata, Languages and Programming
     topics: []
@@ -509,6 +556,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-69194-5/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.cs.unibo.it/icalp/
     counts:
       submissions:
         overall:
@@ -540,13 +590,29 @@ editions:
         - name: B. Rovan
         - name: R. Tamassia
         - name: E. Ukkonen
+    deadlines:
+      - milestone: submission
+        at: 1997-01-15
+        deliverable: paper
+      - milestone: notification
+        at: 1997-03-17
+      - milestone: camera-ready
+        at: 1997-04-15
   1998:
     title: 25th International Colloquium on Automata, Languages and Programming
     deadlines:
       - milestone: submission
+        at: 1997-12-01
+        tracks:
+          - Workshop proposals
+      - milestone: submission
         at: 1998-01-14
         notes:
           - physical
+      - milestone: notification
+        at: 1998-03-16
+      - milestone: camera-ready
+        at: 1998-04-17
     when:
       start: 1998-07-13
       end: 1998-07-17
@@ -556,6 +622,12 @@ editions:
         url: http://www.cs.auc.dk/icalp98/
       - type: proceedings
         url: https://doi.org/10.1007/BFb0055035
+      - type: source
+        label: Deadline source
+        url: https://lics.siglog.org/newsletters/47.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19990220200040id_/http://www.cs.auc.dk/icalp98/cfp.txt
     counts:
       submissions:
         overall:
@@ -565,9 +637,18 @@ editions:
     title: 26th International Colloquium on Automata, Languages and Programming
     deadlines:
       - milestone: submission
+        at: 1998-12-01
+        tracks:
+          - Workshop proposals
+      - milestone: submission
         at: 1999-01-10
       - milestone: notification
         at: 1999-03-21
+      - milestone: camera-ready
+        at: 1999-04-18
+      - milestone: registration
+        at: 1999-05-07
+        tier: early
     when:
       start: 1999-07-11
       end: 1999-07-15
@@ -580,6 +661,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-48523-0/1
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19990204024745/http://www.uivt.cas.cz:80/ICALP99/
     relationships:
       - type: concurrent-with
         series: ESA
@@ -2232,6 +2316,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-39212-2/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://eatcs.org/index.php/home/1-news/1479-icalp-2013-2nd-call-for-papers-
     counts:
       submissions:
         overall:
@@ -2380,6 +2467,14 @@ editions:
           track: C
         - name: Jennifer Welch
           track: C
+    deadlines:
+      - milestone: submission
+        at: 2013-02-15T23:59:00+01:00
+        deliverable: paper
+      - milestone: notification
+        at: 2013-04-12
+      - milestone: camera-ready
+        at: 2013-04-28
   2014:
     title: 41st International Colloquium on Automata, Languages, and Programming
     when:
@@ -2394,6 +2489,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-43948-7/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://processalgebra.blogspot.com/2013/09/preliminary-call-for-papers-for-icalp.html
     counts:
       submissions:
         overall:
@@ -2463,6 +2561,14 @@ editions:
         - name: Ryan Williams
         - name: Philipp Woelfel
         - name: Steve Zdancewic
+    deadlines:
+      - milestone: submission
+        at: 2014-02-14
+        deliverable: paper
+      - milestone: notification
+        at: 2014-04-11
+      - milestone: camera-ready
+        at: 2014-04-28
   2015:
     title: 42nd International Colloquium on Automata, Languages, and Programming
     when:
@@ -2477,6 +2583,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-47666-6/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.kurims.kyoto-u.ac.jp/icalp2015/cfp.html
     counts:
       submissions:
         overall:
@@ -2646,6 +2755,14 @@ editions:
           track: C
         - name: Masafumi Yamashita
           track: C
+    deadlines:
+      - milestone: submission
+        at: 2015-02-17T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-04-15
+      - milestone: camera-ready
+        at: 2015-04-30
   2016:
     title: 43rd International Colloquium on Automata, Languages, and Programming (ICALP 2016)
     when:
@@ -2660,6 +2777,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2016.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://www.easyconferences.eu/icalp2016/dates.html
     counts:
       submissions:
         overall:
@@ -2865,6 +2985,17 @@ editions:
         - name: Udi Wieder
           track: C
           affiliation: VMware Research, USA
+    deadlines:
+      - milestone: submission
+        at: 2016-02-17T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-04-15
+      - milestone: camera-ready
+        at: 2016-04-30
+      - milestone: registration
+        at: 2016-05-31
+        tier: early
   2017:
     title: 44th International Colloquium on Automata, Languages, and Programming (ICALP 2017)
     when:
@@ -2879,6 +3010,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2017.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://eatcs.org/beatcs/index.php/beatcs/article/download/461/440
     counts:
       submissions:
         overall:
@@ -3124,6 +3258,14 @@ editions:
         - name: Woelfel Philipp
           track: C
           affiliation: University of Calgary, Canada
+    deadlines:
+      - milestone: submission
+        at: 2017-02-17T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-04-14
+      - milestone: camera-ready
+        at: 2017-04-30
   2018:
     title: 45th International Colloquium on Automata, Languages, and Programming (ICALP 2018)
     when:
@@ -3138,6 +3280,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2018.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://iuuk.mff.cuni.cz/events/icalp2018/dates
     counts:
       submissions:
         overall:
@@ -3334,6 +3479,17 @@ editions:
         - name: Roger Wattenhofer
           track: C
           affiliation: ETH Zurich, Switzerland
+    deadlines:
+      - milestone: submission
+        at: 2018-02-16T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-04-15
+      - milestone: camera-ready
+        at: 2018-04-28
+      - milestone: registration
+        at: 2018-05-31
+        tier: early
   2019:
     title: 46th International Colloquium on Automata, Languages, and Programming (ICALP 2019)
     when:
@@ -3348,6 +3504,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2019.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2019/02/dmanet-icalp-2019-final-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -3614,6 +3773,17 @@ editions:
         - name: Peter Widmayer
           track: C
           affiliation: ETH Zurich, Switzerland, Switzerland
+    deadlines:
+      - milestone: submission
+        at: 2019-02-18T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-04-19
+      - milestone: camera-ready
+        at: 2019-04-29
+      - milestone: registration
+        at: 2019-05-30
+        tier: early
   2020:
     title: 47th International Colloquium on Automata, Languages, and Programming (ICALP 2020)
     when:
@@ -3628,6 +3798,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2020.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://icalp2020.saarland-informatics-campus.de/
     counts:
       submissions:
         overall:
@@ -3821,6 +3994,17 @@ editions:
         - name: Martin Ziegler
           track: B
           affiliation: KAIST, South Korea
+    deadlines:
+      - milestone: submission
+        at: 2020-02-18T06:00:00Z
+        deliverable: paper
+        previous:
+          - at: 2020-02-12T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2020-04-15
+      - milestone: camera-ready
+        at: 2020-04-28
   2021:
     title: 48th International Colloquium on Automata, Languages, and Programming (ICALP 2021)
     when:
@@ -3835,6 +4019,12 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2021.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://categories.org.au/archives/list/categories-list%40categories.org.au/thread/OIUSMT2BNVZ6GF2RDGCI7E4FIN5OMW5Y/
+      - type: source
+        label: Deadline source
+        url: https://easyconferences.eu/icalp2021/information-for-authors/
     counts:
       submissions:
         overall:
@@ -4040,6 +4230,17 @@ editions:
         - name: Lijun Zhang
           track: B
           affiliation: Institute of Software, Chinese Academy of Sciences, China
+    deadlines:
+      - milestone: submission
+        at: 2021-02-12T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-04-28
+      - milestone: camera-ready
+        at: 2021-05-07
+      - milestone: registration
+        at: 2021-06-15
+        deliverable: paper
   2022:
     title: 49th International Colloquium on Automata, Languages, and Programming (ICALP 2022)
     when:

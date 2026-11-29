@@ -248,6 +248,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-47002-1/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://usenet.trashworldnews.com/?thread=711098
     counts:
       submissions:
         overall:
@@ -269,6 +272,14 @@ editions:
         - name: H. Reichel
         - name: Rüdiger Reischuk
         - name: W. Rytter
+    deadlines:
+      - milestone: submission
+        at: 1990-08-15
+        deliverable: paper
+      - milestone: notification
+        at: 1990-10-20
+      - milestone: camera-ready
+        at: 1990-11-20
   1992:
     title: 9th Symposium on Theoretical Aspects of Computer Science
     when:
@@ -331,6 +342,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-48332-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://lics.siglog.org/newsletters/8.html
     counts:
       submissions:
         overall:
@@ -356,6 +370,10 @@ editions:
         - name: J.V. Tucker
         - name: K.W. Wagner
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1993-08-15
+        deliverable: paper
   1995:
     title: 12th Symposium on Theoretical Aspects of Computer Science
     when:
@@ -365,11 +383,22 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/3-540-59042-0
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20030831180326id_/http://www14.in.tum.de/konferenzen/STACS95/cfp.ps
     counts:
       submissions:
         overall:
           submitted: 180
           accepted: 53
+    deadlines:
+      - milestone: submission
+        at: 1994-08-15
+        deliverable: paper
+      - milestone: notification
+        at: 1994-11-01
+      - milestone: camera-ready
+        at: 1994-11-25
   1996:
     title: 13th Symposium on Theoretical Aspects of Computer Science
     when:
@@ -416,6 +445,12 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-68342-1/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19970526064526id_/http://www.itheoi.mu-luebeck.de/stacs97/cfp.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19970526064502/http://www.itheoi.mu-luebeck.de/stacs97/Registration.html
     counts:
       submissions:
         overall:
@@ -439,6 +474,17 @@ editions:
           role: chair
         - name: Miklós Santha
         - name: Val Tannen
+    deadlines:
+      - milestone: submission
+        at: 1996-08-30
+        deliverable: paper
+      - milestone: notification
+        at: 1996-11-08
+      - milestone: camera-ready
+        at: 1996-12-06
+      - milestone: registration
+        at: 1997-01-20
+        tier: early
   1998:
     title: 15th Symposium on Theoretical Aspects of Computer Science
     when:
@@ -465,6 +511,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-49116-3/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://categories.org.au/archives/list/categories-list%40categories.org.au/thread/AKDRVOZAN3M3HRHPJC54U3UZY4UKHO7D/
     counts:
       submissions:
         overall:
@@ -488,6 +537,14 @@ editions:
         - name: S. Tison
           role: chair
         - name: P. Widmayer
+    deadlines:
+      - milestone: submission
+        at: 1998-09-11
+        deliverable: paper
+      - milestone: notification
+        at: 1998-11-06
+      - milestone: camera-ready
+        at: 1998-12-04
   2000:
     title: 17th International Symposium on Theoretical Aspects of Computer Science
     deadlines:
@@ -1197,6 +1254,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2014.i
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2013/06/stacs-2014-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -1251,6 +1311,14 @@ editions:
           affiliation: Université de Marne-la-Vallée
         - name: Marius Zimand
           affiliation: Towson University
+    deadlines:
+      - milestone: submission
+        at: 2013-09-20T23:59:59Z
+        deliverable: paper
+      - milestone: notification
+        at: 2013-12-06
+      - milestone: camera-ready
+        at: 2014-01-08
   2015:
     title: 32nd International Symposium on Theoretical Aspects of Computer Science (STACS 2015)
     when:
@@ -1265,6 +1333,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2015.i
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://resources.illc.uva.nl/LogicList/newsitem.php?id=6850
     counts:
       submissions:
         overall:
@@ -1310,6 +1381,18 @@ editions:
           affiliation: CNRS, LIRMM and U Athens
         - name: Gerhard Woeginger
           affiliation: TUE, Eindhoven
+    deadlines:
+      - milestone: submission
+        at: 2014-09-21T23:59:59Z
+        deliverable: paper
+      - milestone: submission
+        at: 2014-11-17
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2014-12-05
+      - milestone: camera-ready
+        at: 2015-01-07
   2016:
     title: 33rd Symposium on Theoretical Aspects of Computer Science (STACS 2016)
     when:
@@ -1324,6 +1407,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2016.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://www.univ-orleans.fr/lifo/events/STACS2016/call-for-papers.html
     counts:
       submissions:
         overall:
@@ -1385,6 +1471,18 @@ editions:
           affiliation: University of Oxford
         - name: Marc Zeitoun
           affiliation: Université de Bordeaux
+    deadlines:
+      - milestone: submission
+        at: 2015-09-18
+        deliverable: paper
+      - milestone: submission
+        at: 2015-11-16
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2015-12-04
+      - milestone: camera-ready
+        at: 2016-01-02
   2017:
     title: 34th Symposium on Theoretical Aspects of Computer Science (STACS 2017)
     when:
@@ -1399,6 +1497,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2017.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2016/08/dmanet-cfp-stacs-2017-34th.html
     counts:
       submissions:
         overall:
@@ -1450,6 +1551,18 @@ editions:
           affiliation: Leibniz Universität Hannover
         - name: Florian Zuleger
           affiliation: Technische Universität Wien
+    deadlines:
+      - milestone: submission
+        at: 2016-09-25
+        deliverable: paper
+      - milestone: submission
+        at: 2016-11-24
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2016-12-12
+      - milestone: camera-ready
+        at: 2017-01-08
   2018:
     title: 35th Symposium on Theoretical Aspects of Computer Science (STACS 2018)
     when:
@@ -1464,6 +1577,12 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2018.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://conferences-computer.science/stacs/2018/
+      - type: source
+        label: Deadline source
+        url: https://stacs2018.sciencesconf.org/
     counts:
       submissions:
         overall:
@@ -1527,6 +1646,18 @@ editions:
           affiliation: CNRS and Université de Caen Normandie
         - name: Virginia Vassilevska Williams
           affiliation: Massachusetts Institute of Technology, Cambridge, US
+    deadlines:
+      - milestone: submission
+        at: 2017-09-25
+        deliverable: paper
+      - milestone: submission
+        at: 2017-11-23
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2017-12-11
+      - milestone: camera-ready
+        at: 2018-01-07
   2019:
     title: 36th International Symposium on Theoretical Aspects of Computer Science (STACS 2019)
     when:
@@ -1541,6 +1672,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2019.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2018/09/dmanet-stacs-2019-in-berlin-second-and.html
     counts:
       submissions:
         overall:
@@ -1608,6 +1742,18 @@ editions:
           affiliation: Ural Federal University, Ekaterinburg
         - name: Stefan Woltran
           affiliation: TU Wien
+    deadlines:
+      - milestone: submission
+        at: 2018-10-01T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2018-11-29
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2018-12-20
+      - milestone: camera-ready
+        at: 2019-01-16
   2020:
     title: 37th International Symposium on Theoretical Aspects of Computer Science (STACS 2020)
     when:
@@ -1622,6 +1768,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2020.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://stacs2020.sciencesconf.org/
     counts:
       submissions:
         overall:
@@ -1689,6 +1838,18 @@ editions:
           affiliation: Technische Universität Dortmund, Germany
         - name: Standa Zivny
           affiliation: University of Oxford, United Kingdom
+    deadlines:
+      - milestone: submission
+        at: 2019-09-30T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2019-11-28T23:59:00-12:00
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2019-12-20
+      - milestone: camera-ready
+        at: 2020-01-18
   2021:
     title: 38th International Symposium on Theoretical Aspects of Computer Science (STACS 2021)
     when:
@@ -1703,6 +1864,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2021.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2020/07/dmanet-stacs-2021-first-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -1764,6 +1928,18 @@ editions:
           affiliation: Technion, Israel
         - name: Shay Solomon
           affiliation: Tel Aviv University, Israel
+    deadlines:
+      - milestone: submission
+        at: 2020-10-05T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2020-11-27
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2020-12-20
+      - milestone: camera-ready
+        at: 2021-01-18
   2022:
     title: 39th International Symposium on Theoretical Aspects of Computer Science (STACS 2022)
     when:
@@ -2509,6 +2685,10 @@ editions:
       - milestone: submission
         at: 2025-09-25T23:59:00-12:00
         deliverable: paper
+      - milestone: submission
+        at: 2025-11-21
+        deliverable: author response
+        label: Rebuttal deadline
       - milestone: notification
         at: 2025-12-12
   2027:
@@ -2812,5 +2992,9 @@ editions:
       - milestone: submission
         at: 2026-10-11T23:59:00-12:00
         deliverable: paper
+      - milestone: submission
+        at: 2026-12-02T23:59:00-12:00
+        deliverable: author response
+        label: Rebuttal deadline
       - milestone: notification
         at: 2026-12-22

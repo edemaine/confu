@@ -135,6 +135,9 @@ editions:
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1136
       - type: proceedings
         url: https://doi.org/10.1007/3-540-61680-2
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19970808061530id_/http://www-lsi.upc.es/~esa96/cfp/cfp.html
     counts:
       submissions:
         overall:
@@ -162,6 +165,14 @@ editions:
         - name: Ricard Gavaldà
         - name: Ferran Hurtado
         - name: María José Serna
+    deadlines:
+      - milestone: submission
+        at: 1996-03-22
+        deliverable: paper
+      - milestone: notification
+        at: 1996-05-24
+      - milestone: camera-ready
+        at: 1996-06-21
   1997:
     title: 5th Annual European Symposium on Algorithms
     deadlines:
@@ -228,6 +239,15 @@ editions:
     deadlines:
       - milestone: submission
         at: 1998-03-17
+      - milestone: notification
+        at: 1998-05-05
+      - milestone: camera-ready
+        at: 1998-05-26
+      - milestone: registration
+        at: 1998-07-01
+        tier: early
+      - milestone: hotel
+        at: 1998-07-01
     when:
       start: 1998-08-24
       end: 1998-08-26
@@ -239,6 +259,9 @@ editions:
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1461
       - type: proceedings
         url: https://doi.org/10.1007/3-540-68530-8
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19990218192024id_/http://www.dsi.unive.it/~esa98/organization/deadlines.html
     counts:
       submissions:
         overall:
@@ -291,6 +314,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 1999-01-17
+      - milestone: notification
+        at: 1999-03-28
+      - milestone: camera-ready
+        at: 1999-04-25
     when:
       start: 1999-07-16
       end: 1999-07-18
@@ -302,6 +329,9 @@ editions:
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1643
       - type: proceedings
         url: https://doi.org/10.1007/3-540-48481-7
+      - type: source
+        label: Deadline source
+        url: https://kam.mff.cuni.cz/conferences/ESA99/esa-cfp.html
     counts:
       submissions:
         overall:
@@ -408,7 +438,12 @@ editions:
     title: 9th Annual European Symposium on Algorithms
     deadlines:
       - milestone: submission
-        at: 2001-03-26
+        at: 2001-04-02
+        deliverable: paper
+        previous:
+          - at: 2001-03-26
+            reason: extended
+        reference: https://cs.au.dk/~gerth/algo2001/esa2001/esa2001cfp.html
       - milestone: notification
         at: 2001-05-15
     when:
@@ -425,6 +460,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-44676-7/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://cs.au.dk/~gerth/algo2001/esa2001/esa2001cfp.html
     counts:
       submissions:
         overall:
@@ -1381,6 +1419,11 @@ editions:
     deadlines:
       - milestone: submission
         at: 2010-04-12
+      - milestone: notification
+        at: 2010-06-04
+      - milestone: registration
+        at: 2010-07-31
+        tier: early
     when:
       start: 2010-09-06
       end: 2010-09-08
@@ -1394,6 +1437,12 @@ editions:
         url: https://doi.org/10.1007/978-3-642-15781-3
       - type: proceedings
         url: https://doi.org/10.1007/978-3-642-15775-2
+      - type: source
+        label: Deadline source
+        url: https://algo2010.csc.liv.ac.uk/
+      - type: source
+        label: Deadline source
+        url: https://algo2010.csc.liv.ac.uk/esa/
     counts:
       submissions:
         overall:
@@ -1948,6 +1997,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-44777-2/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://algo2014.ii.uni.wroc.pl/esa/
     counts:
       submissions:
         overall:
@@ -2079,6 +2131,16 @@ editions:
           role: chair
           track: B
           affiliation: Karlsruhe Institute of Technology (KIT), Germany
+    deadlines:
+      - milestone: submission
+        at: 2014-04-18T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at:
+          month: 2014-06
+          part: mid
+      - milestone: camera-ready
+        at: 2014-07-01
   2015:
     title: 23rd Annual European Symposium on Algorithms
     when:
@@ -2091,6 +2153,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-48350-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: http://algo2015.upatras.gr/esa/
     counts:
       submissions:
         overall:
@@ -2185,6 +2250,16 @@ editions:
           affiliation: MPI for Informatics, Germany
         - name: Virginia Williams
           affiliation: Stanford Univ., USA
+    deadlines:
+      - milestone: submission
+        at: 2015-04-22T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-06-17
+      - milestone: camera-ready
+        at:
+          month: 2015-07
+          part: early
   2016:
     title: 24th Annual European Symposium on Algorithms (ESA 2016)
     when:
@@ -2199,6 +2274,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2016.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://conferences.au.dk/algo16/esa/
     counts:
       submissions:
         overall:
@@ -2298,6 +2376,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2016
+    deadlines:
+      - milestone: submission
+        at: 2016-04-21T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-06-09
+      - milestone: camera-ready
+        at: 2016-06-22
   2017:
     title: 25th Annual European Symposium on Algorithms (ESA 2017)
     when:
@@ -2312,6 +2398,12 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2017.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=360.html
+      - type: source
+        label: Deadline source
+        url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=799.html
     counts:
       submissions:
         overall:
@@ -2408,6 +2500,20 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2017
+    deadlines:
+      - milestone: submission
+        at: 2017-04-21T19:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2017-06-19
+      - milestone: camera-ready
+        at: 2017-06-30
+      - milestone: registration
+        at: 2017-07-31
+        tier: early
+      - milestone: registration
+        at: 2017-08-31
+        tier: regular
   2018:
     title: 26th Annual European Symposium on Algorithms (ESA 2018)
     when:
@@ -2422,6 +2528,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2018.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://algo2018.hiit.fi/esa/
     counts:
       submissions:
         overall:
@@ -2603,6 +2712,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2018
+    deadlines:
+      - milestone: submission
+        at: 2018-04-22T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-06-18
+      - milestone: camera-ready
+        at: 2018-06-28
+      - milestone: registration
+        at: 2018-07-30
+        tier: early
   2019:
     title: 27th Annual European Symposium on Algorithms (ESA 2019)
     when:
@@ -2617,6 +2737,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2019.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://algo2019.ak.in.tum.de/index.php/menue-esa/esa-importantdates
     counts:
       submissions:
         overall:
@@ -2781,6 +2904,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2019
+    deadlines:
+      - milestone: submission
+        at: 2019-04-26T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-06-23
+      - milestone: camera-ready
+        at: 2019-07-05
   2020:
     title: 28th Annual European Symposium on Algorithms (ESA 2020)
     when:
@@ -2795,6 +2926,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2020.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2020/04/dmanet-esa-2020-extended-submission.html
     counts:
       submissions:
         overall:
@@ -2932,6 +3066,17 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2020
+    deadlines:
+      - milestone: submission
+        at: 2020-04-29T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2020-04-24T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2020-06-18
+      - milestone: camera-ready
+        at: 2020-06-28
   2021:
     title: 29th Annual European Symposium on Algorithms (ESA 2021)
     when:
@@ -2946,6 +3091,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2021.0
         label: Proceedings preface
+      - type: source
+        label: Deadline source
+        url: https://algo2021.tecnico.ulisboa.pt/ESA2021/
     counts:
       submissions:
         overall:
@@ -3169,6 +3317,14 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2021
+    deadlines:
+      - milestone: submission
+        at: 2021-05-03T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-06-23
+      - milestone: camera-ready
+        at: 2021-07-03
   2022:
     title: 30th Annual European Symposium on Algorithms (ESA 2022)
     when:
