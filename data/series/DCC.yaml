@@ -18,6 +18,9 @@ editions:
         label: Archived proceedings index
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/490/proceeding
+      - type: source
+        label: Deadline source
+        url: https://usenet.trashworldnews.com/?thread=710956
     counts:
       submissions:
         breakdown:
@@ -62,6 +65,19 @@ editions:
           affiliation: Bell Labs
         - name: J. Ziv
           affiliation: Technion
+    deadlines:
+      - milestone: submission
+        at: 1990-12-14
+        deliverable: paper
+      - milestone: notification
+        at: 1991-01-15
+      - milestone: camera-ready
+        at: 1991-02-15
+      - milestone: registration
+        at: 1991-03-01
+        tier: early
+      - milestone: hotel
+        at: 1991-03-01
   1992:
     title: 1992 Data Compression Conference
     when:
@@ -140,6 +156,9 @@ editions:
         label: Archived proceedings index
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/452/proceeding
+      - type: source
+        label: Deadline source
+        url: https://groups.google.com/g/comp.compression.research/c/3EzzMAjZR6I
     counts:
       submissions:
         breakdown:
@@ -203,6 +222,19 @@ editions:
           affiliation: Technion
         - name: A. Jessup POSTER SESSION
           affiliation: one page abstracts of each appear in the proceedings
+    deadlines:
+      - milestone: submission
+        at: 1992-11-16
+        deliverable: paper
+      - milestone: notification
+        at: 1992-12-15
+      - milestone: camera-ready
+        at: 1993-01-15
+      - milestone: hotel
+        at: 1993-02-01
+      - milestone: registration
+        at: 1993-02-15
+        tier: early
   1994:
     title: 1994 Data Compression Conference
     when:
@@ -453,6 +485,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC1997Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/4456/proceeding
+      - type: source
+        label: Deadline source
+        url: https://conferences.visionbib.com/1997/index.html
     counts:
       submissions:
         breakdown:
@@ -513,6 +548,10 @@ editions:
           affiliation: UC San Diego
         - name: J. Ziv
           affiliation: Technion
+    deadlines:
+      - milestone: submission
+        at: 1996-11-15
+        deliverable: paper
   1998:
     title: 1998 Data Compression Conference
     when:
@@ -527,6 +566,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC1998Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/5483/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19980122073808id_/http://www.cs.brandeis.edu:80/~dcc/
     counts:
       submissions:
         breakdown:
@@ -595,6 +637,19 @@ editions:
           affiliation: UC San Diego
         - name: J. Ziv
           affiliation: Technion
+    deadlines:
+      - milestone: submission
+        at: 1997-11-14
+        deliverable: paper
+      - milestone: notification
+        at: 1997-12-19
+      - milestone: camera-ready
+        at: 1998-01-16
+      - milestone: registration
+        at: 1998-02-01
+        tier: early
+      - milestone: hotel
+        at: 1998-02-01
   1999:
     title: 1999 Data Compression Conference
     when:
@@ -608,6 +663,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC1999Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/6126/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19990302040216id_/http://www.cs.brandeis.edu:80/%7Edcc/
     counts:
       submissions:
         breakdown:
@@ -670,6 +728,22 @@ editions:
           affiliation: UC San Diego
         - name: J. Ziv
           affiliation: Technion
+    deadlines:
+      - milestone: submission
+        at: 1998-11-16
+        deliverable: paper
+      - milestone: notification
+        at: 1998-12-31
+        previous:
+          - at: 1998-12-16
+            reason: extended
+      - milestone: camera-ready
+        at: 1999-01-15
+      - milestone: registration
+        at: 1999-02-01
+        tier: early
+      - milestone: hotel
+        at: 1999-02-01
   2000:
     title: 2000 Data Compression Conference
     deadlines:
@@ -679,6 +753,11 @@ editions:
         at: 1999-12-29
       - milestone: camera-ready
         at: 2000-01-12
+      - milestone: registration
+        at: 2000-02-01
+        tier: early
+      - milestone: hotel
+        at: 2000-02-01
     when:
       start: 2000-03-28
       end: 2000-03-30
@@ -690,6 +769,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2000Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/6760/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20000302035448id_/http://www.cs.brandeis.edu/~dcc/index.html
     plenary:
       - name: Michael Gormish
         affiliation: Ricoh
@@ -755,6 +837,18 @@ editions:
     deadlines:
       - milestone: submission
         at: 2000-11-15
+      - milestone: notification
+        at: 2000-12-29
+        previous:
+          - at: 2000-12-24
+            reason: extended
+      - milestone: camera-ready
+        at: 2001-01-12
+      - milestone: registration
+        at: 2001-02-01
+        tier: early
+      - milestone: hotel
+        at: 2001-02-01
     when:
       start: 2001-03-27
       end: 2001-03-29
@@ -766,6 +860,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2001Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/7326/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20000816043743id_/http://www.cs.brandeis.edu:80/~dcc/
     title: 2001 Data Compression Conference
     plenary:
       - name: Wim Sweldens
@@ -836,6 +933,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2002Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/7840/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20020205220804id_/http://www.cs.brandeis.edu:80/~dcc/
     counts:
       submissions:
         breakdown:
@@ -886,6 +986,21 @@ editions:
           affiliation: U. Waikato
         - name: K. Zeger
           affiliation: U. California San Diego
+    deadlines:
+      - milestone: submission
+        at: 2001-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 2001-12-24
+      - milestone: camera-ready
+        at:
+          month: 2002-01
+          part: mid
+      - milestone: registration
+        at: 2002-02-01
+        tier: early
+      - milestone: hotel
+        at: 2002-02-01
   2003:
     title: 2003 Data Compression Conference
     when:
@@ -899,6 +1014,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2003Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/8491/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20030220232110id_/http://www.cs.brandeis.edu:80/~dcc/
     counts:
       submissions:
         breakdown:
@@ -945,6 +1063,21 @@ editions:
           affiliation: Hewlett-Packard
         - name: K. Zeger
           affiliation: U. California San Diego
+    deadlines:
+      - milestone: submission
+        at: 2002-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 2002-12-24
+      - milestone: camera-ready
+        at:
+          month: 2003-01
+          part: mid
+      - milestone: registration
+        at: 2003-02-01
+        tier: early
+      - milestone: hotel
+        at: 2003-02-01
   2004:
     title: 2004 Data Compression Conference
     when:
@@ -958,6 +1091,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2004Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/9014/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20031227113737id_/http://www.cs.brandeis.edu:80/~dcc/
     counts:
       submissions:
         breakdown:
@@ -1006,6 +1142,21 @@ editions:
           affiliation: Hewlett Packard
         - name: K. Zeger
           affiliation: U. California San Diego
+    deadlines:
+      - milestone: submission
+        at: 2003-11-14
+        deliverable: paper
+      - milestone: notification
+        at: 2003-12-24
+      - milestone: camera-ready
+        at:
+          month: 2004-01
+          part: early
+      - milestone: registration
+        at: 2004-02-01
+        tier: early
+      - milestone: hotel
+        at: 2004-02-01
   2005:
     title: 2005 Data Compression Conference
     when:
@@ -1019,6 +1170,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2005Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/9633/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20050124085139id_/http://www.cs.brandeis.edu:80/~dcc/
     counts:
       submissions:
         breakdown:
@@ -1064,6 +1218,19 @@ editions:
           affiliation: Brandeis U.
         - name: K. Zeger
           affiliation: U. California San Diego
+    deadlines:
+      - milestone: submission
+        at: 2004-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 2004-12-24
+      - milestone: camera-ready
+        at:
+          month: 2005-01
+          part: early
+      - milestone: registration
+        at: 2005-02-01
+        tier: early
   2006:
     title: 2006 Data Compression Conference
     when:
@@ -1077,6 +1244,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2006Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/10690/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20051124120209id_/http://www.cs.brandeis.edu:80/~dcc/
     counts:
       submissions:
         breakdown:
@@ -1131,6 +1301,19 @@ editions:
         - name: James A. Storer
           affiliation: Brandeis University
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2005-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 2005-12-24
+      - milestone: camera-ready
+        at:
+          month: 2006-01
+          part: early
+      - milestone: registration
+        at: 2006-02-01
+        tier: early
   2007:
     title: 2007 Data Compression Conference
     when:
@@ -1144,6 +1327,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2007Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/4148731/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20061205220006id_/http://www.cs.brandeis.edu:80/~dcc/
     counts:
       submissions:
         breakdown:
@@ -1199,6 +1385,19 @@ editions:
           affiliation: IBM Haifa Labs
         - name: Kenneth Zeger
           affiliation: University of California at San Diego
+    deadlines:
+      - milestone: submission
+        at: 2006-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 2006-12-24
+      - milestone: camera-ready
+        at:
+          month: 2007-01
+          part: early
+      - milestone: registration
+        at: 2007-02-01
+        tier: early
   2008:
     title: 2008 Data Compression Conference
     when:
@@ -1212,6 +1411,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2008Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/4483269/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20071020032128id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20071020032133id_/http://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -1271,6 +1476,19 @@ editions:
           affiliation: Stanford University
         - name: Ram Zamir
           affiliation: Tel Aviv University
+    deadlines:
+      - milestone: submission
+        at: 2007-11-12
+        deliverable: paper
+      - milestone: notification
+        at: 2007-12-24
+      - milestone: camera-ready
+        at:
+          month: 2008-01
+          part: early
+      - milestone: registration
+        at: 2008-02-01
+        tier: early
   2009:
     title: 2009 Data Compression Conference
     when:
@@ -1284,6 +1502,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2009Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/4976434/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20081211031004id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
     counts:
       submissions:
         breakdown:
@@ -1344,6 +1565,16 @@ editions:
         - name: James E. Fowler
           affiliation: Mississippi State University
           role: publicity chair
+    deadlines:
+      - milestone: submission
+        at: 2008-11-16T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2008-12-24
+      - milestone: camera-ready
+        at:
+          month: 2009-01
+          part: early
   2010:
     title: 2010 Data Compression Conference
     when:
@@ -1357,6 +1588,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2010Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/5453382/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20091119005657id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100123182820id_/http://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -1419,6 +1656,19 @@ editions:
           affiliation: Microsoft Research Asia
         - name: Ram Zamir
           affiliation: Tel Aviv University
+    deadlines:
+      - milestone: submission
+        at: 2009-11-20T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2009-12-24
+      - milestone: camera-ready
+        at:
+          month: 2010-01
+          part: early
+      - milestone: registration
+        at: 2010-02-01
+        tier: early
   2011:
     title: 2011 Data Compression Conference
     when:
@@ -1432,6 +1682,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2011Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/5749456/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100912141017id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100915024932id_/http://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -1496,6 +1752,24 @@ editions:
           affiliation: MIT
         - name: Feng Wu
           affiliation: Microsoft Research Asia
+    deadlines:
+      - milestone: submission
+        at: 2010-11-01T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at:
+          month: 2010-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2011-01
+          part: early
+      - milestone: registration
+        at: 2011-01-10
+        deliverable: paper
+      - milestone: registration
+        at: 2011-02-01
+        tier: early
   2012:
     title: 2012 Data Compression Conference
     when:
@@ -1509,6 +1783,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2012Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/6189093/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20111203150830id_/http://pages.cs.brandeis.edu/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20110907054640id_/http://pages.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -1573,6 +1853,27 @@ editions:
           affiliation: Massachusetts Institute of Technology
         - name: Feng Wu
           affiliation: Microsoft Research Asia
+    deadlines:
+      - milestone: submission
+        at: 2011-11-16T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2011-11-07T23:59:00-08:00
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2011-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2012-01
+          part: early
+      - milestone: registration
+        at: 2012-01-10
+        deliverable: paper
+      - milestone: registration
+        at: 2012-02-01
+        tier: early
   2013:
     title: 2013 Data Compression Conference
     when:
@@ -1586,6 +1887,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2013Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/6542297/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20121004233751id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20130131094856id_/http://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -1656,6 +1963,21 @@ editions:
           affiliation: Massachusetts Institute of Technology
         - name: Feng Wu
           affiliation: Microsoft Research Asia
+    deadlines:
+      - milestone: submission
+        at: 2012-11-05T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at:
+          month: 2012-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2013-01
+          part: early
+      - milestone: registration
+        at: 2013-01-11
+        deliverable: paper
   2014:
     title: 2014 Data Compression Conference
     when:
@@ -1669,6 +1991,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2014Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/6823819/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20131103071102id_/http://www.cs.brandeis.edu/~dcc/Call.html
     counts:
       submissions:
         breakdown:
@@ -1737,6 +2062,21 @@ editions:
           affiliation: University of Waterloo
         - name: Yan Ye
           affiliation: Interdigital, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2013-11-11T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2013-11-04T23:59:00-08:00
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2013-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2014-01
+          part: early
   2015:
     title: 2015 Data Compression Conference
     when:
@@ -1751,6 +2091,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2015Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/7147631/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20141125150849id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20150216042453id_/http://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -1829,6 +2175,24 @@ editions:
           affiliation: University of Waterloo
         - name: Yan Ye
           affiliation: Interdigital, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2014-11-10T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2014-11-03
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2014-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2015-01
+          part: early
+      - milestone: registration
+        at: 2015-01-24
+        deliverable: paper
   2016:
     title: 2016 Data Compression Conference
     when:
@@ -1843,6 +2207,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2016Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/7784493/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20151208053950id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20160130175257id_/http://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -1921,6 +2291,24 @@ editions:
           affiliation: University of Waterloo
         - name: Yan Ye
           affiliation: Interdigital, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2015-11-09T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2015-11-02
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2015-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2016-01
+          part: early
+      - milestone: registration
+        at: 2016-01-24
+        deliverable: paper
   2017:
     title: 2017 Data Compression Conference
     when:
@@ -1937,6 +2325,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2017Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/7921793/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20161105122106id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20170104231902id_/http://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -2011,6 +2405,21 @@ editions:
           affiliation: University of Waterloo
         - name: Yan Ye
           affiliation: Interdigital, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2016-11-08T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at:
+          month: 2016-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2017-01
+          part: early
+      - milestone: registration
+        at: 2017-01-17
+        deliverable: paper
   2018:
     title: 2018 Data Compression Conference
     when:
@@ -2024,6 +2433,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2018Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/8415925/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20171214023516id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20180213080652id_/http://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -2100,6 +2515,24 @@ editions:
           affiliation: University of Waterloo
         - name: Yan Ye
           affiliation: Interdigital, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2017-11-08T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2017-11-01
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2017-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2018-01
+          part: early
+      - milestone: registration
+        at: 2018-01-17
+        deliverable: paper
   2019:
     title: 2019 Data Compression Conference
     when:
@@ -2113,6 +2546,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2019Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/8701556/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20181121193047id_/http://www.cs.brandeis.edu:80/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20190124051155id_/http://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -2187,6 +2626,24 @@ editions:
           affiliation: University of Waterloo
         - name: Yan Ye
           affiliation: Alibaba Group
+    deadlines:
+      - milestone: submission
+        at: 2018-11-09T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2018-11-02
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2018-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2019-01
+          part: early
+      - milestone: registration
+        at: 2019-01-17
+        deliverable: paper
   2020:
     title: 2020 Data Compression Conference
     when:
@@ -2203,6 +2660,15 @@ editions:
         label: Archived organizer notice
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/9102212/proceeding
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2019/10/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20191020141313id_/https://www.cs.brandeis.edu/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20191020134024id_/https://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -2281,6 +2747,24 @@ editions:
           affiliation: Alibaba Group
         - name: Peng Yin
           affiliation: Dolby Laboratories, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2019-11-08T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2019-11-01
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2019-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2020-01
+          part: early
+      - milestone: registration
+        at: 2020-01-17
+        deliverable: paper
   2021:
     title: 2021 Data Compression Conference
     when:
@@ -2297,6 +2781,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2021Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/9418628/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20201028083446id_/https://www.cs.brandeis.edu/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20200712124637id_/https://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -2377,6 +2867,24 @@ editions:
           affiliation: Alibaba Group
         - name: Peng Yin
           affiliation: Dolby Laboratories, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2020-11-09T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2020-11-02T23:59:00-08:00
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2020-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2021-01
+          part: early
+      - milestone: registration
+        at: 2021-01-17
+        deliverable: paper
   2022:
     title: 2022 Data Compression Conference
     when:
@@ -2391,6 +2899,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2022Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/9810654/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20211028071028id_/https://www.cs.brandeis.edu/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20220107225758id_/https://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -2471,6 +2985,24 @@ editions:
           affiliation: Alibaba Group
         - name: Peng Yin
           affiliation: Dolby Laboratories, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2021-11-08T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2021-11-01
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2021-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2022-01
+          part: early
+      - milestone: registration
+        at: 2022-01-15
+        deliverable: paper
   2023:
     title: 2023 Data Compression Conference
     when:
@@ -2485,6 +3017,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2023Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/10125292/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20221221101219id_/https://www.cs.brandeis.edu/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20221221101219id_/https://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -2565,6 +3103,24 @@ editions:
           affiliation: Alibaba Group
         - name: Peng Yin
           affiliation: Dolby Laboratories, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2022-11-08T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2022-11-01T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2022-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2023-01
+          part: early
+      - milestone: registration
+        at: 2023-01-15
+        deliverable: paper
   2024:
     title: 2024 Data Compression Conference
     when:
@@ -2578,6 +3134,12 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2024Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/10533696/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20240511111834id_/https://www.cs.brandeis.edu/~dcc/Call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20240511111831id_/https://www.cs.brandeis.edu/~dcc/Registration.html
     counts:
       submissions:
         breakdown:
@@ -2661,6 +3223,24 @@ editions:
           affiliation: Bytedance Inc.
         - name: Peng Yin
           affiliation: Dolby Laboratories, Inc.
+    deadlines:
+      - milestone: submission
+        at: 2023-11-08T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2023-11-01T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2023-12
+          part: late
+      - milestone: camera-ready
+        at:
+          month: 2024-01
+          part: early
+      - milestone: registration
+        at: 2024-01-15
+        deliverable: paper
   2025:
     title: 2025 Data Compression Conference
     when:
@@ -2674,6 +3254,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2025Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/10992313/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20241122021333id_/https://datacompressionconference.org/important-dates/
     counts:
       submissions:
         breakdown:
@@ -2763,6 +3346,20 @@ editions:
           affiliation: Dolby Laboratories, Inc.
         - name: Igor Zavadskyi
           affiliation: National University of Kyiv
+    deadlines:
+      - milestone: submission
+        at: 2024-10-11T23:59:00-07:00
+        deliverable: paper
+        previous:
+          - at: 2024-10-04T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at: 2024-11-24
+      - milestone: registration
+        at: 2024-12-11
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2024-12-11
   2026:
     title: 2026 Data Compression Conference
     when:
@@ -2776,6 +3373,9 @@ editions:
         url: https://datacompressionconference.org/Programs/DCC2026Program.pdf
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/11510255/proceeding
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20250731025053id_/https://datacompressionconference.org/important-dates/
     counts:
       submissions:
         breakdown:
@@ -2865,6 +3465,17 @@ editions:
           affiliation: Dolby Laboratories, Inc.
         - name: Igor Zavadskyi
           affiliation: National U. of Kyiv
+    deadlines:
+      - milestone: submission
+        at: 2025-10-03
+        deliverable: paper
+      - milestone: notification
+        at: 2025-11-23
+      - milestone: registration
+        at: 2025-12-10
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2025-12-10
   2027:
     title: 2027 Data Compression Conference
     when:
@@ -2885,16 +3496,27 @@ editions:
         label: Program committee
     deadlines:
       - milestone: submission
-        at: 2026-10-09
+        at: 2026-10-09T23:59:00-07:00
         previous:
-          - at: 2026-10-02
+          - at: 2026-10-02T23:59:00-07:00
             reason: extended
+        deliverable: paper
+        reference: https://datacompressionconference.org/call-for-papers/
       - milestone: notification
         at: 2026-11-22
       - milestone: registration
         at: 2026-12-11
         notes:
           - Author registration
+        previous:
+          - at: 2026-12-09
+            reason: extended
+        reference: https://datacompressionconference.org/important-dates/
+      - milestone: camera-ready
+        status: postponed
+        previous:
+          - at: 2026-12-09
+            reason: postponed
     committees:
       program:
         - name: Joan Serra-Sagristà

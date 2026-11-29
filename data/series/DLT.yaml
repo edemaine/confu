@@ -214,6 +214,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-45007-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20031120130001id_/http://www.inf.u-szeged.hu/kutatas/konferenciak/dlt03/dlt03cfp.html
     counts:
       submissions:
         overall:
@@ -251,6 +254,14 @@ editions:
           affiliation: Aachen
         - name: Sheng Yu
           affiliation: London, ON, Canada
+    deadlines:
+      - milestone: submission
+        at: 2003-02-24
+        deliverable: paper
+      - milestone: notification
+        at: 2003-03-24
+      - milestone: camera-ready
+        at: 2003-04-14
   2004:
     title: 8th International Conference on Developments in Language Theory
     location: Auckland, New Zealand
@@ -333,6 +344,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-31682-4/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20060219181320id_/http://www.math.unipa.it/~dlt05/call.html
     counts:
       submissions:
         overall:
@@ -374,6 +388,17 @@ editions:
           affiliation: Aachen
         - name: T. Yokomori
           affiliation: Tokyo
+    deadlines:
+      - milestone: submission
+        at: 2005-02-27
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2005-04-11
+      - milestone: notification
+        status: postponed
+        previous:
+          - at: 2005-03-21
+            reason: postponed
   2006:
     title: 10th International Conference on Developments in Language Theory
     location: Santa Barbara, California, USA
@@ -519,6 +544,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-85780-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20080421114820id_/http://www.cc.kyoto-su.ac.jp/conference/dlt2008/dlt2008.html
     counts:
       submissions:
         overall:
@@ -571,6 +599,14 @@ editions:
           affiliation: London, Canada
         - name: Mikhail Volkov
           affiliation: Ekaterinburg, Russia
+    deadlines:
+      - milestone: submission
+        at: 2008-04-23
+        deliverable: paper
+      - milestone: notification
+        at: 2008-05-30
+      - milestone: camera-ready
+        at: 2008-06-15
   2009:
     title: 13th International Conference on Developments in Language Theory
     location: Stuttgart, Germany
@@ -650,6 +686,9 @@ editions:
       - type: source
         url: https://eatcs.org/beatcs/index.php/beatcs/article/download/164/159
         label: Contemporaneous conference report
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100506042625id_/http://www.csd.uwo.ca/DLT2010/
     counts:
       submissions:
         acceptedAs:
@@ -714,6 +753,20 @@ editions:
         - name: Shinnosuke Seki
         - name: Sheng Yu
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2010-03-26
+        deliverable: paper
+        previous:
+          - at: 2010-03-20
+            reason: extended
+      - milestone: notification
+        at: 2010-04-26
+        previous:
+          - at: 2010-04-20
+            reason: extended
+      - milestone: camera-ready
+        at: 2010-05-10
   2011:
     title: 15th International Conference on Developments in Language Theory
     location: Milan, Italy
@@ -731,6 +784,9 @@ editions:
       - type: source
         url: https://eatcs.org/beatcs/index.php/beatcs/article/download/105/100
         label: Contemporaneous conference report
+      - type: source
+        label: Deadline source
+        url: https://resources.illc.uva.nl/LogicList/newsitem.php?id=4328
     counts:
       submissions:
         acceptedAs:
@@ -781,6 +837,14 @@ editions:
           affiliation: Taipei, Taiwan
         - name: Takashi Yokomori
           affiliation: Tokyo, Japan
+    deadlines:
+      - milestone: submission
+        at: 2011-02-21
+        deliverable: paper
+      - milestone: notification
+        at: 2011-04-02
+      - milestone: camera-ready
+        at: 2011-04-18
   2012:
     title: 16th International Conference on Developments in Language Theory
     location: Taipei, Taiwan
@@ -880,6 +944,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://dlt2013.sciencesconf.org/resource/page/id/5.html
+      - type: source
+        label: Deadline source
+        url: https://dlt2013.sciencesconf.org/resource/page/id/7.html
     counts:
       submissions:
         overall:
@@ -926,10 +993,21 @@ editions:
         - name: Zoltán Ésik
           affiliation: University of Szeged, Hungary
     deadlines:
+      - milestone: submission
+        at: 2013-01-22
+        deliverable: paper
+        previous:
+          - at: 2013-01-15
+            reason: extended
       - milestone: notification
         at: 2013-03-04
       - milestone: camera-ready
         at: 2013-03-15
+      - milestone: registration
+        at: 2013-05-15
+        tier: early
+      - milestone: registration
+        at: 2013-06-13
   2014:
     title: 18th International Conference on Developments in Language Theory
     location: Ekaterinburg, Russia
@@ -996,6 +1074,12 @@ editions:
         - name: Hsu-Chun Yen
           affiliation: National Taiwan University, Taiwan
     deadlines:
+      - milestone: submission
+        at: 2014-03-31
+        deliverable: paper
+        previous:
+          - at: 2014-03-17
+            reason: extended
       - milestone: notification
         at: 2014-04-28
       - milestone: camera-ready
@@ -1058,6 +1142,14 @@ editions:
           affiliation: Ural Federal University, Russia
         - name: Hsu-Chun Yen
           affiliation: National Taiwan University, Taiwan
+    deadlines:
+      - milestone: submission
+        at: 2015-03-23
+        deliverable: paper
+      - milestone: notification
+        at: 2015-04-27
+      - milestone: camera-ready
+        at: 2015-05-11
   2016:
     title: 20th International Conference on Developments in Language Theory
     location: Montréal, Canada
@@ -1072,6 +1164,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-53132-7/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20170319092729id_/http://dlt2016.lacim.uqam.ca//en/registration.html
     counts:
       submissions:
         overall:
@@ -1155,6 +1250,23 @@ editions:
           affiliation: University of Palermo, Italy
         - name: Grzegorz Rozenberg
           affiliation: Leiden Institute of Advanced Computer Science,
+    deadlines:
+      - milestone: submission
+        at: 2016-04-29
+        deliverable: paper
+        previous:
+          - at: 2016-04-15
+            reason: extended
+      - milestone: notification
+        at: 2016-06-01
+        previous:
+          - at: 2016-05-23
+            reason: extended
+      - milestone: camera-ready
+        at: 2016-06-15
+        previous:
+          - at: 2016-06-13
+            reason: extended
   2017:
     title: 21st International Conference on Developments in Language Theory
     location: Liège, Belgium
@@ -1169,6 +1281,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-62809-7/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20170317144724id_/http://www.cant.ulg.ac.be/dlt/registration.html
     counts:
       submissions:
         overall:
@@ -1269,6 +1384,17 @@ editions:
           affiliation: Ural Federal University, Russia
         - name: Takashi Yokomori
           affiliation: Waseda University, Japan
+    deadlines:
+      - milestone: submission
+        at: 2017-03-29
+        deliverable: paper
+      - milestone: notification
+        at: 2017-05-02
+      - milestone: camera-ready
+        at: 2017-05-29
+      - milestone: registration
+        at: 2017-06-15
+        tier: early
   2018:
     title: 22nd International Conference on Developments in Language Theory
     location: Tokyo, Japan
@@ -1283,6 +1409,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-98654-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://eatcs.org/index.php/component/content/article/1-news/2674-dlt-2018-call-for-papers
     counts:
       submissions:
         breakdown:
@@ -1402,6 +1531,14 @@ editions:
           affiliation: Ural Federal University, Russia
         - name: Takashi Yokomori
           affiliation: Waseda University, Japan
+    deadlines:
+      - milestone: submission
+        at: 2018-04-30
+        deliverable: paper
+      - milestone: notification
+        at: 2018-06-01
+      - milestone: camera-ready
+        at: 2018-06-20
   2019:
     title: 23rd International Conference on Developments in Language Theory
     location: Warsaw, Poland
@@ -1524,6 +1661,17 @@ editions:
           affiliation: Ural Federal University, Ekaterinburg, Russia
         - name: Takashi Yokomori
           affiliation: Waseda University, Tokyo, Japan
+    deadlines:
+      - milestone: submission-registration
+        at: 2019-03-10T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2019-03-22T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-05-10
+      - milestone: camera-ready
+        at: 2019-05-20
   2020:
     title: 24th International Conference on Developments in Language Theory
     location: Tampa, Florida, USA
@@ -1537,6 +1685,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-48516-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210413204602id_/https://www.usf.edu/arts-sciences/conferences/dlt2020/call-for-papers.aspx
     counts:
       submissions:
         overall:
@@ -1641,6 +1792,14 @@ editions:
           affiliation: Leiden University, The Netherlands
         - name: Arto Salomaa
           affiliation: University of Turku, Finland
+    deadlines:
+      - milestone: submission
+        at: 2020-01-17
+        deliverable: paper
+      - milestone: notification
+        at: 2020-02-28
+      - milestone: camera-ready
+        at: 2020-03-15
   2021:
     title: 25th International Conference on Developments in Language Theory
     location: Porto, Portugal
@@ -1773,6 +1932,12 @@ editions:
         - name: Takashi Yokomori
           affiliation: Waseda University, Tokyo, Japan
     deadlines:
+      - milestone: submission
+        at: 2021-04-23T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2021-04-11T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2021-05-24
       - milestone: camera-ready
@@ -1793,6 +1958,12 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-05578-2/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.usf.edu/arts-sciences/departments/mathematics-statistics/research/conferences/dlt2022/call-for-papers.aspx
+      - type: source
+        label: Deadline source
+        url: https://www.usf.edu/arts-sciences/departments/mathematics-statistics/research/conferences/dlt2022/registration.aspx
     counts:
       submissions:
         overall:
@@ -1875,6 +2046,20 @@ editions:
           affiliation: Ural Federal University, Russia
         - name: Takashi Yokomori
           affiliation: Waseda University, Japan
+    deadlines:
+      - milestone: submission-registration
+        at: 2022-01-22
+        deliverable: abstract
+      - milestone: submission
+        at: 2022-01-29
+        deliverable: paper
+      - milestone: notification
+        at: 2022-02-28
+      - milestone: camera-ready
+        at: 2022-03-15
+      - milestone: registration
+        at: 2022-04-18
+        tier: early
   2023:
     title: 27th International Conference on Developments in Language Theory
     location: Umeå, Sweden
@@ -1889,6 +2074,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-33264-7/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://dltwords2023.cs.umu.se/index.php/dlt.html
     counts:
       submissions:
         overall:
@@ -1969,6 +2157,17 @@ editions:
           affiliation: Leiden University, Netherlands
         - name: Arto Salomaa
           affiliation: University of Turku, Finland
+    deadlines:
+      - milestone: submission-registration
+        at: 2023-02-19
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-02-26
+        deliverable: paper
+      - milestone: notification
+        at: 2023-04-01
+      - milestone: camera-ready
+        at: 2023-04-10
   2024:
     title: 28th International Conference on Developments in Language Theory
     location: Göttingen, Germany
@@ -1983,6 +2182,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-66159-4/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://events.gwdg.de/event/576/
     counts:
       submissions:
         overall:
@@ -2034,6 +2236,25 @@ editions:
           affiliation: Université de Liège, Belgium
         - name: Georg Zetzsche
           affiliation: Max Planck Institute for Software Systems, Kaiserslautern, Germany
+    deadlines:
+      - milestone: submission
+        at: 2024-03-22T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-05-08
+        previous:
+          - at: 2024-05-03
+            reason: extended
+      - milestone: camera-ready
+        at: 2024-05-17
+      - milestone: submission
+        at: 2024-07-12
+        deliverable: abstract
+        tracks:
+          - Informal presentations
+      - milestone: registration
+        at: 2024-07-20
+        tier: early
   2025:
     title: 29th International Conference on Developments in Language Theory
     location: Seoul, South Korea
@@ -2048,6 +2269,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-032-01475-7/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://cida.uos.ac.kr/dlt2025/dates/
     counts:
       submissions:
         overall:
@@ -2099,6 +2323,25 @@ editions:
           affiliation: Justus-Liebig-Universität Gieß en, Germany
         - name: Hsu-Chun Yen
           affiliation: National Taiwan University, Taiwan
+    deadlines:
+      - milestone: submission
+        at: 2025-04-14
+        deliverable: paper
+        previous:
+          - at: 2025-03-31
+            reason: extended
+      - milestone: notification
+        at: 2025-05-20
+      - milestone: camera-ready
+        at: 2025-06-07
+      - milestone: registration
+        at: 2025-07-18
+        tier: early
+      - milestone: submission
+        at: 2025-08-10
+        deliverable: abstract
+        tracks:
+          - Informal presentations
   2026:
     title: 30th International Conference on Developments in Language Theory
     location: Rouen, France
@@ -2202,6 +2445,26 @@ editions:
           affiliation: University of Electro-Communications, Japan
         - name: Mikhail Volkov
           affiliation: Ural Federal University, Russia
+    deadlines:
+      - milestone: submission
+        at: 2026-03-13
+        deliverable: paper
+        previous:
+          - at: 2026-03-06
+            reason: extended
+      - milestone: notification
+        at: 2026-04-10
+        previous:
+          - at: 2026-04-03
+            reason: extended
+      - milestone: camera-ready
+        at: 2026-04-15
+      - milestone: registration
+        at: 2026-06-01
+        tier: early
+      - milestone: registration
+        at: 2026-07-03
+        tier: late
   2027:
     title: 31st International Conference on Developments in Language Theory
     location: University of Saskatchewan, Saskatoon, Saskatchewan, Canada

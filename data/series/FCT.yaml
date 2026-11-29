@@ -254,12 +254,25 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-44770-2/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://lics.siglog.org/newsletters/19.html
+      - type: source
+        label: Deadline source
+        url: https://lics.siglog.org/newsletters/26.html
     counts:
       submissions:
         overall:
           accepted: 32
         acceptedAs:
           short: 32
+    deadlines:
+      - milestone: submission
+        at: 1994-12-19
+        deliverable: paper
+      - milestone: registration
+        at: 1995-06-30
+        tier: early
   1997:
     when:
       start: 1997-09-01
@@ -453,6 +466,12 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-31873-6/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://resources.illc.uva.nl/LogicList/newsitem.php?id=785
+      - type: source
+        label: Deadline source
+        url: https://resources.illc.uva.nl/LogicList/newsitem.php?id=1045
     counts:
       submissions:
         overall:
@@ -472,6 +491,17 @@ editions:
         - name: Amnon Ta-Shma
         - name: Jan Arne Telle
         - name: Thomas Wilke
+    deadlines:
+      - milestone: submission
+        at: 2005-03-07
+        deliverable: paper
+      - milestone: notification
+        at: 2005-05-09
+      - milestone: camera-ready
+        at: 2005-05-31
+      - milestone: registration
+        at: 2005-07-06
+        tier: early
   2007:
     when:
       start: 2007-08-27
@@ -486,6 +516,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-74240-1/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ercim-news.ercim.eu/images/stories/EN68/EN68.pdf
     counts:
       submissions:
         overall:
@@ -521,6 +554,14 @@ editions:
         - name: Howard Straubing
         - name: György Turán
         - name: Thomas Wilke
+    deadlines:
+      - milestone: submission
+        at: 2007-03-05
+        deliverable: paper
+      - milestone: notification
+        at: 2007-04-20
+      - milestone: camera-ready
+        at: 2007-05-20
   2009:
     when:
       start: 2009-09-02
@@ -535,6 +576,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-03409-1/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://resources.illc.uva.nl/LogicList/newsitem.php?id=3147
     counts:
       submissions:
         overall:
@@ -567,6 +611,14 @@ editions:
         - name: Stephan Waack
         - name: Igor Walukiewicz
         - name: Thomas Zeugmann
+    deadlines:
+      - milestone: submission
+        at: 2009-04-09
+        deliverable: paper
+      - milestone: notification
+        at: 2009-05-15
+      - milestone: camera-ready
+        at: 2009-05-22
   2011:
     when:
       start: 2011-08-22
@@ -581,6 +633,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-22953-4/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://lics.siglog.org/newsletters/130.html
     counts:
       submissions:
         overall:
@@ -608,6 +663,14 @@ editions:
         - name: Gerhard Woeginger
         - name: David R. Wood
         - name: Wang Yi
+    deadlines:
+      - milestone: submission
+        at: 2011-04-05
+        deliverable: paper
+      - milestone: notification
+        at: 2011-06-06
+      - milestone: camera-ready
+        at: 2011-06-17
   2013:
     when:
       start: 2013-08-19
@@ -622,6 +685,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-40164-0/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://fct2013.csc.liv.ac.uk/cfp.html
     counts:
       submissions:
         overall:
@@ -647,6 +713,14 @@ editions:
         - name: Philippe Schnoebelen
         - name: Iain Stewart
         - name: Frank Wolter
+    deadlines:
+      - milestone: submission
+        at: 2013-04-23
+        deliverable: paper
+      - milestone: notification
+        at: 2013-05-31
+      - milestone: camera-ready
+        at: 2013-06-10
   2015:
     when:
       start: 2015-08-17
@@ -661,6 +735,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-22177-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://lics.siglog.org/newsletters/169.html
     counts:
       submissions:
         overall:
@@ -698,6 +775,12 @@ editions:
         - name: Wojciech Szpankowski
         - name: Igor Walukiewicz
         - name: Paweł Żyliński
+    deadlines:
+      - milestone: submission
+        at: 2015-04-25
+        deliverable: paper
+      - milestone: notification
+        at: 2015-06-04
   2017:
     when:
       start: 2017-09-11
@@ -712,6 +795,12 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-662-55751-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://fct2017.labri.fr/cfp.html
+      - type: source
+        label: Deadline source
+        url: https://fct2017.labri.fr/register.html
     counts:
       submissions:
         overall:
@@ -766,6 +855,20 @@ editions:
         - name: Gerhard Woeginger
         - name: Marc Zeitoun
           role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2017-05-01T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-05-08T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-06-16
+      - milestone: camera-ready
+        at: 2017-06-28
+      - milestone: registration
+        at: 2017-07-16
+        tier: early
   2019:
     when:
       start: 2019-08-12
@@ -780,6 +883,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-25027-0/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.conferences-computer.science/fct/2019/cfp/FCT-2019.txt
     counts:
       submissions:
         overall:
@@ -810,6 +916,17 @@ editions:
         - name: Jeffrey Shallit
         - name: Jesper Larsson Träff
         - name: Peter Widmayer
+    deadlines:
+      - milestone: submission-registration
+        at: 2019-03-31T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2019-04-07T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-05-19
+      - milestone: camera-ready
+        at: 2019-06-02
   2021:
     when:
       start: 2021-09-12
@@ -826,6 +943,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-86593-1/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.corelab.ntua.gr/fct2021/
     counts:
       submissions:
         overall:
@@ -868,6 +988,26 @@ editions:
         - name: Vorapong Suppakitpaisarn
         - name: Nikos Tzevelekos
         - name: Guochuan Zhang
+    deadlines:
+      - milestone: submission-registration
+        at: 2021-05-16T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2021-05-09T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2021-05-23T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2021-05-16T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2021-06-28
+      - milestone: camera-ready
+        at: 2021-07-11
+        previous:
+          - at: 2021-07-06
+            reason: extended
   2023:
     when:
       start: 2023-09-18
@@ -882,6 +1022,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-43587-4/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.uni-trier.de/en/universitaet/fachbereiche-faecher/fachbereich-iv/faecher/informatikwissenschaften/professuren/theoretische-informatik/research/conferences-and-workshops/fct-2023
     counts:
       submissions:
         overall:
@@ -926,6 +1069,17 @@ editions:
         - name: Boting Yang
         - name: Guochuan Zhang
         - name: Binhai Zhu
+    deadlines:
+      - milestone: submission-registration
+        at: 2023-05-26T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-06-01T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2023-07-17
+      - milestone: camera-ready
+        at: 2023-07-24T23:59:00-12:00
   2025:
     when:
       start: 2025-09-15
@@ -940,6 +1094,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-032-04700-7/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://fct2025.cs.uni.wroc.pl/home
     counts:
       submissions:
         overall:
@@ -981,3 +1138,14 @@ editions:
         - name: Armin Weiß
         - name: Andreas Wiese
         - name: Dominik Wojtczak
+    deadlines:
+      - milestone: submission
+        at: 2025-05-06T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-06-30T23:59:00-12:00
+      - milestone: camera-ready
+        at: 2025-07-14T23:59:00-12:00
+      - milestone: registration
+        at: 2025-08-17T23:59:00-12:00
+        tier: early
