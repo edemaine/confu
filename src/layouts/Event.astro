@@ -7,9 +7,10 @@ import { humanEdition } from '../lib/format.civet';
 import { seriesUpdateDates } from '../lib/series-history.civet';
 
 const {series, edition} = Astro.props;
+const pageUrl = new URL(edition?.href ?? series.href, Astro.site ?? Astro.url).href;
 ---
 <Site title={edition ? humanEdition(edition) : series.acronym}>
-  <EventHeader series={series} edition={edition} updatedOn={seriesUpdateDates.get(series.sourcePath)} />
+  <EventHeader series={series} edition={edition} updatedOn={seriesUpdateDates.get(series.sourcePath)} pageUrl={pageUrl} />
   <slot />
   <EventLocationMap series={series} edition={edition} />
   <EventHistory series={series} edition={edition} />

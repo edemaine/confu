@@ -2,9 +2,13 @@
 import {For, Show} from 'solid-js'
 import {calendarDate, humanEdition} from '../lib/format.civet'
 
-export default function EventHeader({series, edition, updatedOn})
+export default function EventHeader({series, edition, updatedOn, pageUrl})
   source := series.sourcePath.split('/').map(encodeURIComponent).join('/')
   repository := 'https://github.com/edemaine/confu'
+  report := new URLSearchParams({
+    title: `[${edition ? humanEdition(edition) : series.acronym}] `
+    body: `Confu page: ${pageUrl}\n\n**What should change?**\n\n\n**Source link, if available**\n\n`
+  })
   <>
     <header class="event-heading">
       <div class="event-title"><h1>{series.acronym}</h1><span>{series.title}</span></div>
@@ -12,6 +16,7 @@ export default function EventHeader({series, edition, updatedOn})
         <a class="control" href={`${repository}/commits/main/${source}`} title={updatedOn ? `Series data last updated ${calendarDate(updatedOn)}` : undefined}>History</a>
         <a class="control" href={`${repository}/blob/main/${source}`} title="View the YAML data file on GitHub">Raw</a>
         <a class="control" href={`${repository}/edit/main/${source}`} title="Edit the YAML data file on GitHub">Edit</a>
+        <a class="control" href={`${repository}/issues/new?${report}`} title="Report a data issue on GitHub">Report</a>
       </nav>
     </header>
     <Show when={series.notes?.length}>
