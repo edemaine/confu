@@ -6,7 +6,7 @@ confu is a conference agenda and historical archive. It should make upcoming dea
 
 - Use a GitHub repository as the source of truth for approved data, with one YAML file per series. Validate changes in CI and publish from the approved data branch. Generate JSON indexes, HTML, and calendar feeds during the build.
 - Use Astro and Solid, with application code, components, validation, migration, and build logic written in Civet. Keep `.astro` templates small and use them for route wiring and directives. The existing Astro + Civet + Solid approach is sufficient for the first release.
-- Build the static site first. Accept direct GitHub PRs initially, then add a hosted submission function that validates a form and opens a PR. The public site can continue to serve static files when the form is added.
+- Accept data edits through GitHub pull requests and reports through GitHub issues. A hosted submission form could validate common edits and open pull requests while the public site continues to serve static files.
 - Use one date index for Timeline, Calendar, and future calendar feeds. Include upcoming and recent dates in the initial pages and fetch the full history when users search the Timeline or browse older dates. Measure build time, initial download, and browser filtering with the imported corpus and a larger fixture before deciding whether to split the indexes further.
 
 The legacy CGI already caches parsed data. The proposed speed improvement comes from serving prebuilt pages and indexes and doing filtering and plotting in the browser. The local source has about 1,055 records. A managed database could become useful for private moderation, high edit concurrency, or live queries, and static publishing would still be an option.
@@ -41,7 +41,7 @@ A renamed conference shares one series with its earlier editions. For example, I
 
 Acronyms can be shared by unrelated series. For a hypothetical collision, `ISSAC (ALGORITHMS)` and `ISSAC (ALGEBRA)` can use `/ISSAC-ALGORITHMS/` and `/ISSAC-ALGEBRA/` while both display **ISSAC** normally. `/ISSAC` can show **ISSAC (algorithms)** and **ISSAC (algebra)** with full titles for disambiguation. Use a disambiguation page when an acronym matches several series, and preserve a known historical destination for existing edition links.
 
-Use YAML 1.2 core parsing with string mapping keys. Write ordinary year keys, numeric edition references, and ISO dates without quotes. Normalize edition references in relationships and changelogs to the same strings used for edition keys. Validate dates, unique keys, references, and canonical paths. Keep the file order and formatting predictable so changing one edition produces a small diff. The example below shows the preferred shape with illustrative values.
+Use YAML 1.2 core parsing with string mapping keys. Write ordinary year keys, numeric edition references, and ISO dates without quotes. Normalize edition references in relationships to the same strings used for edition keys. Validate dates, unique keys, references, and canonical paths. Keep the file order and formatting predictable so changing one edition produces a small diff. The example below shows the preferred shape with illustrative values.
 
 ```yaml
 id: IPEC
@@ -89,12 +89,6 @@ editions:
         rates:
           - {audience: student, tier: early, amount: '90.00'}
           - {audience: regular, tier: early, amount: '180.00'}
-
-changelog:
-  - pr: 58
-    by: alice
-    summary: Extend the theory paper deadline to May 24
-    editions: [2027]
 ```
 
 ### Umbrella events and other relationships
@@ -151,17 +145,13 @@ Group fees with their currency and store decimal amounts as strings. Currency ca
 
 ConfSearch is a useful reference for its ability to compare dates across conferences. Its live `theory` results mixed 2026 and older listings in the sample checked, and the timeline ran past a 1280-pixel viewport. That supports an agenda-first design with the timeline as an alternate view. The MIT-licensed 2024 ETH rewrite is public. The live site's API looks like the 2022 version, and the license for that particular deployment remains unverified. [Live ConfSearch results](https://confsearch.ethz.ch/?query=theory) · [2022 project report](https://pub.tik.ee.ethz.ch/students/2022-FS/BA-2022-02.pdf) · [2024 source](https://github.com/samuelbohl/confsearch)
 
-## Submissions, review, and changelog
+## Data history, submissions, and review
 
-Use the PR title as the public summary. The suggested title format is `[CCCG] Extend the paper deadline to May 24`. Strip a recognized leading series label for the changelog. Use the GitHub PR author's username for direct contributions. A future form-created PR can carry the submitter's chosen credit when the app opens the PR under a bot account. The review flow is the same for new editions and corrections. Merge is the point of approval.
+GitHub's per-file commit history serves as the public record of changes. **History** links to the series file's commits on `main`, and its tooltip shows the date of the latest commit that touched that file. Because every edition shares the same file, the link and date cover the entire series, including formatting and bulk edits. The build reads the date from Git. **Raw** opens the file in GitHub's YAML viewer.
 
-Keep one **changelog in each series YAML**, with one entry per PR that substantively changes that series. Determine affected editions from the parsed YAML diff, independent of the PR title and formatting changes. Record the list once. A PR touching several series gets one entry in each series file with the same PR number. Omit `editions` for changes confined to shared series metadata. The series page shows the full changelog. Edition pages can link to it or show entries relevant to their edition. CFP references document where a fact comes from. The changelog credits who brought the change to confu.
+**Edit** opens the series file in GitHub's editor. Contributors can open a pull request for new editions or corrections. Use a descriptive title, such as `[CCCG] Extend the paper deadline to May 24`, and give a source for new facts when available. CI checks the proposed data and builds the site. Merge is the point of approval.
 
-Include an unchecked `- [ ] Skip series changelogs for this PR` checkbox in the PR template. For bulk reviews, migrations, or mechanical edits, check it to skip changelog entries for every series touched by that PR. The PR still goes through normal validation and review, and its data publishes normally. The publisher applies the checkbox during merge processing and scheduled catch-up so an intentional omission stays out of later changelogs.
-
-Let PRs merge normally and run one changelog writer and publisher at a time. Put merge-triggered and scheduled builds in the same GitHub Actions concurrency group with `queue: max`. Each run reads the current data branch, adds any missing changelog entries for merges since the last published revision, and commits them together. Use PR numbers to skip entries already recorded. If another PR merges before the bot pushes, retry from the new branch tip with a normal push. Publish from the resulting commit so the data and its changelog go live together. [GitHub Actions concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency#example-queueing-multiple-pending-runs)
-
-For pending changes, publish a small `pending.json` by reading open PRs and comparing their proposed YAML with their base. A series or edition page can fetch that index and show labeled proposals with PR links. Refresh on PR open, update, and close, and reconcile on a schedule. Keep proposals out of the approved agenda and calendar feeds. A preview per PR is useful when two proposals make different changes to the same deadline.
+**Report** opens a GitHub issue draft. The title starts with the series or edition, and the body links back to the Confu page and asks what should change and for a source link if available. The reporter reviews and submits the draft on GitHub.
 
 ## Publication and calendar subscriptions
 
@@ -176,7 +166,7 @@ Calendar UIDs are shared across feeds and downloads. They derive from the series
 1. Use the CGI's current indented `data/events` as the migration source. The older YAML and Meteor exports can cross-check tricky records. Write the importer and validator in Civet. Drop personal tags such as `attended` and apply the reviewed event exclusions in the importer. Preserve dangling links as edition references and list them separately in the import report. Flag ambiguous dates, links, and fields that need a decision.
 2. Keep the reviewed series YAML in `data/series/` and make subsequent edits through PRs to those files. Check inferred memberships, especially renames with recurring acronyms or ambiguous successor links. Test IWPEC/IPEC, the JCDCG variants, multiple deadline extensions, incomplete count breakdowns, and old URLs and anchors.
 3. Build the static agenda, archive, series and edition pages, topic preferences, and initial feeds. Check that generated data excludes personal tags and that mobile browsing, date filtering, and calendar subscriptions work.
-4. Add the hosted form after the core site works. Pending PR summaries can be added independently and can work with direct GitHub PRs.
+4. Use GitHub to accept edits and reports. Use contributor feedback to decide which tasks would benefit from a submission form.
 
 ### Testing the legacy import
 
@@ -191,8 +181,6 @@ The importer treats explicit standard and daylight abbreviations as fixed offset
 
 ## Open questions
 
-- **Changelog publishing.** Configure write access for the publishing bot on the protected data branch. Decide how to represent a mixed change to both the series and specific editions. The first automation should test retries and renames.
 - **Initial topic vocabulary.** Which categories should be top-level, where should Geometry sit, and which legacy labels should be merged or retired? Review representative records before bulk retagging.
 - **Calendar scope and compatibility.** Which feeds should launch, and is arbitrary topic selection a launch requirement for subscriptions? Check legacy feed URLs and UIDs and test the handling of unknown-zone deadlines in calendar clients.
-- **Pending visibility.** Decide whether all open proposals should be visible on confu.org or whether the public list should include only proposals marked ready for review. Decide whether unapproved new editions should appear in a separate pending list at launch.
 - **Schema edge cases.** Test one-offs, multiple editions per year, repeated milestones, mixed-currency fees, and overlapping statistics on a representative import before fixing the schema. The sample gives the intended shape, and the import should identify where extra fields or preserved notes are needed.

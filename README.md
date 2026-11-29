@@ -10,6 +10,8 @@ Confu is a rewrite of Erik Demaine’s List of Events. Read more [about Confu](h
 - **[Calendar](https://confu.org/calendar/)** shows the same dates one month at a time. Clicking a date in Timeline or on an event page opens it in Calendar.
 - **[Events](https://confu.org/events/)** lists series alphabetically. Open a series and choose a year for dates, venues, calls for papers, proceedings, committees, and plenary speakers where available. Series pages also show venue maps and plots of paper counts, acceptance rates, and registration counts when the data supports them.
 
+The header on each series and edition page links to GitHub. **History** shows changes to the series data file, and hovering over it gives the date of the latest change. **Raw** opens the YAML file. **Edit** opens GitHub’s editor so you can propose a change in a pull request. **Report** opens an issue draft with the series or edition and a link to the page already filled in.
+
 The search box matches event acronyms (including former ones), titles, years, locations, and topics. Check **People** beneath the search box while typing to also search committee members and plenary speakers. This loads a separate index on demand. **My topics** remembers your selected topics in your browser. Search and filter settings can be shared by copying the URL.
 
 In Timeline or Calendar, open **iCalendar** to download the filtered dates as an `.ics` file. Use the [iCalendar subscriptions page](https://confu.org/ical/) to subscribe to all dates, conferences, or submission deadlines in your calendar app.
@@ -21,8 +23,8 @@ In Timeline or Calendar, open **iCalendar** to download the filtered dates as an
 - [ ] Backfill missing historical dates and review topic assignments.
 - [x] Build and deploy to GitHub Pages on pushes to `main` and on a daily schedule.
 - [x] Validate proposed data edits in CI before merge.
+- [x] Link to series data, history, editing, and reporting on GitHub.
 - [ ] Add a submission form that opens pull requests for new events and corrections.
-- [ ] Show pending proposals and publish a changelog for each series.
 
 ## Development
 
@@ -48,7 +50,7 @@ The [Pages workflow](.github/workflows/pages.yml) publishes the site on pushes t
 
 ### Contributing event data
 
-Edit the relevant file in [data/series/](data/series/) and open a pull request. Each file holds shared information about a series and an `editions` mapping keyed by year or edition ID. Link to the source for new facts when available, such as a call for papers or proceedings preface.
+To propose a change, update the relevant file in [data/series/](data/series/) and open a pull request. Each file holds shared information about a series and an `editions` mapping keyed by year or edition ID. Link to the source for new facts when available, such as a call for papers or proceedings preface.
 
 Run `pnpm format:data` to format the YAML with Prettier and `pnpm check:data` to validate it against the [schemas](data/schema/), check calendar IDs, and verify that physical locations can be mapped. If a venue fails location validation, update [data/location-coordinates.yaml](data/location-coordinates.yaml) or record an explicit exception as described in [DESIGN.md](DESIGN.md).
 
@@ -68,4 +70,4 @@ Astro builds the YAML catalog into a static site that can be hosted without a da
 | [`src/lib/`](src/lib/) | Catalog loading, indexing, search, calendar logic, and formatting |
 | [`scripts/import-legacy.civet`](scripts/import-legacy.civet) | Migration from the original catalog to YAML |
 
-[DESIGN.md](DESIGN.md) describes the data model, legacy import, and planned review and publishing workflow. The project is available under the [MIT License](LICENSE).
+[DESIGN.md](DESIGN.md) describes the data model, legacy import, and review and publishing workflow. The project is available under the [MIT License](LICENSE).
