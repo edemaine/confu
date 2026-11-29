@@ -76,7 +76,11 @@ editions:
     title: 3rd International Workshop on Algorithms and Computation
     deadlines:
       - milestone: submission
-        at: 2008-09-15
+        at: 2008-09-22
+        deliverable: paper
+        previous:
+          - at: 2008-09-15
+            reason: extended
       - milestone: notification
         at: 2008-10-31
       - milestone: camera-ready
@@ -96,6 +100,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-00202-1/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.isical.ac.in/~walcom/dates.html
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg01357.html
     counts:
       submissions:
         overall:
@@ -176,12 +185,20 @@ editions:
     deadlines:
       - milestone: submission
         at: 2010-10-01
-        notes:
-          - extended
+        deliverable: paper
+        previous:
+          - at: 2010-09-17
+            reason: extended
       - milestone: notification
         at: 2010-11-16
+        previous:
+          - at: 2010-11-02
+            reason: rescheduled
       - milestone: camera-ready
         at: 2010-11-30
+        previous:
+          - at: 2010-11-12
+            reason: rescheduled
     when:
       start: 2011-02-18
       end: 2011-02-20
@@ -189,6 +206,10 @@ editions:
     links:
       - type: website
         url: http://www.cse.iitd.ac.in/~amitk/walcom/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/09/walcom-2011-workshop-on-algorithms-and.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/07/dmanet-call-for-papers-walcom-2011.html
       - url: https://doi.org/10.1007/978-3-642-19094-0
         type: proceedings
       - url: https://dblp.org/rec/conf/walcom/2011
@@ -242,6 +263,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-28076-4/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2011/08/walcom-2012-2nd-call-for-paers.html
     counts:
       submissions:
         overall:
@@ -274,6 +297,14 @@ editions:
         - name: Etsuji Tomita
         - name: Koichi Wada
         - name: Hsu-Chun Yen
+    deadlines:
+      - milestone: submission
+        at: 2011-09-10
+        deliverable: paper
+      - milestone: notification
+        at: 2011-10-25
+      - milestone: camera-ready
+        at: 2011-11-05
   2013:
     title: Workshop on Algorithms and Computation
     when:
@@ -289,6 +320,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-36065-7/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://cse.iitkgp.ac.in/conf/walcom2013/cfp.html
     counts:
       submissions:
         overall:
@@ -323,6 +356,17 @@ editions:
         - name: Peter Widmayer
         - name: Chee Yap
         - name: Xiao Zhou
+    deadlines:
+      - milestone: submission
+        at: 2012-09-17T23:59:00-07:00
+        deliverable: paper
+        previous:
+          - at: 2012-09-03T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at: 2012-10-29
+      - milestone: camera-ready
+        at: 2012-11-15
   2014:
     title: Workshop on Algorithms and Computation
     when:
@@ -338,6 +382,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-04657-0/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2013/05/?m=1
     counts:
       submissions:
         overall:
@@ -374,6 +420,14 @@ editions:
         - name: Takeshi Tokuyama
         - name: Peter Widmayer
         - name: Hsu-Chen Yen
+    deadlines:
+      - milestone: submission
+        at: 2013-09-03T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2013-10-29
+      - milestone: camera-ready
+        at: 2013-11-15
   2015:
     title: Workshop on Algorithms and Computation
     when:
@@ -389,6 +443,10 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-15612-5/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2014-September/000106.html
+      - type: cfp
+        url: https://dmanetarchives.blogspot.com/2014/09/
     counts:
       submissions:
         overall:
@@ -400,6 +458,17 @@ editions:
         breakdown:
           - label: manuscripts received before withdrawals
             count: 88
+    deadlines:
+      - milestone: submission
+        at: 2014-09-25T23:59:59Z
+        deliverable: paper
+        previous:
+          - at: 2014-09-18T23:59:59Z
+            reason: extended
+      - milestone: notification
+        at: 2014-11-11
+      - milestone: camera-ready
+        at: 2014-11-28
   2016:
     title: Workshop on Algorithms and Computation
     when:
@@ -415,6 +484,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-30139-6/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2015/09/dmanet-cfp-walcom-2016.html
     counts:
       submissions:
         overall:
@@ -450,6 +521,14 @@ editions:
         - name: Ryuhei Uehara
         - name: Roger Wattenhofer
         - name: Gerhard J. Woeginger
+    deadlines:
+      - milestone: submission
+        at: 2015-10-10
+        deliverable: paper
+      - milestone: notification
+        at: 2015-11-28
+      - milestone: camera-ready
+        at: 2015-12-12
   2017:
     when:
       start: 2017-03-29
@@ -464,6 +543,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-53925-6/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2016/08/dmanet-call-for-papers-walcom-2017.html
     counts:
       submissions:
         overall:
@@ -506,6 +587,14 @@ editions:
           role: chair
         - name: Siu-Ming Yiu
         - name: Guochuan Zhang
+    deadlines:
+      - milestone: submission
+        at: 2016-09-17
+        deliverable: paper
+      - milestone: notification
+        at: 2016-11-26
+      - milestone: camera-ready
+        at: 2016-12-10
   2018:
     when:
       start: 2018-03-03
@@ -520,11 +609,35 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-75172-6/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://cse.buet.ac.bd/walcom2018/cfp/
+      - type: source
+        label: Deadline source
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2017-September/000386.html
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2017-August/000382.html
     counts:
       submissions:
         overall:
           submitted: 50
           accepted: 22
+    deadlines:
+      - milestone: submission
+        at: 2017-10-02T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2017-09-22T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2017-10-05
+        deliverable: paper
+        id: paper-update
+        notes:
+          - Updates to submitted papers
+      - milestone: notification
+        at: 2017-11-17
+      - milestone: camera-ready
+        at: 2017-12-01
   2019:
     when:
       start: 2019-02-27
@@ -539,6 +652,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-10564-8/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg02565.html
     counts:
       submissions:
         overall:
@@ -577,6 +692,12 @@ editions:
         - name: Jan Vahrenhold
         - name: Sue Whitesides
         - name: Hsu-Chun Yen
+    deadlines:
+      - milestone: submission
+        at: 2018-09-15T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-10-25
   2020:
     when:
       start: 2020-03-31
@@ -591,6 +712,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-39881-1/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2019/08/dmanet-walcom-2020-final-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -634,6 +757,14 @@ editions:
         - name: Bruce Watson
         - name: Sue Whitesides
         - name: Hsu-Chun Yen
+    deadlines:
+      - milestone: submission
+        at: 2019-09-08T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-10-28
+      - milestone: camera-ready
+        at: 2019-11-08
   2021:
     when:
       start: 2021-02-28
@@ -650,6 +781,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-68211-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.uit.edu.mm/walcom-2021
     counts:
       submissions:
         overall:
@@ -687,6 +821,23 @@ editions:
           role: chair
         - name: Bruce Watson
         - name: Hsu-Chun Yen
+    deadlines:
+      - milestone: submission
+        at: 2020-10-02T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2020-09-22T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2020-11-09
+        previous:
+          - at: 2020-11-02
+            reason: extended
+      - milestone: camera-ready
+        at: 2020-11-30
+        previous:
+          - at: 2020-11-23
+            reason: extended
   2022:
     when:
       start: 2022-03-24
@@ -701,6 +852,12 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-96731-4/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://walcom2022.unej.ac.id/important-dates
+      - type: source
+        label: Deadline source
+        url: https://walcom2022.unej.ac.id/instruction-for-author/camera-ready
     counts:
       submissions:
         overall:
@@ -740,6 +897,14 @@ editions:
         - name: Mingyu Xiao
         - name: Hsu-Chun Yen
         - name: Xiao Zhou
+    deadlines:
+      - milestone: submission
+        at: 2021-10-07T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-11-20
+      - milestone: camera-ready
+        at: 2021-12-06
   2023:
     when:
       start: 2023-03-22
@@ -754,6 +919,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-27051-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2022/09/dmanet-cfp-walcom-2023-deadline.html
+      - type: source
+        label: Deadline source
+        url: https://www.sarielhp.org/research/CG/compgeom/msg03170.html
     counts:
       submissions:
         overall:
@@ -791,6 +961,17 @@ editions:
         - name: Hsu-Chun Yen
         - name: Meirav Zehavi
         - name: Yakov Zinder
+    deadlines:
+      - milestone: submission
+        at: 2022-09-23
+        deliverable: paper
+        previous:
+          - at: 2022-09-17
+            reason: extended
+      - milestone: notification
+        at: 2022-11-28
+      - milestone: camera-ready
+        at: 2022-12-10
   2024:
     when:
       start: 2024-03-18
@@ -805,6 +986,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-981-97-0566-5/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2023-July/000909.html
     counts:
       submissions:
         overall:
@@ -844,6 +1027,14 @@ editions:
         - name: Hsu-Chun Yen
           role: chair
         - name: Guochuan Zhang
+    deadlines:
+      - milestone: submission
+        at: 2023-09-22
+        deliverable: paper
+      - milestone: notification
+        at: 2023-11-04
+      - milestone: camera-ready
+        at: 2023-11-25
   2025:
     when:
       start: 2025-02-28
@@ -861,6 +1052,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://tcsuestc.com/walcom2025/
+      - type: cfp
+        url: https://tcsuestc.com/walcom2025/pages/cfp.html
     counts:
       submissions:
         overall:
@@ -904,8 +1097,12 @@ editions:
         - name: Jialin Zhang
     deadlines:
       - milestone: submission
-        at: 2024-09-22
+        at: 2024-09-22T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at: 2024-11-08
+      - milestone: camera-ready
+        at: 2024-11-20T23:59:00-12:00
   2026:
     when:
       start: 2026-03-04
@@ -923,6 +1120,8 @@ editions:
       - type: cfp
         label: Call for research papers
         url: https://mozart.diei.unipg.it/walcom2026/CfP-Walcom2026.pdf
+      - type: cfp
+        url: https://mozart.diei.unipg.it/walcom2026/cfp.html
     counts:
       submissions:
         overall:
@@ -969,7 +1168,10 @@ editions:
       - milestone: notification
         at: 2025-11-07
       - milestone: camera-ready
-        at: 2025-11-19
+        at: 2025-11-24
+        previous:
+          - at: 2025-11-19
+            reason: extended
   2027:
     when:
       start: 2027-03-24
@@ -1050,9 +1252,9 @@ editions:
           affiliation: University of Electronic Science and Technology of China, China
     deadlines:
       - milestone: submission
-        at: 2026-09-21
+        at: 2026-09-21T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2026-11-09
       - milestone: camera-ready
-        at: 2026-11-28
+        at: 2026-11-28T23:59:00-12:00

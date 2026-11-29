@@ -148,9 +148,19 @@ editions:
       - type: source
         url: https://theo.cs.ovgu.de/jalc/search/j00_i.html
         label: Workshop dates
+      - type: cfp
+        url: https://web.archive.org/web/20020208032748id_/http://www.maths.uq.edu.au/~njc/awoca/awoca2002
     when:
       start: 2002-07-07
       end: 2002-07-10
+    deadlines:
+      - milestone: submission
+        at: 2002-04-12
+        deliverable: paper
+      - milestone: notification
+        at: 2002-05-13
+      - milestone: camera-ready
+        at: 2002-06-07
   2003:
     location: Seoul, South Korea
     acronym: AWOCA
@@ -369,12 +379,23 @@ editions:
       - type: source
         url: https://kam.mff.cuni.cz/~honza/cv1.htm
         label: Jan Kratochvíl’s program committee service
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20080713080920id_/http://www.iwoca.org/iwoca2008/dates.htm
     committees:
       program:
         - name: Dalibor Froncek
         - name: Jan Kratochvíl
     notes:
       - The program committee list is partial.
+    deadlines:
+      - milestone: submission
+        at: 2008-06-10
+        deliverable: paper
+      - milestone: notification
+        at: 2008-07-10
+      - milestone: camera-ready
+        at: 2008-07-24
   2009:
     when:
       start: 2009-06-28
@@ -394,6 +415,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-10217-2/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://graphs.vsb.cz/iwoca2009/dates.php
+      - type: cfp
+        url: https://graphs.vsb.cz/iwoca2009/files/call_for_papers_iwoca09.pdf
     counts:
       submissions:
         overall:
@@ -436,6 +462,22 @@ editions:
         - name: X. Zhu
     notes:
       - The proceedings report more than 100 submissions.
+    deadlines:
+      - milestone: submission
+        at: 2009-03-16
+        deliverable: paper
+        previous:
+          - at: 2009-03-15
+            reason: extended
+      - milestone: notification
+        at: 2009-04-24
+      - milestone: camera-ready
+        at: 2009-05-15
+        id: pre-proceedings
+        notes:
+          - Pre-proceedings
+      - milestone: camera-ready
+        at: 2009-07-24
   2010:
     when:
       start: 2010-07-26
@@ -455,6 +497,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-19222-7/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100612235112id_/http://www.iwoca.org/iwoca2010/main_dates.php
     counts:
       submissions:
         overall:
@@ -504,6 +549,14 @@ editions:
         - name: Rao Kosaraju
         - name: Lynette van Zijl
         - name: Jan Kratochvil
+    deadlines:
+      - milestone: submission
+        at: 2010-05-02
+        deliverable: paper
+      - milestone: notification
+        at: 2010-06-04
+      - milestone: camera-ready
+        at: 2010-08-31
   2011:
     when:
       start: 2011-07-20
@@ -523,6 +576,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-25011-8/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://webhome.cs.uvic.ca/~wendym/IWOCA/cfp/cfp.pdf
     counts:
       submissions:
         overall:
@@ -570,6 +625,14 @@ editions:
         - name: Koichi Wada
         - name: Sue Whitesides
         - name: Christos Zaroliagis
+    deadlines:
+      - milestone: submission
+        at: 2011-04-15
+        deliverable: paper
+      - milestone: notification
+        at: 2011-05-16
+      - milestone: camera-ready
+        at: 2011-07-31
   2012:
     when:
       start: 2012-07-19
@@ -589,6 +652,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-35926-2/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120521213331id_/http://www.ncardmath.com/IWOCA2012/impdt.html
     counts:
       submissions:
         overall:
@@ -640,6 +706,14 @@ editions:
         - name: Koichi Wada
         - name: Sue Whitesides
         - name: Christos Zaroliagis
+    deadlines:
+      - milestone: submission
+        at: 2012-02-29
+        deliverable: paper
+      - milestone: notification
+        at: 2012-04-09
+      - milestone: camera-ready
+        at: 2012-08-31
   2013:
     when:
       start: 2013-07-10
@@ -720,9 +794,16 @@ editions:
         - name: Sue Whitesides
         - name: Christos Zaroliagis
     deadlines:
+      - milestone: notification
+        at: 2013-05-17
+        previous:
+          - at: 2013-05-11
+            reason: extended
       - milestone: registration
         at: 2013-06-14
         tier: early
+      - milestone: camera-ready
+        at: 2013-08-31
   2014:
     when:
       start: 2014-10-15
@@ -742,6 +823,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-19315-1/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20140330210911id_/http://mcs.uwsuper.edu/iwoca2014/dates.php
     counts:
       submissions:
         overall:
@@ -786,6 +870,19 @@ editions:
         - name: Frank Ruskey
         - name: Bill Smyth
         - name: Lynette Van Zijl
+    deadlines:
+      - milestone: submission
+        at: 2014-06-24T23:59:00-10:00
+        deliverable: paper
+      - milestone: notification
+        at: 2014-08-20
+      - milestone: camera-ready
+        at: 2014-09-10
+        id: pre-proceedings
+        notes:
+          - Pre-proceedings
+      - milestone: camera-ready
+        at: 2014-12-01
   2015:
     when:
       start: 2015-10-05
@@ -805,6 +902,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-29516-9/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2015-March/000147.html
     counts:
       submissions:
         overall:
@@ -844,6 +943,12 @@ editions:
         - name: Romeo Rizzi
         - name: Frank Ruskey
         - name: William F. Smyth
+    deadlines:
+      - milestone: submission
+        at: 2015-06-14T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-08-03
   2016:
     when:
       start: 2016-08-17
@@ -863,6 +968,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-44543-4/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: http://iwoca2016.cs.helsinki.fi/cfp.html
     counts:
       submissions:
         overall:
@@ -908,6 +1015,23 @@ editions:
         - name: Oren Weimann
         - name: Sue Whitesides
         - name: Christos Zaroliagis
+    deadlines:
+      - milestone: submission
+        at: 2016-04-25T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-05-02T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-06-10
+        previous:
+          - at: 2016-06-09
+            reason: extended
+      - milestone: camera-ready
+        at: 2016-06-20
+        previous:
+          - at: 2016-06-19
+            reason: extended
   2017:
     when:
       start: 2017-07-17
@@ -927,6 +1051,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-78825-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://carmamaths.org/meetings/iwoca/dates.html
     counts:
       submissions:
         overall:
@@ -971,6 +1098,20 @@ editions:
         - name: William F. Smyth
         - name: Sue Whitesides
         - name: Christos Zaroliagis
+    deadlines:
+      - milestone: submission
+        at: 2017-03-07
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-03-31
+        deliverable: paper
+        previous:
+          - at: 2017-03-15
+            reason: extended
+      - milestone: notification
+        at: 2017-04-15
+      - milestone: camera-ready
+        at: 2017-04-30
   2018:
     when:
       start: 2018-07-16
@@ -990,6 +1131,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-94667-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2017-October/000392.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20180328091839id_/http://www.comp.nus.edu.sg/~iwoca18/
     counts:
       submissions:
         overall:
@@ -1043,6 +1189,23 @@ editions:
         - name: Mingyu Xiao
         - name: Christos Zaroliagis
         - name: Louxin Zhang
+    deadlines:
+      - milestone: submission
+        at: 2018-03-15
+        deliverable: abstract
+        previous:
+          - at: 2018-03-07
+            reason: extended
+      - milestone: submission
+        at: 2018-03-21
+        deliverable: paper
+        previous:
+          - at: 2018-03-15
+            reason: extended
+      - milestone: notification
+        at: 2018-04-15
+      - milestone: camera-ready
+        at: 2018-04-30
   2019:
     when:
       start: 2019-07-23
@@ -1062,6 +1225,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-25005-8/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2018-December/000542.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20190716061126id_/http://iwoca2019.di.unipi.it/
     counts:
       submissions:
         overall:
@@ -1111,6 +1279,23 @@ editions:
         - name: Stéphane Vialette
         - name: Lusheng Wang
         - name: Ian Wanless
+    deadlines:
+      - milestone: submission
+        at: 2019-02-27
+        deliverable: abstract
+        previous:
+          - at: 2019-02-20
+            reason: extended
+      - milestone: submission
+        at: 2019-03-04
+        deliverable: paper
+        previous:
+          - at: 2019-02-25
+            reason: extended
+      - milestone: notification
+        at: 2019-05-10
+      - milestone: camera-ready
+        at: 2019-05-25
   2020:
     when:
       start: 2020-06-08
@@ -1132,6 +1317,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-48966-3/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://iwoca2020.labri.fr/call-for-papers/
     counts:
       submissions:
         overall:
@@ -1185,7 +1372,7 @@ editions:
         - name: Yukiko Yamauchi
     deadlines:
       - milestone: submission
-        at: 2020-02-01
+        at: 2020-02-01T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2020-03-09
@@ -1258,6 +1445,17 @@ editions:
         - name: Wing-Kin Sung
         - name: Jukka Suomela
         - name: Koichi Wada
+    deadlines:
+      - milestone: submission
+        at: 2021-03-08T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-03-14T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-05-01
+      - milestone: camera-ready
+        at: 2021-05-13
   2022:
     when:
       start: 2022-06-07
@@ -1320,6 +1518,15 @@ editions:
         - name: Wing-Kin Sung
         - name: Sue Whitesides
         - name: Meirav Zehavi
+    deadlines:
+      - milestone: submission
+        at: 2022-01-06T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2022-01-11T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-04-04
   2023:
     when:
       start: 2023-06-07
@@ -1393,6 +1600,26 @@ editions:
         - name: Guochuan Zhang
         - name: Louxin Zhang
     deadlines:
+      - milestone: submission
+        at: 2023-02-13T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2023-01-20T23:59:00-12:00
+            reason: extended
+          - at: 2023-01-27T23:59:00-12:00
+            reason: extended
+          - at: 2023-02-06T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2023-02-13T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2023-01-25T23:59:00-12:00
+            reason: extended
+          - at: 2023-02-02T23:59:00-12:00
+            reason: extended
+          - at: 2023-02-06T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2023-03-27
       - milestone: camera-ready
@@ -1474,10 +1701,25 @@ editions:
         - name: Michal Wlodarczyk
         - name: Meirav Zehavi
     deadlines:
+      - milestone: submission
+        at: 2024-02-19T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2024-02-14T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2024-02-26T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2024-02-21T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2024-04-15
       - milestone: camera-ready
         at: 2024-05-01
+        previous:
+          - at: 2024-04-26
+            reason: extended
   2025:
     when:
       start: 2025-07-21
@@ -1495,6 +1737,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-98740-3/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg03450.html
     counts:
       submissions:
         overall:
@@ -1541,6 +1785,17 @@ editions:
         - name: Binhai Zhu
           role: chair
         - name: Sandra Zilles
+    deadlines:
+      - milestone: submission
+        at: 2025-02-27T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-03-02T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-04-22
+      - milestone: camera-ready
+        at: 2025-04-30
   2026:
     when:
       start: 2026-06-08
@@ -1609,6 +1864,17 @@ editions:
         - name: Prafullkumar Tale
         - name: Kunihiro Wasa
         - name: Binhai Zhu
+    deadlines:
+      - milestone: submission
+        at: 2026-01-26T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2026-02-02T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2026-03-25
+      - milestone: camera-ready
+        at: 2026-04-06
   2027:
     title: 38th International Workshop on Combinatorial Algorithms
     location: Charles University, Prague, Czechia

@@ -400,11 +400,17 @@ editions:
       - type: source
         url: https://dl.acm.org/doi/10.1145/174675.174710
         label: ACM proceedings article
+      - type: cfp
+        url: https://lics.siglog.org/newsletters/8.html
     counts:
       submissions:
         overall:
           submitted: 173
           accepted: 39
+    deadlines:
+      - milestone: submission
+        at: 1993-07-26
+        deliverable: paper
   1995:
     when:
       start: 1995-01-23
@@ -449,6 +455,8 @@ editions:
       - type: source
         url: https://dl.acm.org/doi/10.1145/263699.263703
         label: ACM proceedings article
+      - type: cfp
+        url: https://lics.siglog.org/newsletters/35.html
     counts:
       submissions:
         overall:
@@ -459,6 +467,10 @@ editions:
         - name: Neil D. Jones
           role: chair
           affiliation: University of Copenhagen
+    deadlines:
+      - milestone: submission
+        at: 1996-07-12T17:00:00-04:00
+        deliverable: paper
   1998:
     when:
       start: 1998-01-19
@@ -474,6 +486,8 @@ editions:
       - type: source
         url: https://dl.acm.org/doi/10.1145/268946.268947
         label: ACM proceedings article
+      - type: cfp
+        url: https://lics.siglog.org/newsletters/44.html
     counts:
       submissions:
         overall:
@@ -484,6 +498,10 @@ editions:
         - name: Luca Cardelli
           role: chair
           affiliation: Microsoft Research
+    deadlines:
+      - milestone: submission
+        at: 1997-07-19T06:00:00-07:00
+        deliverable: paper
   1999:
     when:
       start: 1999-01-20
@@ -499,6 +517,11 @@ editions:
       - type: source
         url: https://dl.acm.org/doi/10.1145/292540.292543
         label: ACM proceedings article
+      - type: source
+        label: Deadline source
+        url: https://www.cs.princeton.edu/~appel/popl99/
+      - type: cfp
+        url: https://lics.siglog.org/newsletters/52.html
     counts:
       submissions:
         overall:
@@ -537,6 +560,13 @@ editions:
           affiliation: SUNY Stony Brook
         - name: Mads Tofte
           affiliation: University of Copenhagen
+    deadlines:
+      - milestone: submission
+        at: 1998-07-17T06:00:00-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 1998-07-24T06:00:00-07:00
+        deliverable: paper
   2000:
     title: 27th ACM Principles of Programming Languages
     deadlines:
@@ -650,6 +680,11 @@ editions:
       - type: source
         url: https://dl.acm.org/doi/10.1145/503272.503274
         label: ACM proceedings article
+      - type: source
+        label: Deadline source
+        url: https://people.cs.kuleuven.be/~dirk.craeynest/ada-belgium/events/past.html
+      - type: cfp
+        url: https://web.archive.org/web/20010724111744id_/http://www.cse.ogi.edu/PacSoft/conf/popl/cfp.htm
     counts:
       submissions:
         overall:
@@ -659,6 +694,10 @@ editions:
       program:
         - name: John C. Mitchell
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2001-07-23T20:00:00-07:00
+        deliverable: paper
   2003:
     title: 30th Annual ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
     deadlines:
@@ -744,6 +783,11 @@ editions:
       - type: website
         url: https://www.cs.princeton.edu/~dpw/popl/04/
         label: Archived conference website
+      - type: cfp
+        url: http://cristal.inria.fr/POPL2004/cfp.html
+      - type: source
+        label: Deadline source
+        url: http://cristal.inria.fr/POPL2004/cfp.txt
     counts:
       submissions:
         overall:
@@ -780,6 +824,17 @@ editions:
           affiliation: University of Cambridge
         - name: Mary Lou Soffa
           affiliation: University of Pittsburgh
+    deadlines:
+      - milestone: submission
+        at: 2003-07-18T17:00:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2003-09-22
+      - milestone: camera-ready
+        at: 2003-11-24
+        previous:
+          - at: 2003-11-03
+            reason: extended
   2005:
     when:
       start: 2005-01-12
@@ -849,7 +904,10 @@ editions:
           affiliation: Stanford University, USA
     deadlines:
       - milestone: submission
-        at: 2004-07-09
+        at: 2004-07-09T17:00:00Z
+        deliverable: abstract
+      - milestone: submission
+        at: 2004-07-16T17:00:00Z
         deliverable: paper
       - milestone: notification
         at: 2004-09-20
@@ -921,6 +979,9 @@ editions:
         - name: Hongwei Xi
           affiliation: Boston University
     deadlines:
+      - milestone: submission
+        at: 2005-07-18T23:00:00-11:00
+        deliverable: paper
       - milestone: notification
         at: 2005-09-26
   2007:
@@ -938,6 +999,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://cseweb.ucsd.edu//conferences/popl/07/
+      - type: cfp
+        url: https://cseweb.ucsd.edu/conferences/popl/07/cfp.html
     counts:
       submissions:
         overall:
@@ -995,6 +1058,9 @@ editions:
         - name: David Walker
           affiliation: Princeton, USA
     deadlines:
+      - milestone: submission
+        at: 2006-07-15T05:00:00-04:00
+        deliverable: paper
       - milestone: notification
         at: 2006-09-23
       - milestone: camera-ready
@@ -1014,6 +1080,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://cseweb.ucsd.edu//conferences/popl/08/
+      - type: cfp
+        url: https://cseweb.ucsd.edu/conferences/popl/08/cfp.html
     counts:
       submissions:
         overall:
@@ -1071,6 +1139,13 @@ editions:
         - name: Steve Zdancewic
           affiliation: University of Pennsylvania
     deadlines:
+      - milestone: submission
+        at: 2007-07-16T23:00:00-11:00
+        deliverable: paper
+      - milestone: notification
+        at: 2007-09-28
+      - milestone: camera-ready
+        at: 2007-11-01
       - milestone: registration
         at: 2007-12-13
         tier: early
@@ -1086,6 +1161,8 @@ editions:
       - type: website
         url: http://www.cs.ucsd.edu/popl/09/
         label: Archived conference website
+      - type: cfp
+        url: https://cseweb.ucsd.edu/conferences/popl/09/cfp.html
     counts:
       submissions:
         overall:
@@ -1144,6 +1221,17 @@ editions:
           affiliation: Sun Microsystems Laboratories, USA
         - name: Mitchell Wand
           affiliation: Northeastern University, USA
+    deadlines:
+      - milestone: submission
+        at: 2008-07-08
+        deliverable: abstract
+      - milestone: submission
+        at: 2008-07-15
+        deliverable: paper
+      - milestone: notification
+        at: 2008-10-01
+      - milestone: camera-ready
+        at: 2008-11-03
   2010:
     when:
       start: 2010-01-20
@@ -1156,6 +1244,8 @@ editions:
       - type: website
         url: http://www.cse.psu.edu/popl/10/
         label: Archived conference website
+      - type: cfp
+        url: https://web.archive.org/web/20090531172345id_/http://www.cse.psu.edu/popl/10/
     counts:
       submissions:
         overall:
@@ -1204,6 +1294,17 @@ editions:
           affiliation: University of Cambridge
         - name: Tayssir Touili
           affiliation: CNRS-LIAFA
+    deadlines:
+      - milestone: submission
+        at: 2009-07-08
+        deliverable: abstract
+      - milestone: submission
+        at: 2009-07-15
+        deliverable: paper
+      - milestone: notification
+        at: 2009-10-01
+      - milestone: camera-ready
+        at: 2009-11-02
   2011:
     when:
       start: 2011-01-26
@@ -1216,6 +1317,8 @@ editions:
       - type: website
         url: http://www.cse.psu.edu/popl/11/
         label: Archived conference website
+      - type: cfp
+        url: https://web.archive.org/web/20100622115830id_/http://www.cse.psu.edu/popl/11/
     counts:
       submissions:
         overall:
@@ -1276,6 +1379,17 @@ editions:
           affiliation: Queen Mary, UK
         - name: Steve Zdancewic
           affiliation: University of Pennsylvania, USA
+    deadlines:
+      - milestone: submission
+        at: 2010-07-08
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-07-15
+        deliverable: paper
+      - milestone: notification
+        at: 2010-10-08
+      - milestone: camera-ready
+        at: 2010-11-09
   2012:
     when:
       start: 2012-01-25
@@ -1288,6 +1402,8 @@ editions:
       - type: website
         url: http://www.cse.psu.edu/popl/12/
         label: Archived conference website
+      - type: cfp
+        url: https://web.archive.org/web/20110628192810id_/http://www.cse.psu.edu/popl/12/
     counts:
       submissions:
         overall:
@@ -1348,6 +1464,17 @@ editions:
           affiliation: Imperial College, London, UK
         - name: Francesco Zappa Nardelli
           affiliation: INRIA, France
+    deadlines:
+      - milestone: submission-registration
+        at: 2011-07-08T23:59:59-11:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2011-07-12T23:59:59-11:00
+        deliverable: paper
+      - milestone: notification
+        at: 2011-10-03
+      - milestone: camera-ready
+        at: 2011-11-08
   2013:
     when:
       start: 2013-01-23
@@ -1360,6 +1487,9 @@ editions:
       - type: website
         url: http://popl.mpi-sws.org/2013/
         label: Archived conference website
+      - type: source
+        label: Deadline source
+        url: https://popl.mpi-sws.org/2013/
     counts:
       submissions:
         overall:
@@ -1419,6 +1549,14 @@ editions:
         - name: Kwangkeun Yi
           affiliation: Seoul National University, Korea
     deadlines:
+      - milestone: submission-registration
+        at: 2012-07-06
+        deliverable: abstract
+      - milestone: submission
+        at: 2012-07-10T23:59:00-11:00
+        deliverable: paper
+      - milestone: notification
+        at: 2012-10-01
       - milestone: camera-ready
         at: 2012-10-29
       - milestone: registration
@@ -1436,6 +1574,11 @@ editions:
       - type: website
         url: http://popl.mpi-sws.org/2014/
         label: Archived conference website
+      - type: cfp
+        url: https://popl.mpi-sws.org/2014/cfp.html
+      - type: source
+        label: Deadline source
+        url: https://www.cl.cam.ac.uk/~pes20/popl2014-pc-chair-report.pdf
     counts:
       submissions:
         overall:
@@ -1495,8 +1638,11 @@ editions:
         - name: Elena Zucca
           affiliation: University of Genoa, Italy
     deadlines:
+      - milestone: submission-registration
+        at: 2013-07-05T16:00:00Z
+        deliverable: abstract
       - milestone: submission
-        at: 2013-07-12
+        at: 2013-07-12T16:00:00Z
         deliverable: paper
       - milestone: notification
         at: 2013-10-02
@@ -1589,6 +1735,9 @@ editions:
         - name: Greta Yorsh
           affiliation: Queen Mary University of London, UK
     deadlines:
+      - milestone: submission
+        at: 2014-07-08T15:00:00-04:00
+        deliverable: paper
       - milestone: notification
         at: 2014-09-30
       - milestone: camera-ready
@@ -1607,6 +1756,8 @@ editions:
       - type: source
         url: https://popl16.sigplan.org/committee/popl-2016-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://conf.researchr.org/track/POPL-2016/POPL-2016-papers
     counts:
       submissions:
         overall:
@@ -1672,6 +1823,16 @@ editions:
         - name: Emina Torlak
           affiliation: University of Washington, Seattle, USA
     deadlines:
+      - milestone: submission
+        at: 2015-07-03T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-07-10T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-10-05
+      - milestone: camera-ready
+        at: 2015-11-05
       - milestone: registration
         at: 2015-12-11
         tier: early
@@ -1688,6 +1849,8 @@ editions:
       - type: source
         url: https://popl17.sigplan.org/committee/popl-2017-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl17.sigplan.org/track/POPL-2017-papers
     counts:
       submissions:
         overall:
@@ -1751,6 +1914,17 @@ editions:
           affiliation: Imperial College London
         - name: Francesco Zappa Nardelli
           affiliation: INRIA
+    deadlines:
+      - milestone: submission
+        at: 2016-07-01T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-07-06T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-10-03
+      - milestone: camera-ready
+        at: 2016-11-07
   2018:
     when:
       start: 2018-01-10
@@ -1767,6 +1941,8 @@ editions:
       - type: source
         url: https://popl18.sigplan.org/committee/popl-2018-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl18.sigplan.org/track/POPL-2018-papers
     counts:
       submissions:
         overall:
@@ -1877,6 +2053,14 @@ editions:
           affiliation: Carnegie Mellon University
         - name: Danfeng Zhang
           affiliation: Pennsylvania State University
+    deadlines:
+      - milestone: submission
+        at: 2017-07-07T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-09-29
+      - milestone: camera-ready
+        at: 2017-10-30
   2019:
     when:
       start: 2019-01-16
@@ -1890,6 +2074,8 @@ editions:
       - type: source
         url: https://popl19.sigplan.org/committee/popl-2019-research-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl19.sigplan.org/track/POPL-2019-Research-Papers
     counts:
       submissions:
         overall:
@@ -2002,6 +2188,14 @@ editions:
           affiliation: None
         - name: Stephanie Weirich
           affiliation: University of Pennsylvania, USA
+    deadlines:
+      - milestone: submission
+        at: 2018-07-11T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-10-10
+      - milestone: camera-ready
+        at: 2018-11-09
   2020:
     when:
       start: 2020-01-22
@@ -2018,6 +2212,8 @@ editions:
       - type: source
         url: https://popl20.sigplan.org/committee/popl-2020-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl20.sigplan.org/track/POPL-2020-Research-Papers
     counts:
       submissions:
         overall:
@@ -2134,6 +2330,14 @@ editions:
           affiliation: Georgia Institute of Technology
         - name: Xavier Rival
           affiliation: INRIA/CNRS/ENS Paris
+    deadlines:
+      - milestone: submission
+        at: 2019-07-10T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-10-14
+      - milestone: camera-ready
+        at: 2019-11-11
   2021:
     when:
       start: 2021-01-20
@@ -2147,6 +2351,11 @@ editions:
       - type: source
         url: https://popl21.sigplan.org/committee/POPL-2021-research-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl21.sigplan.org/track/POPL-2021-Research-Papers
+      - type: source
+        label: Deadline source
+        url: https://benhermann.eu/artifact-survey/calls/popl/2021.htm
     counts:
       submissions:
         overall:
@@ -2259,6 +2468,14 @@ editions:
           affiliation: Microsoft Research, Cambridge
         - name: Damien Zufferey
           affiliation: MPI-SWS
+    deadlines:
+      - milestone: submission
+        at: 2020-07-09T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-10-01
+      - milestone: camera-ready
+        at: 2020-11-04
   2022:
     when:
       start: 2022-01-19
@@ -2272,6 +2489,8 @@ editions:
       - type: source
         url: https://popl22.sigplan.org/committee/POPL-2022-popl-research-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl22.sigplan.org/track/POPL-2022-popl-research-papers
     counts:
       submissions:
         overall:
@@ -2392,6 +2611,14 @@ editions:
           affiliation: Imperial College London
         - name: Qirun Zhang
           affiliation: Georgia Institute of Technology
+    deadlines:
+      - milestone: submission
+        at: 2021-07-08T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-09-29
+      - milestone: camera-ready
+        at: 2021-11-11
   2023:
     when:
       start: 2023-01-18
@@ -2405,6 +2632,8 @@ editions:
       - type: source
         url: https://popl23.sigplan.org/committee/POPL-2023-popl-research-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl23.sigplan.org/track/POPL-2023-popl-research-papers
     counts:
       submissions:
         overall:
@@ -2584,6 +2813,25 @@ editions:
           affiliation: Meta
         - name: Elena Zucca
           affiliation: University of Genoa
+    deadlines:
+      - milestone: submission
+        at: 2022-07-07T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-09-27
+        id: conditional-notification
+        notes:
+          - Conditional acceptance
+      - milestone: submission
+        at: 2022-10-26
+        deliverable: paper
+        id: revise-and-resubmit
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2022-11-07
+      - milestone: camera-ready
+        at: 2022-11-10
   2024:
     when:
       start: 2024-01-17
@@ -2599,6 +2847,8 @@ editions:
       - type: source
         url: https://popl24.sigplan.org/committee/POPL-2024-popl-research-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl24.sigplan.org/track/POPL-2024-popl-research-papers
     counts:
       submissions:
         overall:
@@ -2794,6 +3044,25 @@ editions:
           affiliation: University of Waterloo
         - name: Zachary Kincaid
           affiliation: Princeton University
+    deadlines:
+      - milestone: submission
+        at: 2023-07-11T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2023-10-02
+        id: conditional-notification
+        notes:
+          - Conditional acceptance
+      - milestone: submission
+        at: 2023-10-26
+        deliverable: paper
+        id: revise-and-resubmit
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2023-11-07
+      - milestone: camera-ready
+        at: 2023-11-14
   2025:
     when:
       start: 2025-01-22
@@ -2809,6 +3078,8 @@ editions:
       - type: source
         url: https://popl25.sigplan.org/committee/POPL-2025-popl-research-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl25.sigplan.org/track/POPL-2025-popl-research-papers
     counts:
       submissions:
         overall:
@@ -2989,6 +3260,25 @@ editions:
           affiliation: Duke University
         - name: Damien Zufferey
           affiliation: SonarSource
+    deadlines:
+      - milestone: submission
+        at: 2024-07-11T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-10-08
+        id: conditional-notification
+        notes:
+          - Conditional acceptance
+      - milestone: submission
+        at: 2024-10-25
+        deliverable: paper
+        id: revise-and-resubmit
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2024-11-07
+      - milestone: camera-ready
+        at: 2024-11-22
   2026:
     when:
       start: 2026-01-14
@@ -3002,6 +3292,8 @@ editions:
       - type: source
         url: https://popl26.sigplan.org/committee/POPL-2026-popl-research-papers-program-committee
         label: Program committee
+      - type: cfp
+        url: https://popl26.sigplan.org/track/POPL-2026-popl-research-papers
     counts:
       submissions:
         overall:
@@ -3181,6 +3473,19 @@ editions:
           affiliation: Georgia Institute of Technology
         - name: Elena Zucca
           affiliation: University of Genoa
+    deadlines:
+      - milestone: submission
+        at: 2025-07-10T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-10-02
+        id: conditional-notification
+        notes:
+          - Conditional acceptance
+      - milestone: notification
+        at: 2025-11-06
+      - milestone: camera-ready
+        at: 2025-12-01
   2027:
     when:
       start: 2027-01-13

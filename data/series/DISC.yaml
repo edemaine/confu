@@ -285,12 +285,25 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-70679-3/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.disc-conference.org/wdag1996/mirror/cfp.html
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wdag1996/mirror/submission.html
     counts:
       submissions:
         by-track:
           regular:
             submitted: 75
             accepted: 21
+    deadlines:
+      - milestone: submission
+        at: 1996-04-28T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 1996-06-20
+      - milestone: camera-ready
+        at: 1996-07-15
   1997:
     acronym: WDAG
     title: International Workshop on Distributed Algorithms
@@ -306,12 +319,22 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-69600-1/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.disc-conference.org/wdag1997/mirror/cfp/cfp.html
     counts:
       submissions:
         by-track:
           regular:
             submitted: 59
             accepted: 20
+    deadlines:
+      - milestone: submission
+        at: 1997-04-26
+        deliverable: paper
+      - milestone: notification
+        at: 1997-06-17
+      - milestone: camera-ready
+        at: 1997-07-10
   1998:
     title: International Symposium on Distributed Computing
     when:
@@ -355,6 +378,13 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-48169-0/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.ieee-security.org/CFP/archive.html
+      - type: cfp
+        url: https://web.archive.org/web/20010221113627id_/http://www.disc99.sk/call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20010407114100id_/http://www.disc99.sk/ainst.html
     counts:
       submissions:
         by-track:
@@ -364,6 +394,20 @@ editions:
           brief-announcement:
             submitted: 15
             accepted: 4
+    deadlines:
+      - milestone: submission
+        at: 1999-04-09
+        deliverable: paper
+      - milestone: submission
+        at: 1999-05-10
+        deliverable: paper
+        tracks:
+          - Brief announcements
+        id: brief-announcements-submission
+      - milestone: notification
+        at: 1999-06-16
+      - milestone: camera-ready
+        at: 1999-07-06
   2000:
     title: International Symposium on Distributed Computing
     when:
@@ -378,6 +422,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-40026-4/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.disc-conference.org/disc2000/mirror/cfp/
     counts:
       submissions:
         by-track:
@@ -455,6 +501,17 @@ editions:
         - name: Sébastien Tixeuil
         - name: Gil Utard
         - name: Vincent Villain
+    deadlines:
+      - milestone: submission
+        at: 2000-04-18
+        deliverable: paper
+        previous:
+          - at: 2000-04-11
+            reason: extended
+      - milestone: notification
+        at: 2000-06-16
+      - milestone: camera-ready
+        at: 2000-07-06
   2001:
     title: International Symposium on Distributed Computing
     when:
@@ -470,6 +527,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-45414-4/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.disc-conference.org/wp/mirrors/disc2001/call_for_papers.html
     counts:
       submissions:
         by-track:
@@ -547,6 +606,17 @@ editions:
         - name: John Valois
         - name: Roman Vitenberg
         - name: Avishai Wool
+    deadlines:
+      - milestone: submission
+        at: 2001-04-19
+        deliverable: paper
+        previous:
+          - at: 2001-04-11
+            reason: extended
+      - milestone: notification
+        at: 2001-06-16
+      - milestone: camera-ready
+        at: 2001-07-06
   2002:
     title: International Symposium on Distributed Computing
     when:
@@ -586,6 +656,14 @@ editions:
         - name: Robbert van Renesse
         - name: Gadi Taubenfeld
         - name: Masafumi Yamashita
+    deadlines:
+      - milestone: submission
+        at: 2002-04-19T17:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2002-06-24
+      - milestone: camera-ready
+        at: 2002-07-30
   2003:
     title: International Symposium on Distributed Computing
     when:
@@ -667,6 +745,9 @@ editions:
         - name: Paul Vitányi
         - name: Roman Vitenberg
     deadlines:
+      - milestone: submission
+        at: 2004-05-15T23:59:00+02:00
+        deliverable: paper
       - milestone: notification
         at: 2004-07-05
       - milestone: camera-ready
@@ -724,6 +805,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-44627-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/disc2006/mirror/papersub.html
     counts:
       submissions:
         by-track:
@@ -756,6 +840,14 @@ editions:
         - name: Gadi Taubenfeld
         - name: Sébastien Tixeuil
         - name: Frits Vaandrager
+    deadlines:
+      - milestone: submission
+        at: 2006-05-06
+        deliverable: paper
+      - milestone: notification
+        at: 2006-07-02
+      - milestone: camera-ready
+        at: 2006-07-12
   2007:
     title: International Symposium on Distributed Computing
     when:
@@ -771,6 +863,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-75142-7/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://conferences.cs.ucy.ac.cy/disc07/en_pages/DISC07-cfp.pdf
     counts:
       submissions:
         by-track:
@@ -803,6 +897,14 @@ editions:
         - name: Jennifer Welch
         - name: Udi Wieder
         - name: Masafumi Yamashita
+    deadlines:
+      - milestone: submission
+        at: 2007-05-04T23:59:00-04:00
+        deliverable: paper
+      - milestone: notification
+        at: 2007-07-06
+      - milestone: camera-ready
+        at: 2007-07-18
   2008:
     title: International Symposium on Distributed Computing
     when:
@@ -817,6 +919,14 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-87779-0/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.disc-conference.org/disc2008/mirror/discCFP2008.pdf
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/disc2008/mirror/submission.php.html
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/disc2008/mirror/dates.php.html
     counts:
       submissions:
         by-track:
@@ -851,6 +961,17 @@ editions:
         - name: Michael Montassier
         - name: Akka Zemmari
         - name: Sergio Rajsbaum
+    deadlines:
+      - milestone: submission
+        at: 2008-05-05
+        deliverable: paper
+        previous:
+          - at: 2008-05-04
+            reason: extended
+      - milestone: notification
+        at: 2008-07-01
+      - milestone: camera-ready
+        at: 2008-07-15
   2009:
     title: International Symposium on Distributed Computing
     when:
@@ -866,6 +987,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-04355-0/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20090609124653id_/http://disc2009.gsyc.es/call-for-papers
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20090609123407id_/http://disc2009.gsyc.es/dates
     counts:
       submissions:
         by-track:
@@ -901,6 +1027,20 @@ editions:
         - name: Robbert van Renesse
         - name: Jay J. Wylie
         - name: Lidong Zhou
+    deadlines:
+      - milestone: submission-registration
+        at: 2009-04-25T23:59:00-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2009-05-05T23:59:00-07:00
+        deliverable: paper
+        previous:
+          - at: 2009-05-02T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at: 2009-07-02
+      - milestone: camera-ready
+        at: 2009-07-16
   2010:
     title: International Symposium on Distributed Computing
     when:
@@ -913,6 +1053,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-15763-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Co-located workshop announcement
+        url: https://dmatheorynet.blogspot.com/2010/06/?m=1
     counts:
       submissions:
         by-track:
@@ -943,6 +1086,9 @@ editions:
         - name: Robbert van Renesse
         - name: Jennifer Welch
         - name: Shmuel Zaks
+    deadlines:
+      - milestone: notification
+        at: 2010-06-28
   2011:
     title: International Symposium on Distributed Computing
     when:
@@ -997,6 +1143,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-33651-5/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: http://www.lasid.ufba.br/disc2012/view/dates.php
     counts:
       submissions:
         by-track:
@@ -1038,6 +1187,17 @@ editions:
         - name: Jennifer Welch
         - name: Shmuel Zaks
         - name: Piotr Zieliński
+    deadlines:
+      - milestone: submission
+        at: 2012-05-13T17:59:59-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2012-05-20T17:59:59-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2012-07-30
+      - milestone: camera-ready
+        at: 2012-08-10T17:59:59-07:00
   2013:
     title: International Symposium on Distributed Computing
     when:
@@ -1090,8 +1250,16 @@ editions:
         - name: Jennifer Welch
         - name: Masafumi Yamashita
     deadlines:
+      - milestone: submission
+        at: 2013-05-12T23:59:59-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2013-05-20T23:59:59-07:00
+        deliverable: paper
       - milestone: notification
         at: 2013-07-14
+      - milestone: camera-ready
+        at: 2013-08-12T23:59:59-07:00
       - milestone: registration
         at: 2013-09-11
         tier: early
@@ -1112,6 +1280,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.disc-conference.org/wp/mirrors/disc2014/
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/mirrors/disc2014/2014/05/07/07-may-submission-deadlines-extended/index.html
     counts:
       submissions:
         by-track:
@@ -1157,11 +1328,20 @@ editions:
       - milestone: submission
         at: 2014-05-14
         deliverable: abstract
+        previous:
+          - at: 2014-05-09
+            reason: extended
       - milestone: submission
         at: 2014-05-18
         deliverable: paper
+        previous:
+          - at: 2014-05-14
+            reason: extended
       - milestone: notification
         at: 2014-07-12
+        previous:
+          - at: 2014-07-11
+            reason: extended
       - milestone: camera-ready
         at: 2014-08-05
   2015:
@@ -1178,6 +1358,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-662-48653-5/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/mirrors/disc2015/
     counts:
       submissions:
         by-track:
@@ -1221,6 +1404,17 @@ editions:
         - name: Yukiko Yamauchi
         - name: Haifeng Yu
         - name: Moti Yung
+    deadlines:
+      - milestone: submission
+        at: 2015-05-10
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-05-15
+        deliverable: paper
+      - milestone: notification
+        at: 2015-07-23
+      - milestone: camera-ready
+        at: 2015-08-16
   2016:
     title: International Symposium on Distributed Computing
     when:
@@ -1235,6 +1429,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-662-53426-7/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/mirrors/disc2016/
     counts:
       submissions:
         by-track:
@@ -1274,6 +1471,17 @@ editions:
         - name: Christian Sommer
         - name: Jennifer L. Welch
         - name: Philipp Woelfel
+    deadlines:
+      - milestone: submission-registration
+        at: 2016-05-03T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-05-11T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-07-07
+      - milestone: camera-ready
+        at: 2016-07-19
   2017:
     title: 31st International Symposium on Distributed Computing
     deadlines:
@@ -1373,6 +1581,9 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2018.0
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/mirrors/disc2018/
     counts:
       submissions:
         by-track:
@@ -1439,6 +1650,19 @@ editions:
         - name: Jennifer Welch
         - name: Josef Widder
         - name: Haifeng Yu
+    deadlines:
+      - milestone: submission
+        at: 2018-05-12T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-07-12
+      - milestone: notification
+        at: 2018-07-19
+        tracks:
+          - Brief announcements
+        id: brief-announcements-notification
+      - milestone: camera-ready
+        at: 2018-08-05T23:59:00-12:00
   2019:
     title: 33rd International Symposium on Distributed Computing
     when:
@@ -1453,6 +1677,9 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2019.0
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.disc-conference.org/wp/mirrors/disc2019/
     counts:
       submissions:
         by-track:
@@ -1506,6 +1733,19 @@ editions:
         - name: Alexander Spiegelman
         - name: Jara Uitto
         - name: Yukiko Yamauchi
+    deadlines:
+      - milestone: submission
+        at: 2019-05-16T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-07-19
+      - milestone: notification
+        at: 2019-07-26
+        tracks:
+          - Brief announcements
+        id: brief-announcements-notification
+      - milestone: camera-ready
+        at: 2019-08-07
   2020:
     title: 34th International Symposium on Distributed Computing
     when:
@@ -1520,6 +1760,8 @@ editions:
       - url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.DISC.2020.0
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.disc-conference.org/wp/mirrors/disc2020/call-for-papers/index.html
     counts:
       submissions:
         by-track:
@@ -1566,6 +1808,19 @@ editions:
         - name: Christian Scheideler
         - name: Jennifer Welch
         - name: Moti Yung
+    deadlines:
+      - milestone: submission
+        at: 2020-05-14T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-07-20
+      - milestone: notification
+        at: 2020-07-27
+        tracks:
+          - Brief announcements
+        id: brief-announcements-notification
+      - milestone: camera-ready
+        at: 2020-08-10
   2021:
     title: 35th International Symposium on Distributed Computing
     when:
@@ -1628,12 +1883,17 @@ editions:
         - name: Maxwell Young
         - name: Leqi Zhu
     deadlines:
+      - milestone: submission
+        at: 2021-05-10T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
         at: 2021-07-23
         tracks:
           - Regular papers
       - milestone: notification
         at: 2021-07-30
+        tracks:
+          - Brief announcements
       - milestone: camera-ready
         at: 2021-08-06
   2022:
@@ -1702,12 +1962,17 @@ editions:
         - name: Yukiko Yamauchi
         - name: Haifeng Yu
     deadlines:
+      - milestone: submission
+        at: 2022-05-13T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
         at: 2022-07-25
         tracks:
           - Regular papers
       - milestone: notification
         at: 2022-07-25
+        tracks:
+          - Brief announcements
       - milestone: camera-ready
         at: 2022-08-22
   2023:
@@ -1770,6 +2035,14 @@ editions:
         - name: Wojciech Golab
         - name: Zarko Milosevic
     deadlines:
+      - milestone: submission-registration
+        at: 2023-05-03T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-05-10T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2023-07-19
       - milestone: camera-ready
         at: 2023-08-08
   2024:
@@ -1844,7 +2117,7 @@ editions:
         - name: Leqi Zhu
     deadlines:
       - milestone: submission
-        at: 2024-05-14
+        at: 2024-05-14T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2024-08-02
@@ -1925,8 +2198,11 @@ editions:
         - name: Michelle Yeo
         - name: Luca Zanolini
     deadlines:
+      - milestone: submission-registration
+        at: 2025-05-20T23:59:00-12:00
+        deliverable: abstract
       - milestone: submission
-        at: 2025-05-23
+        at: 2025-05-23T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2025-08-07
@@ -2004,8 +2280,13 @@ editions:
         - name: Michelle Yeo
         - name: Leqi Zhu
     deadlines:
+      - milestone: submission-registration
+        at: 2026-05-27T23:59:00-12:00
+        deliverable: abstract
       - milestone: submission
-        at: 2026-06-01
+        at: 2026-06-01T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2026-08-05
+      - milestone: camera-ready
+        at: 2026-08-19
