@@ -292,6 +292,17 @@ editions:
       - type: source
         url: https://www.vldb.org/dblp/db/conf/gis/index.html
         label: Proceedings index
+      - type: source
+        label: Deadline source
+        url: https://omnisterra.com/botany/cp/list/cp95alld/1820.htm
+    deadlines:
+      - milestone: submission
+        at: 1995-08-04
+        deliverable: paper
+      - milestone: notification
+        at: 1995-09-29
+      - milestone: camera-ready
+        at: 1995-10-27
   1996:
     title: 4th ACM Workshop on Advances in Geographic Information Systems
     when:
@@ -304,11 +315,22 @@ editions:
         url: https://listserv.uga.edu/scripts/wa-UGA.exe?A2=MAPS-L%3Bedf390fc.9610&FT=&H=&P=&S=b
       - type: proceedings
         url: https://doi.org/10.1145/258319
+      - type: source
+        label: Deadline source
+        url: https://informatica.si/index.php/informatica/issue/download/79/138
     counts:
       submissions:
         breakdown:
           - label: items in the proceedings
             count: 22
+    deadlines:
+      - milestone: submission
+        at: 1996-08-04
+        deliverable: paper
+      - milestone: notification
+        at: 1996-09-29
+      - milestone: camera-ready
+        at: 1996-10-27
   1997:
     title: 5th International Workshop on Advances in Geographic Information Systems
     when:
@@ -319,11 +341,22 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1145/267825
+      - type: source
+        label: Deadline source
+        url: https://waml.org/wp-content/uploads/2021/05/Vol-28-3.pdf
     counts:
       submissions:
         breakdown:
           - label: items in the proceedings
             count: 16
+    deadlines:
+      - milestone: submission
+        at: 1997-05-01
+        deliverable: paper
+      - milestone: notification
+        at: 1997-07-15
+      - milestone: camera-ready
+        at: 1997-10-15
   1998:
     title: 6th ACM International Symposium on Advances in Geographic Information Systems
     when:
@@ -349,11 +382,34 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1145/320134
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19990601000000/http://www.dcc.unicamp.br/~cmbm/acmgis99/dates.html
     counts:
       submissions:
         breakdown:
           - label: items in the proceedings
             count: 30
+    deadlines:
+      - milestone: submission-registration
+        at: 1999-05-08
+        deliverable: abstract
+        previous:
+          - at: 1999-05-05
+            reason: extended
+      - milestone: submission
+        at: 1999-05-15
+        deliverable: paper
+        previous:
+          - at: 1999-05-10
+            reason: extended
+      - milestone: notification
+        at: 1999-07-15
+      - milestone: camera-ready
+        at: 1999-08-23
+        previous:
+          - at: 1999-08-15
+            reason: extended
   2000:
     title: 8th ACM Symposium on Advances in Geographic Information Systems
     when:
@@ -364,11 +420,37 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1145/355274
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20000801000000/http://www.cs.umn.edu/~siva/acmgis2000/index.html
     counts:
       submissions:
         breakdown:
           - label: items in the proceedings
             count: 35
+    deadlines:
+      - milestone: submission
+        at: 2000-05-20
+        deliverable: abstract
+        previous:
+          - at: 2000-05-05
+            reason: extended
+      - milestone: submission
+        at: 2000-05-31
+        deliverable: paper
+        previous:
+          - at: 2000-05-10
+            reason: extended
+      - milestone: notification
+        at: 2000-07-20
+        previous:
+          - at: 2000-07-15
+            reason: extended
+      - milestone: camera-ready
+        at: 2000-08-20
+        previous:
+          - at: 2000-08-15
+            reason: extended
   2001:
     title: 9th ACM International Symposium on Advances in Geographic Information Systems
     when:
@@ -394,11 +476,22 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1145/585147
+      - type: source
+        label: Deadline source
+        url: https://listserv.uga.edu/scripts/wa-UGA.exe?A2=0202&D=0&L=MAPS-L&P=8539023
     counts:
       submissions:
         overall:
           submitted: 81
           accepted: 28
+    deadlines:
+      - milestone: submission
+        at: 2002-05-10
+        deliverable: paper
+      - milestone: notification
+        at: 2002-07-10
+      - milestone: camera-ready
+        at: 2002-08-05
   2003:
     title: 11th ACM International Symposium on Advances in Geographic Information Systems
     when:
@@ -427,6 +520,12 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/1032222
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://people.cs.vt.edu/ctlu/Link-File/Link-Folder/ACM-GIS2004-CFP.pdf
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20040601000000/http://acmgis2004.cti.gr/
     counts:
       submissions:
         overall:
@@ -508,6 +607,20 @@ editions:
           affiliation: IBM T.J. Watson Research Center, USA
         - name: Yan Huang
           affiliation: University of North Texas, USA
+    deadlines:
+      - milestone: submission
+        at: 2004-05-17
+        deliverable: abstract
+      - milestone: submission
+        at: 2004-05-28T23:00:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2004-05-24
+            reason: extended
+      - milestone: notification
+        at: 2004-08-10
+      - milestone: camera-ready
+        at: 2004-09-01
   2005:
     title: 13th ACM International Workshop on Geographic Information Systems
     when:
@@ -622,6 +735,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/1183471
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20060701000000/http://www.itc.nl/acmgis06/
     counts:
       submissions:
         overall:
@@ -726,6 +842,17 @@ editions:
           affiliation: Fraunhofer ISST and FU Berlin, Germany
         - name: Stephan Winter
           affiliation: University of Melbourne, Australia
+    deadlines:
+      - milestone: submission
+        at: 2006-05-26
+        deliverable: abstract
+      - milestone: submission
+        at: 2006-06-02
+        deliverable: paper
+      - milestone: notification
+        at: 2006-07-24
+      - milestone: camera-ready
+        at: 2006-08-31
   2008:
     title: 16th ACM SIGSPATIAL International Symposium on Advances in Geographic Information Systems
     when:
@@ -741,6 +868,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/1463434
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20081001000000/http://acmgis08.cs.umn.edu/cfp.html
     counts:
       submissions:
         overall:
@@ -960,6 +1090,17 @@ editions:
           affiliation: National University of Singapore, Singapore
         - name: Justin Levandoski
           affiliation: University of Minnesota, USA
+    deadlines:
+      - milestone: submission
+        at: 2008-06-17T21:00:00-08:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2008-06-24T21:00:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2008-08-25
+      - milestone: camera-ready
+        at: 2008-09-07
   2009:
     title: 17th ACM SIGSPATIAL International Symposium on Advances in Geographic Information Systems
     when:
@@ -971,9 +1112,17 @@ editions:
       - milestone: submission
         deliverable: abstract
         at: 2009-06-25T23:59:00-05:00
+        previous:
+          - at: 2009-06-18
+            reason: extended
+        reference: https://web.archive.org/web/20170714035633/http://acmgis09.cs.umn.edu/submission.html
       - milestone: submission
         deliverable: paper
         at: 2009-07-02T23:59:00-05:00
+        previous:
+          - at: 2009-06-25
+            reason: extended
+        reference: https://web.archive.org/web/20170714035633/http://acmgis09.cs.umn.edu/submission.html
       - milestone: notification
         at: 2009-08-31
       - milestone: camera-ready
@@ -994,6 +1143,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/1653771
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20170714035633/http://acmgis09.cs.umn.edu/submission.html
     counts:
       submissions:
         overall:
@@ -1281,6 +1433,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/1869790
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100901000000/http://acmgis2010.cs.ucsb.edu/
     counts:
       submissions:
         overall:
@@ -1550,6 +1705,17 @@ editions:
           affiliation: National University of Singapore, Singapore
         - name: Shiyuan Wang
           affiliation: University of California at Santa Barbara, USA
+    deadlines:
+      - milestone: submission
+        at: 2010-06-24T23:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-07-03T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2010-09-02
+      - milestone: camera-ready
+        at: 2010-09-09
   2011:
     title: 19th ACM SIGSPATIAL International Symposium on Advances in Geographic Information Systems
     when:
@@ -1565,6 +1731,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/2093973
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20211128013919/http://acmgis2011.cs.umn.edu/
     counts:
       submissions:
         overall:
@@ -1853,6 +2022,29 @@ editions:
           affiliation: National University of Singapore, Singapore
         - name: Justin Levandoski
           affiliation: Microsoft Research, USA
+    deadlines:
+      - milestone: submission
+        at: 2011-06-24T17:00:00-07:00
+        deliverable: abstract
+        previous:
+          - at: 2011-06-17
+            reason: extended
+      - milestone: submission
+        at: 2011-07-01T17:00:00-07:00
+        deliverable: paper
+        previous:
+          - at: 2011-06-24
+            reason: extended
+      - milestone: notification
+        at: 2011-09-02
+      - milestone: camera-ready
+        at: 2011-09-16
+        previous:
+          - at: 2011-09-09
+            reason: extended
+      - milestone: registration
+        at: 2011-10-14
+        tier: early
   2012:
     title: 20th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -1867,6 +2059,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/2424321
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120801000000/http://acmgis2012.cs.umd.edu/
     counts:
       submissions:
         overall:
@@ -2144,6 +2339,21 @@ editions:
           affiliation: Université Libre de Bruxelles, Belgium
         - name: Marco Adelfio
           affiliation: University of Maryland, USA
+    deadlines:
+      - milestone: submission
+        at: 2012-05-01
+        tracks:
+          - Workshop proposals
+      - milestone: submission
+        at: 2012-07-02T23:59:00-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2012-07-02T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2012-08-27
+      - milestone: camera-ready
+        at: 2012-09-10
   2013:
     title: 21st ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -2158,6 +2368,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/2525314
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: http://sigspatial2013.sigspatial.org/camera-ready/
     counts:
       submissions:
         by-track:
@@ -2433,6 +2646,23 @@ editions:
           affiliation: Université Libre de Bruxelles, Belgium
         - name: Marco Adelfio
           affiliation: University of Maryland, USA
+    deadlines:
+      - milestone: submission
+        at: 2013-06-24
+        deliverable: abstract
+      - milestone: submission
+        at: 2013-07-01
+        deliverable: paper
+      - milestone: notification
+        at: 2013-08-28
+        previous:
+          - at: 2013-08-26
+            reason: extended
+      - milestone: camera-ready
+        at: 2013-09-16
+      - milestone: registration
+        at: 2013-09-16
+        deliverable: paper
   2014:
     title: 22nd ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -2454,6 +2684,11 @@ editions:
             reason: extended
       - milestone: notification
         at: 2014-08-26
+      - milestone: camera-ready
+        at: 2014-09-15
+      - milestone: registration
+        at: 2014-09-15
+        deliverable: paper
     links:
       - type: website
         url: https://sigspatial2014.sigspatial.org/
@@ -2470,6 +2705,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/2666310
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2014.sigspatial.org/camera-ready/
     counts:
       submissions:
         overall:
@@ -2764,6 +3002,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://sigspatial2015.sigspatial.org/cfp/
+      - type: source
+        label: Deadline source
+        url: http://sigspatial2015.sigspatial.org/camera-ready/
     counts:
       submissions:
         by-track:
@@ -3074,8 +3315,33 @@ editions:
         - name: Xiaofang Zhou
           affiliation: University of Queensland
     deadlines:
+      - milestone: submission
+        at: 2015-06-23
+        deliverable: abstract
+        previous:
+          - at: 2015-06-16
+            reason: extended
+      - milestone: submission
+        at: 2015-06-30
+        deliverable: paper
+        previous:
+          - at: 2015-06-23
+            reason: extended
       - milestone: notification
         at: 2015-08-25
+      - milestone: camera-ready
+        at: 2015-09-16
+      - milestone: registration
+        at: 2015-09-16
+        deliverable: paper
+      - milestone: registration
+        at: 2015-10-21
+        tier: early
+        previous:
+          - at: 2015-10-14
+            reason: extended
+          - at: 2015-09-30
+            reason: extended
   2016:
     title: 24th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -3395,6 +3661,38 @@ editions:
           affiliation: University of Iowa
         - name: Andreas Zuefle
           affiliation: George Mason University
+    deadlines:
+      - milestone: submission
+        at: 2016-06-21
+        deliverable: abstract
+        previous:
+          - at: 2016-06-14
+            reason: extended
+      - milestone: submission
+        at: 2016-06-28
+        deliverable: paper
+        previous:
+          - at: 2016-06-21
+            reason: extended
+      - milestone: notification
+        at: 2016-09-02
+        previous:
+          - at: 2016-08-31
+            reason: extended
+          - at: 2016-08-23
+            reason: extended
+      - milestone: camera-ready
+        at: 2016-09-23
+      - milestone: hotel
+        at: 2016-10-14
+      - milestone: registration
+        at: 2016-10-20
+        tier: early
+        previous:
+          - at: 2016-10-13
+            reason: extended
+          - at: 2016-09-30
+            reason: extended
   2017:
     title: 25th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -3725,6 +4023,41 @@ editions:
           affiliation: George Mason University
         - name: Min-Te Sun
           affiliation: National Central University
+    deadlines:
+      - milestone: submission
+        at: 2017-06-13
+        deliverable: abstract
+        previous:
+          - at: 2017-06-06
+            reason: extended
+      - milestone: submission
+        at: 2017-06-23
+        deliverable: paper
+        previous:
+          - at: 2017-06-20
+            reason: extended
+          - at: 2017-06-13
+            reason: extended
+      - milestone: notification
+        at: 2017-07-28
+        label: Preliminary reviews available
+      - milestone: notification
+        at: 2017-08-24
+        previous:
+          - at: 2017-08-17
+            reason: extended
+      - milestone: camera-ready
+        at: 2017-09-22
+      - milestone: registration
+        at: 2017-10-27
+        tier: early
+        previous:
+          - at: 2017-10-20
+            reason: extended
+          - at: 2017-10-13
+            reason: extended
+          - at: 2017-10-06
+            reason: extended
   2018:
     title: 26th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -3742,6 +4075,12 @@ editions:
       - type: source
         label: Deadline source
         url: https://sigspatial2018.sigspatial.org/cfp/
+      - type: source
+        label: Deadline source
+        url: http://sigspatial2018.sigspatial.org/cfp/
+      - type: source
+        label: Deadline source
+        url: http://sigspatial2018.sigspatial.org/camera-ready/
     counts:
       submissions:
         by-track:
@@ -4068,8 +4407,23 @@ editions:
         - name: Andreas Zuefle
           affiliation: George Mason University
     deadlines:
+      - milestone: submission
+        at: 2018-06-05T23:59:00-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-06-12T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2018-07-27
+        label: Preliminary reviews available
+      - milestone: submission
+        at: 2018-08-01
+        deliverable: author response
+        label: Rebuttal deadline
       - milestone: notification
         at: 2018-08-23
+      - milestone: camera-ready
+        at: 2018-09-21
   2019:
     title: 27th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -4087,6 +4441,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://sigspatial2019.sigspatial.org/cfp/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2019.sigspatial.org/camera-ready/
     counts:
       submissions:
         overall:
@@ -4414,8 +4771,23 @@ editions:
         - name: Andreas Züfle
           affiliation: George Mason University
     deadlines:
+      - milestone: submission
+        at: 2019-06-04T23:59:00-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2019-06-11T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-08-01
+        label: Preliminary reviews available
+      - milestone: submission
+        at: 2019-08-05
+        deliverable: author response
+        label: Rebuttal deadline
       - milestone: notification
         at: 2019-08-22
+      - milestone: camera-ready
+        at: 2019-09-20
   2020:
     title: 28th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -4435,6 +4807,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://sigspatial2020.sigspatial.org/cfp/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2020.sigspatial.org/camera-ready/
     counts:
       submissions:
         overall:
@@ -4748,8 +5123,29 @@ editions:
         - name: Andreas Züfle
           affiliation: George Mason University
     deadlines:
+      - milestone: submission
+        at: 2020-06-16T23:59:00-07:00
+        deliverable: abstract
+        previous:
+          - at: 2020-06-02T23:59:00-07:00
+            reason: extended
+      - milestone: submission
+        at: 2020-06-23T23:59:00-07:00
+        deliverable: paper
+        previous:
+          - at: 2020-06-09T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at: 2020-07-30
+        label: Preliminary reviews available
+      - milestone: submission
+        at: 2020-08-03
+        deliverable: author response
+        label: Rebuttal deadline
       - milestone: notification
         at: 2020-08-20
+      - milestone: camera-ready
+        at: 2020-09-18
   2021:
     title: 29th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -4767,6 +5163,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://sigspatial2021.sigspatial.org/cfp/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2021.sigspatial.org/camera-ready/
     counts:
       submissions:
         overall:
@@ -5047,8 +5446,23 @@ editions:
         - name: Andreas Züfle
           affiliation: George Mason University
     deadlines:
+      - milestone: submission
+        at: 2021-05-27T23:59:00-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-06-10T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-07-22
+        label: Preliminary reviews available
+      - milestone: submission
+        at: 2021-07-28
+        deliverable: author response
+        label: Rebuttal deadline
       - milestone: notification
         at: 2021-08-14
+      - milestone: camera-ready
+        at: 2021-09-17
   2022:
     title: 30th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -5063,6 +5477,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/3557915
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2022.sigspatial.org/cfp/
     counts:
       submissions:
         overall:
@@ -5360,6 +5777,24 @@ editions:
         - name: Simonas Saltenis
           affiliation: Vilnius University, Lithuania
         - name: Erik Hoel
+    deadlines:
+      - milestone: submission
+        at: 2022-06-10T23:59:00-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2022-06-17T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-08-02
+        label: Preliminary reviews available
+      - milestone: submission
+        at: 2022-08-07T23:59:00-07:00
+        deliverable: author response
+        label: Rebuttal deadline
+      - milestone: notification
+        at: 2022-08-22
+      - milestone: camera-ready
+        at: 2022-09-16T23:59:00-07:00
   2023:
     title: 31st ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -5374,6 +5809,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/3589132
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2023.sigspatial.org/cfp/
     counts:
       submissions:
         overall:
@@ -5783,6 +6221,39 @@ editions:
         - name: Martin Werner
           affiliation: Technical University of Munich, Germany
           track: vision, data, and resources
+    deadlines:
+      - milestone: submission
+        at: 2023-06-09T23:59:00-07:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-06-23T23:59:00-07:00
+        deliverable: paper
+        previous:
+          - at: 2023-06-16T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at: 2023-08-11
+        label: Preliminary reviews available
+        previous:
+          - at: 2023-08-04
+            reason: extended
+      - milestone: submission
+        at: 2023-08-18T23:59:00-07:00
+        deliverable: author response
+        label: Rebuttal deadline
+        previous:
+          - at: 2023-08-11T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at: 2023-09-08
+      - milestone: camera-ready
+        at: 2023-09-29T23:59:00-07:00
+      - milestone: registration
+        at: 2023-10-26
+        tier: early
+        previous:
+          - at: 2023-10-23
+            reason: extended
   2024:
     title: 32nd ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -6152,10 +6623,32 @@ editions:
           track: vision, data, and resources
     deadlines:
       - milestone: submission
-        at: 2024-05-31
+        at: 2024-05-31T23:59:00-07:00
         deliverable: abstract
+        previous:
+          - at: 2024-05-24
+            reason: extended
+        reference: https://sigspatial2024.sigspatial.org/cfp/
+      - milestone: submission
+        at: 2024-06-07T23:59:00-07:00
+        deliverable: paper
+        previous:
+          - at: 2024-05-31
+            reason: extended
+      - milestone: notification
+        at: 2024-07-26
+        label: Preliminary reviews available
+      - milestone: submission
+        at: 2024-08-04T23:59:00-07:00
+        deliverable: author response
+        label: Rebuttal deadline
+        previous:
+          - at: 2024-08-02T23:59:00-07:00
+            reason: extended
       - milestone: notification
         at: 2024-08-23
+      - milestone: camera-ready
+        at: 2024-09-13T23:59:00-07:00
   2025:
     title: 33rd ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -6170,6 +6663,36 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/3748636
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/research-submission/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/vision-submission/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/application-submission/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/short-paper-submission/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/industry-submission/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/src-submission/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/tutorials-submission/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/registration/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/demo-submission/
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2025.sigspatial.org/camera-ready/
     counts:
       submissions:
         by-track:
@@ -6936,6 +7459,191 @@ editions:
         - name: Andreas Züfle
           affiliation: Emory University, USA
           track: short paper
+    deadlines:
+      - milestone: submission
+        at: 2025-05-02
+        tracks:
+          - Workshop proposals
+      - milestone: submission
+        at: 2025-05-30T23:59:00-07:00
+        deliverable: abstract
+        tracks:
+          - research
+        previous:
+          - at: 2025-05-23
+            reason: extended
+      - milestone: notification
+        at: 2025-06-02
+        tracks:
+          - Workshop proposals
+      - milestone: submission
+        at: 2025-06-06T23:59:00-07:00
+        deliverable: paper
+        tracks:
+          - research
+        previous:
+          - at: 2025-05-30
+            reason: extended
+      - milestone: submission
+        at: 2025-06-06T23:59:00-07:00
+        deliverable: abstract
+        tracks:
+          - vision
+        previous:
+          - at: 2025-05-23
+            reason: extended
+      - milestone: submission
+        at: 2025-06-06T23:59:00-07:00
+        deliverable: abstract
+        tracks:
+          - applications
+        previous:
+          - at: 2025-05-23
+            reason: extended
+      - milestone: submission
+        at: 2025-06-06T23:59:00-07:00
+        deliverable: abstract
+        tracks:
+          - short papers
+        previous:
+          - at: 2025-05-23
+            reason: extended
+      - milestone: submission
+        at: 2025-06-06T23:59:00-07:00
+        deliverable: abstract
+        tracks:
+          - industry
+        previous:
+          - at: 2025-05-23
+            reason: extended
+      - milestone: submission
+        at: 2025-06-13T23:59:00-07:00
+        deliverable: paper
+        tracks:
+          - vision
+        previous:
+          - at: 2025-05-30
+            reason: extended
+      - milestone: submission
+        at: 2025-06-13T23:59:00-07:00
+        deliverable: paper
+        tracks:
+          - applications
+        previous:
+          - at: 2025-05-30
+            reason: extended
+      - milestone: submission
+        at: 2025-06-13T23:59:00-07:00
+        deliverable: paper
+        tracks:
+          - short papers
+        previous:
+          - at: 2025-05-30
+            reason: extended
+      - milestone: submission
+        at: 2025-06-13T23:59:00-07:00
+        deliverable: paper
+        tracks:
+          - industry
+        previous:
+          - at: 2025-05-30
+            reason: extended
+      - milestone: submission
+        at: 2025-06-15T23:59:00-07:00
+        deliverable: paper
+        tracks:
+          - demos
+        previous:
+          - at: 2025-05-30
+            reason: extended
+      - milestone: submission
+        at: 2025-07-03
+        tracks:
+          - Tutorial proposals
+      - milestone: submission
+        at: 2025-07-25
+        deliverable: paper
+        tracks:
+          - Student Research Competition
+      - milestone: notification
+        at: 2025-07-25
+        tracks:
+          - Tutorial proposals
+      - milestone: notification
+        at: 2025-07-31T23:59:00-07:00
+        tracks:
+          - industry
+      - milestone: notification
+        at: 2025-07-31T23:59:00-07:00
+        tracks:
+          - demos
+      - milestone: notification
+        at: 2025-08-04T23:59:00-07:00
+        tracks:
+          - short papers
+        previous:
+          - at: 2025-07-31
+            reason: extended
+      - milestone: notification
+        at: 2025-08-05T23:59:00-07:00
+        tracks:
+          - research
+        previous:
+          - at: 2025-07-31
+            reason: extended
+      - milestone: notification
+        at: 2025-08-05T23:59:00-07:00
+        tracks:
+          - vision
+        previous:
+          - at: 2025-07-31
+            reason: extended
+      - milestone: notification
+        at: 2025-08-08T23:59:00-07:00
+        tracks:
+          - applications
+        previous:
+          - at: 2025-08-05
+            reason: extended
+      - milestone: notification
+        at: 2025-08-15
+        tracks:
+          - Student Research Competition
+      - milestone: camera-ready
+        at: 2025-08-21
+        tracks:
+          - Tutorial proposals
+      - milestone: camera-ready
+        at: 2025-09-01
+        tracks:
+          - research
+          - vision
+          - short papers
+          - industry
+          - demos
+        previous:
+          - at: 2025-08-21T23:59:00-07:00
+            reason: extended
+      - milestone: camera-ready
+        at: 2025-09-01T23:59:00-07:00
+        tracks:
+          - applications
+        previous:
+          - at: 2025-08-21
+            reason: extended
+      - milestone: submission
+        at: 2025-09-10
+        deliverable: paper
+        tracks:
+          - GIS Cup
+      - milestone: registration
+        at: 2025-10-17
+        tier: early
+      - milestone: notification
+        at:
+          month: 2025-10
+        tracks:
+          - GIS Cup
   2026:
     title: 34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
     when:
@@ -7106,6 +7814,9 @@ editions:
         previous:
           - at: 2026-08-19T23:59:00-07:00
             reason: extended
+      - milestone: registration
+        at: 2026-10-17
+        tier: early
     links:
       - type: website
         url: https://sigspatial2026.sigspatial.org/
@@ -7156,6 +7867,9 @@ editions:
       - type: program
         url: https://sigspatial2026.sigspatial.org/src-accepted/
         label: Accepted PhD/Grad Workshop & SRC Papers
+      - type: source
+        label: Deadline source
+        url: https://sigspatial2026.sigspatial.org/registration.html
     counts:
       submissions:
         by-track:

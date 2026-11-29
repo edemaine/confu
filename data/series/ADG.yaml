@@ -46,6 +46,9 @@ editions:
         label: Proceedings front matter
       - type: website
         url: http://www-polsys.lip6.fr/~wang/ADG98
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210418083837/https://www-polsys.lip6.fr/~wang/ADG98
     counts:
       submissions:
         breakdown:
@@ -61,15 +64,37 @@ editions:
           role: chair
         - name: Dongming Wang
         - name: Lu Yang
+    deadlines:
+      - milestone: submission
+        at: 1998-06-15
+        deliverable: abstract
+      - milestone: submission
+        at: 1998-09-15
+        deliverable: paper
+        tracks:
+          - Post-proceedings
+      - milestone: notification
+        at: 1998-11-15
+        tracks:
+          - Post-proceedings
+      - milestone: camera-ready
+        at: 1998-12-14
+        tracks:
+          - Post-proceedings
   2000:
     title: 3rd International Workshop on Automated Deduction in Geometry
     deadlines:
       - milestone: submission
         at: 2000-06-20
       - milestone: notification
-        at: 2000-06-20
-      - milestone: camera-ready
+        at: 2000-07-20
+        reference: https://web.archive.org/web/20210921025929/https://www-polsys.lip6.fr/~wang/ADG2000
+      - milestone: submission
         at: 2000-11-20
+        deliverable: paper
+        tracks:
+          - Post-proceedings
+        reference: https://web.archive.org/web/20210921025929/https://www-polsys.lip6.fr/~wang/ADG2000
     when:
       start: 2000-09-25
       end: 2000-09-27
@@ -84,6 +109,9 @@ editions:
         label: Proceedings front matter
       - type: website
         url: http://www-polsys.lip6.fr/~wang/ADG2000/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210921025929/https://www-polsys.lip6.fr/~wang/ADG2000
     counts:
       submissions:
         breakdown:
@@ -144,6 +172,9 @@ editions:
         label: Proceedings front matter
       - type: website
         url: http://www.risc.jku.at/conferences/adg2002/
+      - type: source
+        label: Deadline source
+        url: https://www3.risc.jku.at/conferences/adg2002/
     counts:
       submissions:
         notes:
@@ -181,6 +212,20 @@ editions:
           role: chair
         - name: Lu Yang
           affiliation: Chengdu, China
+    deadlines:
+      - milestone: submission
+        at: 2002-06-03
+        deliverable: extended abstract
+      - milestone: notification
+        at: 2002-07-03
+      - milestone: registration
+        at: 2002-07-13
+        tier: early
+      - milestone: submission
+        at: 2002-11-04
+        deliverable: paper
+        tracks:
+          - Post-proceedings
   2004:
     title: 5th International Workshop on Automated Deduction in Geometry
     when:
@@ -195,6 +240,9 @@ editions:
         label: Proceedings front matter
       - type: website
         url: https://www.uc.pt/en/congressos/adg/adg2004
+      - type: source
+        label: Deadline source
+        url: https://sarielhp.org/research/CG/compgeom/msg00914.html
     counts:
       submissions:
         breakdown:
@@ -249,6 +297,12 @@ editions:
           affiliation: Passau, Germany
         - name: Xiao-Shan Gao
           affiliation: Beijing, China
+    deadlines:
+      - milestone: submission
+        at: 2004-06-20
+        deliverable: extended abstract
+      - milestone: notification
+        at: 2004-07-12
   2006:
     title: 6th International Workshop on Automated Deduction in Geometry
     when:
@@ -341,6 +395,9 @@ editions:
         label: Proceedings front matter
       - type: website
         url: http://adg2008.redlog.eu/
+      - type: source
+        label: Deadline source
+        url: http://adg2008.redlog.eu/dates.html
     counts:
       submissions:
         breakdown:
@@ -401,6 +458,15 @@ editions:
           affiliation: Beijing, China
         - name: Zhenbing Zeng
           affiliation: Shanghai, China
+    deadlines:
+      - milestone: submission
+        at: 2008-06-16
+        deliverable: extended abstract
+        previous:
+          - at: 2008-06-10
+            reason: extended
+      - milestone: notification
+        at: 2008-07-31
   2010:
     title: 8th International Workshop on Automated Deduction in Geometry
     when:
@@ -415,6 +481,9 @@ editions:
         label: Proceedings front matter
       - type: website
         url: http://icube-web.unistra.fr/adg2010
+      - type: source
+        label: Deadline source
+        url: https://adg2010.icube.unistra.fr/index.php?title=Important_Dates
     counts:
       submissions:
         breakdown:
@@ -476,6 +545,20 @@ editions:
           affiliation: France
         - name: Robert Joan-Arinyo
           affiliation: Spain
+    deadlines:
+      - milestone: submission
+        at: 2010-03-01
+        deliverable: extended abstract
+        previous:
+          - at: 2010-02-22
+            reason: extended
+      - milestone: notification
+        at: 2010-03-29
+      - milestone: submission
+        at: 2011-01-16
+        deliverable: paper
+        tracks:
+          - Post-proceedings
   2012:
     title: 9th International Workshop on Automated Deduction in Geometry
     when:
@@ -490,6 +573,9 @@ editions:
         label: Proceedings front matter
       - type: website
         url: http://dream.inf.ed.ac.uk/events/adg2012/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20190321050137/https://dream.inf.ed.ac.uk/events/adg2012/
     counts:
       submissions:
         breakdown:
@@ -545,6 +631,33 @@ editions:
           affiliation: University of Florida, USA
         - name: Thomas Sturm
           affiliation: Max-Planck-Institut für Informatik
+    deadlines:
+      - milestone: submission
+        at: 2012-07-08
+        deliverable: extended abstract or full paper
+        previous:
+          - at: 2012-07-01
+            reason: extended
+      - milestone: notification
+        at: 2012-07-30
+      - milestone: registration
+        at: 2012-08-20
+        tier: early
+      - milestone: camera-ready
+        at: 2012-09-01
+      - milestone: submission
+        at: 2013-02-24
+        deliverable: paper
+        tracks:
+          - Post-proceedings
+      - milestone: notification
+        at: 2013-04-08
+        tracks:
+          - Post-proceedings
+      - milestone: camera-ready
+        at: 2013-04-29
+        tracks:
+          - Post-proceedings
   2014:
     title: 10th International Workshop on Automated Deduction in Geometry
     when:
@@ -559,6 +672,9 @@ editions:
         label: Proceedings front matter
       - type: website
         url: https://www.uc.pt/en/congressos/adg/adg2014
+      - type: source
+        label: Deadline source
+        url: https://www.mail-archive.com/om@openmath.org/msg00768.html
     counts:
       submissions:
         notes:
@@ -620,6 +736,17 @@ editions:
           affiliation: Chinese Academy of Sciences, China
         - name: Dongming Wang
           affiliation: Beihang University, China and UPMC-CNRS, France
+    deadlines:
+      - milestone: submission
+        at: 2014-05-04
+        deliverable: extended abstract or full paper
+      - milestone: notification
+        at: 2014-06-08
+      - milestone: camera-ready
+        at: 2014-06-22
+      - milestone: registration
+        at: 2014-06-22
+        tier: early
   2016:
     title: 11th International Workshop on Automated Deduction in Geometry
     when:
@@ -634,6 +761,9 @@ editions:
       - type: source
         url: https://isabelle.systems/zulip-archive/stream/336180-Archive-Mirror.3A-Isabelle-Users-Mailing-List/topic/.5Bisabelle.5D.20ADG.202016.20.3A.20deadline.20extended.20until.20May.202.html
         label: Organizers’ call for papers
+      - type: source
+        label: Deadline source
+        url: https://sarielhp.org/research/CG/compgeom/msg02222.html
     counts:
       submissions:
         breakdown:
@@ -688,6 +818,17 @@ editions:
       - milestone: submission
         at: 2016-05-02
         deliverable: paper
+        previous:
+          - at: 2016-04-25
+            reason: extended
+        reference: https://sarielhp.org/research/CG/compgeom/msg02222.html
+      - milestone: notification
+        at: 2016-05-23
+      - milestone: camera-ready
+        at: 2016-06-06
+      - milestone: registration
+        at: 2016-06-06
+        tier: early
   2018:
     title: 12th International Conference on Automated Deduction in Geometry
     when:
@@ -699,6 +840,9 @@ editions:
         url: https://adg2018.cc4cm.org/
       - type: proceedings
         url: https://www3.risc.jku.at/conferences/adg2021/prev/ADG2018Proceedings.pdf
+      - type: source
+        label: Deadline source
+        url: https://adg-foundation.info/confs/adg2018.cc4cm.org/index.html
     counts:
       submissions:
         breakdown:
@@ -730,6 +874,20 @@ editions:
         - name: Thomas Sturm
         - name: Dingkang Wang
         - name: Chee K. Yap
+    deadlines:
+      - milestone: submission
+        at: 2018-06-15
+        deliverable: extended abstract or full paper
+        previous:
+          - at: 2018-05-25
+            reason: extended
+      - milestone: notification
+        at: 2018-07-15
+      - milestone: camera-ready
+        at: 2018-07-31
+      - milestone: registration
+        at: 2018-08-01
+        tier: early
   2021:
     title: 13th International Conference on Automated Deduction in Geometry
     when:
@@ -751,6 +909,9 @@ editions:
         url: https://arxiv.org/abs/2112.14770
       - type: proceedings
         url: https://cgi.cse.unsw.edu.au/~eptcs/content.cgi?ADG2021
+      - type: source
+        label: Deadline source
+        url: https://www3.risc.jku.at/conferences/adg2021/?content=cfp
     counts:
       submissions:
         notes:
@@ -769,6 +930,9 @@ editions:
         at: 2021-07-07
       - milestone: camera-ready
         at: 2021-08-15
+      - milestone: registration
+        at: 2021-08-15
+        tier: early
       - milestone: registration
         at: 2021-09-13
     committees:
@@ -931,6 +1095,9 @@ editions:
       - type: source
         url: https://adg-foundation.info/confs/www.uc.pt/events/adg/2025/accepted-papers-abstracts/index.html
         label: Abstracts and presentations
+      - type: source
+        label: Deadline source
+        url: https://aarinc.org/Newsletters/148-2025-09.html
     counts:
       submissions:
         breakdown:
@@ -942,6 +1109,11 @@ editions:
         deliverable: extended abstract
       - milestone: notification
         at: 2025-06-01
+      - milestone: submission
+        at: 2026-01-25
+        deliverable: full paper
+        tracks:
+          - Journal special issue
     committees:
       program:
         - name: Julien Narboux

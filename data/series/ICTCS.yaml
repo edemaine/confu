@@ -75,6 +75,17 @@ editions:
         label: Conference history
       - type: website
         url: http://www.dia.unisa.it/ICTCS98/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19980701000000/http://www.dia.unisa.it/ICTCS98/
+    deadlines:
+      - milestone: submission
+        at: 1998-05-15
+        deliverable: paper
+      - milestone: notification
+        at: 1998-06-26
+      - milestone: camera-ready
+        at: 1998-07-10
   2001:
     title: 7th Italian Conference on Theoretical Computer Science
     deadlines:
@@ -87,6 +98,9 @@ editions:
         at: 2001-06-06
       - milestone: camera-ready
         at: 2001-07-15
+      - milestone: registration
+        at: 2001-09-20
+        tier: early
     when:
       start: 2001-10-04
       end: 2001-10-06
@@ -104,6 +118,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-45446-5/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ictcs01.di.unito.it/registration.html
     counts:
       submissions:
         overall:
@@ -294,6 +311,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.orcca.on.ca/conferences/pasco2007/site/submission/submission.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20070501000000/http://www.disp.uniroma2.it/ictcs07/cfp.html
     committees:
       program:
         - name: Marcella Anselmo
@@ -321,8 +341,17 @@ editions:
         - name: Maurizio Saltali
     deadlines:
       - milestone: submission
-        at: 2007-04-16
+        at: 2007-04-15
+        deliverable: abstract
+      - milestone: submission
+        at: 2007-04-19
         deliverable: paper
+        previous:
+          - at: 2007-04-16
+            reason: extended
+        reference: https://web.archive.org/web/20070501000000/http://www.disp.uniroma2.it/ictcs07/cfp.html
+      - milestone: notification
+        at: 2007-05-31
   2009:
     title: 11th Italian Conference on Theoretical Computer Science
     location: Cremona, Italy
@@ -338,6 +367,12 @@ editions:
       - type: source
         url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EFB632F6462F224C3312F72619770406/S0988375411000142a.pdf/ictcs_09foreword.pdf
         label: Special issue foreword
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20090701000000/http://www.cremona.polimi.it/ictcs09/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20090701000000/http://www.cremona.polimi.it/ictcs09/imp_dates.html
     counts:
       submissions:
         overall:
@@ -345,6 +380,20 @@ editions:
           accepted: 34
         notes:
           - Abstracts selected for presentation. The meeting did not publish formal proceedings.
+    deadlines:
+      - milestone: submission
+        at: 2009-06-28
+        deliverable: paper
+        previous:
+          - at: 2009-06-15
+            reason: extended
+      - milestone: notification
+        at: 2009-07-15
+      - milestone: registration
+        at: 2009-08-31
+        tier: early
+      - milestone: camera-ready
+        at: 2009-09-16
   2010:
     title: 12th Italian Conference on Theoretical Computer Science
     location: Camerino, Italy
@@ -357,6 +406,21 @@ editions:
         label: Conference history
       - type: website
         url: http://www.cs.unicam.it/ictcs2010/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100601000000/http://www.cs.unicam.it/ictcs2010/imp_dates.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2010-05-20
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-05-27
+        deliverable: paper
+      - milestone: notification
+        at: 2010-06-20
+      - milestone: registration
+        at: 2010-08-09
+        tier: early
   2012:
     title: 13th Italian Conference on Theoretical Computer Science
     location: Varese, Italy
@@ -372,6 +436,9 @@ editions:
       - type: source
         url: http://ictcs.di.unimi.it/?page=committee
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: http://ictcs.di.unimi.it/?page=dates
     committees:
       program:
         - name: Paolo Massazza
@@ -394,11 +461,28 @@ editions:
         - name: Paola Spoletini
           affiliation: University of Insubria
     deadlines:
+      - milestone: submission
+        at: 2012-05-31
+        deliverable: abstract
+        previous:
+          - at: 2012-05-20
+            reason: extended
+      - milestone: submission
+        at: 2012-06-07
+        deliverable: paper
+        previous:
+          - at: 2012-05-27
+            reason: extended
       - milestone: notification
         at: 2012-07-10
       - milestone: registration
         at: 2012-08-11
         tier: early
+      - milestone: camera-ready
+        at: 2012-08-11
+        previous:
+          - at: 2012-07-31
+            reason: extended
       - milestone: registration
         at: 2012-09-15
         tier: late
@@ -414,6 +498,26 @@ editions:
         label: Conference history
       - type: website
         url: http://www1.unipa.it/ictcs13/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20130701000000/http://www1.unipa.it/ictcs13/dates.html
+    deadlines:
+      - milestone: submission
+        at: 2013-05-31
+        deliverable: paper
+        previous:
+          - at: 2013-05-24
+            reason: extended
+      - milestone: notification
+        at: 2013-06-25
+      - milestone: camera-ready
+        at: 2013-07-16
+      - milestone: registration
+        at: 2013-07-25
+        tier: early
+      - milestone: registration
+        at: 2013-08-31
+        tier: late
   2014:
     title: 15th Italian Conference on Theoretical Computer Science
     location: Perugia, Italy
@@ -438,6 +542,9 @@ editions:
       - type: source
         url: https://bulletin.eatcs.org/index.php/beatcs/article/download/300/282
         label: Conference report
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20140601000000/http://www.dmi.unipg.it/ictcs2014/dates.html
     counts:
       submissions:
         overall:
@@ -505,6 +612,23 @@ editions:
           affiliation: Università di Palermo
         - name: Maurice Ter Beek
           affiliation: ISTI-CNR, Pisa
+    deadlines:
+      - milestone: submission
+        at: 2014-06-08
+        deliverable: paper
+        previous:
+          - at: 2014-05-27
+            reason: extended
+      - milestone: notification
+        at: 2014-07-15
+      - milestone: camera-ready
+        at: 2014-08-10
+      - milestone: registration
+        at: 2014-08-20
+        tier: early
+      - milestone: registration
+        at: 2014-09-15
+        tier: late
   2015:
     title: 16th Italian Conference on Theoretical Computer Science
     location: Firenze, Italy
@@ -522,6 +646,9 @@ editions:
       - type: source
         url: https://bulletin.eatcs.org/index.php/beatcs/article/download/359/341
         label: Conference report
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20150601000000/http://ictcs2015.disia.unifi.it/
     counts:
       registrations:
         total: 50
@@ -530,6 +657,17 @@ editions:
         - name: Pierluigi Crescenzi
         - name: Michele Loreti
         - name: Betti Venneri
+    deadlines:
+      - milestone: submission
+        at: 2015-05-25
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-06-08T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-07-15
+      - milestone: camera-ready
+        at: 2015-08-31
   2016:
     title: 17th Italian Conference on Theoretical Computer Science
     location: Lecce, Italy
@@ -554,6 +692,9 @@ editions:
       - type: source
         url: https://bulletin.eatcs.org/index.php/beatcs/article/download/436/448
         label: Conference report
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20160601000000/http://ictcs2016.unisalento.it/
     counts:
       submissions:
         overall:
@@ -583,6 +724,24 @@ editions:
           affiliation: Università di Padova
         - name: Paola Vocca
           affiliation: Università della Tuscia
+    deadlines:
+      - milestone: submission
+        at: 2016-05-25
+        deliverable: abstract
+        label: Optional abstract submission
+      - milestone: submission
+        at: 2016-06-18
+        deliverable: paper
+        previous:
+          - at: 2016-06-08
+            reason: extended
+      - milestone: notification
+        at: 2016-07-18
+        previous:
+          - at: 2016-07-10
+            reason: extended
+      - milestone: camera-ready
+        at: 2016-08-31
   2017:
     title: 18th Italian Conference on Theoretical Computer Science
     location: Napoli, Italy
@@ -600,6 +759,9 @@ editions:
       - type: source
         url: https://ceur-ws.org/Vol-1949/preface.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20170601000000/http://ictcs2017.unina.it/?page_id=48
     counts:
       submissions:
         overall:
@@ -679,6 +841,28 @@ editions:
           affiliation: University of Torino
         - name: Tiziano Villa
           affiliation: University of Verona
+    deadlines:
+      - milestone: submission
+        at: 2017-06-07
+        deliverable: abstract
+      - milestone: submission
+        at: 2017-06-07
+        deliverable: paper
+        previous:
+          - at: 2017-05-25
+            reason: extended
+      - milestone: notification
+        at: 2017-07-14
+        previous:
+          - at: 2017-07-07
+            reason: extended
+          - at: 2017-06-30
+            reason: extended
+      - milestone: camera-ready
+        at: 2017-07-24
+      - milestone: registration
+        at: 2017-07-24
+        tier: early
   2018:
     title: 19th Italian Conference on Theoretical Computer Science
     location: Urbino, Italy
@@ -696,6 +880,9 @@ editions:
       - type: source
         url: https://ceur-ws.org/Vol-2243/preface.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: http://www.sti.uniurb.it/events/ictcs2018/dates.html
     counts:
       submissions:
         overall:
@@ -775,6 +962,29 @@ editions:
           affiliation: Università della Tuscia
         - name: Elena Zucca
           affiliation: Università di Genova
+    deadlines:
+      - milestone: submission
+        at: 2018-05-24
+        deliverable: abstract
+        previous:
+          - at: 2018-05-17
+            reason: extended
+      - milestone: submission
+        at: 2018-05-31
+        deliverable: paper
+        previous:
+          - at: 2018-05-24
+            reason: extended
+      - milestone: notification
+        at: 2018-07-02
+        previous:
+          - at: 2018-06-30
+            reason: extended
+      - milestone: camera-ready
+        at: 2018-07-20
+        label: Pre-proceedings revision
+      - milestone: camera-ready
+        at: 2018-11-05
   2019:
     title: 20th Italian Conference on Theoretical Computer Science
     location: Como, Italy
@@ -792,6 +1002,9 @@ editions:
       - type: source
         url: https://ceur-ws.org/Vol-2504/preface.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20190701000000/https://disat.uninsubria.it/~simone.tini/ICTCS/dates.html
     counts:
       submissions:
         overall:
@@ -805,6 +1018,29 @@ editions:
         - name: Paolo Massazza
         - name: Nicoletta Sabadini
         - name: Simone Tini
+    deadlines:
+      - milestone: submission
+        at: 2019-05-31
+        deliverable: abstract
+        previous:
+          - at: 2019-05-17
+            reason: extended
+      - milestone: submission
+        at: 2019-06-02
+        deliverable: paper
+        previous:
+          - at: 2019-05-24
+            reason: extended
+      - milestone: notification
+        at: 2019-06-30
+        previous:
+          - at: 2019-06-26
+            reason: extended
+      - milestone: camera-ready
+        at: 2019-07-20
+        label: Pre-proceedings revision
+      - milestone: camera-ready
+        at: 2019-09-30
   2020:
     title: 21st Italian Conference on Theoretical Computer Science
     location: Online
@@ -909,6 +1145,17 @@ editions:
       - milestone: submission
         at: 2020-06-01
         deliverable: paper
+        previous:
+          - at: 2020-05-25
+            reason: extended
+        reference: https://sites.google.com/view/ictcs-2020/home/important-dates
+      - milestone: notification
+        at: 2020-07-03
+      - milestone: camera-ready
+        at: 2020-07-20
+        label: Pre-proceedings revision
+      - milestone: camera-ready
+        at: 2020-09-30
   2021:
     title: 22nd Italian Conference on Theoretical Computer Science
     location: Bologna, Italy
@@ -929,6 +1176,9 @@ editions:
       - type: source
         url: http://helm.cs.unibo.it/ictcs2021/committees.html
         label: Conference committees
+      - type: source
+        label: Deadline source
+        url: http://helm.cs.unibo.it/ictcs2021/dates.html
     counts:
       submissions:
         overall:
@@ -988,6 +1238,28 @@ editions:
           affiliation: DIBRIS – University of Genova, Italy
         - name: Roberto Zunino
           affiliation: University of Trento, Italy
+    deadlines:
+      - milestone: submission
+        at: 2021-05-28
+        deliverable: abstract
+        previous:
+          - at: 2021-05-17
+            reason: extended
+      - milestone: submission
+        at: 2021-05-28
+        deliverable: paper
+        previous:
+          - at: 2021-05-24
+            reason: extended
+      - milestone: notification
+        at: 2021-06-30
+      - milestone: camera-ready
+        at: 2021-07-31
+      - milestone: registration
+        at: 2021-08-31
+        deliverable: paper
+      - milestone: registration
+        at: 2021-09-10
   2022:
     title: 23rd Italian Conference on Theoretical Computer Science
     location: Rome, Italy
@@ -1005,6 +1277,12 @@ editions:
       - type: source
         url: https://ceur-ws.org/Vol-3284/preface.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://easyconferences.eu/ictcs2022/important-dates/
+      - type: source
+        label: Deadline source
+        url: https://easyconferences.eu/ictcs2022/registration/
     counts:
       submissions:
         overall:
@@ -1014,6 +1292,27 @@ editions:
       organizing:
         - name: Ugo Dal Lago
         - name: Daniele Gorla
+    deadlines:
+      - milestone: submission
+        at: 2022-05-22
+        deliverable: abstract
+        previous:
+          - at: 2022-05-15
+            reason: extended
+      - milestone: submission
+        at: 2022-05-25
+        deliverable: paper
+        previous:
+          - at: 2022-05-22
+            reason: extended
+      - milestone: notification
+        at: 2022-06-30
+        previous:
+          - at: 2022-06-24
+            reason: extended
+      - milestone: registration
+        at: 2022-07-31
+        tier: early
   2023:
     title: 24th Italian Conference on Theoretical Computer Science
     location: Palermo, Italy
@@ -1116,10 +1415,32 @@ editions:
           affiliation: University of Genova, Italy
     deadlines:
       - milestone: submission
-        at: 2023-06-07
+        at: 2023-06-07T23:59:00-12:00
         deliverable: abstract
+        previous:
+          - at: 2023-05-30
+            reason: extended
+        reference: https://ictcs2023.unipa.it/important-dates/
+      - milestone: submission
+        at: 2023-06-11
+        deliverable: paper
+        previous:
+          - at: 2023-06-08
+            reason: extended
+          - at: 2023-06-04
+            reason: extended
       - milestone: notification
         at: 2023-07-18
+        previous:
+          - at: 2023-07-04
+            reason: extended
+        reference: https://ictcs2023.unipa.it/important-dates/
+      - milestone: camera-ready
+        at: 2023-07-31
+        label: Pre-proceedings revision
+        previous:
+          - at: 2023-07-16
+            reason: extended
   2024:
     title: 25th Italian Conference on Theoretical Computer Science
     location: Torino, Italy
@@ -1137,6 +1458,12 @@ editions:
       - type: source
         url: https://ceur-ws.org/Vol-3811/preface.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://ictcs2024.di.unito.it/registration/
+      - type: source
+        label: Deadline source
+        url: https://ictcs2024.di.unito.it/important-dates/
     counts:
       submissions:
         overall:
@@ -1203,6 +1530,22 @@ editions:
           affiliation: Università del Salento
         - name: Margherita Zorzi
           affiliation: Università di Verona
+    deadlines:
+      - milestone: submission
+        at: 2024-06-23
+        deliverable: paper
+      - milestone: notification
+        at: 2024-07-21
+      - milestone: registration
+        at: 2024-08-11
+        tier: early
+      - milestone: camera-ready
+        at: 2024-08-25
+        label: Pre-proceedings revision
+      - milestone: camera-ready
+        at:
+          date: 2024-10-13
+          time: 12:00
   2025:
     title: 26th Italian Conference on Theoretical Computer Science
     location: Pescara, Italy
@@ -1303,6 +1646,12 @@ editions:
         - name: Francesca Scozzari
           affiliation: Università di Chieti-Pescara
     deadlines:
+      - milestone: submission
+        at: 2025-06-22
+        deliverable: paper
+        previous:
+          - at: 2025-06-15
+            reason: extended
       - milestone: notification
         at: 2025-07-21
       - milestone: camera-ready
@@ -1437,6 +1786,34 @@ editions:
         - name: Nicola Saccomanno
           affiliation: University of Udine
     deadlines:
+      - milestone: submission
+        at: 2026-06-20
+        deliverable: abstract
+        previous:
+          - at: 2026-06-14
+            reason: extended
+      - milestone: submission
+        at: 2026-06-28
+        deliverable: paper
+        previous:
+          - at: 2026-06-14
+            reason: extended
+      - milestone: notification
+        at: 2026-07-26
+        previous:
+          - at: 2026-07-21
+            reason: extended
+      - milestone: camera-ready
+        at: 2026-08-08
+        previous:
+          - at: 2026-08-05
+            reason: extended
+      - milestone: registration
+        at: 2026-08-10
+        tier: early
+        previous:
+          - at: 2026-08-05
+            reason: extended
       - milestone: registration
         at: 2026-08-31
         tier: late
