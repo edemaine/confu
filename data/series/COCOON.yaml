@@ -116,6 +116,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 1998-02-10
+      - milestone: notification
+        at: 1998-04-10
+      - milestone: camera-ready
+        at: 1998-05-20
     when:
       start: 1998-08-12
       end: 1998-08-14
@@ -131,6 +135,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-68535-7/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/19971011192238/http://www.iis.sinica.edu.tw/cocoon98/
     relationships:
       - type: concurrent-with
         series: CCCG
@@ -179,6 +185,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 1999-02-08
+      - milestone: notification
+        at: 1999-03-30
+      - milestone: camera-ready
+        at: 1999-04-26
     when:
       start: 1999-07-26
       end: 1999-07-28
@@ -194,6 +204,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-48686-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/19990220170929/http://www.ecei.tohoku.ac.jp/COCOON99/
     counts:
       submissions:
         overall:
@@ -355,6 +367,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 2002-02-11
+      - milestone: notification
+        at: 2002-04-08
+      - milestone: camera-ready
+        at: 2002-05-06
     when:
       start: 2002-08-15
       end: 2002-08-17
@@ -370,6 +386,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-45655-1/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20021212220140/http://www.math.nus.edu.sg/~cocoon02/CFP.html
     plenary:
       - name: Eugene W. Myers
       - name: Sartaj Sahni
@@ -538,6 +556,8 @@ editions:
     deadlines:
       - milestone: submission
         at: 2005-02-18
+      - milestone: camera-ready
+        at: 2005-05-09
     when:
       start: 2005-08-16
       end: 2005-08-19
@@ -553,6 +573,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-31806-4/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20050519075903/http://www.cs.cityu.edu.hk/~lwang/COCOON2005/
     specialIssues:
       - Algorithmica; Journal of Combinatorial Optimization
     plenary:
@@ -691,7 +714,11 @@ editions:
     title: 13th Annual International Computing and Combinatorics Conference
     deadlines:
       - milestone: submission
-        at: 2007-02-12
+        at: 2007-02-16T23:59:00-07:00
+        deliverable: paper
+        previous:
+          - at: 2007-02-12
+            reason: extended
       - milestone: notification
         at: 2007-04-02
       - milestone: camera-ready
@@ -714,6 +741,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-73545-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20070810025000/http://www.cs.ualberta.ca/~cocoon07/submission.php
     counts:
       submissions:
         overall:
@@ -891,10 +921,11 @@ editions:
     title: 16th Annual International Computing and Combinatorics Conference
     deadlines:
       - milestone: submission
-        at: 2010-02-22
+        at: 2010-02-22T23:59:00-08:00
         previous:
           - at: 2010-02-15
             reason: extended
+        deliverable: paper
       - milestone: notification
         at: 2010-04-12
       - milestone: camera-ready
@@ -917,6 +948,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-14031-0/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/02/dmanet-cocoon-2010-deadline-extended.html
     counts:
       submissions:
         overall:
@@ -962,10 +995,11 @@ editions:
     title: 17th Annual International Computing and Combinatorics Conference
     deadlines:
       - milestone: submission
-        at: 2011-03-07T23:59:00-06:00
+        at: 2011-03-07T23:59:59-06:00
         previous:
           - at: 2011-02-18
             reason: extended
+        deliverable: paper
       - milestone: notification
         at: 2011-04-17
       - milestone: camera-ready
@@ -985,6 +1019,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-22685-4/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20110720103520/http://theory.utdallas.edu/COCOON11/
     counts:
       submissions:
         overall:
@@ -1024,7 +1061,11 @@ editions:
     title: 18th Annual International Computing and Combinatorics Conference
     deadlines:
       - milestone: submission
-        at: 2012-02-18T23:59:00-06:00
+        at: 2012-02-28T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2012-02-18T23:59:00-06:00
+            reason: extended
       - milestone: notification
         at: 2012-04-18
       - milestone: camera-ready
@@ -1044,6 +1085,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-32241-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120610083637/http://cocoon.it.usyd.edu.au/
     counts:
       submissions:
         overall:
@@ -1088,6 +1132,13 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-38768-5/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2013/01/dmanet-cocoon-13-2nd-call-for-papers.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2012/11/dmanet-submission-to-cocoon-2013-is-now.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20130529014051/http://www.cs.zju.edu.cn/algo/cocoon2013/
     counts:
       submissions:
         overall:
@@ -1140,6 +1191,20 @@ editions:
         - name: Yajun Wang
         - name: Guoliang Xue
         - name: Zhi-Li Zhang
+    deadlines:
+      - milestone: submission
+        at: 2013-01-20T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2013-01-06
+            reason: extended
+      - milestone: notification
+        at: 2013-03-01
+      - milestone: camera-ready
+        at: 2013-03-28
+        previous:
+          - at: 2013-03-21
+            reason: rescheduled
   2014:
     when:
       start: 2014-08-04
@@ -1288,6 +1353,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-42634-1/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20161023055649/http://optnetsci.cise.ufl.edu/cocoon16/cfp.html
     counts:
       submissions:
         overall:
@@ -1329,6 +1396,20 @@ editions:
         - name: Gerhard Woeginger
         - name: Shengyu Zhang
         - name: Hong-Sheng Zhou
+    deadlines:
+      - milestone: submission
+        at: 2016-03-03T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2016-02-21T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2016-04-25
+        previous:
+          - at: 2016-04-18
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2016-05-08
   2017:
     when:
       start: 2017-08-03
@@ -1343,6 +1424,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-62389-4/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20171211015256/http://cocoon2017.comp.polyu.edu.hk/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2017/03/dmanet-cocoon-2017-final-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -1386,6 +1472,20 @@ editions:
         - name: Huacheng Yu
         - name: Shengyu Zhang
         - name: Daming Zhu
+    deadlines:
+      - milestone: submission
+        at: 2017-03-20T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-05-13
+        previous:
+          - at: 2017-05-20
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2017-05-22
+        previous:
+          - at: 2017-06-01
+            reason: rescheduled
   2018:
     when:
       start: 2018-07-02
@@ -1400,6 +1500,13 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-94776-1/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2018/02/dmanet-2nd-call-for-papers-cocoon-2018.html
+      - type: cfp
+        url: https://web.archive.org/web/20191020123201/http://cocoon2018.sdu.edu.cn/call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20191020123101/http://cocoon2018.sdu.edu.cn/final.html
     counts:
       submissions:
         overall:
@@ -1450,6 +1557,23 @@ editions:
         - name: Reconstructing Tumor Evolution
         - name: Cancer Cells
         - name: Russell Schwartz
+    deadlines:
+      - milestone: submission
+        at: 2018-03-09T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2018-02-20T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2018-04-25
+        previous:
+          - at: 2018-04-27
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2018-05-15
+        previous:
+          - at: 2018-04-29
+            reason: rescheduled
   2019:
     when:
       start: 2019-07-29
@@ -1464,6 +1588,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-26176-4/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20181127124957/http://ictt.xidian.edu.cn/COCOON2019/index.html
     counts:
       submissions:
         overall:
@@ -1514,6 +1641,14 @@ editions:
         - name: Meng Han
         - name: Micheal Khachay
         - name: Guangmo Tong
+    deadlines:
+      - milestone: submission
+        at: 2019-03-19
+        deliverable: paper
+      - milestone: notification
+        at: 2019-05-22
+      - milestone: camera-ready
+        at: 2019-06-11
   2020:
     when:
       start: 2020-08-29
@@ -1530,6 +1665,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-58150-3/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20200509005132/http://cocoon-conference.org/2020/
     counts:
       submissions:
         overall:
@@ -1578,6 +1716,14 @@ editions:
         - name: Yi Zhu
         - name: Yuqing Zhu
         - name: Martin Ziegler
+    deadlines:
+      - milestone: submission
+        at: 2020-05-13
+        deliverable: paper
+      - milestone: notification
+        at: 2020-06-17
+      - milestone: camera-ready
+        at: 2020-07-03
   2021:
     when:
       start: 2021-10-24
@@ -1592,6 +1738,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-89543-3/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20210421074519/http://cocoon-conference.org/2021/index.php
     counts:
       submissions:
         overall:
@@ -1642,6 +1790,14 @@ editions:
         - name: Christos Zaroliagis
         - name: Guochuan Zhang
         - name: Louxin Zhang
+    deadlines:
+      - milestone: submission
+        at: 2021-06-30
+        deliverable: paper
+      - milestone: notification
+        at: 2021-08-15
+      - milestone: camera-ready
+        at: 2021-08-31
   2022:
     when:
       start: 2022-10-22
@@ -1656,6 +1812,10 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-22105-7/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20220516085410/http://cocoon-conference.org/2022/
+      - type: cfp
+        url: https://web.archive.org/web/20220814065652/http://cocoon-conference.org/2022/
     counts:
       submissions:
         overall:
@@ -1664,6 +1824,14 @@ editions:
         acceptedAs:
           full: 39
           short: 12
+    deadlines:
+      - milestone: submission
+        at: 2022-06-30T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-08-15
+      - milestone: camera-ready
+        at: 2022-08-31
   2023:
     when:
       start: 2023-12-15
@@ -1685,6 +1853,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-49190-0/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://theory.utdallas.edu/COCOON2023/final-paper-submission.html
     counts:
       submissions:
         overall:
@@ -1752,6 +1923,14 @@ editions:
         - name: Yuqing Zhu
         - name: Zhao Zhang
         - name: Zhipeng Cai
+    deadlines:
+      - milestone: submission
+        at: 2023-06-30T23:59:00+02:00
+        deliverable: paper
+      - milestone: notification
+        at: 2023-08-15T23:59:00+02:00
+      - milestone: camera-ready
+        at: 2023-08-31T23:59:00+02:00
   2024:
     when:
       start: 2024-08-23
@@ -1779,6 +1958,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-981-96-1090-7/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://anl.sjtu.edu.cn/cocoon2024/callforpapers.html
+      - type: source
+        label: Deadline source
+        url: https://anl.sjtu.edu.cn/cocoon2024/submission.html
     counts:
       submissions:
         overall:
@@ -1787,6 +1971,17 @@ editions:
         acceptedAs:
           full: 90
           short: 6
+    deadlines:
+      - milestone: submission
+        at: 2024-04-08T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2024-04-01T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2024-05-25T23:59:00-12:00
+      - milestone: camera-ready
+        at: 2024-06-15T23:59:00-12:00
   2025:
     when:
       start: 2025-08-15
@@ -1808,6 +2003,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-981-95-0215-8/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://tcsuestc.com/cocoon2025/pages/camera.html
     counts:
       submissions:
         overall:
@@ -1876,6 +2074,14 @@ editions:
         - name: Yong Zhang
         - name: Zhao Zhang
         - name: Binhai Zhu
+    deadlines:
+      - milestone: submission
+        at: 2025-03-05T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-05-05T23:59:00-12:00
+      - milestone: camera-ready
+        at: 2025-05-20T23:59:00-12:00
   2026:
     when:
       start: 2026-07-23
@@ -1892,6 +2098,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-981-92-3309-0/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://event.ntu.edu.sg/cocoon2026/pages/camera-ready
     counts:
       submissions:
         overall:
@@ -1952,7 +2161,10 @@ editions:
       - milestone: submission
         at: 2026-03-04
         deliverable: paper
+        previous:
+          - at: 2026-02-27
+            reason: extended
       - milestone: notification
         at: 2026-05-06
       - milestone: camera-ready
-        at: 2026-05-29
+        at: 2026-05-29T23:59:00-12:00

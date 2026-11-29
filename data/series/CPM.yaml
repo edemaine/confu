@@ -249,6 +249,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-69054-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://narchives.dimacs.rutgers.edu/Workshops/ComPM/participation.html
     counts:
       submissions:
         overall:
@@ -268,11 +270,30 @@ editions:
         - name: Mike Paterson
         - name: Prabhakar Raghavan
         - name: Jeanette Schmidt
+    deadlines:
+      - milestone: submission
+        at: 1998-02-04T17:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 1998-04-01
+      - milestone: camera-ready
+        at: 1998-04-29
   1999:
     title: 10th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
       - milestone: submission
-        at: 1999-02-05
+        at: 1999-01-29T23:59:00Z
+        deliverable: paper
+        id: postal-submission
+        notes:
+          - Postal submission
+      - milestone: submission
+        at: 1999-02-05T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 1999-04-02
+      - milestone: camera-ready
+        at: 1999-04-30
     when:
       start: 1999-07-22
       end: 1999-07-24
@@ -287,6 +308,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-48452-3/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/19991013221609/http://www.dcs.warwick.ac.uk/cpm/call.html
     counts:
       submissions:
         overall:
@@ -311,9 +334,14 @@ editions:
     title: 11th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
       - milestone: submission
-        at:
-          date: 2000-01-07
-          time: 17:00
+        at: 1999-12-31
+        deliverable: paper
+        id: postal-submission
+        notes:
+          - Postal submission
+      - milestone: submission
+        at: 2000-01-07T17:00:00-05:00
+        deliverable: paper
       - milestone: notification
         at: 2000-02-11
       - milestone: camera-ready
@@ -332,6 +360,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-45123-5/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20000925063310/http://www.crm.umontreal.ca/cpm2000/call.en.html
     counts:
       submissions:
         by-track:
@@ -515,6 +545,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-44888-4/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20030210071922/http://www.fismat.umich.mx/cpm03/cpm.php?ver=main
     counts:
       submissions:
         overall:
@@ -563,6 +595,12 @@ editions:
           affiliation: Kyushu University, Japan
         - name: Kaizhong Zhang
           affiliation: Univ. of Western Ontario, Canada
+    deadlines:
+      - milestone: submission
+        at: 2003-01-15
+        deliverable: paper
+      - milestone: notification
+        at: 2003-03-01
   2004:
     title: 15th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -579,6 +617,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-27801-6/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20040610154956/http://akdeniz.cs.sfu.ca/cpm/
     counts:
       submissions:
         overall:
@@ -619,6 +660,14 @@ editions:
           affiliation: Simon Fraser University, Canada
         - name: Mona Singh
           affiliation: Princeton University, USA
+    deadlines:
+      - milestone: submission
+        at: 2004-02-09
+        deliverable: paper
+      - milestone: notification
+        at: 2004-03-17
+      - milestone: camera-ready
+        at: 2004-04-05
   2005:
     title: 16th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -635,6 +684,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-31562-9/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20041211220852/http://theory.snu.ac.kr/cpm2005/callforp.html
     counts:
       submissions:
         overall:
@@ -663,6 +714,14 @@ editions:
         - name: Andrew C. Yao
         - name: Frances F. Yao
         - name: Nivio Ziviani
+    deadlines:
+      - milestone: submission
+        at: 2005-01-17
+        deliverable: paper
+      - milestone: notification
+        at: 2005-03-01
+      - milestone: camera-ready
+        at: 2005-03-22
   2006:
     title: 17th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -679,6 +738,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-35461-1/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20060830000027/http://www.lsi.upc.edu/~cpm2006/dates.html
     counts:
       submissions:
         overall:
@@ -704,6 +766,14 @@ editions:
         - name: Esko Ukkonen
         - name: Kaizhong Zhang
         - name: Michal Ziv-Ukelson
+    deadlines:
+      - milestone: submission
+        at: 2006-02-01
+        deliverable: paper
+      - milestone: notification
+        at: 2006-03-29
+      - milestone: camera-ready
+        at: 2006-04-14
   2007:
     title: 18th Annual Symposium on Combinatorial Pattern Matching
     deadlines:
@@ -980,6 +1050,12 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-13509-5/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100523023547/http://cs.nyu.edu/parida/CPM2010/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20091130163822/http://cs.nyu.edu/parida/CPM2010/
     counts:
       submissions:
         overall:
@@ -1022,6 +1098,14 @@ editions:
         - name: Yufeng Wu
         - name: Dekel Tsur
         - name: Michal Ziv-Ukelson
+    deadlines:
+      - milestone: submission
+        at: 2010-01-11
+        deliverable: paper
+      - milestone: notification
+        at: 2010-03-08
+      - milestone: camera-ready
+        at: 2010-03-26
   2011:
     title: 22nd Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1036,6 +1120,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-21458-5/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20110720044836/http://cpm2011.unipa.it/CFP.html
     counts:
       submissions:
         overall:
@@ -1121,6 +1207,14 @@ editions:
           affiliation: University of Hong Kong, Hong Kong
         - name: Michal Ziv-Ukelson
           affiliation: Ben-Gurion University of the Negev, Israel
+    deadlines:
+      - milestone: submission
+        at: 2011-01-20
+        deliverable: paper
+      - milestone: notification
+        at: 2011-03-14
+      - milestone: camera-ready
+        at: 2011-03-25
   2012:
     title: 23rd Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1135,6 +1229,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-31265-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20120423155912/http://cpm2012.helsinki.fi/cfp
     counts:
       submissions:
         overall:
@@ -1205,6 +1301,14 @@ editions:
           affiliation: University of Warwick, UK
         - name: Dekel Tsur
           affiliation: Ben Gurion University of the Negev, Israel
+    deadlines:
+      - milestone: submission
+        at: 2012-02-10
+        deliverable: paper
+      - milestone: notification
+        at: 2012-03-26
+      - milestone: camera-ready
+        at: 2012-04-09
   2013:
     title: 24th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1219,6 +1323,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-38905-4/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20210120050416/https://algo2.iti.kit.edu/cpm2013/cfp.html
     counts:
       submissions:
         overall:
@@ -1274,6 +1380,14 @@ editions:
           affiliation: University of Pisa, Italy
         - name: Oren Weimann
           affiliation: University of Haifa, Israel
+    deadlines:
+      - milestone: submission
+        at: 2013-01-18T23:59:00-10:00
+        deliverable: paper
+      - milestone: notification
+        at: 2013-03-04
+      - milestone: camera-ready
+        at: 2013-03-29
   2014:
     title: 25th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1288,6 +1402,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-07566-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20140712194433/http://cpm2014.hse.ru/cfp
     counts:
       submissions:
         overall:
@@ -1343,6 +1459,14 @@ editions:
           affiliation: University of Bielefeld, Germany
         - name: Esko Ukkonen
           affiliation: University of Helsinki, Finland
+    deadlines:
+      - milestone: submission
+        at: 2014-01-10
+        deliverable: paper
+      - milestone: notification
+        at: 2014-02-20
+      - milestone: camera-ready
+        at: 2014-03-05
   2015:
     title: 26th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1357,6 +1481,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-19929-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20150429105158/http://www.cpm2015.di.unisa.it/Call.php
     counts:
       submissions:
         overall:
@@ -1422,6 +1548,17 @@ editions:
           affiliation: Bielefeld University, Germany
         - name: Oren Weimann
           affiliation: University of Haifa, Israel
+    deadlines:
+      - milestone: submission
+        at: 2015-02-02
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-02-09
+        deliverable: paper
+      - milestone: notification
+        at: 2015-03-31
+      - milestone: camera-ready
+        at: 2015-04-15
   2016:
     title: 27th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1441,6 +1578,9 @@ editions:
       - type: source
         url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/attachments/20160115/c93eaf71/attachment-0001.html
         label: Program committee
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20160210013337/https://faculty.biu.ac.il/~cpm2016/
     counts:
       submissions:
         overall:
@@ -1476,6 +1616,17 @@ editions:
         - name: Sharma Thankachan
         - name: Stéphane Vialette
         - name: Hjalte Vildhøj
+    deadlines:
+      - milestone: submission
+        at: 2016-01-21
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-01-28
+        deliverable: paper
+      - milestone: notification
+        at: 2016-03-14
+      - milestone: camera-ready
+        at: 2016-04-03
   2017:
     title: 28th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1549,6 +1700,9 @@ editions:
         - name: Gabriel Valiente
           affiliation: Technical University of Catalonia, Spain
     deadlines:
+      - milestone: submission
+        at: 2017-02-07T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
         at: 2017-03-23
       - milestone: camera-ready
@@ -1569,6 +1723,8 @@ editions:
         label: Proceedings preface
       - type: website
         url: http://cpm2018.sdu.edu.cn/
+      - type: cfp
+        url: https://web.archive.org/web/20191021154915/http://cpm2018.sdu.edu.cn/call.html
     counts:
       submissions:
         overall:
@@ -1630,6 +1786,17 @@ editions:
           affiliation: University of Helsinki, Finland
         - name: Filippo Utro
           affiliation: IBM T.J. Watson Research Center, USA
+    deadlines:
+      - milestone: submission
+        at: 2018-02-14T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2018-02-07T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2018-03-23
+      - milestone: camera-ready
+        at: 2018-04-13
   2019:
     title: 30th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1649,6 +1816,10 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol128-cpm2019/LIPIcs.CPM.2019.0/LIPIcs.CPM.2019.0.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20191023124434/http://cpm2019.di.unipi.it/call/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2019/01/dmanet-cpm-2019-january-20-deadline-is.html
     counts:
       submissions:
         overall:
@@ -1724,6 +1895,20 @@ editions:
           affiliation: University of Haifa, Israel
         - name: Veli Mäkinen
           affiliation: University of Helsinki, Finland
+    deadlines:
+      - milestone: submission
+        at: 2019-01-20T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2019-01-27T23:59:00-12:00
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
+      - milestone: notification
+        at: 2019-03-18
+      - milestone: camera-ready
+        at: 2019-04-01
   2020:
     title: 31st Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1743,6 +1928,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol161-cpm2020/LIPIcs.CPM.2020.0/LIPIcs.CPM.2020.0.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://cpm2020.compute.dtu.dk/cfp.htm
     counts:
       submissions:
         overall:
@@ -1784,6 +1971,9 @@ editions:
         - name: Przemysław Uznański
         - name: Tomasz Waleń
     deadlines:
+      - milestone: submission
+        at: 2020-02-09T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
         at: 2020-04-11
       - milestone: camera-ready
@@ -1810,6 +2000,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://cpm2021.ii.uni.wroc.pl/cfp.shtml
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210514174458/https://cpm2021.ii.uni.wroc.pl/
     counts:
       submissions:
         overall:
@@ -1846,6 +2039,15 @@ editions:
         - name: Yasuo Tabei
         - name: Tomasz Waleń
     deadlines:
+      - milestone: submission
+        at: 2021-01-29T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2021-02-05T23:59:00-12:00
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
       - milestone: notification
         at: 2021-03-29
       - milestone: camera-ready
@@ -1866,6 +2068,8 @@ editions:
         label: Proceedings preface
       - type: website
         url: https://www.stringology.org/event/CPM2022/
+      - type: cfp
+        url: https://web.archive.org/web/20220523134053/https://stringology.org/event/CPM2022/cfp.html
     counts:
       submissions:
         overall:
@@ -1879,6 +2083,17 @@ editions:
           affiliation: Sebastian Maneth
         - name: Jan Holub
           role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 2022-02-05T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2022-01-29T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2022-03-29
+      - milestone: camera-ready
+        at: 2022-04-12
   2023:
     title: 34th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -1944,7 +2159,7 @@ editions:
         - name: Wiktor Zuba
     deadlines:
       - milestone: submission
-        at: 2023-01-27
+        at: 2023-01-27T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2023-03-27
@@ -1964,6 +2179,8 @@ editions:
         label: Proceedings preface
       - type: website
         url: https://cpm2024.github.io/index.html
+      - type: cfp
+        url: https://cpm2024.github.io/cfp.html
     counts:
       submissions:
         overall:
@@ -2012,6 +2229,12 @@ editions:
         - name: Simon J. Puglisi
           role: co-chair
     deadlines:
+      - milestone: submission
+        at: 2024-02-28T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2024-02-01T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2024-04-10
   2025:
@@ -2030,6 +2253,8 @@ editions:
         label: Proceedings preface
       - type: website
         url: https://cpm2025.pangenome.eu/
+      - type: cfp
+        url: https://cpm2025.pangenome.eu/p/call_for_papers/
     counts:
       submissions:
         overall:
@@ -2097,6 +2322,26 @@ editions:
           affiliation: University of Bielefeld, Germany
         - name: Philip Wellnitz
           affiliation: National Institute of Informatics, Japan
+    deadlines:
+      - milestone: submission
+        at: 2024-11-16T23:59:00-12:00
+        deliverable: paper
+        label: First round
+      - milestone: notification
+        at: 2024-12-23
+        label: First round
+      - milestone: submission
+        at: 2025-02-21T23:59:00-12:00
+        deliverable: paper
+        label: Second round
+      - milestone: notification
+        at: 2025-03-31
+        label: Second round
+        previous:
+          - at: 2025-03-21
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2025-04-14
   2026:
     title: 37th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -2115,6 +2360,8 @@ editions:
         url: https://cpm2026.compute.dtu.dk/p/programme#top
       - type: website
         url: https://cpm2026.compute.dtu.dk/
+      - type: cfp
+        url: https://cpm2026.compute.dtu.dk/p/call_for_papers
     counts:
       submissions:
         overall:
@@ -2167,6 +2414,20 @@ editions:
         - name: Simon Rumle Tarnow
           affiliation: Technical University of Denmark, Denmark
     deadlines:
+      - milestone: submission
+        at: 2025-11-12T23:59:00-12:00
+        deliverable: paper
+        label: First round
+      - milestone: notification
+        at: 2025-12-23
+        label: First round
+      - milestone: submission
+        at: 2026-02-13T23:59:00-12:00
+        deliverable: paper
+        label: Second round
+      - milestone: notification
+        at: 2026-04-01
+        label: Second round
       - milestone: registration
         at: 2026-05-12
         tier: early

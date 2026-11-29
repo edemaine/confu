@@ -59,7 +59,12 @@ editions:
     title: 4th Italian Conference on Algorithms and Complexity
     deadlines:
       - milestone: submission
-        at: 1999-09-03
+        at: 1999-09-10
+        deliverable: paper
+      - milestone: notification
+        at: 1999-11-08
+      - milestone: camera-ready
+        at: 1999-12-03
     when:
       start: 2000-03-01
       end: 2000-03-03
@@ -75,6 +80,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-46521-8/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20010503090239/http://www.dsi.uniroma1.it/ciac2000/cfp.html
     counts:
       submissions:
         overall:
@@ -185,6 +192,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-13073-1/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2009/11/ciac-2010-call-for-papers-7th.html
     counts:
       submissions:
         overall:
@@ -210,6 +219,14 @@ editions:
         - name: Luca Trevisan
         - name: Lusheng Wang
         - name: Peter Widmayer
+    deadlines:
+      - milestone: submission
+        at: 2009-12-11
+        deliverable: paper
+      - milestone: notification
+        at: 2010-02-13
+      - milestone: camera-ready
+        at: 2010-03-12
   2013:
     when:
       start: 2013-05-22
@@ -224,6 +241,10 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-38233-8/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2012/11/dmanet-ciac-2013-deadline-extended-to.html
+      - type: cfp
+        url: https://web.archive.org/web/20130202010115/http://albcom.lsi.upc.edu/ciac2013/
     counts:
       submissions:
         overall:
@@ -257,6 +278,17 @@ editions:
         - name: Maria Serna
           role: chair
         - name: Emo Welzl
+    deadlines:
+      - milestone: submission
+        at: 2012-11-09T23:59:00Z
+        deliverable: paper
+        previous:
+          - at: 2012-11-05
+            reason: extended
+      - milestone: notification
+        at: 2012-12-20
+      - milestone: camera-ready
+        at: 2013-01-20
   2015:
     when:
       start: 2015-05-20
@@ -271,6 +303,10 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-18173-8/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmanetarchives.blogspot.com/2014/10/
+      - type: cfp
+        url: https://web.archive.org/web/20150304152648/http://www.lamsade.dauphine.fr/~ciac2015/cfp.php
     counts:
       submissions:
         overall:
@@ -305,6 +341,17 @@ editions:
         - name: Roger Wattenhofer
         - name: Peter Widmayer
         - name: Gerhard J. Woeginger
+    deadlines:
+      - milestone: submission
+        at: 2014-11-09T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2014-11-02
+            reason: extended
+      - milestone: notification
+        at: 2014-12-22
+      - milestone: camera-ready
+        at: 2015-01-31
   2017:
     when:
       start: 2017-05-24
@@ -319,6 +366,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-57586-5/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.corelab.ntua.gr/ciac2017/
     counts:
       submissions:
         overall:
@@ -355,6 +405,14 @@ editions:
         - name: Ralf Klasing
         - name: Cécile Murat
         - name: Peter Widmayer
+    deadlines:
+      - milestone: submission
+        at: 2016-11-11T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-12-20
+      - milestone: camera-ready
+        at: 2017-01-31
   2019:
     when:
       start: 2019-05-27
@@ -369,6 +427,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-17402-6/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://easyconferences.eu/ciac2019/
     counts:
       submissions:
         overall:
@@ -402,6 +463,20 @@ editions:
         - name: Marie-France Sagot
         - name: Saket Saurabh
         - name: Erik Jan van Leeuwen
+    deadlines:
+      - milestone: submission
+        at: 2018-10-31T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2018-11-05T23:59:00-12:00
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
+      - milestone: notification
+        at: 2018-12-21
+      - milestone: camera-ready
+        at: 2019-01-31
   2021:
     when:
       start: 2021-05-10
@@ -416,6 +491,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-75242-2/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://easyconferences.eu/ciac2021/important-dates/
     counts:
       submissions:
         overall:
@@ -454,6 +532,26 @@ editions:
         - name: Csaba D. Tóth
         - name: Luca Trevisan
         - name: Ryuhei Uehara
+    deadlines:
+      - milestone: submission
+        at: 2020-11-05T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2020-10-31T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2020-11-10T23:59:00-12:00
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
+        previous:
+          - at: 2020-11-06T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2020-12-22
+      - milestone: camera-ready
+        at: 2021-01-31
   2023:
     when:
       start: 2023-06-13
@@ -468,6 +566,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-30448-4/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://easyconferences.eu/ciac2023/call-for-papers/
     counts:
       submissions:
         overall:
@@ -502,6 +602,27 @@ editions:
         - name: Daniel Stefankovic
         - name: Adrian Vladu
         - name: Peilin Zhong
+    deadlines:
+      - milestone: submission
+        at: 2022-12-09T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2022-11-16T23:59:00-12:00
+            reason: extended
+          - at: 2022-11-30T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2023-02-05
+        previous:
+          - at: 2023-01-16
+            reason: rescheduled
+          - at: 2023-01-29
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2023-02-16
+        previous:
+          - at: 2023-02-06
+            reason: rescheduled
   2025:
     when:
       start: 2025-06-10
@@ -555,3 +676,14 @@ editions:
         - name: Nithin Varma
         - name: Anthony Wirth
         - name: Alexander Wolff
+    deadlines:
+      - milestone: submission
+        at: 2024-11-22T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2024-11-15T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2025-01-31
+      - milestone: camera-ready
+        at: 2025-02-14
