@@ -240,6 +240,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 2011-03-14
+      - milestone: notification
+        at: 2011-04-15
+      - milestone: camera-ready
+        at: 2011-04-30
     when:
       start: 2011-06-27
       end: 2011-06-30
@@ -250,6 +254,9 @@ editions:
       - type: proceedings
         url: https://egc2011.web.uah.es/files/ActasEGC2011.pdf
         label: Book of abstracts
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20110131083151/http://www2.uah.es/egc2011/fechasimportantes.html
     notes:
       - "In honor of Ferran Hurtado's 60th birthday.  Language: English."
     plenary:
@@ -327,6 +334,9 @@ editions:
       - type: program
         url: https://congreso.us.es/ecgeometry/program.html
         label: Program
+      - type: source
+        label: Deadline source
+        url: https://congreso.us.es/ecgeometry/call.html
     counts:
       submissions:
         notes:
@@ -379,6 +389,9 @@ editions:
         at: 2013-05-10
       - milestone: camera-ready
         at: 2013-05-30
+        previous:
+          - at: 2013-05-27
+            reason: rescheduled
       - milestone: registration
         at: 2013-05-31
         tier: early
@@ -397,6 +410,9 @@ editions:
       - type: program
         url: https://dccg.upc.edu/egc15/en/program/
         label: Program
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20151031132800/http://www-ma2.upc.es/egc15/important-dates/?lang=en
     plenary:
       - name: Jin Akiyama
         affiliation: Tokyo University of Science
@@ -453,6 +469,14 @@ editions:
           role: chair
         - name: Carlos Seara
         - name: Rodrigo I. Silveira
+    deadlines:
+      - milestone: submission
+        at: 2015-04-16T23:59:00+02:00
+        deliverable: paper
+      - milestone: notification
+        at: 2015-05-14T23:59:00+02:00
+      - milestone: camera-ready
+        at: 2015-06-02T23:59:00+02:00
   2017:
     title: 17th Spanish Meeting on Computational Geometry
     location: Universidad de Alicante, Alicante, Spain
@@ -469,6 +493,12 @@ editions:
       - type: proceedings
         url: https://dmat.ua.es/es/egc17/documentos/book-of-abstracts.pdf
         label: Book of abstracts
+      - type: source
+        label: Deadline source
+        url: https://dmat.ua.es/es/egc17/fechas.html
+      - type: source
+        label: Deadline source
+        url: https://dmat.ua.es/es/egc17/envio-de-trabajos.html
     counts:
       submissions:
         notes:
@@ -510,6 +540,17 @@ editions:
         - name: Leandro Tortosa
         - name: Pelayo del Valle
         - name: Jos ́e F. Vicent
+    deadlines:
+      - milestone: submission
+        at: 2017-04-05T23:59:00+02:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-05-12
+      - milestone: camera-ready
+        at: 2017-05-25
+        previous:
+          - at: 2017-05-12
+            reason: rescheduled
   2019:
     title: 18th Spanish Meeting on Computational Geometry
     location: Universitat de Girona, Girona, Spain
@@ -586,6 +627,15 @@ editions:
           affiliation: Universitat de Girona
           role: cochair
     deadlines:
+      - milestone: submission
+        at: 2019-04-10T23:59:00+02:00
+        deliverable: paper
+      - milestone: submission
+        at: 2019-04-12T23:59:00+02:00
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
       - milestone: notification
         at: 2019-05-17
       - milestone: camera-ready
@@ -608,6 +658,9 @@ editions:
       - type: proceedings
         url: https://quantum-explore.com/wp-content/uploads/2021/06/Actas_egc21.pdf
         label: Book of abstracts
+      - type: source
+        label: Deadline source
+        url: https://quantum-explore.com/egc21-dates/
     counts:
       submissions:
         by-track:
@@ -666,6 +719,20 @@ editions:
           role: chair
         - name: Alejandra Martínez
           affiliation: Universidad de Alcalá
+    deadlines:
+      - milestone: submission
+        at: 2021-04-14T23:59:00+02:00
+        deliverable: paper
+      - milestone: submission
+        at: 2021-04-16T23:59:00+02:00
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
+      - milestone: notification
+        at: 2021-05-21
+      - milestone: camera-ready
+        at: 2021-06-04
   2023:
     title: 20th Spanish Meeting on Computational Geometry
     location: Universidade de Santiago de Compostela, Santiago de Compostela, Spain
@@ -688,6 +755,9 @@ editions:
       - type: cfp
         url: https://www.sarielhp.org/research/CG/compgeom/msg03222.html
         label: Call for papers
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20230924200607/https://egc23.web.uah.es/important-dates/
     counts:
       submissions:
         by-track:
@@ -760,6 +830,32 @@ editions:
           role: cochair
         - name: Alba Sendón
           affiliation: Universidade de Santiago de Compostela
+    deadlines:
+      - milestone: submission
+        at: 2023-05-02T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2023-04-18T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2023-05-04T23:59:00-12:00
+        deliverable: paper
+        id: updated-paper
+        notes:
+          - Updated paper
+        previous:
+          - at: 2023-04-20T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2023-06-05T23:59:00-12:00
+        previous:
+          - at: 2023-05-26T23:59:00-12:00
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2023-06-16T23:59:00-12:00
+        previous:
+          - at: 2023-06-09T23:59:00-12:00
+            reason: rescheduled
   2025:
     title: 21st Spanish Meeting on Computational Geometry
     location: Universidad de Cantabria, Santander, Spain
@@ -790,23 +886,30 @@ editions:
       - type: proceedings
         url: https://egc2025.unican.es/wp-content/uploads/2025/06/EGC2025-Abstracts.pdf
         label: Book of abstracts
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20250702225454/https://egc2025.unican.es/submission/
     counts:
       submissions:
         overall:
           accepted: 24
     deadlines:
       - milestone: submission
-        at: 2025-04-25
+        at: 2025-04-25T23:59:00-12:00
         previous:
-          - at: 2025-04-13
+          - at: 2025-04-13T23:59:00-12:00
             reason: extended
+        deliverable: paper
       - milestone: notification
         at: 2025-05-30
       - milestone: registration
         at: 2025-06-02
         tier: early
-      - milestone: final
+      - milestone: camera-ready
         at: 2025-06-12
+        previous:
+          - at: 2025-06-09
+            reason: rescheduled
     committees:
       program:
         - name: Maike Buchin
@@ -876,7 +979,7 @@ editions:
       - milestone: registration
         at: 2027-06-06
         tier: early
-      - milestone: final
+      - milestone: camera-ready
         at: 2027-06-16
     committees:
       program:

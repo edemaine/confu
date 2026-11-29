@@ -8,9 +8,16 @@ editions:
     title: 1st International Conference on Combinatorial Optimization and Applications
     deadlines:
       - milestone: submission
-        at: 2007-03-01
+        at: 2007-03-09
+        deliverable: paper
+        previous:
+          - at: 2007-03-01
+            reason: extended
       - milestone: notification
-        at: 2007-04-16
+        at: 2007-04-21
+        previous:
+          - at: 2007-04-16
+            reason: rescheduled
       - milestone: camera-ready
         at: 2007-05-04
     when:
@@ -25,6 +32,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-73556-4/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20070502140021/http://www.cs.montana.edu/cocoa07/cfp520.html
     counts:
       submissions:
         overall:
@@ -83,6 +92,10 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-85097-7/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20080918055101/http://www.cs.uregina.ca/cocoa08/index.php?page=call-for-papers
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg01304.html
     counts:
       submissions:
         overall:
@@ -126,6 +139,23 @@ editions:
         - name: Guochuan Zhang
         - name: Xiao Zhou
         - name: Binhai Zhu
+    deadlines:
+      - milestone: submission
+        at: 2008-03-21
+        deliverable: paper
+        previous:
+          - at: 2008-03-02
+            reason: extended
+      - milestone: notification
+        at: 2008-04-30
+        previous:
+          - at: 2008-04-18
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2008-05-17
+        previous:
+          - at: 2008-04-30
+            reason: rescheduled
   2009:
     title: 3rd International Conference on Combinatorial Optimization and Applications
     when:
@@ -138,6 +168,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-02026-1/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://theory.utdallas.edu/COCOA2009/
     counts:
       submissions:
         overall:
@@ -187,11 +220,23 @@ editions:
         - name: Jianzhong Zhang
         - name: Zhao Zhang
         - name: Constantin Zopounidis
+    deadlines:
+      - milestone: submission
+        at: 2009-02-28
+        deliverable: paper
+      - milestone: notification
+        at: 2009-03-15
+      - milestone: camera-ready
+        at: 2009-04-01
   2010:
     title: 4th Annual International Conference on Combinatorial Optimization and Applications
     deadlines:
       - milestone: submission
-        at: 2010-06-15
+        at: 2010-07-15T23:59:59+02:00
+        deliverable: paper
+        previous:
+          - at: 2010-06-15T23:59:59+02:00
+            reason: extended
       - milestone: notification
         at: 2010-08-15
       - milestone: camera-ready
@@ -212,6 +257,8 @@ editions:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-642-17461-2
         label: Proceedings, part II
+      - type: cfp
+        url: https://theory.utdallas.edu/COCOA2010/call-for-papers.html
     counts:
       submissions:
         overall:
@@ -299,6 +346,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-22616-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://theory.utdallas.edu/COCOA2011/2011.html
     counts:
       submissions:
         overall:
@@ -345,6 +395,14 @@ editions:
         - name: Salvatore La Torre
         - name: Lidong Wu
         - name: Jiaofei Zhong
+    deadlines:
+      - milestone: submission
+        at: 2011-04-10T23:59:59+02:00
+        deliverable: paper
+      - milestone: notification
+        at: 2011-05-01
+      - milestone: camera-ready
+        at: 2011-05-15
   2012:
     title: 6th International Conference on Combinatorial Optimization and Applications
     when:
@@ -409,6 +467,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-03780-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2013/06/call-for-papers-cocoa2013.html
     counts:
       submissions:
         overall:
@@ -448,6 +508,14 @@ editions:
         - name: Jianxin Wang
         - name: Hamid Zarrabi-Zadeh
         - name: Shanfeng Zhu
+    deadlines:
+      - milestone: submission
+        at: 2013-08-02
+        deliverable: paper
+      - milestone: notification
+        at: 2013-09-16
+      - milestone: camera-ready
+        at: 2013-09-27
   2014:
     title: 8th International Conference on Combinatorial Optimization and Applications
     when:
@@ -460,6 +528,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-12691-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://theory.utdallas.edu/COCOA2014/
     counts:
       submissions:
         overall:
@@ -516,6 +587,19 @@ editions:
         - name: Xiao Zhou
         - name: Xuding Zhu
         - name: My T. Thai
+    deadlines:
+      - milestone: submission
+        at: 2014-07-31T23:59:59+02:00
+        deliverable: paper
+        previous:
+          - at: 2014-07-15T23:59:59+02:00
+            reason: extended
+          - at: 2014-07-19T23:59:59+02:00
+            reason: extended
+      - milestone: notification
+        at: 2014-08-15
+      - milestone: camera-ready
+        at: 2014-09-01
   2015:
     title: 9th International Conference on Combinatorial Optimization and Applications
     when:
@@ -528,6 +612,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-26626-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://theory.utdallas.edu/COCOA2015/
     counts:
       submissions:
         overall:
@@ -574,6 +661,23 @@ editions:
         - name: Jiaofei Zhong
         - name: Yuqing Zhu
         - name: Ilias Kotsireas
+    deadlines:
+      - milestone: submission
+        at: 2015-07-22T23:59:59+02:00
+        deliverable: paper
+        previous:
+          - at: 2015-07-15T23:59:59+02:00
+            reason: extended
+      - milestone: notification
+        at: 2015-08-31T23:59:00-04:00
+        previous:
+          - at: 2015-08-15
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2015-09-11
+        previous:
+          - at: 2015-09-01
+            reason: rescheduled
   2016:
     title: 10th International Conference on Combinatorial Optimization and Applications
     when:
@@ -586,6 +690,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-48749-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2016/06/dmanet-2nd-call-for-papers-cocoa-2016.html
     counts:
       submissions:
         overall:
@@ -632,6 +738,14 @@ editions:
         - name: Zhao Zhang
         - name: Fay Zhong
         - name: Yuqing Zhu
+    deadlines:
+      - milestone: submission
+        at: 2016-07-15T23:59:59-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-09-01
+      - milestone: camera-ready
+        at: 2016-09-13
   2017:
     title: 11th International Conference on Combinatorial Optimization and Applications
     when:
@@ -648,6 +762,8 @@ editions:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-319-71147-8
         label: Proceedings, part II
+      - type: cfp
+        url: https://web.archive.org/web/20170922005803/http://anl.sjtu.edu.cn/cocoa2017/callforpapers.html
     counts:
       submissions:
         overall:
@@ -710,6 +826,17 @@ editions:
         - name: Zhao Zhang
         - name: Jiaofei Zhong
         - name: Yuqing Zhu
+    deadlines:
+      - milestone: submission
+        at: 2017-07-29
+        deliverable: paper
+        previous:
+          - at: 2017-07-15
+            reason: extended
+      - milestone: notification
+        at: 2017-09-01
+      - milestone: camera-ready
+        at: 2017-09-20
   2018:
     title: 12th International Conference on Combinatorial Optimization and Applications
     when:
@@ -722,6 +849,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-04651-4/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://easychair.org/cfp/COCOA2018
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20180416115029/http://spacl.kennesaw.edu/cocoa2018/
     counts:
       submissions:
         overall:
@@ -765,6 +897,23 @@ editions:
         - name: Yong Zhang
         - name: Zhao Zhang
         - name: Martin Ziegler
+    deadlines:
+      - milestone: submission
+        at: 2018-07-17
+        deliverable: abstract
+        previous:
+          - at: 2018-07-10
+            reason: extended
+      - milestone: submission
+        at: 2018-07-24
+        deliverable: paper
+        previous:
+          - at: 2018-07-17
+            reason: extended
+      - milestone: notification
+        at: 2018-09-01
+      - milestone: camera-ready
+        at: 2018-09-20
   2019:
     title: 13th International Conference on Combinatorial Optimization and Applications
     when:
@@ -777,6 +926,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-36412-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20190705041614/http://gravity.xmu.edu.cn/cocoa2019/
     counts:
       submissions:
         overall:
@@ -818,6 +970,14 @@ editions:
         - name: Zhao Zhang
         - name: Xu Zheng
         - name: Martin Ziegler
+    deadlines:
+      - milestone: submission
+        at: 2019-08-07
+        deliverable: paper
+      - milestone: notification
+        at: 2019-09-17
+      - milestone: camera-ready
+        at: 2019-10-01
   2020:
     title: 14th International Conference on Combinatorial Optimization and Applications
     when:
@@ -832,6 +992,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-64843-5/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://theory.utdallas.edu/COCOA2020/
     counts:
       submissions:
         overall:
@@ -900,6 +1063,26 @@ editions:
         - name: Chihao Zhang
         - name: Wei Wang
         - name: Kazuo Iwama
+    deadlines:
+      - milestone: submission
+        at: 2020-08-19T23:59:00+02:00
+        deliverable: abstract
+        previous:
+          - at: 2020-08-12T23:59:00+02:00
+            reason: extended
+      - milestone: submission
+        at: 2020-08-19T23:59:00+02:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-10-05T23:59:00+02:00
+        previous:
+          - at: 2020-10-01T23:59:00+02:00
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2020-10-19T23:59:00+02:00
+        previous:
+          - at: 2020-10-08T23:59:00+02:00
+            reason: rescheduled
   2021:
     title: 15th International Conference on Combinatorial Optimization and Applications
     when:
@@ -972,6 +1155,9 @@ editions:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-031-49614-1
         label: Proceedings, part II
+      - type: source
+        label: Deadline source
+        url: https://theory.utdallas.edu/COCOA2023/
     counts:
       submissions:
         overall:
@@ -1030,6 +1216,17 @@ editions:
         - name: Yuqing Zhu
         - name: Zhao Zhang
         - name: Zhongnan Zhang
+    deadlines:
+      - milestone: submission
+        at: 2023-09-11T23:59:00+02:00
+        deliverable: paper
+        previous:
+          - at: 2023-09-04T23:59:00+02:00
+            reason: extended
+      - milestone: notification
+        at: 2023-10-04T23:59:00+02:00
+      - milestone: camera-ready
+        at: 2023-10-10T23:59:00+02:00
   2024:
     title: 17th International Conference on Combinatorial Optimization and Applications
     when:
@@ -1043,6 +1240,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-981-96-4445-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://cfp.sciltp.com/conference-on-combinatorial-optimization-and-applications/
     counts:
       submissions:
         overall:
@@ -1094,6 +1293,14 @@ editions:
         - name: Yong Zhang
         - name: Martin Ziegler
         - name: Vassilis Zissimopoulos
+    deadlines:
+      - milestone: submission
+        at: 2024-08-15T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-09-20T23:59:00-12:00
+      - milestone: camera-ready
+        at: 2024-10-10T23:59:00-12:00
   2025:
     title: 18th International Conference on Combinatorial Optimization and Applications
     when:

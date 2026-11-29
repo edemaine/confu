@@ -195,6 +195,8 @@ editions:
       - url: https://www.podc.org/history/#1988
         type: source
         label: Conference and program chairs
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=619994
     committees:
       program:
         - name: Danny Dolev
@@ -207,6 +209,14 @@ editions:
         breakdown:
           - label: published proceedings items
             count: 22
+    deadlines:
+      - milestone: submission
+        at: 1988-01-15
+        deliverable: paper
+      - milestone: notification
+        at: 1988-04-01
+      - milestone: camera-ready
+        at: 1988-05-15
   1989:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -221,6 +231,8 @@ editions:
       - url: https://www.podc.org/history/#1989
         type: source
         label: Conference and program chairs
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=619727
     committees:
       program:
         - name: Michael Merritt
@@ -235,6 +247,14 @@ editions:
         breakdown:
           - label: published proceedings items
             count: 25
+    deadlines:
+      - milestone: submission
+        at: 1989-01-30
+        deliverable: paper
+      - milestone: notification
+        at: 1989-04-01
+      - milestone: camera-ready
+        at: 1989-05-15
   1990:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -275,6 +295,8 @@ editions:
       - url: https://www.podc.org/history/#1991
         type: source
         label: Conference and program chairs
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=710930
     committees:
       program:
         - name: Richard Ladner
@@ -287,6 +309,20 @@ editions:
         breakdown:
           - label: published proceedings items
             count: 28
+    deadlines:
+      - milestone: submission
+        at: 1991-01-30
+        deliverable: paper
+        id: postal-submission
+        notes:
+          - Postal submission
+      - milestone: submission
+        at: 1991-02-01
+        deliverable: paper
+      - milestone: notification
+        at: 1991-04-06
+      - milestone: camera-ready
+        at: 1991-05-14
   1992:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -431,6 +467,14 @@ editions:
         overall:
           submitted: 132
           accepted: 49
+    deadlines:
+      - milestone: submission
+        at: 1995-02-10
+        deliverable: paper
+      - milestone: notification
+        at: 1995-04-14
+      - milestone: camera-ready
+        at: 1995-05-20
   1996:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -485,6 +529,20 @@ editions:
         overall:
           submitted: 117
           accepted: 69
+    deadlines:
+      - milestone: submission
+        at: 1995-11-04
+        deliverable: paper
+        id: postal-submission
+        notes:
+          - Postal submission
+      - milestone: submission
+        at: 1995-11-11T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 1996-01-12
+      - milestone: camera-ready
+        at: 1996-02-16
   1997:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -539,6 +597,20 @@ editions:
         overall:
           submitted: 149
           accepted: 46
+    deadlines:
+      - milestone: submission
+        at: 1997-01-17
+        deliverable: paper
+        id: postal-submission
+        notes:
+          - Postal submission
+      - milestone: submission
+        at: 1997-01-24T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 1997-04-20
+      - milestone: camera-ready
+        at: 1997-05-23
   1998:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -598,6 +670,11 @@ editions:
         acceptedAs:
           brief-announcement: 16
     deadlines:
+      - milestone: submission
+        at: 1998-01-09
+        deliverable: paper
+      - milestone: notification
+        at: 1998-03-02
       - milestone: camera-ready
         at: 1998-03-31
   1999:
@@ -605,6 +682,8 @@ editions:
     deadlines:
       - milestone: submission
         at: 1998-11-03
+      - milestone: notification
+        at: 1999-01-11
       - milestone: camera-ready
         at: 1999-02-23
     when:
@@ -671,9 +750,13 @@ editions:
     title: 19th Annual ACM SIGACT-SIGOPS Symposium on Principles of Distributed Computing
     deadlines:
       - milestone: submission
-        at: 2000-01-14
+        at: 2000-01-19
+        deliverable: paper
+        previous:
+          - at: 2000-01-14
+            reason: extended
       - milestone: notification
-        at: 2000-03-20
+        at: 2000-03-21
       - milestone: camera-ready
         at: 2000-04-21
     when:
@@ -1179,9 +1262,21 @@ editions:
     title: 25th Annual ACM SIGACT-SIGOPS Symposium on Principles of Distributed Computing
     deadlines:
       - milestone: submission
+        at: 2006-02-07T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2006-04-17
+      - milestone: submission
         at: 2006-05-08T20:59:00-07:00
+        deliverable: poster
+        tracks:
+          - Posters and demonstrations
+      - milestone: camera-ready
+        at: 2006-05-16
       - milestone: notification
         at: 2006-06-01
+        tracks:
+          - Posters and demonstrations
       - milestone: hotel
         at: 2006-06-22
     when:
@@ -1199,6 +1294,8 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1146381
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.podc.org/podc2006/cfp.html
     plenary:
       - name: Maurice Herlihy
       - name: Danny Dolev
@@ -1436,6 +1533,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1582716
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.podc.org/podc2009/important_dates.shtml
     committees:
       program:
         - name: Ittai Abraham
@@ -1485,6 +1585,30 @@ editions:
         breakdown:
           - label: fresh brief-announcement submissions
             count: 31
+    deadlines:
+      - milestone: submission
+        at: 2009-02-02T19:00:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2009-02-09T19:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2009-04-18
+      - milestone: submission
+        at: 2009-04-27
+        deliverable: paper
+        tracks:
+          - Brief announcements
+      - milestone: notification
+        at: 2009-05-13
+        tracks:
+          - Brief announcements
+      - milestone: camera-ready
+        at: 2009-05-27
+        tracks:
+          - Brief announcements
+      - milestone: camera-ready
+        at: 2009-05-28
   2010:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -1508,6 +1632,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.podc.org/podc2010/call_for_papers.shtml
+      - type: source
+        label: Deadline source
+        url: https://www.podc.org/podc2010/important_dates.shtml
     committees:
       program:
         - name: Rachid Guerraoui
@@ -1553,6 +1680,23 @@ editions:
       - milestone: submission
         at: 2010-02-17
         deliverable: paper
+      - milestone: notification
+        at: 2010-04-15
+      - milestone: submission
+        at: 2010-04-27
+        deliverable: paper
+        tracks:
+          - Brief announcements
+      - milestone: notification
+        at: 2010-05-15
+        tracks:
+          - Brief announcements
+      - milestone: camera-ready
+        at: 2010-05-17
+      - milestone: camera-ready
+        at: 2010-05-26
+        tracks:
+          - Brief announcements
   2011:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -1576,6 +1720,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.podc.org/podc2011/call_for_papers.shtml
+      - type: source
+        label: Deadline source
+        url: https://www.podc.org/podc2011/important_dates.shtml
     committees:
       program:
         - name: Pierre Fraigniaud
@@ -1613,10 +1760,28 @@ editions:
             accepted: 31
     deadlines:
       - milestone: submission
-        at: 2011-01-10
+        at: 2011-01-10T23:59:00-10:00
         deliverable: abstract
+      - milestone: submission
+        at: 2011-01-17T23:59:00-10:00
+        deliverable: paper
+      - milestone: notification
+        at: 2011-03-07T23:59:00-10:00
+      - milestone: submission
+        at: 2011-03-14T23:59:00-10:00
+        deliverable: paper
+        tracks:
+          - Brief announcements
+      - milestone: notification
+        at: 2011-03-21T23:59:00-10:00
+        tracks:
+          - Brief announcements
       - milestone: camera-ready
-        at: 2011-03-31
+        at: 2011-03-31T23:59:00-10:00
+      - milestone: camera-ready
+        at: 2011-03-31T23:59:00-10:00
+        tracks:
+          - Brief announcements
   2012:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -1640,6 +1805,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.podc.org/podc2012/call_for_papers.shtml
+      - type: source
+        label: Deadline source
+        url: https://www.podc.org/podc2012/important_dates.shtml
     committees:
       program:
         - name: Alessandro Panconesi
@@ -1675,12 +1843,28 @@ editions:
           brief-announcement: 26
     deadlines:
       - milestone: submission
-        at: 2012-02-10
+        at: 2012-02-10T23:59:00-10:00
         deliverable: abstract
+      - milestone: submission
+        at: 2012-02-15T23:59:00-10:00
+        deliverable: paper
+      - milestone: submission
+        at: 2012-02-20T23:59:00-10:00
+        deliverable: paper
+        tracks:
+          - Brief announcements
       - milestone: notification
-        at: 2012-04-20
+        at: 2012-04-20T23:59:00-10:00
+      - milestone: notification
+        at: 2012-04-25T23:59:00-10:00
+        tracks:
+          - Brief announcements
       - milestone: camera-ready
-        at: 2012-05-13
+        at: 2012-05-13T23:59:00-10:00
+      - milestone: camera-ready
+        at: 2012-05-13T23:59:00-10:00
+        tracks:
+          - Brief announcements
   2013:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -1903,6 +2087,12 @@ editions:
             submitted: 20
             accepted: 10
     deadlines:
+      - milestone: submission
+        at: 2015-02-12
+        deliverable: paper
+        previous:
+          - at: 2015-02-10
+            reason: extended
       - milestone: notification
         at: 2015-04-27
       - milestone: camera-ready
@@ -2055,10 +2245,16 @@ editions:
         acceptedAs:
           brief-announcement: 21
     deadlines:
+      - milestone: submission
+        at: 2017-02-15T23:59:00-10:00
+        deliverable: paper
       - milestone: notification
         at: 2017-04-26
       - milestone: camera-ready
         at: 2017-05-24
+        previous:
+          - at: 2017-05-20
+            reason: extended
   2018:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -2135,6 +2331,12 @@ editions:
           - label: brief announcements accepted
             count: 18
     deadlines:
+      - milestone: submission
+        at: 2018-02-11T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-02-18T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
         at: 2018-04-28
       - milestone: camera-ready
@@ -2667,6 +2869,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145/3732772
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.podc.org/podc2025/
     counts:
       submissions:
         by-track:
@@ -2739,6 +2944,8 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2025-04-17
+      - milestone: camera-ready
+        at: 2025-05-05
   2026:
     title: ACM Symposium on Principles of Distributed Computing
     when:

@@ -23,6 +23,9 @@ editions:
       - type: source
         url: https://www.architecturalgeometry.org/aag08/papers.html
         label: Scientific committee
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20160613030541/http://www.architecturalgeometry.org/aag08/dates.html
     committees:
       program:
         - name: Pierre Alliez
@@ -63,6 +66,12 @@ editions:
           affiliation: The University of Hongkong
         - name: René Ziegler
           affiliation: Waagner-Biro Stahlbau AG, Wien
+    deadlines:
+      - milestone: submission
+        at: 2008-05-31
+        deliverable: abstract
+      - milestone: notification
+        at: 2008-07-01
   2010:
     title: 2nd Advances in Architectural Geometry
     when:
@@ -74,6 +83,20 @@ editions:
         url: https://www.architecturalgeometry.org/aag10/
       - type: proceedings
         url: https://doi.org/10.1007/978-3-7091-0309-8
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100427070140/http://www.architecturalgeometry.at/aag10/dates.php
+    deadlines:
+      - milestone: submission
+        at: 2010-05-22
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-05-28
+        deliverable: paper
+      - milestone: notification
+        at: 2010-07-02
+      - milestone: camera-ready
+        at: 2010-07-16
   2012:
     title: 3rd Advances in Architectural Geometry
     when:
@@ -83,6 +106,41 @@ editions:
     links:
       - type: proceedings
         url: https://doi.org/10.1007/978-3-7091-1251-9
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20121112204610/http://aag12.architecturalgeometry.at/?page_id=8
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20120404123315/http://aag12.architecturalgeometry.at/?page_id=8
+    deadlines:
+      - milestone: submission-registration
+        at: 2012-05-07
+        deliverable: paper
+        id: title-registration
+        notes:
+          - Paper title registration
+        previous:
+          - at: 2012-04-23
+            reason: extended
+      - milestone: submission
+        at: 2012-05-15T23:59:00+02:00
+        deliverable: paper
+        previous:
+          - at: 2012-05-01
+            reason: extended
+      - milestone: notification
+        at: 2012-07-02
+      - milestone: submission
+        at: 2012-07-15
+        deliverable: poster
+        tracks:
+          - Posters
+      - milestone: camera-ready
+        at: 2012-07-16
+      - milestone: notification
+        at: 2012-07-30
+        tracks:
+          - Posters
   2014:
     title: 4th Advances in Architectural Geometry
     when:
@@ -226,6 +284,8 @@ editions:
       - type: source
         url: https://adk.elsevierpure.com/ws/portalfiles/portal/60563062/Advances_in_Architectural_Geometry_2016_OA.pdf
         label: Open proceedings PDF
+      - type: cfp
+        url: https://architexturez.net/pst/az-cf-177558-1457924762
     counts:
       submissions:
         breakdown:
@@ -250,6 +310,19 @@ editions:
           role: cochair
         - name: Dave Pigram
           role: workshop chair
+    deadlines:
+      - milestone: submission
+        at: 2016-03-21
+        deliverable: abstract
+        notes:
+          - Optional
+      - milestone: submission
+        at: 2016-04-01
+        deliverable: paper
+      - milestone: notification
+        at: 2016-04-29
+      - milestone: camera-ready
+        at: 2016-05-27
   2018:
     title: 6th Advances in Architectural Geometry
     when:
@@ -267,6 +340,9 @@ editions:
       - type: cfp
         label: Call for research papers
         url: https://www.architecturalgeometry.org/aag18/important-dates-2/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20180402205412/http://www.architecturalgeometry.org/aag18/important-dates-2/
     counts:
       submissions:
         notes:
@@ -438,8 +514,13 @@ editions:
           role: coordinator
     deadlines:
       - milestone: submission
+        at: 2018-04-02
+        deliverable: abstract
+      - milestone: submission
         at: 2018-04-23
         deliverable: paper
+      - milestone: notification
+        at: 2018-05-30
   2020:
     title: 7th Advances in Architectural Geometry
     when:
@@ -456,13 +537,23 @@ editions:
       - type: source
         url: https://www.aag2020.com/important-dates
         label: Rescheduled dates
+      - type: cfp
+        url: https://www.aag2020.com/call-for-contributions
     deadlines:
       - milestone: submission
         at: 2020-04-10
         deliverable: abstract
+        previous:
+          - at: 2020-04-06
+            reason: extended
       - milestone: submission
         at: 2020-05-14
         deliverable: paper
+        previous:
+          - at: 2020-04-30
+            reason: extended
+      - milestone: notification
+        at: 2020-05-29
     notes:
       - The symposium took place April 28–29, 2021, following two days of workshops.
   2023:
@@ -482,6 +573,10 @@ editions:
       - type: source
         url: https://www.aag2023.com/#paper-committee
         label: Paper committee
+      - type: cfp
+        url: https://web.archive.org/web/20230323042100/https://www.aag2023.com/conference/paper-submission/
+      - type: cfp
+        url: https://www.intcdc.uni-stuttgart.de/de/institut/aktuelles/news/Advances-in-Architectural-Geometry-Conference-2023--Call-for-Papers-00001/
     counts:
       submissions:
         notes:
@@ -528,6 +623,28 @@ editions:
           affiliation: Foster + Partners
         - name: Amir Vaxman
           affiliation: University of Utrecht
+    deadlines:
+      - milestone: submission
+        at: 2023-01-15
+        deliverable: abstract
+        previous:
+          - at: 2022-12-15
+            reason: extended
+      - milestone: notification
+        at: 2023-02-07
+        id: first-review
+        notes:
+          - First review
+      - milestone: submission
+        at: 2023-03-19
+        deliverable: paper
+        previous:
+          - at: 2023-03-15
+            reason: extended
+      - milestone: notification
+        at: 2023-04-30
+      - milestone: camera-ready
+        at: 2023-05-30
   2025:
     title: 9th Advances in Architectural Geometry
     when:
@@ -548,6 +665,8 @@ editions:
       - type: cfp
         label: Call for Papers with extension
         url: https://www.aag2025.com/call-for-papers
+      - type: cfp
+        url: https://easychair.org/cfp/aag2025
     counts:
       submissions:
         notes:
@@ -772,7 +891,7 @@ editions:
         tracks:
           - Workshops
       - milestone: submission
-        at: 2025-07-01
+        at: 2025-07-01T23:59:00-05:00
         deliverable: paper
         previous:
           - at: 2025-06-15
