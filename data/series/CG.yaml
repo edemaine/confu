@@ -320,6 +320,12 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-87608-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20080919015451/http://www.cs.unimaas.nl/cg2008/
+      - type: source
+        label: Deadline source
+        url: https://www.game-ai-forum.org/icga-tournaments/news_item.php?id=27
     counts:
       submissions:
         overall:
@@ -371,6 +377,20 @@ editions:
         - name: Xinhe Xu
         - name: Shi-Jim Yen
         - name: Jan van Zanten
+    deadlines:
+      - milestone: submission
+        at: 2008-01-08
+        deliverable: abstract
+        previous:
+          - at: 2008-01-05
+            reason: extended
+      - milestone: submission
+        at: 2008-01-20
+        deliverable: paper
+      - milestone: notification
+        at: 2008-03-05
+      - milestone: camera-ready
+        at: 2008-04-05
   2010:
     when:
       start: 2010-09-24
@@ -383,6 +403,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-17928-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.game-ai-forum.org/icga-tournaments/files/CALL%20FOR%20PAPERS%20CG2010.pdf
+      - type: source
+        label: Deadline source
+        url: https://www.game-ai-forum.org/icga-tournaments/news_item.php?id=53
     counts:
       submissions:
         overall:
@@ -431,6 +456,20 @@ editions:
         - name: Xinhe Xu
         - name: Georgios Yannakakis
         - name: Jan van Zanten
+    deadlines:
+      - milestone: submission
+        at: 2010-02-25
+        deliverable: paper
+        previous:
+          - at: 2010-02-15
+            reason: extended
+      - milestone: notification
+        at: 2010-04-12
+      - milestone: camera-ready
+        at: 2010-05-01
+      - milestone: registration
+        at: 2010-05-01
+        tier: early
   2013:
     when:
       start: 2013-08-13
@@ -529,6 +568,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-50935-8/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://cg2016leiden.wordpress.com/
     counts:
       submissions:
         overall:
@@ -648,6 +689,17 @@ editions:
           affiliation: National Chiao Tung University, Taiwan
         - name: Shi-Jim Yen
           affiliation: National Dong Hwa University, Taiwan
+    deadlines:
+      - milestone: submission
+        at: 2016-03-01
+        deliverable: paper
+        previous:
+          - at: 2016-02-11
+            reason: extended
+      - milestone: notification
+        at: 2016-04-01
+      - milestone: camera-ready
+        at: 2016-05-01
   2018:
     title: 10th International Conference on Computers and Games
     when:
@@ -693,8 +745,23 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-86585-5/1
         label: 2024 proceedings preface
+      - type: cfp
+        url: https://doi.org/10.3233/ICG-190135
+      - type: source
+        label: Deadline source
+        url: https://www.lamsade.dauphine.fr/~cazenave/cg2020/cg2020.html
     notes:
       - The 2024 proceedings preface records that the 2020 conference was cancelled during the COVID-19 pandemic.
+    deadlines:
+      - milestone: submission
+        at: 2020-04-15
+        notes:
+          - Announced before the conference was cancelled.
+        deliverable: paper
+      - milestone: notification
+        at: 2020-05-07
+        notes:
+          - Announced before the conference was cancelled.
   2022:
     when:
       start: 2022-11-22
@@ -710,6 +777,8 @@ editions:
       - type: source
         url: https://icga.org/?page_id=3030
         label: Organizer’s conference archive
+      - type: cfp
+        url: https://icga.org/?page_id=3434
     counts:
       submissions:
         overall:
@@ -776,6 +845,19 @@ editions:
           affiliation: Maastricht University, The Netherlands
         - name: I-Chen Wu
           affiliation: National Yang Ming Chiao Tung University, Taiwan
+    deadlines:
+      - milestone: submission
+        at: 2022-09-12
+        deliverable: paper
+        previous:
+          - at: 2022-09-01
+            reason: extended
+          - at: 2022-09-08
+            reason: extended
+      - milestone: notification
+        at: 2022-10-17
+      - milestone: camera-ready
+        at: 2022-11-07
   2024:
     when:
       start: 2024-11-25
@@ -791,6 +873,10 @@ editions:
       - type: source
         url: https://icga.org/?page_id=3030
         label: Organizer’s conference archive
+      - type: cfp
+        url: https://icga.org/?page_id=3907
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2024/04/
     counts:
       submissions:
         overall:
@@ -883,6 +969,17 @@ editions:
           affiliation: Kyushu University, Japan
     notes:
       - Dates follow the proceedings preface. The organizer’s archive lists November 25–28.
+    deadlines:
+      - milestone: submission
+        at: 2024-09-15
+        deliverable: paper
+        previous:
+          - at: 2024-09-08
+            reason: extended
+      - milestone: notification
+        at: 2024-10-21
+      - milestone: camera-ready
+        at: 2024-11-11
   2026:
     when:
       start: 2026-06-19
@@ -941,15 +1038,17 @@ editions:
         - name: Kazuki Yoshizoe
     deadlines:
       - milestone: submission
-        at: 2026-02-27
+        at: 2026-02-27T23:59:00-12:00
         deliverable: paper
         previous:
-          - at: 2026-02-20
+          - at: 2026-02-20T23:59:00-12:00
             reason: extended
       - milestone: notification
-        at: 2026-04-03
+        at: 2026-04-03T23:59:00-12:00
       - milestone: registration
-        at: 2026-05-04
+        at: 2026-05-04T23:59:00-12:00
         tier: early
+      - milestone: registration
+        at: 2026-06-01T23:59:00-12:00
       - milestone: camera-ready
-        at: 2026-08-10
+        at: 2026-08-10T23:59:00-12:00

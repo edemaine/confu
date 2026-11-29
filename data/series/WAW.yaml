@@ -61,6 +61,12 @@ editions:
       - milestone: submission
         at: 2002-09-30
         deliverable: abstract
+      - milestone: notification
+        at: 2002-10-10
+        label: Final program announced
+      - milestone: camera-ready
+        at: 2002-11-01
+        deliverable: presentation
   2003:
     title: 2nd Workshop on Algorithms and Models for the Web-Graph
     when:
@@ -129,6 +135,10 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-30216-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20040619105343/http://www.almaden.ibm.com/cs/people/ravi/waw2004/waw2004-cfp.html
+      - type: cfp
+        url: https://web.archive.org/web/20041012052441/http://www.almaden.ibm.com/cs/people/ravi/waw2004/waw2004-cfp.html
     counts:
       submissions:
         overall:
@@ -171,6 +181,23 @@ editions:
           affiliation: Brown University
         - name: Alessandro Vespignani
           affiliation: Univ. of Paris Sud
+    deadlines:
+      - milestone: submission
+        at: 2004-05-29
+        deliverable: paper
+        previous:
+          - at: 2004-05-15
+            reason: extended
+      - milestone: notification
+        at: 2004-06-30
+        previous:
+          - at: 2004-06-15
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2004-07-31
+        previous:
+          - at: 2004-07-15
+            reason: rescheduled
   2006:
     when:
       start: 2006-11-30
@@ -206,8 +233,13 @@ editions:
         - name: Evangelos Milios
           affiliation: Dalhousie University
     deadlines:
+      - milestone: submission
+        at: 2006-08-28
+        deliverable: abstract
       - milestone: notification
         at: 2006-09-15
+      - milestone: camera-ready
+        at: 2007-02-01
   2007:
     when:
       start: 2007-12-11
@@ -276,10 +308,20 @@ editions:
         - name: Lincoln Lu
           affiliation: University of South Carolina
     deadlines:
+      - milestone: submission
+        at: 2007-07-13T23:00:00-11:00
+        deliverable: paper
+        tracks:
+          - Regular papers
       - milestone: notification
         at: 2007-08-23
         tracks:
           - Regular papers
+      - milestone: submission
+        at: 2007-08-23T23:00:00-11:00
+        deliverable: paper
+        tracks:
+          - Short papers
       - milestone: notification
         at: 2007-08-30
         tracks:
@@ -300,6 +342,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-95995-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20090406120630/http://waw2009.ewi.utwente.nl/index.php?option=com_content&task=blogcategory&id=14&Itemid=30
     counts:
       submissions:
         overall:
@@ -344,6 +389,14 @@ editions:
           affiliation: AT&T Research, USA
         - name: Alexander Zelikovsky
           affiliation: Georgia State University, USA
+    deadlines:
+      - milestone: submission
+        at: 2008-09-20T23:59:00-10:00
+        deliverable: paper
+      - milestone: notification
+        at: 2008-11-01
+      - milestone: camera-ready
+        at: 2008-11-15
   2010:
     when:
       start: 2010-12-13
@@ -358,6 +411,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-18009-5/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20100924093246/http://www.stanford.edu/group/waw/call-for-papers.html
     counts:
       submissions:
         overall:
@@ -395,6 +450,14 @@ editions:
           affiliation: Stanford University
         - name: Yinyu Ye
           affiliation: Stanford University
+    deadlines:
+      - milestone: submission
+        at: 2010-09-15
+        deliverable: paper
+      - milestone: notification
+        at: 2010-10-15
+      - milestone: camera-ready
+        at: 2010-11-01
   2011:
     when:
       start: 2011-05-27
@@ -409,6 +472,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-21286-4/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/12/dmanet-waw2011-call-for-papers.html
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2011/03/
     counts:
       submissions:
         overall:
@@ -474,6 +542,19 @@ editions:
           affiliation: Yahoo! Research, USA
         - name: Joel Spencer
           affiliation: NYU, USA
+    deadlines:
+      - milestone: submission
+        at: 2011-02-28
+        deliverable: paper
+        previous:
+          - at: 2011-02-15
+            reason: extended
+      - milestone: notification
+        at: 2011-03-15
+      - milestone: registration
+        at: 2011-03-31
+      - milestone: camera-ready
+        at: 2011-04-01
   2012:
     when:
       start: 2012-06-22
@@ -488,10 +569,32 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-30541-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20151024112109/http://www.mathstat.dal.ca/~mominis/WAW2012/cfp.php
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20151024164211/http://www.mathstat.dal.ca/~mominis/WAW2012/dates.php
     counts:
       submissions:
         overall:
           accepted: 13
+    deadlines:
+      - milestone: submission
+        at: 2012-02-12
+        deliverable: paper
+      - milestone: notification
+        at: 2012-03-07
+      - milestone: submission
+        at: 2012-03-23
+        deliverable: poster
+        previous:
+          - at: 2012-03-18
+            reason: extended
+      - milestone: camera-ready
+        at: 2012-04-04
+      - milestone: registration
+        at: 2012-04-10
+        tier: early
   2013:
     when:
       start: 2013-12-14
@@ -673,6 +776,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-26784-5/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2015/07/dmanet-fw-waw2015-2nd-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -736,6 +841,14 @@ editions:
           affiliation: Barcelona Media – Innovation Centre, Spain
         - name: Stephen J. Young
           affiliation: University of California, San Diego, USA
+    deadlines:
+      - milestone: submission
+        at: 2015-07-25
+        deliverable: paper
+      - milestone: notification
+        at: 2015-09-11
+      - milestone: camera-ready
+        at: 2015-09-25
   2016:
     when:
       start: 2016-12-14

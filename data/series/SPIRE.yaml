@@ -83,6 +83,8 @@ editions:
     deadlines:
       - milestone: submission
         at: 1999-04-16
+      - milestone: camera-ready
+        at: 1999-07-16
     when:
       start: 1999-09-22
       end: 1999-09-24
@@ -96,6 +98,9 @@ editions:
       - url: https://dblp.org/rec/conf/spire/1999
         type: source
         label: Bibliographic record
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20000104010107/http://algos.inesc.pt/spire99/englishIntro.html
     notes:
       - Proceedings usually published by the IEEE Computer Society Press
   2000:
@@ -110,6 +115,16 @@ editions:
       - url: https://dblp.org/rec/conf/spire/2000
         type: source
         label: Bibliographic record
+      - type: cfp
+        url: https://web.archive.org/web/20010306083642/http://rosalia.dc.fi.udc.es/spire2000/cfp.html
+    deadlines:
+      - milestone: submission
+        at: 2000-04-20
+        deliverable: paper
+      - milestone: notification
+        at: 2000-05-31
+      - milestone: camera-ready
+        at: 2000-06-26
   2001:
     title: 8th International Symposium on String Processing and Information Retrieval
     deadlines:
@@ -499,6 +514,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-75530-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://ferbor.blogspot.com/2007/02/?m=1
     counts:
       submissions:
         overall:
@@ -555,6 +572,14 @@ editions:
         - name: Gabriel Valiente
         - name: Hugo Zaragoza
         - name: Justin Zobel
+    deadlines:
+      - milestone: submission
+        at: 2007-04-16
+        deliverable: paper
+      - milestone: notification
+        at: 2007-06-18
+      - milestone: camera-ready
+        at: 2007-07-08
   2008:
     when:
       start: 2008-11-10
@@ -632,6 +657,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-03784-9/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://linguistlist.org/issues/20/332/
     counts:
       submissions:
         overall:
@@ -677,6 +704,10 @@ editions:
         - name: Masayuki Takeda
         - name: Jeffrey Vitter
         - name: Nivio Ziviani
+    deadlines:
+      - milestone: submission
+        at: 2009-05-01T23:59:00-12:00
+        deliverable: paper
   2010:
     when:
       start: 2010-10-11
@@ -691,6 +722,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-16321-0/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20110822005947/http://spire2010.natix.org/?f=dates
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/06/dmanet-spire-2010-2nd-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -745,6 +781,20 @@ editions:
         - name: Gabriel Valiente
         - name: Nivio Ziviani
         - name: Michal Ziv-Ukelson
+    deadlines:
+      - milestone: submission
+        at: 2010-06-25
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-06-27T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2010-06-20
+            reason: extended
+      - milestone: notification
+        at: 2010-07-26
+      - milestone: camera-ready
+        at: 2010-08-08
   2011:
     when:
       start: 2011-10-17
@@ -759,6 +809,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-24583-1/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20110825103810/http://spire2011.isti.cnr.it/?page_id=7
     counts:
       submissions:
         overall:
@@ -833,6 +885,14 @@ editions:
         - name: Oren Weimann
         - name: Le Zhao
         - name: Nivio Ziviani
+    deadlines:
+      - milestone: submission
+        at: 2011-04-27
+        deliverable: paper
+      - milestone: notification
+        at: 2011-06-15
+      - milestone: camera-ready
+        at: 2011-07-15
   2012:
     when:
       start: 2012-10-21
@@ -847,6 +907,13 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-34109-0/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2012-May/000003.html
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2012-February/000000.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20121017065120/http://spire2012.unab.edu.co/
     counts:
       submissions:
         overall:
@@ -895,6 +962,17 @@ editions:
         - name: Esko Ukkonen
         - name: Adriano Veloso
         - name: Nivio Ziviani
+    deadlines:
+      - milestone: submission
+        at: 2012-05-14T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2012-05-07T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2012-06-30
+      - milestone: camera-ready
+        at: 2012-07-30
   2013:
     when:
       start: 2013-10-07
@@ -909,6 +987,10 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-02432-5/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2013-May/000029.html
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2013-February/000017.html
     counts:
       submissions:
         overall:
@@ -960,6 +1042,17 @@ editions:
         - name: David Woodruff
         - name: Nivio Ziviani
         - name: Guido Zuccon
+    deadlines:
+      - milestone: submission
+        at: 2013-05-09T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2013-05-02T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2013-06-25
+      - milestone: camera-ready
+        at: 2013-07-25
   2014:
     when:
       start: 2014-10-20
@@ -974,6 +1067,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-11918-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2014-February/000068.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20140921045006/http://www.decom.ufop.br/Spire-La-Web2014/
     counts:
       submissions:
         overall:
@@ -1042,6 +1140,17 @@ editions:
         - name: David Woodruff
         - name: Nivio Ziviani
         - name: Guido Zuccon
+    deadlines:
+      - milestone: submission
+        at: 2014-05-12T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2014-05-05T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2014-06-28
+      - milestone: camera-ready
+        at: 2014-07-28
   2015:
     when:
       start: 2015-09-01
@@ -1056,6 +1165,10 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-23826-5/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2015-April/000159.html
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2015-March/000142.html
     counts:
       submissions:
         overall:
@@ -1106,6 +1219,26 @@ editions:
         - name: Rossano Venturini
         - name: Grace Yang
         - name: Emine Yilmaz
+    deadlines:
+      - milestone: submission
+        at: 2015-05-08T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-05-13T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2015-05-01T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2015-06-20
+        previous:
+          - at: 2015-06-08
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2015-06-26
+        previous:
+          - at: 2015-06-22
+            reason: rescheduled
   2016:
     when:
       start: 2016-10-18
@@ -1120,6 +1253,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-46049-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sites.google.com/site/spire2016jp/important-dates
+      - type: cfp
+        url: https://sites.google.com/site/spire2016jp/call-for-papers
     counts:
       submissions:
         overall:
@@ -1169,6 +1307,23 @@ editions:
         - name: Julián Urbano
         - name: Sebastiano Vigna
         - name: Takehiro Yamamoto
+    deadlines:
+      - milestone: submission
+        at: 2016-05-09T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-05-19T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2016-05-16T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2016-06-27
+      - milestone: camera-ready
+        at: 2016-07-11
+      - milestone: registration
+        at: 2016-07-19
+        tier: early
   2017:
     when:
       start: 2017-09-26
@@ -1183,6 +1338,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-67428-5/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2017-May/000355.html
     counts:
       submissions:
         overall:
@@ -1233,6 +1390,17 @@ editions:
         - name: Jens Stoye
         - name: Alexandru I. Tomescu
         - name: Rossano Venturini
+    deadlines:
+      - milestone: submission
+        at: 2017-05-19T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-07-10
+      - milestone: registration
+        at: 2017-07-17
+        tier: early
+      - milestone: camera-ready
+        at: 2017-07-24
   2018:
     when:
       start: 2018-10-09
@@ -1247,6 +1415,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-00479-8/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2018-May/000485.html
     counts:
       submissions:
         overall:
@@ -1303,6 +1473,26 @@ editions:
         - name: Przemysław Uznański
         - name: Michal Ziv-Ukelson
         - name: Guido Zuccon
+    deadlines:
+      - milestone: submission
+        at: 2018-05-18T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-05-18T23:59:00-12:00
+        deliverable: paper
+      - milestone: submission
+        at: 2018-05-25T23:59:00-12:00
+        deliverable: paper
+        id: revised-paper
+        notes:
+          - Revised paper
+      - milestone: notification
+        at: 2018-07-09
+      - milestone: camera-ready
+        at: 2018-07-23
+      - milestone: registration
+        at: 2018-07-23
+        tier: early
   2019:
     when:
       start: 2019-10-07
@@ -1317,6 +1507,10 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-32686-9/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://spire19.lbd.org.es/index.html%3Fp=63.html
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2019-March/000560.html
     counts:
       submissions:
         overall:
@@ -1353,6 +1547,32 @@ editions:
         - name: Yasuo Tabei
         - name: Rossano Venturini
         - name: Nivio Ziviani
+    deadlines:
+      - milestone: submission
+        at: 2019-05-26T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2019-05-12
+            reason: extended
+      - milestone: submission
+        at: 2019-06-01T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2019-05-19T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2019-07-19
+        previous:
+          - at: 2019-07-09
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2019-07-28
+        previous:
+          - at: 2019-07-23
+            reason: rescheduled
+      - milestone: registration
+        at: 2019-07-31
+        tier: early
   2020:
     when:
       start: 2020-10-13
@@ -1369,6 +1589,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-59212-7/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210305202242/https://www.cs.ucf.edu/spire2020/index.php/importand-dates/
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2020-May/000659.html
     counts:
       submissions:
         overall:
@@ -1431,6 +1656,30 @@ editions:
         - name: Rossano Venturini
         - name: Bojian Xu
         - name: Binhai Zhu
+    deadlines:
+      - milestone: submission-registration
+        at: 2020-05-27T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2020-05-13T23:59:00-12:00
+            reason: extended
+          - at: 2020-05-20
+            reason: extended
+      - milestone: submission
+        at: 2020-06-03T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2020-05-20T23:59:00-12:00
+            reason: extended
+          - at: 2020-05-27
+            reason: extended
+      - milestone: notification
+        at: 2020-07-10
+      - milestone: camera-ready
+        at: 2020-07-20
+      - milestone: registration
+        at: 2020-08-31
+        tier: early
   2021:
     when:
       start: 2021-10-04
@@ -1447,6 +1696,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-86692-1/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.cristal.univ-lille.fr/spire2021/
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2021-April/000731.html
     counts:
       submissions:
         overall:
@@ -1509,6 +1763,20 @@ editions:
         - name: Lynda Tamine
         - name: Bojian Xu
         - name: Binhai Zhu
+    deadlines:
+      - milestone: submission
+        at: 2021-05-19T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-05-26
+        deliverable: paper
+      - milestone: notification
+        at: 2021-07-10
+      - milestone: camera-ready
+        at: 2021-07-28
+        previous:
+          - at: 2021-07-24
+            reason: rescheduled
   2022:
     when:
       start: 2022-11-08
@@ -1523,6 +1791,12 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-20643-6/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2022-June/000829.html
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2022-June/000827.html
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2022-April/000810.html
     counts:
       submissions:
         overall:
@@ -1568,6 +1842,22 @@ editions:
         - name: Sharma V. Thankachan
         - name: Rossano Venturini
         - name: Nivio Ziviani
+    deadlines:
+      - milestone: submission
+        at: 2022-06-24T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2022-06-15T23:59:00-12:00
+            reason: extended
+          - at: 2022-06-22T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2022-08-19
+        previous:
+          - at: 2022-08-12
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2022-08-29
   2023:
     when:
       start: 2023-09-26
@@ -1582,6 +1872,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-43980-3/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://spire2023.isti.cnr.it/important-dates/
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2023-May/000894.html
     counts:
       submissions:
         overall:
@@ -1626,6 +1921,23 @@ editions:
         - name: Hélène Touzet
         - name: Oren Weimann
         - name: Wiktor Zuba
+    deadlines:
+      - milestone: submission
+        at: 2023-06-02T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2023-05-19T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2023-07-24
+        previous:
+          - at: 2023-07-10T23:59:00-12:00
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2023-07-31
+        previous:
+          - at: 2023-07-25
+            reason: rescheduled
   2024:
     when:
       start: 2024-09-23
@@ -1640,6 +1952,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-031-72200-4/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://computo.fismat.umich.mx/spire2024/importantDates.html
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2024-June/000979.html
     counts:
       submissions:
         overall:
@@ -1695,6 +2012,23 @@ editions:
         - name: Rossano Venturini
         - name: Aaron Williams
         - name: Michal Ziv-Ukelson
+    deadlines:
+      - milestone: submission
+        at: 2024-06-15T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2024-06-03T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2024-07-22
+      - milestone: camera-ready
+        at: 2024-07-29
+      - milestone: registration
+        at: 2024-08-02T23:59:00-12:00
+        tier: early
+        previous:
+          - at: 2024-07-31
+            reason: extended
   2025:
     when:
       start: 2025-09-08
@@ -1709,6 +2043,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-032-05228-5/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sites.google.com/view/spire-2025/home
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2025-May/001049.html
     counts:
       submissions:
         overall:
@@ -1758,6 +2097,20 @@ editions:
         - name: Jouni Sirén
         - name: Rossano Venturini
         - name: Oren Weimann
+    deadlines:
+      - milestone: submission
+        at: 2025-05-29T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-06-05T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2025-07-17
+      - milestone: camera-ready
+        at: 2025-07-24
+      - milestone: registration
+        at: 2025-08-08
+        tier: early
   2026:
     when:
       start: 2026-10-13
@@ -1772,6 +2125,11 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-032-42866-0/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sites.google.com/view/spire-2026/
+      - type: cfp
+        url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2026-April/001094.html
     counts:
       submissions:
         overall:
@@ -1780,3 +2138,23 @@ editions:
         acceptedAs:
           full: 19
           short: 4
+    deadlines:
+      - milestone: submission
+        at: 2026-06-22T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2026-06-18T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2026-06-29T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2026-06-25T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2026-08-10
+        previous:
+          - at: 2026-08-06
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2026-08-20
