@@ -1,30 +1,55 @@
 "civet solid"
 import {createMemo, createSignal, For, onMount, Show} from 'solid-js'
-import {matchesSearch, matchesTopics, searchTerms} from '../lib/filters.civet'
-import {topicName} from '../lib/topics.civet'
+import {matchesTopics, selectedTopics} from '../lib/filters.civet'
+import {peopleMatchLabel, useEventSearch} from '../lib/search.civet'
+import SearchStatus from './SearchStatus.civet'
 
 export default function Archive(props)
   [mounted, setMounted] := createSignal(false)
   onMount(() => setMounted(true))
+  search := useEventSearch(mounted)
 
   matching := createMemo ->
-    if !mounted()
-      return props.items
-    terms := searchTerms()
-    props.items.filter (item) =>
-      matchesTopics(item.topics) && matchesSearch(terms, [item.acronym, item.title, ...item.formerIds, ...item.years, ...item.topics, ...item.topics.map(topicName)])
+    props.items.flatMap (item) =>
+      editions := item.editions.filter (edition) =>
+        (!mounted() || matchesTopics(edition.topics)) && search.match(edition, item) !== null
+      editions.length ? [{item, editions}] : []
+
+  summary := createMemo ->
+    seriesCount := matching().length
+    if !search.active() && (!mounted() || selectedTopics() === null)
+      return `${seriesCount} event series`
+    eventCount := matching().reduce((total, {editions}) => total + editions.length, 0)
+    `${eventCount} ${eventCount === 1 ? 'event' : 'events'} from ${seriesCount} event series`
 
   <section aria-label="Events">
-    <p class="results-count events-count" aria-live="polite">{matching().length} event series</p>
-    <Show when={matching().length} fallback={<p class="empty-state">No events match these filters.</p>}>
-      <ul class="archive-list">
-        <For each={matching()}>{(item) =>
-          <li class="archive-row">
-            <a href={item.href}>{item.acronym}</a>
-            <div>{item.title}</div>
-            <span class="archive-editions">{item.editionCount} {item.editionCount === 1 ? 'event' : 'events'}</span>
-          </li>
-        }</For>
-      </ul>
+    <SearchStatus search={search} />
+    <Show when={matching().length || !search.pending()}>
+      <p class="results-count events-count" aria-live="polite">{summary()}</p>
+      <Show when={matching().length} fallback={<p class="empty-state">No events match these filters.</p>}>
+        <ul class="archive-list">
+          <For each={matching()}>{({item, editions}) =>
+            <li class="archive-row">
+              <a href={item.href}>{item.acronym}</a>
+              <div>
+                {item.title}
+                <Show when={search.active()}>
+                  <ul class="archive-matching-editions" aria-label="Matching events">
+                    <For each={editions}>{(edition) =>
+                      <li>
+                        <a href={edition.href}>{edition.key === 'undated' ? 'Undated' : edition.key}</a>
+                        <Show when={peopleMatchLabel(search.match(edition, item))}>{(label) =>
+                          <span class="muted"> · {label()}</span>
+                        }</Show>
+                      </li>
+                    }</For>
+                  </ul>
+                </Show>
+              </div>
+              <span class="archive-editions">{editions.length} {editions.length === 1 ? 'event' : 'events'}</span>
+            </li>
+          }</For>
+        </ul>
+      </Show>
     </Show>
   </section>

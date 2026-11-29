@@ -2,13 +2,14 @@
 import {batch, createEffect, createMemo, createSignal, For, onMount, Show, untrack} from 'solid-js'
 import {announcedClock, calendarMonth, compactDateSpan, dateSpan, deadlineLabel, exactTime, humanEdition, localClock, localDateKey, localTime, topicLabel} from '../lib/format.civet'
 import {calendarLinkParams, calendarLinkState, monthBounds, overlaps} from '../lib/calendar.civet'
-import {dateHref, matchesSearch, matchesTopics, query, queryReady, searchTerms, selectedDateTypes, selectedTopics, showsDateType, updateUrl} from '../lib/filters.civet'
-import {topicName} from '../lib/topics.civet'
+import {dateHref, matchesTopics, query, queryReady, selectedDateTypes, selectedTopics, showsDateType, updateUrl} from '../lib/filters.civet'
+import {peopleMatchLabel, useEventSearch} from '../lib/search.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
 import MonthCalendar from './MonthCalendar.civet'
 import CalendarLink from './CalendarLink.civet'
 import DateTypePicker from './DateTypePicker.civet'
 import CalendarActions from './CalendarActions.civet'
+import SearchStatus from './SearchStatus.civet'
 
 pageSize := 80
 byDate := (a, b) -> a.date.localeCompare(b.date) || a.acronym.localeCompare(b.acronym)
@@ -45,6 +46,7 @@ function AgendaList(props)
                 <Show when={details || deadline}>
                   <div>{details}<Show when={props.mounted() && localDeadline}>{details ? ' · ' : ''}{localDeadline} your time</Show><Show when={props.mounted() && deadline}><i>{deadlineStatus(deadline.at, props.now())}</i></Show></div>
                 </Show>
+                <Show when={peopleMatchLabel(props.match(entry))}>{(label) => <div>{label()}</div>}</Show>
               </div>
             </li>
           }</For>
@@ -71,8 +73,8 @@ export default function Agenda(props)
   let lastQuery = ''
 
   today := createMemo(() => mounted() ? localDateKey(new Date(now())) : props.today)
-  terms := createMemo(() => mounted() ? searchTerms() : [])
-  searching := createMemo(() => terms().length > 0)
+  search := useEventSearch(mounted)
+  searching := search.active
   upcoming := (entry) ->
     at := entry.deadline?.at
     exactTime(at) ? new Date(at).getTime() > now() : entry.ends >= today()
@@ -119,11 +121,13 @@ export default function Agenda(props)
   matching := createMemo ->
     (history() ?? props.entries).filter (entry) =>
       !mounted() || showsDateType(entry.deadline?.milestone ?? entry.kind) && matchesTopics(entry.topics) &&
-        matchesSearch(terms(), [entry.acronym, entry.seriesName, ...(entry.formerIds ?? []), entry.year, entry.title, entry.location, ...entry.topics, ...entry.topics.map(topicName)])
+        search.match(entry) !== null
 
   future := createMemo(() => matching().filter(upcoming).sort(byDate))
   past := createMemo(() => matching().filter((entry) => !upcoming(entry)).sort(byDate))
   pastTotal := createMemo ->
+    if search.pending()
+      return null
     if history()
       return past().length
     if props.olderCount && archiveFiltered()
@@ -192,17 +196,18 @@ export default function Agenda(props)
 
   function DateControls()
     <div class="date-controls">
-      <Show when={incomplete()} fallback={props.calendar ? <EntryCount count={monthEntries().length} /> : null}>
+      <Show when={incomplete()} fallback={props.calendar && !search.pending() ? <EntryCount count={monthEntries().length} /> : null}>
         <span class="results-count date-status" aria-live="polite">{failed() ? 'History unavailable' : 'Loading history…'}</span>
       </Show>
       <Show when={failed() && incomplete()}>
         <button class="control" type="button" onClick={loadHistory}>Retry loading history</button>
       </Show>
       <DateTypePicker types={props.dateTypes} mounted={mounted} />
-      <CalendarActions entries={exportEntries} disabled={!mounted() || incomplete()} />
+      <CalendarActions entries={exportEntries} disabled={!mounted() || incomplete() || search.pending()} />
     </div>
 
   <section class="agenda" aria-label={props.calendar ? 'Calendar' : 'Timeline'}>
+    <SearchStatus search={search} />
     <Show when={props.calendar} fallback={
       <div class="agenda-periods" ref={periods}>
         <div class="agenda-period-heading">
@@ -215,7 +220,7 @@ export default function Agenda(props)
         </div>
         <Show when={visiblePast().length}>
           <section class="agenda-period" aria-label="Past">
-            <AgendaList entries={visiblePast()} mounted={mounted} now={now} />
+            <AgendaList entries={visiblePast()} mounted={mounted} now={now} match={search.match} />
           </section>
         </Show>
         <Show when={future().length}>
@@ -224,7 +229,7 @@ export default function Agenda(props)
               <h2>Upcoming</h2>
               <EntryCount count={future().length} />
             </div>
-            <AgendaList entries={future().slice(0, futureLimit())} mounted={mounted} now={now} />
+            <AgendaList entries={future().slice(0, futureLimit())} mounted={mounted} now={now} match={search.match} />
             <Show when={future().length > futureLimit()}>
               <button class="control" type="button" onClick={() => setFutureLimit(futureLimit() + pageSize)}>More upcoming dates</button>
             </Show>
@@ -235,7 +240,7 @@ export default function Agenda(props)
         </Show>
       </div>
     }>
-      <MonthCalendar month={month()} today={today()} selectedDays={selectedDays()} ready={mounted() && (!incomplete() || failed())} entries={monthEntries()} firstYear={props.firstYear} lastYear={props.lastYear} onMonth={goMonth} Controls={DateControls} />
+      <MonthCalendar month={month()} today={today()} selectedDays={selectedDays()} ready={mounted() && (!incomplete() || failed())} entries={monthEntries()} match={search.match} firstYear={props.firstYear} lastYear={props.lastYear} onMonth={goMonth} Controls={DateControls} />
       <Show when={searching()}>
         <a href={dateHref('/')}>See all matching dates</a>
       </Show>

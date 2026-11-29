@@ -3,14 +3,16 @@ import {createSignal} from 'solid-js'
 [query, setQuery] := createSignal('')
 [selectedTopics, setSelectedTopics] := createSignal(null)
 [queryReady, setQueryReady] := createSignal(false)
+[searchPeople, setSearchPeople] := createSignal(false)
 [selectedDateTypes, setSelectedDateTypes] := createSignal(null)
-export {query, queryReady, selectedDateTypes, selectedTopics}
+export {query, queryReady, searchPeople, selectedDateTypes, selectedTopics}
 
 export function readFilters(knownTopics)
   params := new URLSearchParams(location.search)
   view := params.get('view')
   setSelectedDateTypes(view === null || view === 'all' ? null : view.split(',').filter(Boolean))
   setQuery(params.get('q') ?? '')
+  setSearchPeople(params.get('people') === '1')
   setQueryReady(true)
   if params.has('topics')
     setSelectedTopics(params.get('topics').split(',').filter((topic) => knownTopics.includes(topic)))
@@ -33,7 +35,11 @@ export function updateUrl(values)
 
 export function updateQuery(value)
   setQuery(value)
-  updateUrl({q: value.trim() || null})
+  updateUrl({q: value.trim() || null, people: value.trim() && searchPeople() ? '1' : null})
+
+export function updateSearchPeople(checked)
+  setSearchPeople(checked)
+  updateUrl({people: checked && query().trim() ? '1' : null})
 
 export function updateDateTypes(types)
   setSelectedDateTypes(types)
@@ -55,6 +61,8 @@ export function filteredHref(href, values = {})
   params := new URLSearchParams(values)
   if query().trim()
     params.set('q', query().trim())
+    if searchPeople()
+      params.set('people', '1')
   if tags := selectedTopics()
     params.set('topics', tags.join(','))
   params.size ? `${href}?${params}` : href
@@ -66,10 +74,3 @@ export function dateHref(href, values = {})
 export function matchesTopics(tags)
   selected := selectedTopics()
   selected === null || tags.some((tag) => selected.includes(tag))
-
-export function searchTerms()
-  query().toLowerCase().trim().split(/\s+/).filter(Boolean)
-
-export function matchesSearch(terms, values)
-  text := values.join(' ').toLowerCase()
-  terms.every((term) => text.includes(term))

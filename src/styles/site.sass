@@ -168,10 +168,24 @@ main
   margin-inline-start: auto
 
 .search-control
+  position: relative
   width: clamp(9rem, 26vw, 25rem)
 
-  input
+  input[type='search']
     width: 100%
+
+  &:focus-within .search-options:not([hidden])
+    display: block
+
+.search-people
+  display: inline-flex
+  align-items: center
+  gap: .3rem
+  font-size: .8rem
+  cursor: pointer
+
+  input
+    margin: 0
 
 .control
   min-height: 2rem
@@ -207,7 +221,7 @@ main
       color: var(--accent)
       font-variant-numeric: tabular-nums
 
-.topic-menu, .date-menu, .calendar-actions-menu
+.topic-menu, .date-menu, .calendar-actions-menu, .search-options
   position: absolute
   z-index: 3
   inset: calc(100% + .25rem) 0 auto auto
@@ -219,6 +233,11 @@ main
   border: 1px solid var(--line)
   border-radius: .4rem
   box-shadow: 0 .4rem 1.3rem #21163530
+
+.search-options
+  display: none
+  inset-inline: 0 auto
+  padding: .25rem .5rem
 
 .topic-menu
   width: min(21rem, calc(100vw - 1.5rem))
@@ -474,6 +493,9 @@ main
     border-start-end-radius: 0
     border-end-end-radius: 0
 
+.calendar-people
+  display: block
+
 .agenda-list, .archive-list, .series-editions, .resource-list, .relationship-list, .topic-list
   margin: 0
   padding: 0
@@ -543,6 +565,21 @@ main
 .archive-editions
   font-size: .9rem
   color: var(--muted)
+
+.archive-matching-editions
+  display: flex
+  flex-wrap: wrap
+  gap: .15rem .75rem
+  margin: .12rem 0 0
+  padding: 0
+  list-style: none
+  font-size: .85rem
+
+.search-status
+  display: flex
+  align-items: center
+  gap: .5rem
+  margin-bottom: .35rem
 
 .series-row
   grid-template-columns: 1.6fr 1fr

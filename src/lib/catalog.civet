@@ -91,15 +91,17 @@ export relationshipsFor := (edition) -> relationshipsByEdition.get(edition.href)
 export archiveIndex := series.map (item) =>
   {
     acronym: item.acronym, title: item.title, href: item.href
-    formerIds: item.formerIds ?? [], editionCount: item.editions.length
-    years: item.editions.map((edition) => edition.year).filter(Boolean)
-    topics: [...new Set(item.editions.flatMap((edition) => edition.topics))].sort()
+    formerIds: item.formerIds
+    editions: item.editions.map(({href, key, year, acronym, title, location, topics}) =>
+      ({href, key, year, acronym: acronym === item.acronym ? undefined : acronym,
+        title: title === item.title ? undefined : title, location, topics}))
   }
 
 export dateIndex := -> series.flatMap (item) =>
   item.editions.flatMap (edition) =>
     shared := {
       acronym: edition.acronym, seriesName: edition.seriesName, formerIds: item.formerIds
+      seriesTitle: item.title === edition.title ? undefined : item.title
       title: edition.title, year: edition.year, href: edition.href, topics: edition.topics, location: edition.location
     }
     meetings := edition.dates.map (span) =>

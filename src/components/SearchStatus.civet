@@ -1,0 +1,12 @@
+"civet solid"
+import {Show} from 'solid-js'
+
+export default function SearchStatus({search})
+  <Show when={search.pending()}>
+    <div class="search-status">
+      <span class="results-count" role="status">{search.failed() ? 'People search unavailable' : 'Loading people…'}</span>
+      <Show when={search.failed()}>
+        <button class="control" type="button" onClick={search.retry}>Retry people search</button>
+      </Show>
+    </div>
+  </Show>

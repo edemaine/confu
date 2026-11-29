@@ -2,18 +2,21 @@
 import {createEffect, createSignal, For, onCleanup, Show} from 'solid-js'
 import {calendarMonths, monthNumber, monthWeeks, overlaps, shiftMonth, weekSpanRows} from '../lib/calendar.civet'
 import {announcedTime, calendarDate, calendarMonth, dateSpan, deadlineLabel, humanEdition} from '../lib/format.civet'
+import {peopleMatchLabel} from '../lib/search.civet'
 import CalendarLink from './CalendarLink.civet'
 
 weekdays := ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 
-function CalendarEntry({entry, continuesBefore, continuesAfter})
+function CalendarEntry({entry, continuesBefore, continuesAfter, people})
   label := entry.deadline ? deadlineLabel(entry.deadline, {includeDeadline: false}) : entry.span.label ?? 'conference'
   multiDay := entry.date < entry.ends
   timing := entry.deadline ? announcedTime(entry.deadline.at) : multiDay && dateSpan({start: entry.date, end: entry.ends})
-  tooltip := [humanEdition(entry), label, timing].filter(Boolean).join(' · ')
+  matchedPeople := -> peopleMatchLabel(people)
+  tooltip := -> [humanEdition(entry), label, timing, matchedPeople()].filter(Boolean).join(' · ')
   classes := ['calendar-entry', entry.kind, multiDay && 'calendar-span', continuesBefore && 'continues-before', continuesAfter && 'continues-after'].filter(Boolean).join(' ')
-  <a class={classes} data-milestone={entry.deadline?.milestone} href={entry.href} title={tooltip} aria-label={tooltip}>
+  <a class={classes} data-milestone={entry.deadline?.milestone} href={entry.href} title={tooltip()} aria-label={tooltip()}>
     <strong>{entry.acronym}</strong> <span>{entry.deadline ? label.toLowerCase() : label}</span>
+    <Show when={matchedPeople()}>{(label) => <small class="calendar-people muted">{label()}</small>}</Show>
   </a>
 
 function MonthNavigation(props)
@@ -85,7 +88,7 @@ export default function MonthCalendar(props)
             <tr class="calendar-span-row">
               <For each={cells}>{(cell) =>
                 <td colspan={cell.columns} classList={dayClasses(cell.day)}>
-                  <Show when={cell.entry}><CalendarEntry entry={cell.entry} continuesBefore={cell.continuesBefore} continuesAfter={cell.continuesAfter} /></Show>
+                  <Show when={cell.entry}><CalendarEntry entry={cell.entry} continuesBefore={cell.continuesBefore} continuesAfter={cell.continuesAfter} people={props.match(cell.entry)} /></Show>
                 </td>
               }</For>
             </tr>
@@ -96,7 +99,7 @@ export default function MonthCalendar(props)
                 <Show when={day}>
                   <ul class="calendar-dates">
                     <For each={props.entries.filter((entry) => entry.date === day && entry.ends === day)}>{(entry) =>
-                      <li><CalendarEntry entry={entry} /></li>
+                      <li><CalendarEntry entry={entry} people={props.match(entry)} /></li>
                     }</For>
                   </ul>
                 </Show>

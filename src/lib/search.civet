@@ -1,0 +1,67 @@
+import {createMemo, createResource} from 'solid-js'
+import {topicLabel} from './format.civet'
+import {query, searchPeople} from './filters.civet'
+import {topicName} from './topics.civet'
+
+normalize := (text) -> text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'")
+
+namePrefix := (term) ->
+  literal := term.replace(/[$.*+?^{}()|[\]\\]/g, '\\$&')
+  new RegExp('(?:^|[^\\p{L}\\p{N}])' + literal, 'u')
+
+export function editionPeople({committees, plenary})
+  groups := Object.entries(committees ?? {}).map(([kind, people]) => [`${topicLabel(kind)} committee`, people])
+  if plenary?.length
+    groups.push(['Plenary speaker', plenary])
+  groups.flatMap(([group, people]) => people.map(({name, role, affiliation}) =>
+    ({name, group, role: role && topicLabel(role), affiliation})))
+
+matchEdition := (years, words, edition, series, people) ->
+  {year, acronym, title, location, topics} := edition
+  if years.some((term) => String(year) !== term)
+    return null
+  text := normalize([series?.acronym ?? edition.seriesName, series?.title ?? edition.seriesTitle,
+    ...(series?.formerIds ?? edition.formerIds ?? []), acronym, title, year, location,
+    ...topics, ...topics.map(topicName)].filter(Boolean).join(' '))
+  missing := words.filter(({term}) => !text.includes(term))
+  if !missing.length
+    return []
+  matches := people?.filter ({name}) =>
+    text := normalize(name)
+    missing.every(({prefix}) => prefix.test(text))
+  matches?.length ? matches : null
+
+export function peopleMatchLabel(people)
+  people?.map(({name, group, role, affiliation}) =>
+    `${name} (${[group, role, ...[affiliation].flat()].filter(Boolean).join(' · ')})`).join('; ')
+
+export function useEventSearch(mounted)
+  terms := createMemo(() => mounted() ? normalize(query()).trim().split(/\s+/).filter(Boolean) : [])
+  active := createMemo(() => !!terms().length)
+  includePeople := createMemo(() => active() && searchPeople())
+  // Keep the download when People is unchecked or the query is cleared.
+  requested := createMemo((started) => started || includePeople(), false)
+  [index, {refetch}] := createResource requested, async ->
+    response := await fetch('/people.json')
+    if !response.ok
+      throw new Error('People index unavailable')
+    return response.json()
+  matcher := createMemo ->
+    if !active()
+      return () => []
+    people := includePeople() && index.state === 'ready' ? index() : undefined
+    years := terms().filter((term) => /^\d{4}$/.test(term))
+    words := terms().filter((term) => !/^\d{4}$/.test(term)).map((term) => ({term, prefix: namePrefix(term)}))
+    // Multiple date rows can refer to the same edition.
+    matches := new Map()
+    (edition, series) =>
+      if !matches.has(edition.href)
+        matches.set(edition.href, matchEdition(years, words, edition, series, people?.[edition.href]))
+      matches.get(edition.href)
+  {
+    active
+    match: (edition, series?) => matcher()(edition, series)
+    pending: () => includePeople() && index.state !== 'ready'
+    failed: () => !!index.error
+    retry: () => refetch()
+  }

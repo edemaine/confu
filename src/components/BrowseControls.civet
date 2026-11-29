@@ -1,10 +1,16 @@
 "civet solid"
-import {createMemo, For, onCleanup, onMount, Show} from 'solid-js'
-import {dateHref, filteredHref, query, readFilters, selectedTopics, updateQuery, updateTopics} from '../lib/filters.civet'
+import {createMemo, createSignal, For, onCleanup, onMount, Show} from 'solid-js'
+import {dateHref, filteredHref, query, readFilters, searchPeople, selectedTopics, updateQuery, updateSearchPeople, updateTopics} from '../lib/filters.civet'
 import {theoryTopics, topicName} from '../lib/topics.civet'
+
+peopleHelp := 'Also search committee members and plenary speakers. Downloads a larger index.'
 
 export default function BrowseControls(props)
   let picker
+  [draft, setDraft] := createSignal('')
+  [draftPeople, setDraftPeople] := createSignal(false)
+  [optionsDismissed, setOptionsDismissed] := createSignal(false)
+  hasQuery := -> !!(props.section ? query() : draft()).trim()
   choices := createMemo(() => selectedTopics() ?? props.topics)
   theoryCount := createMemo(() => theoryTopics.filter((topic) => choices().includes(topic)).length)
 
@@ -36,8 +42,18 @@ export default function BrowseControls(props)
       event.preventDefault()
 
   inputSearch := (event) ->
-    if props.section
-      updateQuery(event.currentTarget.value)
+    setOptionsDismissed(false)
+    (props.section ? updateQuery : setDraft)(event.currentTarget.value)
+
+  enterSearch := (event) ->
+    if !event.currentTarget.contains(event.relatedTarget)
+      setOptionsDismissed(false)
+
+  closeSearchOptions := (event) ->
+    if event.key === 'Escape' && hasQuery() && !optionsDismissed()
+      event.preventDefault()
+      event.currentTarget.elements.namedItem('q').focus()
+      setOptionsDismissed(true)
 
   <>
     <nav class="primary-nav" aria-label="Main navigation">
@@ -46,8 +62,17 @@ export default function BrowseControls(props)
       <a href={filteredHref('/events/')} aria-current={props.section === 'events' ? 'page' : undefined}>Events</a>
     </nav>
     <div class="browse-controls">
-      <form class="search-control" role="search" action="/events/" onSubmit={submitSearch}>
-        <input class="control" type="search" name="q" aria-label="Search events" placeholder="Search events" value={props.section ? query() : undefined} onInput={inputSearch} />
+      <form class="search-control" role="search" action="/events/" onSubmit={submitSearch} onFocusIn={enterSearch} onKeyDown={closeSearchOptions}>
+        <input class="control" type="search" name="q" aria-label="Search events" placeholder="Search events" value={props.section ? query() : undefined} onInput={inputSearch} onClick={() => setOptionsDismissed(false)} />
+        <Show when={hasQuery()}>
+          <div class="search-options" hidden={optionsDismissed()}>
+            <label class="search-people" title={peopleHelp}>
+              <input type="checkbox" name="people" value="1" aria-describedby="search-people-help" checked={props.section ? searchPeople() : draftPeople()} onChange={(event) => (props.section ? updateSearchPeople : setDraftPeople)(event.currentTarget.checked)} />
+              People
+            </label>
+            <span id="search-people-help" hidden>{peopleHelp}</span>
+          </div>
+        </Show>
       </form>
       <details class="topic-picker" ref={picker} onKeyDown={closeOnEscape}>
         <summary class="control">My topics<Show when={selectedTopics()}>{(topics) => <span>{topics().length}</span>}</Show></summary>
