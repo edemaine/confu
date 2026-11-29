@@ -100,6 +100,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-60218-4/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/1999/CASC99.html
     counts:
       submissions:
         breakdown:
@@ -146,6 +149,17 @@ editions:
           affiliation: Universitiit Passau, Passau, Germany
         - name: Christoph Zenger
           affiliation: TU Munchen, Germany
+    deadlines:
+      - milestone: submission
+        at: 1999-01-15
+        deliverable: paper
+      - milestone: notification
+        at: 1999-02-20
+      - milestone: camera-ready
+        at: 1999-03-20
+      - milestone: registration
+        at: 1999-05-02
+        tier: early
   2000:
     title: 3rd International Workshop on Computer Algebra in Scientific Computing
     deadlines:
@@ -264,6 +278,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-56666-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2001/
     counts:
       submissions:
         breakdown:
@@ -337,8 +354,16 @@ editions:
           affiliation: Novosibirsk
           role: cochair
     deadlines:
+      - milestone: submission
+        at: 2001-04-29
+        deliverable: paper
       - milestone: notification
         at: 2001-06-10
+      - milestone: camera-ready
+        at: 2001-06-23
+      - milestone: registration
+        at: 2001-09-01
+        tier: early
   2002:
     title: 5th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -438,6 +463,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://wwwmayr.in.tum.de/konferenzen/CASC2003/dates.html
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2003/dates.html
     counts:
       submissions:
         notes:
@@ -500,8 +528,15 @@ editions:
           affiliation: Munich
           role: cochair
     deadlines:
+      - milestone: submission
+        at: 2003-05-04
+        deliverable: paper
       - milestone: notification
         at: 2003-06-20
+      - milestone: camera-ready
+        at: 2003-07-15
+      - milestone: hotel
+        at: 2003-09-01
   2004:
     title: 7th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -604,6 +639,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-32070-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2005/casc2005ImportantDates.html
     counts:
       submissions:
         overall:
@@ -675,6 +713,20 @@ editions:
           role: chair
         - name: Annelies Schmidt
           affiliation: Munich, secretary
+    deadlines:
+      - milestone: submission
+        at: 2005-04-15
+        deliverable: paper
+        previous:
+          - at: 2005-04-01
+            reason: extended
+      - milestone: notification
+        at: 2005-06-15
+      - milestone: camera-ready
+        at: 2005-07-15
+      - milestone: registration
+        at: 2005-08-10
+        tier: early
   2006:
     title: 9th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -687,6 +739,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-45195-2/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2006/call.html
     counts:
       submissions:
         overall:
@@ -752,6 +807,14 @@ editions:
           role: chair
         - name: Annelies Schmidt
           affiliation: Munich, secretary
+    deadlines:
+      - milestone: submission
+        at: 2006-04-30
+        deliverable: paper
+      - milestone: notification
+        at: 2006-06-30
+      - milestone: camera-ready
+        at: 2006-07-15
   2007:
     title: 10th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -764,6 +827,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-75187-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2007/call.html
     counts:
       submissions:
         overall:
@@ -826,6 +892,14 @@ editions:
           role: chair
         - name: Annelies Schmidt
           affiliation: Munich, Secretary
+    deadlines:
+      - milestone: submission
+        at: 2007-04-15
+        deliverable: paper
+      - milestone: notification
+        at: 2007-06-15
+      - milestone: registration
+        at: 2007-08-15
   2009:
     title: 11th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -838,6 +912,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-04103-7/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2009/call.html
     counts:
       submissions:
         breakdown:
@@ -892,6 +969,14 @@ editions:
           affiliation: Kobe Univversity
         - name: T. Kitamoto
           affiliation: Ymaguchi University
+    deadlines:
+      - milestone: submission
+        at: 2009-04-29
+        deliverable: paper
+      - milestone: notification
+        at: 2009-06-01
+      - milestone: camera-ready
+        at: 2009-06-15
   2010:
     title: 12th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -904,6 +989,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-15274-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2010/call.html
     counts:
       submissions:
         breakdown:
@@ -957,6 +1045,14 @@ editions:
           affiliation: IIAP, Yerevan
         - name: Mariam Haroutunyan
           affiliation: IIAP, Yerevan
+    deadlines:
+      - milestone: submission
+        at: 2010-04-19
+        deliverable: paper
+      - milestone: notification
+        at: 2010-05-23
+      - milestone: camera-ready
+        at: 2010-06-06
   2011:
     title: 13th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -969,6 +1065,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-23568-9/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2011/call.html
     counts:
       submissions:
         overall:
@@ -1021,6 +1120,14 @@ editions:
           affiliation: Brest, BLR
         - name: Eva Zerz
           affiliation: Aachen
+    deadlines:
+      - milestone: submission
+        at: 2011-04-09
+        deliverable: paper
+      - milestone: notification
+        at: 2011-05-23
+      - milestone: camera-ready
+        at: 2011-06-10
   2012:
     title: 14th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1033,6 +1140,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-32973-9/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2012/call.html
     counts:
       submissions:
         overall:
@@ -1089,6 +1199,14 @@ editions:
           affiliation: Ljubljana
         - name: Marko Robnik
           affiliation: Maribor
+    deadlines:
+      - milestone: submission
+        at: 2012-04-08
+        deliverable: paper
+      - milestone: notification
+        at: 2012-05-21
+      - milestone: camera-ready
+        at: 2012-06-08
   2013:
     title: 15th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1101,6 +1219,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-02297-0/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2013/index.php/important-dates.html
     counts:
       submissions:
         overall:
@@ -1151,6 +1272,17 @@ editions:
           affiliation: Tokyo
         - name: Eugenio Roanes-Lozano
           affiliation: Madrid
+    deadlines:
+      - milestone: submission
+        at: 2013-04-10
+        deliverable: paper
+      - milestone: notification
+        at: 2013-05-24
+      - milestone: camera-ready
+        at: 2013-06-10
+      - milestone: registration
+        at: 2013-08-11
+        tier: early
   2014:
     title: 16th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1163,6 +1295,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-10515-4/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2014/index.php/important-dates.html
     counts:
       submissions:
         overall:
@@ -1217,6 +1352,14 @@ editions:
           affiliation: Tokyo
         - name: Stephen M. Watt
           affiliation: Western Ontario, Canada
+    deadlines:
+      - milestone: submission
+        at: 2014-04-12
+        deliverable: paper
+      - milestone: notification
+        at: 2014-05-25
+      - milestone: camera-ready
+        at: 2014-06-08
   2015:
     title: 17th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1229,6 +1372,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-24021-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2015/index.php/important-dates.html
     counts:
       submissions:
         overall:
@@ -1283,6 +1429,17 @@ editions:
           affiliation: London, Canada
         - name: Kazuhiro Yokoyama
           affiliation: Tokyo
+    deadlines:
+      - milestone: submission
+        at: 2015-04-19
+        deliverable: paper
+        previous:
+          - at: 2015-04-12
+            reason: extended
+      - milestone: notification
+        at: 2015-05-31
+      - milestone: camera-ready
+        at: 2015-06-14
   2016:
     title: 18th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1295,6 +1452,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-45641-6/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2016/index.php/important-dates.html
     counts:
       submissions:
         overall:
@@ -1349,6 +1509,17 @@ editions:
           affiliation: W. Ontario
         - name: Kazuhiro Yokoyama
           affiliation: Tokyo
+    deadlines:
+      - milestone: submission
+        at: 2016-04-22
+        deliverable: paper
+        previous:
+          - at: 2016-04-17
+            reason: extended
+      - milestone: notification
+        at: 2016-06-05
+      - milestone: camera-ready
+        at: 2016-06-19
   2017:
     title: 19th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1361,6 +1532,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-66320-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2017/index.php/call.html
     counts:
       submissions:
         overall:
@@ -1417,6 +1591,14 @@ editions:
           affiliation: Chicago
         - name: Stephen M. Watt
           affiliation: W. Ontario, Canada
+    deadlines:
+      - milestone: submission
+        at: 2017-04-23
+        deliverable: paper
+      - milestone: notification
+        at: 2017-06-04
+      - milestone: camera-ready
+        at: 2017-06-18
   2018:
     title: 20th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1429,6 +1611,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-99639-4/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2018/index.php/important-dates.html
     counts:
       submissions:
         overall:
@@ -1494,6 +1679,17 @@ editions:
           affiliation: Lille, France
         - name: Adrien Poteaux
           affiliation: Lille, France
+    deadlines:
+      - milestone: submission
+        at: 2018-04-22
+        deliverable: paper
+        previous:
+          - at: 2018-04-15
+            reason: extended
+      - milestone: notification
+        at: 2018-06-03
+      - milestone: camera-ready
+        at: 2018-06-17
   2019:
     title: 21st International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1506,6 +1702,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-26831-2/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2019/index.php/important-dates.html
     counts:
       submissions:
         overall:
@@ -1579,6 +1778,14 @@ editions:
           affiliation: Moscow
         - name: Dina E. Bortsova
           affiliation: Moscow
+    deadlines:
+      - milestone: submission
+        at: 2019-04-07
+        deliverable: paper
+      - milestone: notification
+        at: 2019-05-15
+      - milestone: camera-ready
+        at: 2019-05-26
   2020:
     title: 22nd International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1593,6 +1800,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-60026-6/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2020/casc2020.html
     counts:
       submissions:
         overall:
@@ -1667,6 +1877,17 @@ editions:
           affiliation: Chair
         - name: Johannes Kepler University
           affiliation: Linz, Austria
+    deadlines:
+      - milestone: submission
+        at: 2020-06-08
+        deliverable: paper
+      - milestone: notification
+        at: 2020-07-16
+      - milestone: camera-ready
+        at: 2020-07-30
+      - milestone: registration
+        at: 2020-09-07
+        tier: regular
   2021:
     title: 23rd International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1763,6 +1984,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-14788-3/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2022/call.html
     counts:
       submissions:
         overall:
@@ -1851,6 +2075,17 @@ editions:
           affiliation: Gebze Technical University, Turkey
         - name: Hülya Öztürk
           affiliation: Gebze Technical University, Turkey
+    deadlines:
+      - milestone: submission
+        at: 2022-05-15
+        deliverable: paper
+        previous:
+          - at: 2022-05-08
+            reason: extended
+      - milestone: notification
+        at: 2022-06-13
+      - milestone: camera-ready
+        at: 2022-06-26
   2023:
     title: 25th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1863,6 +2098,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-41724-5/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2023/call.html
     counts:
       submissions:
         overall:
@@ -1960,6 +2198,14 @@ editions:
           affiliation: University of Havana, Cuba
         - name: Alejandro Piad Morffis
           affiliation: University of Havana, Cuba
+    deadlines:
+      - milestone: submission
+        at: 2023-05-17
+        deliverable: paper
+      - milestone: notification
+        at: 2023-06-20
+      - milestone: camera-ready
+        at: 2023-06-27
   2024:
     title: 26th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -1976,6 +2222,9 @@ editions:
         label: Proceedings front matter
       - type: website
         url: https://www.casc-conference.org/2024/
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2024/call.html
     counts:
       submissions:
         overall:
@@ -2051,6 +2300,17 @@ editions:
           affiliation: Chinese Academy of Sciences, China
         - name: Delphine Boucher
           affiliation: IRMAR, France
+    deadlines:
+      - milestone: submission
+        at: 2024-05-05
+        deliverable: paper
+        previous:
+          - at: 2024-04-26
+            reason: extended
+      - milestone: notification
+        at: 2024-06-05
+      - milestone: camera-ready
+        at: 2024-06-14
   2025:
     title: 27th International Workshop on Computer Algebra in Scientific Computing
     when:
@@ -2063,6 +2323,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-032-09645-6/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://www.casc-conference.org/2025/call.html
     counts:
       submissions:
         overall:
@@ -2134,6 +2397,17 @@ editions:
           affiliation: PRUE, Dubai, UAE
         - name: Anastasiya Medvedeva
           affiliation: Plekhanov Russian University, Russia
+    deadlines:
+      - milestone: submission
+        at: 2025-05-30
+        deliverable: paper
+        previous:
+          - at: 2025-05-18
+            reason: extended
+      - milestone: notification
+        at: 2025-07-13
+      - milestone: camera-ready
+        at: 2025-08-10
   2026:
     title: 28th International Workshop on Computer Algebra in Scientific Computing
     when:
