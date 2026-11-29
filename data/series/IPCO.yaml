@@ -214,6 +214,10 @@ editions:
     deadlines:
       - milestone: submission
         at: 1998-11-15
+      - milestone: notification
+        at: 1999-01-20
+      - milestone: camera-ready
+        at: 1999-03-07
     when:
       start: 1999-06-09
       end: 1999-06-11
@@ -234,6 +238,11 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://mathopt.zib.de/Optima-Issues/optima59.pdf
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/19990128103258/http://fmatbhp1.tu-graz.ac.at/ipco99/
     counts:
       submissions:
         overall:
@@ -524,6 +533,11 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://web.archive.org/web/20100221041855/http://ipco.epfl.ch/call.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20100221045217/http://ipco.epfl.ch/submission.html
     counts:
       submissions:
         overall:
@@ -545,6 +559,12 @@ editions:
         - name: Santosh Vempala
         - name: Peter Winkler
         - name: Neal E Young
+    deadlines:
+      - milestone: submission
+        at: 2009-11-20T23:59:00-08:00
+        deliverable: paper
+      - milestone: notification
+        at: 2010-01-31
   2011:
     title: 15th Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -565,6 +585,8 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/10/announcement-and-call-for-papers-ipco.html
     counts:
       submissions:
         overall:
@@ -587,6 +609,12 @@ editions:
         - name: Jens Vygen
         - name: Gerhard Woeginger
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2010-11-15
+        deliverable: paper
+      - milestone: notification
+        at: 2011-01-31
   2013:
     title: 16th Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -607,6 +635,11 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2012/10/dmanet-ipco-2013-last-call-for-papers.html
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2013/01/dmanet-ipco-call-for-participation.html
     counts:
       submissions:
         overall:
@@ -629,6 +662,17 @@ editions:
         - name: Zoltan Szigeti
         - name: Robert Weismantel
         - name: Giacomo Zambelli
+    deadlines:
+      - milestone: submission
+        at: 2012-10-24T12:00:00-04:00
+        deliverable: paper
+      - milestone: notification
+        at: 2012-12-13
+      - milestone: hotel
+        at: 2013-01-10
+      - milestone: registration
+        at: 2013-01-31
+        tier: early
   2014:
     title: 17th Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -649,6 +693,12 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://www.dm.uni-bonn.de/IPCO/call.html
+      - type: cfp
+        url: https://mathopt.zib.de/Optima-Issues/optima92.pdf
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2014/01/dmanet-ipco-2014-call-for-posters.html
     counts:
       submissions:
         overall:
@@ -672,6 +722,23 @@ editions:
         - name: Jens Vygen
         - name: David P. Williamson
         - name: Laurence Wolsey
+    deadlines:
+      - milestone: submission
+        at: 2013-11-15T23:59:00+01:00
+        deliverable: paper
+      - milestone: notification
+        at: 2014-01-31
+      - milestone: camera-ready
+        at: 2014-03-31
+      - milestone: submission
+        at: 2014-03-31
+        deliverable: poster abstract
+      - milestone: notification
+        at: 2014-04-04
+        deliverable: poster abstract
+      - milestone: registration
+        at: 2014-04-20
+        tier: early
   2016:
     title: 18th Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -692,6 +759,10 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2015/11/dmanet-last-call-for-papers-for-ipco.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2016/02/dmanet-ipco-2016-call-for-poster.html
     counts:
       submissions:
         overall:
@@ -715,6 +786,16 @@ editions:
           role: chair
         - name: Leen Stougie
         - name: Gerhard Woeginger
+    deadlines:
+      - milestone: submission
+        at: 2015-11-20T23:59:00+01:00
+        deliverable: paper
+      - milestone: submission
+        at: 2016-04-05
+        deliverable: poster abstract
+      - milestone: notification
+        at: 2016-04-11
+        deliverable: poster abstract
   2017:
     title: 19th Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -735,6 +816,13 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://web.archive.org/web/20170630122443/http://www.math.uwaterloo.ca/ipco2017/call.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2017/05/dmanet-ipco-2017-extended-deadline-call.html
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2017/03/dmanet-ipco-call-for-participation.html
     counts:
       submissions:
         overall:
@@ -758,6 +846,20 @@ editions:
         - name: Laura Sanità
         - name: Laurence Wolsey
         - name: Rico Zenklusen
+    deadlines:
+      - milestone: submission
+        at: 2016-11-20T23:59:00+01:00
+        deliverable: paper
+      - milestone: notification
+        at: 2017-01-31
+      - milestone: registration
+        at: 2017-05-01
+        tier: early
+      - milestone: submission
+        at: 2017-05-26
+        deliverable: poster abstract
+      - milestone: hotel
+        at: 2017-05-28
   2019:
     title: 20th Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -776,6 +878,13 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://public.websites.umich.edu/~ipco2019conf/call.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2018/05/dmanet-ipco-2019-call-for-papers.html
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2019/02/dmanet-ipco-2019-conference-and-summer.html
     counts:
       submissions:
         overall:
@@ -800,6 +909,15 @@ editions:
         - name: Martin Skutella
         - name: Gautier Stauffer
         - name: Angelika Wiegele
+    deadlines:
+      - milestone: submission
+        at: 2018-11-20T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-01-31
+      - milestone: registration
+        at: 2019-03-25
+        tier: early
   2020:
     title: 21st Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -820,6 +938,8 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2019/06/dmanet-call-for-papers-ipco-xxi-june-8.html
     counts:
       submissions:
         overall:
@@ -844,6 +964,12 @@ editions:
         - name: Eduardo Uchoa
         - name: László Végh
         - name: Giacomo Zambelli
+    deadlines:
+      - milestone: submission
+        at: 2019-11-29T23:59:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-01-31
   2021:
     title: 22nd Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -864,6 +990,10 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2020/11/dmanet-ipco-2021-final-call-for-papers.html
+      - type: cfp
+        url: https://connect.informs.org/communities/community-home/digestviewer/viewthread?MessageKey=9b7c91c8-b58f-4a6b-a52a-04439dea4223
     counts:
       submissions:
         overall:
@@ -891,6 +1021,16 @@ editions:
         - name: David P. Williamson
           role: chair
         - name: Rico Zenklusen
+    deadlines:
+      - milestone: submission
+        at: 2020-11-11T23:59:00-10:00
+        deliverable: paper
+      - milestone: submission
+        at: 2021-03-31
+        deliverable: poster abstract
+      - milestone: notification
+        at: 2021-04-25
+        deliverable: poster abstract
   2022:
     title: 23rd Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -911,6 +1051,8 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2021/11/dmanet-reminder-call-for-papers-ipco.html
     counts:
       submissions:
         overall:
@@ -934,6 +1076,12 @@ editions:
         - name: Laura Sanità
         - name: David Shmoys
         - name: Vera Traub
+    deadlines:
+      - milestone: submission
+        at: 2021-11-12T23:59:00+01:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-01-31
   2023:
     title: 24th Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -954,6 +1102,10 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2022/09/dmanet-1st-call-for-papers-ipco-2023.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2023/03/dmanet-reminder-ipco-2023-deadline-for.html
     counts:
       submissions:
         overall:
@@ -978,6 +1130,18 @@ editions:
         - name: Jens Vygen
         - name: Stefan Weltge
         - name: Giacomo Zambelli
+    deadlines:
+      - milestone: submission
+        at: 2022-11-06T23:59:00+01:00
+        deliverable: paper
+      - milestone: notification
+        at: 2023-01-20
+      - milestone: submission
+        at: 2023-04-01
+        deliverable: poster abstract
+      - milestone: notification
+        at: 2023-04-15
+        deliverable: poster abstract
   2024:
     title: 25th Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -998,6 +1162,8 @@ editions:
       - url: https://mathopt.zib.de/IPCO-Programs/IPCO-Program-Commitees.txt
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2024/03/dmanet-ipco-2024-call-for-posters-and.html
     counts:
       submissions:
         overall:
@@ -1023,8 +1189,18 @@ editions:
           role: chair
     deadlines:
       - milestone: submission
-        at: 2023-11-06
+        at: 2023-11-06T23:59:00-12:00
         deliverable: paper
+      - milestone: notification
+        at: 2024-01-26
+      - milestone: camera-ready
+        at: 2024-03-15
+      - milestone: registration
+        at: 2024-03-31
+        tier: early
+      - milestone: submission
+        at: 2024-05-15
+        deliverable: poster abstract
   2025:
     title: 26th Conference on Integer Programming and Combinatorial Optimization
     when:
@@ -1042,6 +1218,9 @@ editions:
       - milestone: submission
         at: 2025-04-13
         deliverable: poster abstract
+      - milestone: notification
+        at: 2025-04-20
+        deliverable: poster abstract
     links:
       - type: website
         url: https://ipco25.cs.jhu.edu/
@@ -1050,6 +1229,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-93112-3/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://ipco25.cs.jhu.edu/cfp/
     counts:
       submissions:
         overall:
@@ -1089,6 +1270,18 @@ editions:
         at: 2026-02-15T23:59:00-12:00
       - milestone: camera-ready
         at: 2026-03-20T23:59:00-12:00
+        previous:
+          - at: 2026-03-25T23:59:00-12:00
+            reason: rescheduled
+      - milestone: submission
+        at: 2026-04-06T23:59:00+02:00
+        deliverable: poster abstract
+      - milestone: notification
+        at: 2026-04-14
+        deliverable: poster abstract
+      - milestone: registration
+        at: 2026-04-30T23:59:00+02:00
+        tier: early
     links:
       - type: website
         url: https://events.math.unipd.it/ipco2026/
@@ -1102,6 +1295,8 @@ editions:
       - url: https://events.math.unipd.it/ipco2026/committees.html
         type: source
         label: Program committee
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2025/08/dmanet-call-for-papers-ipco-2026-27th.html
     counts:
       submissions:
         overall:

@@ -96,6 +96,15 @@ editions:
       - url: https://sirocco.hiit.fi/
         type: source
         label: Series website
+      - type: source
+        label: Deadline source
+        url: https://dept-info.labri.fr/~gavoille/sirocco99/
+    deadlines:
+      - milestone: submission
+        at: 1999-02-19
+        deliverable: paper
+      - milestone: notification
+        at: 1999-03-29
   2000:
     title: 7th International Colloquium on Structural Information and Communication Complexity
     deadlines:
@@ -126,7 +135,11 @@ editions:
     title: 8th Colloquium on Structural Information and Communication Complexity
     deadlines:
       - milestone: submission
-        at: 2001-03-25
+        at: 2001-03-27
+        deliverable: paper
+        previous:
+          - at: 2001-03-25
+            reason: extended
       - milestone: notification
         at: 2001-04-23
       - milestone: camera-ready
@@ -150,6 +163,11 @@ editions:
       - url: https://sirocco.hiit.fi/
         type: source
         label: Series website
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20010801011102/http://www-mat.upc.es/sirocco2001/
+      - type: cfp
+        url: https://web.archive.org/web/20010725115058/http://www-mat.upc.es/sirocco2001/cfp.txt
   2002:
     title: 9th Colloquium on Structural Information and Communication Complexity
     deadlines:
@@ -292,6 +310,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-32073-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20051127130909/http://www.irisa.fr/manifestations/2005/SIROCCO2005/
     counts:
       submissions:
         overall:
@@ -316,6 +337,12 @@ editions:
           role: chair
         - name: Alex Shvartsman
         - name: Ugo Vaccaro
+    deadlines:
+      - milestone: submission
+        at: 2005-01-17
+        deliverable: paper
+      - milestone: notification
+        at: 2005-02-18
   2006:
     when:
       start: 2006-07-02
@@ -441,6 +468,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-69355-0/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20160607214809/http://wwwa.unine.ch/sirocco08/index.html
     counts:
       submissions:
         overall:
@@ -469,6 +499,20 @@ editions:
         - name: Sebastien Tixeuil
         - name: Masafumi Yamashita
         - name: Peter Kropf
+    deadlines:
+      - milestone: submission
+        at: 2008-02-17
+        deliverable: abstract
+      - milestone: submission
+        at: 2008-02-20
+        deliverable: paper
+      - milestone: notification
+        at: 2008-03-31
+      - milestone: camera-ready
+        at: 2008-04-13
+      - milestone: registration
+        at: 2008-05-18
+        tier: early
   2009:
     when:
       start: 2009-05-25
@@ -486,6 +530,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-11476-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://intranet.csc.liv.ac.uk/~leszek/SIROCCO2009CFP.pdf
     counts:
       submissions:
         overall:
@@ -516,6 +562,20 @@ editions:
         - name: Stefan Schmid
         - name: Srikanta Tirthapura
         - name: Masafumi Yamashita
+    deadlines:
+      - milestone: submission-registration
+        at: 2009-01-25
+        deliverable: abstract
+      - milestone: submission
+        at: 2009-02-01
+        deliverable: paper
+      - milestone: notification
+        at: 2009-03-24
+      - milestone: camera-ready
+        at: 2009-04-30
+        id: pre-proceedings
+        label: Final version for pre-proceedings
+        deliverable: pre-proceedings
   2010:
     when:
       start: 2010-06-07
@@ -533,6 +593,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-13284-1/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/01/dmanet-sirocco-2010-submission-deadline.html
     counts:
       submissions:
         overall:
@@ -554,6 +616,14 @@ editions:
         - name: Thomas Sauerwald
         - name: Maria Serna
         - name: Peter Widmayer
+    deadlines:
+      - milestone: submission
+        at: 2010-01-31T17:00:00+01:00
+        deliverable: paper
+      - milestone: notification
+        at: 2010-03-21
+      - milestone: camera-ready
+        at: 2010-04-04
   2011:
     when:
       start: 2011-06-26
@@ -573,6 +643,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-22212-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2011/03/cfp-sirocco-2011-deadline-extended-to.html
     counts:
       submissions:
         overall:
@@ -598,6 +670,17 @@ editions:
         - name: Christian Scheideler
         - name: Ichiro Suzuki
         - name: Masafumi Yamashita
+    deadlines:
+      - milestone: submission
+        at: 2011-03-16T23:59:00-10:00
+        deliverable: paper
+        previous:
+          - at: 2011-03-10
+            reason: extended
+      - milestone: notification
+        at: 2011-04-15
+      - milestone: camera-ready
+        at: 2011-04-30
   2012:
     title: 19th International Colloquium on Structural Information and Communication Complexity
     deadlines:
@@ -668,6 +751,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-03578-9/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20201007113240/https://sites.google.com/site/sirocco2013italy/call-for-papers
     counts:
       submissions:
         overall:
@@ -694,6 +779,15 @@ editions:
         - name: Siddhartha Sen
         - name: Jukka Suomela
         - name: Subash Suri
+    deadlines:
+      - milestone: submission
+        at: 2013-04-24T23:59:00-10:00
+        deliverable: paper
+        previous:
+          - at: 2013-04-21
+            reason: extended
+      - milestone: notification
+        at: 2013-05-22
   2014:
     when:
       start: 2014-07-23
@@ -713,6 +807,10 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-09620-9/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2014/04/dmanet-sirocco-2014-submission-deadline.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2014/04/dmanet-final-call-for-papers-sirocco.html
     counts:
       submissions:
         overall:
@@ -735,6 +833,17 @@ editions:
         - name: Corantin Travers
         - name: Roger Wattenhofer
         - name: Peter Widmayer
+    deadlines:
+      - milestone: submission
+        at: 2014-04-28T23:59:00-08:00
+        deliverable: paper
+        previous:
+          - at: 2014-04-25T23:59:00-08:00
+            reason: extended
+      - milestone: notification
+        at: 2014-05-25
+      - milestone: camera-ready
+        at: 2014-06-09
   2015:
     when:
       start: 2015-07-14
@@ -757,6 +866,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://sirocco2015.cs.upb.de/
+      - type: cfp
+        url: https://sirocco2015.cs.upb.de/call.html
     counts:
       submissions:
         overall:
@@ -787,6 +898,12 @@ editions:
         - name: Roger Wattenhofer
         - name: Philipp Woelfel
     deadlines:
+      - milestone: submission
+        at: 2015-05-03T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2015-04-30T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2015-06-08
       - milestone: registration
@@ -813,6 +930,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-48314-6/1
         type: source
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sirocco2016.hiit.fi/
     counts:
       submissions:
         overall:
@@ -838,6 +958,22 @@ editions:
         - name: Stefan Schmid
         - name: Jukka Suomela
         - name: Przemysƚaw Uznański
+    deadlines:
+      - milestone: submission
+        at: 2016-05-06T23:59:00-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-06-09
+      - milestone: registration
+        at: 2016-06-30
+        tier: early
+      - milestone: camera-ready
+        at: 2016-07-04
+        id: pre-proceedings
+        label: Final version for pre-proceedings
+        deliverable: pre-proceedings
+      - milestone: camera-ready
+        at: 2016-08-31
   2017:
     when:
       start: 2017-06-19
@@ -885,6 +1021,12 @@ editions:
         - name: Koichi Wada
         - name: Yukiko Yamauchi
     deadlines:
+      - milestone: submission
+        at: 2017-04-09T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2017-04-01
+            reason: extended
       - milestone: notification
         at: 2017-05-10
       - milestone: registration
@@ -909,6 +1051,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-01325-7/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2018/01/dmanet-cfp-for-sirocco-2018-june-18-21.html
     counts:
       submissions:
         overall:
@@ -944,6 +1088,27 @@ editions:
         - name: Adi Rosén
         - name: Ladislav Stacho
         - name: Lewis Tseng
+    deadlines:
+      - milestone: submission-registration
+        at: 2018-04-03
+        deliverable: abstract
+        previous:
+          - at: 2018-03-23
+            reason: extended
+      - milestone: submission
+        at: 2018-04-03
+        deliverable: paper
+        previous:
+          - at: 2018-04-01
+            reason: extended
+      - milestone: notification
+        at: 2018-05-04
+      - milestone: registration
+        at: 2018-05-30
+        tier: early
+        previous:
+          - at: 2018-05-15
+            reason: extended
   2019:
     when:
       start: 2019-07-01
@@ -966,6 +1131,12 @@ editions:
       - type: source
         label: Deadline source
         url: https://cs.gssi.it/sirocco2019/index.php/abstract-submission/
+      - type: source
+        label: Deadline source
+        url: https://cs.gssi.it/sirocco2019/
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2019/06/dmanet-call-for-participation-sirocco.html
     counts:
       submissions:
         overall:
@@ -1001,6 +1172,14 @@ editions:
       - milestone: submission
         at: 2019-04-04
         deliverable: abstract
+      - milestone: submission
+        at: 2019-04-10
+        deliverable: paper
+      - milestone: notification
+        at: 2019-05-17
+      - milestone: registration
+        at: 2019-06-10
+        tier: early
   2020:
     when:
       start: 2020-06-29
@@ -1022,6 +1201,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-030-54921-3/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2020/02/dmanet-sirocco-2020-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -1064,8 +1245,14 @@ editions:
         - name: Maxwell Young
     deadlines:
       - milestone: submission
-        at: 2020-03-06
+        at: 2020-03-06T23:59:00-12:00
         deliverable: abstract
+      - milestone: submission
+        at: 2020-03-13T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2020-03-11T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2020-05-01
       - milestone: camera-ready
@@ -1094,6 +1281,10 @@ editions:
       - type: source
         label: Deadline source
         url: https://sirocco2021.ii.uni.wroc.pl/call-for-papers/index.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2020/11/dmanet-sirocco-2021-deadline-extension.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2020/09/dmanet-sirocco-schedule-2021-and-cfp.html
     counts:
       submissions:
         overall:
@@ -1131,10 +1322,22 @@ editions:
         - name: Przemysław Uznański
         - name: André van Renssen
     deadlines:
+      - milestone: submission-registration
+        at: 2020-11-26T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2020-12-04T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2020-11-26T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2021-01-28
       - milestone: camera-ready
         at: 2021-03-15
+        previous:
+          - at: 2021-02-25
+            reason: rescheduled
   2022:
     when:
       start: 2022-06-27
@@ -1194,6 +1397,9 @@ editions:
         - name: Lewis Tseng
         - name: Jennifer Welch
     deadlines:
+      - milestone: submission
+        at: 2021-12-02T23:59:00-12:00
+        deliverable: paper
       - milestone: notification
         at: 2022-01-30
   2023:
@@ -1256,6 +1462,12 @@ editions:
         - name: Jara Uitto
         - name: Nitin Vaidya
     deadlines:
+      - milestone: submission-registration
+        at: 2023-02-04
+        deliverable: abstract
+      - milestone: submission
+        at: 2023-02-10
+        deliverable: paper
       - milestone: notification
         at: 2023-03-21
       - milestone: camera-ready
@@ -1282,6 +1494,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://sirocco2024.di.unisa.it/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2023/12/dmanet-sirocco-2024-last-call-for.html
     counts:
       submissions:
         overall:
@@ -1321,8 +1535,11 @@ editions:
         - name: Prudence Wong
         - name: Yukiko Yamauchi
     deadlines:
+      - milestone: submission-registration
+        at: 2023-12-11T23:59:00-12:00
+        deliverable: abstract
       - milestone: submission
-        at: 2023-12-17
+        at: 2023-12-17T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2024-01-28
@@ -1393,13 +1610,25 @@ editions:
         - name: Jennifer Welch
     deadlines:
       - milestone: submission
-        at: 2024-11-02
+        at: 2024-11-02T23:59:00-12:00
         deliverable: abstract
+        previous:
+          - at: 2024-11-01T23:59:00-12:00
+            reason: extended
       - milestone: submission
-        at: 2024-11-08
+        at: 2024-11-08T23:59:00-12:00
         deliverable: paper
       - milestone: notification
         at: 2025-01-31
+        previous:
+          - at: 2025-01-17
+            reason: rescheduled
+      - milestone: registration
+        at: 2025-04-25
+        tier: early
+      - milestone: registration
+        at: 2025-05-10
+        tier: late
   2026:
     when:
       start: 2026-06-09
@@ -1419,6 +1648,13 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-032-26465-7/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20260715044912/http://sirocco2026.webspace.durham.ac.uk/call-for-papers/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2025/10/dmanet-sirocco-2026-final-call-for.html
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2026/04/dmanet-sirocco-2026-second-call-for.html
     counts:
       submissions:
         overall:
@@ -1460,6 +1696,21 @@ editions:
         - name: Sara Tucci Piergiovanni
         - name: Jennifer Welch
         - name: Prudence Wong
+    deadlines:
+      - milestone: submission
+        at: 2025-11-02T23:59:00-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2025-11-14T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2025-11-09T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2026-01-20
+      - milestone: registration
+        at: 2026-04-30
+        tier: early
   2027:
     title: 34th International Colloquium on Structural Information and Communication Complexity
     when:

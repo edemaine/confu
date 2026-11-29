@@ -23,6 +23,8 @@ editions:
       - type: source
         url: https://doi.org/10.1016/S1571-0661(05)80569-9
         label: Proceedings preface
+      - type: cfp
+        url: https://web.archive.org/web/20010819035421/http://www.ceid.upatras.gr/atmos2001/CFP/atmos2001.txt
     counts:
       submissions:
         overall:
@@ -41,6 +43,14 @@ editions:
         - name: Christos Zaroliagis
           role: chair
         - name: Uwe Zimmermann
+    deadlines:
+      - milestone: submission
+        at: 2001-04-04
+        deliverable: paper
+      - milestone: notification
+        at: 2001-04-30
+      - milestone: camera-ready
+        at: 2001-05-15
   2002:
     title: 2nd Workshop on Algorithmic Methods and Models for Optimization of Railways
     when:
@@ -60,6 +70,11 @@ editions:
       - type: source
         url: https://www.sciencedirect.com/science/article/pii/S1571066105805304
         label: Proceedings preface
+      - type: cfp
+        url: https://web.archive.org/web/20060221015749/http://i11www.ilkd.uni-karlsruhe.de/algo/amore/atmos2002/CFP/atmos2002.txt
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20040708101417/http://i11www.ilkd.uni-karlsruhe.de/algo/amore/atmos2002/
     counts:
       submissions:
         overall:
@@ -77,6 +92,14 @@ editions:
         - name: Peter Widmayer
         - name: Jim Woodcock
         - name: Christos Zaroliagis
+    deadlines:
+      - milestone: submission
+        at: 2002-04-02
+        deliverable: paper
+      - milestone: notification
+        at: 2002-04-30
+      - milestone: camera-ready
+        at: 2002-05-15
   2003:
     title: 3rd Workshop on Algorithmic Methods and Models for Optimization of Railways
     when:
@@ -133,6 +156,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-74247-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20040803163922/http://www.ii.uib.no/algo2004/atmos2004/cfp-atmos.html
     counts:
       submissions:
         overall:
@@ -148,6 +173,14 @@ editions:
         - name: Frank Geraets
           role: chair
         - name: Gerhard J. Woeginger
+    deadlines:
+      - milestone: submission
+        at: 2004-06-06
+        deliverable: paper
+      - milestone: notification
+        at: 2004-07-19
+      - milestone: camera-ready
+        at: 2004-09-01
   2005:
     title: 5th Workshop on Algorithmic Methods and Models for Optimization of Railways
     when:
@@ -175,6 +208,9 @@ editions:
     title: 6th Workshop on Algorithmic meThods and Models for Optimization of railwayS
     location: Zürich, Switzerland
     deadlines:
+      - milestone: submission
+        at: 2006-06-15
+        deliverable: paper
       - milestone: registration
         at: 2006-08-04
         tier: early
@@ -188,6 +224,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2006.690
         label: Proceedings front matter
+      - type: cfp
+        url: https://algo06.inf.ethz.ch/atmos/cfp
     relationships:
       - type: part-of
         series: ALGO
@@ -220,6 +258,12 @@ editions:
     deadlines:
       - milestone: submission
         at: 2007-08-05
+      - milestone: notification
+        at: 2007-09-19
+      - milestone: camera-ready
+        at: 2007-10-10
+      - milestone: registration
+        at: 2007-11-03
     when:
       start: 2007-11-16
       end: 2007-11-16
@@ -232,6 +276,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2007.1237
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20071217135050/http://www.math.tu-berlin.de/atmos07/
     committees:
       program:
         - name: Ravindra K. Ahuja
@@ -259,11 +306,23 @@ editions:
     title: 8th Workshop on Algorithmic Approaches for Transportation Modeling, Optimization, and Systems
     deadlines:
       - milestone: submission
-        at: 2008-05-18
+        at: 2008-06-14
+        deliverable: paper
+        previous:
+          - at: 2008-05-18
+            reason: extended
+          - at: 2008-05-31T23:59:00Z
+            reason: extended
       - milestone: notification
-        at: 2008-07-03
+        at: 2008-07-31
+        previous:
+          - at: 2008-07-03
+            reason: rescheduled
       - milestone: camera-ready
-        at: 2008-07-11
+        at: 2008-08-31
+        previous:
+          - at: 2008-07-11
+            reason: rescheduled
     when:
       start: 2008-09-18
       end: 2008-09-18
@@ -276,6 +335,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2008.1593
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20080919112658/http://algo2008.org/doku.php/atmos
     committees:
       program:
         - name: Cynthia Barnhart
@@ -315,7 +377,11 @@ editions:
     title: 9th Workshop on Algorithmic Approaches for Transportation Modeling, Optimization, and Systems
     deadlines:
       - milestone: submission
-        at: 2009-06-07
+        at: 2009-06-14
+        deliverable: paper
+        previous:
+          - at: 2009-06-07
+            reason: extended
       - milestone: notification
         at: 2009-07-06
       - milestone: camera-ready
@@ -332,6 +398,9 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2009.2294
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20090629064030/http://algo2009.itu.dk/atmos
     committees:
       program:
         - name: Serafino Cicerone
@@ -391,6 +460,10 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2010.i
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/02/dmanet-atmos-2010-1st-call-for-papers.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/06/atmos-2010-deadline-extended-to-june-12.html
     counts:
       submissions:
         overall:
@@ -412,6 +485,17 @@ editions:
         - name: Peter Sanders
         - name: Maria Grazia Speranza
         - name: Frits Spieksma
+    deadlines:
+      - milestone: submission
+        at: 2010-06-12
+        deliverable: paper
+        previous:
+          - at: 2010-06-08
+            reason: extended
+      - milestone: notification
+        at: 2010-07-08
+      - milestone: camera-ready
+        at: 2010-08-22
   2011:
     title: 11th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -455,6 +539,12 @@ editions:
         - name: Sebastian Stiller
         - name: Peter Widmayer
     deadlines:
+      - milestone: submission
+        at: 2011-07-01T23:59:00Z
+        deliverable: paper
+        previous:
+          - at: 2011-06-24T23:59:00Z
+            reason: extended
       - milestone: notification
         at: 2011-07-29
       - milestone: camera-ready
@@ -477,6 +567,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2012.i
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2012/06/dmanet-atmos-2012-submission-deadline_27.html
     counts:
       submissions:
         overall:
@@ -500,6 +592,17 @@ editions:
         - name: Eduardo Uchoa
         - name: Universidade Federal Fluminense
         - name: Roberto Wolfler Calvo
+    deadlines:
+      - milestone: submission
+        at: 2012-07-05T23:59:00-07:00
+        deliverable: paper
+        previous:
+          - at: 2012-06-28T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at: 2012-07-27
+      - milestone: camera-ready
+        at: 2012-08-22
   2013:
     title: 13th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -518,6 +621,11 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2013.i
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://algo2013.inria.fr/atmos.shtml
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2013/06/dmanet-call-for-papers-atmos-2013.html
     counts:
       submissions:
         overall:
@@ -540,6 +648,20 @@ editions:
         - name: Robert Shorten
         - name: Sebastian Stiller
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2013-06-30
+        deliverable: paper
+        previous:
+          - at: 2013-06-23
+            reason: extended
+      - milestone: notification
+        at: 2013-07-21
+      - milestone: camera-ready
+        at: 2013-08-02
+        previous:
+          - at: 2013-08-04
+            reason: rescheduled
   2014:
     title: 14th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -558,6 +680,11 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2014.i
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://algo2014.ii.uni.wroc.pl/atmos/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2014/06/dmanet-atmos-2014-second-call-for.html
     counts:
       submissions:
         overall:
@@ -580,6 +707,20 @@ editions:
         - name: Sabine Storandt
         - name: Renato Werneck
         - name: Peter Widmayer
+    deadlines:
+      - milestone: submission
+        at: 2014-06-29T23:59:00Z
+        deliverable: paper
+        previous:
+          - at: 2014-06-22T23:59:00Z
+            reason: extended
+      - milestone: notification
+        at: 2014-07-24
+        previous:
+          - at: 2014-07-22
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2014-08-03
   2015:
     title: 15th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -598,6 +739,8 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2015.i
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2015/06/dmanet-atmos-2015-deadline-extension.html
     counts:
       submissions:
         overall:
@@ -622,6 +765,12 @@ editions:
         - name: Marie Schmidt
           role: chair
         - name: Dorothea Wagner
+    deadlines:
+      - milestone: submission
+        at: 2015-06-26T23:59:00+01:00
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2015-08-09
   2016:
     title: 16th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -662,6 +811,15 @@ editions:
         - name: Renato F. Werneck
           role: chair
         - name: Peter Widmayer
+    deadlines:
+      - milestone: submission
+        at: 2016-06-23
+        deliverable: paper
+        previous:
+          - at: 2016-06-16
+            reason: extended
+      - milestone: camera-ready
+        at: 2016-07-29
   2017:
     title: 17th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -680,6 +838,11 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2017.0
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://algo2017.ac.tuwien.ac.at/atmos/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2017/06/dmanet-atmos-2017-deadline-extension.html
     counts:
       submissions:
         overall:
@@ -702,6 +865,17 @@ editions:
         - name: Paola Pellegrini
         - name: Natalia Rezanova
         - name: Pieter Vansteenwegen
+    deadlines:
+      - milestone: submission
+        at: 2017-07-01
+        deliverable: paper
+        previous:
+          - at: 2017-06-24
+            reason: extended
+      - milestone: notification
+        at: 2017-07-24
+      - milestone: camera-ready
+        at: 2017-08-04
   2018:
     title: 18th Workshop on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -720,6 +894,10 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2018.0
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2018/05/dmanet-2nd-cfp-submission-deadline.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2018/07/dmanet-atmos-2018-call-for-participation.html
     counts:
       submissions:
         overall:
@@ -745,6 +923,20 @@ editions:
           role: chair
         - name: Pieter Vansteenwegen
         - name: Renato Werneck
+    deadlines:
+      - milestone: submission
+        at: 2018-06-25T00:00:00Z
+        notes:
+          - Published as June 24 at 24:00 GMT.
+        deliverable: paper
+        previous:
+          - at: 2018-06-18T00:00:00Z
+            reason: extended
+      - milestone: notification
+        at: 2018-07-20
+      - milestone: registration
+        at: 2018-07-30
+        tier: early
   2019:
     title: 19th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -763,6 +955,11 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2019.0
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20190826023452/https://algo2019.ak.in.tum.de/index.php/menue-atmos/atmos-importantdates
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2019/06/dmanet-atmos-2019-second-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -788,6 +985,15 @@ editions:
         - name: Marie Schmidt
         - name: Sebastian Stiller
         - name: Sabine Storandt
+    deadlines:
+      - milestone: submission
+        at: 2019-07-04
+        deliverable: paper
+        previous:
+          - at: 2019-06-26
+            reason: extended
+      - milestone: notification
+        at: 2019-07-25
   2020:
     title: 20th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -808,6 +1014,10 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2020.0
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2020/06/dmanet-atmos-2020-final-call-for-papers.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2020/05/dmanet-atmos-2020-2nd-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -832,6 +1042,18 @@ editions:
         - name: Christos Zaroliagis
           role: chair
         - name: Tobias Zündorf
+    deadlines:
+      - milestone: submission
+        at: 2020-07-01
+        deliverable: paper
+        previous:
+          - at: 2020-06-24
+            reason: extended
+      - milestone: notification
+        at: 2020-07-31
+        previous:
+          - at: 2020-07-24
+            reason: rescheduled
   2021:
     title: 21st Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -855,6 +1077,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://algo2021.tecnico.ulisboa.pt/ATMOS2021/index.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2021/06/dmanet-atmos-2021-final-cfp-extended.html
     counts:
       submissions:
         overall:
@@ -888,8 +1112,11 @@ editions:
           role: chair
     deadlines:
       - milestone: submission
-        at: 2021-07-04
+        at: 2021-07-04T23:59:00-12:00
         deliverable: paper
+        previous:
+          - at: 2021-06-28T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2021-07-30
   2022:
@@ -910,6 +1137,10 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2022.0
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2022/06/dmanet-cfp-atmos-2022-deadline-extended.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2022/03/dmanet-cfp-atmos-2022-22nd-symposium-on.html
     counts:
       submissions:
         overall:
@@ -945,6 +1176,20 @@ editions:
         - name: Philine Schiewe
         - name: Pieter Vansteenwegen
         - name: Christos Zaroliagis
+    deadlines:
+      - milestone: submission
+        at: 2022-07-11T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2022-06-27T23:59:00-12:00
+            reason: extended
+          - at: 2022-07-07T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2022-08-01
+        previous:
+          - at: 2022-07-29
+            reason: rescheduled
   2023:
     title: 23rd Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -963,6 +1208,10 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2023.0
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2023/06/dmanet-cfp-atmos-2023-deadline-extended.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2023/06/dmanet-cfp-atmos-2023-23rd-symposium-on.html
     counts:
       submissions:
         overall:
@@ -997,6 +1246,17 @@ editions:
         - name: Henning Meyerhenke
         - name: Matthias Müller-Hannemann
         - name: Sabine Storandt
+    deadlines:
+      - milestone: submission
+        at: 2023-07-08T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2023-06-30
+            reason: extended
+      - milestone: notification
+        at: 2023-07-31
+      - milestone: camera-ready
+        at: 2023-08-07
   2024:
     title: 24th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -1015,6 +1275,10 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2024.0
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2024/06/dmanet-atmos-2024-call-for-papers-last.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2024/05/dmanet-atmos-2024-call-for-papers-2nd.html
     counts:
       submissions:
         overall:
@@ -1048,6 +1312,17 @@ editions:
         - name: Philine Schiewe
         - name: Sabine Storandt
         - name: Rolf van Lieshout
+    deadlines:
+      - milestone: submission
+        at: 2024-07-07T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2024-06-30T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2024-07-31
+      - milestone: camera-ready
+        at: 2024-08-07
   2025:
     title: 25th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -1093,6 +1368,17 @@ editions:
         - name: Christiane Schmidt
         - name: Sebastian Stiller
         - name: Sabine Storandt
+    deadlines:
+      - milestone: submission
+        at: 2025-07-06T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2025-06-30T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2025-08-05
+      - milestone: camera-ready
+        at: 2025-08-24
   2026:
     title: 26th Symposium on Algorithmic Approaches for Transportation Modelling, Optimization, and Systems
     when:
@@ -1107,6 +1393,9 @@ editions:
       - milestone: submission
         at: 2026-07-03T23:59:00-12:00
         deliverable: paper
+        previous:
+          - at: 2026-06-26T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2026-08-04
       - milestone: camera-ready
@@ -1119,6 +1408,10 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.ATMOS.2026.0
         label: Proceedings front matter
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2026/06/dmanet-atmos-deadline-extension-to-july.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2026/04/dmanet-atmos-2026-call-for-papers.html
     counts:
       submissions:
         overall:

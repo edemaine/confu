@@ -176,8 +176,14 @@ editions:
         at: 2005-02-20T23:59:00+02:00
       - milestone: notification
         at: 2005-04-04
+        previous:
+          - at: 2005-03-28
+            reason: rescheduled
       - milestone: camera-ready
         at: 2005-04-25
+        previous:
+          - at: 2005-04-17
+            reason: rescheduled
     when:
       start: 2005-06-06
       end: 2005-06-10
@@ -194,6 +200,12 @@ editions:
         url: https://dmtcs.episciences.org/volumes/249
       - type: website
         url: https://web.archive.org/web/20190506165107/http://www.cs.upc.edu/~aofa05/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20050907200048/http://www.lsi.upc.es/~aofa05/?cmd=call_for_papers
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20050213000055/http://www.lsi.upc.es/~aofa05/?cmd=important_dates
     committees:
       program:
         - name: Luc Devroye
@@ -368,15 +380,24 @@ editions:
     title: 21st International Meeting on Probabilistic, Combinatorial, and Asymptotic Methods for the Analysis of Algorithms
     deadlines:
       - milestone: submission
-        at: 2010-01-31
+        at: 2010-02-28
         deliverable: paper
+        previous:
+          - at: 2010-01-31
+            reason: extended
       - milestone: submission
         at: 2010-04-30
         deliverable: poster
       - milestone: notification
-        at: 2010-03-31
-      - milestone: camera-ready
         at: 2010-04-30
+        previous:
+          - at: 2010-03-31
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2010-05-31
+        previous:
+          - at: 2010-04-30
+            reason: rescheduled
     when:
       start: 2010-06-28
       end: 2010-07-02
@@ -392,6 +413,8 @@ editions:
         label: Call for papers and program committee
       - type: website
         url: https://www.dmg.tuwien.ac.at/aofa10/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/01/dmanet-aofa10-third-announcement-and.html
     plenary:
       - name: Yuliy Baryshnikov
         affiliation: Bell Laboratories
@@ -484,6 +507,10 @@ editions:
         label: DMTCS proceedings
       - type: website
         url: https://luc.devroye.org/AofA2012.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2012/01/dmanet-aofa-2012-deadline-feb-1.html
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2011/09/dmanet-first-call-for-papers-aofa-2012.html
     committees:
       program:
         - name: Frédérique Bassino
@@ -530,6 +557,23 @@ editions:
           affiliation: Caen, France
         - name: Mark Ward
           affiliation: Purdue, USA
+    deadlines:
+      - milestone: submission
+        at: 2012-02-01
+        deliverable: paper
+        previous:
+          - at: 2012-01-15
+            reason: extended
+      - milestone: notification
+        at: 2012-03-15
+        previous:
+          - at: 2012-03-01
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2012-04-15
+        previous:
+          - at: 2012-04-01
+            reason: rescheduled
   2013:
     title: 24th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Menorca, Spain
@@ -542,6 +586,13 @@ editions:
         label: Series history
       - type: website
         url: http://web.archive.org/web/20220529043916/http://aofa2013.lsi.upc.edu/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20220808062636/http://aofa2013.lsi.upc.edu/?cmd=registration
+    deadlines:
+      - milestone: registration
+        at: 2013-05-05
+        tier: regular
   2014:
     title: 25th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Paris, France
@@ -559,6 +610,12 @@ editions:
         label: Conference committees
       - type: website
         url: http://web.archive.org/web/20210519190740/http://www.aofa14.upmc.fr/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210519190800/http://www.aofa14.upmc.fr/?sec=dates
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210519190745/http://www.aofa14.upmc.fr/?sec=final
     counts:
       submissions:
         overall:
@@ -636,6 +693,26 @@ editions:
           affiliation: Purdue, USA
         - name: Brigitte Vallée
           affiliation: CNRS, Université de Caen, France
+    deadlines:
+      - milestone: submission
+        at: 2014-02-02T23:59:00Z
+        deliverable: talk abstract
+        previous:
+          - at: 2014-01-27
+            reason: extended
+      - milestone: notification
+        at: 2014-03-31
+        previous:
+          - at: 2014-03-15
+            reason: rescheduled
+      - milestone: registration
+        at: 2014-04-15
+        tier: early
+      - milestone: camera-ready
+        at: 2014-04-30
+        previous:
+          - at: 2014-04-15
+            reason: rescheduled
   2015:
     title: 26th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Strobl, Austria
@@ -665,6 +742,8 @@ editions:
         label: Accepted papers
       - type: website
         url: http://aofa.tcs.uj.edu.pl/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2016/01/dmanet-cfp-27th-international.html
     counts:
       submissions:
         overall:
@@ -709,6 +788,17 @@ editions:
         - name: Marek Zaionc
           affiliation: JU Kraków, Poland
           role: cochair
+    deadlines:
+      - milestone: submission
+        at: 2016-02-12
+        deliverable: paper
+      - milestone: notification
+        at: 2016-04-22
+      - milestone: camera-ready
+        at: 2016-05-13
+      - milestone: registration
+        at: 2016-05-13
+        tier: early
   2017:
     title: 28th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Princeton, New Jersey, USA
@@ -741,6 +831,8 @@ editions:
         label: Proceedings front matter
       - type: website
         url: https://web.archive.org/web/20190822203801/http://math.uu.se/AofA2018/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2018/02/dmanet-submission-deadline-extended-to.html
     counts:
       submissions:
         overall:
@@ -784,6 +876,17 @@ editions:
           affiliation: Stellenbosch University, South Africa
         - name: Mark Daniel Ward
           affiliation: Purdue University, USA
+    deadlines:
+      - milestone: submission
+        at: 2018-02-15
+        deliverable: paper
+        previous:
+          - at: 2018-02-08
+            reason: extended
+      - milestone: notification
+        at: 2018-04-08
+      - milestone: camera-ready
+        at: 2018-05-08
   2019:
     title: 30th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Luminy, France
@@ -872,8 +975,14 @@ editions:
           affiliation: Sorbonne Universités—Université Paris 6 (Pierre et Marie Curie), France
     deadlines:
       - milestone: submission
-        at: 2020-01-10
+        at: 2019-10-27
+        deliverable: minisymposium proposal
+      - milestone: submission
+        at: 2020-01-10T23:59:00-12:00
         deliverable: paper
+        previous:
+          - at: 2020-01-03T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2020-03-02
       - milestone: camera-ready
@@ -910,6 +1019,12 @@ editions:
         - name: Bruno Salvy
           role: chair
           affiliation: Inria and École normale supérieure de Lyon, France
+    deadlines:
+      - milestone: submission
+        at: 2021-05-31
+        deliverable: video
+      - milestone: registration
+        at: 2021-06-12
   2022:
     when:
       start: 2022-06-20
@@ -931,6 +1046,8 @@ editions:
       - type: source
         url: https://doi.org/10.4230/LIPIcs.AofA.2022.0
         label: Proceedings front matter
+      - type: cfp
+        url: https://easychair.org/cfp/aofa2022
     counts:
       submissions:
         overall:
@@ -983,6 +1100,14 @@ editions:
         - name: Bruno Salvy
           role: chair
           affiliation: Inria and École normale supérieure de Lyon, France
+    deadlines:
+      - milestone: submission
+        at: 2022-01-10
+        deliverable: paper
+      - milestone: notification
+        at: 2022-03-07
+      - milestone: camera-ready
+        at: 2022-03-28
   2023:
     title: 34th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Taipei, Taiwan
@@ -1018,6 +1143,8 @@ editions:
         label: Conference committees
       - type: website
         url: https://www.math.aau.at/AofA2024/
+      - type: cfp
+        url: https://www.math.aau.at/AofA2024/calls/
     counts:
       submissions:
         overall:
@@ -1065,10 +1192,20 @@ editions:
           affiliation: University of Liverpool
     deadlines:
       - milestone: submission
-        at: 2024-03-13
+        at: 2024-03-13T23:59:00-12:00
         deliverable: paper
+        previous:
+          - at: 2024-03-06T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2024-04-28
+      - milestone: registration
+        at: 2024-05-03
+        tier: early
       - milestone: registration
         at: 2024-05-17
+      - milestone: camera-ready
+        at: 2024-05-19
   2025:
     title: 36th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Toronto, Ontario, Canada
@@ -1090,10 +1227,19 @@ editions:
     deadlines:
       - milestone: submission
         at: 2026-03-08T23:59:00-12:00
+        deliverable: paper
+        previous:
+          - at: 2026-03-01T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2026-04-20
       - milestone: camera-ready
         at: 2026-05-04
+      - milestone: registration
+        at: 2026-05-17
+        tier: early
+      - milestone: registration
+        at: 2026-05-31
     links:
       - type: proceedings
         url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-381
@@ -1108,6 +1254,8 @@ editions:
         label: Conference committees
       - type: website
         url: https://analysisofalgorithms.github.io/AofA2026/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2026/02/dmanet-aofa-2026-deadline-extension.html
     counts:
       submissions:
         overall:
