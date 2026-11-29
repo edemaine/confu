@@ -9,7 +9,7 @@ properties:
   title: { $ref: "#/definitions/text" }
   calendarId: { $ref: "#/definitions/text" }
   formerIds: { $ref: "#/definitions/textList" }
-  topics: { $ref: "#/definitions/textList" }
+  topics: { $ref: "#/definitions/topicList" }
   notes: { $ref: "#/definitions/textList" }
   links: { $ref: "#/definitions/links" }
   changelog:
@@ -34,6 +34,10 @@ properties:
 definitions:
   text: { type: string, minLength: 1 }
   textList:
+    type: array
+    items: { $ref: "#/definitions/text" }
+  topicList:
+    description: Topic slugs defined in data/topics.yaml.
     type: array
     items: { $ref: "#/definitions/text" }
   textOrList:
@@ -254,7 +258,7 @@ definitions:
       title: { $ref: "#/definitions/text" }
       year: { $ref: "#/definitions/year" }
       calendarId: { $ref: "#/definitions/text" }
-      topics: { $ref: "#/definitions/textList" }
+      topics: { $ref: "#/definitions/topicList" }
       location: { $ref: "#/definitions/text" }
       unmappedLocations:
         type: object

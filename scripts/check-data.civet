@@ -9,9 +9,7 @@ import {makeLocationLookup, validateLocations} from '../src/lib/location-data.ci
 ajv := new Ajv({allErrors: true, strict: true})
 addFormats(ajv)
 
-compileSchema := (name) -> ajv.compile(parseCatalogYaml(readFileSync(`data/schema/${name}.yaml`, 'utf8')))
-validateSeries := compileSchema('series')
-validateCoordinates := compileSchema('location-coordinates')
+readSchema := (name) -> parseCatalogYaml(readFileSync(`data/schema/${name}.yaml`, 'utf8'))
 
 let failures = 0
 report := (message) ->
@@ -38,9 +36,20 @@ readValidated := (file, validate) ->
       path.push(field)
     node := document.getIn(path, true) ?? document.getIn(path.slice(0, -1), true)
     {line, col} := lines.linePos(node?.range?.[0] ?? 0)
-    report(`${file}:${line}:${col}: ${path.join('.') || '(root)'} ${error.message}`)
+    message := error.schemaPath === '#/definitions/topicList/items/enum'
+      ? `unknown topic slug ${JSON.stringify(document.getIn(path))} (see data/topics.yaml)`
+      : error.message
+    report(`${file}:${line}:${col}: ${path.join('.') || '(root)'} ${message}`)
 
 main := ->
+  topics := parseCatalogYaml(readFileSync('data/topics.yaml', 'utf8'))?.topics
+  if !topics || typeof topics !== 'object' || Array.isArray(topics) || !Object.keys(topics).length
+    throw new Error('data/topics.yaml must define a nonempty topics mapping.')
+  seriesSchema := readSchema('series')
+  seriesSchema.definitions.topicList.items = {enum: Object.keys(topics)}
+  validateSeries := ajv.compile(seriesSchema)
+  validateCoordinates := ajv.compile(readSchema('location-coordinates'))
+
   files := readdirSync('data/series').filter((name) => name.endsWith('.yaml')).sort()
   records := Object.fromEntries(files.map (name) =>
     file := `data/series/${name}`
