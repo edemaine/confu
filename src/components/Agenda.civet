@@ -2,7 +2,7 @@
 import {batch, createEffect, createMemo, createSignal, For, onMount, Show, untrack} from 'solid-js'
 import {announcedClock, calendarMonth, compactDateSpan, dateSpan, deadlineLabel, exactTime, humanEdition, localClock, localDateKey, localTime, topicLabel} from '../lib/format.civet'
 import {calendarLinkParams, calendarLinkState, monthBounds, overlaps} from '../lib/calendar.civet'
-import {dateHref, matchesTopics, query, queryReady, selectedDateTypes, selectedTopics, showsDateType, updateUrl} from '../lib/filters.civet'
+import {dateHref, matchesTopics, query, queryFromParams, queryReady, selectedDateTypes, selectedTopics, showsDateType, updateUrl} from '../lib/filters.civet'
 import {peopleMatchLabel, useEventSearch} from '../lib/search.civet'
 import {sitePath} from '../lib/site-path.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
@@ -86,7 +86,7 @@ export default function Agenda(props)
       link := calendarLinkState(params)
       setMonth(link.month && clampMonth(link.month) === link.month ? link.month : clampMonth(localDateKey().slice(0, 7)))
       setSelectedDays(link.selection)
-    lastQuery = params.get('q') ?? ''
+    lastQuery = queryFromParams(params)
     setMounted(true)
 
   loadHistory := async ->
@@ -139,12 +139,14 @@ export default function Agenda(props)
       return past()
     future().length ? [] : past().filter((entry) => entry.ends >= props.from)
   visiblePast := createMemo ->
+    if searching() && !browseOlder() && (future().length || search.pending() && !search.failed())
+      return []
     rows := pastResults()
     if !rows.length
       return []
     months := [...new Set(rows.map(monthOf))]
-    // Search starts with a page of results, extended to include the whole first month.
-    initialSize := searching() ? Math.min(pageSize, rows.length) : 1
+    // Historical-only searches start with a page of results, including the whole first month.
+    initialSize := searching() && !future().length ? Math.min(pageSize, rows.length) : 1
     firstMonth := months.indexOf(monthOf(rows.at(-initialSize)))
     start := months[Math.max(0, firstMonth - extraPastMonths())]
     rows.filter((entry) => monthOf(entry) >= start)
@@ -167,8 +169,7 @@ export default function Agenda(props)
     batch ->
       if visiblePast().length
         setExtraPastMonths(extraPastMonths() + 1)
-      if !searching()
-        setBrowseOlder(true)
+      setBrowseOlder(true)
     if anchor
       requestAnimationFrame ->
         row := periods?.querySelector(`[data-agenda-key="${CSS.escape(anchor.dataset.agendaKey)}"]`)
@@ -185,8 +186,10 @@ export default function Agenda(props)
     if currentQuery === lastQuery
       return
     lastQuery = currentQuery
-    setExtraPastMonths(0)
-    setFutureLimit(pageSize)
+    batch ->
+      setBrowseOlder(false)
+      setExtraPastMonths(0)
+      setFutureLimit(pageSize)
   incomplete := createMemo(() => !history() && (loading() || needsHistory()))
   exportEntries := -> props.calendar ? monthEntries() : [...pastResults(), ...future()]
 

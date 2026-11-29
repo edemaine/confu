@@ -8,11 +8,16 @@ import {sitePath} from './site-path.civet'
 [selectedDateTypes, setSelectedDateTypes] := createSignal(null)
 export {query, queryReady, searchPeople, selectedDateTypes, selectedTopics}
 
+export queryFromParams := (params) -> params.get('q') ?? params.get('keywords') ?? ''
+
 export function readFilters(knownTopics)
   params := new URLSearchParams(location.search)
   view := params.get('view')
   setSelectedDateTypes(view === null || view === 'all' ? null : view.split(',').filter(Boolean))
-  setQuery(params.get('q') ?? '')
+  value := queryFromParams(params)
+  setQuery(value)
+  if params.has('keywords')
+    updateUrl({q: value.trim() || null, keywords: null})
   setSearchPeople(params.get('people') === '1')
   setQueryReady(true)
   if params.has('topics')
