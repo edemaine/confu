@@ -755,6 +755,16 @@ editions:
         at: 2004-08-01
   2005:
     title: International Symposium on Distributed Computing
+    deadlines:
+      - milestone: submission
+        at: 2005-05-08T12:00:00-05:00
+        deliverable: paper
+      - milestone: notification
+        at: 2005-07-05
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2005-07-28
+        deliverable: paper
     when:
       start: 2005-09-26
       end: 2005-09-29
@@ -765,6 +775,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-32075-3/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20050911165840id_/www.disc-conference.org/disc2005/callforpapers.html
+        label: Archived call for papers
     counts:
       submissions:
         by-track:
@@ -1092,6 +1105,40 @@ editions:
         at: 2010-06-28
   2011:
     title: International Symposium on Distributed Computing
+    deadlines:
+      - milestone: submission-registration
+        at: 2011-04-27T23:59:00-11:00
+        deliverable: abstract
+        previous:
+          - at: 2011-04-20
+            reason: extended
+      - milestone: submission
+        at: 2011-05-01T23:59:00-11:00
+        deliverable: paper
+        previous:
+          - at: 2011-04-27
+            reason: extended
+      - milestone: notification
+        at: 2011-06-23
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2011-07-07
+        deliverable: paper
+      - milestone: registration
+        at: 2011-07-17
+        tier: early
+        previous:
+          - at: 2011-07-10
+            reason: extended
+      - milestone: registration
+        at: 2011-07-17
+        deliverable: author
+        previous:
+          - at: 2011-07-10
+            reason: extended
+      - milestone: registration
+        at: 2011-08-31
+        tier: regular
     when:
       start: 2011-09-20
       end: 2011-09-22
@@ -1102,6 +1149,18 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-24100-0/1
         type: source
         label: Proceedings front matter
+      - type: source
+        url: https://web.archive.org/web/20110814170002id_/disc2011.dis.uniroma1.it/dates.php?lang=eng
+        label: Archived important dates
+      - type: source
+        url: https://web.archive.org/web/20110501205428id_/disc2011.dis.uniroma1.it/
+        label: Archived submission extension notice
+      - type: source
+        url: https://hagit.net.technion.ac.il/previous-courses/da00/ideas/confs/
+        label: Original submission dates
+      - type: source
+        url: https://web.archive.org/web/20110814165928id_/disc2011.dis.uniroma1.it/registration_disc_2011.php?lang=eng
+        label: Archived registration and extension
     counts:
       submissions:
         by-track:

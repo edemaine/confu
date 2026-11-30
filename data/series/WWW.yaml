@@ -230,6 +230,40 @@ editions:
         label: Series archive
   2000:
     title: 9th International World Wide Web Conference
+    deadlines:
+      - milestone: submission
+        at: 1999-11-22
+        deliverable: paper
+      - milestone: submission
+        at: 1999-12-01
+        deliverable: panel proposal
+      - milestone: notification
+        at: 2000-02-01
+        deliverable: paper
+      - milestone: submission
+        at: 2000-02-16
+        deliverable: poster
+      - milestone: notification
+        at: 2000-02-23
+        deliverable: poster
+      - milestone: camera-ready
+        at: 2000-03-01
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2000-03-01
+        deliverable: poster
+      - milestone: hotel
+        at: 2000-04-01
+        notes:
+          - Conference rates applied to reservations made before April 1.
+      - milestone: submission
+        at: 2000-04-03
+        deliverable: workshop participation application
+      - milestone: registration
+        at: 2000-04-10T17:00:00-04:00
+        tier: early
+        notes:
+          - Payment had to arrive by the cutoff.
     when:
       start: 2000-05-15
       end: 2000-05-19
@@ -243,8 +277,69 @@ editions:
       - url: https://archives.iw3c2.org/#www9
         type: source
         label: Series archive
+      - type: source
+        url: https://dev.ariadne.ac.uk/issue/20/web-focus/
+        label: Contemporary notice of the paper submission deadline
+      - type: cfp
+        url: https://web.archive.org/web/19991129010154id_/www9.org/w9-calls.html
+        label: Archived call for participation
+      - type: cfp
+        url: https://archives.iw3c2.org/www9/w9-calls.html
+        label: Call for participation and important dates
+      - type: cfp
+        url: https://archives.iw3c2.org/www9/w9-call-posters.html
+        label: Call for posters
+      - type: source
+        url: https://web.archive.org/web/20000303014219id_/www9.org/
+        label: Archived deadlines and announcements
+      - type: source
+        url: https://archives.iw3c2.org/www9/w9-hotels.html
+        label: Hotel information
+      - type: source
+        url: https://web.archive.org/web/20000229092336id_/www9.org/w9-newreg.html
+        label: Archived registration
   2001:
     title: 10th International World Wide Web Conference
+    deadlines:
+      - milestone: submission
+        at: 2000-11-13
+        deliverable: paper
+      - milestone: submission
+        at: 2000-11-30
+        deliverable: panel proposal
+      - milestone: notification
+        at: 2001-01-19
+        deliverable: paper
+      - milestone: submission
+        at: 2001-01-31
+        deliverable: culture track proposal
+      - milestone: submission
+        at: 2001-02-05
+        deliverable: poster
+      - milestone: notification
+        at: 2001-02-15
+        deliverable: culture track proposal
+      - milestone: camera-ready
+        at: 2001-02-19
+        deliverable: paper
+      - milestone: notification
+        at: 2001-03-05
+        deliverable: poster
+      - milestone: submission
+        at: 2001-03-12
+        deliverable: vendor presentation
+        previous:
+          - at: 2001-02-26
+            reason: extended
+      - milestone: notification
+        at: 2001-03-28
+        deliverable: vendor presentation
+      - milestone: registration
+        at: 2001-04-13
+        deliverable: Hong Kong Web Symposium attendee
+      - milestone: camera-ready
+        at: 2001-04-16
+        deliverable: vendor presentation
     when:
       start: 2001-05-01
       end: 2001-05-05
@@ -261,6 +356,21 @@ editions:
       - url: https://dblp.org/rec/conf/www/2001
         type: source
         label: Bibliographic record
+      - type: source
+        url: https://web.archive.org/web/20001011211342id_/www10.org.hk/
+        label: Archived call summary
+      - type: cfp
+        url: https://archives.iw3c2.org/www10/w10-call-culture.html
+        label: Culture track and refereed paper calls
+      - type: cfp
+        url: https://archives.iw3c2.org/www10/w10-call-posters.html
+        label: Call for posters
+      - type: cfp
+        url: https://archives.iw3c2.org/www10/w10-calls-vendors.html
+        label: Vendors track call
+      - type: source
+        url: https://archives.iw3c2.org/www10/w10-registration-fee.html
+        label: Registration fees
   2002:
     title: International World Wide Web Conference
     when:
