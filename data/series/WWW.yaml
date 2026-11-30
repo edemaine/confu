@@ -293,6 +293,22 @@ editions:
           - Developers Day
   2003:
     title: International World Wide Web Conference
+    deadlines:
+      - milestone: submission
+        at: 2002-10-15
+        deliverable: tutorial proposal
+      - milestone: submission
+        at: 2002-10-15
+        deliverable: workshop proposal
+      - milestone: submission
+        at: 2002-11-15
+        deliverable: paper
+      - milestone: submission
+        at: 2003-01-15
+        deliverable: poster
+      - milestone: camera-ready
+        at: 2003-03-31
+        deliverable: poster
     when:
       start: 2003-05-20
       end: 2003-05-24
@@ -303,6 +319,12 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2003
         type: website
+      - type: cfp
+        url: https://www.w3.org/news/2002/call-for-contributions-www2003/
+        label: Call for contributions
+      - type: source
+        url: https://archives.iw3c2.org/www2003/poster/submission.html
+        label: Final poster submission
   2004:
     title: International World Wide Web Conference
     when:
@@ -461,6 +483,29 @@ editions:
         at: 2010-02-11
   2011:
     title: International World Wide Web Conference
+    deadlines:
+      - milestone: submission-registration
+        at: 2010-10-22
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-10-29
+        deliverable: paper
+      - milestone: notification
+        at: 2011-01-17
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2011-01-31T09:00:00-05:00
+      - milestone: registration
+        at: 2011-01-31
+        tier: early
+        notes:
+          - The registration table prints 2010 for January 31. Its regular tier begins February 1, 2011.
+      - milestone: registration
+        at: 2011-02-28
+        deliverable: author
+      - milestone: registration
+        at: 2011-03-20
+        tier: regular
     when:
       start: 2011-03-28
       end: 2011-04-01
@@ -471,6 +516,21 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2011
         type: website
+      - type: source
+        url: https://www.sigmm.org/records/records1003/cfps
+        label: ACM SIGMM Call for Contributions
+      - type: source
+        url: https://cse.hkust.edu.hk/~raywong/conference.htm
+        label: Contemporary conference calendar
+      - type: source
+        url: https://archives.iw3c2.org/www2011/camera_ready.html
+        label: Camera-ready instructions
+      - type: source
+        url: https://archives.iw3c2.org/www2011/news.html
+        label: Deadline announcements
+      - type: source
+        url: https://archives.iw3c2.org/www2011/registration.html
+        label: Registration
   2012:
     title: International World Wide Web Conference
     when:
@@ -531,6 +591,30 @@ editions:
         at: 2013-02-08
   2014:
     title: International World Wide Web Conference
+    deadlines:
+      - milestone: submission-registration
+        at: 2013-10-01T23:59:00-10:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2013-10-08T23:59:00-10:00
+        deliverable: paper
+      - milestone: notification
+        at: 2013-12-22
+        deliverable: paper
+        previous:
+          - at: 2014-01-04
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2014-01-26
+        deliverable: paper
+      - milestone: registration
+        at: 2014-02-17
+        tier: early
+        notes:
+          - Date announced in Hawaii Standard Time.
+      - milestone: registration
+        at: 2014-03-24
+        tier: regular
     when:
       start: 2014-04-07
       end: 2014-04-11
@@ -541,6 +625,12 @@ editions:
         label: Bibliographic record
       - url: https://archives.iw3c2.org/www2014
         type: website
+      - type: cfp
+        url: https://archives.iw3c2.org/www2014/calls/call-for-research-papers/
+        label: Call for research papers
+      - type: source
+        url: https://archives.iw3c2.org/www2014/registration/
+        label: Registration
   2015:
     title: International World Wide Web Conference
     when:

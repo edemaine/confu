@@ -1234,6 +1234,32 @@ editions:
         - name: Anna Lubiw
   2013:
     title: 21st International Symposium on Graph Drawing and Network Visualization
+    deadlines:
+      - milestone: submission
+        at: 2013-06-10T23:59:00+02:00
+        deliverable: paper
+        previous:
+          - at: 2013-06-09T23:59:00+02:00
+            reason: extended
+      - milestone: submission
+        at: 2013-06-12T23:59:00+02:00
+        deliverable: paper updates
+        notes:
+          - Available only for papers first submitted by the initial cutoff.
+      - milestone: notification
+        at: 2013-07-20T23:59:00+02:00
+        deliverable: paper
+      - milestone: submission
+        at: 2013-08-20T23:59:00+02:00
+        deliverable: poster
+      - milestone: notification
+        at: 2013-08-30T23:59:00+02:00
+        deliverable: poster
+      - milestone: camera-ready
+        at: 2013-09-04T23:59:00+02:00
+      - milestone: submission
+        at: 2013-09-20T23:59:00+02:00
+        deliverable: contest
     when:
       start: 2013-09-23
       end: 2013-09-25
@@ -1244,6 +1270,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-03841-4/1
         label: Proceedings preface
+      - type: website
+        url: https://gd2013.labri.fr/
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg01856.html
+        label: Initial call for papers
     counts:
       submissions:
         breakdown:
@@ -1274,6 +1305,24 @@ editions:
         - name: Steve Wismath
   2014:
     title: 22nd International Symposium on Graph Drawing and Network Visualization
+    deadlines:
+      - milestone: submission
+        at: 2014-06-13T23:59:00Z
+        deliverable: paper
+      - milestone: notification
+        at: 2014-07-23T23:59:00Z
+        deliverable: paper
+      - milestone: submission
+        at: 2014-08-19T23:59:00Z
+        deliverable: poster
+      - milestone: notification
+        at: 2014-08-29T23:59:00Z
+        deliverable: poster
+      - milestone: camera-ready
+        at: 2014-09-03T23:59:00Z
+      - milestone: submission
+        at: 2014-09-22T23:59:00Z
+        deliverable: contest
     when:
       start: 2014-09-24
       end: 2014-09-26
@@ -1284,6 +1333,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-662-45803-7/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://mozart.diei.unipg.it/gd/gd2014/data/uploads/cfp.pdf
     counts:
       submissions:
         overall:
@@ -1388,6 +1439,27 @@ editions:
         - name: Alexander Wolff
   2016:
     title: 24th International Symposium on Graph Drawing and Network Visualization
+    deadlines:
+      - milestone: submission
+        at: 2016-06-12T23:59:00-07:00
+        deliverable: paper
+      - milestone: notification
+        at: 2016-07-24
+        deliverable: paper
+      - milestone: submission
+        at: 2016-08-17T23:59:00-07:00
+        deliverable: poster
+      - milestone: notification
+        at: 2016-08-28
+        deliverable: poster
+      - milestone: registration
+        at: 2016-08-30
+        tier: early
+      - milestone: camera-ready
+        at: 2016-09-01
+      - milestone: submission
+        at: 2016-09-11
+        deliverable: contest
     when:
       start: 2016-09-19
       end: 2016-09-21
@@ -1398,6 +1470,12 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-50106-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg02273.html
+        label: Final call for papers
+      - type: source
+        url: https://www.sarielhp.org/research/CG/compgeom/msg02293.html
+        label: Call for participation
     counts:
       submissions:
         overall:
