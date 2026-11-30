@@ -26,10 +26,21 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: source
+        url: https://cs.au.dk/~gerth/algo2001/fees.html
+        label: Registration
+      - type: website
+        url: https://cs.au.dk/~gerth/algo2001/
+      - type: program
+        url: https://cs.au.dk/~gerth/algo2001/program.html
     relationships:
       - type: before
         series: ARACNE
         edition: 2001
+    deadlines:
+      - milestone: registration
+        at: 2001-07-23
+        tier: early
   2002:
     title: ALGO 2002
     when:
@@ -109,6 +120,8 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: website
+        url: https://algo06.inf.ethz.ch/
     counts:
       registrations:
         byAudience:
@@ -244,6 +257,13 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: source
+        url: https://algo2010.csc.liv.ac.uk/register/
+        label: Registration
+    deadlines:
+      - milestone: registration
+        at: 2010-07-31
+        tier: early
   2011:
     title: ALGO 2011
     when:
@@ -272,6 +292,20 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: website
+        url: https://algo12.fri.uni-lj.si/?file=about
+      - type: source
+        url: https://algo12.fri.uni-lj.si/index.html@file=organisers.html
+        label: Local organizing committee
+    committees:
+      organizing:
+        - name: Andrej Brodnik
+        - name: Borut Robič
+        - name: Gašper Fele-Žorž
+        - name: Matevž Jekovec
+        - name: Jurij Mihelič
+        - name: Uroš Čibej
+        - name: Andrej Tolič
   2013:
     title: ALGO 2013
     when:
@@ -282,6 +316,15 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: source
+        url: https://algo2013.inria.fr/registration.shtml
+        label: Registration
+      - type: website
+        url: https://algo2013.inria.fr/
+    deadlines:
+      - milestone: registration
+        at: 2013-07-29
+        tier: early
   2014:
     title: ALGO 2014
     when:
@@ -294,6 +337,28 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: website
+        url: https://algo2014.ii.uni.wroc.pl/
+      - type: source
+        url: https://algo2014.ii.uni.wroc.pl/registration.html
+        label: Registration
+      - type: source
+        url: https://algo2014.ii.uni.wroc.pl/organizers.html
+        label: Local organizing committee
+    deadlines:
+      - milestone: registration
+        at: 2014-07-31
+        tier: early
+    committees:
+      organizing:
+        - name: Marcin Bieńkowski
+        - name: Jarosław Byrka
+          role: co-chair
+        - name: Agnieszka Faleńska
+        - name: Tomasz Jurdziński
+        - name: Krzysztof Loryś
+        - name: Leszek Pacholski
+          role: co-chair
   2015:
     title: ALGO 2015
     when:
@@ -306,6 +371,28 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: source
+        url: http://algo2015.upatras.gr/registration.html
+        label: Registration
+      - type: source
+        url: http://algo2015.upatras.gr/organizers.html
+        label: Local organizing committee
+    deadlines:
+      - milestone: registration
+        at: 2015-07-31T17:00:00+03:00
+        tier: early
+      - milestone: registration
+        at: 2015-08-31T17:00:00+03:00
+        tier: regular
+    committees:
+      organizing:
+        - name: Kalliopi (Lina) Giannakopoulou
+        - name: Ioannis Katsidimas
+        - name: Spyros Kontogiannis
+        - name: George Michalopoulos
+        - name: Andreas Paraskevopoulos
+        - name: Christos Zaroliagis
+          role: chair
   2016:
     title: ALGO 2016
     when:
@@ -318,6 +405,16 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: source
+        url: https://conferences.au.dk/algo16/organizing-committee
+        label: Local organizing committee
+    committees:
+      organizing:
+        - name: Gerth Stølting Brodal
+          role: chair
+        - name: Trine Ji Holmgaard
+        - name: Marianne Dammand Iversen
+        - name: Katrine Østerlund Rasmussen
   2017:
     title: ALGO 2017
     when:
@@ -330,6 +427,38 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: source
+        url: https://algo2017.ac.tuwien.ac.at/registration/
+        label: Registration
+      - type: source
+        url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=134.html
+        label: Local organizing committee
+    deadlines:
+      - milestone: registration
+        at: 2017-07-31
+        tier: early
+      - milestone: registration
+        at: 2017-08-31
+        tier: regular
+    committees:
+      organizing:
+        - name: Stefan Szeider
+          role: chair
+        - name: Robert Ganian
+          role: co-chair
+        - name: Martin Nöllenburg
+          role: co-chair
+        - name: Doris Dicklberger
+        - name: Wolfgang Dvořák
+        - name: Ronald de Haan
+        - name: Fabian Klute
+        - name: Andreas Müller
+        - name: Nysret Musliu
+        - name: Sebastian Ordyniak
+        - name: Karin Prater
+        - name: Günther Raidl
+        - name: Mihaela Rozman
+        - name: Stefan Woltran
   2018:
     title: ALGO 2018
     when:
@@ -342,6 +471,18 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: website
+        url: https://algo2018.hiit.fi/
+      - type: source
+        url: https://algo2018.hiit.fi/registration/
+        label: Registration
+    deadlines:
+      - milestone: registration
+        at: 2018-07-30
+        tier: early
+      - milestone: registration
+        at: 2018-08-24
+        tier: late
   2019:
     title: ALGO 2019
     when:
@@ -378,6 +519,27 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: source
+        url: http://algo2021.tecnico.ulisboa.pt/index.html#registration
+        label: Registration
+    deadlines:
+      - milestone: registration
+        at: 2021-08-18
+        id: presenting-author
+        label: Presenting-author reduced rate cutoff
+      - milestone: registration
+        at: 2021-08-29
+        id: non-presenting
+        label: Free registration for non-presenting attendees
+    committees:
+      organizing:
+        - name: Arlindo Oliveira
+        - name: Alexandre Francisco
+        - name: Susana Vinga
+        - name: Luís Russo
+        - name: Ana Teresa Freitas
+        - name: Ana Sofia Correia
+        - name: Tatiana Rocher
   2022:
     title: ALGO 2022
     when:
@@ -390,6 +552,25 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: website
+        url: https://algo-conference.org/2022/
+      - type: source
+        url: https://algo-conference.org/2022/registration/
+        label: Registration
+    deadlines:
+      - milestone: registration
+        at: 2022-08-14
+        tier: regular
+    committees:
+      organizing:
+        - name: Katrin Casel
+        - name: Tobias Friedrich
+          role: chair
+        - name: Grzegorz Herman
+        - name: Simon Krogmann
+        - name: Timo Kötzing
+        - name: Gregor Lagodzinski
+        - name: Pascal Lenzner
   2023:
     title: ALGO 2023
     when:
@@ -402,6 +583,18 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: website
+        url: https://algo-conference.org/2023/
+      - type: source
+        url: https://algo-conference.org/2023/registration/
+        label: Registration
+    deadlines:
+      - milestone: registration
+        at: 2023-08-13
+        tier: regular
+      - milestone: registration
+        at: 2023-08-20
+        tier: late
   2024:
     title: ALGO 2024
     when:
@@ -414,6 +607,30 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: website
+        url: https://algo-conference.org/2024/
+      - type: source
+        url: https://algo-conference.org/2024/registration/
+        label: Registration
+    deadlines:
+      - milestone: registration
+        at: 2024-08-12
+        tier: regular
+      - milestone: registration
+        at: 2024-08-21
+        tier: late
+    committees:
+      organizing:
+        - name: Karen Burnett
+        - name: Argyrios Deligkas
+          role: co-chair
+        - name: Eduard Eiben
+          role: co-chair
+        - name: Francisco Ferreira Ruiz
+        - name: Tiger-Lily Goldsmith
+        - name: Matthew Hague
+        - name: Reuben Rowe
+        - name: Magnus Wahlström
   2025:
     title: ALGO 2025
     when:
@@ -426,6 +643,18 @@ editions:
       - type: source
         url: https://algo-conference.org/2026/
         label: Series archive
+      - type: website
+        url: https://algo-conference.org/2025/
+      - type: source
+        url: https://algo-conference.org/2025/registration/
+        label: Registration
+    deadlines:
+      - milestone: registration
+        at: 2025-08-27
+        tier: regular
+      - milestone: registration
+        at: 2025-09-03
+        tier: late
   2026:
     title: ALGO 2026
     when:
@@ -437,3 +666,22 @@ editions:
         url: https://algo-conference.org/2026/
       - type: program
         url: https://algo-conference.org/2026/program/
+      - type: source
+        url: https://algo-conference.org/2026/registration/
+        label: Registration
+    deadlines:
+      - milestone: registration
+        at: 2026-08-23
+        tier: regular
+    committees:
+      organizing:
+        - name: Davide Bilò
+          role: co-chair
+        - name: Gianlorenzo D’Angelo
+          role: co-chair
+        - name: Luciano Gualà
+          role: co-chair
+        - name: Stefano Leucci
+          role: co-chair
+        - name: Guido Proietti
+          role: co-chair

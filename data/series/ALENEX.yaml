@@ -292,6 +292,8 @@ editions:
       - type: source
         url: https://www.computational-geometry.org/old/mailing-lists/compgeom-announce/2003-December/000850.html
         label: Accepted papers announced by the organizers
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex04/index.htm
     counts:
       submissions:
         overall:
@@ -303,6 +305,28 @@ editions:
       - type: before
         series: SODA
         edition: 2004
+    committees:
+      program:
+        - name: Lars Arge
+          affiliation: Duke University
+          role: co-chair
+        - name: Jon Bentley
+          affiliation: Avaya Labs Research
+        - name: Mark de Berg
+          affiliation: Technische Universiteit Eindhoven, The Netherlands
+        - name: Monika Henzinger
+          affiliation: Google, Inc.
+        - name: Giuseppe F. Italiano
+          affiliation: University of Rome, Italy
+          role: co-chair
+        - name: David Karger
+          affiliation: Massachusetts Institute of Technology
+        - name: Ulrich Meyer
+          affiliation: Max-Planck-Institut fur Informatik, Germany
+        - name: Jan Vahrenhold
+          affiliation: University of Munster, Germany
+    plenary:
+      - name: Dan Halperin
   2005:
     title: 7th Workshop on Algorithm Engineering and Experiments
     deadlines:
@@ -379,6 +403,8 @@ editions:
       - type: source
         url: https://www.science.smith.edu/~istreinu/Research/Vita/cvStreinu.pdf
         label: Ileana Streinu’s program committee service
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex06/index.htm
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -393,9 +419,36 @@ editions:
             count: 16
     committees:
       program:
+        - name: Ricardo Baeza-Yates
+          affiliation: UPF, Barcelona, Spain and University of Chile, Santiago
+        - name: Luciana Buriol
+          affiliation: University of Rome “La Sapienza”, Italy
+        - name: Thomas Erlebach
+          affiliation: University of Leicester, United Kingdom
+        - name: Irene Finocchi
+          affiliation: University of Rome “La Sapienza”, Italy
+        - name: Roberto Grossi
+          affiliation: University of Pisa, Italy
+        - name: Lutz Kettner
+          affiliation: Max Planck Institute for Informatics, Saarbrücken, Germany
+        - name: Eduardo Sany Laber
+          affiliation: PUC, Rio de Janeiro, Brazil
+        - name: Alejandro López-Ortiz
+          affiliation: University of Waterloo, Canada
+        - name: Stefan Näher
+          affiliation: University of Trier, Germany
+        - name: Rajeev Raman
+          affiliation: University of Leicester, United Kingdom
+          role: co-chair
+        - name: Peter Sanders
+          affiliation: University of Karlsruhe, Germany
+        - name: Matt Stallmann
+          affiliation: North Carolina State University
+          role: co-chair
         - name: Ileana Streinu
-    notes:
-      - The program committee list is partial.
+          affiliation: Smith College
+        - name: Thomas Willhalm
+          affiliation: Intel, Germany
   2007:
     title: 9th Workshop on Algorithm Engineering and Experiments
     deadlines:
@@ -406,6 +459,9 @@ editions:
         tier: early
       - milestone: hotel
         at: 2006-12-04
+      - milestone: notification
+        at:
+          month: 2006-11
     when:
       start: 2007-01-06
       end: 2007-01-06
@@ -424,6 +480,10 @@ editions:
       - type: source
         url: https://sites.cs.ucsb.edu/~suri/psdir/resume
         label: Subhash Suri’s program committee service
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex07/index.html
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex07/participation.php.html
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -438,11 +498,36 @@ editions:
             count: 15
     committees:
       program:
+        - name: David Applegate
+          affiliation: AT&T Labs - Research
+          role: co-chair
         - name: Gerth Stølting Brodal
-          role: cochair
+          affiliation: University of Aarhus, Denmark
+          role: co-chair
+        - name: Karen Aardal
+          affiliation: CWI Amsterdam and TU Eindhoven, The Netherlands
+        - name: Guy E. Blelloch
+          affiliation: Carnegie Mellon University
+        - name: Rolf Fagerberg
+          affiliation: University of Southern Denmark, Denmark
+        - name: John Hershberger
+          affiliation: Mentor Graphics
+        - name: Haim Kaplan
+          affiliation: Tel Aviv University, Israel
+        - name: J. Ian Munro
+          affiliation: University of Waterloo, Canada
+        - name: Gonzalo Navarro
+          affiliation: University of Chile, Chile
+        - name: Cynthia Phillips
+          affiliation: Sandia National Laboratories
+        - name: Jens Stoye
+          affiliation: University of Bielefeld, Germany
         - name: Subhash Suri
-    notes:
-      - The program committee list is partial.
+          affiliation: University of California, Santa Barbara
+        - name: Suresh Venkatasubramanian
+          affiliation: AT&T Labs - Research
+        - name: Renato Werneck
+          affiliation: Microsoft Research Silicon Valley
   2008:
     title: 10th Workshop on Algorithm Engineering and Experiments
     deadlines:
@@ -508,6 +593,9 @@ editions:
           month: 2008-12
           part: mid
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/alenex09/participation.php.html
+      - milestone: registration
+        at: 2008-12-01
+        tier: regular
     when:
       start: 2009-01-03
       end: 2009-01-03
@@ -858,6 +946,9 @@ editions:
         at: 2012-11-13
         deliverable: paper
         reference: https://dmatheorynet.blogspot.com/2012/08/dmanet-alenex-2013-call-for-papers.html
+      - milestone: registration
+        at: 2012-12-03
+        tier: regular
   2014:
     title: 16th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -923,6 +1014,9 @@ editions:
       - milestone: notification
         at:
           month: 2013-10
+      - milestone: registration
+        at: 2013-12-02
+        tier: regular
   2015:
     title: 17th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -987,6 +1081,9 @@ editions:
         at:
           month: 2014-10
           part: late
+      - milestone: registration
+        at: 2014-12-01
+        tier: regular
   2016:
     title: 18th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1049,6 +1146,9 @@ editions:
         at:
           month: 2015-10
           part: late
+      - milestone: registration
+        at: 2015-12-07
+        tier: regular
   2017:
     title: 19th SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1193,6 +1293,9 @@ editions:
         at:
           month: 2017-10
           part: early
+      - milestone: registration
+        at: 2017-12-04
+        tier: regular
   2019:
     title: 21st SIAM Symposium on Algorithm Engineering and Experiments
     when:
@@ -1588,6 +1691,9 @@ editions:
         label: Proceedings front matter
       - type: cfp
         url: https://dmatheorynet.blogspot.com/2023/07/dmanet-alenex24-second-call-for-papers.html
+      - type: source
+        url: https://www.siam.org/media/430awh3b/sn_november2023.pdf
+        label: SIAM News preregistration announcement
     counts:
       submissions:
         overall:
@@ -1633,6 +1739,9 @@ editions:
       - milestone: submission
         at: 2023-08-17
         deliverable: paper
+      - milestone: registration
+        at: 2023-12-04
+        tier: regular
   2025:
     title: 27th SIAM Symposium on Algorithm Engineering and Experiments
     when:

@@ -15,6 +15,12 @@ editions:
     links:
       - type: website
         url: http://www.dsi.unive.it/~wae97/
+      - type: cfp
+        url: https://netlib.org/na-digest-html/96/v96n42.html
+        label: Preliminary call for papers
+      - type: proceedings
+        url: https://dblp.dagstuhl.de/db/conf/wae/wae1997.html
+        label: Proceedings contents
     counts:
       submissions:
         overall:
@@ -24,6 +30,18 @@ editions:
       - type: after
         series: ESA
         edition: 1997
+    committees:
+      organizing:
+        - name: Giuseppe F. Italiano
+        - name: Salvatore Orlando
+        - name: Marcello Pelillo
+      program:
+        - name: Giorgio Ausiello
+        - name: Andrew V. Goldberg
+        - name: Giuseppe F. Italiano
+          role: chair
+        - name: Michael Jünger
+        - name: Kurt Mehlhorn
   1998:
     title: 2nd Workshop on Algorithm Engineering
     deadlines:
@@ -43,6 +61,12 @@ editions:
     links:
       - type: website
         url: http://www.mpi-sb.mpg.de/~wae98/
+      - type: source
+        url: https://pure.mpg.de/pubman/item/item_1834625
+        label: Max Planck Institute proceedings record
+      - type: source
+        url: https://studyres.com/doc/1111577/2nd-workshop-on-algorithm-engineering-wae-98-%7B-proceedings
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
@@ -52,6 +76,15 @@ editions:
       - type: after
         series: ESA
         edition: 1998
+    committees:
+      program:
+        - name: Jean-Daniel Boissonnat
+        - name: Andrew V. Goldberg
+        - name: David S. Johnson
+        - name: Kurt Mehlhorn
+          role: chair
+        - name: Friedhelm Meyer auf der Heide
+        - name: Bernard M. E. Moret
   1999:
     title: 3rd Workshop on Algorithm Engineering
     when:
@@ -65,6 +98,11 @@ editions:
     links:
       - type: website
         url: http://www.dcs.kcl.ac.uk/events/wae99/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48318-2/1
+        label: Proceedings front matter
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-48318-7
     counts:
       submissions:
         overall:
@@ -74,6 +112,26 @@ editions:
       - type: before
         series: ESA
         edition: 1999
+    committees:
+      program:
+        - name: Lars Arge
+        - name: Thomas H. Cormen
+        - name: Giuseppe F. Italiano
+        - name: Bill McColl
+        - name: Bernard M. E. Moret
+        - name: Stefan Näher
+        - name: Esko Ukkonen
+        - name: Jeffrey Scott Vitter
+          role: co-chair
+        - name: Christos D. Zaroliagis
+          role: co-chair
+      organizing:
+        - name: Costas S. Iliopoulos
+        - name: Tomasz Radzik
+          role: co-chair
+        - name: Rajeev Raman
+          role: co-chair
+        - name: Christos D. Zaroliagis
   2000:
     title: 4th Workshop on Algorithm Engineering
     deadlines:
@@ -93,6 +151,11 @@ editions:
     links:
       - type: website
         url: http://www.mpi-sb.mpg.de/~conf2000/wae2000/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-44691-0/1
+        label: Proceedings front matter
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-44691-5
     counts:
       submissions:
         overall:
@@ -102,6 +165,30 @@ editions:
       - type: part-of
         series: ALGO
         edition: 2000
+    committees:
+      program:
+        - name: Michael Goodrich
+        - name: Dan Halperin
+        - name: Michael Jünger
+        - name: Thomas Lengauer
+        - name: Joe Marks
+        - name: Stefan Näher
+          role: co-chair
+        - name: Mark Overmars
+        - name: Steven Skiena
+        - name: Jack Snoeyink
+        - name: Roberto Tamassia
+        - name: Dorothea Wagner
+          role: co-chair
+        - name: Peter Widmayer
+      organizing:
+        - name: Uwe Brahm
+        - name: Hop Sibeyn
+          role: chair
+        - name: Christoph Storb
+        - name: Roxane Wetzel
+    plenary:
+      - name: Karsten Weihe
   2001:
     title: 5th Workshop on Algorithm Engineering
     deadlines:
@@ -109,6 +196,8 @@ editions:
         at: 2001-04-19
         notes:
           - extended
+      - milestone: notification
+        at: 2001-05-20
     when:
       start: 2001-08-28
       end: 2001-08-31
@@ -116,6 +205,15 @@ editions:
     links:
       - type: website
         url: http://www.brics.dk/wae2001/
+      - type: source
+        url: https://link.springer.com/content/pdf/10.1007/3-540-44688-5.pdf
+        label: Proceedings front matter
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-44688-5
+      - type: website
+        url: https://cs.au.dk/~gerth/algo2001/wae2001/
+      - type: cfp
+        url: https://www.cs.au.dk/~gerth/algo2001/wae2001/wae2001cfp.html
     counts:
       submissions:
         overall:
@@ -129,3 +227,28 @@ editions:
         series: ESA
         edition: 2002
         label: Became the Engineering and Applications track
+    committees:
+      program:
+        - name: Alberto Marchetti-Spaccamela
+          affiliation: Rome
+          role: chair
+        - name: Ulrik Brandes
+          affiliation: Konstanz
+        - name: Paolo Ferragina
+          affiliation: Pisa
+        - name: Klara Kedem
+          affiliation: Ben-Gurion
+        - name: Bernard M. E. Moret
+          affiliation: New Mexico
+        - name: Mark Overmars
+          affiliation: Utrecht
+        - name: Stefan Schirra
+          affiliation: think & solve, Saarbrücken
+        - name: Monique Teillaud
+          affiliation: INRIA - Sophia Antipolis
+      organizing:
+        - name: Gerth Stølting Brodal
+        - name: Rolf Fagerberg
+        - name: Daniele Frigioni
+        - name: Karen Kjær Møller
+        - name: Erik Meineche Schmidt

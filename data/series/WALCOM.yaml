@@ -23,7 +23,42 @@ editions:
       - url: https://dblp.org/rec/conf/walcom/2007
         type: source
         label: Bibliographic record
+      - type: cfp
+        url: https://csebuet.blogspot.com/2006/11/walcom-2007-call-for-papers.html
+        label: Organizers’ call for papers
+      - type: source
+        url: https://www.walcom-conference.org/walcom2007.php
+        label: Conference report
     title: Workshop on Algorithms and Computation
+    committees:
+      program:
+        - name: Costas S. Iliopoulos
+          affiliation: KCL, UK
+        - name: Md. Abul Kashem
+          affiliation: BUET, Bangladesh
+        - name: M. Kaykobad
+          affiliation: BUET, Bangladesh
+          role: co-chair
+        - name: Manzur M. Murshed
+          affiliation: Monash University, Australia
+        - name: Petra Mutzel
+          affiliation: University of Dortmund, Germany
+        - name: Shin-ichi Nakano
+          affiliation: Gunma University, Japan
+        - name: Subhas Chandra Nandi
+          affiliation: Indian Statistical Institute, Kolkata, India
+        - name: Md. Saidur Rahman
+          affiliation: BUET, Bangladesh
+          role: co-chair
+        - name: William F. Smyth
+          affiliation: McMaster University, Canada
+        - name: Hsu-Chun Yen
+          affiliation: National Taiwan University, Taiwan
+    counts:
+      submissions:
+        overall:
+          submitted: 14
+          accepted: 9
   2008:
     title: 2nd Workshop on Algorithms and Computation
     deadlines:
@@ -150,6 +185,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-642-11440-3/1
         type: source
         label: Proceedings front matter
+      - type: source
+        url: https://www.walcom-conference.org/walcom2010.php
+        label: Conference report
     counts:
       submissions:
         overall:
@@ -180,6 +218,16 @@ editions:
         - name: Ryuhei Uehara
         - name: Hsu-Chun Yen
         - name: W. Zang
+      organizing:
+        - name: M. Kaykobad
+          role: co-chair
+        - name: Md. Monirul Islam
+          role: co-chair
+    plenary:
+      - name: Tetsuo Asano
+      - name: Subir Kumar Ghosh
+      - name: Giuseppe Liotta
+      - name: János Pach
   2011:
     title: Workshop on Algorithms and Computation
     deadlines:
@@ -447,14 +495,17 @@ editions:
         url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2014-September/000106.html
       - type: cfp
         url: https://dmanetarchives.blogspot.com/2014/09/
+      - type: source
+        url: https://www.walcom-conference.org/walcom2015.php
+        label: Conference report
     counts:
       submissions:
-        overall:
-          submitted: 85
-          accepted: 29
         acceptedAs:
           full: 26
           short: 3
+        overall:
+          submitted: 85
+          accepted: 29
         breakdown:
           - label: manuscripts received before withdrawals
             count: 88
@@ -469,6 +520,37 @@ editions:
         at: 2014-11-11
       - milestone: camera-ready
         at: 2014-11-28
+    committees:
+      program:
+        - name: Guillaume Blin
+        - name: Hans L. Bodlaender
+        - name: Francis Y.L. Chin
+        - name: Rezaul A. Chowdhury
+        - name: Naveen Garg
+        - name: Mohammad T. Hajiaghayi
+        - name: Seok-Hee Hong
+        - name: Kazuo Iwama
+        - name: Ming-Yang Kao
+        - name: Ralf Klasing
+        - name: Michael Langston
+        - name: Andrzej Lingas
+        - name: Giuseppe Liotta
+        - name: Ian Munro
+        - name: Petra Mutzel
+        - name: Subhas Chandra Nandy
+        - name: Kunsoo Park
+        - name: Michał Pilipczuk
+        - name: M. Sohel Rahman
+        - name: Md. Saidur Rahman
+        - name: Wojciech Rytter
+        - name: Kunihiko Sadakane
+        - name: Sandeep Sen
+        - name: Bill Smyth
+        - name: Etsuji Tomita
+        - name: Osamu Watanabe
+        - name: Sue Whitesides
+        - name: Peter Widmayer
+        - name: Hsu-Chun Yen
   2016:
     title: Workshop on Algorithms and Computation
     when:
@@ -616,6 +698,9 @@ editions:
         url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2017-September/000386.html
       - type: cfp
         url: https://fenris.cs.ucr.edu/pipermail/cpm-spire-l/2017-August/000382.html
+      - type: source
+        url: https://www.walcom-conference.org/walcom2018.php
+        label: Conference report
     counts:
       submissions:
         overall:
@@ -638,6 +723,45 @@ editions:
         at: 2017-11-17
       - milestone: camera-ready
         at: 2017-12-01
+    committees:
+      program:
+        - name: Hee-Kap Ahn
+        - name: Muhammad Jawaherul Alam
+        - name: Md. Shamsuzzoha Bayzid
+        - name: Guillaume Blin
+        - name: Jackie Daykin
+        - name: Amr Elmasry
+        - name: Wing-Kai Hon
+        - name: Seok-Hee Hong
+        - name: Giuseppe F. Italiano
+        - name: Jesper Jansson
+        - name: Ralf Klasing
+        - name: Gad M. Landau
+        - name: Hon Wai Leong
+        - name: Giuseppe Liotta
+        - name: Stefano Lonardi
+        - name: Debajyoti Mondal
+        - name: Krishnendu Mukhopadhyaya
+        - name: Subhas Chandra Nandy
+        - name: Gonzalo Navarro
+        - name: Solon P. Pissis
+        - name: Simon J. Puglisi
+        - name: Tomasz Radzik
+        - name: Atif Hasan Rahman
+        - name: M. Sohel Rahman
+        - name: Md. Saidur Rahman
+        - name: C. Pandu Rangan
+        - name: Kunihiko Sadakane
+        - name: William F. Smyth
+        - name: Paul Spirakis
+        - name: Wing-Kin Sung
+        - name: Etsuji Tomita
+        - name: Ryuhei Uehara
+        - name: Osamu Watanabe
+        - name: Bruce Watson
+        - name: Sue Whitesides
+        - name: Prudence Wong
+        - name: Hsu-Chun Yen
   2019:
     when:
       start: 2019-02-27
@@ -1187,6 +1311,9 @@ editions:
       - type: cfp
         label: Call for research papers
         url: https://sites.google.com/gapps.ntnu.edu.tw/walcom2027
+      - type: source
+        url: https://sites.google.com/gapps.ntnu.edu.tw/walcom2027/committee
+        label: Conference committees
     committees:
       program:
         - name: Reyan Ahmed
@@ -1250,6 +1377,14 @@ editions:
           role: cochair
         - name: Mingyu Xiao
           affiliation: University of Electronic Science and Technology of China, China
+      organizing:
+        - name: Ling-Ju Hung
+          affiliation: National Taipei University of Business, Taiwan
+          role: chair
+        - name: Chia-Wei Lee
+          affiliation: University of Taipei, Taiwan
+        - name: Hung-Lung Wang
+          affiliation: National Taiwan Normal University, Taiwan
     deadlines:
       - milestone: submission
         at: 2026-09-21T23:59:00-12:00

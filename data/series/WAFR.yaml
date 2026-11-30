@@ -18,6 +18,9 @@ editions:
         url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr1996/
       - type: proceedings
         url: https://www.routledge.com/Algorithms-for-Robotic-Motion-and-Manipulation-WAFR-1996/Laumond-Overmars/p/book/9780429064609
+      - type: source
+        url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr1996/committee.html
+        label: Archived program committee
     committees:
       program:
         - name: A. Bicchi
@@ -210,6 +213,8 @@ editions:
         - name: Frank van der Stappen
     counts:
       submissions:
+        overall:
+          accepted: 32
         breakdown:
           - label: papers in the proceedings
             count: 33
@@ -420,7 +425,7 @@ editions:
     title: 1st Workshop on the Algorithmic Foundations of Robotics
     location: San Francisco, California, USA
     notes:
-      - Held in February 1994. The workshop history describes the location as San Francisco, and the 2026 organizers list Stanford.
+      - The workshop history and published papers give the location as San Francisco. The 2026 organizers list Stanford.
     links:
       - type: proceedings
         url: https://goldberg.berkeley.edu/wafr.html
@@ -430,6 +435,9 @@ editions:
       - type: source
         url: https://cs.nyu.edu/~mishra/ncv1.pdf
         label: Program committee member’s CV
+      - type: source
+        url: https://cs.nyu.edu/media/publications/TR1995-680.pdf
+        label: Workshop dates and location
     committees:
       organizing:
         - name: Jean-Claude Latombe
@@ -439,6 +447,9 @@ editions:
         - name: Lydia Kavraki
       program:
         - name: Bud Mishra
+    when:
+      start: 1994-02-17
+      end: 1994-02-19
   2010:
     title: 9th International Workshop on the Algorithmic Foundations of Robotics
     when:
@@ -1085,6 +1096,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20210731115133id_/http://robotics.cs.rutgers.edu/wafr2020/
+      - type: source
+        url: https://web.archive.org/web/20211023180444id_/https://robotics.cs.rutgers.edu/wafr2020/Committee/
+        label: Archived conference committees
     counts:
       submissions:
         overall:
@@ -1110,6 +1124,158 @@ editions:
           - Updated paper
       - milestone: camera-ready
         at: 2020-07-15
+    committees:
+      program:
+        - name: Srinivas Akella
+          affiliation: University of North Carolina at Charlotte
+        - name: Devin Balkcom
+          affiliation: Dartmouth college
+        - name: Kostas Bekris
+          affiliation: Rutgers University
+        - name: Dmitry Berenson
+          affiliation: University of Michigan
+        - name: Abdeslam Boularias
+          affiliation: Rutgers University
+        - name: Katie Byl
+          affiliation: UC Santa Barbara
+        - name: Nilanjan Chakraborty
+          affiliation: Stony Brook University
+        - name: Suman Chakravorty
+          affiliation: Texas A&M University
+        - name: Benjamin Charrow
+          affiliation: Google
+        - name: Howie Choset
+          affiliation: Carnegie Mellon University
+        - name: Juan Cortes
+          affiliation: LAAS-CNRS
+        - name: Neil Dantam
+          affiliation: Colorado School of Mines
+        - name: Jory Denny
+          affiliation: University of Richmond
+        - name: Mehmet R Dogar
+          affiliation: University of Leeds
+        - name: Chinwe Ekenna
+          affiliation: University at Albany
+        - name: Brendan Englot
+          affiliation: Stevens Institute of Technology
+        - name: Esra Erdem
+          affiliation: Sabanci University
+        - name: Claudia Esteves
+          affiliation: Universidad de Guanajuato
+        - name: Aleksandra Faust
+          affiliation: Google
+        - name: Emilio Frazzoli
+          affiliation: Massachusetts Institute of Technology
+        - name: Jie Gao
+          affiliation: Stony Brook University
+        - name: Stephen Guy
+          affiliation: University of Minnesota
+        - name: Dan Halperin
+          affiliation: Tel Aviv University
+        - name: Geoffrey Hollinger
+          affiliation: Oregon State University
+        - name: David Hsu
+          affiliation: National University of Singapore
+        - name: Volkan Isler
+          affiliation: University of Minnesota
+        - name: Marcelo Kallmann
+          affiliation: University of California, Merced
+        - name: Ross Knepper
+          affiliation: Cornell University
+        - name: Sven Koenig
+          affiliation: University of Southern California
+        - name: Hadas Kress-Gazit
+          affiliation: Cornell University
+        - name: Torsten Kroeger
+          affiliation: KIT
+        - name: Alan Kuntz
+          affiliation: University of Utah
+        - name: Hanna Kurniawati
+          affiliation: Australian National University
+        - name: Jyh-Ming Lien
+          affiliation: George Mason University
+        - name: Maxim Likhachev
+          affiliation: Carnegie Mellon University
+        - name: Tomas Lozano-Perez
+          affiliation: Massachusetts Institute of Technology
+        - name: Anirudha Majumdar
+          affiliation: Princeton University
+        - name: Sonia Martinez
+          affiliation: University of California at San Diego
+        - name: Joseph Mitchell
+          affiliation: Stony Brook University
+        - name: Marco Morales
+          affiliation: ITAM
+        - name: Todd Murphey
+          affiliation: Northwestern University
+        - name: Rafael Murrieta
+          affiliation: Centro de Investigación en Matemáticas (CIMAT)
+        - name: Songhwai Oh
+          affiliation: Seoul National University
+        - name: Jason O’Kane
+          affiliation: University of South Carolina
+        - name: Michael Otte
+          affiliation: University of Maryland
+        - name: Jia Pan
+          affiliation: The University of Hong Kong
+        - name: Zherong Pan
+          affiliation: The University of North Carolina at Chapel Hill
+        - name: Florian T. Pokorny
+          affiliation: KTH Royal Institute of Technology
+        - name: Valentin Polishchuk
+          affiliation: Linkoping University
+        - name: Michael Posa
+          affiliation: University of Pennsylvania
+        - name: Elon Rimon
+          affiliation: Technion
+        - name: Alberto Rodriguez
+          affiliation: Massachusetts Institute of Technology
+        - name: Nicholas Roy
+          affiliation: Massachusetts Institute of Technology
+        - name: Oren Salzman
+          affiliation: Technion
+        - name: Stephen L. Smith
+          affiliation: University of Waterloo
+        - name: Kiril Solovey
+          affiliation: Stanford
+        - name: Dezhen Song
+          affiliation: Texas A&M University
+        - name: Cynthia Sung
+          affiliation: University of Pennsylvania
+        - name: Subhash Suri
+          affiliation: University of California, Santa Barbara
+        - name: Lydia Tapia
+          affiliation: University of New Mexico
+        - name: Shawna Thomas
+          affiliation: Texas A&M University
+        - name: Pratap Tokekar
+          affiliation: University of Maryland at College Park
+        - name: Steve Tonneau
+          affiliation: University of Edinburgh
+        - name: Frank van der Stappen
+          affiliation: Utrecht University
+        - name: Chee Yap
+          affiliation: New York University
+        - name: Sung-Eui Yoon
+          affiliation: Korea Advanced Institute of Science and Technology
+        - name: Liangjun Zhang
+          affiliation: Baidu Research
+      organizing:
+        - name: Steve LaValle
+          affiliation: University of Oulu
+          role: co-chair
+        - name: Ming Lin
+          affiliation: University of Maryland
+          role: co-chair
+        - name: Timo Ojala
+          affiliation: University of Oulu
+          role: co-chair
+        - name: Dylan Shell
+          affiliation: Texas A&M University
+          role: co-chair
+        - name: Jingjin Yu
+          affiliation: Rutgers University
+          role: co-chair
   2022:
     title: 15th International Workshop on the Algorithmic Foundations of Robotics
     when:

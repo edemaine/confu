@@ -18,8 +18,41 @@ editions:
     links:
       - type: website
         url: http://www.cb.uu.se/~dgci2000/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-44438-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-44438-1/1
+        label: Proceedings front matter
     notes:
       - LNCS.  Extended versions of about 15 selected papers will be published in a special issue of Pattern Recognition Letters.
+    committees:
+      program:
+        - name: Yves Bertrand
+        - name: Alberto Del Lungo
+        - name: Ulrich Eckhardt
+        - name: Christophe Fiorio
+        - name: Richard W. Hall
+        - name: T. Yung Kong
+        - name: Vladimir Kovalevsky
+        - name: Walter Kropatsch
+        - name: Attila Kuba
+        - name: Ŕemy Malgouyres
+        - name: Serge Miguet
+        - name: Ingemar Ragnemalm
+        - name: Gabor Szekely
+        - name: Mohamed Tajine
+    counts:
+      submissions:
+        overall:
+          submitted: 62
+          accepted: 40
+        acceptedAs:
+          oral: 28
+          poster: 12
+    plenary:
+      - name: Pieter Jonker
+      - name: Pierre Soille
+      - name: Jayaram K. Udupa
   2005:
     title: 12th International Conference on Discrete Geometry for Computer Imagery
     deadlines:
@@ -39,11 +72,56 @@ editions:
     links:
       - type: website
         url: http://www.sic.sp2mi.univ-poitiers.fr/dgci/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b135490
+      - type: source
+        url: https://iapr.org/docs/newsletters/2005-Vol-27-No-3.pdf
+        label: IAPR conference report
+      - type: source
+        url: https://link.springer.com/content/pdf/10.1007/b135490.pdf
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Reneta Barneva
+        - name: Gilles Bertrand
+        - name: Valentin E. Brimkov
+        - name: David Coeurjolly
+        - name: Michel Couprie
+        - name: Leila De Floriani
+        - name: Isabelle Debled-Rennesson
+        - name: Ulrich Eckhardt
+        - name: Oscar Figueiredo
+        - name: Christophe Fiorio
+        - name: Atsushi Imiya
+        - name: Pieter Jonker
+        - name: Ron Kimmel
+        - name: Nahum Kiryati
+        - name: Christer O. Kiselman
+        - name: Walter G. Kropatsch
+        - name: Jacques-Olivier Lachaud
+        - name: Gregoire Malandain
+        - name: Remy Malgouyres
+        - name: Serge Miguet
+        - name: Ingela Nystr̈om
+        - name: Klette Reinh
+        - name: Pierre Soille
+        - name: Edouard Thiel
+    counts:
+      submissions:
+        overall:
+          submitted: 53
+          accepted: 36
+        acceptedAs:
+          oral: 22
+          poster: 14
   2006:
     title: 13th International Conference on Discrete Geometry for Computer Imagery
     deadlines:
       - milestone: submission
-        at: 2006-04-03
+        at: 2006-04-10
+        previous:
+          - at: 2006-04-03
+            reason: extended
       - milestone: notification
         at: 2006-06-03
       - milestone: camera-ready
@@ -55,6 +133,51 @@ editions:
     links:
       - type: website
         url: http://www.inf.u-szeged.hu/dgci/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11907350
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-47652-8/1
+        label: Proceedings front matter
+      - type: source
+        url: https://projet.liris.cnrs.fr/tc18/archived_news.html
+        label: IAPR conference announcements
+    committees:
+      program:
+        - name: Reneta Barneva
+        - name: Gilles Bertrand
+        - name: Valentin E. Brimkov
+        - name: David Coeurjolly
+        - name: Michel Couprie
+        - name: Leila De Floriani
+        - name: Isabelle Debled-Rennesson
+        - name: Ulrich Eckhardt
+        - name: Oscar Figueiredo
+        - name: Christophe Fiorio
+        - name: Atsushi Imiya
+        - name: Pieter Jonker
+        - name: Ron Kimmel
+        - name: Christer O. Kiselman
+        - name: Reinhard Klette
+        - name: Walter G. Kropatsch
+        - name: Jacques-Olivier Lachaud
+        - name: Gregoire Malandain
+        - name: Remy Malgouyres
+        - name: Serge Miguet
+        - name: Ingela Nystr̈om
+        - name: Pierre Soille
+        - name: Edouard Thiel
+    counts:
+      submissions:
+        overall:
+          submitted: 99
+          accepted: 55
+        acceptedAs:
+          oral: 28
+          poster: 27
+    plenary:
+      - name: Jean-Marc Chassery
+      - name: T. Yung Kong
+      - name: László Lovász
   2008:
     title: 14th International Conference on Discrete Geometry for Computer Imagery
     deadlines:
@@ -69,6 +192,11 @@ editions:
     links:
       - type: website
         url: http://liris.cnrs.fr/dgci2008
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-79126-3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-79126-3/1
+        label: Proceedings front matter
     committees:
       organizing:
         - name: David Coeurjolly
@@ -88,3 +216,760 @@ editions:
         - name: Annick Montanvert
         - name: Kálmán Palágyi
         - name: Stina Svensson
+      program:
+        - name: Reneta Barneva
+        - name: Gilles Bertrand
+        - name: Isabelle Debled-Rennesson
+        - name: Atsushi Imiya
+        - name: Pieter Jonker
+        - name: Walter G. Kropatsch
+        - name: Jacques-Olivier Lachaud
+        - name: Remy Malgouyres
+        - name: Ingela Nystr̈om
+        - name: Pierre Soille
+        - name: Edouard Thiel
+        - name: Alain Daurat
+        - name: Peter Veelaert
+        - name: Alexandru Telea
+    counts:
+      submissions:
+        acceptedAs:
+          oral: 23
+          poster: 22
+        overall:
+          submitted: 76
+          accepted: 45
+    plenary:
+      - name: Dinesh Manocha
+      - name: Ullrich Köthe
+      - name: Jean-Pierre Reveilles
+  1991:
+    title: 1st Conference on Discrete Geometry for Computer Imagery
+    location: Strasbourg, France
+    links:
+      - type: source
+        url: https://tc18.liris.cnrs.fr/events.html
+        label: IAPR conference history
+      - type: source
+        url: https://csmr2012.sed.hu/~dgci/previous_editions.html
+        label: Historical dates
+    when:
+      start: 1991-09-26
+      end: 1991-09-27
+  1992:
+    title: 2nd Conference on Discrete Geometry for Computer Imagery
+    location: Grenoble, France
+    links:
+      - type: source
+        url: https://tc18.liris.cnrs.fr/events.html
+        label: IAPR conference history
+      - type: source
+        url: https://csmr2012.sed.hu/~dgci/previous_editions.html
+        label: Historical dates
+    when:
+      start: 1992-09-17
+      end: 1992-09-18
+  1993:
+    title: 3rd Conference on Discrete Geometry for Computer Imagery
+    location: Strasbourg, France
+    when:
+      start: 1993-09-20
+      end: 1993-09-21
+    links:
+      - type: source
+        url: https://tc18.liris.cnrs.fr/events.html
+        label: IAPR conference history
+      - type: source
+        url: https://csmr2012.sed.hu/~dgci/previous_editions.html
+        label: Historical dates
+  1994:
+    title: 4th Conference on Discrete Geometry for Computer Imagery
+    location: Grenoble, France
+    links:
+      - type: source
+        url: https://tc18.liris.cnrs.fr/events.html
+        label: IAPR conference history
+      - type: source
+        url: https://jacquesolivierlachaud.github.io/publication/lachaud-94/lachaud-94.pdf
+        label: Proceedings cover and dates
+    when:
+      start: 1994-09-19
+      end: 1994-09-21
+  1995:
+    title: 5th Conference on Discrete Geometry for Computer Imagery
+    location: Clermont-Ferrand, France
+    when:
+      start: 1995-09-25
+      end: 1995-09-27
+    links:
+      - type: source
+        url: https://tc18.liris.cnrs.fr/events.html
+        label: IAPR conference history
+      - type: source
+        url: https://csmr2012.sed.hu/~dgci/previous_editions.html
+        label: Historical dates
+  1996:
+    title: 6th International Workshop on Discrete Geometry for Computer Imagery
+    location: Lyon, France
+    when:
+      start: 1996-11-13
+      end: 1996-11-15
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-62005-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-49595-6/1
+        label: Proceedings front matter
+      - type: source
+        url: https://link.springer.com/conference/dgci
+        label: Publisher’s edition index
+    committees:
+      program:
+        - name: Jean-Marc Chassery
+        - name: L6o Dorst
+        - name: Jean Fran$on
+        - name: Vladimir Kovalevsky
+        - name: Walter Kropatsch
+        - name: R6my Malgouyres
+        - name: Michel M6riaux
+        - name: Jean-Pierre R6veill6s
+        - name: Denis Richard
+        - name: Gabriella Sanniti di Baja
+        - name: Gabor Szekely
+        - name: Steven Tanimoto
+        - name: Patrick Wang
+    counts:
+      submissions:
+        overall:
+          submitted: 41
+          accepted: 25
+  1997:
+    title: 7th International Workshop on Discrete Geometry for Computer Imagery
+    location: Montpellier, France
+    when:
+      start: 1997-12-03
+      end: 1997-12-05
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/BFb0024825
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-69660-5/1
+        label: Proceedings front matter
+      - type: source
+        url: https://link.springer.com/conference/dgci
+        label: Publisher’s edition index
+    committees:
+      program:
+        - name: Y. Bertrand
+        - name: G. Borgefors
+        - name: J.-M. Chassery
+        - name: U. Eckhardt
+        - name: J. Fran~on
+        - name: A. Kanfman
+        - name: V. Kovalevsky
+        - name: W. Kropatsch
+        - name: R. Malgouyres
+        - name: M. M~riaux
+        - name: S. Miguet
+        - name: A. Montanvert
+        - name: J.-P. R~veill~s
+        - name: D. Richard
+        - name: G. Sanniti di Baja
+        - name: G. Szekely
+        - name: S. Ub~da
+        - name: M. Tajine
+        - name: S. Tanimoto
+        - name: P. Wang
+    counts:
+      submissions:
+        breakdown:
+          - label: Chapters listed in the proceedings
+            count: 20
+  1999:
+    title: 8th International Conference on Discrete Geometry for Computer Imagery
+    location: Marne-la-Vallée, France
+    when:
+      start: 1999-03-17
+      end: 1999-03-19
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-49126-0
+      - type: source
+        url: https://link.springer.com/content/pdf/10.1007/3-540-49126-0.pdf
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: D. Arquès
+        - name: Y. Bertrand
+        - name: G. Borgefors
+        - name: A. Del Lungo
+        - name: U. Eckhardt
+        - name: C. Fiorio
+        - name: T.Y. Kong
+        - name: V. Kovalevsky
+        - name: W. Kropatsch
+        - name: R. Malgouyres
+        - name: S. Miguet
+        - name: G. Sanniti di Baja
+        - name: G. Szekely
+        - name: M. Tajine
+        - name: P. Wang
+    counts:
+      submissions:
+        overall:
+          submitted: 41
+          accepted: 31
+        acceptedAs:
+          oral: 24
+          poster: 7
+  2002:
+    title: 10th International Conference on Discrete Geometry for Computer Imagery
+    location: Bordeaux, France
+    when:
+      start: 2002-04-03
+      end: 2002-04-05
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-45986-3
+      - type: source
+        url: https://link.springer.com/content/pdf/10.1007/3-540-45986-3.pdf
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: E. Andres
+        - name: A. Del Lungo
+        - name: U. Eckhardt
+        - name: C. Fiorio
+        - name: R.W. Hall
+        - name: T.Y. Kong
+        - name: W. Kropatsch
+        - name: A. Kuba
+        - name: J.O. Lachaud
+        - name: R. Malgouyres
+        - name: S. Miguet
+        - name: I. Ragnemalm
+        - name: P. Soille
+        - name: G. Szekely
+    counts:
+      submissions:
+        overall:
+          submitted: 67
+          accepted: 35
+        acceptedAs:
+          oral: 22
+          poster: 13
+  2003:
+    title: 11th International Conference on Discrete Geometry for Computer Imagery
+    location: Naples, Italy
+    when:
+      start: 2003-11-19
+      end: 2003-11-21
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b94107
+      - type: source
+        url: https://link.springer.com/content/pdf/10.1007/b94107.pdf
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Eric Andrès
+        - name: Bidyut Baran Chaudhuri
+        - name: Michel Couprie
+        - name: Leila De Floriani
+        - name: Ulrich Eckhardt
+        - name: Bianca Falcidieno
+        - name: Christophe Fiorio
+        - name: Richard W. Hall
+        - name: Atsushi Imiya
+        - name: Pieter Jonker
+        - name: Ron Kimmel
+        - name: Nahum Kiryati
+        - name: Christer O. Kiselman
+        - name: Reinhard Klette
+        - name: Walter Kropatsch
+        - name: Jacques-Olivier Lachaud
+        - name: Gregoire Malandain
+        - name: Ŕemy Malgouyres
+        - name: Serge Miguet
+        - name: Punam K. Saha
+        - name: Pierre Soille
+        - name: Edouard Thiel
+        - name: Jayaram K. Udupa
+    counts:
+      submissions:
+        overall:
+          submitted: 68
+          accepted: 49
+        acceptedAs:
+          oral: 23
+          poster: 26
+  2009:
+    title: 15th International Conference on Discrete Geometry for Computer Imagery
+    location: Montréal, Québec, Canada
+    when:
+      start: 2009-09-30
+      end: 2009-10-02
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-04397-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-04397-0/1
+        label: Proceedings front matter
+      - type: source
+        url: https://projet.liris.cnrs.fr/tc18/archived_news.html
+        label: IAPR submission-extension announcement
+    committees:
+      program:
+        - name: Reneta Barneva
+        - name: Michel Couprie
+        - name: Isabelle Debled-Rennesson
+        - name: Alain Daurat
+        - name: Christophe Fiorio
+        - name: Pieter Jonker
+        - name: Jacques-Olivier Lachaud
+        - name: Christer O. Kiselman
+        - name: Walter G. Kropatsch
+        - name: Rémy Malgouyres
+        - name: Renzo Pinzani
+        - name: Pierre Soille
+        - name: Edouard Thiel
+        - name: Peter Veelaert
+    counts:
+      submissions:
+        overall:
+          submitted: 61
+          accepted: 42
+        acceptedAs:
+          oral: 21
+          poster: 21
+    deadlines:
+      - milestone: submission
+        at: 2009-04-08
+        deliverable: paper
+        notes:
+          - Extended deadline
+  2011:
+    title: 16th International Conference on Discrete Geometry for Computer Imagery
+    location: Nancy, France
+    when:
+      start: 2011-04-06
+      end: 2011-04-08
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-19867-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-19867-0/1
+        label: Proceedings front matter
+      - type: website
+        url: https://iapr.org/archives/dgci2011/index.php.html
+      - type: program
+        url: https://iapr.org/archives/dgci2011/program.php.html
+    committees:
+      program:
+        - name: Renata Barneva
+        - name: Achille Braquelaire
+        - name: Michel Couprie
+        - name: Christophe Fiorio
+        - name: Leila De Floriani
+        - name: Atsushi Imiya
+        - name: Pieter Jonker
+        - name: Christer Kiselman
+        - name: Walter Kropatsch
+        - name: Jacques-Olivier Lachaud
+        - name: Ŕemy Malgouyres
+        - name: Renzo Pinzani
+        - name: Robin Strand
+        - name: Edouard Thiel
+        - name: Peter Veelaert
+    counts:
+      submissions:
+        overall:
+          submitted: 70
+          accepted: 40
+        acceptedAs:
+          oral: 20
+          poster: 20
+    deadlines:
+      - milestone: submission
+        at: 2010-09-19
+        deliverable: paper
+        previous:
+          - at: 2010-09-06
+            reason: extended
+      - milestone: notification
+        at: 2010-12-06
+      - milestone: camera-ready
+        at: 2011-01-06
+      - milestone: submission
+        at: 2011-01-31
+        deliverable: demonstration proposal
+      - milestone: notification
+        at: 2011-02-10
+        deliverable: demonstration proposal
+  2013:
+    title: 17th International Conference on Discrete Geometry for Computer Imagery
+    location: Seville, Spain
+    when:
+      start: 2013-03-20
+      end: 2013-03-22
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-37067-0
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-37067-0/1
+        label: Proceedings front matter
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg01779.html
+    committees:
+      program:
+        - name: Reneta Barneva
+        - name: K. Joost Batenburg
+        - name: Isabelle Bloch
+        - name: Sara Brunetti
+        - name: Michel Couprie
+        - name: Guillaume Damiand
+        - name: Laurent Fuchs
+        - name: Atsushi Imiya
+        - name: Christer Kiselman
+        - name: Walter Kropatsch
+        - name: Jacques-Olivier Lachaud
+        - name: Ŕemy Malgouyres
+        - name: Peer Stelldinger
+        - name: Robin Strand
+        - name: Edouard Thiel
+        - name: Peter Veelaert
+    counts:
+      submissions:
+        overall:
+          submitted: 56
+          accepted: 34
+        acceptedAs:
+          oral: 22
+          poster: 12
+    plenary:
+      - name: Herbert Edelsbrunner
+      - name: Francisco Escolano
+      - name: Konrad Polthier
+    deadlines:
+      - milestone: submission
+        at: 2012-07-02
+        deliverable: paper
+      - milestone: notification
+        at: 2012-11-05
+      - milestone: camera-ready
+        at: 2012-12-05
+  2014:
+    title: 18th International Conference on Discrete Geometry for Computer Imagery
+    location: Siena, Italy
+    when:
+      start: 2014-09-10
+      end: 2014-09-12
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-09955-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-09955-2/1
+        label: Proceedings front matter
+      - type: source
+        url: https://tc18.org/newsletters/newsletterJan2014.html
+        label: Important dates
+    committees:
+      program:
+        - name: Joost Batenburg
+        - name: Gilles Bertrand
+        - name: Isabelle Bloch
+        - name: Sara Brunetti
+        - name: Michel Couprie
+        - name: Guillaume Damiand
+        - name: Laurent Fuchs
+        - name: Yan Gerard
+        - name: Rocio Gonzalez-Diaz
+        - name: Yukiko Kenmochi
+        - name: Bertrandt Kerautret
+        - name: Christer Kiselman
+        - name: Walter Kropatsch
+        - name: Jacques-Olivier Lachaud
+        - name: Gäelle Largeteau-Skapin
+        - name: Ŕemy Malgouyres
+        - name: Nicolas Normand
+        - name: Xavier Proveņcal
+        - name: Robin Strand
+        - name: Imants Svalbe
+        - name: Edouard Thiel
+        - name: Peter Veelaert
+    counts:
+      submissions:
+        overall:
+          accepted: 34
+        breakdown:
+          - label: Submissions (approximately)
+            count: 60
+    deadlines:
+      - milestone: submission-registration
+        at: 2014-02-06
+        deliverable: abstract
+      - milestone: submission
+        at: 2014-02-20
+        deliverable: paper
+      - milestone: notification
+        at: 2014-05-01
+  2016:
+    title: 19th International Conference on Discrete Geometry for Computer Imagery
+    location: Nantes, France
+    when:
+      start: 2016-04-18
+      end: 2016-04-20
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-32360-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-32360-2/1
+        label: Proceedings front matter
+      - type: source
+        url: https://polytech.univ-nantes.fr/fr/une-ecole-sur-2-campus/actualites/75-participants-venus-de-14-pays-se-sont-reunis-autour-des-themes-de-la-geometrie-discrete
+        label: Host university’s conference report
+      - type: source
+        url: https://projet.liris.cnrs.fr/tc18/archived_news.html
+        label: IAPR call for papers announcement
+    committees:
+      program:
+        - name: Joost Batenburg
+        - name: Valerie Berthé
+        - name: Gilles Bertrand
+        - name: Isabelle Bloch
+        - name: Sara Brunetti
+        - name: Michel Couprie
+        - name: Guillaume Damiand
+        - name: Laurent Fuchs
+        - name: Yan Gerard
+        - name: Rocio Gonzalez-Diaz
+        - name: Yukiko Kenmochi
+        - name: Bertrand Kerautret
+        - name: Christer Kiselman
+        - name: Walter Kropatsch
+        - name: Xavier Provençal
+        - name: Robin Strand
+        - name: Imants Svalbe
+        - name: Edouard Thiel
+    counts:
+      registrations:
+        total: 75
+      submissions:
+        overall:
+          submitted: 51
+          accepted: 32
+        acceptedAs:
+          oral: 22
+          poster: 10
+    plenary:
+      - name: Matthias Beck
+      - name: Hugues Talbot
+      - name: Jacques-Olivier Lachaud
+    deadlines:
+      - milestone: submission-registration
+        at: 2015-10-11
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-10-18
+        deliverable: paper
+  2017:
+    title: 20th International Conference on Discrete Geometry for Computer Imagery
+    location: Vienna, Austria
+    when:
+      start: 2017-09-19
+      end: 2017-09-21
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-66272-5
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-66272-5/1
+        label: Proceedings front matter
+      - type: website
+        url: https://dgci2017.prip.tuwien.ac.at/
+      - type: source
+        url: https://dgci2017.prip.tuwien.ac.at/dates.html
+        label: Important dates
+      - type: program
+        url: https://dgci2017.prip.tuwien.ac.at/program_final.pdf
+      - type: source
+        url: https://dgci2017.prip.tuwien.ac.at/committees.html
+        label: Conference committees
+    committees:
+      program:
+        - name: Joost K. Batenburg
+        - name: Isabelle Bloch
+        - name: Srecko Brlek
+        - name: Sara Brunetti
+        - name: Michel Couprie
+        - name: Guillaume Damiand
+        - name: Yan Gerard
+        - name: Rocio Gonzalez-Diaz
+        - name: Yukiko Kenmochi
+        - name: Bertrand Kerautret
+        - name: Christer Kiselman
+        - name: Jacques-Olivier Lachaud
+        - name: Pawel Pilarczyk
+        - name: Xavier Provençal
+        - name: Gabriella Sanniti di Baja
+        - name: Robin Strand
+        - name: Imants Svalbe
+      organizing:
+        - name: Walter G. Kropatsch
+          role: co-chair
+        - name: Ines Janusch
+          role: co-chair
+        - name: Nicole M. Artner
+          role: co-chair
+        - name: David Coeurjolly
+          role: co-chair
+    counts:
+      submissions:
+        overall:
+          submitted: 36
+          accepted: 28
+        acceptedAs:
+          oral: 18
+          poster: 10
+    deadlines:
+      - milestone: submission-registration
+        at: 2017-03-08T23:59:00Z
+        deliverable: abstract
+        previous:
+          - at: 2017-02-14
+            reason: extended
+      - milestone: submission
+        at: 2017-03-22T23:59:00Z
+        deliverable: paper
+        previous:
+          - at: 2017-03-01
+            reason: extended
+      - milestone: notification
+        at: 2017-04-28T23:59:00Z
+        id: preliminary
+        label: Preliminary author notification
+      - milestone: submission
+        at: 2017-05-11T23:59:00Z
+        deliverable: rebuttal
+      - milestone: notification
+        at: 2017-06-01T23:59:00Z
+      - milestone: camera-ready
+        at: 2017-06-30T23:59:00Z
+      - milestone: registration
+        at: 2017-06-30T23:59:00Z
+        tier: early
+      - milestone: registration
+        at: 2017-08-30T23:59:00Z
+        tier: late
+  2019:
+    title: 21st International Conference on Discrete Geometry for Computer Imagery
+    location: Marne-la-Vallée, France
+    when:
+      start: 2019-03-26
+      end: 2019-03-28
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-14085-4
+      - type: website
+        url: https://iapr.org/archives/dgci2019/
+      - type: source
+        url: https://tc18.org/dgci/report_dgci2019.pdf
+        label: Conference report
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-030-14085-4/1
+        label: Proceedings front matter
+      - type: source
+        url: https://iapr.org/archives/dgci2019/resource/page/id/1.html
+        label: Important dates
+    relationships:
+      - type: merged-into
+        series: DGMM
+        edition: 2021
+        label: First joint conference with ISMM
+    counts:
+      submissions:
+        overall:
+          submitted: 50
+          accepted: 38
+      registrations:
+        total: 92
+    committees:
+      program:
+        - name: Éric Andrès
+        - name: Partha Bhowmick
+        - name: Isabelle Bloch
+        - name: Srečko Brlek
+        - name: Sara Brunetti
+        - name: Guillaume Damiand
+        - name: Rocio Gonzalez-Diaz
+        - name: Yan Gérard
+        - name: Thierry Géraud
+        - name: Atsushi Imiya
+        - name: Bertrand Kerautret
+        - name: Reinhard Klette
+        - name: Walter G. Kropatsch
+        - name: Jacques-Olivier Lachaud
+        - name: Loïc Mazo
+        - name: Laurent Najman
+        - name: Nicolas Passat
+        - name: Pawel Pilarczyk
+        - name: Gabriella Sanniti di Baja
+        - name: Isabelle Sivignon
+        - name: Robin Strand
+        - name: Akihiro Sugimoto
+        - name: Imants Svalbe
+        - name: Michael H. F. Wilkinson
+      organizing:
+        - name: Michel Couprie
+          role: co-chair
+        - name: Jean Cousty
+          role: co-chair
+        - name: Yukiko Kenmochi
+          role: co-chair
+        - name: Nabil Mustafa
+          role: co-chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2018-10-01T23:59:00Z
+        previous:
+          - at: 2018-09-23T23:59:00Z
+            reason: extended
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-10-10T23:59:00Z
+        previous:
+          - at: 2018-10-01T23:59:00Z
+            reason: extended
+        deliverable: paper
+      - milestone: notification
+        at: 2018-11-23
+        previous:
+          - at: 2018-11-16
+            reason: extended
+        id: preliminary
+        label: Preliminary author notification
+      - milestone: submission
+        at: 2018-12-02T23:59:00Z
+        previous:
+          - at: 2018-11-25T23:59:00Z
+            reason: extended
+        deliverable: rebuttal
+      - milestone: notification
+        at: 2018-12-14
+        previous:
+          - at: 2018-12-07
+            reason: extended
+      - milestone: camera-ready
+        at: 2019-01-08T23:59:00Z
+      - milestone: registration
+        at: 2019-01-31
+        tier: early
+      - milestone: registration
+        at: 2019-03-12
+        previous:
+          - at: 2019-02-24
+            reason: extended
+        tier: late
+    plenary:
+      - name: Alexandre Xavier Falcão
+      - name: Longin Jan Latecki
+      - name: János Pach
