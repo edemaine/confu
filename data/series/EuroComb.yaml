@@ -165,6 +165,15 @@ editions:
       - type: proceedings
         url: https://www.sciencedirect.com/journal/electronic-notes-in-discrete-mathematics/vol/34/suppl/C
         label: Proceedings, volume 34
+      - type: source
+        url: https://web.archive.org/web/20090416021434id_/http://eurocomb09.labri.fr/pmwiki/pmwiki.php/Main/Dates
+        label: Archived revised important dates
+      - type: cfp
+        url: https://web.archive.org/web/20090415065543id_/http://eurocomb09.labri.fr/pmwiki/pmwiki.php/Main/CFP
+        label: Archived call for papers
+      - type: source
+        url: https://web.archive.org/web/20090414194211id_/http://eurocomb09.labri.fr/pmwiki/pmwiki.php/Main/Submission
+        label: Archived submission and financial support information
     committees:
       program:
         - name: Robert Cori
@@ -232,14 +241,37 @@ editions:
         - name: André Raspaud
           affiliation: Univ. of Bordeaux
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2009-03-16
+        deliverable: extended abstract
+      - milestone: submission
+        at: 2009-03-16
+        deliverable: European Prize in Combinatorics application
+      - milestone: submission
+        at: 2009-03-16
+        deliverable: financial support application
+      - milestone: notification
+        at: 2009-04-24
+        deliverable: extended abstract
+        previous:
+          - at: 2009-04-20
+            reason: rescheduled
+      - milestone: submission
+        at: 2009-05-29
+        deliverable: poster
+      - milestone: registration
+        at: 2009-05-29
+        tier: early
+      - milestone: registration
+        at: 2009-06-29
+        tier: regular
   2011:
     title: 6th European Conference on Combinatorics, Graph Theory and Applications
     when:
       start: 2011-08-29
       end: 2011-09-02
     location: Budapest, Hungary
-    notes:
-      - The program committee list is partial.
     links:
       - type: proceedings
         url: https://www.sciencedirect.com/journal/electronic-notes-in-discrete-mathematics/vol/38/suppl/C
@@ -249,6 +281,23 @@ editions:
       - type: source
         url: https://webhost.services.iit.cnr.it/staff/marco.pellegrini/activities.html
         label: Program committee service
+      - type: website
+        url: https://web.archive.org/web/20110507063132id_/http://www.renyi.hu:80/conferences/ec11/
+      - type: source
+        url: https://web.archive.org/web/20110508033554id_/http://www.renyi.hu/conferences/ec11/dates.html
+        label: Archived important dates
+      - type: cfp
+        url: https://web.archive.org/web/20110506005025id_/http://www.renyi.hu/conferences/ec11/submission.html
+        label: Archived submission and publication instructions
+      - type: cfp
+        url: https://web.archive.org/web/20110506004942id_/http://www.renyi.hu/conferences/ec11/poster.html
+        label: Archived call for posters
+      - type: source
+        url: https://web.archive.org/web/20110521221515id_/http://www.renyi.hu/conferences/ec11/hotels.html
+        label: Archived hotel information
+      - type: source
+        url: https://web.archive.org/web/20110506004919id_/http://www.renyi.hu/conferences/ec11/comittees.html
+        label: Archived program committee
     counts:
       submissions:
         overall:
@@ -256,7 +305,89 @@ editions:
           accepted: 135
     committees:
       program:
+        - name: Dimitris Achlioptas
+          affiliation: Santa Cruz
+        - name: Stefan Felsner
+          affiliation: Berlin
+        - name: Zoltán Füredi
+          affiliation: Urbana-Champaign
+        - name: András Gyárfás
+          affiliation: Budapest
+        - name: Ervin Győri
+          affiliation: Budapest
+          role: chair
+        - name: Penny Haxell
+          affiliation: Waterloo
+        - name: Michał Karoński
+          affiliation: Poznań
+        - name: Michael Krivelevich
+          affiliation: Tel Aviv
+        - name: Martin Loebl
+          affiliation: Prague
+        - name: Bojan Mohar
+          affiliation: Vancouver
+        - name: Dhruv Mubayi
+          affiliation: Chicago
+        - name: Jaroslav Nešetřil
+          affiliation: Prague
+          role: chair
+        - name: Patrice Ossona de Mendez
+          affiliation: Paris
+        - name: János Pach
+          affiliation: Lausanne
         - name: Marco Pellegrini
+          affiliation: Pisa
+        - name: Andre Raspaud
+          affiliation: Bordeaux
+        - name: Attila Sali
+          affiliation: Budapest
+        - name: Alex Scott
+          affiliation: Oxford
+        - name: Oriol Serra
+          affiliation: Barcelona
+        - name: Éric Sopena
+          affiliation: Bordeaux
+        - name: Benny Sudakov
+          affiliation: Los Angeles
+        - name: Tamás Szőnyi
+          affiliation: Budapest
+        - name: Andrew Thomason
+          affiliation: Cambridge
+        - name: Carsten Thomassen
+          affiliation: Lyngby
+        - name: Stéphan Thomassé
+          affiliation: Montpellier
+        - name: Xuding Zhu
+          affiliation: Taiwan
+    deadlines:
+      - milestone: submission
+        at: 2011-03-15
+        deliverable: extended abstract
+      - milestone: submission
+        at: 2011-03-15
+        deliverable: European Prize in Combinatorics application
+      - milestone: notification
+        at: 2011-04-30
+        deliverable: extended abstract
+      - milestone: camera-ready
+        at: 2011-05-20
+        deliverable: extended abstract
+      - milestone: submission
+        at: 2011-05-31
+        deliverable: poster abstract
+      - milestone: registration
+        at: 2011-05-31
+        tier: early
+      - milestone: notification
+        at: 2011-06-07
+        deliverable: poster abstract
+      - milestone: registration
+        at: 2011-06-30
+        tier: regular
+      - milestone: hotel
+        at: 2011-07-01
+        notes:
+          - Participating hotels did not guarantee availability after this date.
   2013:
     title: 7th European Conference on Combinatorics, Graph Theory and Applications
     when:
@@ -301,6 +432,9 @@ editions:
       - type: proceedings
         url: https://eurocomb2015.w.uib.no/list-of-accepted-papers/
         label: Accepted abstracts and proceedings
+      - type: source
+        url: https://eurocomb2015.w.uib.no/location/
+        label: Registration and accommodation
     counts:
       submissions:
         overall:
@@ -365,6 +499,16 @@ editions:
         - name: Torstein Strømme
         - name: Jan Arne Telle
           role: cochair
+    deadlines:
+      - milestone: registration
+        at: 2015-06-30
+        tier: early
+      - milestone: hotel
+        at: 2015-07-01
+        label: Steens Hotel room block
+      - milestone: hotel
+        at: 2015-07-30
+        label: Park Hotel room block
   2017:
     title: 9th European Conference on Combinatorics, Graph Theory and Applications
     when:

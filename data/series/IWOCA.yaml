@@ -120,9 +120,54 @@ editions:
       - type: source
         url: https://www.math.auckland.ac.nz/~eloz002/cmsa/OldLetters/cmsa-newsletter4.html
         label: Workshop dates
+      - type: cfp
+        url: https://web.archive.org/web/20001102015744id_/http://www.cs.newcastle.edu.au/~awoca2000/data.html
+        label: Archived important dates
     when:
       start: 2000-07-29
       end: 2000-08-01
+    deadlines:
+      - milestone: submission
+        at: 2000-05-15
+        deliverable: paper
+        previous:
+          - at: 2000-04-15
+            reason: extended
+      - milestone: notification
+        at: 2000-05-21
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2000-06-21
+        deliverable: paper
+    committees:
+      program:
+        - name: Mirka Miller
+          affiliation: The University of Newcastle, Australia
+          role: chair
+        - name: Edy Tri Baskoro
+          affiliation: ITB Bandung, Indonesia
+        - name: Francois Bertault
+          affiliation: The University of Newcastle, Australia
+        - name: Ljiljana Brankovic
+          affiliation: The University of Newcastle, Australia
+        - name: Peter Eades
+          affiliation: The University of Newcastle, Australia
+        - name: Leszek Gasieniec
+          affiliation: University of Liverpool, UK
+        - name: Thierry Lecroq
+          affiliation: University of Rouen, France
+        - name: Paul Manuel
+          affiliation: Applied Science University, Jordan
+        - name: Tomasz Radzik
+          affiliation: King's College London, UK
+        - name: Rajeev Raman
+          affiliation: King's College London, UK
+        - name: Jamie Simpson
+          affiliation: Curtin University of Technology, Australia
+        - name: Jozef Siran
+          affiliation: Slovak Technical University, Slovakia
+        - name: Bill Smyth
+          affiliation: McMaster University, Canada
   2001:
     location: Bandung, Indonesia
     acronym: AWOCA
@@ -134,9 +179,30 @@ editions:
       - type: source
         url: https://www-igm.univ-mlv.fr/~lecroq/cv.pdf
         label: Workshop dates
+      - type: cfp
+        url: https://web.archive.org/web/20010602121220id_/http://www.math.itb.ac.id/~awoca/date.htm
+        label: Archived important dates
+      - type: source
+        url: https://web.archive.org/web/20010602133758id_/http://www.math.itb.ac.id/~awoca/regist.htm
+        label: Archived registration information
     when:
       start: 2001-07-14
       end: 2001-07-17
+    deadlines:
+      - milestone: submission
+        at: 2001-04-30
+        deliverable: paper
+      - milestone: notification
+        at: 2001-05-30
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2001-06-15
+        deliverable: paper
+      - milestone: registration
+        at: 2001-04-30
+        tier: early
+        notes:
+          - The reduced fee applied before April 30.
   2002:
     location: Kingfisher Bay Resort, K’gari (Fraser Island), Queensland, Australia
     acronym: AWOCA
@@ -174,9 +240,71 @@ editions:
       - type: source
         url: https://ho4out7of9.execute-api.eu-west-1.amazonaws.com/prod/sites/default/files/cv/en/350980.pdf
         label: Workshop dates
+      - type: cfp
+        url: https://web.archive.org/web/20030521054509id_/http://theory.snu.ac.kr/awoca2003/submission.html
+        label: Archived submission instructions
+      - type: source
+        url: https://web.archive.org/web/20030521054207id_/http://theory.snu.ac.kr/awoca2003/committee.html
+        label: Archived committees and invited speakers
     when:
       start: 2003-07-13
       end: 2003-07-16
+    deadlines:
+      - milestone: submission
+        at: 2003-04-28
+        deliverable: paper
+        previous:
+          - at: 2003-04-21
+            reason: extended
+      - milestone: notification
+        at: 2003-05-26
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2003-06-23
+        deliverable: paper
+    committees:
+      program:
+        - name: Kunsoo Park
+          affiliation: Seoul National University, Korea
+          role: chair
+        - name: Mirka Miller
+          affiliation: The University of Newcastle, Australia
+          role: co-chair
+        - name: Edy Tri Baskoro
+          affiliation: ITB, Indonesia
+        - name: Jik Hyun Chang
+          affiliation: Sogang University, Korea
+        - name: Hwan-Gue Cho
+          affiliation: Pusan National University, Korea
+        - name: Costas Iliopoulos
+          affiliation: King's College London, United Kingdom
+        - name: Andrei Kelarev
+          affiliation: University of Tasmania, Australia
+        - name: Abdollah Khodkar
+          affiliation: University of Queensland, Australia
+        - name: Thierry Lecroq
+          affiliation: University of Rouen, France
+        - name: Sang-Ho Lee
+          affiliation: Ewha Womans University, Korea
+        - name: Anna Llado
+          affiliation: UPC Barcelona, Spain
+        - name: Jamie Simpson
+          affiliation: Curtin University, Australia
+        - name: Jozef Siran
+          affiliation: Slovak Technical University, Slovakia
+        - name: Bill Smyth
+          affiliation: McMaster University, Canada
+        - name: Thanasis Tsakalidis
+          affiliation: University of Patras, Greece
+      organizing:
+        - name: Kunsoo Park
+          affiliation: Seoul National University
+        - name: Dong Kyue Kim
+          affiliation: Pusan National University
+        - name: Sung-Ryul Kim
+          affiliation: Konkuk University
+        - name: Inbok Lee
+          affiliation: Seoul National University
   2004:
     location: Ballina, New South Wales, Australia
     acronym: AWOCA
@@ -336,6 +464,12 @@ editions:
       - type: source
         url: https://www.austms.org.au/wp-content/uploads/Gazette/2006/May06/news.pdf
         label: Workshop dates
+      - type: cfp
+        url: https://web.archive.org/web/20060907033418id_/http://ballarat.edu.au/conferences/awoca2006/index.html
+        label: Archived important dates
+      - type: source
+        url: https://web.archive.org/web/20060907033445id_/http://ballarat.edu.au/conferences/awoca2006/committee.html#cmtee
+        label: Archived program committee
     when:
       start: 2006-07-13
       end: 2006-07-19
@@ -345,6 +479,69 @@ editions:
         - name: Joe Ryan
         - name: Ian Roberts
         - name: Ian Wanless
+      program:
+        - name: Mirka Miller
+          affiliation: University of Ballarat, Australia
+          role: co-chair
+        - name: Bill Smyth
+          affiliation: McMaster University, Canada
+          role: co-chair
+        - name: Edy Tri Baskoro
+          affiliation: ITB, Indonesia
+        - name: Ljiljana Brankovic
+          affiliation: The University of Newcastle, Australia
+        - name: Francis Y.L. Chin
+          affiliation: Hong Kong University, Hong Kong
+        - name: Jackie Daykin
+          affiliation: Royal Holloway College, UK
+        - name: Graham Farr
+          affiliation: Monash University, Australia
+        - name: Sándor Fekete
+          affiliation: Technical University, Braunschweig, Germany
+        - name: Rob Irving
+          affiliation: Glasgow University, UK
+        - name: Andrei Kelarev
+          affiliation: University of Tasmania, Australia
+        - name: Arnfried Kemnitz
+          affiliation: Technical University, Braunschweig, Germany
+        - name: Thierry Lecroq
+          affiliation: University of Rouen, France
+        - name: Paulette Lieby
+          affiliation: NICTA, ANU, Australia
+        - name: Anna Llado
+          affiliation: UPC Barcelona, Spain
+        - name: Paul Manuel
+          affiliation: Kuwait University, Kuwait
+        - name: Prabhu Manyem
+          affiliation: University of Ballarat, Australia
+        - name: Laurent Mouchard
+          affiliation: University of Rouen, France
+        - name: Rajeev Raman
+          affiliation: University of Leicester, UK
+        - name: Ian Roberts
+          affiliation: Charles Darwin University, Australia
+        - name: Joe Ryan
+          affiliation: University of Ballarat, Australia
+        - name: Jamie Simpson
+          affiliation: Curtin University, Australia
+        - name: Jozef Širáň
+          affiliation: University of Auckland, New Zealand
+        - name: Kathleen Steinhöfel
+          affiliation: King's College London, UK
+        - name: Thanasis Tsakalidis
+          affiliation: University of Patras, Greece
+        - name: Ian Wanless
+          affiliation: Monash University, Australia
+    deadlines:
+      - milestone: submission
+        at: 2006-05-29
+        deliverable: paper
+      - milestone: notification
+        at: 2006-06-16
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2006-06-23
+        deliverable: paper
   2007:
     location: Newcastle, New South Wales, Australia
     links:

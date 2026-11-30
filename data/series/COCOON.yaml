@@ -18,6 +18,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-44733-7/1
         type: source
         label: Proceedings front matter
+      - type: program
+        url: https://anl.sjtu.edu.cn/cocoon2024/file/cocoon/1995-p.pdf
+        label: Conference program
     counts:
       submissions:
         overall:
@@ -64,11 +67,55 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-68461-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        url: https://cse.hkust.edu.hk/~golin/cocoon96.html
+        label: Program and organizing committees
+      - type: program
+        url: https://anl.sjtu.edu.cn/cocoon2024/file/cocoon/1996.pdf
+        label: Advance program and registration form
     counts:
       submissions:
         overall:
           submitted: 82
           accepted: 44
+    deadlines:
+      - milestone: registration
+        at: 1996-05-04
+        tier: early
+    committees:
+      program:
+        - name: Jin-Yi Cai
+          role: co-chair
+        - name: Chak Kuen Wong
+          role: co-chair
+        - name: Richard Chang
+        - name: Jianer Chen
+        - name: Frank Dehne
+        - name: Herbert Edelsbrunner
+        - name: Andrew Goldberg
+        - name: Juris Hartmanis
+        - name: Ming-Deh Huang
+        - name: Oscar Ibarra
+        - name: Ming Y. Kao
+        - name: Der-Tsai Lee
+        - name: Tom Leighton
+        - name: Takao Nishizeki
+        - name: Alan L. Selman
+        - name: Jan van Leeuwen
+        - name: Christos Papadimitriou
+        - name: Prabhakar Raghavan
+        - name: Seinosuke Toda
+        - name: Frances Yao
+        - name: Andrew Yao
+        - name: Chee-Keng Yap
+        - name: Yanjun Zhang
+      organizing:
+        - name: Francis Chin
+          affiliation: University of Hong Kong
+          role: co-chair
+        - name: Jun Gu
+          affiliation: Hong Kong University of Science and Technology
+          role: co-chair
   1997:
     when:
       start: 1997-08-20
@@ -83,6 +130,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-69522-6/1
         type: source
         label: Proceedings front matter
+      - type: program
+        url: https://anl.sjtu.edu.cn/cocoon2024/file/cocoon/1997.pdf
+        label: Conference information and program
     counts:
       submissions:
         overall:
@@ -1219,6 +1269,15 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-08783-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.scribd.com/document/209088678/Call-for-Paper
+        label: Archived call for papers
+      - type: source
+        url: https://web.archive.org/web/20150910130302id_/http://grid.cs.gsu.edu/COCOON2014/
+        label: Archived conference website with revised dates
+      - type: source
+        url: https://web.archive.org/web/20151006015111id_/http://grid.cs.gsu.edu/COCOON2014/registration.html
+        label: Archived registration information
     counts:
       submissions:
         overall:
@@ -1283,6 +1342,24 @@ editions:
         - name: Xiaoming Wang
         - name: Lichen Zhang
         - name: Hong Zhao
+    deadlines:
+      - milestone: submission
+        at: 2014-02-15
+        deliverable: paper
+      - milestone: notification
+        at: 2014-04-05
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2014-04-25
+        deliverable: paper
+        previous:
+          - at: 2014-04-20
+            reason: extended
+      - milestone: registration
+        at: 2014-04-25
+        tier: early
+        notes:
+          - At least one author per accepted paper had to register at the full rate by this cutoff.
   2015:
     when:
       start: 2015-08-04
@@ -1297,9 +1374,19 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-319-21398-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        url: https://www.orsc.org.cn/wechat/article/detail?id=300
+        label: Operations Research Society of China conference report
+      - type: source
+        url: https://web.archive.org/web/20211129165006id_/http://cocoon-conference.org/2015/home.html
+        label: Archived conference website with revised dates
+      - type: program
+        url: https://anl.sjtu.edu.cn/cocoon2024/file/cocoon/2015.pdf
+        label: Conference program
     counts:
       submissions:
         overall:
+          submitted: 102
           accepted: 60
         acceptedAs:
           full: 49
@@ -1339,6 +1426,34 @@ editions:
         - name: Takeshi Tokuyama
         - name: Marc Uetz
         - name: Jinhui Xu
+      organizing:
+        - name: Dachuan Xu
+          affiliation: Beijing University of Technology
+          role: co-chair
+        - name: Xinyuan Zhao
+          affiliation: Beijing University of Technology
+          role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 2015-03-15
+        notes:
+          - The conference website prints Match for March.
+        deliverable: paper
+        previous:
+          - at: 2015-02-15
+            reason: extended
+      - milestone: notification
+        at: 2015-04-15
+        deliverable: paper
+        previous:
+          - at: 2015-04-05
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2015-05-05
+        deliverable: paper
+        previous:
+          - at: 2015-04-25
+            reason: extended
   2016:
     when:
       start: 2016-08-02
@@ -1816,6 +1931,9 @@ editions:
         url: https://web.archive.org/web/20220516085410/http://cocoon-conference.org/2022/
       - type: cfp
         url: https://web.archive.org/web/20220814065652/http://cocoon-conference.org/2022/
+      - type: source
+        url: https://web.archive.org/web/20220701160020id_/http://cocoon-conference.org/2022/Committee.php
+        label: Program committee
     counts:
       submissions:
         overall:
@@ -1832,6 +1950,116 @@ editions:
         at: 2022-08-15
       - milestone: camera-ready
         at: 2022-08-31
+    committees:
+      program:
+        - name: Yong Zhang
+          role: co-chair
+        - name: Dongjing Miao
+          role: co-chair
+        - name: Rolf Möhring
+          role: co-chair
+        - name: Hans-Joachim Boeckenhauer
+          affiliation: ETH Zurich, Switzerland
+        - name: Yixin Cao
+          affiliation: Hong Kong Polytechnic University, China
+        - name: Xujin Chen
+          affiliation: Academy of Mathematics and Systems Science, Chinese Academy of Sciences, China
+        - name: Vincent Chau
+          affiliation: Southeast University, China
+        - name: Zhi-Zhong Chen
+          affiliation: Tokyo Denki University, Japan
+        - name: Eddie Cheng
+          affiliation: Oakland University, USA
+        - name: Ovidiu Daescu
+          affiliation: University of Texas at Dallas, USA
+        - name: Bhaskar Dasgupta
+          affiliation: University of Illinois at Chicago, USA
+        - name: Thomas Erlebach
+          affiliation: Durham University, UK
+        - name: Qilong Feng
+          affiliation: Central South University, China
+        - name: Henning Fernau
+          affiliation: Universität Trier, Germany
+        - name: Stanley Fung
+          affiliation: University of Leicester, UK
+        - name: Arnab Ganguly
+          affiliation: University of Wisconsin, Whitewater, USA
+        - name: Xiaofeng Gao
+          affiliation: Shanghai Jiao Tong University, China
+        - name: Anirban Ghosh
+          affiliation: University of North Florida, USA
+        - name: Raffaele Giancarlo
+          affiliation: University of Palermo, Italy
+        - name: Longkun Guo
+          affiliation: Fuzhou University, China
+        - name: Wing-Kai Hon
+          affiliation: National Tsing Hua University, Taiwan
+        - name: Micheal Khachay
+          affiliation: Ural Federal University, Russia
+        - name: Ralf Klasing
+          affiliation: Université de Bordeaux, France
+        - name: Dominik Köppl
+          affiliation: Kyushu University, Japan
+        - name: Van Bang Le
+          affiliation: University of Rostock, Germany
+        - name: Joong-Lyul Lee
+          affiliation: University of North Carolina at Pembroke, USA
+        - name: Bo Li
+          affiliation: Hong Kong Polytechnic University, China
+        - name: Jian Li
+          affiliation: Tsinghua University
+        - name: Lvzhou Li
+          affiliation: Sun Yat-sen University, China
+        - name: Xianyue Li
+          affiliation: Lanzhou University, China
+        - name: Guohui Lin
+          affiliation: University of Alberta, Canada
+        - name: Shengxin Liu
+          affiliation: HITSZ, China
+        - name: Manki Min
+          affiliation: Louisiana Tech University, USA
+        - name: Martin Nöllenburg
+          affiliation: Technische Universität Wien, Austria
+        - name: Vangelis Paschos
+          affiliation: Paris Dauphine University, France
+        - name: Yangguang Shi
+          affiliation: Shandong University
+        - name: Pavel Skums
+          affiliation: Georgia State University, USA
+        - name: M. Sohel Rahman
+          affiliation: Bangladesh University of Engineering and Technology
+        - name: Peter Rossmanith
+          affiliation: RWTH Aachen University, Germany
+        - name: Jijun Tang
+          affiliation: SIAT, China
+        - name: Ryuhei Uehara
+          affiliation: JAIST, Japan
+        - name: Haitao Wang
+          affiliation: Utah State University
+        - name: Lusheng Wang
+          affiliation: City University of Hong Kong
+        - name: Xiaowei Wu
+          affiliation: University of Macau, China
+        - name: Weili Wu
+          affiliation: University of Texas at Dallas, USA
+        - name: Boting Yang
+          affiliation: University of Regina, Canada
+        - name: Chee Yap
+          affiliation: New York University, USA
+        - name: Yitong Yin
+          affiliation: Nanjing University, China
+        - name: Christos Zaroliagis
+          affiliation: University of Patras, Greece
+        - name: Peng Zhang
+          affiliation: Shandong University, China
+        - name: Zhao Zhang
+          affiliation: Zhejiang Normal University, China
+        - name: Yuqing Zhu
+          affiliation: California State University, Los Angeles, USA
+        - name: Martin Ziegler
+          affiliation: KAIST, South Korea
+        - name: Vassilis Zissimopoulos
+          affiliation: National and Kapodistrian University of Athens
   2023:
     when:
       start: 2023-12-15
@@ -1963,6 +2191,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://anl.sjtu.edu.cn/cocoon2024/submission.html
+      - type: source
+        url: https://anl.sjtu.edu.cn/cocoon2024/programcommittee.html
+        label: Program committee
     counts:
       submissions:
         overall:
@@ -1982,6 +2213,160 @@ editions:
         at: 2024-05-25T23:59:00-12:00
       - milestone: camera-ready
         at: 2024-06-15T23:59:00-12:00
+    committees:
+      program:
+        - name: Habib Ammari
+          affiliation: Texas A&M University-Kingsville, USA
+        - name: Hyung-Chan An
+          affiliation: Yonsei University, Korea
+        - name: Xiaohui Bei
+          affiliation: Nanyang Technological University, Singapore
+        - name: Wolfgang Bein
+          affiliation: University of Nevada, USA
+        - name: Hans-Joachim Boeckenhauer
+          affiliation: ETH Zurich, Switzerland
+        - name: Annalisa De Bonis
+          affiliation: Università degli Studi di Salerno, Italy
+        - name: Sergiy Butenko
+          affiliation: Texas A&M University, USA
+        - name: Zhipeng Cai
+          affiliation: Georgia State University, USA
+        - name: Gruia Calinescu
+          affiliation: Illinois Institute of Technology, USA
+        - name: Yixin Cao
+          affiliation: Hong Kong Polytechnic University, China
+        - name: Jou-Ming Chang
+          affiliation: National Taipei University of Business, China
+        - name: Ho-Lin Chen
+          affiliation: National Taiwan University, China
+        - name: Xujin Chen
+          affiliation: University of Chinese Academy of Sciences, China
+        - name: Zhizhong Chen
+          affiliation: Tokyo Denki University, Japan
+        - name: Eddie Cheng
+          affiliation: Oakland University, USA
+        - name: Ovidiu Daescu
+          affiliation: The University of Texas at Dallas, USA
+        - name: Bhaskar Dasgupta
+          affiliation: University of Illinois at Chicago, USA
+        - name: Donglei Du
+          affiliation: University of New Brunswick, Canada
+        - name: Raffaele Giancarlo
+          affiliation: University of Palermo, Italy
+        - name: Qianping Gu
+          affiliation: Simon Fraser University, Canada
+        - name: Gregory Gutin
+          affiliation: University of London, UK
+        - name: Xin Han
+          affiliation: Dalian University Of Technology, China
+        - name: Wing-Kai Hon
+          affiliation: National Tsing Hua University, China
+        - name: Sun-Yuan Hsieh
+          affiliation: National Cheng Kung University, China
+        - name: Ling-Ju Hung
+          affiliation: National Taipei University of Business, China
+        - name: Kazuo Iwama
+          affiliation: Kyoto University, Japan
+        - name: Michael Khachay
+          affiliation: Krasovsky Institute of Mathematics and Mechanics, Russia
+        - name: Ralf Klasing
+          affiliation: CNRS and University of Bordeaux, France
+        - name: Dominik Köppl
+          affiliation: University of Yamanashi, Japan
+        - name: Van Bang Le
+          affiliation: University of Rostock, Germany
+        - name: Joong-Lyul Lee
+          affiliation: University of North Carolina at Pembroke, USA
+        - name: Hui Lei
+          affiliation: Nankai University, China
+        - name: Minming Li
+          affiliation: City University of Hong Kong, China
+        - name: Meng Li
+          affiliation: Nanjing University, China
+        - name: Shi Li
+          affiliation: Nanjing University, China
+        - name: Tianyi Li
+          affiliation: Aalborg University, Denmark
+        - name: Chung-Shou Liao
+          affiliation: National Tsing Hua University, China
+        - name: Bingkai Lin
+          affiliation: Nanjing University, China
+        - name: Guohui Lin
+          affiliation: University of Alberta, Canada
+        - name: Hsiang-Hsuan Liu
+          affiliation: Utrecht University, The Netherlands
+        - name: Lili Mei
+          affiliation: Hangzhou Dianzi University, China
+        - name: Eiji Miyano
+          affiliation: Kyushu Institute of Technology, Japan
+        - name: Viet Hung Nguyen
+          affiliation: Université Pierre & Marie CURIE, France
+        - name: Arash Rafiey
+          affiliation: Indiana State University, USA
+        - name: M. Sohel Rahman
+          affiliation: Bangladesh University of Engineering and Technology, Bangladesh
+        - name: C. Pandu Rangan
+          affiliation: Indian Institute of Technology Madras, India
+        - name: Kunihiko Sadakane
+          affiliation: The University of Tokyo, Japan
+        - name: Yangguang Shi
+          affiliation: Shangdong University, China
+        - name: Pavel Skums
+          affiliation: Georgia State University, USA
+        - name: Ueverton Souza
+          affiliation: Universidade Federal Fluminense, Brazil
+        - name: Kun Tian
+          affiliation: California State University, USA
+        - name: Ryuhei Uehara
+          affiliation: Japan Advanced Institute of Science and Technology, Japan
+        - name: Haitao Wang
+          affiliation: University of Utah, USA
+        - name: Paul Weng
+          affiliation: Duke Kunshan University, China
+        - name: Xiaowei Wu
+          affiliation: University of Macau, China
+        - name: Mingyu Xiao
+          affiliation: University of Electronic Science and Technology of China, China
+        - name: Honghui Xu
+          affiliation: Kennesaw State University, USA
+        - name: Boting Yang
+          affiliation: University of Regina, Canada
+        - name: Kuan Yang
+          affiliation: Shanghai Jiao Tong University, China
+        - name: Song Yang
+          affiliation: Beijing Institute of Technology, China
+        - name: Wenguo Yang
+          affiliation: University of Chinese Academy of Sciences, China
+        - name: Chee Yap
+          affiliation: New York University, USA
+        - name: Deshi Ye
+          affiliation: Zhejiang University, China
+        - name: Yitong Yin
+          affiliation: Nanjing University, China
+        - name: Jing Yuan
+          affiliation: North Texas University, USA
+        - name: Christos Zaroliagis
+          affiliation: University of Patras, Greece
+        - name: Chihao Zhang
+          affiliation: Shanghai Jiao Tong University, China
+        - name: Huaming Zhang
+          affiliation: University of Alabama in Huntsville, USA
+        - name: Louxin Zhang
+          affiliation: National University of Singapore, Singapore
+        - name: Peng Zhang
+          affiliation: Shandong University, China
+        - name: Xiaoyan Zhang
+          affiliation: Nanjing Normal University, China
+        - name: Yong Zhang
+          affiliation: Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, China
+        - name: Rui Zhou
+          affiliation: Swinburne University of Technology, Australia
+        - name: Binhai Zhu
+          affiliation: Montana State University, USA
+        - name: Yuqing Zhu
+          affiliation: California State University, Los Angeles, USA
+        - name: Vassilis Zissimopoulos
+          affiliation: National and Kapodistrian University of Athens, Greece
   2025:
     when:
       start: 2025-08-15

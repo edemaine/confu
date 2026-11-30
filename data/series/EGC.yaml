@@ -109,6 +109,11 @@ editions:
         - name: Alberto Márquez
         - name: José Ramón Portillo
         - name: Pedro Reyes
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the provisional program
+            count: 36
   2005:
     title: 11th Encuentros de Geometría Computacional
     deadlines:
@@ -117,6 +122,12 @@ editions:
       - milestone: registration
         at: 2005-05-13
         tier: early
+      - milestone: submission
+        at: 2005-05-06
+        deliverable: student or early-career registration support application
+      - milestone: notification
+        at: 2005-05-31
+        deliverable: student or early-career registration support application
     when:
       start: 2005-06-27
       end: 2005-06-29
@@ -135,6 +146,12 @@ editions:
       - type: source
         url: https://dialnet.unirioja.es/congreso/1936
         label: Proceedings catalog
+      - type: source
+        url: https://personales.unican.es/santosf/egc05/fechas.htm
+        label: Important dates
+      - type: source
+        url: https://personales.unican.es/santosf/egc05/inscripcion.htm
+        label: Registration and financial support
     plenary:
       - name: Prosenjit K. Bose
         affiliation: Carleton University
@@ -162,19 +179,26 @@ editions:
     location: Universidad de Valladolid, Valladolid, Spain
     deadlines:
       - milestone: submission
-        at: 2007-03-30
+        at: 2007-04-15
+        deliverable: paper
+        previous:
+          - at: 2007-03-30
+            reason: extended
+      - milestone: notification
+        at: 2007-04-20
         deliverable: paper
       - milestone: submission
         at: 2007-05-04
-        notes:
-          - scholarships
-      - milestone: notification
-        at: 2007-05-08
-        notes:
-          - scholarships
+        deliverable: scholarship application
       - milestone: registration
         at: 2007-05-11
         tier: early
+      - milestone: notification
+        at: 2007-05-18
+        deliverable: scholarship application
+        previous:
+          - at: 2007-05-08
+            reason: rescheduled
     links:
       - type: website
         url: http://www.infor.uva.es/egc07/
@@ -186,6 +210,9 @@ editions:
       - type: program
         url: https://www.infor.uva.es/egc07/programa.html
         label: Program
+      - type: source
+        url: https://web.archive.org/web/20070630035856id_/http://www.infor.uva.es/egc07/fechas.html
+        label: Archived revised important dates
     plenary:
       - name: Stefan Langerman
         affiliation: Université libre de Bruxelles

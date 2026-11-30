@@ -6,6 +6,46 @@ formerIds:
 topics:
   - geometry
 editions:
+  1991:
+    title: 1st ACM Symposium on Solid Modeling Foundations and CAD/CAM Applications
+    when:
+      start: 1991-06-05
+      end: 1991-06-07
+    location: Austin, Texas, USA
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/1991
+    acronym: SM
+  1993:
+    title: 2nd ACM Symposium on Solid Modeling Foundations and CAD/CAM Applications
+    when:
+      start: 1993-05-19
+      end: 1993-05-21
+    location: Montreal, Quebec, Canada
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/1993
+    acronym: SM
+  1995:
+    title: 3rd ACM SIGGRAPH Symposium on Solid Modeling and Applications
+    when:
+      start: 1995-05-17
+      end: 1995-05-19
+    location: Salt Lake City, Utah, USA
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/1995
+    acronym: SM
+  1997:
+    title: 4th ACM Symposium on Solid Modeling and Applications
+    when:
+      start: 1997-05-14
+      end: 1997-05-16
+    location: Atlanta, Georgia, USA
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/1997
+    acronym: SM
   1999:
     acronym: SM
     title: 5th ACM Symposium on Solid Modeling and Applications
@@ -26,6 +66,16 @@ editions:
     links:
       - type: website
         url: http://www.engin.umich.edu/dept/meam/deslab/cadcam/ACMSM/
+  2001:
+    title: 6th ACM Symposium on Solid Modeling and Applications
+    when:
+      start: 2001-06-04
+      end: 2001-06-08
+    location: Ann Arbor, Michigan, USA
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/2001
+    acronym: SM
   2002:
     acronym: SM
     title: 7th ACM Symposium on Solid Modeling and Applications
@@ -89,10 +139,29 @@ editions:
     links:
       - type: website
         url: http://www.ce.washington.edu/sm04
+      - type: website
+        url: https://smism04.ge.imati.cnr.it/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/2004
     relationships:
       - type: successor
         series: SPM
         edition: 2005
+    committees:
+      program:
+        - name: Gershon Elber
+          affiliation: Technion, Israel
+          role: chair
+        - name: Gabriel Taubin
+          affiliation: Brown University
+          role: chair
+      organizing:
+        - name: Nicholas Patrikalakis
+          affiliation: MIT
+          role: chair
   2005:
     title: 10th ACM Symposium on Solid and Physical Modeling
     deadlines:
@@ -115,10 +184,35 @@ editions:
         url: http://www.solidmodeling.org/spm.html
       - type: website
         url: http://www.gvu.gatech.edu/~jarek/spm/
+      - type: website
+        url: https://solidmodeling.org/2005/SPM2005/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/2005
     relationships:
       - type: predecessor
         series: SPM
         edition: 2004
+    committees:
+      program:
+        - name: Leif Kobbelt
+          affiliation: Aachen
+          role: chair
+        - name: Vadim Shapiro
+          affiliation: Wisconsin
+          role: chair
+      organizing:
+        - name: Ralph Martin
+          affiliation: Cardiff
+          role: chair
+        - name: Jarek Rossignac
+          affiliation: GaTech
+          role: chair
+        - name: Nick Patrikalakis
+          affiliation: MIT
+          role: chair
   2006:
     title: 11th ACM Symposium on Solid and Physical Modeling
     deadlines:
@@ -139,6 +233,31 @@ editions:
     links:
       - type: website
         url: http://ralph.cs.cf.ac.uk/SPM06.html
+      - type: website
+        url: https://solidmodeling.org/2006/SPM06.html
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/2006
+    committees:
+      program:
+        - name: Leif Kobbelt
+          affiliation: Aachen
+          role: chair
+        - name: Wenping Wang
+          affiliation: Hong Kong
+          role: chair
+      organizing:
+        - name: Jarek Rossignac
+          affiliation: GaTech
+          role: chair
+        - name: Ralph Martin
+          affiliation: Cardiff University
+          role: chair
+        - name: Shimin Hu
+          affiliation: Tsinghua University
+          role: chair
   2007:
     title: 12th ACM Symposium on Solid and Physical Modeling
     deadlines:
@@ -159,12 +278,40 @@ editions:
     links:
       - type: website
         url: http://cg.cs.tsinghua.edu.cn/spm2007/home.htm
+      - type: website
+        url: https://solidmodeling.org/2007/index.htm
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/2007
     specialIssues:
       - Computer Aided Geometric Design; Computer-Aided Design
     plenary:
       - name: Herbert Edelsbrunner
       - name: Gershon Elber
       - name: Shing-Tung Yau
+    committees:
+      program:
+        - name: Bruno Levy
+          affiliation: INRIA Loraine, France
+          role: chair
+        - name: Dinesh Manocha
+          affiliation: University of North Carolina, USA
+          role: chair
+      organizing:
+        - name: Shi-Min Hu
+          affiliation: Tsinghua University, China
+          role: chair
+        - name: Hong Qin
+          affiliation: Stony Brook University, USA
+          role: chair
+        - name: Chris Hoffmann
+          affiliation: Purdue University, USA
+          role: chair
+        - name: Jia-Guang Sun
+          affiliation: National Natural Foundation of China
+          role: chair
   2008:
     title: 13th ACM Symposium on Solid and Physical Modeling
     deadlines:
@@ -185,7 +332,1523 @@ editions:
     links:
       - type: website
         url: http://www.cs.sunysb.edu/spm08
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/2008
     relationships:
       - type: after
         series: SMI
         edition: 2008
+    committees:
+      program:
+        - name: Bruno Levy
+          affiliation: INRIA
+          role: chair
+        - name: Dinesh Manocha
+          affiliation: University of North Carolina at Chapel Hill
+          role: chair
+        - name: Hiromasa Suzuki
+          affiliation: The university of Tokyo
+          role: chair
+      organizing:
+        - name: Hong Qin
+          affiliation: Stony Brook University
+          role: chair
+        - name: William Regli
+          affiliation: Drexel University
+          role: chair
+        - name: Malcolm Sabin
+          affiliation: University of Cambridge
+          role: chair
+        - name: Fumihiko Kimura
+          affiliation: The University of Tokyo
+          role: chair
+  2009:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2009-10-05
+      end: 2009-10-08
+    location: San Francisco, California, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm09/index.html
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/2009
+    committees:
+      program:
+        - name: Wim Bronsvoort
+          affiliation: Delft University of Technology, The Netherlands
+          role: chair
+        - name: Jens Gravesen
+          affiliation: Technical University of Denmark, Denmark
+          role: chair
+        - name: John Keyser
+          affiliation: Texas A&M University
+          role: chair
+      organizing:
+        - name: Daniel Gonsor
+          affiliation: The Boeing Company
+          role: chair
+        - name: William Regli
+          affiliation: Drexel University
+          role: chair
+        - name: Thomas Grandine
+          affiliation: The Boeing Company
+          role: chair
+        - name: Jan Vandenbrande
+          affiliation: The Boeing Company
+          role: chair
+        - name: George Allen
+          affiliation: Siemens PLM Software
+          role: chair
+        - name: Michael Wozny
+          affiliation: Rensselaer Polytechnic Institute
+          role: chair
+  2010:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2010-09-01
+      end: 2010-09-03
+    location: Haifa, Israel
+    links:
+      - type: website
+        url: https://solidmodeling.org/2010/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: proceedings
+        url: https://dblp.org/rec/conf/sma/2010
+    committees:
+      program:
+        - name: John Keyser
+          affiliation: Texas A&M, USA
+          role: chair
+        - name: Myung Soo Kim
+          affiliation: SNU, Korea
+          role: chair
+      organizing:
+        - name: Gershon Elber
+          affiliation: Technion, Israel
+          role: chair
+        - name: Anath Fischer
+          affiliation: Technion, Israel
+          role: chair
+  2011:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2011-10-24
+      end: 2011-10-27
+    location: Orlando, Florida, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm11/index.html
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Chandrajit Bajaj
+          affiliation: University of Texas, USA
+          role: chair
+        - name: Stefanie Hahmann
+          affiliation: University Grenoble INP, France
+          role: chair
+        - name: Myung-Soo Kim
+          affiliation: Seoul National University, Korea
+          role: chair
+      organizing:
+        - name: Nick Patrikalakis
+          affiliation: Massachusetts Institute of Technology, USA
+          role: chair
+        - name: Jörg Peters
+          affiliation: University of Florida, USA
+          role: chair
+        - name: Jarek Rossignac
+          affiliation: Georgia Institute of Technology, USA
+          role: chair
+        - name: Timothy L. Strotman
+          affiliation: Siemens PLM Software, USA
+          role: chair
+  2012:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2012-10-29
+      end: 2012-10-31
+    location: Dijon, France
+    links:
+      - type: website
+        url: https://spm12.u-bourgogne.fr/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Stefanie Hahmann
+          affiliation: University of Grenoble, France
+          role: chair
+        - name: Sara McMains
+          affiliation: UC Berkeley, USA
+          role: chair
+      organizing:
+        - name: Dominique Michelucci
+          affiliation: University of Burgundy, France
+          role: chair
+        - name: Sebti Foufou
+          affiliation: Qatar University, Qatar and University of Burgundy, France
+          role: chair
+  2013:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2013-11-11
+      end: 2013-11-14
+    location: Denver, Colorado, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm13/index.html
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Kai Hormann
+          affiliation: Università della Svizzera italiana, Lugano, Switzerland
+          role: chair
+        - name: Sara McMains
+          affiliation: University of California, Berkeley, USA
+          role: chair
+        - name: Georg Umlauf
+          affiliation: University of Applied Science Constance, Germany
+          role: chair
+      organizing:
+        - name: Elaine Cohen
+          affiliation: University of Utah, USA
+          role: chair
+        - name: Stefanie Hahmann
+          affiliation: Grenoble INP, France
+          role: chair
+        - name: Konrad Polthier
+          affiliation: Freie Universität Berlin, Germany
+          role: chair
+        - name: Wenping Wang
+          affiliation: Hong Kong University, Hong Kong
+          role: chair
+  2014:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2014-10-26
+      end: 2014-10-28
+    location: Hong Kong, China
+    links:
+      - type: website
+        url: https://solidmodeling.org/2014/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Kai Hormann
+          affiliation: Università della Svizzera italiana, Switzerland
+          role: chair
+        - name: Ligang Liu
+          affiliation: University of Science and Technology of China, China
+          role: chair
+      organizing:
+        - name: Shuming Gao
+          affiliation: Zhejiang University, China
+          role: chair
+        - name: John C. Hart
+          affiliation: University of Illinois, Urbana-Champaign, USA
+          role: chair
+        - name: Joaquim Jorge
+          affiliation: Instituto Superior Técnico, Portugal
+          role: chair
+        - name: Konrad Polthier
+          affiliation: Freie Universität Berlin, Germany
+          role: chair
+        - name: Wenping Wang
+          affiliation: The University of Hong Kong, Hong Kong
+          role: chair
+        - name: Charlie C.L. Wang
+          affiliation: The Chinese University of Hong Kong, Hong Kong
+          role: chair
+  2015:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2015-10-12
+      end: 2015-10-14
+    location: Salt Lake City, Utah, USA
+    links:
+      - type: website
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Charlie Wang
+          affiliation: Chinese University of Hong Kong
+          role: chair
+        - name: Scott Schaefer
+          affiliation: Texas A&M University
+          role: chair
+        - name: Tom Grandine
+          affiliation: SIAM Co-chair
+          role: chair
+      organizing:
+        - name: Gershon Elber
+          affiliation: Technion
+          role: chair
+        - name: Horea Ilies
+          affiliation: University of Connecticut
+          role: chair
+  2016:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2016-06-20
+      end: 2016-06-24
+    location: Berlin, Germany
+    links:
+      - type: website
+        url: https://www.geometrysummit.org/spm2016/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Mario Botsch
+          affiliation: Bielefeld University
+          role: chair
+        - name: Stefanie Hahmann
+          affiliation: University of Grenoble Alpes
+          role: chair
+        - name: Scott Schaefer
+          affiliation: Texas A&M University
+          role: chair
+      organizing:
+        - name: Konrad Polthier
+          affiliation: Freie Universitaet Berlin
+          role: chair
+  2017:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2017-06-19
+      end: 2017-06-23
+    location: Berkeley, California, USA
+    links:
+      - type: website
+        url: https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Mario Botsch
+          affiliation: Bielefeld University
+          role: chair
+        - name: Stefanie Hahmann
+          affiliation: Université Grenoble Alpes & INRIA
+          role: chair
+        - name: Jessica Zhang
+          affiliation: Carnegie Mellon University
+          role: chair
+      organizing:
+        - name: Sara McMains
+          affiliation: University of California, Berkeley
+          role: chair
+        - name: Vadim Shapiro
+          affiliation: University of Wisconsin–Madison & ICSI
+          role: chair
+  2018:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2018-06-11
+      end: 2018-06-13
+    location: Bilbao, Spain
+    links:
+      - type: website
+        url: https://wp.bcamath.org/spm2018/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Jessica Zhang
+          affiliation: Carnegie Mellon University
+          role: chair
+        - name: Takashi Maekawa
+          affiliation: Yokohama National University
+          role: chair
+        - name: Johannes Wallner
+          affiliation: TU Graz
+          role: chair
+      organizing:
+        - name: Michael Barton
+          affiliation: BCAM
+          role: chair
+        - name: Gershon Elber
+          affiliation: Technion
+          role: chair
+        - name: Helmut Pottman
+          affiliation: TU Wien
+          role: chair
+  2019:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2019-06-17
+      end: 2019-06-19
+    location: Vancouver, British Columbia, Canada
+    links:
+      - type: website
+        url: https://project.inria.fr/spm2019/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Pierre Alliez
+          affiliation: Inria Sophia Antipolis
+          role: chair
+        - name: Yong-Jin Liu
+          affiliation: Tsinghua University
+          role: chair
+        - name: Xin (Shane) Li
+          affiliation: Louisiana State University
+          role: chair
+      organizing:
+        - name: Stefanie Hahmann
+          affiliation: Inria Grenoble
+          role: chair
+        - name: Bruno Lévy
+          affiliation: Inria Nancy
+          role: chair
+        - name: Konrad Polthier
+          affiliation: Freie Universität Berlin
+          role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2019-01-28
+        deliverable: paper abstract
+      - milestone: submission
+        at: 2019-02-08
+        deliverable: full paper
+      - milestone: notification
+        at: 2019-03-22
+        deliverable: paper
+        track: first review
+        id: first-review-notification
+      - milestone: submission
+        at: 2019-04-12
+        deliverable: revised paper
+      - milestone: notification
+        at: 2019-04-22
+        deliverable: paper
+        track: final decision
+      - milestone: camera-ready
+        at: 2019-04-29
+        deliverable: paper
+  2020:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2020-06-02
+      end: 2020-06-04
+    location: Online
+    links:
+      - type: website
+        url: https://spm2020.sciencesconf.org/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg02830.html
+        label: Call for papers and deadline extension
+      - type: source
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7403845/
+        label: Guest editorial and paper counts
+    committees:
+      program:
+        - name: Michael Barton
+          affiliation: BCAM
+          role: chair
+        - name: Saigopal Nelaturi
+          affiliation: PARC
+          role: chair
+        - name: Xin (Shane) Li
+          affiliation: Louisiana State University
+          role: chair
+      organizing:
+        - name: Hyewon Seo
+          affiliation: CNRS & University of Strasbourg
+          role: chair
+        - name: Frederic Cordier
+          affiliation: University of Haute-Alsace & University of Strasbourg
+          role: chair
+        - name: Charlie C.L. Wang
+          affiliation: Chinese University of Hong Kong & Delft
+          role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2020-01-17
+        deliverable: paper abstract
+        previous:
+          - at: 2020-01-15
+            reason: extended
+      - milestone: submission
+        at: 2020-01-27
+        deliverable: full paper
+        previous:
+          - at: 2020-01-20
+            reason: extended
+      - milestone: notification
+        at: 2020-02-28
+        deliverable: paper
+        id: first-review-notification
+        track: first review
+      - milestone: submission
+        at: 2020-03-21
+        deliverable: revised paper
+      - milestone: notification
+        at: 2020-04-10
+        deliverable: paper
+        track: final decision
+      - milestone: camera-ready
+        at: 2020-04-24
+        deliverable: paper
+    notes:
+      - Originally planned for Strasbourg, France. Held online.
+    counts:
+      submissions:
+        overall:
+          submitted: 88
+          accepted: 21
+  2021:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2021-09-27
+      end: 2021-09-29
+    location: Online
+    links:
+      - type: website
+        url: https://www.siam.org/conferences/cm/conference/gdspm21
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: source
+        url: https://www.siam.org/conferences-events/past-event-archive/gdspm21/
+        label: SIAM event archive
+    committees:
+      program:
+        - name: Michael Barton
+          affiliation: BCAM
+          role: chair
+        - name: Georges-Pierre Bonneau
+          affiliation: University of Grenoble
+          role: chair
+        - name: Carlotta Giannelli
+          affiliation: University of Florence
+          role: chair
+        - name: Jiri Kosinka
+          affiliation: University of Groningen
+          role: chair
+        - name: Saigopal Nelaturi
+          affiliation: PARC
+          role: chair
+        - name: Daniele Panozzo
+          affiliation: CIMS
+          role: chair
+      organizing:
+        - name: Rida Farouki
+          affiliation: UC Davis
+          role: chair
+        - name: Xin Li
+          affiliation: Louisiana State University
+          role: chair
+        - name: Géraldine Morin
+          affiliation: University of Toulouse
+          role: chair
+        - name: Jorg Peters
+          affiliation: University of Florida
+          role: chair
+  2022:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2022-06-27
+      end: 2022-06-29
+    location: Online
+    links:
+      - type: website
+        url: https://spm2022.sciencesconf.org/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://spm2022.sciencesconf.org/resource/page/id/3.html?lang=en
+        label: Call for papers
+      - type: source
+        url: https://spm2022.sciencesconf.org/resource/page/id/1.html?lang=en
+        label: Organizers and program committee
+    committees:
+      program:
+        - name: Georges-Pierre Bonneau
+          affiliation: University of Grenoble
+          role: chair
+        - name: Morad Behandish
+          affiliation: PARC
+          role: chair
+        - name: Jianmin Zheng
+          affiliation: Nanyang Technological University
+          role: chair
+        - name: Ergun Akleman
+          affiliation: Texas A&M, USA
+        - name: Alexandra Bac
+          affiliation: University of Marseille, France
+        - name: Michael Barton
+          affiliation: BCAM, Spain
+        - name: Silvia Biasotti
+          affiliation: CNR Genova, Italy
+        - name: Pengbo Bo
+          affiliation: Harbin Institute of Technology, China
+        - name: Dobrina Boltcheva
+          affiliation: Inria Nancy, France
+        - name: David Bommes
+          affiliation: RWTH Aachen, Germany
+        - name: Laurent Busé
+          affiliation: Inria Sophia Antipolis, France
+        - name: Marcel Campen
+          affiliation: Osnabrück University, Germany
+        - name: Juan Cao
+          affiliation: Xiamen University, China
+        - name: Frédéric Cazals
+          affiliation: Inria Sophia Antipolis, France
+        - name: Raphaelle Chaine
+          affiliation: University of Lyon, France
+        - name: Zhonggui Chen
+          affiliation: Xiamen University, China
+        - name: Elaine Cohen
+          affiliation: University of Utah, USA
+        - name: Frédéric Cordier
+          affiliation: Université de Haute Alsace, France
+        - name: Bailin Deng
+          affiliation: Cardiff University, UK
+        - name: Tamal Dey
+          affiliation: Ohio State University, USA
+        - name: Tor Dokken
+          affiliation: SINTEF, Norway
+        - name: Gershon Elber
+          affiliation: Technion, Israel
+        - name: Carlotta Giannelli
+          affiliation: Universtiy of Florence, Italy
+        - name: Xiaohu Guo
+          affiliation: University of Texas at Dallas, USA
+        - name: Stefanie Hahmann
+          affiliation: Grenoble, Europe
+        - name: George Harabin
+          affiliation: PARC, USA
+        - name: Ying He
+          affiliation: NTU, Singapore
+        - name: Franck Hetroy
+          affiliation: University of Strasbourg, France
+        - name: Christoph Hoffmann
+          affiliation: Purdue University, USA
+        - name: Kai Hormann
+          affiliation: Università della Svizzera italiana, Switzerland
+        - name: Horea Ilies
+          affiliation: University of Connecticut, USA
+        - name: Ravi Janardan
+          affiliation: University of Minnesota, USA
+        - name: Tao Ju
+          affiliation: WUSTL, USA
+        - name: Bert Jüttler
+          affiliation: Johannes Kepler Universität, Austria
+        - name: Myung-Soo Kim
+          affiliation: Seoul National University, Korea
+        - name: Jiri Kosinka
+          affiliation: University of Groningen, The Netherlands
+        - name: Adarsh Krishnamurthy
+          affiliation: Iowa State University, USA
+        - name: Tsz Ho Kwok
+          affiliation: Concordia University, Canada
+        - name: Miroslav Lavicka
+          affiliation: ZU Pilsen, Czech Republic
+        - name: Ligang Liu
+          affiliation: USTC, China
+        - name: Xingchen Liu
+          affiliation: ICSI, USA
+        - name: Xuequan Lu
+          affiliation: Deakin University, Australia
+        - name: Takashi Maekawa
+          affiliation: Waseda University, Japan
+        - name: Stephen Mann
+          affiliation: University of Waterloo, Canada
+        - name: Angelos Mantzaflaris
+          affiliation: INRIA Sophia-Antipolis, France
+        - name: Jonas Martinez
+          affiliation: INRIA, France
+        - name: Sara McMains
+          affiliation: UC Berkeley, USA
+        - name: Amir Mirzendehdel
+          affiliation: PARC, USA
+        - name: Geraldine Morin
+          affiliation: INP Toulouse, France
+        - name: Bernard Mourrain
+          affiliation: Inria, France
+        - name: Przemyslav Musialski
+          affiliation: NJIT, USA
+        - name: Saigopal Nelaturi
+          affiliation: PARC, USA
+        - name: Daniele Panozzo
+          affiliation: NYU, USA
+        - name: Giuseppe Patane
+          affiliation: CNR-IMATI, Italy
+        - name: Jean-Philippe Pernot
+          affiliation: ENSAM, France
+        - name: Jorg Peters
+          affiliation: University of Florida, USA
+        - name: Hong Qin
+          affiliation: Stony Brook University, USA
+        - name: Lucia Romani
+          affiliation: University of Bologna, Italy
+        - name: Nickolas Sapidis
+          affiliation: University of Western Macedonia, Greece
+        - name: Scott Schaefer
+          affiliation: Texas A&M, USA
+        - name: Hyewon Seo
+          affiliation: CNRS, France
+        - name: Vadim Shapiro
+          affiliation: University of Wisconsin, USA
+        - name: Dmitry Sokolov
+          affiliation: Université de Lorraine, France
+        - name: Peng Song
+          affiliation: SUTD, Singapore
+        - name: Shinjiro Sueda
+          affiliation: Texas A&M, USA
+        - name: Jean-Marc Thiery
+          affiliation: Adobe Research, France
+        - name: Jun Wang
+          affiliation: NUAA, China
+        - name: Charlie Wang
+          affiliation: TU Delft, The Netherlands
+        - name: Wenping Wang
+          affiliation: Hong Kong University, Hong-Kong
+        - name: Yimin Wang
+          affiliation: Shangai University, China
+        - name: Jun Wu
+          affiliation: TU Delft, The Netherlands
+        - name: Shiqing Xin
+          affiliation: Shandong University, China
+        - name: Yong-Liang Yang
+          affiliation: University of Bath, UK
+        - name: Jessica Zhang
+          affiliation: Carnegie Mellon University, USA
+        - name: Gang Zhao
+          affiliation: Beihang University, China
+      organizing:
+        - name: Konrad Polthier
+          affiliation: Freie Universität Berlin
+          role: chair
+        - name: Myung-Soo Kim
+          affiliation: Seoul National University
+          role: chair
+        - name: Ying He
+          affiliation: Nanyang Technological University
+          role: chair
+    notes:
+      - Hosted online by Nanyang Technological University in Singapore.
+    deadlines:
+      - milestone: submission-registration
+        at: 2022-02-11
+        deliverable: paper abstract
+        previous:
+          - at: 2022-02-04
+            reason: extended
+      - milestone: submission
+        at: 2022-02-17
+        deliverable: full paper
+        previous:
+          - at: 2022-02-10
+            reason: extended
+      - milestone: notification
+        at: 2022-03-25
+        deliverable: paper
+        track: first review
+        id: first-review-notification
+      - milestone: submission
+        at: 2022-04-15
+        deliverable: revised paper
+      - milestone: notification
+        at: 2022-04-29
+        deliverable: paper
+        track: final decision
+      - milestone: camera-ready
+        at: 2022-05-16
+        deliverable: paper
+      - milestone: registration
+        at: 2022-06-20
+        tier: regular
+  2023:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2023-07-05
+      end: 2023-07-07
+    location: Genoa, Italy
+    links:
+      - type: website
+        url: https://sites.google.com/view/spm-2023/home
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://sites.google.com/view/spm-2023/call-for-papers
+        label: Call for papers
+      - type: source
+        url: https://sites.google.com/view/spm-2023/organizers
+        label: Organizers and program committee
+      - type: source
+        url: https://cris.unibo.it/bitstream/11585/939193/4/spm-2023-final%20%281%29.pdf
+        label: Guest editorial and paper counts
+    committees:
+      program:
+        - name: Morad Behandish
+          affiliation: Palo Alto Research Center
+          role: chair
+        - name: Jianmin Zheng
+          affiliation: Nanyang Technological University
+          role: chair
+        - name: Lucia Romani
+          affiliation: Università di Bologna
+          role: chair
+        - name: Ergun Akleman
+          affiliation: Texas A&M, USA
+        - name: Ursula Augsdorfer
+          affiliation: Graz University, Austria
+        - name: Alexandra Bac
+          affiliation: University of Marseille, France
+        - name: Michael Barton
+          affiliation: BCAM, Spain
+        - name: Silvia Biasotti
+          affiliation: CNR Genova, Italy
+        - name: Pengbo Bo
+          affiliation: Harbin Institute of Technology, China
+        - name: Dobrina Boltcheva
+          affiliation: Inria Nancy, France
+        - name: David Bommes
+          affiliation: University of Bern, Switzerland
+        - name: Laurent Busé
+          affiliation: Inria Sophia Antipolis, France
+        - name: Juan Cao
+          affiliation: Xiamen University, China
+        - name: Frédéric
+          affiliation: Cazals Inria Sophia Antipolis, France
+        - name: Raphaelle Chaine
+          affiliation: University of Lyon, France
+        - name: Renjie Chen
+          affiliation: University of Science and Technology of China, China
+        - name: Zhonggui Chen
+          affiliation: Xiamen University, China
+        - name: Elaine Cohen
+          affiliation: University of Utah, USA
+        - name: Frédéric Cordier
+          affiliation: Université de Haute Alsace, France
+        - name: Bailin Deng
+          affiliation: Cardiff University, UK
+        - name: Chongyang Deng
+          affiliation: Hangzhou Dianzi University,  China
+        - name: Tamal Dey
+          affiliation: Ohio State University, USA
+        - name: Gershon Elber
+          affiliation: Technion, Israel
+        - name: Carlotta Giannelli
+          affiliation: Universtiy of Florence, Italy
+        - name: Xiaohu Guo
+          affiliation: University of Texas at Dallas, USA
+        - name: Stefanie Hahmann
+          affiliation: University of Grenoble, Europe
+        - name: George Harabin
+          affiliation: PARC, USA
+        - name: Kai
+          affiliation: Hormann Università della Svizzera italiana, Switzerland
+        - name: Jida Huang
+          affiliation: University of Illinois Chicago, USA
+        - name: Horea Ilies
+          affiliation: University of Connecticut, USA
+        - name: Ravi Janardan
+          affiliation: University of Minnesota, USA
+        - name: Tao Ju
+          affiliation: Washington University at St. Louis, USA
+        - name: Bert Jüttler
+          affiliation: Johannes Kepler Universität, Austria
+        - name: Myung-Soo Kim
+          affiliation: Seoul National University, Korea
+        - name: Jiri Kosinka
+          affiliation: University of Groningen, The Netherlands
+        - name: Adarsh Krishnamurthy
+          affiliation: Iowa State University, USA
+        - name: Miroslav
+          affiliation: Lavicka ZU Pilsen, Czech Republic
+        - name: Ligang Liu
+          affiliation: University of Science and Technology of China, China
+        - name: Xingchen Liu
+          affiliation: ICSI, USA
+        - name: Xuequan Lu
+          affiliation: Deakin University, Australia
+        - name: Takashi
+          affiliation: Maekawa Waseda University, Japan
+        - name: Luigi Malomo
+          affiliation: ISTI - CNR,  Italy
+        - name: Stephen Mann
+          affiliation: University of Waterloo , Canada
+        - name: Angelos Mantzaflaris
+          affiliation: INRIA Sophia-Antipolis, France
+        - name: Kaple Mario
+          affiliation: Carinthia University of Applied Sciences, Austria
+        - name: Amir Mirzendehdel
+          affiliation: PARC, USA
+        - name: Sara McMains
+          affiliation: UC Berkeley, USA
+        - name: Geraldine Morin
+          affiliation: ENSEEIHT, France
+        - name: Bernard
+          affiliation: Mourrain Inria, France
+        - name: Przemyslav Musialski
+          affiliation: New Jersey Institute of Technology,  USA
+        - name: Saigopal Nelaturi
+          affiliation: Carbon 3D, USA
+        - name: Giuseppe Patane
+          affiliation: CNR-IMATI, Italy
+        - name: Jean-Philippe Pernot
+          affiliation: ENSAM, France
+        - name: Jorg Peters
+          affiliation: University of Florida, USA
+        - name: Hong Qin
+          affiliation: Stony Brook University, USA
+        - name: Nickolas Sapidis
+          affiliation: University of Western Macedonia, Greece
+        - name: Scott Schaefer
+          affiliation: Texas A&M,  USA
+        - name: Teseo Schneider
+          affiliation: University of Victoria, Canada
+        - name: Hyewon
+          affiliation: Seo CNRS,  France
+        - name: Vadim Shapiro
+          affiliation: University of Wisconsin, USA
+        - name: Dmitry Sokolov
+          affiliation: Université de Lorraine, France
+        - name: Peng Song
+          affiliation: Singapore University of Technology and Design, Singapore
+        - name: Jean-marc Thiery
+          affiliation: Adobe Research, France
+        - name: Jun
+          affiliation: Wang Nanjing University of Aeronautics and Astronautics, China
+        - name: Charlie Wang
+          affiliation: TU Delft,  The Netherlands
+        - name: Wenping Wang
+          affiliation: TAMU, USA
+        - name: Yimin Wang
+          affiliation: Guangdong Institute of Intelligence Science and Technology, China
+        - name: Jun Wu
+          affiliation: TU Delft,  The Netherlands
+        - name: Shiqing Xin
+          affiliation: Shandong University, China
+        - name: Yong-Liang Yang
+          affiliation: University of Bath, UK
+        - name: Jessica Zhang
+          affiliation: Carnegie Mellon University, USA
+        - name: Yunbo Zhang
+          affiliation: Rochester Institute of Technology, USA
+        - name: Gang Zhao
+          affiliation: Tsinghua University, China
+      organizing:
+        - name: Franca Giannini
+          affiliation: National Council of Research
+          role: chair
+        - name: Tsz Ho Kwok
+          affiliation: Concordia University
+          role: chair
+        - name: Ying He
+          affiliation: Nanyang Technological University
+          role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2023-02-17
+        deliverable: paper abstract
+        previous:
+          - at: 2023-02-03
+            reason: extended
+      - milestone: submission
+        at: 2023-02-17
+        deliverable: full paper
+        previous:
+          - at: 2023-02-10
+            reason: extended
+      - milestone: notification
+        at: 2023-03-20
+        deliverable: paper
+        track: first review
+        id: first-review-notification
+      - milestone: submission
+        at: 2023-04-17
+        deliverable: revised paper
+      - milestone: notification
+        at: 2023-05-05
+        deliverable: paper
+        track: final decision
+      - milestone: camera-ready
+        at: 2023-05-19
+        deliverable: paper
+    counts:
+      submissions:
+        overall:
+          submitted: 54
+          accepted: 16
+  2024:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2024-07-08
+      end: 2024-07-10
+    location: Montreal, Quebec, Canada
+    links:
+      - type: website
+        url: https://spmconf.github.io/SPM2024/Organizer.html
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://spmconf.github.io/SPM2024/CfP.html
+        label: Call for papers
+      - type: source
+        url: https://spmconf.github.io/SPM2024/Register.html
+        label: Author registration information
+      - type: source
+        url: https://cris.unibo.it/bitstream/11585/980481/1/spm-2024_editorial_july15.pdf
+        label: Guest editorial and paper counts
+    committees:
+      program:
+        - name: Yunbo Zhang
+          affiliation: Rochester Institute of Technology, USA
+          role: chair
+        - name: Lucia Romani
+          affiliation: University di Bologna, Italy
+          role: chair
+        - name: Weiwei Xu
+          affiliation: Zhejiang university, China
+          role: chair
+        - name: Ergun Akleman
+          affiliation: Texas A&M University
+        - name: Ursula Augsdörfer
+          affiliation: Graz University of Technology, Institute of Computer Graphics and Knowledge Visualization
+        - name: Alexandra Bac
+          affiliation: LSIS - Aix-Marseille Université
+        - name: Michael Barton
+          affiliation: BCAM
+        - name: Silvia Biasotti
+          affiliation: CNR - IMATI, Italy
+        - name: Pengbo Bo
+          affiliation: Harbin Institute of Technology
+        - name: Dobrina Boltcheva
+          affiliation: Univeristé de Lorraine - LORIA
+        - name: Georges-Pierre Bonneau
+          affiliation: University of Grenoble and INRIA
+        - name: Laurent Buse
+          affiliation: INRIA
+        - name: Marcel Campen
+          affiliation: Osnabrück University
+        - name: Juan Cao
+          affiliation: Xiamen University
+        - name: Frederic Cazals
+          affiliation: INRIA
+        - name: Raphaëlle Chaine
+          affiliation: LIRIS Université Lyon 1
+        - name: Zhonggui Chen
+          affiliation: Xiamen University
+        - name: Renjie Chen
+          affiliation: University of Science and Technology of China
+        - name: Frederic Cordier
+          affiliation: Universite de Haute Alsace
+        - name: Bailin Deng
+          affiliation: Cardiff University
+        - name: Chongyang Deng
+          affiliation: Hangzhou Dianzi University
+        - name: Tor Dokken
+          affiliation: SINTEF
+        - name: Gershon Elber
+          affiliation: Technion- Israel Institute of Technology
+        - name: Guoxin Fang
+          affiliation: The Chinese University of Hong Kong
+        - name: Carlotta Giannelli
+          affiliation: University of Florence
+        - name: Xiaohu Guo
+          affiliation: The University of Texas at Dallas
+        - name: Stefanie Hahmann
+          affiliation: University of Grenoble
+        - name: George Harabin
+          affiliation: Palo Alto Research Center
+        - name: Ying He
+          affiliation: Nanyang Technological University
+        - name: Kai Hormann
+          affiliation: University of Lugano
+        - name: Jida Huang
+          affiliation: University of Illinois at Chicago
+        - name: Horea Ilies
+          affiliation: University of Connecticut
+        - name: Ravi Janardan
+          affiliation: University of Minnesota
+        - name: Bert Juettler
+          affiliation: Johannes Kepler University
+        - name: Mario Kapl
+          affiliation: Department of Engineering & IT, Carinthia University of Applied Sciences
+        - name: Jiri Kosinka
+          affiliation: University of Groningen
+        - name: Adarsh Krishnamurthy
+          affiliation: Iowa State University
+        - name: Vinayak Krishnamurthy
+          affiliation: Texas A&M University
+        - name: Tsz Ho Kwok
+          affiliation: Concordia University
+        - name: Miroslav Lavicka
+          affiliation: UWB Plzen
+        - name: Ligang Liu
+          affiliation: University of Science and Technology of China
+        - name: Shengjun Liu
+          affiliation: Central South University
+        - name: Xingchen Liu
+          affiliation: University of California, Berkeley
+        - name: Marco Livesu
+          affiliation: IMATI CNR
+        - name: Stephen Mann
+          affiliation: University of Waterloo
+        - name: Nicolas Mellado
+          affiliation: Université de Toulouse ; UPS ; IRIT
+        - name: Scott Mitchell
+          affiliation: Sandia National Laboratories
+        - name: Geraldine Morin
+          affiliation: University of Toulouse
+        - name: Bernard Mourrain
+          affiliation: INRIA
+        - name: Przemyslaw Musialski
+          affiliation: New Jersey Institute of Technology
+        - name: Jean-Philippe Pernot
+          affiliation: Arts et Métiers ParisTech
+        - name: Jorg E Peters
+          affiliation: University of Florida
+        - name: Hong Qin
+          affiliation: Stony Brook University
+        - name: Trevor Robinson
+          affiliation: Queen's University Belfast
+        - name: Nickolas S. Sapidis
+          affiliation: Depart. of Mechanical Engineering, University of Western Macedonia
+        - name: Scott Schaefer
+          affiliation: Texas A&M University
+        - name: Teseo Schneider
+          affiliation: University of Victoria
+        - name: Hyewon Seo
+          affiliation: ICube - University of Strasbourg
+        - name: Vadim Shapiro
+          affiliation: University of Wisconsin-Madison
+        - name: Peng Song
+          affiliation: Singapore University of Technology and Design
+        - name: Jean-Marc Thiery
+          affiliation: Adobe
+        - name: Charlie Wang
+          affiliation: Delft University of Technology
+        - name: Jun Wang
+          affiliation: NUAA
+        - name: Jun Wu
+          affiliation: Delft University of Technology
+        - name: Chuhua Xian
+          affiliation: South China University of Technology
+        - name: Shiqing Xin
+          affiliation: Shandong University, China
+        - name: Yongliang Yang
+          affiliation: University of Bath
+        - name: Jessica Zhang
+          affiliation: Carnegie Mellon University
+        - name: Gang Zhao
+          affiliation: Beihang University
+        - name: Jianmin Zheng
+          affiliation: Nanyang Technological University
+        - name: Qiang Zou
+          affiliation: Zhejiang University
+      organizing:
+        - name: Tsz Ho Kwok
+          affiliation: Concordia University, Canada
+          role: chair
+        - name: Franca Giannini
+          affiliation: National Council of Research, Italy
+          role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2024-02-17
+        deliverable: paper abstract
+        previous:
+          - at: 2024-02-03
+            reason: extended
+      - milestone: submission
+        at: 2024-02-17
+        deliverable: full paper
+        previous:
+          - at: 2024-02-03
+            reason: extended
+      - milestone: notification
+        at: 2024-03-21
+        deliverable: paper
+        id: first-review-notification
+        track: first review
+        previous:
+          - at: 2024-03-20
+            reason: rescheduled
+      - milestone: submission
+        at: 2024-04-17
+        deliverable: revised paper
+      - milestone: notification
+        at: 2024-05-05
+        deliverable: paper
+        track: final decision
+      - milestone: camera-ready
+        at: 2024-05-19
+        deliverable: paper
+      - milestone: registration
+        at: 2024-06-07
+        label: Author registration
+    counts:
+      submissions:
+        overall:
+          submitted: 48
+          accepted: 13
+  2025:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2025-10-29
+      end: 2025-11-02
+    location: Hangzhou, Zhejiang, China
+    links:
+      - type: website
+        url: https://spmconf2025.github.io/SPM2025/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://spmconf2025.github.io/SPM2025/CfP.html
+        label: Call for papers and revised dates
+    committees:
+      program:
+        - name: Yunbo Zhang
+          affiliation: Rochester Institute of Technology, USA
+          role: chair
+        - name: Xiaohu Guo
+          affiliation: The University of Texas at Dallas, USA
+          role: chair
+        - name: Lucia Romani
+          affiliation: Università di Bologna, Italy
+          role: chair
+      organizing:
+        - name: Weiwei Xu
+          affiliation: Zhejiang University, China
+          role: chair
+        - name: Gang Xu
+          affiliation: Hangzhou Dianzi University, China
+          role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2025-03-08
+        deliverable: paper abstract
+        previous:
+          - at: 2025-03-01
+            reason: extended
+      - milestone: submission
+        at: 2025-03-15
+        deliverable: full paper
+        previous:
+          - at: 2025-03-01
+            reason: extended
+      - milestone: notification
+        at: 2025-04-25
+        deliverable: paper
+        id: first-review-notification
+        track: first review
+        previous:
+          - at: 2025-04-15
+            reason: rescheduled
+      - milestone: submission
+        at: 2025-05-30
+        deliverable: revised paper
+      - milestone: notification
+        at: 2025-08-10
+        deliverable: paper
+        track: final decision
+        previous:
+          - at: 2025-06-30
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2025-07-30
+        deliverable: paper
+        notes:
+          - The call still listed July 30 after changing the final notification date to August 10.
+  2026:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2026-07-06
+      end: 2026-07-09
+    location: Istanbul, Turkey
+    links:
+      - type: website
+        url: https://spmconf2026.github.io/index.html
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://spmconf2026.github.io/cfp.html
+        label: Call for papers
+    committees:
+      program:
+        - name: Xiaohu Guo
+          affiliation: The University of Texas at Dallas, USA
+          role: chair
+        - name: Tsz Ho Kwok
+          affiliation: Concordia University, Canada
+          role: chair
+        - name: Amir Vaxman
+          affiliation: The University of Edinburgh, UK
+          role: chair
+        - name: Qiang Zou
+          affiliation: Zhejiang University
+        - name: Yuanfeng Zhou
+          affiliation: Shandong University
+        - name: Zichun Zhong
+          affiliation: Wayne State University
+        - name: Jianmin Zheng
+          affiliation: Nanyang Technological University
+        - name: Gang Zhao
+          affiliation: Beihang University
+        - name: Congyi Zhang
+          affiliation: University of Texas at Dallas
+        - name: Jessica Zhang
+          affiliation: Carnegie Mellon University
+        - name: Gang Xu
+          affiliation: Hangzhou Dianzi University
+        - name: Weiwei Xu
+          affiliation: Zhejiang University
+        - name: Shiqing Xin
+          affiliation: Shandong University, China
+        - name: Chuhua Xian
+          affiliation: The South China University of Technology
+        - name: Jun Wu
+          affiliation: Delft University of Technology
+        - name: Charlie Wang
+          affiliation: University of Manchester
+        - name: Bin Wang
+          affiliation: Tsinghua University
+        - name: Ningna Wang
+          affiliation: Columbia University
+        - name: Lucas Vergez
+          affiliation: Condordia University
+        - name: Jean-Marc Thiery
+          affiliation: Adobe Research
+        - name: Hyewon Seo
+          affiliation: ICube - University of Strasbourg
+        - name: Scott Schaefer
+          affiliation: Texas A&M University
+        - name: Lucia Romani
+          affiliation: University of Bologna
+        - name: Jing Ren
+          affiliation: ETH Zurich
+        - name: Konrad Polthier
+          affiliation: Freie Universität Berlin
+        - name: Ergun Akleman
+          affiliation: Texas A&M University
+        - name: Jorg Peters
+          affiliation: University of Florida
+        - name: Jean-Philippe Pernot
+          affiliation: Arts et Métiers ParisTech
+        - name: Scott Mitchell
+          affiliation: Sandia National Laboratories
+        - name: Christopher-Denny Matte
+          affiliation: Concordia University
+        - name: Lin Lu
+          affiliation: Shandong University
+        - name: Xingchen Liu
+          affiliation: University of California, Berkeley
+        - name: Yang Liu
+          affiliation: Microsoft
+        - name: Shengjun Liu
+          affiliation: Central South University
+        - name: Ligang Liu
+          affiliation: University of Science and Technology of China
+        - name: Hongwei Lin
+          affiliation: Zhejiang University
+        - name: Xin Li
+          affiliation: Texas A&M University
+        - name: Adarsh Krishnamurthy
+          affiliation: Iowa State University
+        - name: Vinayak Krishnamurthy
+          affiliation: Texas A&M University
+        - name: Jiří Kosinka
+          affiliation: University of Groningen
+        - name: Mario Kapl
+          affiliation: Department of Engineering & IT, Carinthia University of Applied Sciences
+        - name: Tao Ju
+          affiliation: Washington University in St. Louis
+        - name: Xiaohong Jia
+          affiliation: Chinese Academy of Sciences
+        - name: Jida Huang
+          affiliation: University of Illinois at Chicago
+        - name: Jin Huang
+          affiliation: Zhejiang University
+        - name: Kai Hormann
+          affiliation: University of Lugano
+        - name: Ying He
+          affiliation: Nanyang Technological University
+        - name: Michael Barton
+          affiliation: BCAM
+        - name: George Harabin
+          affiliation: Palo Alto Research Center
+        - name: Stefanie Hahmann
+          affiliation: University of Grenoble
+        - name: Shuming Gao
+          affiliation: 38 Zheda Rd,Hangzhou,Zhejiang Province,P.R.China
+        - name: Xiao-Ming Fu
+          affiliation: University of Science and Technology of China
+        - name: Guoxin Fang
+          affiliation: The Chinese University of Hong Kong
+        - name: Gershon Elber
+          affiliation: Technion- Israel Institute of Technology
+        - name: Bailin Deng
+          affiliation: Cardiff University
+        - name: Zhonggui Chen
+          affiliation: Xiamen University
+        - name: Falai Chen
+          affiliation: Department of Mathematics, University of Science and Technology of China
+        - name: Renjie Chen
+          affiliation: University of Science and Technology of China
+        - name: Frederic Cazals
+          affiliation: INRIA
+        - name: Juan Cao
+          affiliation: Xiamen University
+        - name: Marcel Campen
+          affiliation: Osnabrück University
+        - name: Laurent Buse
+          affiliation: INRIA
+        - name: Georges-Pierre Bonneau
+          affiliation: University of Grenoble and INRIA
+        - name: Pengbo Bo
+          affiliation: Harbin Institute of Technology
+        - name: Silvia Biasotti
+          affiliation: IMATI-CNR
+      organizing:
+        - name: Erkan Gunpinar
+          affiliation: Istanbul Technical University, Türkiye
+          role: chair
+        - name: Ergun Akleman
+          affiliation: Texas A&M University, USA
+          role: chair
+        - name: Charlie C.L. Wang
+          affiliation: The University of Manchester, UK
+          role: chair
+        - name: Jorg Peters
+          affiliation: University of Florida, USA
+          role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2026-02-08
+        deliverable: paper abstract
+        previous:
+          - at: 2026-01-25
+            reason: extended
+      - milestone: submission
+        at: 2026-02-15
+        deliverable: full paper
+        previous:
+          - at: 2026-02-01
+            reason: extended
+      - milestone: submission
+        at: 2026-03-29
+        deliverable: poster
+      - milestone: notification
+        at: 2026-04-03
+        deliverable: paper
+        track: first review
+        previous:
+          - at: 2026-03-20
+            reason: rescheduled
+        id: first-review-notification
+      - milestone: submission
+        at: 2026-05-01
+        deliverable: revised paper
+        previous:
+          - at: 2026-04-17
+            reason: extended
+      - milestone: notification
+        at: 2026-05-19
+        deliverable: paper
+        track: final decision
+        previous:
+          - at: 2026-05-05
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2026-06-02
+        deliverable: paper
+        previous:
+          - at: 2026-05-19
+            reason: extended
+  2027:
+    title: Symposium on Solid and Physical Modeling
+    when:
+      start: 2027-06-21
+      end: 2027-06-25
+    location: Singapore
+    links:
+      - type: website
+        url: https://spmconf2027.github.io/
+      - type: source
+        url: https://solidmodeling.org/spm-conferences/
+        label: Solid Modeling Association conference archive
+    committees:
+      program:
+        - name: Erkan Gunpinar
+          affiliation: Istanbul Technical University, Türkiye
+          role: chair
+        - name: Chiara Eva Catalano
+          affiliation: CNR-IMATI, Italy
+          role: chair
+        - name: Tsz Ho Kwok
+          affiliation: Concordia University, Canada
+          role: chair
+      organizing:
+        - name: Stefanie Hahmann
+          affiliation: Univ. Grenoble Alpes, Inria, France
+          role: chair
+        - name: Xin Li
+          affiliation: Texas A&M University, USA
+          role: chair
+        - name: Ligang Liu
+          affiliation: University of Science and Technology of China, China
+          role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2027-01-31T23:59:00-12:00
+        deliverable: paper abstract
+      - milestone: submission
+        at: 2027-02-07T23:59:00-12:00
+        deliverable: full paper
+      - milestone: notification
+        at: 2027-03-26T23:59:00-12:00
+        deliverable: paper
+        track: first review
+        id: first-review-notification
+      - milestone: submission-registration
+        at: 2027-04-04T23:59:00-12:00
+        deliverable: presentation-only CAD paper
+        id: cad-presentation-intent
+      - milestone: submission
+        at: 2027-04-23T23:59:00-12:00
+        deliverable: revised paper
+      - milestone: notification
+        at: 2027-05-10T23:59:00-12:00
+        deliverable: paper
+        track: final decision
+      - milestone: camera-ready
+        at: 2027-05-24T23:59:00-12:00
+        deliverable: paper
