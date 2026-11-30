@@ -377,6 +377,24 @@ editions:
         at: 2014-11-24
   2016:
     title: 7th Innovations in Theoretical Computer Science Conference
+    deadlines:
+      - milestone: submission
+        at: 2015-08-10
+        deliverable: paper
+      - milestone: notification
+        at: 2015-10-20
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2015-11-20
+        deliverable: paper
+      - milestone: registration
+        at: 2015-12-21
+        tier: early
+      - milestone: hotel
+        at: 2015-12-31
+        previous:
+          - at: 2015-12-24
+            reason: extended
     when:
       start: 2016-01-14
       end: 2016-01-16
@@ -395,6 +413,12 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2840728
         type: source
         label: Proceedings front matter
+      - url: https://web.archive.org/web/20150907212805id_/theory.csail.mit.edu/ITCS2016/
+        type: cfp
+        label: Archived call and important dates
+      - url: https://web.archive.org/web/20151228234420id_/projects.csail.mit.edu/itcs/
+        type: source
+        label: Archived registration and lodging dates
     counts:
       submissions:
         overall:

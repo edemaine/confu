@@ -338,6 +338,28 @@ editions:
         at: 1997-07-10
   1998:
     title: International Symposium on Distributed Computing
+    deadlines:
+      - milestone: submission
+        at: 1998-04-20
+        deliverable: extended abstract
+        previous:
+          - at: 1998-04-17
+            reason: extended
+      - milestone: notification
+        at: 1998-06-23
+        deliverable: extended abstract
+        previous:
+          - at: 1998-06-17
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 1998-07-12
+        deliverable: paper
+        previous:
+          - at: 1998-07-10
+            reason: extended
+      - milestone: registration
+        at: 1998-08-16
+        tier: early
     when:
       start: 1998-09-24
       end: 1998-09-26
@@ -350,6 +372,15 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-49693-9/1
         type: source
         label: Proceedings front matter
+      - url: https://www.disc-conference.org/disc1998/mirror/instruct.htm
+        type: source
+        label: Camera-ready instructions
+      - url: https://www.disc-conference.org/disc1998/mirror/dates.htm
+        type: source
+        label: Revised important dates
+      - url: https://www.disc-conference.org/disc1998/mirror/call98.html
+        type: cfp
+        label: Call for papers
     counts:
       submissions:
         by-track:
@@ -667,6 +698,16 @@ editions:
         at: 2002-07-30
   2003:
     title: International Symposium on Distributed Computing
+    deadlines:
+      - milestone: submission-registration
+        at: 2003-04-09
+        deliverable: abstract
+      - milestone: submission
+        at: 2003-04-09
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2003-07-14
+        deliverable: paper
     when:
       start: 2003-10-01
       end: 2003-10-03
@@ -677,6 +718,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-39989-6/1
         type: source
         label: Proceedings front matter
+      - url: https://www.cs.toronto.edu/disc2003/submit/
+        type: source
+        label: Paper and abstract submission system
     counts:
       submissions:
         by-track:

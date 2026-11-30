@@ -67,6 +67,22 @@ editions:
           affiliation: Queensland University, AU
   2000:
     title: 2nd International Conference on Computers and Games
+    deadlines:
+      - milestone: submission
+        at: 2000-05-22
+        deliverable: paper
+      - milestone: notification
+        at: 2000-07-25
+        deliverable: paper
+      - milestone: camera-ready
+        at: 2000-10-08
+        deliverable: paper for conference proceedings
+        previous:
+          - at: 2000-08-22
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2000-12-04
+        deliverable: paper for Springer proceedings
     location: Hamamatsu, Japan
     when:
       start: 2000-10-26
@@ -77,6 +93,12 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-45579-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://doi.org/10.3233/ICG-2000-23116
+        label: Call for papers in ICGA Journal
+      - type: source
+        url: https://web.archive.org/web/20000818044413id_/http://www.etl.go.jp:80/etl/suiron/~ianf/cg2000/
+        label: Archived conference site with revised dates
     counts:
       submissions:
         overall:

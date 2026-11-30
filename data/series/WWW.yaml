@@ -58,6 +58,31 @@ editions:
           - Deadline for the electronic copy intended for the conference server.
   1995-1:
     title: 3rd International World Wide Web Conference
+    deadlines:
+      - milestone: submission
+        at: 1994-12-01
+        deliverable: tutorial or workshop proposal
+      - milestone: submission
+        at: 1994-12-10
+        deliverable: paper
+      - milestone: notification
+        at: 1995-02-01
+        deliverable: paper
+      - milestone: submission
+        at: 1995-02-15
+        deliverable: poster or demonstration
+      - milestone: notification
+        at: 1995-02-28
+        deliverable: poster or demonstration
+      - milestone: camera-ready
+        at: 1995-02-28
+        deliverable: paper
+      - milestone: submission
+        at: 1995-03-01
+        deliverable: workshop contribution
+      - milestone: registration
+        at: 1995-03-15
+        tier: early
     when:
       start: 1995-04-10
       end: 1995-04-14
@@ -72,6 +97,15 @@ editions:
       - url: https://archives.iw3c2.org/#www3
         type: source
         label: Series archive
+      - url: https://web.archive.org/web/20010527112433id_/http://www.igd.fhg.de/archive/1995_www95/old/papers_call.html
+        type: cfp
+        label: Archived call for papers
+      - url: https://web.archive.org/web/20020308210322id_/http://www.igd.fhg.de/archive/1995_www95/general.html
+        type: source
+        label: Archived conference information
+      - url: https://lists.w3.org/Archives/Public/www-talk/1995Jan/0111.html
+        type: cfp
+        label: Poster and demonstration call
   1995-2:
     title: 4th International World Wide Web Conference
     when:
@@ -106,6 +140,22 @@ editions:
         at: 1995-10-09
   1996:
     title: 5th International World Wide Web Conference
+    deadlines:
+      - milestone: submission
+        at: 1996-01-29
+        deliverable: paper
+      - milestone: submission
+        at: 1996-02-23
+        deliverable: tutorial or workshop proposal
+      - milestone: notification
+        at: 1996-03-04
+        deliverable: paper
+      - milestone: registration
+        at: 1996-03-29
+        tier: early
+      - milestone: camera-ready
+        at: 1996-04-01
+        deliverable: paper
     when:
       start: 1996-05-06
       end: 1996-05-10
@@ -119,8 +169,75 @@ editions:
       - url: https://archives.iw3c2.org/#www5
         type: source
         label: Series archive
+      - url: https://web.archive.org/web/19981203025708id_/http://www5conf.inria.fr/fich_html/call_for_papers.html
+        type: cfp
+        label: Archived call for papers
+      - url: https://archives.iw3c2.org/www5/fich_html/papers/P38/Overview.html
+        type: source
+        label: Archived tutorial and workshop date
+      - url: https://archives.iw3c2.org/www5/fich_html/participation.html
+        type: source
+        label: Registration information
   1997:
     title: 6th International World Wide Web Conference
+    deadlines:
+      - milestone: submission
+        at:
+          date: 1996-12-16
+          time: 12:00
+        deliverable: paper
+        previous:
+          - at: 1996-12-13
+            reason: extended
+        notes:
+          - The call specifies noon Pacific time but calls it daylight time in December.
+      - milestone: submission
+        at: 1997-02-03
+        deliverable: panel
+      - milestone: submission
+        at: 1997-02-07
+        deliverable: tutorial proposal
+      - milestone: submission
+        at: 1997-02-07
+        deliverable: workshop proposal
+      - milestone: notification
+        at: 1997-02-07
+        deliverable: paper
+      - milestone: submission
+        at: 1997-02-17
+        deliverable: poster
+        notes:
+          - The February 1997 call prints 1996 for the submission year. Its notification and final-version dates are in 1997.
+        previous:
+          - at: 1997-02-03
+            reason: extended
+      - milestone: submission
+        at: 1997-02-18
+        deliverable: Developer's Day contribution
+        previous:
+          - at: 1997-02-03
+            reason: extended
+      - milestone: camera-ready
+        at: 1997-02-21
+        deliverable: paper
+      - milestone: notification
+        at: 1997-03-03
+        deliverable: poster
+      - milestone: notification
+        at: 1997-03-05
+        deliverable: Developer's Day contribution
+        previous:
+          - at: 1997-02-24
+            reason: rescheduled
+      - milestone: registration
+        at: 1997-03-14
+        tier: early
+      - milestone: camera-ready
+        at: 1997-03-15
+        deliverable: poster
+      - milestone: camera-ready
+        at: 1997-03-21
+        deliverable: Developer's Day contribution
     when:
       start: 1997-04-07
       end: 1997-04-11
@@ -137,6 +254,24 @@ editions:
       - url: https://archives.iw3c2.org/www6/progctte.html
         type: source
         label: Program committee
+      - url: https://archives.iw3c2.org/www6/posters/
+        type: cfp
+        label: Poster call
+      - url: https://archives.iw3c2.org/www6/devday/call.html
+        type: cfp
+        label: Developer's Day call
+      - url: https://web.archive.org/web/19981205034434id_/http://logic.stanford.edu/www6/cfp.html
+        type: cfp
+        label: Archived paper, poster, and panel call
+      - url: https://archives.iw3c2.org/www6/tutorials/call.html
+        type: cfp
+        label: Tutorial call
+      - url: https://archives.iw3c2.org/www6/workshops/call.html
+        type: source
+        label: Workshop proposal and participation dates
+      - url: https://archives.iw3c2.org/www6/rates.html
+        type: source
+        label: Registration rates
     committees:
       program:
         - name: Michael Genesereth
@@ -195,6 +330,46 @@ editions:
         - name: Mary Zurko
   1998:
     title: 7th International World Wide Web Conference
+    deadlines:
+      - milestone: submission
+        at: 1997-12-01T14:00:00Z
+        deliverable: paper
+      - milestone: submission
+        at: 1997-12-01T14:00:00Z
+        deliverable: poster
+      - milestone: submission
+        at: 1997-12-01T14:00:00Z
+        deliverable: panel proposal
+      - milestone: submission
+        at: 1997-12-01T14:00:00Z
+        deliverable: special interest group meeting proposal
+      - milestone: submission
+        at: 1997-12-01T14:00:00Z
+        deliverable: tutorial proposal
+      - milestone: submission
+        at: 1997-12-01T14:00:00Z
+        deliverable: workshop proposal
+      - milestone: submission
+        at: 1998-01-30T14:00:00Z
+        deliverable: doctoral consortium contribution
+      - milestone: submission
+        at: 1998-01-30T14:00:00Z
+        deliverable: Developers' Day contribution
+      - milestone: notification
+        at: 1998-01-23
+        deliverable: paper
+      - milestone: camera-ready
+        at: 1998-02-23
+        deliverable: paper
+      - milestone: notification
+        at: 1998-02-27
+        deliverable: Developers' Day contribution
+      - milestone: registration
+        at: 1998-02-27
+        tier: early
+      - milestone: camera-ready
+        at: 1998-03-13
+        deliverable: Developers' Day contribution
     when:
       start: 1998-04-14
       end: 1998-04-18
@@ -208,6 +383,12 @@ editions:
       - url: https://archives.iw3c2.org/#www7
         type: source
         label: Series archive
+      - type: cfp
+        url: https://web.archive.org/web/19971212000932id_/http://www7.conf.au:80/cfs.html
+        label: Archived call for submissions
+      - url: https://archives.iw3c2.org/www7/brochure/webbrochure.html
+        type: source
+        label: Conference brochure
   1999:
     title: 8th International World Wide Web Conference
     deadlines:

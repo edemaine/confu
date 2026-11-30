@@ -377,6 +377,18 @@ editions:
           affiliation: Queen’s University
   1998:
     title: 10th Canadian Conference on Computational Geometry
+    deadlines:
+      - milestone: submission
+        at: 1998-05-11
+        deliverable: extended abstract
+      - milestone: notification
+        at: 1998-05-31
+        deliverable: extended abstract
+      - milestone: camera-ready
+        at: 1998-06-30
+        deliverable: full paper
+        notes:
+          - Authors of accepted abstracts could optionally submit a full paper for the proceedings.
     when:
       start: 1998-08-10
       end: 1998-08-12
@@ -393,6 +405,9 @@ editions:
       - type: source
         url: https://sarielhp.org/research/CG/compgeom/msg00002.html
         label: Conference announcement
+      - url: https://web.archive.org/web/19980416053551id_/http://cgm.cs.mcgill.ca/cccg98/call.html
+        type: cfp
+        label: Archived call for papers
     counts:
       submissions:
         overall:
