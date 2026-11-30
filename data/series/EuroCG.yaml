@@ -920,13 +920,32 @@ editions:
           accepted: 66
   2016:
     title: 32nd European Workshop on Computational Geometry
+    deadlines:
+      - milestone: submission
+        at: 2016-01-11
+        deliverable: abstract
+        notes:
+          - Deadline closes at midnight CET.
+      - milestone: notification
+        at: 2016-02-04
+        notes:
+          - Deadline closes at midnight CET.
+      - milestone: camera-ready
+        at: 2016-02-25
+        notes:
+          - Deadline closes at midnight CET.
+      - milestone: registration
+        at: 2016-02-25
+        tier: early
+        notes:
+          - Deadline closes at midnight CET.
     when:
       start: 2016-03-30
       end: 2016-04-01
     location: Lugano, Switzerland
     links:
       - type: website
-        url: http://www.eurocg2016.usi.ch/
+        url: https://www.eurocg2016.usi.ch/
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/2016.pdf
         label: Booklet of abstracts
@@ -1007,6 +1026,17 @@ editions:
         label: Booklet of abstracts
   2018:
     title: 34th European Workshop on Computational Geometry
+    deadlines:
+      - milestone: submission
+        at: 2018-01-09T23:59:00-12:00
+        deliverable: abstract
+      - milestone: notification
+        at: 2018-02-07
+      - milestone: camera-ready
+        at: 2018-02-19T23:59:00-12:00
+      - milestone: registration
+        at: 2018-02-19
+        tier: early
     when:
       start: 2018-03-21
       end: 2018-03-23
@@ -1020,6 +1050,9 @@ editions:
       - type: source
         url: http://eurocg.org/
         label: Series website
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg02484.html
+        label: Final call for papers
     counts:
       submissions:
         overall:
@@ -1196,6 +1229,29 @@ editions:
           affiliation: Universität Würzburg
   2021:
     title: 37th European Workshop on Computational Geometry
+    deadlines:
+      - milestone: submission
+        at: 2021-01-18T23:59:00-12:00
+        deliverable: abstract
+        previous:
+          - at: 2021-01-11T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2021-02-26T23:59:00-12:00
+        previous:
+          - at: 2021-02-19T23:59:00-12:00
+            reason: rescheduled
+      - milestone: registration
+        at: 2021-03-04T23:59:00-12:00
+        tier: early
+        previous:
+          - at: 2021-02-25T23:59:00-12:00
+            reason: extended
+      - milestone: camera-ready
+        at: 2021-03-12T23:59:00-12:00
+        previous:
+          - at: 2021-03-05T23:59:00-12:00
+            reason: extended
     when:
       start: 2021-04-07
       end: 2021-04-09
@@ -1209,6 +1265,12 @@ editions:
       - type: source
         url: http://eurocg.org/
         label: Series website
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg02936.html
+        label: First call for contributions
+      - type: source
+        url: https://dmatheorynet.blogspot.com/2021/01/dmanet-eurocg-2021-deadline-extended.html?m=0
+        label: Revised deadlines
     counts:
       submissions:
         overall:
