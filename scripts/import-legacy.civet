@@ -483,6 +483,8 @@ excludedSeries := new Set([
 seriesAliases := new Map([
   ['Complexity', 'ccc']
   ['CCC', 'ccc']
+  ['MIGHTY', 'mcccc']
+  ['MCCCC', 'mcccc']
   ['CGames', 'cgames']
   ['CGamesW', 'cgames']
   ['CG', 'cgames']
@@ -554,12 +556,15 @@ seriesNames := new Map([
   ['ec', {acronym: 'EC', title: 'ACM Conference on Economics and Computation'}]
   ['egc', {acronym: 'EGC', title: 'Spanish Meeting on Computational Geometry'}]
   ['eurocomb', {acronym: 'EuroComb', title: 'European Conference on Combinatorics, Graph Theory and Applications'}]
+  ['fcrc', {acronym: 'FCRC', title: 'ACM Federated Computing Research Conference'}]
   ['fun', {acronym: 'FUN', title: 'International Conference on Fun with Algorithms'}]
   ['fwcg', {acronym: 'FWCG', title: 'Fall Workshop on Computational Geometry', formerIds: ['CGC', 'CGW']}]
+  ['integers', {acronym: 'INTEGERS', title: 'Integers Conference'}]
   ['itcs', {acronym: 'ITCS', title: 'Innovations in Theoretical Computer Science'}]
   ['iwoca', {acronym: 'IWOCA', title: 'International Workshop on Combinatorial Algorithms'}]
   ['jcdcg', {id: 'JCDCGGG', acronym: 'JCDCG^3', title: 'Japan Conference on Discrete and Computational Geometry, Graphs, and Games', formerIds: ['JCDCG-3', 'JCDCG3']}]
   ['lics', {acronym: 'LICS', title: 'ACM/IEEE Symposium on Logic in Computer Science'}]
+  ['mcccc', {acronym: 'MCCCC', title: 'Midwestern Conference on Combinatorics and Combinatorial Computing', formerIds: ['MIGHTY']}]
   ['osme', {acronym: 'OSME', title: 'International Meeting on Origami in Science, Mathematics, and Education'}]
   ['podc', {acronym: 'PODC', title: 'ACM Symposium on Principles of Distributed Computing'}]
   ['popl', {acronym: 'POPL', title: 'ACM SIGPLAN Symposium on Principles of Programming Languages'}]
@@ -712,7 +717,8 @@ convertCatalog := (records) ->
         delete edition.topics
       else
         edition.topics ??= []
-      if edition.acronym === entry.acronym
+      // MIGHTY was a legacy catalog ID for these MCCCC editions.
+      if edition.acronym === entry.acronym || groupId === 'mcccc' && edition.acronym === 'MIGHTY'
         delete edition.acronym
       if edition.title === entry.title
         delete edition.title
