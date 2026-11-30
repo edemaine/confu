@@ -53,6 +53,8 @@ The [Pages workflow](.github/workflows/pages.yml) publishes the site on pushes t
 
 To propose a change, update the relevant file in [data/series/](data/series/) and open a pull request. Each file holds shared information about a series and an `editions` mapping keyed by year or edition ID. Link to the source for new facts when available, such as a call for papers or proceedings preface.
 
+Preserve acronym capitalization, as in `EuroCG`. Every series acronym, edition acronym, and entry in `formerIds` must contain at least one uppercase letter.
+
 Run `pnpm format:data` to format the YAML with Prettier and `pnpm check:data` to validate it against the [schemas](data/schema/), check topic slugs against [data/topics.yaml](data/topics.yaml), check calendar IDs, and verify that physical locations can be mapped. If a venue fails location validation, update [data/location-coordinates.yaml](data/location-coordinates.yaml) or record an explicit exception as described in [DESIGN.md](DESIGN.md).
 
 The [CI workflow](.github/workflows/check.yml) checks data and formatting on pull requests and pushes to `main`. Pull requests also build the site. Publishing runs separately and depends on the Pages build.

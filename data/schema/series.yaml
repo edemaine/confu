@@ -5,10 +5,12 @@ required: [id, acronym, title, editions]
 additionalProperties: false
 properties:
   id: { $ref: "#/definitions/text" }
-  acronym: { $ref: "#/definitions/text" }
+  acronym: { $ref: "#/definitions/acronym" }
   title: { $ref: "#/definitions/text" }
   calendarId: { $ref: "#/definitions/text" }
-  formerIds: { $ref: "#/definitions/textList" }
+  formerIds:
+    type: array
+    items: { $ref: "#/definitions/acronym" }
   topics: { $ref: "#/definitions/topicList" }
   notes: { $ref: "#/definitions/textList" }
   links: { $ref: "#/definitions/links" }
@@ -33,6 +35,10 @@ properties:
 
 definitions:
   text: { type: string, minLength: 1 }
+  acronym:
+    description: Contains at least one uppercase letter anywhere.
+    type: string
+    pattern: '\p{Lu}'
   textList:
     type: array
     items: { $ref: "#/definitions/text" }
@@ -254,7 +260,7 @@ definitions:
     type: object
     additionalProperties: false
     properties:
-      acronym: { $ref: "#/definitions/text" }
+      acronym: { $ref: "#/definitions/acronym" }
       title: { $ref: "#/definitions/text" }
       year: { $ref: "#/definitions/year" }
       calendarId: { $ref: "#/definitions/text" }

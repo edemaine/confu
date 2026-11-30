@@ -9,8 +9,8 @@ export loadSeries := (records, pathFor = (path) => path) ->
   series := Object.entries(records).map ([file, record]) =>
     slug := record.id && slugify(record.id)
     slugKey := slug?.toLowerCase()
-    if !/^[A-Z]/.test(slug ?? '')
-      throw new Error(`Series URL segment must start with an uppercase letter in ${file}`)
+    if !/[A-Z]/.test(slug ?? '')
+      throw new Error(`Series URL segment must contain an uppercase letter in ${file}`)
     if slugs.has(slugKey) || !record.title || !record.editions
       throw new Error(`Invalid or duplicate series in ${file}`)
     slugs.add(slugKey)

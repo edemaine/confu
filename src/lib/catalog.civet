@@ -14,7 +14,7 @@ export legacyRootPaths := ->
   paths := new Map()
   add := (path, item, edition?) ->
     key := path.toLowerCase()
-    if !/^[A-Z]/.test(path) || slugs.has(key)
+    if !/\p{Lu}/u.test(path) || slugs.has(key)
       return
     if !paths.has(key)
       paths.set(key, {path, item, edition})
