@@ -33,15 +33,19 @@ editions:
       - type: source
         url: https://webpages.ciencias.ulisboa.pt/~faconceicao/publications.htm
         label: Conference source
+      - type: source
+        label: Deadline source
+        url: https://www.cs.columbia.edu/~wenyu/research/cfp/
+    deadlines:
+      - milestone: submission
+        at: 2004-09-30
+        deliverable: paper
+      - milestone: notification
+        at: 2004-12-01
   2007:
     deadlines:
       - milestone: submission
         at: 2006-11-15
-      - milestone: submission
-        id: alternate-submission
-        at: 2007-05-31
-        notes:
-          - full version for special issue
       - milestone: notification
         at: 2007-01-15
       - milestone: registration
@@ -49,6 +53,17 @@ editions:
         tier: early
       - milestone: camera-ready
         at: 2007-02-15
+      - milestone: registration
+        at: 2007-03-01
+      - milestone: submission
+        id: alternate-submission
+        at: 2007-07-31
+        notes:
+          - full version for special issue
+        deliverable: paper
+        tracks:
+          - Journal special issue
+        reference: https://www.euro-online.org/enog/inoc2007/id.html
     when:
       start: 2007-04-22
       end: 2007-04-25
@@ -66,6 +81,9 @@ editions:
         label: Committees
       - type: program
         url: https://www.euro-online.org/enog/inoc2007/INOC%202007%20-%20program.htm
+      - type: source
+        label: Deadline source
+        url: https://www.euro-online.org/enog/inoc2007/id.html
     committees:
       program:
         - name: B. Fortz
@@ -140,6 +158,36 @@ editions:
       - type: source
         url: https://www-sop.inria.fr/teams/mascotte/conferences/list/past_main.php
         label: Conference source
+      - type: source
+        label: Deadline source
+        url: https://na-digest.coecis.cornell.edu/na-digest-html/08/v08n45.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20090225154745id_/http://www.di.unipi.it/INOC2009/dates.html
+    deadlines:
+      - milestone: submission
+        at: 2008-11-18
+        deliverable: paper
+        previous:
+          - at: 2008-10-31
+            reason: extended
+        reference: https://web.archive.org/web/20090225154745id_/http://www.di.unipi.it/INOC2009/dates.html
+      - milestone: notification
+        at: 2009-01-15
+      - milestone: camera-ready
+        at: 2009-02-15
+      - milestone: registration
+        at: 2009-03-07
+        tier: early
+        previous:
+          - at: 2009-02-20
+            reason: extended
+        reference: https://web.archive.org/web/20090225154745id_/http://www.di.unipi.it/INOC2009/dates.html
+      - milestone: submission
+        at: 2009-07-31
+        deliverable: paper
+        tracks:
+          - Journal special issue
   2011:
     title: 5th International Network Optimization Conference
     when:
@@ -155,6 +203,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-21527-8/1
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2011/02/dmanet-extended-deadline-inoc-2011.html?m=0
     counts:
       submissions:
         breakdown:
@@ -165,6 +216,20 @@ editions:
         - name: Julia Pahl
         - name: Torsten Reiners
         - name: Stefan Voß
+    deadlines:
+      - milestone: submission
+        at: 2011-02-28
+        deliverable: paper
+        previous:
+          - at: 2011-02-15
+            reason: extended
+      - milestone: notification
+        at: 2011-03-15
+      - milestone: camera-ready
+        at: 2011-04-15
+      - milestone: registration
+        at: 2011-05-01
+        tier: early
   2013:
     title: 6th International Network Optimization Conference
     when:
@@ -178,6 +243,32 @@ editions:
       - type: source
         url: https://www.genconv.org/conferences-2011-2014/
         label: Conference source
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/12/v12n42.html
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20130216065334id_/http://eventos.ull.es/inoc2013/important-dates/
+    deadlines:
+      - milestone: submission
+        at: 2012-12-10
+        deliverable: paper
+        previous:
+          - at: 2012-12-01
+            reason: extended
+        reference: https://web.archive.org/web/20130216065334id_/http://eventos.ull.es/inoc2013/important-dates/
+      - milestone: notification
+        at: 2013-02-15
+      - milestone: camera-ready
+        at: 2013-03-05
+      - milestone: registration
+        at: 2013-03-20
+        tier: early
+      - milestone: submission
+        at: 2013-08-31
+        deliverable: paper
+        tracks:
+          - Journal special issue
   2015:
     title: 7th International Network Optimization Conference
     when:
@@ -191,9 +282,17 @@ editions:
       - type: source
         url: https://mailman.euro-online.org/hyperkitty/list/enog%40mail.euro-online.org/2014/12/
         label: Conference source
+      - type: source
+        label: Deadline source
+        url: https://mailman.euro-online.org/hyperkitty/list/enog%40mail.euro-online.org/thread/FEWJNHOMTEMY4PS7CZ4ZQ6FL4CFYFFMU/
     deadlines:
       - milestone: submission
         at: 2014-12-15
+        deliverable: paper
+        previous:
+          - at: 2014-12-01
+            reason: extended
+        reference: https://mailman.euro-online.org/hyperkitty/list/enog%40mail.euro-online.org/thread/FEWJNHOMTEMY4PS7CZ4ZQ6FL4CFYFFMU/
       - milestone: notification
         at: 2015-02-02
       - milestone: camera-ready
@@ -273,13 +372,32 @@ editions:
         at: 2016-11-15
         deliverable: paper
       - milestone: submission
-        at: 2017-01-20
+        at: 2017-01-27
         deliverable: abstract
+        previous:
+          - at: 2017-01-20
+            reason: extended
+        reference: http://inoc2017.fc.ul.pt/
       - milestone: notification
-        at: 2017-01-25
+        at: 2017-02-03
+        previous:
+          - at: 2017-01-25
+            reason: extended
+        reference: http://inoc2017.fc.ul.pt/
       - milestone: registration
-        at: 2017-01-31
+        at: 2017-02-10
         tier: early
+        previous:
+          - at: 2017-01-31
+            reason: extended
+        reference: http://inoc2017.fc.ul.pt/
+      - milestone: camera-ready
+        at: 2017-03-31
+      - milestone: submission
+        at: 2017-05-31
+        deliverable: paper
+        tracks:
+          - Journal special issue
     committees:
       organizing:
         - name: Luis Gouveia
@@ -312,6 +430,9 @@ editions:
       - type: source
         url: https://openproceedings.org/2019/conf/inoc/frontmatter.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://mailman.euro-online.org/hyperkitty/list/enog%40mail.euro-online.org/thread/E3O46ZP2QOQ6HEMCGLAFVQMBSGDFXLJN/
     counts:
       submissions:
         breakdown:
@@ -392,11 +513,27 @@ editions:
         - name: Benoit Darties
         - name: Michael Poss
     deadlines:
+      - milestone: submission
+        at: 2019-03-01
+        deliverable: paper
+        previous:
+          - at: 2019-02-15
+            reason: extended
+      - milestone: notification
+        at: 2019-04-01
       - milestone: camera-ready
         at: 2019-05-01
+      - milestone: submission
+        at: 2019-05-01
+        deliverable: extended abstract
       - milestone: registration
         at: 2019-05-15
         tier: early
+      - milestone: submission
+        at: 2019-09-15
+        deliverable: paper
+        tracks:
+          - Journal special issue
   2022:
     title: 10th International Network Optimization Conference
     when:
@@ -416,6 +553,9 @@ editions:
       - type: source
         url: https://openproceedings.org/2022/conf/inoc/Frontmatter.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://sites.google.com/view/inoc2022/call-for-papers
     counts:
       submissions:
         breakdown:
@@ -502,6 +642,30 @@ editions:
           affiliation: RWTH Aachen University (Germany)
         - name: Hande Yaman
           affiliation: KU Leuven (Belgium)
+    deadlines:
+      - milestone: submission
+        at: 2021-10-15
+        deliverable: paper
+      - milestone: submission
+        at: 2021-11-26
+        deliverable: extended abstract
+      - milestone: notification
+        at: 2021-12-17
+      - milestone: camera-ready
+        at: 2022-01-17
+      - milestone: registration
+        at: 2022-03-21
+        tier: early
+        previous:
+          - at: 2022-01-17
+            reason: extended
+      - milestone: registration
+        at: 2022-05-15
+      - milestone: submission
+        at: 2022-10-15
+        deliverable: paper
+        tracks:
+          - Journal special issue
   2024:
     title: 11th International Network Optimization Conference
     when:
@@ -519,6 +683,9 @@ editions:
       - type: source
         url: https://www.openproceedings.org/2024/conf/inoc/Frontmatter.pdf
         label: Proceedings front matter
+      - type: source
+        label: Deadline source
+        url: https://inoc2024.sciencesconf.org/data/pages/Networks_SI_Call_for_Papers_INOC2024.pdf
     counts:
       submissions:
         breakdown:
@@ -578,6 +745,36 @@ editions:
           affiliation: University College Dublin, Ireland
         - name: Walid Ben Ameur
           affiliation: Telecom Sudparis, France
+    deadlines:
+      - milestone: submission
+        at: 2023-12-10
+        deliverable: paper
+        previous:
+          - at: 2023-11-30
+            reason: extended
+      - milestone: submission
+        at: 2023-12-10
+        deliverable: extended abstract
+        previous:
+          - at: 2023-11-30
+            reason: extended
+      - milestone: notification
+        at: 2024-01-19
+        previous:
+          - at: 2024-01-15
+            reason: extended
+      - milestone: camera-ready
+        at: 2024-02-15
+      - milestone: registration
+        at: 2024-02-15
+        tier: early
+      - milestone: registration
+        at: 2024-02-23
+      - milestone: submission
+        at: 2024-08-31
+        deliverable: paper
+        tracks:
+          - Journal special issue
   2026:
     title: 12th International Network Optimization Conference
     when:
@@ -615,6 +812,9 @@ editions:
       - type: program
         url: https://www.euro-online.org/inoc2026/conference-program/schedule/
         label: Detailed program
+      - type: source
+        label: Deadline source
+        url: https://www.euro-online.org/inoc2026/networks/
     counts:
       submissions:
         breakdown:
@@ -624,21 +824,57 @@ editions:
       - milestone: submission
         at: 2026-01-30
         deliverable: paper
+        previous:
+          - at: 2026-01-16
+            reason: extended
+        reference: https://www.euro-online.org/inoc2026/dates/
       - milestone: submission
         at: 2026-02-07
         deliverable: abstract
+        previous:
+          - at: 2026-01-30
+            reason: extended
+        reference: https://www.euro-online.org/inoc2026/dates/
       - milestone: notification
         at: 2026-02-23
         deliverable: paper
+        previous:
+          - at: 2026-01-30
+            reason: extended
+          - at: 2026-02-13
+            reason: extended
+        reference: https://www.euro-online.org/inoc2026/dates/
       - milestone: notification
         at: 2026-02-27
         deliverable: abstract
+        previous:
+          - at: 2026-02-13
+            reason: extended
+          - at: 2026-02-20
+            reason: extended
+        reference: https://www.euro-online.org/inoc2026/dates/
       - milestone: registration
         at: 2026-03-13
         tier: early
+        previous:
+          - at: 2026-03-06
+            reason: extended
+        reference: https://www.euro-online.org/inoc2026/dates/
       - milestone: camera-ready
         at: 2026-03-13
         deliverable: paper
+        previous:
+          - at: 2026-03-06
+            reason: extended
+        reference: https://www.euro-online.org/inoc2026/dates/
+      - milestone: submission
+        at: 2026-08-31
+        deliverable: paper
+        tracks:
+          - Journal special issue
+        previous:
+          - at: 2026-07-31
+            reason: extended
     committees:
       steering:
         - name: Edoardo Amaldi
@@ -759,6 +995,16 @@ editions:
           affiliation: Johannes Kepler University, Austria
         - name: Clemens Thielen
           affiliation: Weihenstephan-Triesdorf University of Applied Sciences, Germany
+  2027:
+    title: 13th International Network Optimization Conference
+    when:
+      start: 2027-10-13
+      end: 2027-10-15
+    location: Lisbon, Portugal
+    links:
+      - type: source
+        label: Preliminary announcement
+        url: https://mailman.euro-online.org/hyperkitty/list/enog%40mail.euro-online.org/thread/QCFOEGOTNA3WHLOGIYGFDN4BOWMMG6Y4/
 links:
   - type: website
     url: https://www.euro-online.org/enog/

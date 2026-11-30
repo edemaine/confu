@@ -34,6 +34,11 @@ editions:
     deadlines:
       - milestone: submission
         at: 1981-03-02
+      - milestone: submission
+        at: 1981-06-12
+        deliverable: paper
+        tracks:
+          - Post-proceedings
     committees:
       organizing:
         - name: Fred S. Roberts
@@ -122,6 +127,16 @@ editions:
         - name: Maria M. Klawe
         - name: Daniel J. Kleitman
         - name: Richard D. Ringeisen
+    deadlines:
+      - milestone: submission
+        at: 1989-12-22
+        deliverable: minisymposium proposal
+      - milestone: submission
+        at: 1990-01-12
+        deliverable: abstract
+        previous:
+          - at: 1990-01-05
+            reason: extended
   1992:
     title: 6th SIAM Conference on Discrete Mathematics
     when:
@@ -132,6 +147,16 @@ editions:
       - type: source
         url: https://netlib.org/na-digest-html/92/v92n07.html
         label: Conference announcement
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/91/v91n47.html
+    deadlines:
+      - milestone: submission
+        at: 1991-11-21
+        deliverable: abstract
+        previous:
+          - at: 1991-11-15
+            reason: extended
   1994:
     title: 7th SIAM Conference on Discrete Mathematics
     when:
@@ -142,6 +167,21 @@ editions:
       - type: source
         url: https://netlib.org/na-digest-html/93/v93n33.html
         label: Conference announcement
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/93/v93n45.html
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/94/v94n18.html
+    deadlines:
+      - milestone: submission
+        at: 1993-12-20
+        deliverable: abstract
+      - milestone: hotel
+        at: 1994-05-30
+      - milestone: registration
+        at: 1994-06-08
+        tier: early
   1996:
     title: 8th SIAM Conference on Discrete Mathematics
     when:
@@ -157,7 +197,27 @@ editions:
       - type: program
         url: https://wwwarchive.z13.web.core.windows.net/meetings/dm96/glance.htm
         label: Program
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm96/htlinfo.htm
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm96/dorminfo.htm
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/95/v95n29.html
     deadlines:
+      - milestone: submission
+        at: 1995-11-01
+        deliverable: minisymposium proposal
+      - milestone: submission
+        at: 1995-12-01
+        deliverable: abstract
+      - milestone: hotel
+        at: 1996-05-15
+      - milestone: hotel
+        at: 1996-05-15
+        label: Dormitory reservation
       - milestone: registration
         at: 1996-06-03
         tier: early
@@ -170,12 +230,25 @@ editions:
     title: 9th SIAM Conference on Discrete Mathematics
     deadlines:
       - milestone: submission
-        at: 1997-01-02
-        notes:
-          - abstract for lecture or poster
-      - milestone: submission
         at: 1997-12-01
         deliverable: minisymposium proposal
+      - milestone: submission
+        at: 1998-01-02
+        notes:
+          - abstract for lecture or poster
+        deliverable: abstract
+        reference: https://www.netlib.org/na-digest-html/97/v97n49.html
+      - milestone: hotel
+        at: 1998-06-01
+        label: Dormitory reservation
+        previous:
+          - at: 1998-05-01
+            reason: extended
+      - milestone: hotel
+        at: 1998-06-10
+      - milestone: registration
+        at: 1998-06-23
+        tier: early
     when:
       start: 1998-07-12
       end: 1998-07-15
@@ -194,6 +267,9 @@ editions:
       - type: source
         url: https://netlib.org/na-digest-html/97/v97n47.html
         label: Minisymposium call
+      - type: source
+        label: Deadline source
+        url: https://www.netlib.org/na-digest-html/97/v97n49.html
     relationships:
       - type: sibling
         series: SIAM AM
@@ -231,6 +307,14 @@ editions:
     title: 10th SIAM Conference on Discrete Mathematics
     deadlines:
       - milestone: submission
+        at: 1999-12-15
+        deliverable: minisymposium proposal
+      - milestone: submission
+        at: 1999-12-15
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+      - milestone: submission
         at: 2000-01-17
         notes:
           - abstracts for presentations
@@ -239,9 +323,6 @@ editions:
         tier: early
       - milestone: hotel
         at: 2000-05-20
-      - milestone: submission
-        at: 1999-12-15
-        deliverable: minisymposium proposal
     when:
       start: 2000-06-12
       end: 2000-06-15
@@ -263,6 +344,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/dm00/invited.htm
         label: Invited presentations
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/99/v99n26.html
     notes:
       - Conflicts with [SoCG 2000]
     plenary:
@@ -315,6 +399,23 @@ editions:
         previous:
           - at: 2002-03-07
             reason: extended
+      - milestone: submission
+        at: 2002-04-04
+        deliverable: minisymposium proposal
+        previous:
+          - at: 2002-03-07
+            reason: extended
+      - milestone: submission
+        at: 2002-04-04
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+        previous:
+          - at: 2002-03-07
+            reason: extended
+      - milestone: registration
+        at: 2002-07-12
+        tier: early
     when:
       start: 2002-08-11
       end: 2002-08-14
@@ -324,6 +425,9 @@ editions:
         url: http://www.siam.org/meetings/dm02/
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/dm02/body_cfp.htm
+      - type: source
+        label: Deadline source
+        url: https://netlib.org/na-digest-html/02/v02n22.html
     plenary:
       - name: George Andrews
         affiliation: Penn State University
@@ -368,8 +472,16 @@ editions:
     title: 12th SIAM Conference on Discrete Mathematics
     deadlines:
       - milestone: submission
+        at: 2003-12-11
+        deliverable: minisymposium proposal
+      - milestone: submission
         at: 2004-01-08
         deliverable: abstract
+      - milestone: submission
+        at: 2004-01-08
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
     when:
       start: 2004-06-13
       end: 2004-06-16
@@ -379,6 +491,9 @@ editions:
         url: http://www.siam.org/meetings/dm04/
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/DM04/index.htm
+      - type: source
+        label: Deadline source
+        url: https://www.netlib.org/na-digest-html/03/v03n32.html
     committees:
       organizing:
         - name: Mark Ellingham
@@ -411,6 +526,12 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/dm06/
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm06/reginfo.php.html
+      - type: source
+        label: Deadline source
+        url: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/Past-Events/13th-SIAM-Conference-on-Discrete-Mathematics-DM-2006
     plenary:
       - name: Noga Alon
         affiliation: Tel Aviv University and Institute for Advanced Studies
@@ -455,6 +576,21 @@ editions:
         - name: Douglas B. West
           role: chair
           affiliation: University of Illinois at Urbana-Champaign
+    deadlines:
+      - milestone: submission
+        at: 2006-01-18
+        deliverable: minisymposium proposal
+      - milestone: submission
+        at: 2006-02-08
+        deliverable: abstract
+      - milestone: submission
+        at: 2006-02-08
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+      - milestone: registration
+        at: 2006-05-29T16:00:00-04:00
+        tier: early
   2008:
     title: 14th SIAM Conference on Discrete Mathematics
     deadlines:
@@ -465,16 +601,32 @@ editions:
             reason: extended
         notes:
           - minisymposium proposals
+        deliverable: minisymposium proposal
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/dm08/submissions.php.html
       - milestone: submission
         at: 2008-01-21
         deliverable: abstract
         previous:
           - at: 2008-01-02
             reason: extended
+      - milestone: submission
+        at: 2008-01-21
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+        previous:
+          - at: 2008-01-02
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2008-03
       - milestone: registration
         at: 2008-05-19
       - milestone: hotel
         at: 2008-05-19
+      - milestone: registration
+        at: 2008-05-19T16:00:00-04:00
+        tier: early
     when:
       start: 2008-06-16
       end: 2008-06-19
@@ -482,6 +634,12 @@ editions:
     links:
       - type: website
         url: http://www.siam.org/meetings/dm08/
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm08/submissions.php.html
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm08/reginfo.php.html
     plenary:
       - name: Anne Condon
         affiliation: The University of British Columbia, Canada
@@ -564,6 +722,15 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/dm10/invited.php.html
         label: Plenary speakers
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm10/submissions.php.html
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm10/reginfo.php.html
+      - type: source
+        label: Deadline source
+        url: https://na-digest.coecis.cornell.edu/na-digest-html/09/v09n46.html
     counts:
       registrations:
         total: 356
@@ -592,6 +759,28 @@ editions:
           affiliation: Rutgers University
         - name: Peter Winkler
           affiliation: Dartmouth College
+    deadlines:
+      - milestone: submission
+        at: 2009-11-16
+        deliverable: travel award application
+      - milestone: submission
+        at: 2010-01-04
+        deliverable: minisymposium proposal
+      - milestone: submission
+        at: 2010-01-18
+        deliverable: abstract
+      - milestone: submission
+        at: 2010-01-18
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+      - milestone: notification
+        at:
+          month: 2010-03
+          part: early
+      - milestone: registration
+        at: 2010-05-17
+        tier: early
   2012:
     title: 16th SIAM Conference on Discrete Mathematics
     when:
@@ -627,6 +816,12 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/dm12/invited.php.html
         label: Plenary speakers
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm12/submissions.php.html
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm12/reginfo.php.html
     counts:
       registrations:
         total: 367
@@ -657,6 +852,30 @@ editions:
           affiliation: Massachusetts Institute of Technology, USA
         - name: Prasad Tetali
           affiliation: Georgia Institute of Technology, USA
+    deadlines:
+      - milestone: submission
+        at: 2012-01-04
+        deliverable: minisymposium proposal
+      - milestone: submission
+        at: 2012-01-23
+        deliverable: abstract
+        previous:
+          - at: 2012-01-18
+            reason: extended
+      - milestone: submission
+        at: 2012-01-23
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+        previous:
+          - at: 2012-01-18
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2012-03
+      - milestone: registration
+        at: 2012-05-21T16:00:00-04:00
+        tier: early
   2014:
     title: 17th SIAM Conference on Discrete Mathematics
     when:
@@ -695,6 +914,12 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/dm14/invited.php.html
         label: Plenary speakers
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm14/submissions.php.html
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm14/reginfo.php.html
     counts:
       registrations:
         total: 319
@@ -721,6 +946,26 @@ editions:
           affiliation: University of California, Los Angeles, USA
         - name: Robin Thomas
           affiliation: Georgia Institute of Technology, USA
+    deadlines:
+      - milestone: submission
+        at: 2014-01-15
+        deliverable: minisymposium proposal
+        previous:
+          - at: 2014-01-08
+            reason: extended
+      - milestone: submission
+        at: 2014-02-11
+        deliverable: abstract
+      - milestone: submission
+        at: 2014-02-11
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+      - milestone: notification
+        at: 2014-03-07
+      - milestone: registration
+        at: 2014-05-19T16:00:00-04:00
+        tier: early
   2016:
     title: 18th SIAM Conference on Discrete Mathematics
     when:
@@ -761,6 +1006,12 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/dm16/invited.php.html
         label: Plenary speakers
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm16/submissions.php.html
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm16/reginfo.php.html
     counts:
       registrations:
         total: 335
@@ -797,6 +1048,31 @@ editions:
           affiliation: Georgia State University, USA
         - name: Yi Zhao
           affiliation: Georgia State University, USA
+    deadlines:
+      - milestone: submission
+        at: 2016-01-11
+        deliverable: minisymposium proposal
+      - milestone: submission
+        at: 2016-02-08
+        deliverable: abstract
+        previous:
+          - at: 2016-02-01
+            reason: extended
+      - milestone: submission
+        at: 2016-02-08
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+        previous:
+          - at: 2016-02-01
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2016-03
+          part: mid
+      - milestone: registration
+        at: 2016-05-09T16:00:00-04:00
+        tier: early
   2018:
     title: 19th SIAM Conference on Discrete Mathematics
     when:
@@ -832,6 +1108,12 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/dm18/invited.php.html
         label: Plenary speakers
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm18/submissions.php.html
+      - type: source
+        label: Deadline source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/dm18/reginfo.php.html
     counts:
       registrations:
         total: 322
@@ -872,6 +1154,28 @@ editions:
           affiliation: University of Colorado Denver, USA
         - name: Florian Pfender
           affiliation: University of Colorado Denver, USA
+    deadlines:
+      - milestone: submission
+        at: 2018-01-17
+        deliverable: minisymposium proposal
+        previous:
+          - at: 2018-01-08
+            reason: extended
+      - milestone: submission
+        at: 2018-01-29
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-01-29
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+      - milestone: notification
+        at:
+          month: 2018-02
+          part: late
+      - milestone: registration
+        at: 2018-05-07
+        tier: early
   2020:
     title: SIAM Conference on Discrete Mathematics (rescheduled)
     notes:
@@ -879,6 +1183,33 @@ editions:
     links:
       - type: website
         url: https://www.siam.org/conferences-events/past-event-archive/dm20/
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20191121133302id_/https://www.siam.org/conferences/cm/submissions-and-deadlines/dm20-submissions-deadlines
+    deadlines:
+      - milestone: submission
+        at: 2019-12-04
+        deliverable: minisymposium proposal
+        previous:
+          - at: 2019-11-04
+            reason: extended
+      - milestone: submission
+        at: 2020-01-06
+        deliverable: abstract
+        previous:
+          - at: 2019-12-02
+            reason: extended
+      - milestone: submission
+        at: 2020-01-06
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+        previous:
+          - at: 2019-12-02
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2020-02
   2021:
     title: SIAM Conference on Discrete Mathematics
     when:
@@ -899,6 +1230,9 @@ editions:
       - type: source
         url: https://www.siam.org/media/fhphai0n/2023-dm-charter-renewal.pdf
         label: Activity group report
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20210812014221id_/https://www.siam.org/conferences/cm/registration/dm21-registration
     counts:
       registrations:
         total: 151
@@ -932,6 +1266,13 @@ editions:
           affiliation: North Carolina State University, U.S.
         - name: Sue Whitesides
           affiliation: University of Victoria, Canada
+    deadlines:
+      - milestone: registration
+        at: 2021-07-16
+        tier: early
+        previous:
+          - at: 2021-07-05T23:59:00-04:00
+            reason: extended
   2022:
     title: SIAM Conference on Discrete Mathematics
     when:
@@ -947,6 +1288,12 @@ editions:
       - type: source
         url: https://www.siam.org/media/15xd3uql/2024-business-meeting-dm.pdf
         label: SIAG/DM conference history
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20220218031007id_/https://siam.org/conferences/cm/submissions-and-deadlines/dm22-submissions-deadlines
+      - type: source
+        label: Deadline source
+        url: https://web.archive.org/web/20220524124222id_/https://www.siam.org/conferences/cm/registration/dm22-registration
     counts:
       registrations:
         total: 113
@@ -980,6 +1327,24 @@ editions:
           affiliation: National Institute of Informatics, Japan
         - name: Geoff Whittle
           affiliation: Victoria University of Wellington, New Zealand
+    deadlines:
+      - milestone: submission
+        at: 2022-02-21T23:59:00-05:00
+        deliverable: minisymposium proposal
+      - milestone: submission
+        at: 2022-02-21T23:59:00-05:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2022-02-21T23:59:00-05:00
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+      - milestone: notification
+        at:
+          month: 2022-03
+      - milestone: registration
+        at: 2022-06-06
+        tier: early
   2024:
     title: SIAM Conference on Discrete Mathematics
     when:
@@ -989,7 +1354,39 @@ editions:
     links:
       - type: website
         url: https://www.siam.org/conferences-events/past-event-archive/dm24/
+      - type: source
+        label: Deadline source
+        url: https://www.siam.org/conferences-events/past-event-archive/dm24/submissions/
+      - type: source
+        label: Deadline source
+        url: https://dmatheorynet.blogspot.com/2023/09/?m=1
     deadlines:
+      - milestone: submission
+        at: 2024-02-15T23:59:00-05:00
+        deliverable: abstract
+        previous:
+          - at: 2024-01-31T23:59:00-05:00
+            reason: extended
+      - milestone: submission
+        at: 2024-02-15T23:59:00-05:00
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+        previous:
+          - at: 2024-01-31T23:59:00-05:00
+            reason: extended
+      - milestone: submission
+        at: 2024-02-15T23:59:00-05:00
+        deliverable: minisymposium proposal
+        previous:
+          - at: 2024-01-10T23:59:00-05:00
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2024-03
+      - milestone: submission
+        at: 2024-04-08T23:59:00-04:00
+        deliverable: travel award application
       - milestone: registration
         at: 2024-06-10
         tier: early
@@ -1038,13 +1435,31 @@ editions:
       - type: source
         url: https://www.siam.org/media/gmgde4gn/siag_business_meeting_2026.pdf
         label: Activity group business meeting minutes
+      - type: source
+        label: Deadline source
+        url: https://www.siam.org/conferences-events/past-event-archive/dm26/submissions/
     counts:
       registrations:
         total: 133
     deadlines:
       - milestone: submission
-        at: 2025-12-22
+        at: 2025-12-22T23:59:00-05:00
         deliverable: abstract
+        reference: https://www.siam.org/conferences-events/past-event-archive/dm26/submissions/
+      - milestone: submission
+        at: 2025-12-22T23:59:00-05:00
+        deliverable: abstract
+        tracks:
+          - Minisymposium presentations
+      - milestone: submission
+        at: 2025-12-22T23:59:00-05:00
+        deliverable: minisymposium proposal
+      - milestone: notification
+        at:
+          month: 2026-02
+      - milestone: submission
+        at: 2026-03-23
+        deliverable: travel award application
       - milestone: registration
         at: 2026-05-26
         tier: early
