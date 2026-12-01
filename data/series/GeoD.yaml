@@ -56,6 +56,11 @@ editions:
     when:
       start: 1993-11-01
       end: 1993-11-05
+    deadlines:
+      - milestone: registration
+        at: 1993-10-18
+        reference: https://netlib.org/na-digest-html/93/v93n33.html
+        tier: early
   1995:
     location: Nashville, Tennessee, USA
     when:
@@ -67,6 +72,35 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/gd95/gd95home.htm
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/gd95/organize.htm
+        label: Organizing committee
+    deadlines:
+      - milestone: submission
+        at: 1995-05-08
+        reference: https://netlib.org/na-digest-html/95/v95n14.html
+        deliverable: abstract
+      - milestone: registration
+        at: 1995-10-20
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gd95/reginfo.htm
+        tier: early
+      - milestone: hotel
+        at: 1995-10-16
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gd95/gd95home.htm
+    committees:
+      organizing:
+        - name: Rosemary E. Chang
+          role: chair
+        - name: Larry L. Schumaker
+          role: chair
+        - name: Morten Dæhlen
+        - name: Gerald E. Farin
+        - name: Rida T. Farouki
+        - name: Thomas Jensen
+        - name: Alan K. Jones
+        - name: Thomas Sederberg
+        - name: Hans-Peter Seidel
+        - name: Andrew Worsey
   1997:
     title: SIAM Conference on Geometric Design
     links:
@@ -89,7 +123,29 @@ editions:
     title: 6th SIAM Conference on Geometric Design
     deadlines:
       - milestone: submission
+        at: 1999-03-01
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gd99/cfpindex.htm
+        deliverable: proposal
+        label: Minisymposium proposals
+      - milestone: submission
         at: 1999-04-01
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gd99/cfpindex.htm
+        deliverable: abstract
+        id: minisymposium-abstract
+        label: Minisymposium speaker abstracts
+      - milestone: submission
+        at: 1999-04-15
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gd99/cfpindex.htm
+        deliverable: abstract
+        id: contributed-abstract
+        label: Contributed lecture and poster abstracts
+        previous:
+          - at: 1999-04-01
+            reason: extended
+      - milestone: notification
+        at: 1999-05-01
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gd99/cfpindex.htm
+        label: Abstract decisions
     when:
       start: 1999-11-02
       end: 1999-11-05
@@ -101,6 +157,24 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/gd99/index.html
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/gd99/cfpindex.htm
+    committees:
+      organizing:
+        - name: Tony DeRose
+          role: chair
+        - name: Rida T. Farouki
+          role: chair
+        - name: Elaine Cohen
+        - name: Wendelin L. F. Degen
+        - name: Tim N. T. Goodman
+        - name: Thomas A. Grandine
+        - name: Günther Greiner
+        - name: Hugues Hoppe
+        - name: Carla Manni
+        - name: Alyn Rockwood
+        - name: Malcolm A. Sabin
+        - name: Joe Warren
   2001:
     title: SIAM Conference on Geometric Design and Computing
     links:
@@ -110,10 +184,23 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
       - type: website
         url: https://netlib.org/na-digest-html/01/v01n09.html
+      - type: cfp
+        url: https://www.netlib.org/na-digest-html/01/v01n09.html
     location: Sacramento, California, USA
     when:
       start: 2001-11-05
       end: 2001-11-08
+    deadlines:
+      - milestone: submission
+        at: 2001-04-16
+        reference: https://www.netlib.org/na-digest-html/01/v01n09.html
+        deliverable: proposal
+        label: Minisymposium proposals
+      - milestone: submission
+        at: 2001-05-15
+        reference: https://www.netlib.org/na-digest-html/01/v01n09.html
+        deliverable: abstract
+        label: Presentation submissions
   2003:
     title: SIAM Conference on Geometric Design and Computing
     links:
@@ -123,10 +210,17 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
       - type: website
         url: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/Past-Events/SIAM-Conference-on-Geometric-Design-Computing
+      - type: cfp
+        url: https://na-digest.coecis.cornell.edu/na-digest-html/03/v03n15.html
     location: Seattle, Washington, USA
     when:
       start: 2003-11-10
       end: 2003-11-13
+    deadlines:
+      - milestone: submission
+        at: 2003-05-07
+        reference: https://na-digest.coecis.cornell.edu/na-digest-html/03/v03n15.html
+        label: Presentation submissions
   2005:
     title: SIAM Conference on Geometric Design and Computing
     links:
@@ -134,10 +228,23 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/gd05/index.html
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
+      - type: cfp
+        url: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/Past-Events/The-SIAM-Conference-on-Geometric-Design-Computing-GD05
     location: Phoenix, Arizona, USA
     when:
       start: 2005-10-31
       end: 2005-11-03
+    deadlines:
+      - milestone: submission
+        at: 2005-04-01
+        reference: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/Past-Events/The-SIAM-Conference-on-Geometric-Design-Computing-GD05
+        deliverable: proposal
+        label: Minisymposium proposals
+      - milestone: submission
+        at: 2005-05-02
+        reference: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/Past-Events/The-SIAM-Conference-on-Geometric-Design-Computing-GD05
+        deliverable: abstract
+        label: Presentation submissions
   2007:
     title: SIAM Conference on Geometric Design and Computing
     links:
@@ -145,10 +252,41 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
       - type: website
         url: https://my.vanderbilt.edu/constructiveapproximation/conferences/
+      - type: cfp
+        url: https://math.vanderbilt.edu/neamtum/gdc07/deadlines.html
     location: San Antonio, Texas, USA
     when:
       start: 2007-11-05
       end: 2007-11-08
+    deadlines:
+      - milestone: submission
+        at: 2007-09-07
+        reference: https://math.vanderbilt.edu/neamtum/gdc07/deadlines.html
+        deliverable: proposal
+        label: Minisymposium proposals
+      - milestone: submission
+        at: 2007-09-30
+        reference: https://math.vanderbilt.edu/neamtum/gdc07/deadlines.html
+        deliverable: abstract
+        label: Presentation submissions
+      - milestone: notification
+        at: 2007-09-21
+        reference: https://math.vanderbilt.edu/neamtum/gdc07/deadlines.html
+        id: minisymposium-notification
+        label: Minisymposium decisions
+      - milestone: notification
+        at: 2007-10-07
+        reference: https://math.vanderbilt.edu/neamtum/gdc07/deadlines.html
+        id: abstract-notification
+        label: Abstract rejection notices
+      - milestone: registration
+        at: 2007-10-14
+        reference: https://math.vanderbilt.edu/neamtum/gdc07/deadlines.html
+        tier: regular
+        label: Online registration
+      - milestone: hotel
+        at: 2007-10-10
+        reference: https://math.vanderbilt.edu/neamtum/gdc07/deadlines.html
   2009:
     title: SIAM/ACM Joint Conference on Geometric and Solid and Physical Modeling
     links:
@@ -547,6 +685,13 @@ editions:
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm13/submissions.php.html
         deliverable: paper
         label: Conditional paper revision
+      - milestone: notification
+        at:
+          month: 2013-08
+          part: mid
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm13/submissions.php.html
+        id: presentation-notification
+        label: Minisymposia, lectures, and posters
     notes:
       - The submissions page gives two different dates for the final paper deadline, August 12 and August 15.
   2015:
@@ -743,6 +888,10 @@ editions:
         previous:
           - at: 2017-02-01
             reason: extended
+      - milestone: notification
+        at: 2017-03-28
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gd17/submissions.php.html
+        label: Minisymposia, lectures, and posters
   2019:
     location: Vancouver, British Columbia, Canada
     title: SIAM Conference on Computational Geometric Design
@@ -788,6 +937,9 @@ editions:
         url: https://www.siam.org/conferences-events/past-event-archive/gd21/
       - type: website
         url: https://easychair.org/cfp/siam-gd2021
+      - type: source
+        url: https://doi.org/10.1016/j.cagd.2021.102047
+        label: Journal track editorial
     when:
       start: 2021-09-27
       end: 2021-09-29
@@ -795,6 +947,32 @@ editions:
       - type: concurrent-with
         series: SPM
         edition: 2021
+    counts:
+      submissions:
+        by-track:
+          Computational Geometric Design journal track:
+            submitted: 20
+            accepted: 8
+        breakdown:
+          - label: Complete submissions before scope screening
+            count: 21
+    committees:
+      program:
+        - name: Carlotta Giannelli
+          role: chair
+        - name: Jiří Kosinka
+          role: chair
+        - name: Daniele Panozzo
+          role: chair
+      organizing:
+        - name: Rida Farouki
+          role: chair
+        - name: Xin Li
+          role: chair
+        - name: Géraldine Morin
+          role: chair
+        - name: Jörg Peters
+          role: chair
   2023:
     location: Genoa, Italy
     title: SIAM Conference on Computational Geometric Design
@@ -803,6 +981,8 @@ editions:
         url: https://www.siam.org/media/ooxneppu/2025-siag-gd-charter-renewal.pdf
       - type: website
         url: https://www.siam.org/conferences-events/past-event-archive/gd23/
+      - type: cfp
+        url: https://igs2023.imati.cnr.it/
     when:
       start: 2023-07-03
       end: 2023-07-07
@@ -826,6 +1006,37 @@ editions:
           role: chair
         - name: Weiwei Xu
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2023-05-05
+        reference: https://igs2023.imati.cnr.it/
+        deliverable: abstract
+        label: Presentation abstracts
+      - milestone: notification
+        at: 2023-05-19
+        reference: https://igs2023.imati.cnr.it/
+        id: abstract-decision
+        label: Presentation abstracts
+      - milestone: submission
+        at: 2023-11-15
+        reference: https://igs2023.imati.cnr.it/
+        deliverable: paper
+        label: Post-conference special issue
+      - milestone: notification
+        at: 2024-01-31
+        reference: https://igs2023.imati.cnr.it/
+        id: first-paper-review
+        label: Special issue first review
+      - milestone: submission
+        at: 2024-03-15
+        reference: https://igs2023.imati.cnr.it/
+        deliverable: revision
+        label: Special issue revisions
+      - milestone: notification
+        at: 2024-04-30
+        reference: https://igs2023.imati.cnr.it/
+        id: final-paper-decision
+        label: Special issue final decision
   2025:
     location: Montréal, Québec, Canada
     when:

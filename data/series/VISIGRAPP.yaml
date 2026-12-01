@@ -5,6 +5,27 @@ topics:
   - graphics
   - vision
 editions:
+  2007:
+    location: Barcelona, Spain
+    when:
+      start: 2007-03-08
+      end: 2007-03-11
+    links:
+      - type: proceedings
+        url: https://visigrapp.scitevents.org/BooksPublished.aspx?y=2025
+        label: Proceedings archive
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-89682-1
+        label: Revised selected papers
+    counts:
+      submissions:
+        overall:
+          submitted: 382
+        acceptedAs:
+          full papers: 78
+        breakdown:
+          - label: Papers in the revised selected volume
+            count: 18
   2008:
     title: International Joint Conference on Computer Vision and Computer Graphics Theory and Applications
     when:
@@ -14,6 +35,42 @@ editions:
     links:
       - type: website
         url: http://www.visigrapp.org/
+      - type: proceedings
+        url: https://visigrapp.scitevents.org/BooksPublished.aspx?y=2025
+        label: Proceedings archive
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-10226-4
+        label: Revised selected papers
+    counts:
+      submissions:
+        overall:
+          submitted: 374
+        acceptedAs:
+          full papers: 78
+        breakdown:
+          - label: Papers in the revised selected volume
+            count: 20
+  2009:
+    location: Lisbon, Portugal
+    when:
+      start: 2009-02-05
+      end: 2009-02-08
+    links:
+      - type: proceedings
+        url: https://visigrapp.scitevents.org/BooksPublished.aspx?y=2025
+        label: Proceedings archive
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-11840-1
+        label: Revised selected papers
+    counts:
+      submissions:
+        overall:
+          submitted: 422
+        acceptedAs:
+          full papers: 72
+        breakdown:
+          - label: Papers in the revised selected volume
+            count: 25
   2010:
     when:
       start: 2010-05-17
@@ -22,20 +79,1886 @@ editions:
     links:
       - type: website
         url: http://www.visigrapp.org/
+      - type: proceedings
+        url: https://visigrapp.scitevents.org/BooksPublished.aspx?y=2025
+        label: Proceedings archive
     relationships:
       - type: part-of
-        series: VISAPP
-        edition: 2010
-        direction: incoming
-      - type: part-of
         series: IMAGAPP
-        edition: 2010
-        direction: incoming
-      - type: part-of
-        series: GRAPP
         edition: 2010
         direction: incoming
       - type: part-of
         series: IVAPP
         edition: 2010
         direction: incoming
+  2011:
+    location: Vilamoura, Portugal
+    when:
+      start: 2011-03-05
+      end: 2011-03-07
+    links:
+      - type: proceedings
+        url: https://visigrapp.scitevents.org/BooksPublished.aspx?y=2025
+        label: Proceedings archive
+  2012:
+    location: Rome, Italy
+    when:
+      start: 2012-02-24
+      end: 2012-02-26
+    links:
+      - type: proceedings
+        url: https://visigrapp.scitevents.org/BooksPublished.aspx?y=2025
+        label: Proceedings archive
+  2013:
+    location: Barcelona, Spain
+    when:
+      start: 2013-02-21
+      end: 2013-02-24
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2013
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2013
+        label: Important dates
+    deadlines:
+      - milestone: submission
+        at: 2012-09-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2013
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2012-11-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2012-11-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2012-11-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2012-11-07T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2013
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2012-12-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2012-12-21T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2012-12-21T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+  2014:
+    location: Lisbon, Portugal
+    when:
+      start: 2014-01-05
+      end: 2014-01-08
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2014
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2014
+        label: Important dates
+    deadlines:
+      - milestone: submission
+        at: 2013-09-10
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2014
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2013-10-28
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2013-11-12
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2013-11-12
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2013-10-15
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2014
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2013-11-11
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2013-11-25
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2013-11-25
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+  2015:
+    location: Berlin, Germany
+    when:
+      start: 2015-03-11
+      end: 2015-03-14
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2015
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        label: Important dates
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-29971-6
+        label: Revised selected papers
+    deadlines:
+      - milestone: submission
+        at: 2014-10-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2014-12-02T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2014-12-19T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2014-12-19T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2014-11-24T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2014-12-19T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2015-01-12T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2015-01-12T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2014-10-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: notification
+        at: 2015-01-26T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: workshop-notification
+        label: Workshop proposals
+      - milestone: camera-ready
+        at: 2015-02-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: workshop-camera-ready
+        label: Workshop proposals
+      - milestone: registration
+        at: 2015-02-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: workshop-registration
+        tier: regular
+        label: Workshop proposals author registration
+      - milestone: submission
+        at: 2014-10-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: notification
+        at: 2015-01-27T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: special-notification
+        label: Special session proposals
+      - milestone: camera-ready
+        at: 2015-02-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: special-camera-ready
+        label: Special session proposals
+      - milestone: registration
+        at: 2015-02-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: special-registration
+        tier: regular
+        label: Special session proposals author registration
+      - milestone: submission
+        at: 2014-12-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2014-12-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2014-12-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2015
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+    counts:
+      submissions:
+        overall:
+          submitted: 529
+  2016:
+    location: Rome, Italy
+    when:
+      start: 2016-02-27
+      end: 2016-02-29
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2016
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        label: Important dates
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-319-64870-5
+        label: Revised selected papers
+    deadlines:
+      - milestone: submission
+        at: 2015-09-30T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2015-11-12T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2015-11-27T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2015-11-27T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2015-11-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2015-12-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2015-12-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2015-12-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2015-10-26T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: notification
+        at: 2016-01-14T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: workshop-notification
+        label: Workshop proposals
+      - milestone: camera-ready
+        at: 2016-01-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: workshop-camera-ready
+        label: Workshop proposals
+      - milestone: registration
+        at: 2016-01-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: workshop-registration
+        tier: regular
+        label: Workshop proposals author registration
+      - milestone: submission
+        at: 2015-11-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: notification
+        at: 2015-12-16T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: special-notification
+        label: Special session proposals
+      - milestone: camera-ready
+        at: 2015-12-30T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: special-camera-ready
+        label: Special session proposals
+      - milestone: registration
+        at: 2015-12-30T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: special-registration
+        tier: regular
+        label: Special session proposals author registration
+      - milestone: submission
+        at: 2015-12-30T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2015-12-30T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2015-12-30T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2015-12-07T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2016-01-12T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2016-01-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2016-01-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    counts:
+      submissions:
+        overall:
+          submitted: 338
+        breakdown:
+          - label: Papers in the revised selected volume
+            count: 28
+  2017:
+    location: Porto, Portugal
+    when:
+      start: 2017-02-27
+      end: 2017-03-01
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2017
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        label: Important dates
+      - type: source
+        url: https://visigrapp.scitevents.org/ProgramCommittee.aspx?y=2017
+        label: Program committee
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-12209-6
+        label: Revised selected papers
+    deadlines:
+      - milestone: submission
+        at: 2016-10-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2016-11-25T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2016-12-08T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2016-12-08T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2016-11-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2016-12-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2017-01-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2017-01-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2016-10-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: notification
+        at: 2016-12-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: workshop-notification
+        label: Workshop proposals
+      - milestone: camera-ready
+        at: 2017-01-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: workshop-camera-ready
+        label: Workshop proposals
+      - milestone: registration
+        at: 2017-01-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: workshop-registration
+        tier: regular
+        label: Workshop proposals author registration
+      - milestone: submission
+        at: 2016-11-16T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: notification
+        at: 2016-12-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: special-notification
+        label: Special session proposals
+      - milestone: camera-ready
+        at: 2017-01-16T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: special-camera-ready
+        label: Special session proposals
+      - milestone: registration
+        at: 2017-01-16T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: special-registration
+        tier: regular
+        label: Special session proposals author registration
+      - milestone: submission
+        at: 2016-12-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2016-12-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2016-12-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2016-12-19T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2016-12-30T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2017-01-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2017-01-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Ana Paula Cláudio
+          role: chair
+        - name: Dominique Bechmann
+          role: chair
+        - name: Paul Richard
+          role: chair
+        - name: Takehiko Yamaguchi
+          role: chair
+        - name: Lars Linsen
+          role: chair
+        - name: Alexandru Telea
+          role: chair
+        - name: Francisco Imai
+          role: chair
+        - name: Alain Tremeau
+          role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 402
+        breakdown:
+          - label: Papers in the revised selected volume
+            count: 18
+  2018:
+    location: Funchal, Madeira, Portugal
+    when:
+      start: 2018-01-27
+      end: 2018-01-29
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2018
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        label: Important dates
+      - type: source
+        url: https://visigrapp.scitevents.org/ProgramCommittee.aspx?y=2018
+        label: Program committee
+      - type: source
+        url: https://ivis.itn.liu.se/pubs/docs/IVAPP18-frontmatter.pdf
+        label: Proceedings front matter
+    deadlines:
+      - milestone: submission
+        at: 2017-09-12T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2017-10-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2017-11-03T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2017-11-03T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2017-10-09T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2017-11-07T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2017-11-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2017-11-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2017-11-02T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2017-11-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2017-11-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2017-11-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2017-08-31T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2017-08-31T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: notification
+        at: 2017-11-27T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: special-notification
+        label: Special session proposals
+      - milestone: camera-ready
+        at: 2017-12-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: special-camera-ready
+        label: Special session proposals
+      - milestone: registration
+        at: 2017-12-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: special-registration
+        tier: regular
+        label: Special session proposals author registration
+      - milestone: submission
+        at: 2017-11-24T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2017-11-24T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2017-11-24T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: notification
+        at: 2017-11-29T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: panel-notification
+        label: Panel proposals
+    committees:
+      program:
+        - name: Dominique Bechmann
+          role: chair
+        - name: Ana Paula Cláudio
+          role: chair
+        - name: Paul Richard
+          role: chair
+        - name: Manuela Chessa
+          role: chair
+        - name: Alexandru Telea
+          role: chair
+        - name: Andreas Kerren
+          role: chair
+        - name: Francisco Imai
+          role: chair
+        - name: Alain Tremeau
+          role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 321
+          accepted: 223
+        acceptedAs:
+          full papers: 72
+          short papers: 83
+          posters: 68
+  2019:
+    location: Prague, Czech Republic
+    when:
+      start: 2019-02-25
+      end: 2019-02-27
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2019
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        label: Important dates
+      - type: source
+        url: https://visigrapp.scitevents.org/ProgramCommittee.aspx?y=2019
+        label: Program committee
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-41590-7
+        label: Revised selected papers
+    deadlines:
+      - milestone: submission
+        at: 2018-10-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2018-11-29T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2018-12-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2018-12-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2018-11-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2018-12-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2019-01-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2019-01-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2018-12-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2019-01-09T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2019-01-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2019-01-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2018-10-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2018-10-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: notification
+        at: 2019-01-09T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: special-notification
+        label: Special session proposals
+      - milestone: camera-ready
+        at: 2019-01-15T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: special-camera-ready
+        label: Special session proposals
+      - milestone: registration
+        at: 2019-01-15T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: special-registration
+        tier: regular
+        label: Special session proposals author registration
+      - milestone: submission
+        at: 2019-01-10T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2019-01-10T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2019-01-10T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2018-12-27T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2019-01-10T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2019-01-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2019-01-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Ana Paula Cláudio
+          role: chair
+        - name: Kadi Bouatouch
+          role: chair
+        - name: Manuela Chessa
+          role: chair
+        - name: Alexis Paljic
+          role: chair
+        - name: Andreas Kerren
+          role: chair
+        - name: Christophe Hurter
+          role: chair
+        - name: Alain Tremeau
+          role: chair
+        - name: Giovanni Maria Farinella
+          role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 395
+        breakdown:
+          - label: Papers in the revised selected volume
+            count: 25
+  2020:
+    location: Valletta, Malta
+    when:
+      start: 2020-02-27
+      end: 2020-02-29
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2020
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        label: Important dates
+      - type: source
+        url: https://visigrapp.scitevents.org/ProgramCommittee.aspx?y=2020
+        label: Program committee
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-94893-1
+        label: Revised selected papers
+    deadlines:
+      - milestone: submission
+        at: 2019-10-24T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2019-12-03T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2019-12-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2019-12-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2019-11-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2019-12-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2020-01-08T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2020-01-08T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2019-12-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2020-01-07T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2020-01-15T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2020-01-15T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2019-10-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2019-10-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: submission
+        at: 2020-01-14T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: notification
+        at: 2020-01-09T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: tutorial-notification
+        label: Tutorial proposals
+      - milestone: camera-ready
+        at: 2020-01-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: tutorial-camera-ready
+        label: Tutorial proposals
+      - milestone: registration
+        at: 2020-01-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: tutorial-registration
+        tier: regular
+        label: Tutorial proposals author registration
+      - milestone: submission
+        at: 2020-01-14T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2020-01-14T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+    committees:
+      program:
+        - name: Kadi Bouatouch
+          role: chair
+        - name: A. Augusto Sousa
+          role: chair
+        - name: Manuela Chessa
+          role: chair
+        - name: Alexis Paljic
+          role: chair
+        - name: Andreas Kerren
+          role: chair
+        - name: Christophe Hurter
+          role: chair
+        - name: Giovanni Maria Farinella
+          role: chair
+        - name: Petia Radeva
+          role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 455
+        breakdown:
+          - label: Papers in the revised selected volume
+            count: 25
+  2021:
+    location: Online
+    when:
+      start: 2021-02-08
+      end: 2021-02-10
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2021
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        label: Important dates
+      - type: source
+        url: https://visigrapp.scitevents.org/ProgramCommittee.aspx?y=2021
+        label: Program committee
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-25477-2
+        label: Revised selected papers
+    deadlines:
+      - milestone: submission
+        at: 2020-10-06T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2020-11-12T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2020-11-26T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2020-11-26T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2020-11-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2020-12-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2020-12-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2020-12-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2020-11-26T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2020-12-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2020-12-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2020-12-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2020-09-23T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2020-09-23T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: submission
+        at: 2020-12-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2020-12-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2020-12-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2020-12-09T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2020-12-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2021-01-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2021-01-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: A. Augusto Sousa
+          role: chair
+        - name: Vlastimil Havran
+          role: chair
+        - name: Alexis Paljic
+          role: chair
+        - name: Tabitha Peck
+          role: chair
+        - name: Christophe Hurter
+          role: chair
+        - name: Helen Purchase
+          role: chair
+        - name: Giovanni Maria Farinella
+          role: chair
+        - name: Petia Radeva
+          role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 371
+        breakdown:
+          - label: Papers in the revised selected volume
+            count: 16
+  2022:
+    location: Online
+    when:
+      start: 2022-02-06
+      end: 2022-02-08
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2022
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        label: Important dates
+      - type: source
+        url: https://visigrapp.scitevents.org/ProgramCommittee.aspx?y=2022
+        label: Program committee
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-031-45725-8
+        label: Revised selected papers
+    deadlines:
+      - milestone: submission
+        at: 2021-10-06T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2021-11-15T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2021-11-29T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2021-11-29T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2021-11-08T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2021-12-07T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2021-12-21T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2021-12-21T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2021-11-29T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2021-12-21T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2021-12-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2021-12-28T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2021-09-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2021-09-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: submission
+        at: 2021-12-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2021-12-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2021-12-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2021-12-09T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2021-12-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2022-01-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2022-01-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: A. Augusto Sousa
+          role: chair
+        - name: Kurt Debattista
+          role: chair
+        - name: Alexis Paljic
+          role: chair
+        - name: Mounia Ziat
+          role: chair
+        - name: Christophe Hurter
+          role: chair
+        - name: Helen Purchase
+          role: chair
+        - name: Giovanni Maria Farinella
+          role: chair
+        - name: Petia Radeva
+          role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 392
+        breakdown:
+          - label: Papers in the revised selected volume
+            count: 15
+  2023:
+    location: Lisbon, Portugal
+    when:
+      start: 2023-02-19
+      end: 2023-02-21
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2023
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        label: Important dates
+      - type: source
+        url: https://visigrapp.scitevents.org/ProgramCommittee.aspx?y=2023
+        label: Program committee
+      - type: source
+        url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=dZxWEqCRwPI=&t=1
+        label: Proceedings preface
+    deadlines:
+      - milestone: submission
+        at: 2022-11-01T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2022-12-06T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2022-12-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2022-12-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2022-11-24T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2022-12-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2023-01-09T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2023-01-09T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2022-12-15T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2023-01-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2023-01-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2023-01-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2023-01-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2023-01-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2023-01-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2023-01-02T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2023-01-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2023-01-23T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2023-01-23T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: A. Augusto Sousa
+          role: chair
+        - name: Thomas Bashford-Rogers
+          role: chair
+        - name: Alexis Paljic
+          role: chair
+        - name: Mounia Ziat
+          role: chair
+        - name: Christophe Hurter
+          role: chair
+        - name: Helen C. Purchase
+          role: chair
+        - name: Petia Radeva
+          role: chair
+        - name: Giovanni Maria Farinella
+          role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 395
+          accepted: 296
+        acceptedAs:
+          full papers: 79
+          short papers: 139
+          posters: 78
+  2024:
+    location: Rome, Italy
+    when:
+      start: 2024-02-27
+      end: 2024-02-29
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2024
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        label: Important dates
+      - type: source
+        url: https://visigrapp.scitevents.org/ProgramCommittee.aspx?y=2024
+        label: Program committee
+      - type: source
+        url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=jnbiMXla7+s=&t=1
+        label: Proceedings preface
+    deadlines:
+      - milestone: submission
+        at: 2023-10-26T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2023-12-05T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2023-12-19T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2023-12-19T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2023-11-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2023-12-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2024-01-08T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2024-01-08T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2023-12-15T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2024-01-08T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2024-01-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2024-01-11T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2023-10-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2023-10-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: submission
+        at: 2024-01-12T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2024-01-12T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2024-01-12T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2023-12-21T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2024-01-09T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2024-01-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2024-01-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Thomas Bashford-Rogers
+          role: chair
+        - name: Daniel Meneveaux
+          role: chair
+        - name: Mehdi Ammi
+          role: chair
+        - name: Mounia Ziat
+          role: chair
+        - name: Stefan Jänicke
+          role: chair
+        - name: Helen C. Purchase
+          role: chair
+        - name: Petia Radeva
+          role: chair
+        - name: Antonino Furnari
+          role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 431
+          accepted: 332
+        acceptedAs:
+          full papers: 90
+          short papers: 157
+          posters: 85
+  2025:
+    location: Porto, Portugal
+    when:
+      start: 2025-02-26
+      end: 2025-02-28
+    links:
+      - type: website
+        url: https://visigrapp.scitevents.org/?y=2025
+      - type: cfp
+        url: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        label: Important dates
+      - type: source
+        url: https://visigrapp.scitevents.org/ProgramCommittee.aspx?y=2025
+        label: Program committee
+      - type: proceedings
+        url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=uymaLx0/rmQ=&t=1
+    deadlines:
+      - milestone: submission
+        at: 2024-10-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2024-12-04T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2024-12-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2024-12-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2024-11-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2024-12-20T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2025-01-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2025-01-13T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2024-12-16T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2025-01-07T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2025-01-14T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2025-01-14T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2024-10-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2024-10-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: submission
+        at: 2025-01-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2025-01-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2025-01-17T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2024-12-18T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2025-01-14T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2025-01-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2025-01-22T23:59:00-12:00
+        reference: https://visigrapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Thomas Bashford-Rogers
+          role: chair
+        - name: Daniel Meneveaux
+          role: chair
+        - name: Mehdi Ammi
+          role: chair
+        - name: Mounia Ziat
+          role: chair
+        - name: Stefan Jänicke
+          role: chair
+        - name: Helen C. Purchase
+          role: chair
+        - name: Petia Radeva
+          role: chair
+        - name: Antonino Furnari
+          role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 390
+        notes:
+          - The joint preface reports a full-paper acceptance rate of 21.5%.
+notes:
+  - The joint conference concluded in 2025.
+links:
+  - type: website
+    url: https://visigrapp.scitevents.org/
+    label: Series website

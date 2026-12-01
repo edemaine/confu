@@ -642,6 +642,8 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi2005-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.cs.ubc.ca/labs/imager/imager-web/Resources/GraphicsInterface05.html
     title: Graphics Interface 2005
     counts:
       submissions:
@@ -674,6 +676,35 @@ editions:
         - name: Alla Sheffer
         - name: Karan Singh
         - name: Maureen Stone
+    deadlines:
+      - milestone: submission
+        at: 2004-11-22
+        reference: https://www.cs.ubc.ca/labs/imager/imager-web/Resources/GraphicsInterface05.html
+        deliverable: paper
+        track: Graphics
+        id: graphics-paper
+      - milestone: submission
+        at: 2004-12-20
+        reference: https://www.cs.ubc.ca/labs/imager/imager-web/Resources/GraphicsInterface05.html
+        deliverable: paper
+        track: HCI
+        id: hci-paper
+      - milestone: notification
+        at: 2005-02-18
+        reference: https://www.cs.ubc.ca/labs/imager/imager-web/Resources/GraphicsInterface05.html
+      - milestone: camera-ready
+        at: 2005-03-08
+        reference: https://www.cs.ubc.ca/~van/GI2005/cameraready.htm
+        previous:
+          - at: 2005-03-04
+            reason: earlier call
+      - milestone: submission
+        at: 2005-04-05
+        reference: https://www.cs.ubc.ca/~van/GI2005/GI2005posters.htm
+        deliverable: poster
+        previous:
+          - at: 2005-03-29
+            reason: extended
   2006:
     location: Québec City, Québec, Canada
     when:
@@ -941,6 +972,28 @@ editions:
         overall:
           submitted: 52
           accepted: 26
+    deadlines:
+      - milestone: submission
+        at: 2016-12-23T23:59:00-08:00
+        reference: https://conferences.graphicsinterface.org/2017/submissions/cfp/
+        deliverable: paper
+      - milestone: notification
+        at: 2017-03-03
+        reference: https://conferences.graphicsinterface.org/2017/submissions/cfp/
+      - milestone: submission
+        at: 2016-12-30T23:59:00-08:00
+        reference: https://conferences.graphicsinterface.org/2017/submissions/cfp/
+        deliverable: paper
+        id: previously-reviewed
+        label: Papers previously reviewed at another conference
+      - milestone: submission
+        at: 2017-03-31T23:59:00-08:00
+        reference: https://conferences.graphicsinterface.org/2017/
+        deliverable: poster
+      - milestone: registration
+        at: 2017-04-20
+        reference: https://conferences.graphicsinterface.org/2017/
+        tier: early
   2018:
     location: Toronto, Ontario, Canada
     when:
@@ -950,7 +1003,20 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://conferences.graphicsinterface.org/2018/submissions/cfp/
     title: Graphics Interface 2018
+    deadlines:
+      - milestone: submission
+        at: 2017-12-22T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2018/submissions/cfp/
+        deliverable: paper
+      - milestone: notification
+        at: 2018-03-05
+        reference: https://conferences.graphicsinterface.org/2018/submissions/cfp/
+      - milestone: camera-ready
+        at: 2018-03-19T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2018/submissions/cfp/
   2019:
     location: Kingston, Ontario, Canada
     when:
@@ -960,12 +1026,25 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://conferences.graphicsinterface.org/2019/submissions/cfp/
     title: Graphics Interface 2019
     counts:
       submissions:
         overall:
           submitted: 50
           accepted: 26
+    deadlines:
+      - milestone: submission
+        at: 2018-12-22T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2019/submissions/cfp/
+        deliverable: paper
+      - milestone: notification
+        at: 2019-03-04
+        reference: https://conferences.graphicsinterface.org/2019/submissions/cfp/
+      - milestone: camera-ready
+        at: 2019-03-18T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2019/submissions/cfp/
   2020:
     location: Online
     when:
@@ -981,6 +1060,53 @@ editions:
         overall:
           submitted: 87
           accepted: 45
+    deadlines:
+      - milestone: submission
+        at: 2019-12-20T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2020/submissions/cfp/
+        id: submission-round-1
+        label: Round 1
+        deliverable: paper
+      - milestone: notification
+        at: 2020-01-10
+        reference: https://conferences.graphicsinterface.org/2020/submissions/cfp/
+        id: notification-round-1
+        label: Round 1
+      - milestone: submission
+        at: 2020-01-24T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2020/submissions/cfp/
+        id: submission-round-2
+        label: Round 2
+        deliverable: paper
+      - milestone: notification
+        at: 2020-02-14
+        reference: https://conferences.graphicsinterface.org/2020/submissions/cfp/
+        id: notification-round-2
+        label: Round 2
+      - milestone: submission
+        at: 2020-04-03
+        reference: https://conferences.graphicsinterface.org/2020/submissions/cfp/
+        id: submission-round-3
+        label: Round 3
+        deliverable: paper
+      - milestone: notification
+        at: 2020-04-24
+        reference: https://conferences.graphicsinterface.org/2020/submissions/cfp/
+        id: notification-round-3
+        label: Round 3
+      - milestone: camera-ready
+        at: 2020-04-22
+        reference: https://conferences.graphicsinterface.org/2020/submissions/formatting-instructions/
+        id: camera-ready-rounds-1-2
+        label: Rounds 1 and 2
+        previous:
+          - at: 2020-04-15
+            reason: extended
+      - milestone: camera-ready
+        at: 2020-05-10
+        reference: https://conferences.graphicsinterface.org/2020/submissions/formatting-instructions/
+        id: camera-ready-round-3
+        label: Round 3
   2021:
     location: Online
     when:
@@ -990,7 +1116,43 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://conferences.graphicsinterface.org/2021/submissions/cfp/
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/gi2021-frontmatter.pdf
+        label: Proceedings front matter
     title: Graphics Interface 2021
+    deadlines:
+      - milestone: submission
+        at: 2020-12-18T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2021/submissions/cfp/
+        deliverable: paper
+        id: submission-round-1
+        label: Round 1
+      - milestone: notification
+        at: 2021-01-15
+        reference: https://conferences.graphicsinterface.org/2021/submissions/cfp/
+        id: notification-round-1
+        label: Round 1
+      - milestone: submission
+        at: 2021-04-09T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2021/submissions/cfp/
+        deliverable: paper
+        id: submission-round-2
+        label: Round 2
+      - milestone: notification
+        at: 2021-05-07
+        reference: https://conferences.graphicsinterface.org/2021/submissions/cfp/
+        id: notification-round-2
+        label: Round 2
+    committees:
+      program:
+        - name: Ali Mahdavi-Amiri
+          role: chair
+        - name: Manolis Savva
+          role: chair
+        - name: Ahmed Sabbir Arif
+          role: chair
   2022:
     location: Montréal, Québec, Canada
     when:
@@ -1000,7 +1162,32 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://conferences.graphicsinterface.org/2022/submissions/cfp/
     title: Graphics Interface 2022
+    deadlines:
+      - milestone: submission
+        at: 2021-12-17T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2022/submissions/cfp/
+        deliverable: paper
+        id: submission-round-1
+        label: Round 1
+      - milestone: notification
+        at: 2022-01-17
+        reference: https://conferences.graphicsinterface.org/2022/submissions/cfp/
+        id: notification-round-1
+        label: Round 1
+      - milestone: submission
+        at: 2022-03-25T23:59:00-05:00
+        reference: https://conferences.graphicsinterface.org/2022/submissions/cfp/
+        deliverable: paper
+        id: submission-round-2
+        label: Round 2
+      - milestone: notification
+        at: 2022-04-16
+        reference: https://conferences.graphicsinterface.org/2022/submissions/cfp/
+        id: notification-round-2
+        label: Round 2
   2023:
     location: Victoria, British Columbia, Canada
     when:
@@ -1010,7 +1197,37 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://conferences.graphicsinterface.org/2023/cfp/
     title: Graphics Interface 2023
+    deadlines:
+      - milestone: submission
+        at: 2022-12-16T23:59:00-12:00
+        reference: https://conferences.graphicsinterface.org/2023/cfp/
+        deliverable: paper
+        id: submission-round-1
+        label: Round 1
+      - milestone: notification
+        at: 2023-01-18
+        reference: https://conferences.graphicsinterface.org/2023/cfp/
+        id: notification-round-1
+        label: Round 1
+      - milestone: submission
+        at: 2023-04-02T23:59:00-12:00
+        reference: https://conferences.graphicsinterface.org/2023/cfp/
+        deliverable: paper
+        id: submission-round-2
+        label: Round 2
+      - milestone: notification
+        at: 2023-04-30
+        reference: https://conferences.graphicsinterface.org/2023/cfp/
+        id: notification-round-2
+        label: Round 2
+      - milestone: camera-ready
+        at: 2023-05-15
+        reference: https://conferences.graphicsinterface.org/2023/cfp/
+        id: camera-ready-round-2
+        label: Round 2
   2024:
     location: Halifax, Nova Scotia, Canada
     when:
@@ -1020,7 +1237,42 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://conferences.graphicsinterface.org/2024/cfp/
     title: Graphics Interface 2024
+    deadlines:
+      - milestone: submission
+        at: 2023-12-15T23:59:00-12:00
+        reference: https://conferences.graphicsinterface.org/2024/cfp/
+        deliverable: paper
+        id: submission-round-1
+        label: Round 1
+      - milestone: notification
+        at: 2024-01-22
+        reference: https://conferences.graphicsinterface.org/2024/cfp/
+        id: notification-round-1
+        label: Round 1
+      - milestone: camera-ready
+        at: 2024-02-27
+        reference: https://conferences.graphicsinterface.org/2024/cfp/
+        id: camera-ready-round-1
+        label: Round 1
+      - milestone: submission
+        at: 2024-04-12T23:59:00-12:00
+        reference: https://conferences.graphicsinterface.org/2024/cfp/
+        deliverable: paper
+        id: submission-round-2
+        label: Round 2
+      - milestone: notification
+        at: 2024-05-10
+        reference: https://conferences.graphicsinterface.org/2024/cfp/
+        id: notification-round-2
+        label: Round 2
+      - milestone: camera-ready
+        at: 2024-05-22
+        reference: https://conferences.graphicsinterface.org/2024/cfp/
+        id: camera-ready-round-2
+        label: Round 2
   2025:
     location: Kelowna, British Columbia, Canada
     when:
@@ -1035,16 +1287,19 @@ editions:
     title: Graphics Interface 2025
     deadlines:
       - milestone: submission
-        at: 2024-12-16
-        reference: https://conferences.graphicsinterface.org/2025/
+        at: 2024-12-16T23:59:00-12:00
+        reference: https://conferences.graphicsinterface.org/2025/cfp/
         id: submission-round-1
+        previous:
+          - at: 2024-12-13T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2025-01-20
         reference: https://conferences.graphicsinterface.org/2025/
         id: notification-round-1
       - milestone: submission
-        at: 2025-03-07
-        reference: https://conferences.graphicsinterface.org/2025/
+        at: 2025-03-07T23:59:00-12:00
+        reference: https://conferences.graphicsinterface.org/2025/cfp/
         id: submission-round-2
       - milestone: notification
         at: 2025-04-08
@@ -1053,6 +1308,11 @@ editions:
       - milestone: camera-ready
         at: 2025-04-22
         reference: https://conferences.graphicsinterface.org/2025/
+      - milestone: camera-ready
+        at: 2025-02-25
+        reference: https://conferences.graphicsinterface.org/2025/cfp/
+        id: camera-ready-round-1
+        label: Round 1
     committees:
       program:
         - name: Barret Ens
@@ -1163,3 +1423,5 @@ editions:
           role: chair
         - name: Celine Latulipe
           role: chair
+formerIds:
+  - CMCCC

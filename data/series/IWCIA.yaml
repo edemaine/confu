@@ -170,6 +170,14 @@ editions:
         overall:
           submitted: 86
           accepted: 55
+    deadlines:
+      - milestone: submission
+        at: 2004-08-15
+        reference: https://sarielhp.org/research/CG/compgeom/msg00946.html
+        deliverable: paper
+        previous:
+          - at: 2004-08-01
+            reason: extended
   2006:
     location: Berlin, Germany
     when:
@@ -201,7 +209,145 @@ editions:
       - type: website
         url: https://dblp.org/db/conf/iwcia/index.html
         label: Proceedings catalog
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-78275-9/1
+        label: Proceedings front matter
     title: 12th International Workshop on Combinatorial Image Analysis
+    counts:
+      submissions:
+        overall:
+          submitted: 117
+          accepted: 38
+        acceptedAs:
+          oral papers: 28
+          poster papers: 10
+        breakdown:
+          - label: Papers sent for review after initial screening
+            count: 82
+    committees:
+      program:
+        - name: Til Aach
+          affiliation: RWTH Aachen University, Germany
+        - name: Eric Andres
+          affiliation: University of Poitiers, France
+        - name: Tetsuo Asano
+          affiliation: JAIST, Japan
+        - name: Jacky Baltes
+          affiliation: University of Manitoba, Canada
+        - name: Reneta P. Barneva
+          affiliation: SUNY Fredonia, USA
+        - name: George Bebis
+          affiliation: University of Nevada at Reno, USA
+        - name: Bedrich Benes
+          affiliation: Purdue University, USA
+        - name: Bhargab B. Bhattacharya
+          affiliation: Indian Statistical Institute, India
+        - name: Peter Brass
+          affiliation: City College, City University of New York, USA
+        - name: Srecko Brlek
+          affiliation: Université du Québec à Montréal, Canada
+        - name: Alfred M. Bruckstein
+          affiliation: Technion, I.I.T, Israel
+        - name: Jean-Marc Chassery
+          affiliation: University of Grenoble, France
+        - name: Li Chen
+          affiliation: University of the District of Columbia, USA
+        - name: Sei-Wang Chen
+          affiliation: National Taiwan Normal University, Taiwan
+        - name: Leila De Floriani
+          affiliation: Università di Genova, Italy and University of Maryland, USA
+        - name: Vito Di Gesù
+          affiliation: University of Palermo, Italy
+        - name: Boris Flach
+          affiliation: Dresden University of Technology, Germany
+        - name: Chiou-Shann Fuh
+          affiliation: National Taiwan University, Taiwan
+        - name: Concettina Guerra
+          affiliation: Università di Padova, Italy
+        - name: Allan Hanbury
+          affiliation: Vienna University of Technology, Austria
+        - name: Edwin Hancock
+          affiliation: University of York, UK
+        - name: Gabor T. Herman
+          affiliation: CUNY Graduate Center, USA
+        - name: Fay Huang
+          affiliation: National Ilan University, Taiwan
+        - name: Atsushi Imiya
+          affiliation: IMIT, Chiba University, Japan
+        - name: Gisela Klette
+          affiliation: University of Auckland, New Zealand
+        - name: Reinhard Klette
+          affiliation: University of Auckland, New Zealand
+        - name: Ullrich Köthe
+          affiliation: University of Hamburg, Germany
+        - name: Yung Kong
+          affiliation: CUNY Queens College, USA
+        - name: Vladimir Kovalevski
+          affiliation: Technische Fachhochschule Berlin, Germany
+        - name: Walter G. Kropatsch
+          affiliation: Vienna University of Technology, Austria
+        - name: Longin Jan Latecki
+          affiliation: Temple University, USA
+        - name: Jerome Liang
+          affiliation: SUNY Stony Brook, USA
+        - name: Avner Magen
+          affiliation: University of Toronto, Canada
+        - name: Vittorio Murino
+          affiliation: University of Verona, Italy
+        - name: Gregory M. Nielson
+          affiliation: Arizona State University, USA
+        - name: Maurice Nivat
+          affiliation: LIAFA, France
+        - name: János Pach
+          affiliation: City College and Courant Institute, USA
+        - name: Kálmán Palágy ́ı
+          affiliation: University of Szeged, Hungary
+        - name: Petra Perner
+          affiliation: IBaI Institute, Germany
+        - name: Nicolai Petkov
+          affiliation: University of Groningen, The Netherlands
+        - name: Hemerson Pistori
+          affiliation: Dom Bosco Catholic University, Brazil
+        - name: Ioannis Pitas
+          affiliation: University of Thessaloniki, Greece
+        - name: Konrad Polthier
+          affiliation: Freie Universität Berlin, Germany
+        - name: Hong Qin
+          affiliation: SUNY Stony Brook, USA
+        - name: Petia Radeva
+          affiliation: Universitat Autònoma de Barcelona, Spain
+        - name: Paolo Remagnino
+          affiliation: Kingston University, UK
+        - name: Ralf Reulke
+          affiliation: Humboldt University, Germany
+        - name: Gerhard Ritter
+          affiliation: University of Florida, USA
+        - name: Jos Roerdink
+          affiliation: University of Groningen, The Netherlands
+        - name: Bodo Rosenhahn
+          affiliation: MPI Informatik, Germany
+        - name: Arun Ross
+          affiliation: West Virginia University, USA
+        - name: Rani Siromoney
+          affiliation: Madras Christian College, India
+        - name: Wladyslaw Skarbek
+          affiliation: Warsaw University of Technology, Poland
+        - name: Ali Shokoufandeh
+          affiliation: Drexel University, USA
+        - name: K. G. Subramanian
+          affiliation: Universiti Sains, Malaysia
+        - name: João Manuel R. S. Tavares
+          affiliation: University of Porto, Portugal
+        - name: Peter Veelaert
+          affiliation: Hogeschool Gent, Belgium
+        - name: Petra Wiederhold
+          affiliation: CINVESTAV-IPN, Mexico
+        - name: Jinhui Xu
+          affiliation: SUNY University at Buffalo, USA
+        - name: Jason You
+          affiliation: Cubic Imaging LLC, USA
+        - name: Richard Zanibbi
+          affiliation: Rochester Institute of Technology, USA
   2009:
     location: Playa del Carmen, Mexico
     links:
@@ -332,10 +478,187 @@ editions:
       - type: website
         url: https://dblp.org/db/conf/iwcia/index.html
         label: Proceedings catalog
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-34732-0/1
+        label: Proceedings front matter
     title: 15th International Workshop on Combinatorial Image Analysis
     when:
       start: 2012-11-28
       end: 2012-11-30
+    counts:
+      submissions:
+        overall:
+          accepted: 23
+    committees:
+      program:
+        - name: Reneta P. Barneva
+          role: chair
+        - name: Til Aach
+          affiliation: RWTH Aachen University, Germany
+        - name: Lyuba Alboul
+          affiliation: Sheffield Hallam University, UK
+        - name: Eric Andres
+          affiliation: University of Poitiers, France
+        - name: Arrate Muñoz
+          affiliation: Universidad de Navarra, Spain
+        - name: Akira Asano
+          affiliation: Hiroshima University, Japan
+        - name: Jacky Baltes
+          affiliation: University of Manitoba, Canada
+        - name: Péter Balázs
+          affiliation: University of Szeged, Hungary
+        - name: George Bebis
+          affiliation: University of Nevada at Reno, USA
+        - name: Bedrich Benes
+          affiliation: Purdue University, USA
+        - name: Gilles Bertrand
+          affiliation: ESIEE, France
+        - name: Bhargab B. Bhattacharya
+          affiliation: Indian Statistical Institute, India
+        - name: Peter Brass
+          affiliation: City College, City University of New York, USA
+        - name: Alfred M. Bruckstein
+          affiliation: Technion, I.I.T, Israel
+        - name: Jean-Marc Chassery
+          affiliation: University of Grenoble, France
+        - name: Li Chen
+          affiliation: University of the District of Columbia, USA
+        - name: Marco Cristani
+          affiliation: University of Verona, Italy
+        - name: Guillaume Damiand
+          affiliation: LIRIS-CNRS,Université de Lyon, France
+        - name: Leila De Floriani
+          affiliation: University of Genova, Italy and University of Maryland, USA
+        - name: Isabelle Debled-Rennesson
+          affiliation: Nancy University, LORIA, France
+        - name: Eduardo Destefanis
+          affiliation: Universidad Tecnologica Nacional Córdoba, Argentina
+        - name: Chiou-Shann Fuh
+          affiliation: National Taiwan University, Taiwan
+        - name: Jürgen Gall
+          affiliation: ETH Zürich, Switzerland
+        - name: Edgar Garduño
+          affiliation: IIMAS-UNAM, Mexico
+        - name: Roc ́ıo González D ́ıaz
+          affiliation: University of Seville, Spain
+        - name: Jordi Gonzàlez i Sabaté
+          affiliation: UAB, Spain
+        - name: Concettina Guerra
+          affiliation: Università di Padova, Italy
+        - name: Edwin Hancock
+          affiliation: University of York, UK
+        - name: Atsushi Imiya
+          affiliation: IMIT, Chiba University, Japan
+        - name: Damien Jamet
+          affiliation: University of Nancy, France
+        - name: Mar ́ıa José Jiménez
+          affiliation: University of Seville, Spain
+        - name: Ramakrishna Kakarala
+          affiliation: NTU, Singapore
+        - name: Andreas Koschan
+          affiliation: University of Tennessee, USA
+        - name: Walter G. Kropatsch
+          affiliation: Vienna University of Technology, Austria
+        - name: Longin Jan Latecki
+          affiliation: Temple University, USA
+        - name: Jerome Liang
+          affiliation: SUNY Stony Brook, USA
+        - name: Pascal Lienhardt
+          affiliation: University of Poitiers, France
+        - name: Shih-Schon Lin
+          affiliation: University of Pennsylvania, USA
+        - name: Joakim Lindblad
+          affiliation: Swedish University of Agricultural Sciences, Sweden
+        - name: Hongbing Lu
+          affiliation: Fourth Military Medical University, China
+        - name: Avner Magen
+          affiliation: University of Toronto, Canada
+        - name: Rémy Malgouyres
+          affiliation: Université d’Auvergne, France
+        - name: Ramon Mas Sansó
+          affiliation: Universitat de les Illes Balears, Spain
+        - name: Erik Melin
+          affiliation: Uppsala University, Sweden
+        - name: Christian Mercat
+          affiliation: Université Montpellier, France
+        - name: Vittorio Murino
+          affiliation: University of Verona, Italy
+        - name: Benedek Nagy
+          affiliation: University of Debrecen, Hungary
+        - name: Akira Nakamura
+          affiliation: Hiroshima University, Japan
+        - name: Renato M. Natal Jorge
+          affiliation: University of Porto, Portugal
+        - name: Gregory M. Nielson
+          affiliation: Arizona State University, USA
+        - name: János Pach
+          affiliation: City College and Courant Institute, USA
+        - name: Kalman Palagyi
+          affiliation: University of Szeged, Hungary
+        - name: Petra Perner
+          affiliation: Institute of Computer Vision and Applied Computer Sciences, Germany
+        - name: Hemerson Pistori
+          affiliation: Dom Bosco Catholic University, Brazil
+        - name: Ioannis Pitas
+          affiliation: University of Thessaloniki, Greece
+        - name: Konrad Polthier
+          affiliation: Freie Universit ̋at Berlin, Germany
+        - name: Hong Qin
+          affiliation: SUNY Stony Brook, USA
+        - name: Paolo Remagnino
+          affiliation: Kingston University, UK
+        - name: Ralf Reulke
+          affiliation: Humboldt University, Germany
+        - name: Gerhard Ritter
+          affiliation: University of Florida, USA
+        - name: Mariano Rivera
+          affiliation: CIMAT, Mexico
+        - name: Xavier Roca Marvà
+          affiliation: UAB, Spain
+        - name: Bodo Rosenhahn
+          affiliation: MPI Informatik, Germany
+        - name: Arun Ross
+          affiliation: West Virginia University, USA
+        - name: Angel Sappa
+          affiliation: Computer Vision Center, Spain
+        - name: Henrik Schulz
+          affiliation: Forschungszentrum Dresden, Germany
+        - name: Nikolay Sirakov
+          affiliation: Texas A&M University, USA
+        - name: Rani Siromoney
+          affiliation: Madras Christian College, India
+        - name: Isabelle Sivignon
+          affiliation: LIRIS-CNRS, University of Lyon, France
+        - name: Wladyslaw Skarbek
+          affiliation: Warsaw University of Technology, Poland
+        - name: Ali Shokoufandeh
+          affiliation: Drexel University, USA
+        - name: Alberto Soria
+          affiliation: CINVESTAV, Mexico
+        - name: K.G. Subramanian
+          affiliation: Universiti Sains Malaysia, Malaysia
+        - name: Akihiro Sugimoto
+          affiliation: National Institute of Informatics, Japan
+        - name: Mohamed Tajine
+          affiliation: Louis Pasteur University, Strasbourg, France
+        - name: Joao Manuel R.S. Tavares
+          affiliation: University of Porto, Portugal
+        - name: Antonio Turiel
+          affiliation: ICM, CSIC, Spain
+        - name: Peter Veelaert
+          affiliation: Ghent University, Belgium
+        - name: Young Woon Woo
+          affiliation: Dong-Eui University Busan, Korea
+        - name: Jinhui Xu
+          affiliation: SUNY University at Buffalo, USA
+        - name: Yasushi Yagi
+          affiliation: Osaka University, Japan
+        - name: Jason You
+          affiliation: Cubic Imaging LLC, USA
+        - name: Richard Zanibbi
+          affiliation: Rochester Institute of Technology, USA
+        - name: Larry Zeng
+          affiliation: University of Utah, USA
   2014:
     location: Brno, Czech Republic
     when:
@@ -478,10 +801,125 @@ editions:
       - type: website
         url: https://isaim2024.cs.ou.edu/iwcia.html
         label: Workshop history
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-59108-7/1
+        label: Proceedings front matter
     title: 18th International Workshop on Combinatorial Image Analysis
     when:
       start: 2017-06-19
       end: 2017-06-21
+    counts:
+      submissions:
+        overall:
+          accepted: 27
+        notes:
+          - Contributed papers in the proceedings. The program also included a works-in-progress poster session.
+    committees:
+      program:
+        - name: Eric Andres
+          affiliation: Université de Poitiers, France
+        - name: Tetsuo Asano
+          affiliation: JAIST, Japan
+        - name: Péter Balázs
+          affiliation: University of Szeged, Hungary
+        - name: Jacky Baltes
+          affiliation: University of Manitoba, Canada
+        - name: George Bebis
+          affiliation: University of Nevada at Reno, USA
+        - name: Bhargab B. Bhattacharya
+          affiliation: Indian Statistical Institute, Kolkata, India
+        - name: Partha Bhowmick
+          affiliation: IIT Kharagpur, India
+        - name: Alfred M. Bruckstein
+          affiliation: Technion, IIT, Israel
+        - name: Jean-Marc Chassery
+          affiliation: Université de Grenoble, France
+        - name: Li Chen
+          affiliation: University of the District of Columbia, USA
+        - name: David Coeurjolly
+          affiliation: Université de Lyon, France
+        - name: Mousumi Dutt
+          affiliation: St. Thomas College of Engineering and Technology, India
+        - name: Fabien Feschet
+          affiliation: Université d’Auvergne, France
+        - name: Leila De Floriani
+          affiliation: University of Genoa, Italy and University of Maryland, USA
+        - name: Chiou-Shann Fuh
+          affiliation: National Taiwan University, Taiwan
+        - name: Edwin Hancock
+          affiliation: University of York, UK
+        - name: Fay Huang
+          affiliation: National Ilan University, Taiwan
+        - name: Atsushi Imiya
+          affiliation: IMIT, Chiba University, Japan
+        - name: Kamen Kanev
+          affiliation: Shizuoka University, Japan
+        - name: Gisela Klette
+          affiliation: University of Auckland, New Zealand
+        - name: Reinhard Klette
+          affiliation: University of Auckland, New Zealand
+        - name: Yung Kong
+          affiliation: CUNY Queens College, USA
+        - name: Vladimir Kovalevski
+          affiliation: Technische Fachhochschule Berlin, Germany
+        - name: Walter G. Kropatsch
+          affiliation: Vienna University of Technology, Austria
+        - name: Longin Jan Latecki
+          affiliation: Temple University, USA
+        - name: Jerome Liang
+          affiliation: SUNY Stony Brook, USA
+        - name: Joakim Lindblad
+          affiliation: Uppsala University, Sweden
+        - name: Benedek Nagy
+          affiliation: Eastern Mediterranean University, North Cyprus
+        - name: Gregory M. Nielson
+          affiliation: Arizona State University, USA
+        - name: Maurice Nivat
+          affiliation: LIAFA, France
+        - name: Janos Pach
+          affiliation: EPFL Lausanne, Switzerland and Renyi Institute Budapest, Hungary
+        - name: Kalman Palagyi
+          affiliation: University of Szeged, Hungary
+        - name: Petra Perner
+          affiliation: Institute of Computer Vision and Applied Computer Sciences, Germany
+        - name: Nicolai Petkov
+          affiliation: University of Groningen, The Netherlands
+        - name: Hemerson Pistori
+          affiliation: Dom Bosco Catholic University, Brazil
+        - name: Ioannis Pitas
+          affiliation: University of Thessaloniki, Greece
+        - name: Konrad Polthier
+          affiliation: Freie Universität Berlin, Germany
+        - name: Hong Qin
+          affiliation: SUNY Stony Brook, USA
+        - name: Paolo Remagnino
+          affiliation: Kingston University, UK
+        - name: Ralf Reulke
+          affiliation: Humboldt University, Germany
+        - name: Bodo Rosenhahn
+          affiliation: MPI Informatik, Germany
+        - name: Arun Ross
+          affiliation: West Virginia University, USA
+        - name: Nikolay Sirakov
+          affiliation: Texas A&M University, USA
+        - name: Rani Siromoney
+          affiliation: Madras Christian College, India
+        - name: Wladyslaw Skarbek
+          affiliation: Warsaw University of Technology, Poland
+        - name: Ali Shokoufandeh
+          affiliation: Drexel University, USA
+        - name: K.G. Subramanian
+          affiliation: Madras Christian College, India
+        - name: Joao Manuel R.S. Tavares
+          affiliation: University of Porto, Portugal
+        - name: Gnanaraj Thomas
+          affiliation: Madras Christian College, India
+        - name: Peter Veelaert
+          affiliation: University of Ghent, Belgium
+        - name: Petra Wiederhold
+          affiliation: CINVESTAV-IPN, Mexico
+        - name: Jinhui Xu
+          affiliation: SUNY University at Buffalo, USA
   2018:
     location: Porto, Portugal
     when:
@@ -493,6 +931,9 @@ editions:
       - type: website
         url: https://isaim2024.cs.ou.edu/iwcia.html
         label: Workshop history
+      - type: cfp
+        url: https://sites.google.com/view/iwcia18/dates
+        label: Important dates
     title: 19th International Workshop on Combinatorial Image Analysis
     committees:
       program:
@@ -556,6 +997,37 @@ editions:
         - name: João Nunes
         - name: André Luiz Pilastri
         - name: Domingos Vieira
+    counts:
+      submissions:
+        overall:
+          submitted: 32
+          accepted: 18
+    deadlines:
+      - milestone: submission
+        at: 2018-06-15
+        reference: https://sites.google.com/view/iwcia18/dates
+        deliverable: paper
+      - milestone: notification
+        at: 2018-07-20
+        reference: https://sites.google.com/view/iwcia18/dates
+      - milestone: camera-ready
+        at: 2018-08-15
+        reference: https://sites.google.com/view/iwcia18/dates
+      - milestone: registration
+        at: 2018-08-15
+        reference: https://sites.google.com/view/iwcia18/dates
+        tier: early
+      - milestone: submission
+        at: 2018-10-20
+        reference: https://sites.google.com/view/iwcia18/dates
+        deliverable: paper
+        track: Short communications
+        id: short-communication-submission
+      - milestone: notification
+        at: 2018-10-31
+        reference: https://sites.google.com/view/iwcia18/dates
+        track: Short communications
+        id: short-communication-notification
   2020:
     location: Online
     when:
@@ -700,6 +1172,9 @@ editions:
       - type: website
         url: https://isaim2024.cs.ou.edu/iwcia.html
         label: Workshop history
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-63735-3/1
+        label: Proceedings front matter
     title: 22nd International Workshop on Combinatorial Image Analysis
     deadlines:
       - milestone: submission
@@ -708,6 +1183,81 @@ editions:
       - milestone: notification
         at: 2023-12-20
         reference: https://isaim2024.cs.ou.edu/iwcia.html
+    committees:
+      program:
+        - name: Eric Andres
+          affiliation: Université de Poitiers, France
+        - name: Buda Bajić
+          affiliation: University of Novi Sad, Serbia
+        - name: Péter Balaźs
+          affiliation: University of Szeged, Hungary
+        - name: George Bebis
+          affiliation: University of Nevada at Reno, USA
+        - name: Partha Bhowmick
+          affiliation: Indian Institute of Technology Kharagpur, India
+        - name: Arindam Biswas
+          affiliation: Indian Institute of Engineering Science and Technology, Shibpur, India
+        - name: Boris Brimkov
+          affiliation: Slippery Rock University, USA
+        - name: Alfred M. Bruckstein
+          affiliation: Technion, I.I.T., Israel
+        - name: Li Chen
+          affiliation: University of the District of Columbia, USA
+        - name: Lidija Čomić
+          affiliation: University of Novi Sad, Serbia
+        - name: Mousumi Dutt
+          affiliation: St. Thomas College of Engineering and Technology, India
+        - name: Fabien Feschet
+          affiliation: Université d’Auvergne, France
+        - name: Leila De Floriani
+          affiliation: University of Maryland, USA
+        - name: Chiou-Shann Fuh
+          affiliation: National Taiwan University, Taiwan
+        - name: Atsushi Imiya
+          affiliation: IMIT, Chiba University, Japan
+        - name: Krassimira Ivanova
+          affiliation: Bulgarian Academy of Sciences, Bulgaria
+        - name: Kamen Kanev
+          affiliation: Shizuoka University, Japan
+        - name: Kostadin Koroutchev
+          affiliation: Universidad Autónoma de Madrid, Spain
+        - name: Walter G. Kropatsch
+          affiliation: Vienna University of Technology, Austria
+        - name: Jerome Liang
+          affiliation: SUNY Stony Brook, USA
+        - name: Tibor Lukić
+          affiliation: University of Novi Sad, Serbia
+        - name: Benedek Nagy
+          affiliation: Eastern Mediterranean University, North Cyprus
+        - name: xiv
+        - name: Kálmán Palágyi
+          affiliation: University of Szeged, Hungary
+        - name: Meenakshi Paramasivan
+          affiliation: University of Trier, Gemany
+        - name: Hemerson Pistori
+          affiliation: Dom Bosco Catholic University, Brazil
+        - name: Konrad Polthier
+          affiliation: Freie Universitaet Berlin, Germany
+        - name: Paolo Remagnino
+          affiliation: Kingston University, UK
+        - name: Nikolay Sirakov
+          affiliation: Texas A&M University – Commerce, USA
+        - name: Josef Slapal
+          affiliation: Technical University of Brno, Czechia
+        - name: Ivan Štajduhar
+          affiliation: University of Rijeka, Croatia
+        - name: K. G. Subramanian
+          affiliation: Madras Christian College, India
+        - name: João Manuel R. S. Tavares
+          affiliation: University of Porto, Portugal
+        - name: D. G. Thomas
+          affiliation: Madras Christian College, India
+        - name: László Varga
+          affiliation: University of Szeged, Hungary
+        - name: Petra Wiederhold
+          affiliation: CINVESTAV-IPN, Mexico
+        - name: Jinhui Xu
+          affiliation: SUNY University at Buffalo, USA
   2025:
     location: Szeged, Hungary
     when:

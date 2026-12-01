@@ -4,6 +4,18 @@ title: International Conference on Computer Vision Theory and Applications
 topics:
   - vision
 editions:
+  2006:
+    location: Setúbal, Portugal
+    when:
+      start: 2006-02-25
+      end: 2006-02-28
+    links:
+      - type: proceedings
+        url: https://visapp.scitevents.org/BooksPublished.aspx
+        label: Proceedings archive
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-75274-5
+        label: Revised selected papers
   2007:
     title: 2nd International Conference on Computer Vision Theory and Applications
     when:
@@ -17,6 +29,13 @@ editions:
     links:
       - type: website
         url: http://www.visapp.org/
+      - type: proceedings
+        url: https://visapp.scitevents.org/BooksPublished.aspx
+        label: Proceedings archive
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2007
   2008:
     title: 3rd International Conference on Computer Vision Theory and Applications
     when:
@@ -35,7 +54,5000 @@ editions:
     links:
       - type: website
         url: http://www.visapp.org/
+      - type: proceedings
+        url: https://visapp.scitevents.org/BooksPublished.aspx
+        label: Proceedings archive
     relationships:
       - type: part-of
         series: VISIGRAPP
         edition: 2008
+  2009:
+    location: Lisbon, Portugal
+    when:
+      start: 2009-02-05
+      end: 2009-02-08
+    links:
+      - type: proceedings
+        url: https://visapp.scitevents.org/BooksPublished.aspx
+        label: Proceedings archive
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2009
+  2010:
+    location: Angers, France
+    when:
+      start: 2010-05-17
+      end: 2010-05-21
+    links:
+      - type: proceedings
+        url: https://visapp.scitevents.org/BooksPublished.aspx
+        label: Proceedings archive
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2010
+  2011:
+    location: Vilamoura, Portugal
+    when:
+      start: 2011-03-05
+      end: 2011-03-07
+    links:
+      - type: proceedings
+        url: https://visapp.scitevents.org/BooksPublished.aspx
+        label: Proceedings archive
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2011
+  2012:
+    location: Rome, Italy
+    when:
+      start: 2012-02-24
+      end: 2012-02-26
+    links:
+      - type: proceedings
+        url: https://visapp.scitevents.org/BooksPublished.aspx
+        label: Proceedings archive
+      - type: source
+        url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=PGiAKuvmUM8=&t=1
+        label: Proceedings preface
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2012
+    counts:
+      submissions:
+        overall:
+          submitted: 301
+          accepted: 171
+        acceptedAs:
+          full papers: 36
+          short papers: 62
+          posters: 73
+  2013:
+    location: Barcelona, Spain
+    when:
+      start: 2013-02-21
+      end: 2013-02-24
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2013
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2013
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2013
+        label: Program committee
+      - type: source
+        url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=9LZnNfuUNSI=&t=1
+        label: Proceedings preface
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2013
+    deadlines:
+      - milestone: submission
+        at: 2012-09-11T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2013
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2012-11-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2012-12-07T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2012-12-07T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2012-11-07T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2013
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2012-12-17T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2012-12-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2012-12-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2013
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+    committees:
+      program:
+        - name: Sebastiano Battiato
+          role: chair
+        - name: Amr Abdel-Dayem
+        - name: Sileye Ba
+        - name: Reneta Barneva
+        - name: Fabio Bellavia
+        - name: Diego Borro
+        - name: Adrian Bors
+        - name: Alain Boucher
+        - name: Djamal Boukerroui
+        - name: Valentin Brimkov
+        - name: Alfred Bruckstein
+        - name: Pascual Campoy
+        - name: Xianbin Cao
+        - name: Barbara Caputo
+        - name: Gustavo Carneiro
+        - name: Vicent Caselles
+        - name: M. Emre Celebi
+        - name: Chee Seng Chan
+        - name: Vinod Chandran
+        - name: Chin-Chen Chang
+        - name: Jocelyn Chanussot
+        - name: Chung Hao Chen
+        - name: Samuel Cheng
+        - name: Hocine Cherifi
+        - name: Albert C. S. Chung
+        - name: Laurent Cohen
+        - name: Carlo Colombo
+        - name: David Connah
+        - name: Carlos Correa
+        - name: Fabio Cuzzolin
+        - name: Dima Damen
+        - name: Roy Davies
+        - name: Kenneth Dawson-Howe
+        - name: Guido de Croon
+        - name: Emmanuel Dellandréa
+        - name: David Demirdjian
+        - name: Joachim Denzler
+        - name: Jorge Dias
+        - name: Jana Dittmann
+        - name: Mahmoud El-Sakka
+        - name: Zhigang Fan
+        - name: Giovanni Maria Farinella
+        - name: David Dagan Feng
+        - name: Aaron Fenster
+        - name: Gernot A. Fink
+        - name: David Fofi
+        - name: Tyler C. Folsom
+        - name: Gian Luca Foresti
+        - name: Roberto Fraile
+        - name: Miguel A. Garcia-Ruiz
+        - name: José Gaspar
+        - name: Antonios Gasteratos
+        - name: Basilios Gatos
+        - name: Manuel González-Hidalgo
+        - name: Bernard Gosselin
+        - name: Nikos Grammalidis
+        - name: Manuel Grana
+        - name: Christos Grecos
+        - name: Jean-Yves Guillemaut
+        - name: Jiro Gyoba
+        - name: Hsi-Chin Hsin
+        - name: Yongjian Hu
+        - name: Nies Huijsmans
+        - name: Sae Hwang
+        - name: Khan Iftekharuddin
+        - name: Alex Pappachen James
+        - name: Ashoka Jayawardena
+        - name: Xiuping Jia
+        - name: Kevin (Jiancheng) Jia
+        - name: Xiaoyi Jiang
+        - name: Zhong Jin
+        - name: Martin Kampel
+        - name: Etienne Kerre
+        - name: Anastasios L. Kesidis
+        - name: Nahum Kiryati
+        - name: Jana Kludas
+        - name: Syoji Kobashi
+        - name: Dimitrios Kosmopoulos
+        - name: Constantine Kotropoulos
+        - name: Arjan Kuijper
+        - name: Fatih Kurugollu
+        - name: Andreas Lanitis
+        - name: Slimane Larabi
+        - name: Pedro Latorre Carmona
+        - name: Sébastien Lefèvre
+        - name: Baoxin Li
+        - name: Xuelong Li
+        - name: Jing Li
+        - name: Ang Li-Minn
+        - name: Jundong Liu
+        - name: Angeles López
+        - name: Rastislav Lukac
+        - name: Ilias Maglogiannis
+        - name: Lucio Marcenaro
+        - name: José Martínez Sotoca
+        - name: Brendan McCane
+        - name: Gerard Medioni
+        - name: Javier Melenchón
+        - name: Jaime Melendez
+        - name: Leonid Mestetskiy
+        - name: Jean Meunier
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Samuel Morillas
+        - name: Davide Moroni
+        - name: Ramakrishnan Mukundan
+        - name: Henning Müller
+        - name: Arrate Muñoz Barrutia
+        - name: Brent Munsell
+        - name: Lazaros Nalpantidis
+        - name: Yanwei Pang
+        - name: Charalambos Poullis
+        - name: Bogdan Raducanu
+        - name: Ana Reis
+        - name: Alfredo Restrepo
+        - name: Eraldo Ribeiro
+        - name: Alessandro Rizzi
+        - name: Marcos Rodrigues
+        - name: Adrian Rusu
+        - name: Joaquin Salas
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: Mário Forjaz Secca
+        - name: Fiorella Sgallari
+        - name: Xiaowei Shao
+        - name: Lik-Kwan Shark
+        - name: Gaurav Sharma
+        - name: Li Shen
+        - name: Maryam Shokri
+        - name: Chang Shu
+        - name: Luciano Silva
+        - name: Bogdan Smolka
+        - name: Ferdous Sohel
+        - name: Lauge Sørensen
+        - name: Ömer Muhammet Soysal
+        - name: Jon Sporring
+        - name: Filippo Stanco
+        - name: Liana Stanescu
+        - name: Changming Sun
+        - name: Yajie Sun
+        - name: Shamik Sural
+        - name: David Svoboda
+        - name: Tamás Szirányi
+        - name: Ryszard Tadeusiewicz
+        - name: Johji Tajima
+        - name: João Manuel R. S. Tavares
+        - name: YingLi Tian
+        - name: H. R. Tizhoosh
+        - name: Shoji Tominaga
+        - name: Georgios Triantafyllidis
+        - name: Yulia Trusova
+        - name: Joost van de Weijer
+        - name: Muriel Visani
+        - name: Frank Wallhoff
+        - name: Christian Wöhler
+        - name: Stefan Wörz
+        - name: Qingxiang Wu
+        - name: Pingkun Yan
+        - name: Vera Yashina
+        - name: Shan Yu
+        - name: Jun Zhang
+        - name: Huiyu Zhou
+        - name: Yun Zhu
+        - name: Li Zhuo
+        - name: Peter Zolliker
+        - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        overall:
+          submitted: 319
+          accepted: 191
+        acceptedAs:
+          full papers: 26
+          short papers: 80
+          posters: 85
+  2014:
+    location: Lisbon, Portugal
+    when:
+      start: 2014-01-05
+      end: 2014-01-08
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2014
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2014
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2014
+        label: Program committee
+      - type: source
+        url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=sXZZAMFxdpU=&t=1
+        label: Proceedings preface
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2014
+    deadlines:
+      - milestone: submission
+        at: 2013-09-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2014
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2013-10-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2013-11-14T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2013-11-14T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2013-10-15T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2014
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2013-11-11T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2013-11-27T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2013-11-27T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2014
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+    committees:
+      program:
+        - name: Sebastiano Battiato
+          role: chair
+        - name: Amr Abdel-Dayem
+        - name: Vicente Alarcon-Aquino
+        - name: Djamila Aouada
+        - name: Jamal Atif
+        - name: Xiao Bai
+        - name: Lamberto Ballan
+        - name: Hichem Bannour
+        - name: Giuseppe Baruffa
+        - name: Mohamed Batouche
+        - name: Saeid Belkasim
+        - name: Fabio Bellavia
+        - name: Neil Bergmann
+        - name: Thilo Borgmann
+        - name: Adrian Bors
+        - name: Djamal Boukerroui
+        - name: Roland Bremond
+        - name: Marius Brezovan
+        - name: Ross Brown
+        - name: Alfred Bruckstein
+        - name: Arcangelo R. Bruna
+        - name: Xianbin Cao
+        - name: Alice Caplier
+        - name: Franco Alberto Cardillo
+        - name: M. Emre Celebi
+        - name: Krzysztof Cetnarowicz
+        - name: Chee Seng Chan
+        - name: Vinod Chandran
+        - name: Chin-Chen Chang
+        - name: Hang Chang
+        - name: Chung Hao Chen
+        - name: Samuel Cheng
+        - name: Laurent Cohen
+        - name: David Connah
+        - name: Donatello Conte
+        - name: Fabio Cuzzolin
+        - name: Dima Damen
+        - name: Roy Davies
+        - name: Larry Davis
+        - name: Guido de Croon
+        - name: Anselmo Cardoso de Paiva
+        - name: Emmanuel Dellandréa
+        - name: Matteo Dellepiane
+        - name: David Demirdjian
+        - name: Thomas M. Deserno
+        - name: Michel Devy
+        - name: Sotirios Diamantas
+        - name: Yago Diez
+        - name: Jana Dittmann
+        - name: Aijuan Dong
+        - name: Aysegul Dundar
+        - name: Sanaa El Fkihi
+        - name: Mahmoud El-Sakka
+        - name: Sergio Escalera
+        - name: Grigori Evreinov
+        - name: Zhigang Fan
+        - name: Giovanni Maria Farinella
+        - name: David Fofi
+        - name: Tyler C. Folsom
+        - name: Andrea Fossati
+        - name: Mohamed Mahmoud Aly Fouad
+        - name: Roberto Fraile
+        - name: John Qiang Gan
+        - name: Juan David Garcia
+        - name: Miguel A. Garcia-Ruiz
+        - name: José Gaspar
+        - name: Antonios Gasteratos
+        - name: Basilios Gatos
+        - name: Juan A. Gómez-Pulido
+        - name: Luiz M. G. Gonçalves
+        - name: Amr Goneid
+        - name: Jordi Gonzàlez
+        - name: Manuel González-Hidalgo
+        - name: Bernard Gosselin
+        - name: Nikos Grammalidis
+        - name: Manuel Grana
+        - name: Christos Grecos
+        - name: Jean-Yves Guillemaut
+        - name: Andras Hajdu
+        - name: Daniel Harari
+        - name: Søren Hauberg
+        - name: Kaoru Hirota
+        - name: Timothy Hospedales
+        - name: Hsi-Chin Hsin
+        - name: Céline Hudelot
+        - name: Sae Hwang
+        - name: Daniela Iacoviello
+        - name: Jiri Jan
+        - name: Tatiana Jaworska
+        - name: Ashoka Jayawardena
+        - name: Xiaoyi Jiang
+        - name: Jiayan Jiang
+        - name: Zhong Jin
+        - name: Leo Joskowicz
+        - name: Martin Kampel
+        - name: Mohan Kankanhalli
+        - name: Etienne Kerre
+        - name: Anastasios L. Kesidis
+        - name: Sehwan Kim
+        - name: Nahum Kiryati
+        - name: Mario Köppen
+        - name: Andreas Koschan
+        - name: Constantine Kotropoulos
+        - name: Arjan Kuijper
+        - name: Paul Kwan
+        - name: Agata Lapedriza
+        - name: Pedro Latorre Carmona
+        - name: Sébastien Lefèvre
+        - name: Stan Z. Li
+        - name: Huei-Yung Lin
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Kar Seng Loke
+        - name: Nicolas Loménie
+        - name: Angeles López
+        - name: Jinhu Lu
+        - name: Rastislav Lukac
+        - name: Lindsay MacDonald
+        - name: Ilias Maglogiannis
+        - name: Baptiste Magnier
+        - name: Lucio Marcenaro
+        - name: Emmanuel Marilly
+        - name: Jean Martinet
+        - name: José Martínez Sotoca
+        - name: Mitsuharu Matsumoto
+        - name: Brendan McCane
+        - name: Javier Melenchón
+        - name: Jaime Melendez
+        - name: Jean Meunier
+        - name: Cyrille Migniot
+        - name: Dan Mikami
+        - name: Pere Millan Marco
+        - name: Steven Mills
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Thomas B. Moeslund
+        - name: Bartolomeo Montrucchio
+        - name: Samuel Morillas
+        - name: Davide Moroni
+        - name: Kostantinos Moustakas
+        - name: Ramakrishnan Mukundan
+        - name: Arrate Muñoz Barrutia
+        - name: Brent Munsell
+        - name: Lazaros Nalpantidis
+        - name: Luiz Antônio Neves
+        - name: Nikolaos Nikolaidis
+        - name: Mikael Nilsson
+        - name: Takahiro Okabe
+        - name: Gonzalo Pajares
+        - name: Sharathchandra Pankanti
+        - name: Carinna Parraman
+        - name: Francisco José Perales
+        - name: Stephen Pollard
+        - name: Ramasamy Ponalagusamy
+        - name: Stefan Posch
+        - name: Charalambos Poullis
+        - name: Xiaojun Qi
+        - name: Bogdan Raducanu
+        - name: Giuliana Ramella
+        - name: Paolo Remagnino
+        - name: Alfredo Restrepo
+        - name: Phill Kyu Rhee
+        - name: Eraldo Ribeiro
+        - name: Alessandro Rizzi
+        - name: Erik Rodner
+        - name: Marcos Rodrigues
+        - name: Fabio Ruggiero
+        - name: Ramón Ruiz
+        - name: Ovidio Salvetti
+        - name: Ashok Samal
+        - name: Andreja Samcovic
+        - name: Javier Sánchez
+        - name: Jun Sato
+        - name: George D. Sergiadis
+        - name: Fiorella Sgallari
+        - name: Shishir Shah
+        - name: Lik-Kwan Shark
+        - name: Maryam Shokri
+        - name: Luciano Silva
+        - name: Bogdan Smolka
+        - name: Mingli Song
+        - name: Lauge Sørensen
+        - name: Ömer Muhammet Soysal
+        - name: Filippo Stanco
+        - name: Liana Stanescu
+        - name: Mu-Chun Su
+        - name: Yajie Sun
+        - name: Shamik Sural
+        - name: Kenji Suzuki
+        - name: David Svoboda
+        - name: Tamás Szirányi
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Xue-Cheng Tai
+        - name: Jean-Philippe Tarel
+        - name: Anastasios Tefas
+        - name: Domenico Tegolo
+        - name: Sheshadri Thiruvenkadam
+        - name: YingLi Tian
+        - name: Yubing Tong
+        - name: Yulia Trusova
+        - name: Du-Ming Tsai
+        - name: Joost van de Weijer
+        - name: Egon L. van den Broek
+        - name: Steven Verstockt
+        - name: Muriel Visani
+        - name: Frank Wallhoff
+        - name: Zuoguan Wang
+        - name: Yu Wang
+        - name: Quan Wen
+        - name: Christian Wöhler
+        - name: Denis Fernando Wolf
+        - name: Stefan Wörz
+        - name: Pingkun Yan
+        - name: Guoan Yang
+        - name: Jucheng Yang
+        - name: Lara Younes
+        - name: Yizhou Yu
+        - name: Huiyu Zhou
+        - name: Yun Zhu
+        - name: Li Zhuo
+        - name: Peter Zolliker
+        - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        overall:
+          submitted: 382
+          accepted: 275
+        acceptedAs:
+          full papers: 66
+          short papers: 106
+          posters: 103
+  2015:
+    location: Berlin, Germany
+    when:
+      start: 2015-03-11
+      end: 2015-03-14
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2015
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2015
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2015
+        label: Program committee
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2015
+    deadlines:
+      - milestone: submission
+        at: 2014-10-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2015
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2014-12-02T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2014-12-19T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2014-12-19T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2014-11-24T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2015
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2014-12-19T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2015-01-12T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2015-01-12T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2015
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+    committees:
+      program:
+        - name: Sebastiano Battiato
+          role: chair
+        - name: Francisco Imai
+          role: chair
+        - name: Amr Abdel-Dayem
+        - name: Ilya Afanasyev
+        - name: Saif Al Zahir
+        - name: Vicente Alarcon-Aquino
+        - name: Mokhled S. Al-Tarawneh
+        - name: Matthew Antone
+        - name: Djamila Aouada
+        - name: Pantelis Asvestas
+        - name: Jamal Atif
+        - name: Lamberto Ballan
+        - name: Hichem Bannour
+        - name: Angelos Barmpoutis
+        - name: Xavier Baró
+        - name: Giuseppe Baruffa
+        - name: Mohamed Batouche
+        - name: Azeddine Beghdadi
+        - name: Saeid Belkasim
+        - name: Fabio Bellavia
+        - name: Olga Bellon
+        - name: Jenny Benois-Pineau
+        - name: Neil Bergmann
+        - name: Adrian Bors
+        - name: Murk Bottema
+        - name: Roland Bremond
+        - name: Marius Brezovan
+        - name: Valentin Brimkov
+        - name: Alfred Bruckstein
+        - name: Arcangelo R. Bruna
+        - name: Xianbin Cao
+        - name: Alice Caplier
+        - name: Barbara Caputo
+        - name: Franco Alberto Cardillo
+        - name: Chee Seng Chan
+        - name: Satish Chand
+        - name: Vinod Chandran
+        - name: Hang Chang
+        - name: Chin-Chen Chang
+        - name: Jocelyn Chanussot
+        - name: Chung Hao Chen
+        - name: Samuel Cheng
+        - name: Michal Choras
+        - name: Albert C. S. Chung
+        - name: Laurent Cohen
+        - name: Sara Colantonio
+        - name: David Connah
+        - name: Donatello Conte
+        - name: Fabio Cuzzolin
+        - name: Dima Damen
+        - name: Roy Davies
+        - name: Larry Davis
+        - name: Kenneth Dawson-Howe
+        - name: Guido de Croon
+        - name: Anselmo Cardoso de Paiva
+        - name: Emmanuel Dellandréa
+        - name: David Demirdjian
+        - name: Joachim Denzler
+        - name: Thomas M. Deserno
+        - name: Michel Dhome
+        - name: Sotirios Diamantas
+        - name: Yago Diez
+        - name: Jana Dittmann
+        - name: Alon Efrat
+        - name: Sanaa El Fkihi
+        - name: Mahmoud El-Sakka
+        - name: Sergio Escalera
+        - name: Grigori Evreinov
+        - name: Jianping Fan
+        - name: Shu-Kai S. Fan
+        - name: Giovanni Maria Farinella
+        - name: Aaron Fenster
+        - name: Gernot A. Fink
+        - name: David Fofi
+        - name: Tyler C. Folsom
+        - name: Gian Luca Foresti
+        - name: Mohamed Mahmoud Aly Fouad
+        - name: John Qiang Gan
+        - name: Miguel A. Garcia-Ruiz
+        - name: Antonios Gasteratos
+        - name: Claudio Gennaro
+        - name: Herman Gomes
+        - name: Amr Goneid
+        - name: Manuel González-Hidalgo
+        - name: Bernard Gosselin
+        - name: Nikos Grammalidis
+        - name: Manuel Grana
+        - name: Christos Grecos
+        - name: Michael Greenspan
+        - name: Jean-Yves Guillemaut
+        - name: Jiro Gyoba
+        - name: Xiyi Hang
+        - name: Daniel Harari
+        - name: James R. Hopgood
+        - name: Hsi-Chin Hsin
+        - name: Hui-Yu Huang
+        - name: Céline Hudelot
+        - name: Chih-Cheng Hung
+        - name: Sae Hwang
+        - name: Daniela Iacoviello
+        - name: Laura Igual
+        - name: Jiri Jan
+        - name: Tatiana Jaworska
+        - name: Xiuping Jia
+        - name: Xiaoyi Jiang
+        - name: Luis Jiménez Linares
+        - name: Zhong Jin
+        - name: Martin Kampel
+        - name: Mohan Kankanhalli
+        - name: Thomas Paul Karnowski
+        - name: Etienne Kerre
+        - name: Anastasios L. Kesidis
+        - name: Sehwan Kim
+        - name: Nahum Kiryati
+        - name: Syoji Kobashi
+        - name: Sinan Kockara
+        - name: Seong Kong
+        - name: Stephan Kopf
+        - name: Mario Köppen
+        - name: Andreas Koschan
+        - name: Dimitrios Kosmopoulos
+        - name: Constantine Kotropoulos
+        - name: Arjan Kuijper
+        - name: Paul Kwan
+        - name: Andreas Lanitis
+        - name: Agata Lapedriza
+        - name: Slimane Larabi
+        - name: Mónica G. Larese
+        - name: Sébastien Lefèvre
+        - name: Stan Z. Li
+        - name: Baoxin Li
+        - name: Jing Li
+        - name: Huei-Yung Lin
+        - name: Daw-Tung Dalton Lin
+        - name: Chin-Teng Lin
+        - name: Jundong Liu
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Angeles López
+        - name: Jinhu Lu
+        - name: Rastislav Lukac
+        - name: Ilias Maglogiannis
+        - name: Baptiste Magnier
+        - name: Hanspeter Mallot
+        - name: Lucio Marcenaro
+        - name: Emmanuel Marilly
+        - name: Jean Martinet
+        - name: José Martínez Sotoca
+        - name: Mitsuharu Matsumoto
+        - name: Brendan McCane
+        - name: Javier Melenchón
+        - name: Jaime Melendez
+        - name: Leonid Mestetskiy
+        - name: Jean Meunier
+        - name: Cyrille Migniot
+        - name: Dan Mikami
+        - name: Pere Millan Marco
+        - name: Steven Mills
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Thomas B. Moeslund
+        - name: Bartolomeo Montrucchio
+        - name: Samuel Morillas
+        - name: Davide Moroni
+        - name: Kostantinos Moustakas
+        - name: Arrate Muñoz Barrutia
+        - name: Lazaros Nalpantidis
+        - name: Luiz Antônio Neves
+        - name: Mikael Nilsson
+        - name: Takahiro Okabe
+        - name: Yoshihiro Okada
+        - name: Gonzalo Pajares
+        - name: Yanwei Pang
+        - name: Sharathchandra Pankanti
+        - name: Theodore Papadopoulo
+        - name: Felipe Pinage
+        - name: Edwige Pissaloux
+        - name: Stephen Pollard
+        - name: Ramasamy Ponalagusamy
+        - name: Stefan Posch
+        - name: Charalambos Poullis
+        - name: Giovanni Puglisi
+        - name: Xiaojun Qi
+        - name: Bogdan Raducanu
+        - name: Giuliana Ramella
+        - name: Ana Reis
+        - name: Huamin Ren
+        - name: Alfredo Restrepo
+        - name: Phill Kyu Rhee
+        - name: Elisa Ricci
+        - name: Alessandro Rizzi
+        - name: Erik Rodner
+        - name: Marcos Rodrigues
+        - name: Ramón Ruiz
+        - name: Silvio P. Sabatini
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: Javier Sánchez
+        - name: K. C. Santosh
+        - name: Jun Sato
+        - name: Gerald Schaefer
+        - name: Mário Forjaz Secca
+        - name: Fiorella Sgallari
+        - name: Shishir Shah
+        - name: Xiaowei Shao
+        - name: Lik-Kwan Shark
+        - name: Gaurav Sharma
+        - name: Maryam Shokri
+        - name: Luciano Silva
+        - name: Bogdan Smolka
+        - name: Ferdous Sohel
+        - name: Lauge Sørensen
+        - name: Ömer Muhammet Soysal
+        - name: Filippo Stanco
+        - name: Liana Stanescu
+        - name: Mu-Chun Su
+        - name: Yajie Sun
+        - name: Shamik Sural
+        - name: David Svoboda
+        - name: Tamás Szirányi
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Xue-Cheng Tai
+        - name: Jean-Philippe Tarel
+        - name: Tolga Tasdizen
+        - name: H. R. Tizhoosh
+        - name: Yubing Tong
+        - name: Yulia Trusova
+        - name: João Vilaça
+        - name: Muriel Visani
+        - name: Salvatore Vitabile
+        - name: Frank Wallhoff
+        - name: Zuoguan Wang
+        - name: Yu Wang
+        - name: Wen-June Wang
+        - name: Toyohide Watanabe
+        - name: Quan Wen
+        - name: Andrew Willis
+        - name: Christian Wöhler
+        - name: Stefan Wörz
+        - name: Jucheng Yang
+        - name: Guoan Yang
+        - name: Vera Yashina
+        - name: Yizhou Yu
+        - name: Hongfeng Yu
+        - name: Michalis Zervakis
+        - name: Qieshi Zhang
+        - name: Yonghui (Iris) Zhao
+        - name: Huiyu Zhou
+        - name: Zhigang Zhu
+        - name: Yun Zhu
+        - name: Li Zhuo
+        - name: Peter Zolliker
+        - name: Ju Jia (Jeffrey) Zou
+        - name: Tatjana Zrimec
+  2016:
+    location: Rome, Italy
+    when:
+      start: 2016-02-27
+      end: 2016-02-29
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2016
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2016
+        label: Program committee
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2016
+    deadlines:
+      - milestone: submission
+        at: 2015-09-30T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2015-11-12T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2015-11-27T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2015-11-27T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2015-11-05T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2015-12-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2015-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2015-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2015-12-07T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2016-01-12T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2016-01-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2016-01-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2016
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Amr Abdel-Dayem
+        - name: Vicente Alarcon-Aquino
+        - name: Mokhled S. Al-Tarawneh
+        - name: Matthew Antone
+        - name: Pantelis Asvestas
+        - name: Hichem Bannour
+        - name: Giuseppe Baruffa
+        - name: Ardhendu Behera
+        - name: Saeid Belkasim
+        - name: Fabio Bellavia
+        - name: Olga Bellon
+        - name: Neil Bergmann
+        - name: Du Bo
+        - name: Adrian Bors
+        - name: Marius Brezovan
+        - name: Valentin Brimkov
+        - name: Alfred Bruckstein
+        - name: Arcangelo R. Bruna
+        - name: Xianbin Cao
+        - name: Alice Caplier
+        - name: Franco Alberto Cardillo
+        - name: M. Emre Celebi
+        - name: Chee Seng Chan
+        - name: Satish Chand
+        - name: Chin-Chen Chang
+        - name: Samuel Cheng
+        - name: Laurent Cohen
+        - name: Sara Colantonio
+        - name: David Connah
+        - name: Donatello Conte
+        - name: Dima Damen
+        - name: Roy Davies
+        - name: Kenneth Dawson-Howe
+        - name: Guido de Croon
+        - name: Anselmo Cardoso de Paiva
+        - name: Joachim Denzler
+        - name: Thomas M. Deserno
+        - name: Michel Devy
+        - name: Sotirios Diamantas
+        - name: Yago Diez
+        - name: Jana Dittmann
+        - name: Anastasios Drosou
+        - name: Mahmoud El-Sakka
+        - name: Grigori Evreinov
+        - name: Shu-Kai S. Fan
+        - name: Giovanni Maria Farinella
+        - name: Jean-Baptiste Fasquel
+        - name: Aaron Fenster
+        - name: Gernot A. Fink
+        - name: David Fofi
+        - name: Tyler C. Folsom
+        - name: Gian Luca Foresti
+        - name: Mohamed Mahmoud Aly Fouad
+        - name: Antonios Gasteratos
+        - name: Claudio Gennaro
+        - name: Herman Gomes
+        - name: Juan A. Gómez-Pulido
+        - name: Amr Goneid
+        - name: Manuel González-Hidalgo
+        - name: Bernard Gosselin
+        - name: Nikos Grammalidis
+        - name: Costantino Grana
+        - name: Christos Grecos
+        - name: Benjamin Guthier
+        - name: Hsi-Chin Hsin
+        - name: Hui-Yu Huang
+        - name: Céline Hudelot
+        - name: Chih-Cheng Hung
+        - name: David Masip i
+        - name: Laura Igual
+        - name: Jiri Jan
+        - name: Tatiana Jaworska
+        - name: Xiuping Jia
+        - name: Xiaoyi Jiang
+        - name: Luis Jiménez Linares
+        - name: Zhong Jin
+        - name: Leo Joskowicz
+        - name: Joni-Kristian Kamarainen
+        - name: Martin Kampel
+        - name: Mohan Kankanhalli
+        - name: Sehwan Kim
+        - name: Nahum Kiryati
+        - name: Syoji Kobashi
+        - name: Seong Kong
+        - name: Mario Köppen
+        - name: Andreas Koschan
+        - name: Dimitrios Kosmopoulos
+        - name: Constantine Kotropoulos
+        - name: Jorma Laaksonen
+        - name: Agata Lapedriza
+        - name: Slimane Larabi
+        - name: Mónica G. Larese
+        - name: Denis Laurendeau
+        - name: Sébastien Lefèvre
+        - name: Daw-Tung Dalton Lin
+        - name: Huei-Yung Lin
+        - name: Giosue Lo Bosco
+        - name: Nicolas Loménie
+        - name: Angeles López
+        - name: Ilias Maglogiannis
+        - name: Baptiste Magnier
+        - name: András Majdik
+        - name: Lucio Marcenaro
+        - name: Emmanuel Marilly
+        - name: Jean Martinet
+        - name: José Martínez Sotoca
+        - name: Iacopo Masi
+        - name: Mitsuharu Matsumoto
+        - name: Javier Melenchón
+        - name: Jaime Melendez
+        - name: Jean Meunier
+        - name: Cyrille Migniot
+        - name: Max Mignotte
+        - name: Dan Mikami
+        - name: Steven Mills
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Thomas B. Moeslund
+        - name: Bartolomeo Montrucchio
+        - name: Davide Moroni
+        - name: Kostantinos Moustakas
+        - name: Arrate Muñoz Barrutia
+        - name: Lazaros Nalpantidis
+        - name: Nikolaos Nikolaidis
+        - name: Mikael Nilsson
+        - name: Takahiro Okabe
+        - name: Yoshihiro Okada
+        - name: Gonzalo Pajares
+        - name: Hong Pan
+        - name: M. Pattichis
+        - name: Francisco José Perales
+        - name: Felipe Pinage
+        - name: Rainer Planinc
+        - name: Stephen Pollard
+        - name: Stefan Posch
+        - name: Giovanni Puglisi
+        - name: Bogdan Raducanu
+        - name: Giuliana Ramella
+        - name: Huamin Ren
+        - name: Alfredo Restrepo
+        - name: Phill Kyu Rhee
+        - name: Alessandro Rizzi
+        - name: Erik Rodner
+        - name: Marcos Rodrigues
+        - name: Ramón Ruiz
+        - name: Silvio P. Sabatini
+        - name: Joaquin Salas
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: Javier Sánchez
+        - name: K. C. Santosh
+        - name: Jun Sato
+        - name: Gerald Schaefer
+        - name: Mário Forjaz Secca
+        - name: Fiorella Sgallari
+        - name: Shishir Shah
+        - name: Xiaowei Shao
+        - name: Maryam Shokri
+        - name: Luciano Silva
+        - name: Bogdan Smolka
+        - name: Ferdous Sohel
+        - name: Ömer Muhammet Soysal
+        - name: Filippo Stanco
+        - name: Tania Stathaki
+        - name: William Stoecker
+        - name: Mu-Chun Su
+        - name: Yajie Sun
+        - name: David Svoboda
+        - name: Tamás Szirányi
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Hiroki Takahashi
+        - name: Tolga Tasdizen
+        - name: João Manuel R. S. Tavares
+        - name: Domenico Tegolo
+        - name: Sheshadri Thiruvenkadam
+        - name: YingLi Tian
+        - name: Yubing Tong
+        - name: Andrea Torsello
+        - name: Alain Tremeau
+        - name: Du-Ming Tsai
+        - name: Cesare Fabio Valenti
+        - name: Joost van de Weijer
+        - name: João Vilaça
+        - name: Muriel Visani
+        - name: Salvatore Vitabile
+        - name: Vassilios Vonikakis
+        - name: Frank Wallhoff
+        - name: Tao Wang
+        - name: Wen-June Wang
+        - name: Toyohide Watanabe
+        - name: Quan Wen
+        - name: Andrew Willis
+        - name: Christian Wöhler
+        - name: Stefan Wörz
+        - name: Pingkun Yan
+        - name: Guoan Yang
+        - name: Lara Younes
+        - name: Shan Yu
+        - name: Hongfeng Yu
+        - name: Yizhou Yu
+        - name: Qieshi Zhang
+        - name: Jianmin Zheng
+        - name: Huiyu Zhou
+        - name: Zhigang Zhu
+        - name: Yun Zhu
+        - name: Peter Zolliker
+        - name: Ju Jia (Jeffrey) Zou
+        - name: Tatjana Zrimec
+  2017:
+    location: Porto, Portugal
+    when:
+      start: 2017-02-27
+      end: 2017-03-01
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2017
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2017
+        label: Program committee
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2017
+    deadlines:
+      - milestone: submission
+        at: 2016-10-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2016-11-25T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2016-12-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2016-12-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2016-11-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2016-12-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2017-01-05T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2017-01-05T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2016-12-19T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2016-12-30T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2017-01-11T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2017-01-11T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2017
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Francisco Imai
+          role: chair
+        - name: Alain Tremeau
+          role: chair
+        - name: Amr Abdel-Dayem
+        - name: Andrew Adamatzky
+        - name: Ilya Afanasyev
+        - name: Sos Agaian
+        - name: Vicente Alarcon-Aquino
+        - name: Mokhled S. Al-Tarawneh
+        - name: Matthew Antone
+        - name: Djamila Aouada
+        - name: Karm Veer Arya
+        - name: Angelos Barmpoutis
+        - name: Giuseppe Baruffa
+        - name: Mohamed Batouche
+        - name: Sebastiano Battiato
+        - name: Ardhendu Behera
+        - name: Fabio Bellavia
+        - name: Olga Bellon
+        - name: Achraf Ben-Hamadou
+        - name: Jenny Benois-Pineau
+        - name: Robert Bergevin
+        - name: Neil Bergmann
+        - name: Du Bo
+        - name: Adrian Bors
+        - name: Roland Bremond
+        - name: Marius Brezovan
+        - name: Valentin Brimkov
+        - name: Alfred Bruckstein
+        - name: Arcangelo R. Bruna
+        - name: Ioan Buciu
+        - name: Xianbin Cao
+        - name: Alice Caplier
+        - name: Franco Alberto Cardillo
+        - name: Satish Chand
+        - name: Chin-Chen Chang
+        - name: Jocelyn Chanussot
+        - name: Samuel Cheng
+        - name: Michal Choras
+        - name: Chien-Hsing Chou
+        - name: Carlo Colombo
+        - name: Donatello Conte
+        - name: Fabio Cuzzolin
+        - name: Larry Davis
+        - name: Kenneth Dawson-Howe
+        - name: Guido de Croon
+        - name: Anselmo Cardoso de Paiva
+        - name: Thomas M. Deserno
+        - name: Michel Devy
+        - name: Sotirios Diamantas
+        - name: Yago Diez
+        - name: Jana Dittmann
+        - name: Aijuan Dong
+        - name: Anastasios Drosou
+        - name: Peter Eisert
+        - name: Mahmoud El-Sakka
+        - name: Grigori Evreinov
+        - name: Jean-Baptiste Fasquel
+        - name: Jianqiao Feng
+        - name: Aaron Fenster
+        - name: Stefano Ferilli
+        - name: Gernot A. Fink
+        - name: Tyler C. Folsom
+        - name: Gian Luca Foresti
+        - name: Mohamed Mahmoud Aly Fouad
+        - name: Antonios Gasteratos
+        - name: Claudio Gennaro
+        - name: Herman Gomes
+        - name: Juan A. Gómez-Pulido
+        - name: Luiz M. G. Gonçalves
+        - name: Amr Goneid
+        - name: Manuel González-Hidalgo
+        - name: Bernard Gosselin
+        - name: Nikos Grammalidis
+        - name: Costantino Grana
+        - name: Daniel Harari
+        - name: Wladyslaw Homenda
+        - name: Hui-Yu Huang
+        - name: Céline Hudelot
+        - name: Chih-Cheng Hung
+        - name: David Masip i
+        - name: Laura Igual
+        - name: Tatiana Jaworska
+        - name: Moongu Jeon
+        - name: Jianmin Jiang
+        - name: Xiaoyi Jiang
+        - name: Luis Jiménez Linares
+        - name: Zhong Jin
+        - name: Joni-Kristian Kamarainen
+        - name: Martin Kampel
+        - name: Mohan Kankanhalli
+        - name: Hamid Reza Karimi
+        - name: Thomas Paul Karnowski
+        - name: Etienne Kerre
+        - name: Anastasios L. Kesidis
+        - name: Sehwan Kim
+        - name: Nahum Kiryati
+        - name: Syoji Kobashi
+        - name: Mario Köppen
+        - name: Andreas Koschan
+        - name: Dimitrios Kosmopoulos
+        - name: Constantine Kotropoulos
+        - name: Arjan Kuijper
+        - name: Jorma Laaksonen
+        - name: Gauthier Lafruit
+        - name: Slimane Larabi
+        - name: Mónica G. Larese
+        - name: Denis Laurendeau
+        - name: Sébastien Lefèvre
+        - name: Stan Z. Li
+        - name: Huei-Yung Lin
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Bruno Macchiavello
+        - name: Ilias Maglogiannis
+        - name: Baptiste Magnier
+        - name: András Majdik
+        - name: Francesco Marcelloni
+        - name: Lucio Marcenaro
+        - name: Emmanuel Marilly
+        - name: Jean Martinet
+        - name: José Martínez Sotoca
+        - name: Iacopo Masi
+        - name: Mitsuharu Matsumoto
+        - name: Jaime Melendez
+        - name: Radko Mesiar
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Max Mignotte
+        - name: Dan Mikami
+        - name: Steven Mills
+        - name: Nabin Mishra
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Davide Moroni
+        - name: Kostantinos Moustakas
+        - name: Feiping Nie
+        - name: Marcos Nieto
+        - name: Mikael Nilsson
+        - name: Takahiro Okabe
+        - name: Yoshihiro Okada
+        - name: Gonzalo Pajares
+        - name: William Puech
+        - name: Giovanni Puglisi
+        - name: Xiaojun Qi
+        - name: Bogdan Raducanu
+        - name: Giuliana Ramella
+        - name: Huamin Ren
+        - name: Phill Kyu Rhee
+        - name: Marcos Rodrigues
+        - name: Ramón Ruiz
+        - name: Silvio P. Sabatini
+        - name: Farhang Sahba
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: Javier Sánchez
+        - name: K. C. Santosh
+        - name: Jun Sato
+        - name: Shinichi Sato
+        - name: Gerald Schaefer
+        - name: Fiorella Sgallari
+        - name: Shishir Shah
+        - name: Caifeng Shan
+        - name: Lik-Kwan Shark
+        - name: Maryam Shokri
+        - name: Luciano Silva
+        - name: Bogdan Smolka
+        - name: Ferdous Sohel
+        - name: Ömer Muhammet Soysal
+        - name: Filippo Stanco
+        - name: William Stoecker
+        - name: Mu-Chun Su
+        - name: Chuan Sun
+        - name: David Svoboda
+        - name: Tamás Szirányi
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Hiroki Takahashi
+        - name: Tolga Tasdizen
+        - name: João Manuel R. S. Tavares
+        - name: YingLi Tian
+        - name: H. R. Tizhoosh
+        - name: Yubing Tong
+        - name: Andrea Torsello
+        - name: Yulia Trusova
+        - name: Anthony TS Ho
+        - name: Du-Ming Tsai
+        - name: Cesare Fabio Valenti
+        - name: Joost van de Weijer
+        - name: Vassilios Vonikakis
+        - name: Frank Wallhoff
+        - name: Tao Wang
+        - name: Toyohide Watanabe
+        - name: Quan Wen
+        - name: Andrew Willis
+        - name: Christian Wöhler
+        - name: Stefan Wörz
+        - name: Yan Wu
+        - name: Pingkun Yan
+        - name: Vera Yashina
+        - name: Alper Yilmaz
+        - name: Lara Younes
+        - name: Hongfeng Yu
+        - name: Huiyu Zhou
+        - name: Yun Zhu
+        - name: Li Zhuo
+        - name: Peter Zolliker
+        - name: Ju Jia (Jeffrey) Zou
+  2018:
+    location: Funchal, Madeira, Portugal
+    when:
+      start: 2018-01-27
+      end: 2018-01-29
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2018
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2018
+        label: Program committee
+      - type: source
+        url: https://ivis.itn.liu.se/pubs/docs/IVAPP18-frontmatter.pdf
+        label: Proceedings front matter
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2018
+    deadlines:
+      - milestone: submission
+        at: 2017-09-12T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2017-10-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2017-11-03T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2017-11-03T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2017-10-09T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2017-11-07T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2017-11-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2017-11-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2017-11-02T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2017-11-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2017-11-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2017-11-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2018
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+    committees:
+      program:
+        - name: Francisco Imai
+          role: chair
+        - name: Alain Tremeau
+          role: chair
+        - name: Amr Abdel-Dayem
+        - name: Ilya Afanasyev
+        - name: Palwasha Afsar
+        - name: Vicente Alarcon-Aquino
+        - name: Mokhled S. Al-Tarawneh
+        - name: Hugo Alvarez
+        - name: Djamila Aouada
+        - name: Angelos Barmpoutis
+        - name: Giuseppe Baruffa
+        - name: Ardhendu Behera
+        - name: Saeid Belkasim
+        - name: Fabio Bellavia
+        - name: Olga Bellon
+        - name: Achraf Ben-Hamadou
+        - name: Neil Bergmann
+        - name: Adrian Bors
+        - name: Arnaud Boucher
+        - name: Marius Brezovan
+        - name: Valentin Brimkov
+        - name: Arcangelo R. Bruna
+        - name: Vittoria Bruni
+        - name: Alice Caplier
+        - name: Franco Alberto Cardillo
+        - name: Satish Chand
+        - name: Jocelyn Chanussot
+        - name: Samuel Cheng
+        - name: Manuela Chessa
+        - name: Wai Chong Chia
+        - name: Michal Choras
+        - name: Laurent Cohen
+        - name: Sara Colantonio
+        - name: Carlo Colombo
+        - name: Richard Connor
+        - name: Donatello Conte
+        - name: António Cunha
+        - name: Boguslaw Cyganek
+        - name: Larry Davis
+        - name: Kenneth Dawson-Howe
+        - name: Anselmo Cardoso de Paiva
+        - name: Emmanuel Dellandréa
+        - name: Thomas M. Deserno
+        - name: Michel Devy
+        - name: Sotirios Diamantas
+        - name: Yago Diez
+        - name: Jana Dittmann
+        - name: Mahmoud El-Sakka
+        - name: Ulrich Engelke
+        - name: Grigori Evreinov
+        - name: Giovanni Maria Farinella
+        - name: Aaron Fenster
+        - name: Stefano Ferilli
+        - name: Jorge Fernández-Berni
+        - name: Gernot A. Fink
+        - name: David Fofi
+        - name: Tyler C. Folsom
+        - name: Gian Luca Foresti
+        - name: Mohamed Mahmoud Aly Fouad
+        - name: Juan Francisco Garamendi
+        - name: Antonios Gasteratos
+        - name: Claudio Gennaro
+        - name: Przemyslaw Glomb
+        - name: Seiichi Gohshi
+        - name: Herman Gomes
+        - name: Juan A. Gómez-Pulido
+        - name: Amr Goneid
+        - name: Manuel González-Hidalgo
+        - name: Nikos Grammalidis
+        - name: Michael Greenspan
+        - name: Levente Hajder
+        - name: Ju Han
+        - name: Daniel Harari
+        - name: Walid Hariri
+        - name: Wladyslaw Homenda
+        - name: Hui-Yu Huang
+        - name: Céline Hudelot
+        - name: Chih-Cheng Hung
+        - name: Laura Igual
+        - name: Jiri Jan
+        - name: Tatiana Jaworska
+        - name: Xiuping Jia
+        - name: Xiaoyi Jiang
+        - name: Zhong Jin
+        - name: Leo Joskowicz
+        - name: Paris Kaimakis
+        - name: Ratheesh Kalarot
+        - name: Martin Kampel
+        - name: Mohan Kankanhalli
+        - name: Asma Kerbiche
+        - name: Etienne Kerre
+        - name: Anastasios L. Kesidis
+        - name: Nahum Kiryati
+        - name: Mario Köppen
+        - name: Andreas Koschan
+        - name: Constantine Kotropoulos
+        - name: Arjan Kuijper
+        - name: Paul Kwan
+        - name: Gauthier Lafruit
+        - name: Mónica G. Larese
+        - name: Denis Laurendeau
+        - name: Sébastien Lefèvre
+        - name: Daw-Tung Dalton Lin
+        - name: Huei-Yung Lin
+        - name: Giosue Lo Bosco
+        - name: Liliana Lo Presti
+        - name: Angeles López
+        - name: Bruno Macchiavello
+        - name: Ilias Maglogiannis
+        - name: Baptiste Magnier
+        - name: András Majdik
+        - name: Francesco Marcelloni
+        - name: Mauricio Marengoni
+        - name: Emmanuel Marilly
+        - name: Jean Martinet
+        - name: José Martínez Sotoca
+        - name: Mitsuharu Matsumoto
+        - name: Javier Melenchón
+        - name: Jaime Melendez
+        - name: Radko Mesiar
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Dan Mikami
+        - name: Nabin Mishra
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Bartolomeo Montrucchio
+        - name: Davide Moroni
+        - name: Kostantinos Moustakas
+        - name: Dmitry Murashov
+        - name: Lazaros Nalpantidis
+        - name: Marcos Nieto
+        - name: Mikael Nilsson
+        - name: Nicoletta Noceti
+        - name: Takahiro Okabe
+        - name: Yoshihiro Okada
+        - name: Akshay Pai
+        - name: Gonzalo Pajares
+        - name: Félix Paulano-Godino
+        - name: Felipe Pinage
+        - name: Stephen Pollard
+        - name: Giovanni Puglisi
+        - name: Bogdan Raducanu
+        - name: Giuliana Ramella
+        - name: Ana Reis
+        - name: Huamin Ren
+        - name: Phill Kyu Rhee
+        - name: Neil M. Robertson
+        - name: Joao M.F. Rodrigues
+        - name: Bart M. ter Haar Romeny
+        - name: Paolo Rota
+        - name: Ramón Ruiz
+        - name: Silvio P. Sabatini
+        - name: Farhang Sahba
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: K. C. Santosh
+        - name: Ilhem Sboui
+        - name: Gerald Schaefer
+        - name: Siniša Šegvic
+        - name: Shishir Shah
+        - name: Gaurav Sharma
+        - name: Désiré Sidibé
+        - name: Luciano Silva
+        - name: Ömer Muhammet Soysal
+        - name: Tania Stathaki
+        - name: Mu-Chun Su
+        - name: Tamás Szirányi
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Tolga Tasdizen
+        - name: Yubing Tong
+        - name: Vinh Truong Hoang
+        - name: Yulia Trusova
+        - name: Du-Ming Tsai
+        - name: Aristeidis Tsitiridis
+        - name: Cesare Fabio Valenti
+        - name: Vassilios Vonikakis
+        - name: Frank Wallhoff
+        - name: Wen-June Wang
+        - name: Tao Wang
+        - name: Layne T. Watson
+        - name: Quan Wen
+        - name: Laurent Wendling
+        - name: Christian Wöhler
+        - name: Stefan Wörz
+        - name: Yan Wu
+        - name: Pingkun Yan
+        - name: Guoan Yang
+        - name: Vera Yashina
+        - name: Lara Younes
+        - name: Hongfeng Yu
+        - name: Yizhou Yu
+        - name: Pietro Zanuttigh
+        - name: Huiyu Zhou
+        - name: Zhigang Zhu
+        - name: Yun Zhu
+        - name: Peter Zolliker
+        - name: Ju Jia (Jeffrey) Zou
+        - name: Tatjana Zrimec
+    counts:
+      submissions:
+        breakdown:
+          - label: Full papers selected for oral presentation
+            count: 40
+  2019:
+    location: Prague, Czech Republic
+    when:
+      start: 2019-02-25
+      end: 2019-02-27
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2019
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2019
+        label: Program committee
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2019
+    deadlines:
+      - milestone: submission
+        at: 2018-10-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2018-11-29T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2018-12-13T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2018-12-13T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2018-11-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2018-12-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2019-01-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2019-01-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2018-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2019-01-09T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2019-01-17T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2019-01-17T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2018-12-27T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2019-01-10T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2019-01-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2019-01-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2019
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Alain Tremeau
+          role: chair
+        - name: Giovanni Maria Farinella
+          role: chair
+        - name: Amr Abdel-Dayem
+        - name: Ilya Afanasyev
+        - name: Palwasha Afsar
+        - name: Sos Agaian
+        - name: Vicente Alarcon-Aquino
+        - name: Mokhled S. Al-Tarawneh
+        - name: Hugo Alvarez
+        - name: Djamila Aouada
+        - name: Karm Veer Arya
+        - name: George Azzopardi
+        - name: Hichem Bannour
+        - name: Giuseppe Baruffa
+        - name: Ardhendu Behera
+        - name: Fabio Bellavia
+        - name: Olga Bellon
+        - name: Jenny Benois-Pineau
+        - name: Neil Bergmann
+        - name: Adrian Bors
+        - name: Marius Brezovan
+        - name: Alfred Bruckstein
+        - name: Arcangelo R. Bruna
+        - name: Vittoria Bruni
+        - name: Xianbin Cao
+        - name: Alice Caplier
+        - name: Franco Alberto Cardillo
+        - name: Satish Chand
+        - name: Chin-Chen Chang
+        - name: Jocelyn Chanussot
+        - name: Samuel Cheng
+        - name: Manuela Chessa
+        - name: Wai Chong Chia
+        - name: Chien-Hsing Chou
+        - name: Laurent Cohen
+        - name: Sara Colantonio
+        - name: Richard Connor
+        - name: Donatello Conte
+        - name: António Cunha
+        - name: Christoph Dalitz
+        - name: Kenneth Dawson-Howe
+        - name: Anselmo Cardoso de Paiva
+        - name: Joachim Denzler
+        - name: Thomas M. Deserno
+        - name: Sotirios Diamantas
+        - name: Ernst Dieter Dickmanns
+        - name: Yago Diez
+        - name: Mariella Dimiccoli
+        - name: Jana Dittmann
+        - name: Aijuan Dong
+        - name: Ulrich Engelke
+        - name: Shu-Kai S. Fan
+        - name: Jean-Baptiste Fasquel
+        - name: Jorge Fernández-Berni
+        - name: Gernot A. Fink
+        - name: David Fofi
+        - name: Gian Luca Foresti
+        - name: Mohamed Mahmoud Aly Fouad
+        - name: Antonino Furnari
+        - name: Claudio Gennaro
+        - name: Przemyslaw Glomb
+        - name: Seiichi Gohshi
+        - name: Luiz M. G. Gonçalves
+        - name: Manuel González-Hidalgo
+        - name: Levente Hajder
+        - name: Xiyi Hang
+        - name: Daniel Harari
+        - name: Walid Hariri
+        - name: Aymeric Histace
+        - name: Wladyslaw Homenda
+        - name: Hui-Yu Huang
+        - name: Fay Huang
+        - name: Laura Igual
+        - name: Francisco Imai
+        - name: Jiri Jan
+        - name: Tatiana Jaworska
+        - name: Xiaoyi Jiang
+        - name: Luis Jiménez Linares
+        - name: Zhong Jin
+        - name: Leo Joskowicz
+        - name: Paris Kaimakis
+        - name: Martin Kampel
+        - name: Etienne Kerre
+        - name: Anastasios L. Kesidis
+        - name: Nahum Kiryati
+        - name: Constantine Kotropoulos
+        - name: Arjan Kuijper
+        - name: Mónica G. Larese
+        - name: Denis Laurendeau
+        - name: Sébastien Lefèvre
+        - name: Marco Leo
+        - name: Daw-Tung Dalton Lin
+        - name: Huei-Yung Lin
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Liliana Lo Presti
+        - name: Angeles López
+        - name: Bruno Macchiavello
+        - name: Ilias Maglogiannis
+        - name: Francesco Marcelloni
+        - name: Mauricio Marengoni
+        - name: Emmanuel Marilly
+        - name: Jean Martinet
+        - name: José Martínez Sotoca
+        - name: Mitsuharu Matsumoto
+        - name: Radko Mesiar
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Dan Mikami
+        - name: Steven Mills
+        - name: Nabin Mishra
+        - name: Sanya Mitaim
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Thomas B. Moeslund
+        - name: Ali Mohammad-Djafari
+        - name: Bartolomeo Montrucchio
+        - name: Davide Moroni
+        - name: Kostantinos Moustakas
+        - name: Dmitry Murashov
+        - name: Feiping Nie
+        - name: Mikael Nilsson
+        - name: Nicoletta Noceti
+        - name: Yoshihiro Okada
+        - name: Gonzalo Pajares
+        - name: Theodore Papadopoulo
+        - name: Félix Paulano-Godino
+        - name: Felipe Pinage
+        - name: Stephen Pollard
+        - name: Charalambos Poullis
+        - name: William Puech
+        - name: Giovanni Puglisi
+        - name: Giuliana Ramella
+        - name: Huamin Ren
+        - name: Phill Kyu Rhee
+        - name: Marcos Rodrigues
+        - name: Joao M.F. Rodrigues
+        - name: Bart M. ter Haar Romeny
+        - name: Ramón Ruiz
+        - name: Silvio P. Sabatini
+        - name: Farhang Sahba
+        - name: Joaquin Salas
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: K. C. Santosh
+        - name: Jun Sato
+        - name: Ilhem Sboui
+        - name: Gerald Schaefer
+        - name: Siniša Šegvic
+        - name: Kazim Sekeroglu
+        - name: Shishir Shah
+        - name: Caifeng Shan
+        - name: Lik-Kwan Shark
+        - name: Désiré Sidibé
+        - name: Bogdan Smolka
+        - name: Ferdous Sohel
+        - name: Ömer Muhammet Soysal
+        - name: Tania Stathaki
+        - name: Mu-Chun Su
+        - name: Tamás Szirányi
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Hiroki Takahashi
+        - name: Ricardo da S. Torres
+        - name: Vinh Truong Hoang
+        - name: Yulia Trusova
+        - name: Du-Ming Tsai
+        - name: Aristeidis Tsitiridis
+        - name: Cesare Fabio Valenti
+        - name: Panayiotis Vlamos
+        - name: Frank Wallhoff
+        - name: Tao Wang
+        - name: Layne T. Watson
+        - name: Quan Wen
+        - name: Laurent Wendling
+        - name: Andrew Willis
+        - name: Christian Wöhler
+        - name: Stefan Wörz
+        - name: Yan Wu
+        - name: Pingkun Yan
+        - name: Guoan Yang
+        - name: Vera Yashina
+        - name: Hongfeng Yu
+        - name: Pietro Zanuttigh
+        - name: Huiyu Zhou
+        - name: Zhigang Zhu
+        - name: Yun Zhu
+        - name: Peter Zolliker
+        - name: Ju Jia (Jeffrey) Zou
+  2020:
+    location: Valletta, Malta
+    when:
+      start: 2020-02-27
+      end: 2020-02-29
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2020
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2020
+        label: Program committee
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2020
+    deadlines:
+      - milestone: submission
+        at: 2019-10-24T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2019-12-03T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2019-12-17T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2019-12-17T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2019-11-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2019-12-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2020-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2020-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2019-12-13T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2020-01-07T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2020-01-15T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2020-01-15T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2020
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+    committees:
+      program:
+        - name: Giovanni Maria Farinella
+          role: chair
+        - name: Petia Radeva
+          role: chair
+        - name: Amr Abdel-Dayem
+        - name: Ilya Afanasyev
+        - name: Zahid Akhtar
+        - name: Vicente Alarcon-Aquino
+        - name: Hamid Ali Al-Asadi
+        - name: Enrique Alegre
+        - name: Hesham Ali
+        - name: Dario Allegra
+        - name: Hugo Alvarez
+        - name: Pierluigi Vito Amadori
+        - name: Petre Anghelescu
+        - name: Karm Veer Arya
+        - name: Giuseppe Baruffa
+        - name: Ariel Bayá
+        - name: Ardhendu Behera
+        - name: Anna Belardinelli
+        - name: Fabio Bellavia
+        - name: Stefano Berretti
+        - name: Simone Bianco
+        - name: Adrian Bors
+        - name: Larbi Boubchir
+        - name: Thierry Bouwmans
+        - name: Lubomír Brancík
+        - name: Marius Brezovan
+        - name: Valentin Brimkov
+        - name: Alfred Bruckstein
+        - name: Arcangelo R. Bruna
+        - name: Vittoria Bruni
+        - name: Giedrius T Burachas
+        - name: Adrian Burlacu
+        - name: Darius Burschka
+        - name: Humberto Bustince
+        - name: Marco Buzzelli
+        - name: Gour C. Karmakar
+        - name: Alice Caplier
+        - name: Franco Alberto Cardillo
+        - name: Dario Cazzato
+        - name: Oya Celiktutan
+        - name: Luigi Celona
+        - name: Hakan Cevikalp
+        - name: Chin-Chen Chang
+        - name: Dongdong Chen
+        - name: Mu-Song Chen
+        - name: Samuel Cheng
+        - name: Manuela Chessa
+        - name: Wai Chong Chia
+        - name: Gianluigi Ciocca
+        - name: Laurent Cohen
+        - name: Sara Colantonio
+        - name: Carlo Colombo
+        - name: Donatello Conte
+        - name: Pedro Couto
+        - name: António Cunha
+        - name: Claudio Cusano
+        - name: Boguslaw Cyganek
+        - name: Christoph Dalitz
+        - name: Roy Davies
+        - name: Kenneth Dawson-Howe
+        - name: Konstantinos Delibasis
+        - name: Emmanuel Dellandréa
+        - name: Joachim Denzler
+        - name: Sotirios Diamantas
+        - name: Ernst Dieter Dickmanns
+        - name: Yago Diez
+        - name: Jana Dittmann
+        - name: Khalid Djado
+        - name: Aijuan Dong
+        - name: Simon Donné
+        - name: Séverine Dubuisson
+        - name: Peter Eisert
+        - name: Mahmoud El-Sakka
+        - name: Shu-Kai S. Fan
+        - name: Hui Fang
+        - name: Sérgio Manuel Maciel Faria
+        - name: Mylène Farias
+        - name: Jorge Fernández-Berni
+        - name: Laura Fernández-Robles
+        - name: Gernot A. Fink
+        - name: David Fofi
+        - name: Gian Luca Foresti
+        - name: Mohamed Mahmoud Aly Fouad
+        - name: Raghudeep Gadde
+        - name: Ignazio Gallo
+        - name: Juan Francisco Garamendi
+        - name: Alba Garcia Seco De Herrera
+        - name: Antonios Gasteratos
+        - name: Claudio Gennaro
+        - name: Riccardo Gherardi
+        - name: Enjie Ghorbel
+        - name: Dimitris Giakoumis
+        - name: Valerio Giuffrida
+        - name: Herman Gomes
+        - name: Lluis Gomez
+        - name: Luiz M. G. Gonçalves
+        - name: Amr Goneid
+        - name: Manuel González-Hidalgo
+        - name: Nikos Grammalidis
+        - name: Michael Greenspan
+        - name: Christiaan Gribble
+        - name: Kaiwen Guo
+        - name: Levente Hajder
+        - name: Daniel Harari
+        - name: Walid Hariri
+        - name: Irtiza Hasan
+        - name: Aymeric Histace
+        - name: Wladyslaw Homenda
+        - name: Binh-Son Hua
+        - name: Hui-Yu Huang
+        - name: Laura Igual
+        - name: Francisco Imai
+        - name: Jiri Jan
+        - name: Tatiana Jaworska
+        - name: Xiaoyi Jiang
+        - name: Soon Ki Jung
+        - name: Paris Kaimakis
+        - name: Martin Kampel
+        - name: Kenichi Kanatani
+        - name: Benjamin Kenwright
+        - name: Etienne Kerre
+        - name: Anastasios L. Kesidis
+        - name: Sehwan Kim
+        - name: Seungryong Kim
+        - name: Nahum Kiryati
+        - name: Sinan Kockara
+        - name: Mario Köppen
+        - name: Andrey Kopylov
+        - name: Adam Kortylewski
+        - name: Constantine Kotropoulos
+        - name: Gurunandan Krishnan
+        - name: Martin Sagayam Kulandairaj
+        - name: Slimane Larabi
+        - name: Mónica G. Larese
+        - name: Denis Laurendeau
+        - name: Isah A. Lawal
+        - name: Marco Leo
+        - name: Huei-Yung Lin
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Liliana Lo Presti
+        - name: Angeles López
+        - name: Cristina Losada-Gutiérrez
+        - name: Bruno Macchiavello
+        - name: Ilias Maglogiannis
+        - name: Baptiste Magnier
+        - name: Clement Mallet
+        - name: Francesco Marcelloni
+        - name: Lucio Marcenaro
+        - name: Letizia Marchegiani
+        - name: Emmanuel Marilly
+        - name: Marta Marrón-Romera
+        - name: Jean Martinet
+        - name: José Martínez Sotoca
+        - name: Mitsuharu Matsumoto
+        - name: Stephen McKenna
+        - name: Javier Melenchón
+        - name: Mohamed Arezki Mellal
+        - name: Thomas Mensink
+        - name: Radko Mesiar
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Dan Mikami
+        - name: Steven Mills
+        - name: Filippo Luigi Maria Milotta
+        - name: Pedro Miraldo
+        - name: Sanya Mitaim
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Davide Moltisanti
+        - name: Bartolomeo Montrucchio
+        - name: Davide Moroni
+        - name: Peter Morovic
+        - name: Kostantinos Moustakas
+        - name: Dmitry Murashov
+        - name: Armin Mustafa
+        - name: Paolo Napoletano
+        - name: Shah Nawaz
+        - name: Benjamin Niedermann
+        - name: Mikael Nilsson
+        - name: Shohei Nobuhara
+        - name: Nicoletta Noceti
+        - name: Yoshihiro Okada
+        - name: Félix Paulano-Godino
+        - name: Marius Pedersen
+        - name: Francisco José Perales
+        - name: Fabio Poiesi
+        - name: Stephen Pollard
+        - name: Vijayakumar Ponnusamy
+        - name: Charalambos Poullis
+        - name: Antonis Protopsaltis
+        - name: Giovanni Puglisi
+        - name: Naoufal Raissouni
+        - name: Giuliana Ramella
+        - name: Francesco Rea
+        - name: Ana Reis
+        - name: Marcos Rodrigues
+        - name: Joao M.F. Rodrigues
+        - name: Juha Röning
+        - name: Paolo Rota
+        - name: Ramón Ruiz
+        - name: Silvio P. Sabatini
+        - name: Farhang Sahba
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: Enver Sangineto
+        - name: K. C. Santosh
+        - name: Nickolas S. Sapidis
+        - name: Yann Savoye
+        - name: Gerald Schaefer
+        - name: Siniša Šegvic
+        - name: Kazim Sekeroglu
+        - name: Jean Sequeira
+        - name: Oleg Seredin
+        - name: Désiré Sidibé
+        - name: Luciano Silva
+        - name: Seppo Sirkemaa
+        - name: Robert Sitnik
+        - name: Bogdan Smolka
+        - name: Ferdous Sohel
+        - name: Ömer Muhammet Soysal
+        - name: Liana Stanescu
+        - name: Tania Stathaki
+        - name: Mu-Chun Su
+        - name: Girmaw Abebe Tadesse
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Domenico Tegolo
+        - name: Yubing Tong
+        - name: Ricardo da S. Torres
+        - name: Andrea Torsello
+        - name: Carlos M. M. Travieso-González
+        - name: Vinh Truong Hoang
+        - name: Du-Ming Tsai
+        - name: Aristeidis Tsitiridis
+        - name: Cesare Fabio Valenti
+        - name: Javier Varona
+        - name: Francisco Vasconcelos
+        - name: Javier Vazquez-Corral
+        - name: Panayiotis Vlamos
+        - name: Frank Wallhoff
+        - name: Wen-June Wang
+        - name: Tao Wang
+        - name: Layne T. Watson
+        - name: Quan Wen
+        - name: Laurent Wendling
+        - name: Christian Wöhler
+        - name: Stefan Wörz
+        - name: Yan Wu
+        - name: Alper Yilmaz
+        - name: Sebastian Zambanini
+        - name: Pietro Zanuttigh
+        - name: Jie Zhang
+        - name: Huiyu Zhou
+        - name: Yun Zhu
+        - name: Zhigang Zhu
+        - name: Peter Zolliker
+        - name: Ju Jia (Jeffrey) Zou
+  2021:
+    location: Online
+    when:
+      start: 2021-02-08
+      end: 2021-02-10
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2021
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2021
+        label: Program committee
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2021
+    deadlines:
+      - milestone: submission
+        at: 2020-10-06T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2020-11-12T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2020-11-26T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2020-11-26T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2020-11-05T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2020-12-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2020-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2020-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2020-11-26T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2020-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2020-12-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2020-12-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2020-12-09T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2020-12-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2021-01-05T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2021-01-05T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2021
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Giovanni Maria Farinella
+          role: chair
+        - name: Petia Radeva
+          role: chair
+        - name: Amr Abdel-Dayem
+        - name: Zahid Akhtar
+        - name: Vicente Alarcon-Aquino
+        - name: Hamid Ali Al-Asadi
+        - name: Enrique Alegre
+        - name: Dario Allegra
+        - name: Hugo Alvarez
+        - name: Danilo Avola
+        - name: Ariel Bayá
+        - name: Anna Belardinelli
+        - name: Fabio Bellavia
+        - name: Robert Benavente
+        - name: Yannick Benezeth
+        - name: Stefano Berretti
+        - name: Simone Bianco
+        - name: Ioan Marius Bilasco
+        - name: Giuseppe Boccignone
+        - name: Adrian Bors
+        - name: Larbi Boubchir
+        - name: Thierry Bouwmans
+        - name: Marius Brezovan
+        - name: Alfred Bruckstein
+        - name: Arcangelo R. Bruna
+        - name: Vittoria Bruni
+        - name: Giedrius T Burachas
+        - name: Adrian Burlacu
+        - name: Alice Caplier
+        - name: Bruno Motta Carvalho
+        - name: Dario Cazzato
+        - name: Oya Celiktutan
+        - name: Luigi Celona
+        - name: Krishna Chandramouli
+        - name: Ming-Ching Chang
+        - name: Mulin Chen
+        - name: Samuel Cheng
+        - name: Manuela Chessa
+        - name: Wai Chong Chia
+        - name: Kazimierz Choros
+        - name: Laurent Cohen
+        - name: Sara Colantonio
+        - name: Carlo Colombo
+        - name: Donatello Conte
+        - name: Nicholas Paul Costen
+        - name: Pedro Couto
+        - name: António Cunha
+        - name: Claudio Cusano
+        - name: Mohammad Reza Daliri
+        - name: Christoph Dalitz
+        - name: Radu Danescu
+        - name: Roy Davies
+        - name: Kenneth Dawson-Howe
+        - name: Pedro J. de Rezende
+        - name: Konstantinos Delibasis
+        - name: Joachim Denzler
+        - name: Sotirios Diamantas
+        - name: Yago Diez
+        - name: Jana Dittmann
+        - name: Peter Eisert
+        - name: Mahmoud El-Sakka
+        - name: Shu-Kai S. Fan
+        - name: Hui Fang
+        - name: Mylène Farias
+        - name: Jorge Fernández-Berni
+        - name: Laura Fernández-Robles
+        - name: Laura Florea
+        - name: Ignazio Gallo
+        - name: Alba Garcia Seco De Herrera
+        - name: Antonios Gasteratos
+        - name: Andrea Giachetti
+        - name: Dimitris Giakoumis
+        - name: Valerio Giuffrida
+        - name: Luiz M. G. Gonçalves
+        - name: Manuel González-Hidalgo
+        - name: Bart Goossens
+        - name: Håkan Grahn
+        - name: Nikos Grammalidis
+        - name: Michael Greenspan
+        - name: Christiaan Gribble
+        - name: Levente Hajder
+        - name: Walid Hariri
+        - name: Aymeric Histace
+        - name: Wladyslaw Homenda
+        - name: Binh-Son Hua
+        - name: Hui-Yu Huang
+        - name: Laura Igual
+        - name: Francisco Imai
+        - name: Jiri Jan
+        - name: Tatiana Jaworska
+        - name: Xiaoyi Jiang
+        - name: Lucio Andre de Castro Jorge
+        - name: Martin Kampel
+        - name: Kenichi Kanatani
+        - name: Etienne Kerre
+        - name: Anastasios L. Kesidis
+        - name: Nahum Kiryati
+        - name: Nobuyuki Kita
+        - name: Itaru Kitahara
+        - name: Andrey Kopylov
+        - name: Adam Kortylewski
+        - name: Camille Kurtz
+        - name: Demetrio Labate
+        - name: Mónica G. Larese
+        - name: Denis Laurendeau
+        - name: Isah A. Lawal
+        - name: Dah-Jye Lee
+        - name: Marco Leo
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Angeles López
+        - name: Cristina Losada-Gutiérrez
+        - name: Ilias Maglogiannis
+        - name: Baptiste Magnier
+        - name: Emmanuel Marilly
+        - name: Jean Martinet
+        - name: José Martínez Sotoca
+        - name: Mitsuharu Matsumoto
+        - name: Mohamed Arezki Mellal
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Dan Mikami
+        - name: Steven Mills
+        - name: Filippo Luigi Maria Milotta
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Davide Moltisanti
+        - name: Bartolomeo Montrucchio
+        - name: Kostantinos Moustakas
+        - name: Dmitry Murashov
+        - name: Yuta Nakashima
+        - name: Mikael Nilsson
+        - name: Shohei Nobuhara
+        - name: Yoshihiro Okada
+        - name: Félix Paulano-Godino
+        - name: Helio Pedrini
+        - name: Francisco José Perales
+        - name: Roland Perko
+        - name: Stephen Pollard
+        - name: Vijayakumar Ponnusamy
+        - name: Charalambos Poullis
+        - name: Antonis Protopsaltis
+        - name: Giovanni Puglisi
+        - name: Kumaradevan Punithakumar
+        - name: Naoufal Raissouni
+        - name: V. Rajinikanth
+        - name: Giuliana Ramella
+        - name: Francesco Rea
+        - name: Joao M.F. Rodrigues
+        - name: Peter Rogelj
+        - name: Juha Röning
+        - name: Pedro Joel Rosa
+        - name: Silvio P. Sabatini
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: K. C. Santosh
+        - name: Nickolas S. Sapidis
+        - name: Yann Savoye
+        - name: Marco Seeland
+        - name: Siniša Šegvic
+        - name: Oleg Seredin
+        - name: Fiorella Sgallari
+        - name: Shishir Shah
+        - name: Seppo Sirkemaa
+        - name: Robert Sitnik
+        - name: Andrzej Skalski
+        - name: Kenneth Sloan
+        - name: Ömer Muhammet Soysal
+        - name: Amelia Carolina Sparavigna
+        - name: Mu-Chun Su
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Ricardo da S. Torres
+        - name: Bruno Travençolo
+        - name: Carlos M. M. Travieso-González
+        - name: Du-Ming Tsai
+        - name: Javier Vazquez-Corral
+        - name: Luisa Verdoliva
+        - name: Nicole Vincent
+        - name: Panayiotis Vlamos
+        - name: Frank Wallhoff
+        - name: Tao Wang
+        - name: Wen-June Wang
+        - name: Laurent Wendling
+        - name: Christian Wöhler
+        - name: Pengcheng Xi
+        - name: Jiangjian Xiao
+        - name: Alper Yilmaz
+        - name: Jang-Hee Yoo
+        - name: Sebastian Zambanini
+        - name: Pietro Zanuttigh
+        - name: Jie Zhang
+        - name: Zhigang Zhu
+        - name: Ju Jia (Jeffrey) Zou
+  2022:
+    location: Online
+    when:
+      start: 2022-02-06
+      end: 2022-02-08
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2022
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2022
+        label: Program committee
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2022
+    deadlines:
+      - milestone: submission
+        at: 2021-10-06T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2021-11-15T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2021-11-29T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2021-11-29T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2021-11-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2021-12-07T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2021-12-21T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2021-12-21T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2021-11-29T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2021-12-21T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2021-12-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2021-12-28T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2021-12-09T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2021-12-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2022-01-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2022-01-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2022
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Giovanni Maria Farinella
+          role: chair
+        - name: Petia Radeva
+          role: chair
+        - name: Amr Abdel-Dayem
+        - name: Vicente Alarcon-Aquino
+        - name: Hugo Alvarez
+        - name: Danilo Avola
+        - name: Ariel Bayá
+        - name: Anna Belardinelli
+        - name: Fabio Bellavia
+        - name: Robert Benavente
+        - name: Stefano Berretti
+        - name: Simone Bianco
+        - name: Adrian Bors
+        - name: Thierry Bouwmans
+        - name: Alfred Bruckstein
+        - name: Arcangelo R. Bruna
+        - name: Adrian Burlacu
+        - name: Marco Buzzelli
+        - name: Alice Caplier
+        - name: Bruno Motta Carvalho
+        - name: Dario Cazzato
+        - name: Luigi Celona
+        - name: Krishna Chandramouli
+        - name: Wai Chong Chia
+        - name: Kazimierz Choros
+        - name: Laurent Cohen
+        - name: Sara Colantonio
+        - name: Donatello Conte
+        - name: Pedro Couto
+        - name: António Cunha
+        - name: Claudio Cusano
+        - name: Christoph Dalitz
+        - name: Guido Maria D'Amely Di Melendugno
+        - name: Radu Danescu
+        - name: Roy Davies
+        - name: Kenneth Dawson-Howe
+        - name: Pedro J. de Rezende
+        - name: Konstantinos Delibasis
+        - name: Sotirios Diamantas
+        - name: Yago Diez
+        - name: Jana Dittmann
+        - name: Peter Eisert
+        - name: Simone Felicioni
+        - name: Jorge Fernández-Berni
+        - name: Laura Fernández-Robles
+        - name: Alessandro Flaborea
+        - name: Laura Florea
+        - name: Luca Franco
+        - name: Ignazio Gallo
+        - name: Alba Garcia Seco De Herrera
+        - name: Antonios Gasteratos
+        - name: Riccardo Gherardi
+        - name: Andrea Giachetti
+        - name: Dimitris Giakoumis
+        - name: Valerio Giuffrida
+        - name: Luiz M. G. Gonçalves
+        - name: Manuel González-Hidalgo
+        - name: Bart Goossens
+        - name: Håkan Grahn
+        - name: Michael Greenspan
+        - name: Christiaan Gribble
+        - name: Levente Hajder
+        - name: Walid Hariri
+        - name: Wladyslaw Homenda
+        - name: Francisco Imai
+        - name: Tatiana Jaworska
+        - name: Xiaoyi Jiang
+        - name: Martin Kampel
+        - name: Etienne Kerre
+        - name: Anastasios L. Kesidis
+        - name: Nahum Kiryati
+        - name: Nobuyuki Kita
+        - name: Andrey Kopylov
+        - name: Camille Kurtz
+        - name: Mónica G. Larese
+        - name: Denis Laurendeau
+        - name: Isah A. Lawal
+        - name: Marco Leo
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Angeles López
+        - name: Cristina Losada-Gutiérrez
+        - name: Baptiste Magnier
+        - name: Emmanuel Marilly
+        - name: Jean Martinet
+        - name: José Martínez Sotoca
+        - name: Mitsuharu Matsumoto
+        - name: Rafael Medina-Carnicer
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Steven Mills
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Bartolomeo Montrucchio
+        - name: Samuel Morillas
+        - name: Kostantinos Moustakas
+        - name: Bharti Munjal
+        - name: Dmitry Murashov
+        - name: Yuta Nakashima
+        - name: Mikael Nilsson
+        - name: Félix Paulano-Godino
+        - name: Helio Pedrini
+        - name: Roland Perko
+        - name: Stephen Pollard
+        - name: Vijayakumar Ponnusamy
+        - name: Giovanni Puglisi
+        - name: Sivaramakrishnan Rajaraman
+        - name: V. Rajinikanth
+        - name: Giuliana Ramella
+        - name: Joao M.F. Rodrigues
+        - name: Peter Rogelj
+        - name: Juha Röning
+        - name: Pedro Joel Rosa
+        - name: Peter Michael Roth
+        - name: Silvio P. Sabatini
+        - name: Mohammed A.-M. Salem
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: Alessio Sampieri
+        - name: Yann Savoye
+        - name: Marco Seeland
+        - name: Siniša Šegvic
+        - name: Oleg Seredin
+        - name: Ignacio Serrano-Pedraza
+        - name: Désiré Sidibé
+        - name: Luciano Silva
+        - name: Seppo Sirkemaa
+        - name: Robert Sitnik
+        - name: Kenneth Sloan
+        - name: Ömer Muhammet Soysal
+        - name: Amelia Carolina Sparavigna
+        - name: Mu-Chun Su
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Bruno Travençolo
+        - name: Carlos M. M. Travieso-González
+        - name: Du-Ming Tsai
+        - name: Muhammad Rameez Ur Rahman
+        - name: Nicole Vincent
+        - name: Panayiotis Vlamos
+        - name: Frank Wallhoff
+        - name: Tao Wang
+        - name: Laurent Wendling
+        - name: Christian Wöhler
+        - name: Yan Wu
+        - name: Pengcheng Xi
+        - name: Alper Yilmaz
+        - name: Jang-Hee Yoo
+        - name: Sebastian Zambanini
+        - name: Ghada Zamzmi
+        - name: Pietro Zanuttigh
+        - name: Jie Zhang
+        - name: Zhigang Zhu
+        - name: Ju Jia (Jeffrey) Zou
+  2023:
+    location: Lisbon, Portugal
+    when:
+      start: 2023-02-19
+      end: 2023-02-21
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2023
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2023
+        label: Program committee
+      - type: source
+        url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=dZxWEqCRwPI=&t=1
+        label: Proceedings preface
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2023
+    deadlines:
+      - milestone: submission
+        at: 2022-11-01T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2022-12-06T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2022-12-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2022-12-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2022-11-24T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2022-12-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2023-01-09T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2023-01-09T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2022-12-15T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2023-01-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2023-01-11T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2023-01-11T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2023-01-02T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2023-01-13T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2023-01-23T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2023-01-23T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2023
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Petia Radeva
+          role: chair
+        - name: Giovanni Maria Farinella
+          role: chair
+        - name: Manya Afonso
+        - name: Panagiotis Agrafiotis
+        - name: Vicente Alarcon-Aquino
+        - name: Marjan Alirezaie
+        - name: João Dallyson Sousa de Almeida
+        - name: Hugo Alvarez
+        - name: M. Stella Atkins
+        - name: Danilo Avola
+        - name: André Backes
+        - name: Ariel Bayá
+        - name: Fabio Bellavia
+        - name: Robert Benavente
+        - name: Stefano Berretti
+        - name: Adrian Bors
+        - name: Sami Bourouis
+        - name: Arcangelo R. Bruna
+        - name: Syed Saqib Bukhari
+        - name: Adrian Burlacu
+        - name: Marco Buzzelli
+        - name: Alice Caplier
+        - name: Anselmo Cardoso de Paiva
+        - name: Bruno Motta Carvalho
+        - name: Dario Cazzato
+        - name: Venkatachalam Chandrasekaran
+        - name: Hocine Cherifi
+        - name: Manuela Chessa
+        - name: Wai Chong Chia
+        - name: Kazimierz Choros
+        - name: Ananda S. Chowdhury
+        - name: Adrian Clark
+        - name: Laurent Cohen
+        - name: Sara Colantonio
+        - name: Donatello Conte
+        - name: Silvia Corchs
+        - name: Pedro Couto
+        - name: António Cunha
+        - name: Claudio Cusano
+        - name: Mohammad Reza Daliri
+        - name: Christoph Dalitz
+        - name: Guido Maria D'Amely Di Melendugno
+        - name: Behdad Dashtbozorg
+        - name: Kenneth Dawson-Howe
+        - name: José Joaquim de Moura Ramos
+        - name: Pedro J. de Rezende
+        - name: Konstantinos Delibasis
+        - name: Ferdinando Di Martino
+        - name: Sotirios Diamantas
+        - name: Cem Direkoglu
+        - name: Jana Dittmann
+        - name: Radu Dogaru
+        - name: Peter Eisert
+        - name: Mounin EL El Yacoubi
+        - name: Arne Ewald
+        - name: Shu-Kai S. Fan
+        - name: Jorge Fernández-Berni
+        - name: Carlos Fernandez-Lozano
+        - name: Alessandro Flaborea
+        - name: Laura Florea
+        - name: Irene Fondón
+        - name: Norishige Fukushima
+        - name: Ignazio Gallo
+        - name: Alba Garcia Seco De Herrera
+        - name: Enjie Ghorbel
+        - name: Soumya K. Ghosh
+        - name: Andrea Giachetti
+        - name: Valerio Giuffrida
+        - name: Muhittin Gökmen
+        - name: Luis Gomez
+        - name: Minglun Gong
+        - name: Manuel González-Hidalgo
+        - name: Bart Goossens
+        - name: Christos Grecos
+        - name: Michael Greenspan
+        - name: Christiaan Gribble
+        - name: Haiying Guan
+        - name: Ece Olcay Gunes
+        - name: Ofer Hadar
+        - name: Levente Hajder
+        - name: Walid Hariri
+        - name: Christian Heipke
+        - name: Jónathan Heras
+        - name: Robert Hudec
+        - name: Du Huynh
+        - name: Dimitris Iakovidis
+        - name: Laura Igual
+        - name: Francisco Imai
+        - name: Radu Tudor Ionescu
+        - name: Tatiana Jaworska
+        - name: Xiaoyi Jiang
+        - name: Hicham Karmouni
+        - name: Etienne Kerre
+        - name: Anastasios L Kesidis
+        - name: Nahum Kiryati
+        - name: Nobuyuki Kita
+        - name: Andrey Kopylov
+        - name: Marcin Kowalski
+        - name: Tomasz Kryjak
+        - name: Camille Kurtz
+        - name: Mónica G. Larese
+        - name: Isah A. Lawal
+        - name: Juhwan Lee
+        - name: Marco Leo
+        - name: Jonatan Lerga
+        - name: Jose-Luis Lisani
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Cristina Losada-Gutiérrez
+        - name: Xuequan Lu
+        - name: Ludovic Macaire
+        - name: Baptiste Magnier
+        - name: Muhammad Tariq Mahmood
+        - name: André R.S. Marcal
+        - name: Emmanuel Marilly
+        - name: Laurent Mascarilla
+        - name: Mitsuharu Matsumoto
+        - name: Ana Maria Mendonça
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Pradit Mittrapiyanuruk
+        - name: Birgit Moeller
+        - name: Enrique Moltó
+        - name: Fabrizio Montecchiani
+        - name: Bartolomeo Montrucchio
+        - name: Samuel Morillas
+        - name: Kostantinos Moustakas
+        - name: Dmitry Murashov
+        - name: Benoit Naegel
+        - name: Hammadi Nait-Charif
+        - name: Timothy Newman
+        - name: Mikael Nilsson
+        - name: Arnau Oliver
+        - name: Mariusz Oszust
+        - name: Henryk Palus
+        - name: Daniele Pannone
+        - name: George A. Papakostas
+        - name: Shahram Payandeh
+        - name: Helio Pedrini
+        - name: Roland Perko
+        - name: Petra Perner
+        - name: Stephen Pollard
+        - name: Vijayakumar Ponnusamy
+        - name: Giovanni Puglisi
+        - name: Francesco Ragusa
+        - name: Sivaramakrishnan Rajaraman
+        - name: Giuliana Ramella
+        - name: Hamidreza Rashidy Kanan
+        - name: Christian Reul
+        - name: Joao M.F. Rodrigues
+        - name: Peter Rogelj
+        - name: Juha Röning
+        - name: Pedro Joel Rosa
+        - name: Silvio P. Sabatini
+        - name: Emanuele Salerno
+        - name: Ovidio Salvetti
+        - name: Andreja Samcovic
+        - name: Alessio Sampieri
+        - name: Nickolas S. Sapidis
+        - name: Rune Saugmann
+        - name: Yann Savoye
+        - name: Ingrid Scholl
+        - name: Marco Seeland
+        - name: Siniša Šegvic
+        - name: Oleg Seredin
+        - name: Jitae Shin
+        - name: Désiré Sidibé
+        - name: Luciano Silva
+        - name: Carlos A. Silva
+        - name: Robert Sitnik
+        - name: Humberto Sossa
+        - name: Ömer Muhammet Soysal
+        - name: Paolo Spagnolo
+        - name: Amelia Carolina Sparavigna
+        - name: Matteo Spezialetti
+        - name: Nicola Strisciuglio
+        - name: Michal Strzelecki
+        - name: Mu-Chun Su
+        - name: Frédéric Sur
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Luís Filipe Teixeira
+        - name: Carlos M. M. Travieso-González
+        - name: Du-Ming Tsai
+        - name: Muhammad Rameez Ur Rahman
+        - name: Nicole Vincent
+        - name: Damien Vivet
+        - name: Benoit Vozel
+        - name: Frank Wallhoff
+        - name: Tao Wang
+        - name: Jianguo Jack Wang
+        - name: Laurent Wendling
+        - name: Christian Wöhler
+        - name: Alex Wong
+        - name: Farrah Wong
+        - name: Shiqian Wu
+        - name: Yan Wu
+        - name: Jang-Hee Yoo
+        - name: Mourad zaied
+        - name: Sebastian Zambanini
+        - name: Jie Zhang
+        - name: Zhigang Zhu
+        - name: Svitlana Zinger
+        - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        breakdown:
+          - label: Full papers selected for oral presentation
+            count: 54
+  2024:
+    location: Rome, Italy
+    when:
+      start: 2024-02-27
+      end: 2024-02-29
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2024
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2024
+        label: Program committee
+      - type: source
+        url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=jnbiMXla7+s=&t=1
+        label: Proceedings preface
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2024
+    deadlines:
+      - milestone: submission
+        at: 2023-10-26T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2023-12-07T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2023-12-21T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2023-12-21T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2023-11-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2023-12-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2024-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2024-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2023-12-15T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2024-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2024-01-15T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2024-01-15T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2023-12-21T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2024-01-09T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2024-01-17T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2024-01-17T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2024
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Petia Radeva
+          role: chair
+        - name: Antonino Furnari
+          role: chair
+        - name: Panagiotis Agrafiotis
+        - name: Alireza Alaei
+        - name: Vicente Alarcon-Aquino
+        - name: João Dallyson Sousa de Almeida
+        - name: Hugo Alvarez
+        - name: Tim Atherton
+        - name: Danilo Avola
+        - name: Jorge Azorín-López
+        - name: André Backes
+        - name: Iñigo Barandiaran
+        - name: Shafriza Nisha Basah
+        - name: Ariel Bayá
+        - name: Fabio Bellavia
+        - name: Robert Benavente
+        - name: Achraf Ben-Hamadou
+        - name: Dominique Béréziat
+        - name: Debotosh Bhattacharjee
+        - name: Simone Bonechi
+        - name: Dibio Borges
+        - name: Adrian Bors
+        - name: Larbi Boubchir
+        - name: Sami Bourouis
+        - name: Thierry Bouwmans
+        - name: Laura Brattain
+        - name: Geraldo Braz Junior
+        - name: Arcangelo R. Bruna
+        - name: Filiz Bunyak
+        - name: Adrian Burlacu
+        - name: Marco Buzzelli
+        - name: Catalin Daniel Caleanu
+        - name: Alice Caplier
+        - name: Bruno Motta Carvalho
+        - name: Giovanna Castellano
+        - name: Dario Cazzato
+        - name: Da Chen
+        - name: Duan-Yu Chen
+        - name: Ke Chen
+        - name: Manuela Chessa
+        - name: Wai Chong Chia
+        - name: Yoonsik Choe
+        - name: Kazimierz Choros
+        - name: Adrian Clark
+        - name: Laurent Cohen
+        - name: Sara Colantonio
+        - name: Silvia Corchs
+        - name: Pedro Couto
+        - name: Dubravko Culibrk
+        - name: Claudio Cusano
+        - name: Mohammad Reza Daliri
+        - name: Christoph Dalitz
+        - name: Kenneth Dawson-Howe
+        - name: Valerio De Luca
+        - name: José Joaquim de Moura Ramos
+        - name: Pedro J. de Rezende
+        - name: Ferdinando Di Martino
+        - name: Sotirios Diamantas
+        - name: Kosmas Dimitropoulos
+        - name: Darko Dimitrov
+        - name: Cem Direkoglu
+        - name: Jana Dittmann
+        - name: Radu Dogaru
+        - name: Fadoua Drira
+        - name: Zoran Duric
+        - name: Peter Eisert
+        - name: Mounin EL El Yacoubi
+        - name: Ilker Ersoy
+        - name: Youssef Es-Saady
+        - name: Arne Ewald
+        - name: Muhammad Shahid Farid
+        - name: Marin Ferecatu
+        - name: Jorge Fernández-Berni
+        - name: Carlos Fernandez-Lozano
+        - name: Laura Fernández-Robles
+        - name: Laura Florea
+        - name: Irene Fondón
+        - name: Luca Franco
+        - name: Neveen I. Ghali
+        - name: Andrea Giachetti
+        - name: Valerio Giuffrida
+        - name: Afzal A Godil
+        - name: Luis Gomez
+        - name: Luiz M. G. Gonçalves
+        - name: Wesley Nunes Gonçalves
+        - name: Manuel González-Hidalgo
+        - name: Bart Goossens
+        - name: Mihaela Laura Gordan
+        - name: Valérie Gouet-Brunet
+        - name: Christos Grecos
+        - name: Haiying Guan
+        - name: Ece Olcay Gunes
+        - name: Levente Hajder
+        - name: Walid Hariri
+        - name: Christopher Henry
+        - name: Wladyslaw Homenda
+        - name: Hidekata Hontani
+        - name: Junlin Hu
+        - name: Robert Hudec
+        - name: Yuankai Huo
+        - name: Du Huynh
+        - name: Laura Igual
+        - name: Junichi Iijima
+        - name: Francisco Imai
+        - name: Radu Tudor Ionescu
+        - name: Edouard Ivanjko
+        - name: Ali Javed
+        - name: Tatiana Jaworska
+        - name: Xiaoyi Jiang
+        - name: Leo Joskowicz
+        - name: Zoran Kalafatic
+        - name: Joni-Kristian Kämäräinen
+        - name: Martin Kampel
+        - name: Nader Karimi
+        - name: Hicham Karmouni
+        - name: Mohammed Karmouni
+        - name: Etienne Kerre
+        - name: Anastasios L Kesidis
+        - name: M. Furkan Kiraç
+        - name: Nahum Kiryati
+        - name: Hubert Konik
+        - name: Andrey Kopylov
+        - name: Marcin Kowalski
+        - name: Ashwani Kumar Aggarwal
+        - name: Camille Kurtz
+        - name: Marc Lalonde
+        - name: Mónica G. Larese
+        - name: Marco Leo
+        - name: Jonatan Lerga
+        - name: Jose-Luis Lisani
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Andrea Loddo
+        - name: Cristina Losada-Gutiérrez
+        - name: Yingliang Ma
+        - name: Ludovic Macaire
+        - name: Muhammad Tariq Mahmood
+        - name: André R.S. Marcal
+        - name: Laurent Mascarilla
+        - name: Mitsuharu Matsumoto
+        - name: Carlos A. B. Mello
+        - name: Ana Maria Mendonça
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Steven Mills
+        - name: Pradit Mittrapiyanuruk
+        - name: Derek Molloy
+        - name: Enrique Moltó
+        - name: Fabrizio Montecchiani
+        - name: Antonio S. Montemayor
+        - name: Samuel Morillas
+        - name: Kostantinos Moustakas
+        - name: Dmitry Murashov
+        - name: Benoit Naegel
+        - name: Hammadi Nait-Charif
+        - name: Yuta Nakashima
+        - name: Jacek Naruniec
+        - name: António J. R. Neves
+        - name: Mikael Nilsson
+        - name: Mukku Nisanth Kartheek
+        - name: Aparajita Ojha
+        - name: Arnau Oliver
+        - name: Mariusz Oszust
+        - name: Mourad For Oussalah
+        - name: Henryk Palus
+        - name: Daniele Pannone
+        - name: George A. Papakostas
+        - name: Leonardo Parisi
+        - name: Daniel Paternain
+        - name: Shahram Payandeh
+        - name: Helio Pedrini
+        - name: Roland Perko
+        - name: Vijayakumar Ponnusamy
+        - name: Volodymyr Ponomaryov
+        - name: Syed Furqan Qadri
+        - name: Yvain Quéau
+        - name: Sivaramakrishnan Rajaraman
+        - name: Giuliana Ramella
+        - name: Christian Reul
+        - name: Joseph P. Robinson
+        - name: Ivan Rodin
+        - name: Joao M.F. Rodrigues
+        - name: Julio César Rodríguez-Quiñonez
+        - name: Peter Rogelj
+        - name: Juha Röning
+        - name: Pedro Joel Rosa
+        - name: Marco Rosano
+        - name: Peter Michael Roth
+        - name: Olivier Rukundo
+        - name: Albert Ali Salah
+        - name: Emanuele Salerno
+        - name: Ovidio Salvetti
+        - name: Dinh Viet Sang
+        - name: Vishal Ramesh Satpute
+        - name: Yann Savoye
+        - name: Mhamed Sayyouri
+        - name: Rafal Scherer
+        - name: Siniša Šegvic
+        - name: Boran Sekeroglu
+        - name: Oleg Seredin
+        - name: Oleg Sergiyenko
+        - name: Myriam Servières
+        - name: Francesco Setti
+        - name: Shishir Shah
+        - name: Asadollah Shahbahrami
+        - name: Soharab Hossain Shaikh
+        - name: Jie Shan
+        - name: Usman Ullah Sheikh
+        - name: Jitae Shin
+        - name: Deepti Shrimankar
+        - name: Desire Sidibe
+        - name: Carlos A. Silva
+        - name: Humberto Sossa
+        - name: Ömer Muhammet Soysal
+        - name: Amelia Carolina Sparavigna
+        - name: Matteo Spezialetti
+        - name: Jan Steinbrener
+        - name: Michal Strzelecki
+        - name: Mu-Chun Su
+        - name: Badri Narayan Subudhi
+        - name: Noriaki Suetake
+        - name: Frédéric Sur
+        - name: Piotr Marcin Szczypinski
+        - name: Ryszard Tadeusiewicz
+        - name: Norio Tagawa
+        - name: Luís Filipe Teixeira
+        - name: Laure Tougne Rodet
+        - name: Carlos M. M. Travieso-González
+        - name: Du-Ming Tsai
+        - name: Filippo Vella
+        - name: Rodrigo Verschae
+        - name: Damien Vivet
+        - name: Holger Voos
+        - name: Benoit Vozel
+        - name: Frank Wallhoff
+        - name: Tao Wang
+        - name: Hong Wei
+        - name: Laurent Wendling
+        - name: Christian Wöhler
+        - name: Farrah Wong
+        - name: Yan Wu
+        - name: Shiqian Wu
+        - name: Seokwon Yeom
+        - name: Alper Yilmaz
+        - name: Jang-Hee Yoo
+        - name: Mourad zaied
+        - name: Sebastian Zambanini
+        - name: Jie Zhang
+        - name: Zhigang Zhu
+        - name: Svitlana Zinger
+        - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        breakdown:
+          - label: Full papers selected for oral presentation
+            count: 64
+  2025:
+    location: Porto, Portugal
+    when:
+      start: 2025-02-26
+      end: 2025-02-28
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2025
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2025
+        label: Program committee
+    relationships:
+      - type: part-of
+        series: VISIGRAPP
+        edition: 2025
+    deadlines:
+      - milestone: submission
+        at: 2024-10-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2024-12-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2024-12-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2024-12-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2024-11-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2024-12-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2025-01-13T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2025-01-13T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2024-12-16T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2025-01-07T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2025-01-14T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2025-01-14T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2024-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2025-01-14T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2025-01-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2025-01-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2025
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Petia Radeva
+          role: chair
+        - name: Antonino Furnari
+          role: chair
+        - name: Fakhreddine Ababsa
+        - name: Manya Afonso
+        - name: Alireza Alaei
+        - name: Hugo Alvarez
+        - name: Danilo Avola
+        - name: André Backes
+        - name: Angelos Barmpoutis
+        - name: Giuseppe Baruffa
+        - name: Ariel Bayá
+        - name: Fabio Bellavia
+        - name: Robert Benavente
+        - name: Dominique Béréziat
+        - name: Simone Bonechi
+        - name: Dibio Borges
+        - name: Guido Borghi
+        - name: Adrian G. Bors
+        - name: Larbi Boubchir
+        - name: Sami Bourouis
+        - name: Thierry Bouwmans
+        - name: Geraldo Braz Junior
+        - name: Valentin Brimkov
+        - name: Alceu Britto
+        - name: Arcangelo R. Bruna
+        - name: Diego Renan Bruno
+        - name: Marco Buzzelli
+        - name: Guillermo Cámara Chávez
+        - name: Virginio Cantoni
+        - name: Alice Caplier
+        - name: Anselmo Cardoso de Paiva
+        - name: Rapeeporn Chamchong
+        - name: Duan-Yu Chen
+        - name: Da Chen
+        - name: Ke Chen
+        - name: Manuela Chessa
+        - name: Wai Chong Chia
+        - name: Yoonsik Choe
+        - name: Kazimierz Choros
+        - name: Grzegorz Cielniak
+        - name: Adrian Clark
+        - name: Didier Coquin
+        - name: Miguel Velhote Correia
+        - name: Pedro Couto
+        - name: Claudio Cusano
+        - name: Mohammad Reza Daliri
+        - name: Christoph Dalitz
+        - name: Yogesh Haribhau Dandawate
+        - name: Partha Pratim Das
+        - name: Valerio De Luca
+        - name: José Joaquim de Moura Ramos
+        - name: Pedro J. de Rezende
+        - name: Ferdinando Di Martino
+        - name: Sotirios Diamantas
+        - name: Jana Dittmann
+        - name: Radu Dogaru
+        - name: Debi Prosad Dogra
+        - name: Petr Dokladal
+        - name: Junyu Dong
+        - name: Emil Dumic
+        - name: Zoran Duric
+        - name: Peter Eisert
+        - name: Mounin EL El Yacoubi
+        - name: Moumen El-Melegy
+        - name: Youssef Es-Saady
+        - name: Jacques Facon
+        - name: Mian Muhammad Sadiq Fareed
+        - name: Attila Fazekas
+        - name: Zhenhua Feng
+        - name: Marin Ferecatu
+        - name: Jorge Fernández-Berni
+        - name: Carlos Fernandez-Lozano
+        - name: Larissa Ferreira Rodrigues Moreira
+        - name: Eduardo Fidalgo
+        - name: Laura Florea
+        - name: Wolfgang Foerstner
+        - name: Norishige Fukushima
+        - name: Rikke Gade
+        - name: Irena Galic
+        - name: Emilio Garcia-Fidalgo
+        - name: Francesca Gasparini
+        - name: Rajib Ghosh
+        - name: Athanasios Gkelias
+        - name: Nuno Gonçalves
+        - name: Luiz M. G. Gonçalves
+        - name: Wesley Nunes Gonçalves
+        - name: Victor Gonzalez Castro
+        - name: Manuel González-Hidalgo
+        - name: Bart Goossens
+        - name: Valérie Gouet-Brunet
+        - name: Christos Grecos
+        - name: Daniel Carlos Guimarães Pedronette
+        - name: Vipin Gupta
+        - name: Levente Hajder
+        - name: Jon Yngve Hardeberg
+        - name: João Henriques
+        - name: Christopher Henry
+        - name: Aura Hernàndez-Sabaté
+        - name: Robert Hudec
+        - name: Du Huynh
+        - name: Laura Igual
+        - name: Francisco Imai
+        - name: Radu Tudor Ionescu
+        - name: Tomokazu Ishikawa
+        - name: Edouard Ivanjko
+        - name: Marcin Iwanowski
+        - name: Andrei Jalba
+        - name: Tatiana Jaworska
+        - name: Leo Joskowicz
+        - name: Chris Joslin
+        - name: Igor Jovancevic
+        - name: Zoran Kalafatic
+        - name: Yasutomo Kawanishi
+        - name: Etienne Kerre
+        - name: Anastasios L Kesidis
+        - name: Hassan Khotanlou
+        - name: M. Furkan Kiraç
+        - name: Nahum Kiryati
+        - name: Reinhard Koch
+        - name: Ashwani Kumar Aggarwal
+        - name: Toru Kurihara
+        - name: Camille Kurtz
+        - name: Marc Lalonde
+        - name: Bart Lamiroy
+        - name: Mónica G. Larese
+        - name: Rasmus Larsen
+        - name: Jonatan Lerga
+        - name: Jose-Luis Lisani
+        - name: Xiuwen Liu
+        - name: Giosue Lo Bosco
+        - name: Andrea Loddo
+        - name: Cristina Losada-Gutiérrez
+        - name: Ludovic Macaire
+        - name: Ashraf Yunis Maghari
+        - name: Muhammad Tariq Mahmood
+        - name: Aditi Majumder
+        - name: André R.S. Marcal
+        - name: Mauricio Marengoni
+        - name: Mitsuharu Matsumoto
+        - name: Petr Matula
+        - name: Erik Meijering
+        - name: Carlos A. B. Mello
+        - name: Ana Maria Mendonça
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Julien Mille
+        - name: Eulanda Miranda dos Santos
+        - name: Takamichi Miyata
+        - name: Mario Molinara
+        - name: Derek Molloy
+        - name: Enrique Moltó
+        - name: Fabrizio Montecchiani
+        - name: Samuel Morillas
+        - name: Kostantinos Moustakas
+        - name: Dmitry Murashov
+        - name: Shreyank N Gowda
+        - name: Nafaa Nacereddine
+        - name: Benoit Naegel
+        - name: Malaya Kumar Nath
+        - name: Jagadish Nayak
+        - name: António J. R. Neves
+        - name: Alasdair Newson
+        - name: Mikael Nilsson
+        - name: Aparajita Ojha
+        - name: Arnau Oliver
+        - name: Mariusz Oszust
+        - name: Leonardo Parisi
+        - name: Shahram Payandeh
+        - name: Helio Pedrini
+        - name: Roland Perko
+        - name: Regina Pohle-Froehlich
+        - name: Volodymyr Ponomaryov
+        - name: Lorenzo Putzu
+        - name: Syed Furqan Qadri
+        - name: Yvain Quéau
+        - name: Paula Queluz
+        - name: Sivaramakrishnan Rajaraman
+        - name: Giuliana Ramella
+        - name: Hatem A. Rashwan
+        - name: Ralf Reulke
+        - name: Phill Kyu Rhee
+        - name: Joseph P. Robinson
+        - name: Erik Rodner
+        - name: Joao M.F. Rodrigues
+        - name: Julio César Rodríguez-Quiñonez
+        - name: Peter Rogelj
+        - name: Pedro Joel Rosa
+        - name: Xiang Ruan
+        - name: Jarbas Joaci de Mesquita Sá Junior
+        - name: Ali Saad
+        - name: Ovidio Salvetti
+        - name: Simone Santini
+        - name: Gerik Scheuermann
+        - name: Patrick Sebastian
+        - name: Siniša Šegvic
+        - name: Oleg Seredin
+        - name: Myriam Servières
+        - name: Shishir Shah
+        - name: Soharab Hossain Shaikh
+        - name: Jitae Shin
+        - name: Raju Shrestha
+        - name: Deepti Shrimankar
+        - name: Desire Sidibe
+        - name: Carlos A. Silva
+        - name: Ömer Muhammet Soysal
+        - name: Michal Spanel
+        - name: Matteo Spezialetti
+        - name: Ruchir Srivastava
+        - name: Mu-Chun Su
+        - name: Noriaki Suetake
+        - name: Frédéric Sur
+        - name: Seba Susan
+        - name: Piotr Marcin Szczypinski
+        - name: Ryszard Tadeusiewicz
+        - name: Amin Taheri-Garavand
+        - name: Hamed Rezazadegan Tavakoli
+        - name: Valeria Tomaselli
+        - name: Carlos M. M. Travieso-González
+        - name: Paolo Tripicchio
+        - name: Verónica Vasconcelos
+        - name: Filippo Vella
+        - name: Miguel Angel Vera
+        - name: Damien Vivet
+        - name: Panayiotis Vlamos
+        - name: Benoit Vozel
+        - name: Frank Wallhoff
+        - name: Donghui Wang
+        - name: Laurent Wendling
+        - name: Christian Wöhler
+        - name: Seokwon Yeom
+        - name: Alper Yilmaz
+        - name: Jang-Hee Yoo
+        - name: Jie Zhang
+        - name: Min-Ling Zhang
+        - name: Zhigang Zhu
+        - name: Svitlana Zinger
+        - name: Ju Jia (Jeffrey) Zou
+  2026:
+    location: Marbella, Spain
+    when:
+      start: 2026-03-09
+      end: 2026-03-11
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2026
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2026
+        label: Program committee
+      - type: cfp
+        url: https://visapp.scitevents.org/CallForPapers.aspx?y=2026
+    deadlines:
+      - milestone: submission
+        at: 2025-10-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2025-12-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2025-12-19T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2025-12-19T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2025-11-20T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2025-12-19T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2026-01-13T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2026-01-13T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2025-12-16T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2026-01-15T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2026-01-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2026-01-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2025-10-29T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2025-10-29T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: submission
+        at: 2026-01-23T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2026-01-23T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2026-01-23T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2025-12-17T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2026-01-14T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2026-01-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2026-01-22T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Antonino Furnari
+          role: chair
+        - name: Fakhreddine Ababsa
+        - name: Fazly Salleh Abas
+        - name: Ilya Afanasyev
+        - name: Heba M. Afify
+        - name: Manya Afonso
+        - name: Zahid Akhtar
+        - name: Auzuir Ripardo Alexandria
+        - name: Hugo Alvarez
+        - name: António Anjos
+        - name: Viacheslav Evgenyevich Antsiperov
+        - name: Alexey Artemov
+        - name: Tim Atherton
+        - name: M. Stella Atkins
+        - name: André Backes
+        - name: Biplab Banerjee
+        - name: Tudor Barbu
+        - name: Angelos Barmpoutis
+        - name: Giuseppe Baruffa
+        - name: Ariel Bayá
+        - name: Abdessamad Ben Hamza
+        - name: Robert Benavente
+        - name: Dominique Béréziat
+        - name: Vittorio Bianco
+        - name: Ioan Marius Bilasco
+        - name: Dibya Jyoti Bora
+        - name: Gunilla Borgefors
+        - name: Dibio Borges
+        - name: Adrian Bors
+        - name: Andrea Bottino
+        - name: Sami Bourouis
+        - name: Thierry Bouwmans
+        - name: Geraldo Braz Junior
+        - name: Valentin Brimkov
+        - name: Alceu Britto
+        - name: Arcangelo R. Bruna
+        - name: Pedro H. Bugatti
+        - name: Dimitri Bulatov
+        - name: Filiz Bunyak
+        - name: Marco Buzzelli
+        - name: Guillermo Cámara Chávez
+        - name: Alice Caplier
+        - name: Josep Maria Carmona Leyva
+        - name: Marco Garcia Carvalho
+        - name: Giovanna Castellano
+        - name: Dario Cazzato
+        - name: Hakan Cevikalp
+        - name: Deisy Chaves
+        - name: Ke Chen
+        - name: Da Chen
+        - name: Wai Chong Chia
+        - name: Yoonsik Choe
+        - name: Kazimierz Choros
+        - name: Cevahir Çigla
+        - name: Luigi Cinque
+        - name: Adrian Clark
+        - name: Miguel Velhote Correia
+        - name: Pedro Couto
+        - name: Gábor Cseh
+        - name: António Cunha
+        - name: Claudio Cusano
+        - name: Mohamed Dahmane
+        - name: Christoph Dalitz
+        - name: Pescaru Dan
+        - name: Partha Pratim Das
+        - name: Behdad Dashtbozorg
+        - name: Kenneth Dawson-Howe
+        - name: Valerio De Luca
+        - name: José Joaquim de Moura Ramos
+        - name: Pedro J. de Rezende
+        - name: Daisuke Deguchi
+        - name: Anuja Dharmaratne
+        - name: Ferdinando Di Martino
+        - name: Sotirios Diamantas
+        - name: Jana Dittmann
+        - name: Radu Dogaru
+        - name: Debi Prosad Dogra
+        - name: Petr Dokladal
+        - name: Junyu Dong
+        - name: Emil Dumic
+        - name: Peter Eisert
+        - name: Mounin EL El Yacoubi
+        - name: Haluk Eren
+        - name: Youssef Es-Saady
+        - name: Marco Fanfani
+        - name: Maria Evelina Fantacci
+        - name: Aly Farag
+        - name: Attila Fazekas
+        - name: Marin Ferecatu
+        - name: Jorge Fernández-Berni
+        - name: Carlos Fernandez-Lozano
+        - name: Laura Florea
+        - name: Corneliu Florea
+        - name: David Fofi
+        - name: Rikke Gade
+        - name: Emilio Garcia-Fidalgo
+        - name: Yakup Genc
+        - name: Toon Goedemé
+        - name: Luis Gomez
+        - name: Wesley Nunes Gonçalves
+        - name: Luiz M. G. Gonçalves
+        - name: Manuel González-Hidalgo
+        - name: Bart Goossens
+        - name: Mihaela Laura Gordan
+        - name: Giorgio Mario Grasso
+        - name: Christos Grecos
+        - name: Levente Hajder
+        - name: Mahmoud Hassaballah
+        - name: João Henriques
+        - name: Christopher Henry
+        - name: Ariane Herbulot
+        - name: Aura Hernàndez-Sabaté
+        - name: Anna Hilsmann
+        - name: Pengyu Hong
+        - name: Robert Hudec
+        - name: Du Huynh
+        - name: Laura Igual
+        - name: Francisco Imai
+        - name: Radu Tudor Ionescu
+        - name: Tomokazu Ishikawa
+        - name: Edouard Ivanjko
+        - name: Marina Ivasic-Kos
+        - name: Shabnam Jabari
+        - name: Andrei Jalba
+        - name: Tatiana Jaworska
+        - name: Jean-Pierre Jessel
+        - name: Leo Joskowicz
+        - name: Zoran Kalafatic
+        - name: Nader Karimi
+        - name: Hicham Karmouni
+        - name: Yasutomo Kawanishi
+        - name: Judith Kelner
+        - name: Etienne Kerre
+        - name: Anastasios L Kesidis
+        - name: Azira Khalil
+        - name: Gulraiz Khan
+        - name: Hassan Khotanlou
+        - name: Yunho Kim
+        - name: Nahum Kiryati
+        - name: Adam Krzyzak
+        - name: Ashwani Kumar Aggarwal
+        - name: Toru Kurihara
+        - name: Camille Kurtz
+        - name: Demetrio Labate
+        - name: Marc Lalonde
+        - name: Mónica G. Larese
+        - name: Jonatan Lerga
+        - name: Tengfei Li
+        - name: Jose-Luis Lisani
+        - name: Xiuwen Liu
+        - name: Andrea Loddo
+        - name: Cristina Losada-Gutiérrez
+        - name: Ludovic Macaire
+        - name: Muhammad Tariq Mahmood
+        - name: Hossein Malekmohamadi
+        - name: Ezio Malis
+        - name: Pranav Mantini
+        - name: André R.S. Marcal
+        - name: Mauricio Marengoni
+        - name: Laurent Mascarilla
+        - name: G. K. Matsopoulos
+        - name: Petr Matula
+        - name: Ana Maria Mendonça
+        - name: Lin Meng
+        - name: David Menotti
+        - name: Leonid Mestetskiy
+        - name: Cyrille Migniot
+        - name: Julien Mille
+        - name: Delia Alexandrina Mitrea
+        - name: Takamichi Miyata
+        - name: Hazar Mliki
+        - name: Daniela Moctezuma
+        - name: Birgit Moeller
+        - name: Andreas Møgelmose
+        - name: Hamid Abrishami Moghaddam
+        - name: Mario Molinara
+        - name: Derek Molloy
+        - name: Enrique Moltó
+        - name: Antonio S. Montemayor
+        - name: Bartolomeo Montrucchio
+        - name: Samuel Morillas
+        - name: Subhayan Mukherjee
+        - name: Dmitry Murashov
+        - name: Shreyank N Gowda
+        - name: Malaya Kumar Nath
+        - name: Mihai Negru
+        - name: Timothy Newman
+        - name: Mikael Nilsson
+        - name: Humaira Nisar
+        - name: Emmanuel Okafor
+        - name: Hélder Oliveira
+        - name: Thiago Oliveira-Santos
+        - name: Arnau Oliver
+        - name: Mariusz Oszust
+        - name: Kalman Palagyi
+        - name: Shahram Payandeh
+        - name: Helio Pedrini
+        - name: Roland Perko
+        - name: Vincenzo Piuri
+        - name: Giuseppe Placidi
+        - name: Regina Pohle-Froehlich
+        - name: Volodymyr Ponomaryov
+        - name: Giovanni Puglisi
+        - name: Oriol Pujol
+        - name: Lorenzo Putzu
+        - name: Syed Furqan Qadri
+        - name: Giuliana Ramella
+        - name: Armando Viviano Razionale
+        - name: Ralf Reulke
+        - name: Joseph P. Robinson
+        - name: Joao M.F. Rodrigues
+        - name: Peter Rogelj
+        - name: Alina Roitberg
+        - name: Petri Rönnholm
+        - name: Pedro Joel Rosa
+        - name: Ali Saad
+        - name: Silvio P. Sabatini
+        - name: Robert Sablatnig
+        - name: Hideo Saito
+        - name: Agustin Salgado
+        - name: Ovidio Salvetti
+        - name: Antonio-José Sánchez-Salmerón
+        - name: Angel Sappa
+        - name: Grzegorz Sarwas
+        - name: Nicoletta Saulig
+        - name: Rafal Scherer
+        - name: Ingrid Scholl
+        - name: Oleg Seredin
+        - name: Shishir Shah
+        - name: Soharab Hossain Shaikh
+        - name: Monika Sharma
+        - name: Jitae Shin
+        - name: Raju Shrestha
+        - name: Ronan Sicre
+        - name: Desire Sidibe
+        - name: Carlos A. Silva
+        - name: Andrzej Skalski
+        - name: Ewa Skubalska-Rafajlowicz
+        - name: Humberto Sossa
+        - name: Ömer Muhammet Soysal
+        - name: Paolo Spagnolo
+        - name: Michal Spanel
+        - name: Matteo Spezialetti
+        - name: Jon Sporring
+        - name: Tania Stathaki
+        - name: Pawel Strumillo
+        - name: Michal Strzelecki
+        - name: Mu-Chun Su
+        - name: Noriaki Suetake
+        - name: Changming Sun
+        - name: Frédéric Sur
+        - name: Olarik Surinta
+        - name: Seba Susan
+        - name: Norio Tagawa
+        - name: Jean-Philippe Tarel
+        - name: Bernard Tiddeman
+        - name: Massimo Tistarelli
+        - name: Laure Tougne Rodet
+        - name: Bruno Travençolo
+        - name: Carlos M. M. Travieso-González
+        - name: Paolo Tripicchio
+        - name: Oguzhan Ulucan
+        - name: Rubén Usamentiaga
+        - name: Verónica Vasconcelos
+        - name: Filippo Vella
+        - name: Mario Vento
+        - name: Nicole Vincent
+        - name: Damien Vivet
+        - name: Panayiotis Vlamos
+        - name: Benoit Vozel
+        - name: Michalis Vrigkas
+        - name: Sven Wachsmuth
+        - name: Laurent Wendling
+        - name: Jiaxin Wu
+        - name: Alper Yilmaz
+        - name: Jang-Hee Yoo
+        - name: Liangjiang Yu
+        - name: Pavel Zemcik
+        - name: Min-Ling Zhang
+        - name: Jie Zhang
+        - name: Zhigang Zhu
+  2027:
+    location: Valletta, Malta
+    when:
+      start: 2027-02-26
+      end: 2027-02-28
+    links:
+      - type: website
+        url: https://visapp.scitevents.org/?y=2027
+      - type: cfp
+        url: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        label: Important dates
+      - type: source
+        url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2027
+        label: Program committee
+      - type: website
+        url: https://visapp.scitevents.org/
+    deadlines:
+      - milestone: submission
+        at: 2026-09-29T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2026-11-13T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2026-11-27T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2026-11-27T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2026-10-29T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2026-12-04T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2026-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2026-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2026-11-29T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2026-12-18T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: notification
+        at: 2026-12-21T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: special-notification
+        label: Special session proposals
+      - milestone: camera-ready
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: special-camera-ready
+        label: Special session proposals
+      - milestone: registration
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: special-registration
+        tier: regular
+        label: Special session proposals author registration
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2026-12-03T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2026-12-21T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://visapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Antonino Furnari
+          role: chair
+        - name: Fakhreddine Ababsa
+        - name: Ilya Afanasyev
+        - name: Heba M. Afify
+        - name: Zahid Akhtar
+        - name: Vicente Alarcon-Aquino
+        - name: Auzuir Ripardo Alexandria
+        - name: João Dallyson Sousa de Almeida
+        - name: Hugo Alvarez
+        - name: Viacheslav Evgenyevich Antsiperov
+        - name: Hamid R. Arabnia
+        - name: Vijayan Asari
+        - name: Tim Atherton
+        - name: André Backes
+        - name: Nikola Banić
+        - name: Tudor Barbu
+        - name: Giuseppe Baruffa
+        - name: Ariel Bayá
+        - name: Chokri Ben Amar
+        - name: Abdessamad Ben Hamza
+        - name: Robert Benavente
+        - name: Achraf Ben-Hamadou
+        - name: Dominique Béréziat
+        - name: Debotosh Bhattacharjee
+        - name: Vittorio Bianco
+        - name: Ioan Marius Bilasco
+        - name: Dibya Jyoti Bora
+        - name: Gunilla Borgefors
+        - name: Dibio Borges
+        - name: Adrian G. Bors
+        - name: Silvia Botelho
+        - name: Andrea Bottino
+        - name: Larbi Boubchir
+        - name: Sami Bourouis
+        - name: Thierry Bouwmans
+        - name: Geraldo Braz Junior
+        - name: Valentin Brimkov
+        - name: Alceu Britto
+        - name: Arcangelo R. Bruna
+        - name: Pedro H. Bugatti
+        - name: Dimitri Bulatov
+        - name: Filiz Bunyak
+        - name: Guillermo Cámara Chávez
+        - name: Andrea Gomes Campos
+        - name: Virginio Cantoni
+        - name: Tolga Capin
+        - name: Alice Caplier
+        - name: Anselmo Cardoso de Paiva
+        - name: Josep Maria Carmona Leyva
+        - name: Marco Garcia Carvalho
+        - name: Dario Cazzato
+        - name: Deisy Chaves
+        - name: Duan-Yu Chen
+        - name: Da Chen
+        - name: Wai Chong Chia
+        - name: Yoonsik Choe
+        - name: Kazimierz Choros
+        - name: Luca Ciampi
+        - name: Adrian Clark
+        - name: Miguel Velhote Correia
+        - name: Kelton Augusto Pontara Costa
+        - name: Nicholas Paul Costen
+        - name: Pedro Couto
+        - name: Gábor Cseh
+        - name: António Cunha
+        - name: Claudio Cusano
+        - name: Mohamed Dahmane
+        - name: Mohammad Reza Daliri
+        - name: Pescaru Dan
+        - name: Kenneth Dawson-Howe
+        - name: Valerio De Luca
+        - name: José Joaquim de Moura Ramos
+        - name: Pedro J. de Rezende
+        - name: Daisuke Deguchi
+        - name: Anuja Dharmaratne
+        - name: Ferdinando Di Martino
+        - name: Sotirios Diamantas
+        - name: Jorge Dias
+        - name: Zanoni Dias
+        - name: Kamil Dimililer
+        - name: Cem Direkoglu
+        - name: Jana Dittmann
+        - name: Radu Dogaru
+        - name: Debi Prosad Dogra
+        - name: Ruggero Donida Labati
+        - name: Christophe Ducottet
+        - name: Emil Dumic
+        - name: Peter Eisert
+        - name: Mounin EL El Yacoubi
+        - name: Haluk Eren
+        - name: Mateus Espadoto
+        - name: Youssef Es-Saady
+        - name: Maria Evelina Fantacci
+        - name: Aly Farag
+        - name: Attila Fazekas
+        - name: Marin Ferecatu
+        - name: Leandro Fernandes
+        - name: Jorge Fernández-Berni
+        - name: Carlos Fernandez-Lozano
+        - name: Larissa Ferreira Rodrigues Moreira
+        - name: Laura Florea
+        - name: Pasquale Foggia
+        - name: Irene Fondón
+        - name: Rikke Gade
+        - name: Emilio Garcia-Fidalgo
+        - name: Sami Gazzah
+        - name: Yakup Genc
+        - name: Angelo Genovese
+        - name: Daniel Giusto
+        - name: Toon Goedemé
+        - name: Luis Gomez
+        - name: Juan A. Gómez-Pulido
+        - name: Wesley Nunes Gonçalves
+        - name: Manuel González-Hidalgo
+        - name: Mihaela Laura Gordan
+        - name: Giorgio Mario Grasso
+        - name: Christos Grecos
+        - name: Sonja Grgic
+        - name: Jeonghwan Gwak
+        - name: Ofer Hadar
+        - name: Levente Hajder
+        - name: Mahmoud Hassaballah
+        - name: João Henriques
+        - name: Ariane Herbulot
+        - name: Aura Hernàndez-Sabaté
+        - name: Laurent Heutte
+        - name: Chih-Hsien Hsia
+        - name: Robert Hudec
+        - name: Du Huynh
+        - name: Laura Igual
+        - name: Francisco Imai
+        - name: Radu Tudor Ionescu
+        - name: Tomokazu Ishikawa
+        - name: Edouard Ivanjko
+        - name: Tatyana Ivanovska
+        - name: Marina Ivasic-Kos
+        - name: Marcin Iwanowski
+        - name: Shabnam Jabari
+        - name: Andrei Jalba
+        - name: Jean-Pierre Jessel
+        - name: Danilo Samuel Jodas
+        - name: Lucio Andre de Castro Jorge
+        - name: Leo Joskowicz
+        - name: Zoran Kalafatic
+        - name: Nader Karimi
+        - name: Hicham Karmouni
+        - name: Yasutomo Kawanishi
+        - name: Judith Kelner
+        - name: Chutisant Kerdvibulvech
+        - name: Anastasios L Kesidis
+        - name: Hassan Khotanlou
+        - name: Benjamin Kimia
+        - name: Hubert Konik
+        - name: Adam Krzyzak
+        - name: Ashwani Kumar Aggarwal
+        - name: Toru Kurihara
+        - name: Bogdan Kwolek
+        - name: Andrew Francis Laine
+        - name: Marc Lalonde
+        - name: Mónica G. Larese
+        - name: Ed Lawson
+        - name: Jonatan Lerga
+        - name: Tengfei Li
+        - name: Jose-Luis Lisani
+        - name: Jundong Liu
+        - name: Wen Liu
+        - name: Andrea Loddo
+        - name: Cristina Losada-Gutiérrez
+        - name: Ludovic Macaire
+        - name: Ashraf Yunis Maghari
+        - name: Ilias Maglogiannis
+        - name: Muhammad Tariq Mahmood
+        - name: Saïd Mahmoudi
+        - name: András Majdik
+        - name: Hossein Malekmohamadi
+        - name: Ezio Malis
+        - name: Pranav Mantini
+        - name: André R.S. Marcal
+        - name: Mauricio Marengoni
+        - name: Ricardo Marques
+        - name: G. K. Matsopoulos
+        - name: Tetsu Matsukawa
+        - name: Petr Matula
+        - name: Maroua Mehri
+        - name: Ana Maria Mendonça
+        - name: Lin Meng
+        - name: Qinggang Meng
+        - name: David Menotti
+        - name: Anke Meyer-Baese
+        - name: Eckart Michaelsen
+        - name: Cyrille Migniot
+        - name: Julien Mille
+        - name: Deepak Mishra
+        - name: Delia Alexandrina Mitrea
+        - name: Takamichi Miyata
+        - name: Hazar Mliki
+        - name: Daniela Moctezuma
+        - name: Birgit Moeller
+        - name: Andreas Møgelmose
+        - name: Hamid Abrishami Moghaddam
+        - name: Mario Molinara
+        - name: Derek Molloy
+        - name: Antonio S. Montemayor
+        - name: Bartolomeo Montrucchio
+        - name: Plinio Moreno
+        - name: Samuel Morillas
+        - name: Davide Moroni
+        - name: Dmitry Murashov
+        - name: Praveen Kumar Myakala
+        - name: Shreyank N Gowda
+        - name: Malaya Kumar Nath
+        - name: Mihai Negru
+        - name: António J. R. Neves
+        - name: Timothy Newman
+        - name: Duc Dung Nguyen
+        - name: Mikael Nilsson
+        - name: Humaira Nisar
+        - name: Masashi Nishiyama
+        - name: Aparajita Ojha
+        - name: Emmanuel Okafor
+        - name: Hélder Oliveira
+        - name: Arnau Oliver
+        - name: M. Ortega
+        - name: Yoshito Otake
+        - name: Kalman Palagyi
+        - name: Daniele Pannone
+        - name: João Paulo Papa
+        - name: Daniel Paternain
+        - name: Luis Payá
+        - name: Shahram Payandeh
+        - name: Roland Perko
+        - name: Vincenzo Piuri
+        - name: Regina Pohle-Froehlich
+        - name: Dawid Polap
+        - name: Vijayakumar Ponnusamy
+        - name: Volodymyr Ponomaryov
+        - name: Kelton Augusto Pontara da Costa
+        - name: Anton Satria Prabuwono
+        - name: Surya Prakash
+        - name: Syed Furqan Qadri
+        - name: Giuliana Ramella
+        - name: Frédéric Rayar
+        - name: Armando Viviano Razionale
+        - name: Pedro Pedrosa Rebouças Filho
+        - name: Lakhdar Remaki
+        - name: Ralf Reulke
+        - name: Mariano Rivera
+        - name: Joseph P. Robinson
+        - name: Joao M.F. Rodrigues
+        - name: Juha Röning
+        - name: Petri Rönnholm
+        - name: Pedro Joel Rosa
+        - name: Oscar Ruiz-Salguero
+        - name: Ali Saad
+        - name: Alessia Saggese
+        - name: Indrajit Saha
+        - name: PriscilaT. M. Saito
+        - name: Antonio-José Sánchez-Salmerón
+        - name: Nickolas S. Sapidis
+        - name: Angel Sappa
+        - name: Grzegorz Sarwas
+        - name: Vishal Ramesh Satpute
+        - name: Nicoletta Saulig
+        - name: Mhamed Sayyouri
+        - name: Rafal Scherer
+        - name: Julius Schoening
+        - name: Ingrid Scholl
+        - name: Oleg Seredin
+        - name: Shishir Shah
+        - name: Soharab Hossain Shaikh
+        - name: Jie Shan
+        - name: Monika Sharma
+        - name: Usman Ullah Sheikh
+        - name: Asm Shihavuddin
+        - name: Jitae Shin
+        - name: Ronan Sicre
+        - name: Desire Sidibe
+        - name: Luciano Silva
+        - name: Carlos A. Silva
+        - name: Andrzej Skalski
+        - name: Ewa Skubalska-Rafajlowicz
+        - name: Bogdan Smolka
+        - name: Fabrizzio Soares
+        - name: Humberto Sossa
+        - name: Ömer Muhammet Soysal
+        - name: Paolo Spagnolo
+        - name: Matteo Spezialetti
+        - name: Jon Sporring
+        - name: Evaggelos Spyrou
+        - name: Tania Stathaki
+        - name: Mu-Chun Su
+        - name: Badri Narayan Subudhi
+        - name: Changming Sun
+        - name: Veronica Sundstedt
+        - name: Frédéric Sur
+        - name: Olarik Surinta
+        - name: Seba Susan
+        - name: Piotr Marcin Szczypinski
+        - name: Norio Tagawa
+        - name: Amin Taheri-Garavand
+        - name: Yukinobu Taniguchi
+        - name: Jean-Philippe Tarel
+        - name: Hamed Rezazadegan Tavakoli
+        - name: Georg Thallinger
+        - name: Ulrike Thomas
+        - name: Bernard Tiddeman
+        - name: Massimo Tistarelli
+        - name: Laure Tougne Rodet
+        - name: Bruno Travençolo
+        - name: Carlos M. M. Travieso-González
+        - name: Torsten Ullrich
+        - name: Rubén Usamentiaga
+        - name: Verónica Vasconcelos
+        - name: Rodrigo Verschae
+        - name: Flavio de Barros Vidal
+        - name: Nicole Vincent
+        - name: Damien Vivet
+        - name: Panayiotis Vlamos
+        - name: Benoit Vozel
+        - name: Michalis Vrigkas
+        - name: Tao Wang
+        - name: Yuan-Kai Wang
+        - name: Hong Wei
+        - name: Laurent Wendling
+        - name: Christian Wöhler
+        - name: Jang-Hee Yoo
+        - name: Liangjiang Yu
+        - name: Hongfeng Yu
+        - name: Sebastian Zambanini
+        - name: Marcelo Zanchetta do Nascimento
+        - name: Pavel Zemcik
+        - name: Min-Ling Zhang
+        - name: Jie Zhang
+        - name: Zhigang Zhu
+        - name: Svitlana Zinger
+links:
+  - type: website
+    url: https://visapp.scitevents.org/
+    label: Series website

@@ -444,6 +444,23 @@ editions:
         url: http://www.eurographics2015.ch/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/12086
+      - type: cfp
+        url: http://www.eurographics2015.ch/important-dates
+        label: Important dates
+    deadlines:
+      - milestone: submission-registration
+        at: 2014-09-19
+        reference: http://www.eurographics2015.ch/important-dates
+        deliverable: abstract
+      - milestone: submission
+        at: 2014-09-26
+        reference: http://www.eurographics2015.ch/important-dates
+        deliverable: paper
+      - milestone: notification
+        at: 2014-12-05
+        reference: http://www.eurographics2015.ch/important-dates
+        id: initial-decision
+        label: Initial paper decision
   2016:
     location: Lisbon, Portugal
     when:
@@ -454,6 +471,23 @@ editions:
         url: https://gpcg.pt/eurographics2016/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/15062
+      - type: cfp
+        url: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+        label: Important dates
+    deadlines:
+      - milestone: submission-registration
+        at: 2015-09-18
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-09-25
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+        deliverable: paper
+      - milestone: notification
+        at: 2015-12-05
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+        id: initial-decision
+        label: Initial paper decision
   2017:
     location: Lyon, France
     when:
@@ -464,6 +498,167 @@ editions:
         url: http://eurographics2017.fr/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/2631246
+      - type: source
+        url: https://diglib.eg.org/server/api/core/bitstreams/c1b4583d-c22d-4658-8dd3-8920b7d9cc2b/content
+        label: Full papers proceedings front matter
+    committees:
+      program:
+        - name: Loïc Barthe
+          role: chair
+        - name: Bedřich Beneš
+          role: chair
+        - name: Daniel Aliaga
+          affiliation: Purdue University, USA
+        - name: Pierre Alliez
+          affiliation: Inria Sophia-Antipolis, France
+        - name: Pascal Barla
+          affiliation: Inria Sud-Ouest, France
+        - name: Christopher Batty
+          affiliation: University of Waterloo, Canada
+        - name: Mirela Ben-Chen
+          affiliation: Technion, Israel
+        - name: Silvia Biasotti
+          affiliation: IMATI-CNR, Italy
+        - name: Adrien Bousseau
+          affiliation: Inria Sophia-Antipolis, France
+        - name: Derek Bradley
+          affiliation: Disney Research Zürich, Switzerland
+        - name: Neill Campbell
+          affiliation: University of Bath, UK
+        - name: Jiawen Chen
+          affiliation: Google Research, USA
+        - name: Carsten Dachsbacher
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Oliver Deussen
+          affiliation: University of Konstanz, Germany
+        - name: Neil Dodgson
+          affiliation: Victoria University of Wellington, New Zealand
+        - name: David Ebert
+          affiliation: Purdue University, USA
+        - name: Hongbo Fu
+          affiliation: City University of Hong Kong, Hong Kong
+        - name: Martin Fuchs
+          affiliation: University of Stuttgart, Germany
+        - name: Abel Gomes
+          affiliation: University of Beira Interior, Portugal
+        - name: Gael Guennebaud
+          affiliation: Inria Sud-Ouest, France
+        - name: Stephen Guy
+          affiliation: University of Minnesota, USA
+        - name: Stefanie Hahmann
+          affiliation: Grenoble Universities, France
+        - name: Peter Hall
+          affiliation: University of Bath, UK
+        - name: Vlastimil Havran
+          affiliation: Czech Technical University in Prague, Czech Republic
+        - name: Felix Heide
+          affiliation: University of British Columbia, Canada
+        - name: John Hughes
+          affiliation: Brown University, USA
+        - name: Takeo Igarashi
+          affiliation: The University of Tokyo, Japan
+        - name: Victoria Interrante
+          affiliation: University of Minnesota, USA
+        - name: Tobias Isenberg
+          affiliation: Inria, France
+        - name: Alec Jacobson
+          affiliation: Univesity of Toronto, Canada
+        - name: Theordore Kim
+          affiliation: PIXAR & University of California - Santa Barbara, USA
+        - name: Leif Kobbelt
+          affiliation: RWTH - Aachen University, Germany
+        - name: Taku Komura
+          affiliation: University of Edinburgh, UK
+        - name: Johannes Kopf
+          affiliation: Microsoft Research, USA
+        - name: Paul Kry
+          affiliation: McGill University, Canada
+        - name: Manfred Lau
+          affiliation: Lancaster University, UK
+        - name: Seungyong Lee
+          affiliation: POSTECH, Korea
+        - name: Sylvain Lefebvre
+          affiliation: Inria Nancy Grand-Est, France
+        - name: Bruno Levy
+          affiliation: Inria Nancy Grand-Est, France
+        - name: Karen Liu
+          affiliation: Georgia Institute of Technology, USA
+        - name: Celine Loscos
+          affiliation: University of Reims Champagne-Ardenne, France
+        - name: Maud Marchal
+          affiliation: INSA Rennes, France
+        - name: Belen Masia
+          affiliation: University of Zaragoza, Spain
+        - name: Radomir Mech
+          affiliation: Adobe, USA
+        - name: Przemyslaw Musialski
+          affiliation: Vienna University of Technology, Austria
+        - name: Rahul Narain
+          affiliation: University of Minnesota, USA
+        - name: Manuel Oliveira
+          affiliation: Universidade Federal do Rio Grande do Sul, Brazil
+        - name: Brazil Universidade Federal do Rio Grande do Sul
+          affiliation: Ovsjanikov, Maks
+        - name: Maks Ovsjanikov
+          affiliation: Ecole Polytechnique, France
+        - name: Giuseppe Patane
+          affiliation: CNR/IMATI, Italy
+        - name: Mathias Paulin
+          affiliation: University of Toulouse, France
+        - name: Fabio Pellacini
+          affiliation: La Sapienza University, Italy
+        - name: João Pereira
+          affiliation: IST - University of Lisboa, Portugal
+        - name: Julien Pettre
+          affiliation: Inria Rennes, France
+        - name: Soren Pirk
+          affiliation: Stanford University, USA
+        - name: Timo Ropinski
+          affiliation: University of Ulm, Germany
+        - name: Mateu Sbert
+          affiliation: University of Girona, Spain
+        - name: Roberto Scopigno
+          affiliation: CNR-ISTI, Italy
+        - name: Claudio Silva
+          affiliation: New York University, USA
+        - name: Barbara Solenthaler
+          affiliation: ETH Zurich, Switzerland
+        - name: Justin Solomon
+          affiliation: MIT, USA
+        - name: Oliver Staadt
+          affiliation: University of Rostock, Germany
+        - name: Marc Stamminger
+          affiliation: University of Erlangen-Nuremberg, Germany
+        - name: Shinjiro Sueda
+          affiliation: Texas A&M University, USA
+        - name: Andrea Tagliasacchi
+          affiliation: University of Victoria, Canada
+        - name: Kenshi Takayama
+          affiliation: Tokyo National Institute of Informatics, Japan
+        - name: Marco Tarini
+          affiliation: Universita dell’Insubria, Italy
+        - name: Matthias Teschner
+          affiliation: University of Freiburg, Germany
+        - name: Bernhard Thomaszewski
+          affiliation: Disney Research Zürich, Switzerland
+        - name: Xin Tong
+          affiliation: Microsoft Research Asia, China
+        - name: Michiel van de Panne
+          affiliation: University of British Columbia, Canada
+        - name: Oliver van Kaick
+          affiliation: Carleton University, Canada
+        - name: Charlie Wang
+          affiliation: Delft University of Technology, The Netherlands
+        - name: Peter Wonka
+          affiliation: King Abdullah University of Science and Technology,
+        - name: Sai-Kit Yeung
+          affiliation: Singapore University of Technology and Design,
+        - name: Anders Ynnerman
+          affiliation: Linköping University, Sweden
+        - name: Eugene Zhang
+          affiliation: Oregon State University, USA
+        - name: Kun Zhou
+          affiliation: Zhejiang University, China
   2018:
     location: Delft, Netherlands
     when:
@@ -474,6 +669,159 @@ editions:
         url: https://www.eurographics2018.nl/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/2632158
+      - type: source
+        url: https://diglib.eg.org/server/api/core/bitstreams/effed5af-bc93-4f78-9303-4424716ffcc7/content
+        label: Full papers proceedings front matter
+    committees:
+      program:
+        - name: Diego Gutierrez
+          role: chair
+        - name: Alla Sheffer
+          role: chair
+        - name: Mirela Ben-Chen
+          affiliation: Technion, Israel
+        - name: Florence Bertails-Descoubes
+          affiliation: Inria Rhones-Alpes, France
+        - name: David Bommes
+          affiliation: RWTH Aachen University, Germany
+        - name: Mario Botsch
+          affiliation: Bielefeld University, Germany
+        - name: Tamy Boubekeur
+          affiliation: Télécom ParisTech, France
+        - name: Adrien Bousseau
+          affiliation: Inria Sophia-Antipolis, France
+        - name: Derek Bradley
+          affiliation: Disney Research Zürich, Switzerland
+        - name: Gabriel Brostow
+          affiliation: University College London, UK
+        - name: Pere Brunet
+          affiliation: Universitat Politècnica de Catalunya, Spain
+        - name: Baoquan Chen
+          affiliation: Chinese Academy of Sciences (SIAT), China
+        - name: Carsten Dachsbacher
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Piotr Didyk
+          affiliation: Max Planck Institut für Informatik, Germany
+        - name: Neil Dodgson
+          affiliation: Victoria University of Wellington, New Zealand
+        - name: Yotam Gingold
+          affiliation: George Mason University, USA
+        - name: Enrico Gobbetti
+          affiliation: CRS4 Visual Computing Group, Italy
+        - name: Michael Goesele
+          affiliation: TU Darmstadt, Germany
+        - name: Gael Guennebaud
+          affiliation: Inria Sud-Ouest, France
+        - name: Felix Heide
+          affiliation: Stanford University, USA
+        - name: Ruizhen Hu
+          affiliation: Shenzhen University, China
+        - name: Hui Huang
+          affiliation: Shenzhen University, China
+        - name: Jin Huang
+          affiliation: Zhejiang University, China
+        - name: Alec Jacobson
+          affiliation: University of Toronto, Canada
+        - name: Eakta Jain
+          affiliation: University of Florida, USA
+        - name: Adrian Jarabo
+          affiliation: Universidad de Zaragoza, Spain
+        - name: Sophie Jörg
+          affiliation: Clemson University, USA
+        - name: Evangelos Kalogerakis
+          affiliation: University of Massachusetts, USA
+        - name: Min Kim
+          affiliation: KAIST, South Korea
+        - name: Vladimir Kim
+          affiliation: Adobe, USA
+        - name: Jean-Francois Lalonde
+          affiliation: Laval University, Canada
+        - name: Jehee Lee
+          affiliation: Seoul National University, Korea
+        - name: Hendrik Lensch
+          affiliation: Tübingen University, Germany
+        - name: Bruno Levy
+          affiliation: Inria Nancy Grand-Est, France
+        - name: Ming Lin
+          affiliation: University of North Carolina, USA
+        - name: Yaron Lipman
+          affiliation: Weizmann Institute of Science, Israel
+        - name: Yong-Jin Liu
+          affiliation: Tsinghua University, China
+        - name: Marcus Magnor
+          affiliation: TU Braunschweig, Germany
+        - name: Maud Marchal
+          affiliation: INSA Rennes, France
+        - name: Belen Masia
+          affiliation: Universidad de Zaragoza, Spain
+        - name: Niloy Mitra
+          affiliation: University College London, UK
+        - name: Karol Myszkowski
+          affiliation: Max Planck Institut für Informatik, Germany
+        - name: Rahul Narain
+          affiliation: University of Minnesota, USA
+        - name: Isabel Navazo
+          affiliation: Universitat Politecnica de Catalunya, Spain
+        - name: Miguel Otaduy
+          affiliation: Universidad Rey Juan Carlos, Spain
+        - name: Matt O’Toole
+          affiliation: Stanford University, USA
+        - name: Maks Ovsjanikov
+          affiliation: Ecole Polytechnique, France
+        - name: Daniele Panozzo
+          affiliation: New York University, USA
+        - name: Mathias Paulin
+          affiliation: University of Toulouse, France
+        - name: Nuria Pelechano
+          affiliation: Universitat Politecnica de Catalunya, Spain
+        - name: Erik Reinhard
+          affiliation: Technicolor, France
+        - name: Szymon Rusinkiewicz
+          affiliation: Princeton University, USA
+        - name: Ariel Shamir
+          affiliation: The Interdisciplinary Center, Israel
+        - name: Andrei Sharf
+          affiliation: Ben-Gurion University, Israel
+        - name: Tamar Shinar
+          affiliation: University of California, Riverside, USA
+        - name: Melina Skouras
+          affiliation: MIT, USA
+        - name: Barbara Solenthaler
+          affiliation: ETH Zurich, Switzerland
+        - name: Justin Solomon
+          affiliation: MIT, USA
+        - name: Shinjiro Sueda
+          affiliation: Texas A&M University, USA
+        - name: Kenshi Takayama
+          affiliation: Tokyo National Institute of Informatics, Japan
+        - name: Bernhard Thomaszewski
+          affiliation: Université de Montréal, Canada
+        - name: Xin Tong
+          affiliation: Microsoft Research Asia, China
+        - name: Carlos Ureña
+          affiliation: Universidad de Granada, Spain
+        - name: Anna Vilanova
+          affiliation: TU Delft, Netherlands
+        - name: Rui Wang
+          affiliation: Zhejiang University, China
+        - name: Wenping Wang
+          affiliation: University of Hong Kong, Hong Kong
+        - name: Tim Weyrich
+          affiliation: University College London, UK
+        - name: Emily Whiting
+          affiliation: Boston University, USA
+        - name: Alexander Wilkie
+          affiliation: Charles University Prague, Czech Republic
+        - name: Peter Wonka
+          affiliation: King Abdullah University of Science and Technology,
+        - name: Chris Wyman
+          affiliation: NVIDIA Research, USA
+        - name: Craig Yu
+          affiliation: University of Massachusetts, USA
+        - name: Hao (Richard) Zhang
+          affiliation: Simon Fraser University, Canada
+        - name: Kun Zhou
+          affiliation: Zhejiang University, China
   2019:
     location: Genoa, Italy
     when:
@@ -482,6 +830,135 @@ editions:
     links:
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/2632746
+      - type: source
+        url: https://diglib.eg.org/server/api/core/bitstreams/e5707f47-175e-4e80-80bf-bae97e05824c/content
+        label: Full papers proceedings front matter
+    committees:
+      program:
+        - name: Pierre Alliez
+          role: chair
+        - name: Fabio Pellacini
+          role: chair
+        - name: Omri Azencot
+          affiliation: UCLA, USA
+        - name: Pascal Barla
+          affiliation: Inria Bordeaux, France
+        - name: Thabo Beeler
+          affiliation: Disney Research Zurich, Switzerland
+        - name: Florence Bertails-Descoubes
+          affiliation: Inria Grenoble, France
+        - name: Silvia Biasotti
+          affiliation: CNR Genova, Italy
+        - name: David Bommes
+          affiliation: RWTH Aachen, Germany
+        - name: Adrien Bousseau
+          affiliation: Inria Sophia Antipolis, France
+        - name: Marcel Campen
+          affiliation: Osnabrück University, Germany
+        - name: Umberto Castellani
+          affiliation: University Verona, Italy
+        - name: Paolo Cignoni
+          affiliation: CNR Pisa, Italy
+        - name: Piotr Didyk
+          affiliation: Saarland University, Germany
+        - name: Julie Digne
+          affiliation: CNRS Lyon, France
+        - name: Neil Dodgson
+          affiliation: Victoria University of Wellington, New Zealand
+        - name: Yue Dong
+          affiliation: MSRA, China
+        - name: Marco Fratarcangeli
+          affiliation: Chalmers University of Technology, Sweden
+        - name: Eric Galin
+          affiliation: CNRS Lyon, France
+        - name: Andrea Giachetti
+          affiliation: University Verona, Italy
+        - name: Yotam Gingold
+          affiliation: George Mason University, USA
+        - name: Enrico Gobbetti
+          affiliation: CRS4 Sardinia, Italy
+        - name: Johannes Hanika
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Jin Huang
+          affiliation: Zhejiang University, China
+        - name: Matthias Hullin
+          affiliation: University of Bonn, Germany
+        - name: Doug James
+          affiliation: Stanford University, USA
+        - name: Wojciech Jarosz
+          affiliation: Dartmouth College, USA
+        - name: Oliver van Kaick
+          affiliation: Carleton University, Canada
+        - name: Min Kim
+          affiliation: KAIST, Korea
+        - name: Jaroslav Krivanek
+          affiliation: Charles University, Czech Republic
+        - name: Florent Lafarge
+          affiliation: Inria Sophia Antipolis, France
+        - name: Jean-Francois Lalonde
+          affiliation: Université Laval, Canada
+        - name: Guillaume Lavoué
+          affiliation: INSA Lyon, France
+        - name: Linjie Luo
+          affiliation: Snap Inc., USA
+        - name: Marcus Magnor
+          affiliation: TU Braunschweig, Germany
+        - name: Luigi Malomo
+          affiliation: CNR Pisa, Italy
+        - name: Michela Mortara
+          affiliation: CNR Genova, Italy
+        - name: Matthias Niessner
+          affiliation: TU München, Germany
+        - name: Mattew O’Toole
+          affiliation: Carnegie Mellon University, USA
+        - name: Manuel M. Oliveira
+          affiliation: UFGRS, Brasil
+        - name: Brasil UFGRS
+          affiliation: Otaduy, Miguel
+        - name: Miguel Otaduy
+          affiliation: URJC Madrid, Spain
+        - name: Nuria Pelechano
+          affiliation: UPC Barcelona, Spain
+        - name: Erik Reinhard
+          affiliation: Technicolor, France
+        - name: Tobias Ritschel
+          affiliation: UCL London, UK
+        - name: Tamar Shinar
+          affiliation: UC Riverside, USA
+        - name: Melina Skouras
+          affiliation: Inria Grenoble, France
+        - name: Justin Solomon
+          affiliation: MIT, USA
+        - name: Markus Steinberger
+          affiliation: TU Graz, Austria
+        - name: Shinjiro Sueda
+          affiliation: Texas A&M University, USA
+        - name: Kenshi Takayama
+          affiliation: NII, Japan
+        - name: Jean-Marc Thiery
+          affiliation: Telecom ParisTech, France
+        - name: Nils Thuerey
+          affiliation: TU München, Germany
+        - name: Xin Tong
+          affiliation: MSRA, China
+        - name: Yiying Tong
+          affiliation: MSU, USA
+        - name: Etienne Vouga
+          affiliation: UT Austin, USA
+        - name: Oﬁr Weber
+          affiliation: Bar-Ilan University, Israel
+        - name: Tien-Tsin Wong
+          affiliation: Chinese University of Hong Kong, Hong-Kong
+        - name: Chris Wyman
+          affiliation: NVIDIA, USA
+        - name: Dong-ming Yan
+          affiliation: UCAS, China
+        - name: Craig Yu
+          affiliation: University of Massachusetts Boston, USA
+        - name: Hao (Richard) Zhang
+          affiliation: Simon Fraser University, Canada
+        - name: Shuang Zhao
+          affiliation: UC Irvine, USA
   2020:
     location: Online
     when:
@@ -492,6 +969,40 @@ editions:
         url: https://conferences.eg.org/egev20/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/2632883
+      - type: cfp
+        url: https://conferences.eg.org/egev20/dates/
+        label: Important dates
+    deadlines:
+      - milestone: submission-registration
+        at: 2019-09-26
+        reference: https://conferences.eg.org/egev20/dates/
+        deliverable: abstract
+      - milestone: submission
+        at: 2019-10-03
+        reference: https://conferences.eg.org/egev20/dates/
+        deliverable: paper
+      - milestone: notification
+        at: 2019-12-12
+        reference: https://conferences.eg.org/egev20/dates/
+        id: conditional
+        label: Initial paper decision
+      - milestone: notification
+        at: 2020-02-14
+        reference: https://conferences.eg.org/egev20/dates/
+        label: Final decision
+      - milestone: submission
+        at: 2020-01-31
+        reference: https://conferences.eg.org/egev20/dates/
+        deliverable: revision
+        label: Revised full papers
+      - milestone: submission
+        at: 2019-11-28
+        reference: https://conferences.eg.org/egev20/dates/
+        deliverable: rebuttal
+        label: Full papers rebuttal
+      - milestone: camera-ready
+        at: 2020-03-06
+        reference: https://conferences.eg.org/egev20/dates/
   2021:
     location: Online
     when:
@@ -502,6 +1013,180 @@ editions:
         url: https://conferences.eg.org/eg2021/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/2633001
+      - type: source
+        url: https://diglib.eg.org/server/api/core/bitstreams/aa4cfcc7-1c83-4861-aeb4-42396f796c57/content
+        label: Full papers proceedings front matter
+      - type: cfp
+        url: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+        label: Important dates
+    committees:
+      program:
+        - name: Niloy Mitra
+          role: chair
+        - name: Ivan Viola
+          role: chair
+        - name: Miika Aittala
+          affiliation: Nvidia Helsinki, Finland
+        - name: Daniel Aliaga
+          affiliation: Purdue University, USA
+        - name: Marco Attene
+          affiliation: CNR, Italy
+        - name: Jakob Andreas Bærentzen
+          affiliation: DTU, Denmark
+        - name: Bernd Bickel
+          affiliation: IST Austria, Austria
+        - name: Markus Billeter
+          affiliation: TU Delft, Netherlands
+        - name: Michael Birsak
+          affiliation: KAUST, Saudi Arabia
+        - name: Saudi Arabia KAUST
+          affiliation: Bommes, David
+        - name: David Bommes
+          affiliation: RWTH Aachen, Germany
+        - name: Mario Botsch
+          affiliation: Bielefeld University, Germany
+        - name: Tamy Boubekeur
+          affiliation: Telecom ParisTech, France
+        - name: Duygu Ceylan
+          affiliation: Adobe Research, United States
+        - name: Carsten Dachsbacher
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Julie Digne
+          affiliation: CNRS, France
+        - name: Michael Doggett
+          affiliation: Lund University, Sweden
+        - name: Yue Dong
+          affiliation: MSRA, China
+        - name: Jeremie Dumas
+          affiliation: nTopology, United States
+        - name: United States nTopology
+          affiliation: Eisemann, Elmar
+        - name: Elmar Eisemann
+          affiliation: Delft University of Technology, Netherlands
+        - name: Hongbo Fu
+          affiliation: City University of Hong Kong, Hong Kong
+        - name: Xifeng Gao
+          affiliation: Florida State University, United States
+        - name: Abhijeet Ghosh
+          affiliation: Imperial College London, UK
+        - name: Gael Guennebaud
+          affiliation: Inria Sud-Ouest, France
+        - name: Eric Guérin
+          affiliation: LIRIS Lyon, France
+        - name: Tobias Günther
+          affiliation: FAU Erlangen-Nürnberg, Germany
+        - name: Klaus Hildebrandt
+          affiliation: TU Delft, Netherlands
+        - name: Ruizhen Hu
+          affiliation: Shenzhen University, China
+        - name: Tao Ju
+          affiliation: Washington University in St. Louis, USA
+        - name: Evangelos Kalogerakis
+          affiliation: U Massachusetts, USA
+        - name: Taku Komura
+          affiliation: University of Edinburgh, UK
+        - name: Guillaume Lavoué
+          affiliation: INSA Lyon, France
+        - name: Kai Lawonn
+          affiliation: University of Jena, Germany
+        - name: David Levin
+          affiliation: University of Toronto, United States
+        - name: Dingzeyu Li
+          affiliation: Adobe, USA
+        - name: Ligang Liu
+          affiliation: USTC, China
+        - name: Jonas Martinez
+          affiliation: INRIA, France
+        - name: Kresimir Matkovic
+          affiliation: VRVis Research, Austria
+        - name: Rachel McDonnell
+          affiliation: Trinity College Dublin, Ireland
+        - name: Nicholas Mellado
+          affiliation: CNRS, France
+        - name: Pooran Memari
+          affiliation: Ecole Polytechnique, France
+        - name: Simone Melzi
+          affiliation: Sapienza University of Rome, Italy
+        - name: Przemyslaw Musialski
+          affiliation: New Jersey Institute of Technology, USA
+        - name: Stefan Ohrhallinger
+          affiliation: TU Wien, Austria
+        - name: Maks Ovsjanikov
+          affiliation: Ecole Polytechnique, France
+        - name: Julian Panetta
+          affiliation: University of California, Davis
+        - name: Nico Pietroni
+          affiliation: Sydney University, Australia
+        - name: Roi Poranne
+          affiliation: University of Haifa, Israel
+        - name: Daniel Ritchie
+          affiliation: Brown University, United States
+        - name: Emanuele Rodolà
+          affiliation: University of Rome, Italy
+        - name: Holly Rushmeier
+          affiliation: Yale University, USA
+        - name: Teseo Schneider
+          affiliation: New York University, United States
+        - name: Johannes Schudeiske
+          affiliation: Weta Digital, New Zealand
+        - name: Ana Serrano
+          affiliation: MPI Informatik, Germany
+        - name: Erik Sintorn
+          affiliation: Chalmers University, Sweden
+        - name: Melina Skouras
+          affiliation: MIT, USA
+        - name: Markus Steinberger
+          affiliation: Graz University of Technology, Austria
+        - name: Justus Thies
+          affiliation: Technical University of Munich, Germany
+        - name: Yiying Tong
+          affiliation: Michigan State University, USA
+        - name: Chris Wojtan
+          affiliation: IST Austria, Austria
+        - name: Shihao Wu
+          affiliation: ETH Zurich, Switzerland
+        - name: Kevin Kai Xu
+          affiliation: National University of Defense Technology, China
+        - name: Hao (Richard) Zhang
+          affiliation: SFU, Canada
+    counts:
+      submissions:
+        overall:
+          submitted: 129
+          accepted: 47
+        notes:
+          - Full papers.
+    deadlines:
+      - milestone: submission-registration
+        at: 2020-09-28
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+        deliverable: abstract
+      - milestone: submission
+        at: 2020-10-05
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+        deliverable: paper
+      - milestone: notification
+        at: 2020-12-14
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+        id: conditional
+        label: Initial paper decision
+      - milestone: notification
+        at: 2021-02-08
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+        label: Final decision
+      - milestone: submission
+        at: 2021-01-22
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+        deliverable: revision
+        label: Revised full papers
+      - milestone: submission
+        at: 2020-11-29
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+        deliverable: rebuttal
+        label: Full papers rebuttal
+      - milestone: camera-ready
+        at: 2021-02-22
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
   2022:
     location: Reims, France
     when:
@@ -512,6 +1197,200 @@ editions:
         url: https://eg2022.univ-reims.fr/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/2633163
+      - type: source
+        url: https://diglib.eg.org/server/api/core/bitstreams/35918256-a237-4c4f-ad9f-5106fe407a8d/content
+        label: Full papers proceedings front matter
+      - type: cfp
+        url: https://eg2022.univ-reims.fr/su-important-dates.html
+        label: Important dates
+    committees:
+      program:
+        - name: Raphaëlle Chaine
+          role: chair
+        - name: Min H. Kim
+          role: chair
+        - name: Marc Alexa
+          affiliation: TU Berlin, Germany
+        - name: Ulf Assarsson
+          affiliation: Chalmers University of Technology, Sweden
+        - name: Seung-Hwan Baek
+          affiliation: Princeton University, USA
+        - name: Christopher Batty
+          affiliation: University of Waterloo, Canada
+        - name: Amit Haim Bermano
+          affiliation: Tel-Aviv University, Israel
+        - name: Michael Birsak
+          affiliation: KAUST, Saudi Arabia
+        - name: Saudi Arabia KAUST
+          affiliation: Bommes, David
+        - name: David Bommes
+          affiliation: University of Bern, Switzerland
+        - name: Nicolas Bonneel
+          affiliation: CNRS / Université Lyon, France
+        - name: Umberto Castellani
+          affiliation: University of Verona, Italy
+        - name: Sunghyun Cho
+          affiliation: POSTECH, Korea
+        - name: Yiorgos Chrysanthou
+          affiliation: University of Cyprus, Cyprus
+        - name: Paolo Cignoni
+          affiliation: ISTI - CNR, Italy
+        - name: Daniel Cohen-Or
+          affiliation: Tel Aviv University, Israel
+        - name: Carsten Dachsbacher
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Mathieu Desbrun
+          affiliation: Caltech/Inria, USA/ France
+        - name: Piotr Didyk
+          affiliation: University of Lugano, Switzerland
+        - name: Neil Dodgson
+          affiliation: Victoria University of Wellington, New Zealand
+        - name: Elmar Eisemann
+          affiliation: Delft University of Technology, The Netherlands
+        - name: James Gain
+          affiliation: University of Cape Town, South Africa
+        - name: Eric Galin
+          affiliation: CNRS/LIRIS / Université Lyon, France
+        - name: Yotam Gingold
+          affiliation: George Mason University, USA
+        - name: Enrico Gobbetti
+          affiliation: CRS4, Italy
+        - name: Michael Goesele
+          affiliation: Facebook, USA
+        - name: Gaël Guennebaud
+          affiliation: Inria, France
+        - name: Tobias Günther
+          affiliation: FAU Erlangen-Nuremberg, Germany
+        - name: Takeo Igarashi
+          affiliation: The University of Tokyo, Japan
+        - name: Adrián Jarabo
+          affiliation: Universidad de Zaragoza, Spain
+        - name: Jan Kautz
+          affiliation: NVIDIA, USA
+        - name: Reinhard Klein
+          affiliation: University of Bonn, Germany
+        - name: Taku Komura
+          affiliation: University of Hong Kong, China
+        - name: Guillaume Lavoue
+          affiliation: Ecole Centrale Lyon - ENISE, France
+        - name: Seungyong Lee
+          affiliation: POSTECH, Korea
+        - name: Sylvain Lefebvre
+          affiliation: Inria, France
+        - name: Hendrik Lensch
+          affiliation: University of Tübingen, Germany
+        - name: Kresimir Matkovic
+          affiliation: VRVis Research Center, Austria
+        - name: Radomir Mˇech
+          affiliation: Adobe Systems, USA
+        - name: Nicolas Mellado
+          affiliation: IRIT, Université de Toulouse, CNRS, INPT, UPS, UT1C,
+        - name: Simone Melzi
+          affiliation: Sapienza University of Rome, Italy
+        - name: Przemyslaw Musialski
+          affiliation: New Jersey Institute of Technology, USA
+        - name: Karol Myszkowski
+          affiliation: MPI Informatik, Germany
+        - name: Stefan Ohrhallinger
+          affiliation: TU Wien, Austria
+        - name: Maks Ovsjanikov
+          affiliation: Ecole Polytechnique, France
+        - name: Giuseppe Patane
+          affiliation: CNR-IMATI, Italy
+        - name: Mathias Paulin
+          affiliation: IRIT, Université de Toulouse, CNRS, UPS, France
+        - name: Christian Richardt
+          affiliation: University of Bath, United Kingdom
+        - name: Tobias Ritschel
+          affiliation: University College London, United Kingdom
+        - name: Damien Rohmer
+          affiliation: Ecole Polytechnique, France
+        - name: Ana Serrano
+          affiliation: Universidad de Zaragoza, Spain
+        - name: Melina Skouras
+          affiliation: INRIA, France
+        - name: Justin Solomon
+          affiliation: MIT, USA
+        - name: Markus Steinberger
+          affiliation: Graz University of Technology, Austria
+        - name: Kartic Subr
+          affiliation: University of Edinburgh, United Kingdom
+        - name: Andrea Tagliasacchi
+          affiliation: Google Research and University of Toronto, Canada
+        - name: Kenshi Takayama
+          affiliation: National Institute of Informatics, Japan
+        - name: Jean-Marc Thiery
+          affiliation: Adobe Research, USA
+        - name: James Tompkin
+          affiliation: Brown University, USA
+        - name: Yiying Tong
+          affiliation: Michigan State University, USA
+        - name: Charlie C.L. Wang
+          affiliation: The University of Manchester, United Kingdom
+        - name: Rui Wang
+          affiliation: Zhejiang University, China
+        - name: Wenping Wang
+          affiliation: University of Hong Kong, China
+        - name: Li-Yi Wei
+          affiliation: Adobe Research, USA
+        - name: Hongzhi Wu
+          affiliation: Zhejiang University, China
+        - name: Tong Xin
+          affiliation: Microsoft Research Asia, China
+    counts:
+      submissions:
+        overall:
+          submitted: 119
+          accepted: 40
+        notes:
+          - Full papers.
+    deadlines:
+      - milestone: submission-registration
+        at: 2021-09-26T23:59:00+00:00
+        reference: https://eg2022.univ-reims.fr/su-important-dates.html
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-10-03T23:59:00+00:00
+        reference: https://eg2022.univ-reims.fr/su-important-dates.html
+        deliverable: paper
+      - milestone: notification
+        at: 2021-12-11
+        reference: https://eg2022.univ-reims.fr/su-important-dates.html
+        id: conditional
+        label: Initial paper decision
+      - milestone: notification
+        at: 2021-11-19T23:59:00+00:00
+        reference: https://eg2022.univ-reims.fr/su-full-papers.html
+        id: reviews
+        label: Reviews available
+        previous:
+          - at: 2021-11-17T23:59:00+00:00
+            reason: earlier schedule
+      - milestone: submission
+        at: 2021-11-26T23:59:00+00:00
+        reference: https://eg2022.univ-reims.fr/su-full-papers.html
+        id: rebuttal
+        label: Full paper rebuttal
+        deliverable: rebuttal
+        previous:
+          - at: 2021-11-24T23:59:00+00:00
+            reason: earlier schedule
+      - milestone: submission
+        at: 2022-01-17T23:59:00+00:00
+        reference: https://eg2022.univ-reims.fr/su-full-papers.html
+        id: revision
+        label: Revised full paper
+        deliverable: revision
+      - milestone: notification
+        at: 2022-02-03T23:59:00+00:00
+        reference: https://eg2022.univ-reims.fr/su-full-papers.html
+        id: final-decision
+        label: Final decision
+      - milestone: camera-ready
+        at: 2022-02-17T23:59:00+00:00
+        reference: https://eg2022.univ-reims.fr/su-full-papers.html
+        id: camera-ready
+        label: Full paper camera-ready
   2023:
     location: Saarbrücken, Germany
     when:
@@ -522,6 +1401,9 @@ editions:
         url: https://eg2023.saarland-informatics-campus.de/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/2633296
+      - type: source
+        url: https://diglib.eg.org/server/api/core/bitstreams/4a87a91b-5055-46c3-8db4-b4aa6ee17f24/content
+        label: Full papers proceedings front matter
     deadlines:
       - milestone: submission-registration
         at: 2022-09-23
@@ -541,6 +1423,153 @@ editions:
       - milestone: camera-ready
         at: 2023-02-17
         reference: https://eg2023.saarland-informatics-campus.de/su-full-papers/
+    committees:
+      program:
+        - name: Karol Myszkowski
+          role: chair
+        - name: Matthias Nießner
+          role: chair
+        - name: Marc Alexa
+          affiliation: TU Berlin, Germany
+        - name: Ulf Assarsson
+          affiliation: Chalmers University of Technology, Sweden
+        - name: Marco Attene
+          affiliation: CNR-IMATI, Italy
+        - name: Moritz Baecher
+          affiliation: Disney Research, Switzerland
+        - name: Jernej Barbic
+          affiliation: University of Southern California, USA
+        - name: Christopher Batty
+          affiliation: University of Waterloo, Canada
+        - name: Jan Bender
+          affiliation: RWTH Aachen University, Germany
+        - name: Sai Bi
+          affiliation: Adobe, USA
+        - name: Jakob Andreas Bærentzen
+          affiliation: Technical University of Denmark, Denmark
+        - name: Umberto Castellani
+          affiliation: University of Verona, Italy
+        - name: Yiorgos Chrysanthou
+          affiliation: University of Cyprus, Cyprus
+        - name: Paolo Cignoni
+          affiliation: ISTI-CNR, Italy
+        - name: Daniel Cohen-Or
+          affiliation: Tel Aviv University, Israel
+        - name: Valentin Deschaintre
+          affiliation: Adobe Research, USA
+        - name: Piotr Didyk
+          affiliation: University of Lugano, Switzerland
+        - name: Julie Digne
+          affiliation: LIRIS-CNRS, France
+        - name: Iliyan Georgiev
+          affiliation: Adobe Research, USA
+        - name: Michael Goesele
+          affiliation: Facebook, USA
+        - name: Eric Guerin
+          affiliation: LIRIS, France
+        - name: Michael Guthe
+          affiliation: University of Bayreuth, Germany
+        - name: Johannes Hanika
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Rana Hanocka
+          affiliation: University of Chicago, USA
+        - name: Vlastimil Havran
+          affiliation: Czech Technical University in Prague, Czechia
+        - name: Felix Heide
+          affiliation: Princeton University, USA
+        - name: Klaus Hildebrandt
+          affiliation: TU Delft, The Netherlands
+        - name: Daniel Holden
+          affiliation: Epic Games, USA
+        - name: Jin Huang
+          affiliation: Zhejiang University, China
+        - name: Jia-Bin Huang
+          affiliation: University of Maryland College Park, USA
+        - name: Takeo Igarashi
+          affiliation: The University of Tokyo, Japan
+        - name: Adrián Jarabo
+          affiliation: Meta Reality Labs Research, USA
+        - name: Danny Kaufman
+          affiliation: Adobe Research, USA
+        - name: Jan Kautz
+          affiliation: Nvidia, USA
+        - name: Petr Kellnhofer
+          affiliation: TU Delft, The Netherlands
+        - name: Nima Khademi Kalantari
+          affiliation: Texas A&M University, USA
+        - name: Paul Kry
+          affiliation: McGill University, Canada
+        - name: Hendrik Lensch
+          affiliation: University of Tübingen, Germany
+        - name: David Levin
+          affiliation: University of Toronto, Canada
+        - name: Yebin Liu
+          affiliation: Tsinghua University, China
+        - name: Pooran Memari
+          affiliation: CNRS, LIX, Ecole Polytechnique, France
+        - name: Dominik Michels
+          affiliation: KAUST, Saudi Arabia
+        - name: Saudi Arabia KAUST
+          affiliation: Paulin, Mathias
+        - name: Mathias Paulin
+          affiliation: IRIT, Université de Toulouse, CNRS, UPS, France
+        - name: Yifan (Evan) Peng
+          affiliation: University of Hong Kong, China
+        - name: Nico Pietroni
+          affiliation: University of Technology Sydney, Australia
+        - name: Roi Poranne
+          affiliation: ETH Zurich, Switzerland
+        - name: Helge Rhodin
+          affiliation: University of British Columbia (UBC), Canada
+        - name: Christian Richardt
+          affiliation: Meta Reality Labs, USA
+        - name: Daniel Ritchie
+          affiliation: Brown University, USA
+        - name: Tobias Ritschel
+          affiliation: University College London, UK
+        - name: Damien Rohmer
+          affiliation: Ecole Polytechnique, France
+        - name: Justin Solomon
+          affiliation: MIT, USA
+        - name: Marc Stamminger
+          affiliation: Friedrich-Alexander-Universität, Erlangen-Nürnberg (FAU),
+        - name: Kartic Subr
+          affiliation: University of Edinburgh, UK
+        - name: Shinjiro Sueda
+          affiliation: Texas A&M University, USA
+        - name: Matthias Teschner
+          affiliation: University of Freiburg, Germany
+        - name: Jean-Marc Thiery
+          affiliation: Adobe Research, USA
+        - name: Justus Thies
+          affiliation: Max Planck Institute for Intelligent Systems, Germany
+        - name: James Tompkin
+          affiliation: Brown University, USA
+        - name: Cara Tursun
+          affiliation: University of Groningen, The Netherlands
+        - name: Amir Vaxman
+          affiliation: University of Edinburgh, UK
+        - name: Anna Vilanova
+          affiliation: Eindhoven University of Technology, The Netherlands
+        - name: Wenping Wang
+          affiliation: University of Hong Kong, China
+        - name: Li-Yi Wei
+          affiliation: Adobe Research, USA
+        - name: Hongzhi Wu
+          affiliation: Zhejiang University, China
+        - name: Tong Xin
+          affiliation: Microsoft Research Asia, China
+        - name: Sai-Kit Yeung
+          affiliation: Hong Kong University of Science and Technology, China
+        - name: Gabriel Zachmann
+          affiliation: University of Bremen, Germany
+    counts:
+      submissions:
+        overall:
+          submitted: 111
+          accepted: 34
+        notes:
+          - Full papers.
   2024:
     location: Limassol, Cyprus
     when:
@@ -688,11 +1717,19 @@ editions:
       - type: website
         url: https://diglib.eg.org/server/api/core/bitstreams/e46842dc-2a07-4b26-8c5b-e894085fed4c/content
         label: Full papers preface
+      - type: cfp
+        url: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        label: Full papers call
     counts:
       submissions:
         overall:
-          submitted: 211
+          submitted: 205
           accepted: 75
+        notes:
+          - The program chairs received 211 submissions, of which 205 were eligible for review.
+        breakdown:
+          - label: Full papers received before desk rejections
+            count: 211
     notes:
       - The full-paper track received 211 submissions. Six were desk-rejected, and nine of the remaining papers were referred for major revisions and possible publication in a later issue.
     committees:
@@ -804,6 +1841,60 @@ editions:
         - name: Bo Zhu
         - name: Junqiu Zhu
         - name: Daniel Zint
+    deadlines:
+      - milestone: submission-registration
+        at: 2024-10-03T23:59:00+00:00
+        reference: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        id: abstract
+        label: Full paper abstract
+        deliverable: abstract
+      - milestone: submission
+        at: 2024-10-04T23:59:00+00:00
+        reference: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        id: full-paper
+        label: Full paper
+        deliverable: paper
+        previous:
+          - at: 2024-10-03T23:59:00+00:00
+            reason: extended
+      - milestone: notification
+        at: 2024-11-26T23:59:00+00:00
+        reference: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        id: reviews
+        label: Reviews released
+      - milestone: submission
+        at: 2024-12-03T23:59:00+00:00
+        reference: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        id: rebuttal
+        label: Full paper rebuttal
+        deliverable: rebuttal
+      - milestone: notification
+        at: 2024-12-20T23:59:00+00:00
+        reference: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        id: conditional
+        label: Conditional decision
+      - milestone: submission
+        at: 2025-02-01T23:59:00+00:00
+        reference: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        id: revision
+        label: Revised full paper
+        deliverable: revision
+      - milestone: notification
+        at: 2025-02-13T23:59:00+00:00
+        reference: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        id: final-decision
+        label: Final decision
+      - milestone: camera-ready
+        at: 2025-02-27T23:59:00+00:00
+        reference: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        id: camera-ready
+        label: Full paper camera-ready
+      - milestone: registration
+        at: 2025-04-15T23:59:00+00:00
+        reference: https://eg25.cs.ucl.ac.uk/main/callforfullpapers.html
+        id: author-registration
+        label: Author registration
+        tier: regular
   2026:
     location: Aachen, Germany
     when:
@@ -817,6 +1908,9 @@ editions:
       - type: website
         url: https://eg2026.github.io/organization/
         label: Program committee
+      - type: source
+        url: https://diglib.eg.org/server/api/core/bitstreams/b76dd320-c50b-4029-808f-8e8a7d6d50d2/content
+        label: Full papers proceedings preface
     deadlines:
       - milestone: submission-registration
         at: 2025-09-22T23:59:00Z
@@ -961,6 +2055,16 @@ editions:
           role: chair
         - name: Shi-Min Hu
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 253
+          accepted: 96
+        notes:
+          - The program chairs received 254 full submissions and report 253 valid submissions.
+        breakdown:
+          - label: Full papers received before desk rejections
+            count: 254
   2027:
     location: Lucca, Italy
     when:
@@ -972,6 +2076,12 @@ editions:
       - type: website
         url: https://eg2027.isti.cnr.it/call-for-papers/
         label: Call for full papers
+      - type: source
+        url: https://eg2027.isti.cnr.it/ipc/
+        label: International program committee
+      - type: source
+        url: https://eg2027.isti.cnr.it/program-chairs/
+        label: Program chairs
     deadlines:
       - milestone: submission-registration
         at: 2026-09-25T23:59:00-12:00
@@ -979,15 +2089,370 @@ editions:
       - milestone: submission
         at: 2026-10-02T00:59:00-12:00
         reference: https://eg2027.isti.cnr.it/call-for-papers/
+        previous:
+          - at: 2026-10-01T23:59:00-12:00
+            reason: extended
       - milestone: notification
-        at: 2026-12-18
+        at: 2026-12-18T23:59:00-12:00
         reference: https://eg2027.isti.cnr.it/call-for-papers/
         id: first-round
         notes:
           - First-round notification
       - milestone: notification
-        at: 2027-02-09
+        at: 2027-02-09T23:59:00-12:00
         reference: https://eg2027.isti.cnr.it/call-for-papers/
       - milestone: camera-ready
         at: 2027-02-23T23:59:00-12:00
         reference: https://eg2027.isti.cnr.it/call-for-papers/
+      - milestone: notification
+        at: 2026-11-23T23:59:00-12:00
+        reference: https://eg2027.isti.cnr.it/call-for-papers/
+        id: reviews
+        label: Reviews released
+      - milestone: submission
+        at: 2026-11-30T23:59:00-12:00
+        reference: https://eg2027.isti.cnr.it/call-for-papers/
+        deliverable: rebuttal
+        label: Full paper rebuttal
+      - milestone: submission
+        at: 2027-01-26T23:59:00-12:00
+        reference: https://eg2027.isti.cnr.it/call-for-papers/
+        deliverable: revision
+        label: Revised full papers
+    committees:
+      program:
+        - name: Elena Garces
+          affiliation: Adobe, Paris
+          role: chair
+        - name: Amir Vaxman
+          affiliation: University of Edinburgh
+          role: chair
+        - name: Marco Agus
+          affiliation: Hamad Bin Khalifa University
+        - name: Kaan Akşit
+          affiliation: University College London
+        - name: Marc Alexa
+          affiliation: TU Berlin
+        - name: Daniel Aliaga
+          affiliation: Purdue University
+        - name: Carlos Andujar
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Oscar Argudo
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Marco Attene
+          affiliation: CNR IMATI
+        - name: Seung-Hwan Baek
+          affiliation: POSTECH
+        - name: Christopher Batty
+          affiliation: University of Waterloo
+        - name: Quentin Becker
+          affiliation: The University of Tokyo
+        - name: Mojtaba Bemana
+          affiliation: SpaitialAI
+        - name: Jan Bender
+          affiliation: RWTH Aachen University
+        - name: Mikhail Bessmeltsev
+          affiliation: Université de Montréal
+        - name: Carles Bosch
+          affiliation: Universitat de Vic – UCC
+        - name: Adrien Bousseau
+          affiliation: Inria Université Côte d’Azur
+        - name: Marcel Campen
+          affiliation: Paderborn University
+        - name: Dan Casas
+          affiliation: Universidad Rey Juan Carlos / Amazon
+        - name: Susana Castillo
+          affiliation: Technical University Braunschweig
+        - name: Alexandre Chapiro
+          affiliation: Meta
+        - name: Siddhartha Chaudhuri
+          affiliation: Adobe
+        - name: Renjie Chen
+          affiliation: University of Science and Technology of China
+        - name: Marc Christie
+          affiliation: University of Rennes
+        - name: Yiorgos Chrysanthou
+          affiliation: UCY and CYENS CoE
+        - name: Mengyu Chu
+          affiliation: Peking University
+        - name: Daniel Cohen-Or
+          affiliation: Tel Aviv University
+        - name: Marc Comino-Trinidad
+          affiliation: Universidad Rey Juan Carlos
+        - name: Carsten Dachsbacher
+          affiliation: Karlsruhe Institute of Technology
+        - name: Johanna Delanoy
+          affiliation: INSA Lyon/LIRIS
+        - name: Zhigang Deng
+          affiliation: University of Houston, USA
+        - name: Oliver Deussen
+          affiliation: University of Konstanz
+        - name: Daljit Singh Dhillon
+          affiliation: Clemson University
+        - name: Julie Digne
+          affiliation: CNRS, LIRIS
+        - name: Neil Dodgson
+          affiliation: Victoria University of Wellington
+        - name: Ana Dodik
+          affiliation: MIT CSAIL
+        - name: Yue Dong
+          affiliation: Microsoft Research
+        - name: Nicole Feng
+          affiliation: Institute of Science and Technology Austria
+        - name: Victoria Fernandez Abrevaya
+          affiliation: Max Planck Institute for Intelligent Systems
+        - name: Michael Fischer
+          affiliation: Adobe
+        - name: Linus Franke
+          affiliation: University of Wuerzburg
+        - name: Jeppe Revall Frisvad
+          affiliation: Technical University of Denmark
+        - name: Hongbo Fu
+          affiliation: Hong Kong University of Science and Technology
+        - name: Xiao-Ming Fu
+          affiliation: University of Science and Technology of China
+        - name: James Gain
+          affiliation: University of Cape Town
+        - name: Alban Gauthier
+          affiliation: Solaya
+        - name: Yotam Gingold
+          affiliation: George Mason University, Inria Center at the University Côte d’Azur
+        - name: Michael Goesele
+          affiliation: Meta Reality Labs Research
+        - name: Vladislav Golyanik
+          affiliation: MPI for Informatics
+        - name: Diego Gomez
+          affiliation: École Polytechnique
+        - name: Oliver Gross
+          affiliation: University of California San Diego
+        - name: Eric Guérin
+          affiliation: LIRIS
+        - name: Stefan Gumhold
+          affiliation: TU Dresden
+        - name: Tobias Günther
+          affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg
+        - name: Jianwei Guo
+          affiliation: School of Artificial Intelligence, Beijing Normal University
+        - name: Jie Guo
+          affiliation: Nanjing University
+        - name: Michael Guthe
+          affiliation: University of Bayreuth
+        - name: Toshiya Hachisuka
+          affiliation: University of Waterloo
+        - name: Felix Hähnlein
+          affiliation: Inria
+        - name: Johannes Hanika
+          affiliation: Karlsruhe Institute of Technology
+        - name: Vlastimil Havran
+          affiliation: Czech Technical University in Prague
+        - name: Xiaowei He
+          affiliation: Institute of Software, Chinese Academy of Sciences
+        - name: Klaus Hildebrandt
+          affiliation: TU Delft
+        - name: Shi-Min Hu
+          affiliation: Tsinghua University
+        - name: Jin Huang
+          affiliation: Zhejiang University
+        - name: Victoria Interrante
+          affiliation: University of Minnesota
+        - name: Adrián Jarabo
+          affiliation: Meta
+        - name: Yoshihiro Kanamori
+          affiliation: University of Tsukuba
+        - name: Misha Kazhdan
+          affiliation: Johns Hopkins University
+        - name: Marilyn Keller
+          affiliation: ETH Zurich
+        - name: Petr Kellnhofer
+          affiliation: Delft University of Technology
+        - name: Reinhard Klein
+          affiliation: University of Bonn
+        - name: Leif Kobbelt
+          affiliation: RWTH Aachen University
+        - name: Paul Kry
+          affiliation: McGill University
+        - name: Rafael Kuffner dos Anjos
+          affiliation: University of Leeds
+        - name: Uday Kusupati
+          affiliation: New York University
+        - name: Hendrik Lensch
+          affiliation: University of Tuebingen
+        - name: Changjian Li
+          affiliation: University of Edinburgh
+        - name: Chenxi Liu
+          affiliation: University of Victoria
+        - name: Marco Livesu
+          affiliation: CNR IMATI
+        - name: Ivan Lopes
+          affiliation: DisneyResearch|Studios
+        - name: Jorge Lopez-Moreno
+          affiliation: Universidad Rey Juan Carlos
+        - name: Ali Mahdavi-Amiri
+          affiliation: Simon Fraser University
+        - name: Sandra Malpica
+          affiliation: Universidad de Zaragoza
+        - name: Rafal Mantiuk
+          affiliation: University of Cambridge
+        - name: Maud Marchal
+          affiliation: Univ. Rennes, INSA, IRISA
+        - name: Julio Marco
+          affiliation: Universidad de Zaragoza
+        - name: Steve Marschner
+          affiliation: Cornell University
+        - name: Alessio Mazzucchelli
+          affiliation: Fondazione Bruno Kessler
+        - name: Abhimitra Meka
+          affiliation: Google
+        - name: Nicolas Mellado
+          affiliation: CNRS
+        - name: Pooran Memari
+          affiliation: LIX, CNRS, École Polytechnique, Inria, IP-Paris
+        - name: Elie Michel
+          affiliation: Adobe
+        - name: Zahra Montazeri
+          affiliation: University of Manchester
+        - name: Rahul Narain
+          affiliation: Indian Institute of Technology Delhi
+        - name: Junyong Noh
+          affiliation: KAIST
+        - name: Stefan Ohrhallinger
+          affiliation: TU Wien
+        - name: Ye Pan
+          affiliation: Shanghai Jiao Tong University
+        - name: Julian Panetta
+          affiliation: UC Davis
+        - name: Amal Dev Parakkat
+          affiliation: Télécom Paris, Institut Polytechnique de Paris
+        - name: Axel Paris
+          affiliation: Adobe
+        - name: Mathias Paulin
+          affiliation: Toulouse University
+        - name: Pieter Peers
+          affiliation: College of William & Mary
+        - name: Adrian Peñate-Sanchez
+          affiliation: Universidad de Las Palmas de Gran Canaria
+        - name: Nico Pietroni
+          affiliation: University of Technology Sydney
+        - name: Ruggero Pintus
+          affiliation: CRS4
+        - name: Jose Luis Ponton
+          affiliation: Max-Planck-Institut für Informatik
+        - name: Roi Poranne
+          affiliation: University of Haifa
+        - name: Anran Qi
+          affiliation: the University of Tokyo
+        - name: Peter Rautek
+          affiliation: KAUST
+        - name: Bo Ren
+          affiliation: Nankai University
+        - name: Christian Richardt
+          affiliation: Meta
+        - name: Marzia Riso
+          affiliation: Centre Inria d’Université Côte d’Azur
+        - name: Tobias Ritschel
+          affiliation: University College London
+        - name: Christian Rössl
+          affiliation: Otto von Guericke University Magdeburg
+        - name: Holly Rushmeier
+          affiliation: Yale University
+        - name: Dieter Schmalstieg
+          affiliation: University of Stuttgart
+        - name: Teseo Schneider
+          affiliation: university of victoria
+        - name: Camille Schreck
+          affiliation: INRIA
+        - name: Markus Schütz
+          affiliation: TU Wien
+        - name: Andrei Sharf
+          affiliation: Ben Gurion University of the Negev
+        - name: Nicholas Sharp
+          affiliation: NVIDIA & University of Washington
+        - name: I-Chao Shen
+          affiliation: The University of Tokyo
+        - name: Tamar Shinar
+          affiliation: University of California Riverside
+        - name: Gurprit Singh
+          affiliation: AMD
+        - name: Melina Skouras
+          affiliation: Inria – Université Grenoble Alpes
+        - name: Dmitriy Smirnov
+          affiliation: OpenAI
+        - name: Justin Solomon
+          affiliation: MIT
+        - name: Beatriz Sousa Santos
+          affiliation: University of Aveiro, Portugal
+        - name: Marc Stamminger
+          affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg
+        - name: Sebastian Starke
+          affiliation: Meta
+        - name: Shlomi Steinberg
+          affiliation: University of Waterloo
+        - name: Markus Steinberger
+          affiliation: Graz University of Technology, Huawei
+        - name: Tiancheng Sun
+          affiliation: Google Inc.
+        - name: Minhyuk Sung
+          affiliation: KAIST
+        - name: Christian Theobalt
+          affiliation: Max Planck Institute for Informatics
+        - name: Jean-Marc Thiery
+          affiliation: Adobe
+        - name: Bernhard Thomaszewski
+          affiliation: ETH Zurich
+        - name: Jonas Unger
+          affiliation: Linköping University
+        - name: Nicholas Vining
+          affiliation: NVIDIA; University of British Columbia
+        - name: Ingo Wald
+          affiliation: NVIDIA
+        - name: Peng-Shuai Wang
+          affiliation: Peking University
+        - name: Tuanfeng Wang
+          affiliation: Adobe
+        - name: Miao Wang
+          affiliation: Beihang University
+        - name: Chao Wang
+          affiliation: Peng Cheng Laboratory
+        - name: Rui Wang
+          affiliation: Zhejiang University
+        - name: Li-Yi Wei
+          affiliation: Adobe
+        - name: Sebastian Weiss
+          affiliation: Disney Research | Studios
+        - name: Rüdiger Westermann
+          affiliation: TUM
+        - name: Ruben Wiersma
+          affiliation: Adobe
+        - name: Tien-Tsin Wong
+          affiliation: Monash University
+        - name: Kai Xu
+          affiliation: Institute of AI for Industries, Chinese Academy of Sciences
+        - name: Xin Yang
+          affiliation: Dalian University of Technology
+        - name: Guandao Yang
+          affiliation: The University of Texas at Austin
+        - name: Yuting Ye
+          affiliation: Meta
+        - name: Ran Yi
+          affiliation: Shanghai Jiao Tong University
+        - name: Zerrin Yumak
+          affiliation: Utrecht University
+        - name: Meng Zhang
+          affiliation: Nanjing University of Science and Technology
+        - name: Jiayi
+          affiliation: Eris) Zhang (Massachusetts Institute of Technology
+        - name: Tong Zhang
+          affiliation: University of Chinese Academy of Sciences
+        - name: Shuang Zhao
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Xilong Zhou
+          affiliation: Max Planck Institute for Informatics
+        - name: Gaspard Zoss
+          affiliation: Google
+      organizing:
+        - name: Daniela Giorgi
+          affiliation: CNR-ISTI, Pisa
+          role: chair
+        - name: Paolo Cignoni
+          affiliation: CNR-ISTI, Pisa
+          role: chair

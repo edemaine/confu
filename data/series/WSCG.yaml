@@ -65,10 +65,43 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/wscg1996/wscg96.htm
         label: Conference record
+      - type: source
+        url: http://wscg.zcu.cz/wscg1996/wscg96.htm#com
+        label: Program committee
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+      program:
+        - name: Nadia Magnenat-Thalmann
+          role: chair
+        - name: Václav Skala
+          role: chair
+        - name: Brian Barsky
+        - name: Ken Brodlie
+        - name: Giulio Casciola
+        - name: Alan Chalmers
+        - name: Gordon Clapworthy
+        - name: Steve Cunningham
+        - name: John Day
+        - name: Dieter Fellner
+        - name: Andrej Ferko
+        - name: Martin Göbel
+        - name: Eduard Gröller
+        - name: Wolfgang Herzner
+        - name: Roger Hubbold
+        - name: Lars Kjelldahl
+        - name: Annie Luciani
+        - name: Alan Middleditch
+        - name: Vojtech Mockrzycki
+        - name: G. Scott Owen
+        - name: Derek Paddon
+        - name: Hans-Peter Seidel
+        - name: François Sillion
+        - name: Wolfgang Stürzlinger
+        - name: Danielle Tost
+        - name: Philip J. Willis
+        - name: Peter Wisskirchen
   1997:
     location: Plzeň, Czech Republic
     when:
@@ -113,10 +146,42 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/wscg1999/wscg99.htm
         label: Conference record
+      - type: source
+        url: http://wscg.zcu.cz/wscg1999/wscg_99_IPC.htm
+        label: Program committee
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+      program:
+        - name: P. Bergougnoux
+        - name: A. Chalmers
+        - name: J. Chen
+        - name: D. Fellner
+        - name: A. Ferko
+        - name: E. Gröller
+        - name: R. Hubbold
+        - name: A. Iones
+        - name: W.H. Jensen
+        - name: R. Klein
+        - name: V. Mockrzycki
+        - name: B. Peroche
+        - name: M. Pratt
+        - name: J. Rossignac
+        - name: M. Sbert
+        - name: H.-P. Seidel
+        - name: F. Sillion
+        - name: P. Slavík
+        - name: P. Slusallek
+        - name: J. Sochor
+        - name: W. Strasser
+        - name: W. Stürzlinger
+        - name: L. Szirmay-Kalos
+        - name: A. Tokuta
+        - name: P. Willis
+        - name: C. Wüthrich
+        - name: R. Yagel
+        - name: S. Yukita
   2000:
     title: 8th International Conference in Central Europe on Computer Graphics, Visualization and Interactive Digital Media
     deadlines:
@@ -256,6 +321,9 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/DL/wscg_DL.htm
         label: Proceedings archive
+      - type: source
+        url: http://wscg.zcu.cz/wscg2003/
+        label: Conference program
     counts:
       submissions:
         overall:
@@ -265,6 +333,9 @@ editions:
     committees:
       organizing:
         - name: Václav Skala
+      program:
+        - name: Václav Skala
+          role: chair
   2004:
     title: 12th International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     deadlines:
@@ -283,6 +354,9 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/wscg2004/IPC_2004.pdf
         label: Program committee
+      - type: source
+        url: http://wscg.zcu.cz/wscg2004/
+        label: Conference program
     counts:
       submissions:
         overall:
@@ -367,6 +441,9 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/WSCG2005/IPC_2005.pdf
         label: Program committee
+      - type: source
+        url: http://wscg.zcu.cz/wscg2005/
+        label: Conference program
     counts:
       submissions:
         overall:
@@ -468,6 +545,9 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/wscg2006/!IPC_2006.pdf
         label: Program committee
+      - type: source
+        url: http://wscg.zcu.cz/wscg2006/
+        label: Conference statistics and program chairs
     counts:
       submissions:
         overall:
@@ -569,6 +649,9 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/WSCG2007/!IPC_2007.pdf
         label: Program committee
+      - type: source
+        url: http://wscg.zcu.cz/wscg2007/
+        label: Conference statistics and program chairs
     committees:
       organizing:
         - name: Václav Skala
@@ -845,10 +928,17 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2012/!_WSCG2012-Communications-1.pdf
         label: Conference record
+      - type: cfp
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2012/1/
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2012-03-06
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2012/1/
+        deliverable: paper
   2013:
     location: Plzeň, Czech Republic
     links:
@@ -858,6 +948,8 @@ editions:
       - type: website
         url: https://dblp.org/db/conf/wscg/index.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2013/2/
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -865,6 +957,19 @@ editions:
     when:
       start: 2013-06-24
       end: 2013-06-27
+    deadlines:
+      - milestone: submission
+        at: 2013-03-15T13:00:00+00:00
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2013/2/
+        deliverable: paper
+      - milestone: submission
+        at: 2013-03-05T13:00:00+00:00
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2013/2/
+        deliverable: abstract
+      - milestone: submission
+        at: 2013-04-29T13:00:00+00:00
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2013/2/
+        deliverable: poster
   2014:
     location: Plzeň, Czech Republic
     links:
@@ -874,6 +979,8 @@ editions:
       - type: website
         url: https://av.dfki.de/2014/05/two-papers-accepted-at-the-wscg-2014-conference/
         label: Conference dates
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg01949.html
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -881,6 +988,14 @@ editions:
     when:
       start: 2014-06-02
       end: 2014-06-05
+    deadlines:
+      - milestone: submission
+        at: 2014-03-05
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01949.html
+        deliverable: paper
+      - milestone: notification
+        at: 2014-04-14
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01949.html
   2015:
     location: Plzeň, Czech Republic
     when:
@@ -893,10 +1008,20 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2015/CSRN-2501.pdf
         label: Conference record
+      - type: cfp
+        url: https://conferences.visionbib.com/2015/wscg-6-15-call.pdf
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2015-03-05
+        reference: https://conferences.visionbib.com/2015/wscg-6-15-call.pdf
+        deliverable: paper
+      - milestone: notification
+        at: 2015-04-14
+        reference: https://conferences.visionbib.com/2015/wscg-6-15-call.pdf
   2016:
     location: Plzeň, Czech Republic
     when:
@@ -909,10 +1034,25 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2016/!!_CSRN-2601.pdf
         label: Conference record
+      - type: source
+        url: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
+        label: Historical paper statistics
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    counts:
+      submissions:
+        overall:
+          submitted: 163
+          accepted: 93
+        acceptedAs:
+          full or journal papers: 20
+          short papers: 47
+          posters: 26
+        breakdown:
+          - label: Papers sent for review
+            count: 149
   2017:
     location: Plzeň, Czech Republic
     when:
@@ -925,10 +1065,46 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2017/!!_CSRN-2701.pdf
         label: Conference record
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg02331.html
+      - type: source
+        url: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
+        label: Historical paper statistics
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2017-02-20
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02331.html
+        deliverable: paper
+      - milestone: notification
+        at: 2017-03-31
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02331.html
+        status: tentative
+      - milestone: camera-ready
+        at: 2017-04-30
+        reference: https://sarielhp.org/research/CG/compgeom/msg02331.html
+        status: tentative
+      - milestone: submission-registration
+        at: 2017-02-10
+        reference: https://sarielhp.org/research/CG/compgeom/msg02331.html
+        status: tentative
+        deliverable: abstract
+        label: Recommended title and abstract registration
+    counts:
+      submissions:
+        overall:
+          submitted: 135
+          accepted: 100
+        acceptedAs:
+          full or journal papers: 34
+          short papers: 47
+          posters: 19
+        breakdown:
+          - label: Papers sent for review
+            count: 102
   2018:
     location: Plzeň, Czech Republic
     when:
@@ -941,10 +1117,38 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2018/!!_CSRN-2801.pdf
         label: Conference record
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg02472.html
+      - type: source
+        url: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
+        label: Historical paper statistics
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2018-01-30
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02472.html
+        deliverable: paper
+      - milestone: notification
+        at: 2018-03-30
+        reference: https://sarielhp.org/research/CG/compgeom/msg02472.html
+      - milestone: camera-ready
+        at: 2018-05-10
+        reference: https://sarielhp.org/research/CG/compgeom/msg02472.html
+    counts:
+      submissions:
+        overall:
+          submitted: 148
+          accepted: 60
+        acceptedAs:
+          full or journal papers: 24
+          short papers: 24
+          posters: 12
+        breakdown:
+          - label: Papers sent for review
+            count: 101
   2019:
     location: Plzeň, Czech Republic
     when:
@@ -957,10 +1161,35 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2019/!!_CSRN-2901.pdf
         label: Conference record
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg02672.html
+      - type: source
+        url: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
+        label: Historical paper statistics
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2019-03-10
+        reference: https://sarielhp.org/research/CG/compgeom/msg02672.html
+        deliverable: paper
+        previous:
+          - at: 2019-01-31
+            reason: extended
+    counts:
+      submissions:
+        overall:
+          submitted: 127
+          accepted: 49
+        acceptedAs:
+          full or journal papers: 38
+          short papers: 10
+          posters: 1
+        breakdown:
+          - label: Papers sent for review
+            count: 94
   2020:
     location: Online
     when:
@@ -979,10 +1208,38 @@ editions:
       - type: website
         url: https://www.wscg.cz/inpage/obnova/
         label: Conference archive
+      - type: cfp
+        url: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2020-02-28T21:00:00+00:00
+        reference: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
+        deliverable: paper
+        previous:
+          - at: 2020-01-31
+            reason: extended
+      - milestone: submission
+        at: 2020-01-31
+        reference: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
+        deliverable: proposal
+        label: Workshop and special session proposals
+        previous:
+          - at: 2019-12-10
+            reason: extended
+      - milestone: notification
+        at: 2020-04-16
+        reference: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
+      - milestone: camera-ready
+        at: 2020-05-04
+        reference: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
+      - milestone: registration
+        at: 2020-05-10
+        reference: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
+        tier: early
   2021:
     location: Online
     when:
@@ -1014,10 +1271,22 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2022/2022-CSRN-3201.pdf
         label: Conference record
+      - type: cfp
+        url: https://www.infovis.org/archives/list/infovis%40infovis.org/2021/11/
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2022-02-28
+        reference: https://www.infovis.org/archives/list/infovis%40infovis.org/2021/11/
+        deliverable: paper
+      - milestone: submission
+        at: 2022-01-10
+        reference: https://www.infovis.org/archives/list/infovis%40infovis.org/2021/11/
+        deliverable: proposal
+        label: Special session proposals
   2023:
     location: Plzeň, Czech Republic
     when:
@@ -1030,10 +1299,22 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2023/!_2023-CSRN-3301.pdf
         label: Conference record
+      - type: cfp
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/latest?count=25&page=17
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2023-02-28
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/latest?count=25&page=17
+        deliverable: paper
+      - milestone: submission
+        at: 2023-01-10
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/latest?count=25&page=17
+        deliverable: proposal
+        label: Special session proposals
   2024:
     location: Plzeň, Czech Republic
     when:
@@ -1046,10 +1327,17 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2024/2024-CSRN-3401.pdf
         label: Conference record
+      - type: cfp
+        url: https://lists.iccsa.org/hyperkitty/list/computational.science%40lists.iccsa.org/2024/2/
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2024-03-28
+        reference: https://lists.iccsa.org/hyperkitty/list/computational.science%40lists.iccsa.org/2024/2/
+        deliverable: paper
   2025:
     location: Plzeň, Czech Republic
     when:
@@ -1062,10 +1350,17 @@ editions:
       - type: proceedings
         url: http://wscg.zcu.cz/WSCG2025/2025-CSRN-3501.pdf
         label: Conference record
+      - type: cfp
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2025/2/
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2025-03-17
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2025/2/
+        deliverable: paper
   2026:
     location: Plzeň, Czech Republic
     when:
@@ -1081,10 +1376,26 @@ editions:
       - type: website
         url: https://10times.com/graphics-visualization-conference
         label: Conference dates
+      - type: cfp
+        url: https://lists.iccsa.org/hyperkitty/list/computational.science%40lists.iccsa.org/latest?count=50
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2026-02-28
+        reference: https://lists.iccsa.org/hyperkitty/list/computational.science%40lists.iccsa.org/latest?count=50
+        deliverable: paper
+      - milestone: submission
+        at: 2026-03-15
+        reference: https://lists.iccsa.org/hyperkitty/list/computational.science%40lists.iccsa.org/latest?count=50
+        deliverable: poster
+      - milestone: submission
+        at: 2026-01-10
+        reference: https://lists.iccsa.org/hyperkitty/list/computational.science%40lists.iccsa.org/latest?count=50
+        deliverable: proposal
+        label: Special session proposals
   2027:
     location: Plzeň, Czech Republic
     when:

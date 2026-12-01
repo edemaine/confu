@@ -1,0 +1,631 @@
+id: GRIVAPP
+acronym: GRIVAPP
+title: International Conference on Computer Graphics, Interaction and Visualization Theory and Applications
+topics:
+  - graphics
+  - hci
+notes:
+  - Established in 2026 by the merger of GRAPP, IVAPP, and HUCAPP.
+links:
+  - type: website
+    url: https://grivapp.scitevents.org/
+    label: Series website
+  - type: source
+    url: https://visigrapp.scitevents.org/home.aspx
+    label: Organizer’s merger announcement
+editions:
+  2026:
+    location: Marbella, Spain
+    when:
+      start: 2026-03-09
+      end: 2026-03-11
+    links:
+      - type: proceedings
+        url: https://grivapp.scitevents.org/BooksPublished.aspx
+        label: Proceedings archive
+      - type: cfp
+        url: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        label: Important dates
+      - type: source
+        url: https://grivapp.scitevents.org/ProgramCommittee.aspx?y=2026
+        label: Program committee
+      - type: cfp
+        url: https://grivapp.scitevents.org/CallForPapers.aspx?y=2026
+    relationships:
+      - type: concurrent-with
+        series: VISAPP
+        edition: 2026
+    deadlines:
+      - milestone: submission
+        at: 2025-10-22T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2025-12-04T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2025-12-19T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2025-12-19T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2025-11-20T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2025-12-19T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2026-01-13T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2026-01-13T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2025-12-16T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2026-01-15T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2026-01-22T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2026-01-22T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2025-10-29T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2025-10-29T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: submission
+        at: 2026-01-23T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2026-01-23T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2026-01-23T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2025-12-17T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2026-01-14T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2026-01-22T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2026-01-22T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2026
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Daniel Meneveaux
+          role: chair
+        - name: Francisco Abad
+        - name: Alfie Abdul-Rahman
+        - name: Marco Agus
+        - name: Naveed Ahmed
+        - name: Salah Uddin Ahmed
+        - name: Ergun Akleman
+        - name: Rémi Allègre
+        - name: Nuno Almeida
+        - name: Christopher Andrews
+        - name: Rui Antunes
+        - name: Lisa Sobierajski Avila
+        - name: George Baciu
+        - name: Vladimir Batagelj
+        - name: Fevzi Belli
+        - name: Jan Bender
+        - name: Maximino Bessa
+        - name: Laura-Bianca Bilius
+        - name: Josep Blat
+        - name: David Borland
+        - name: André Luiz Brandão
+        - name: Michael Burch
+        - name: Giuseppe Caggianese
+        - name: Valentín Cardeñoso Payo
+        - name: Maria Beatriz Carmo
+        - name: Antonio Chica
+        - name: Yongwan Chun
+        - name: Teodor Petre Cioaca
+        - name: Cesar Collazos
+        - name: Nicolas Courilleau
+        - name: Steven Cutchin
+        - name: Dragan Cvetkovic
+        - name: Damon Daylamani-Zad
+        - name: Vincenzo Deufemia
+        - name: Paulo Dias
+        - name: John Dingliana
+        - name: Hugo Alexandre Dantas do Nascimento
+        - name: Michael Doggett
+        - name: Georgios Dounias
+        - name: Achim Ebert
+        - name: Danilo Medeiros Eler
+        - name: Thomas C Eskridge
+        - name: Micaela Esteves
+        - name: Vania V. Estrela
+        - name: Shiaofen Fang
+        - name: Pierre-Alain Fayolle
+        - name: Andrew Feng
+        - name: Jie Feng
+        - name: Maria Cristina Ferreira de Oliveira
+        - name: Ioannis Fudos
+        - name: Silvia Gabrielli
+        - name: Davide Gadia
+        - name: Samir Garbaya
+        - name: Ignacio García-Fernández
+        - name: Krzysztof Gdawiec
+        - name: Enrico Gobbetti
+        - name: Abel Gomes
+        - name: Alexandrino Gonçalves
+        - name: Dorian Gorgan
+        - name: Prashant Goswami
+        - name: Damiand Guillaume
+        - name: Maki Habib
+        - name: James Hahn
+        - name: Rüdiger Heimgärtner
+        - name: Andreas Hinderks
+        - name: Sébastien Horna
+        - name: Jie Hua
+        - name: Andres Iglesias
+        - name: Jean-Pierre Jessel
+        - name: Xiaogang Jin
+        - name: Mark W. Jones
+        - name: Chris Joslin
+        - name: Reyes Juárez-Ramírez
+        - name: Ilir Jusufi
+        - name: Bijaya B Karki
+        - name: Chutisant Kerdvibulvech
+        - name: Scott King
+        - name: Jörn Kohlhammer
+        - name: Josef Kohout
+        - name: David Koop
+        - name: Maciej Kot
+        - name: Yun Li Lee
+        - name: Chien-Sing Lee
+        - name: Wolfgang Leister
+        - name: Qingde Li
+        - name: Fotis Liarokapis
+        - name: Tze Wei Liew
+        - name: I-Chen Lin
+        - name: Youquan Liu
+        - name: Antonio Lopes Lopes Apolinario Jr
+        - name: Laurent Lucas
+        - name: Flamina Luccio
+        - name: José Antonio Macías Iglesias
+        - name: Claus B. Madsen
+        - name: Luis Gonzaga Magalhães
+        - name: Stephen Mann
+        - name: Ricardo Marques
+        - name: Ricardo Marroquim
+        - name: Stuart Marshall
+        - name: Rafael M. Martins
+        - name: Fabio Marton
+        - name: Krešimir Matkovic
+        - name: Nelson Max
+        - name: Miguel Melo
+        - name: Daniel Mendes
+        - name: Daniel Mestre
+        - name: Joachim Meyer
+        - name: Alexandre Meyer
+        - name: Kazuo Misue
+        - name: Scott A. Mitchell
+        - name: Ana I Molina
+        - name: Ricardo Nakamura
+        - name: Kawa Nazemi
+        - name: Timothy Newman
+        - name: Ovidiu Noran
+        - name: Max North
+        - name: Marc Olano
+        - name: Afonso Paiva
+        - name: Georgios Papaioannou
+        - name: Jinah Park
+        - name: Sumanta Pattanaik
+        - name: Shahram Payandeh
+        - name: João Pereira
+        - name: Christopher Edward Peters
+        - name: Ruggero Pintus
+        - name: Margit Pohl
+        - name: Paulo Pombinho
+        - name: Otniel Portillo-Rodriguez
+        - name: Yannick Prié
+        - name: Anna Puig
+        - name: Dorina Rajanen
+        - name: Guido Reina
+        - name: Maria Riveiro
+        - name: Juan Roberto Jiménez
+        - name: Tânia Rocha
+        - name: Nuno Rodrigues
+        - name: Inmaculada Rodríguez
+        - name: Holly Rushmeier
+        - name: Filip Sadlo
+        - name: Hideo Saito
+        - name: Beatriz Sousa Santos
+        - name: Tobias Schreck
+        - name: Trenton Schulz
+        - name: Rafael J. Segura
+        - name: Priti Sehgal
+        - name: Gabriel Gonzalez Serna
+        - name: Deborah Silver
+        - name: Fabio Solari
+        - name: Tania Stathaki
+        - name: Mihai-Sorin Stupariu
+        - name: Veronica Sundstedt
+        - name: Yasufumi Takama
+        - name: Daniel Thalmann
+        - name: Christian Tominski
+        - name: Paolo Tripicchio
+        - name: Giuseppe Turini
+        - name: Torsten Ullrich
+        - name: Carlos Urbano
+        - name: Andreas Alexandros Vasilakis
+        - name: Gilles Venturini
+        - name: Gregg Vesonder
+        - name: Gunther Heinz Weber
+        - name: Marcus Winter
+        - name: Enes Yigitbas
+        - name: Florence Zara
+        - name: Maria van Zeller
+  2027:
+    location: Valletta, Malta
+    when:
+      start: 2027-02-26
+      end: 2027-02-28
+    links:
+      - type: proceedings
+        url: https://grivapp.scitevents.org/BooksPublished.aspx
+        label: Proceedings archive
+      - type: cfp
+        url: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        label: Important dates
+      - type: source
+        url: https://grivapp.scitevents.org/ProgramCommittee.aspx?y=2027
+        label: Program committee
+      - type: website
+        url: https://grivapp.scitevents.org/
+    relationships:
+      - type: concurrent-with
+        series: VISAPP
+        edition: 2027
+    deadlines:
+      - milestone: submission
+        at: 2026-09-29T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: paper
+        id: regular-submission
+        label: Regular papers
+      - milestone: notification
+        at: 2026-11-13T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: regular-notification
+        label: Regular papers
+      - milestone: camera-ready
+        at: 2026-11-27T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: regular-camera-ready
+        label: Regular papers
+      - milestone: registration
+        at: 2026-11-27T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: regular-registration
+        tier: regular
+        label: Regular papers author registration
+      - milestone: submission
+        at: 2026-10-29T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: paper
+        id: position-submission
+        label: Position papers and second-round regular papers
+      - milestone: notification
+        at: 2026-12-04T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: position-notification
+        label: Position papers and second-round regular papers
+      - milestone: camera-ready
+        at: 2026-12-18T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: position-camera-ready
+        label: Position papers and second-round regular papers
+      - milestone: registration
+        at: 2026-12-18T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: position-registration
+        tier: regular
+        label: Position papers and second-round regular papers author registration
+      - milestone: submission
+        at: 2026-11-29T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: paper
+        id: late-submission
+        label: Late-breaking papers
+      - milestone: notification
+        at: 2026-12-18T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: late-notification
+        label: Late-breaking papers
+      - milestone: camera-ready
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: late-camera-ready
+        label: Late-breaking papers
+      - milestone: registration
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: late-registration
+        tier: regular
+        label: Late-breaking papers author registration
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: workshop-submission
+        label: Workshop proposals
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: special-submission
+        label: Special session proposals
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: tutorial-submission
+        label: Tutorial proposals
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: demo-submission
+        label: Demo proposals
+      - milestone: submission
+        at: 2026-10-02T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: proposal
+        id: panel-submission
+        label: Panel proposals
+      - milestone: submission
+        at: 2026-12-03T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        deliverable: abstract
+        id: abstracts-submission
+        label: Abstracts
+      - milestone: notification
+        at: 2026-12-21T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: abstracts-notification
+        label: Abstracts
+      - milestone: camera-ready
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: abstracts-camera-ready
+        label: Abstracts
+      - milestone: registration
+        at: 2027-01-08T23:59:00-12:00
+        reference: https://grivapp.scitevents.org/ImportantDates.aspx?y=2027
+        id: abstracts-registration
+        tier: regular
+        label: Abstracts author registration
+    committees:
+      program:
+        - name: Thomas Bashford-Rogers
+          role: chair
+        - name: Francisco Abad
+        - name: Nicoletta Adamo-Villani
+        - name: Marco Agus
+        - name: Naveed Ahmed
+        - name: Wolfgang Aigner
+        - name: Emel Aktas
+        - name: Rémi Allègre
+        - name: Nuno Almeida
+        - name: Flora Amato
+        - name: Christopher Andrews
+        - name: Rui Antunes
+        - name: Lisa Sobierajski Avila
+        - name: George Baciu
+        - name: Mary Barreto
+        - name: Vladimir Batagelj
+        - name: Jan Bender
+        - name: Maximino Bessa
+        - name: Laura-Bianca Bilius
+        - name: Ayan Biswas
+        - name: Monica Bordegoni
+        - name: Michael Burch
+        - name: Giuseppe Caggianese
+        - name: Tolga Capin
+        - name: Maria Beatriz Carmo
+        - name: John W. Castro
+        - name: Stuart Charters
+        - name: Antonio Chica
+        - name: Yongwan Chun
+        - name: Teodor Petre Cioaca
+        - name: Cesar Collazos
+        - name: Nicolas Courilleau
+        - name: Steven Cutchin
+        - name: Dragan Cvetkovic
+        - name: Damon Daylamani-Zad
+        - name: Vincenzo Deufemia
+        - name: Fabian Di Fiore
+        - name: Paulo Dias
+        - name: John Dingliana
+        - name: Hugo Alexandre Dantas do Nascimento
+        - name: Georgios Dounias
+        - name: Achim Ebert
+        - name: Danilo Medeiros Eler
+        - name: Ugo Erra
+        - name: Thomas C Eskridge
+        - name: Micaela Esteves
+        - name: Vania V. Estrela
+        - name: Pierre-Alain Fayolle
+        - name: Jie Feng
+        - name: Andrew Feng
+        - name: Maria Cristina Ferreira de Oliveira
+        - name: Morten Fjeld
+        - name: Carla Freitas
+        - name: Ioannis Fudos
+        - name: Kaori Fujinami
+        - name: Giovanni Fulantelli
+        - name: Silvia Gabrielli
+        - name: Davide Gadia
+        - name: Ignacio García-Fernández
+        - name: Enrico Gobbetti
+        - name: Abel Gomes
+        - name: Alexandrino Gonçalves
+        - name: Dorian Gorgan
+        - name: Prashant Goswami
+        - name: Laurent Grisoni
+        - name: Zeynep H. Gümüs
+        - name: Maki Habib
+        - name: Rüdiger Heimgärtner
+        - name: Andreas Hinderks
+        - name: Jie Hua
+        - name: Andres Iglesias
+        - name: Takayuki Itoh
+        - name: Jean-Pierre Jessel
+        - name: Xiaogang Jin
+        - name: Mark W. Jones
+        - name: M.-Carmen Juan
+        - name: Reyes Juárez-Ramírez
+        - name: Ilir Jusufi
+        - name: Katerina Kabassi
+        - name: Bijaya B Karki
+        - name: Chutisant Kerdvibulvech
+        - name: Scott King
+        - name: Jörn Kohlhammer
+        - name: Josef Kohout
+        - name: David Koop
+        - name: Maciej Kot
+        - name: Jens Kruger
+        - name: Chien-Sing Lee
+        - name: Wolfgang Leister
+        - name: Qingde Li
+        - name: Fotis Liarokapis
+        - name: Tze Wei Liew
+        - name: Youquan Liu
+        - name: Antonio Lopes Lopes Apolinario Jr
+        - name: Laurent Lucas
+        - name: Flamina Luccio
+        - name: José Antonio Macías Iglesias
+        - name: Claus B. Madsen
+        - name: Luis Gonzaga Magalhães
+        - name: Marco Manca
+        - name: Ricardo Marques
+        - name: Ricardo Marroquim
+        - name: Fabio Marton
+        - name: Krešimir Matkovic
+        - name: Nelson Max
+        - name: Miguel Melo
+        - name: Bob-Antoine Jerry Menelas
+        - name: Joachim Meyer
+        - name: Alexandre Meyer
+        - name: Silvia Miksch
+        - name: Kenneth Moreland
+        - name: Vincenzo Moscato
+        - name: Ricardo Nakamura
+        - name: Kawa Nazemi
+        - name: Timothy Newman
+        - name: Ovidiu Noran
+        - name: Max North
+        - name: Marc Olano
+        - name: Afonso Paiva
+        - name: Georgios Papaioannou
+        - name: Jinah Park
+        - name: Sumanta Pattanaik
+        - name: Shahram Payandeh
+        - name: João Pereira
+        - name: Christopher Edward Peters
+        - name: Ruggero Pintus
+        - name: Margit Pohl
+        - name: Paulo Pombinho
+        - name: Otniel Portillo-Rodriguez
+        - name: Yannick Prié
+        - name: Anna Puig
+        - name: Guido Reina
+        - name: Juan Roberto Jiménez
+        - name: Tânia Rocha
+        - name: Nuno Rodrigues
+        - name: Inmaculada Rodríguez
+        - name: Luciana Alvim Santos Romani
+        - name: Juha Röning
+        - name: Holly Rushmeier
+        - name: Filip Sadlo
+        - name: Andrea Sanna
+        - name: Rafael J. Segura
+        - name: Priti Sehgal
+        - name: Gabriel Gonzalez Serna
+        - name: Fabio Solari
+        - name: Tania Stathaki
+        - name: Mihai-Sorin Stupariu
+        - name: Veronica Sundstedt
+        - name: Yasufumi Takama
+        - name: Daniel Thalmann
+        - name: Giuseppe Turini
+        - name: Torsten Ullrich
+        - name: Carlos Urbano
+        - name: Andreas Alexandros Vasilakis
+        - name: Gilles Venturini
+        - name: Gregg Vesonder
+        - name: Rudiger Westermann
+        - name: Marcus Winter
+        - name: Hongji Yang
+        - name: Enes Yigitbas
+        - name: Florence Zara
+        - name: Maria van Zeller
+        - name: Elmira Zohrevandi

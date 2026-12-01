@@ -81,6 +81,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/800248
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 5th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -88,6 +91,11 @@ editions:
           role: chair
       organizing:
         - name: S. H. Chasen
+    counts:
+      submissions:
+        overall:
+          submitted: 120
+          accepted: 64
   1979:
     location: Chicago, Illinois, USA
     when:
@@ -99,11 +107,19 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/800249
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 6th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
         - name: Bary W. Pollack
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 110
+          accepted: 43
   1980:
     location: Seattle, Washington, USA
     when:
@@ -115,6 +131,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/800250
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 7th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -123,6 +142,11 @@ editions:
       organizing:
         - name: Robert A. Ellis
         - name: Harvey Z. Kriloff
+    counts:
+      submissions:
+        overall:
+          submitted: 140
+          accepted: 52
   1981:
     location: Dallas, Texas, USA
     when:
@@ -134,6 +158,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/800224
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 8th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -142,6 +169,11 @@ editions:
       organizing:
         - name: Doug Green
         - name: Anthony P. Lucido
+    counts:
+      submissions:
+        overall:
+          submitted: 132
+          accepted: 38
   1982:
     location: Boston, Massachusetts, USA
     when:
@@ -153,10 +185,18 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/800064
+      - type: source
+        url: https://ohiostate.pressbooks.pub/app/uploads/sites/45/2017/09/ginsberg-maxwell-abstract.pdf#page=22
+        label: ACM SIGGRAPH newsletter
     title: 9th International Conference on Computer Graphics and Interactive Techniques
     committees:
       organizing:
         - name: Elaine L. Sonderegger
+    counts:
+      submissions:
+        breakdown:
+          - label: Technical papers published in the proceedings
+            count: 30
   1983:
     location: Detroit, Michigan, USA
     when:
@@ -168,11 +208,19 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/800059
+      - type: source
+        url: https://ohiostate.pressbooks.pub/app/uploads/sites/45/2017/09/ginsberg-maxwell-abstract.pdf#page=22
+        label: ACM SIGGRAPH newsletter
     title: 10th International Conference on Computer Graphics and Interactive Techniques
     committees:
       organizing:
         - name: John C. Beatty
         - name: Kellogg S. Booth
+    counts:
+      submissions:
+        breakdown:
+          - label: Technical papers published in the proceedings
+            count: 34
   1984:
     location: Minneapolis, Minnesota, USA
     when:
@@ -184,6 +232,12 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/800031
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
+      - type: cfp
+        url: https://ohiostate.pressbooks.pub/app/uploads/sites/45/2017/09/ginsberg-maxwell-abstract.pdf#page=22
+        label: ACM SIGGRAPH call for participation
     title: 11th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -192,6 +246,22 @@ editions:
       organizing:
         - name: Richard M. Mueller
         - name: Richard A. Weinberg
+    counts:
+      submissions:
+        overall:
+          submitted: 118
+          accepted: 41
+    deadlines:
+      - milestone: submission
+        at: 1984-01-09
+        reference: https://history.siggraph.org/wp-content/uploads/2026/01/1983-SIGGRAPH-Final-Program.pdf#page=187
+        deliverable: paper
+      - milestone: notification
+        at: 1984-03-19
+        reference: https://ohiostate.pressbooks.pub/app/uploads/sites/45/2017/09/ginsberg-maxwell-abstract.pdf#page=22
+      - milestone: camera-ready
+        at: 1984-04-30
+        reference: https://ohiostate.pressbooks.pub/app/uploads/sites/45/2017/09/ginsberg-maxwell-abstract.pdf#page=22
   1985:
     location: San Francisco, California, USA
     when:
@@ -203,6 +273,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/325334
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 12th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -211,6 +284,11 @@ editions:
       organizing:
         - name: Pat Cole
         - name: Robert L. Heilman
+    counts:
+      submissions:
+        overall:
+          submitted: 175
+          accepted: 35
   1986:
     location: Dallas, Texas, USA
     when:
@@ -238,6 +316,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/37401
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 14th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -246,6 +327,11 @@ editions:
       organizing:
         - name: James J. Thomas
         - name: Robert J. Young
+    counts:
+      submissions:
+        overall:
+          submitted: 140
+          accepted: 33
   1988:
     location: Atlanta, Georgia, USA
     when:
@@ -257,11 +343,19 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/54852
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 15th International Conference on Computer Graphics and Interactive Techniques
     committees:
       organizing:
         - name: Andrew C. Goodrich
         - name: Adele Newton
+    counts:
+      submissions:
+        overall:
+          submitted: 161
+          accepted: 34
   1989:
     location: Boston, Massachusetts, USA
     when:
@@ -273,6 +367,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/74333
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 16th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -281,6 +378,11 @@ editions:
       organizing:
         - name: Branko J. Gerovac
         - name: Christopher F. Herot
+    counts:
+      submissions:
+        overall:
+          submitted: 190
+          accepted: 38
   1990:
     location: Dallas, Texas, USA
     when:
@@ -292,6 +394,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/97879
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 17th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -300,6 +405,11 @@ editions:
       organizing:
         - name: David D. Loendorf
         - name: Jacqueline M. Wollner
+    counts:
+      submissions:
+        overall:
+          submitted: 210
+          accepted: 43
   1991:
     location: Las Vegas, Nevada, USA
     when:
@@ -330,6 +440,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/133994
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 19th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -337,6 +450,11 @@ editions:
           role: chair
       organizing:
         - name: Maxine D. Brown
+    counts:
+      submissions:
+        overall:
+          submitted: 213
+          accepted: 45
   1993:
     location: Anaheim, California, USA
     when:
@@ -348,6 +466,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/166117
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 20th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -356,6 +477,11 @@ editions:
       organizing:
         - name: Robert (Bob) L. Judd
         - name: Mark Resch
+    counts:
+      submissions:
+        overall:
+          submitted: 225
+          accepted: 46
   1994:
     location: Orlando, Florida, USA
     when:
@@ -367,6 +493,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/192161
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 21st International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -374,6 +503,11 @@ editions:
           role: chair
       organizing:
         - name: Dino Schweitzer
+    counts:
+      submissions:
+        overall:
+          submitted: 242
+          accepted: 57
   1995:
     location: Los Angeles, California, USA
     when:
@@ -387,6 +521,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/218380
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 22nd International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -395,6 +532,11 @@ editions:
       organizing:
         - name: Brian Herzog
         - name: Peter Meechan
+    counts:
+      submissions:
+        overall:
+          submitted: 257
+          accepted: 56
   1996:
     location: New Orleans, Louisiana, USA
     when:
@@ -408,6 +550,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/237170
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 23rd International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -415,6 +560,11 @@ editions:
           role: chair
       organizing:
         - name: John M. Fujii
+    counts:
+      submissions:
+        overall:
+          submitted: 247
+          accepted: 52
   1997:
     location: Los Angeles, California, USA
     when:
@@ -428,6 +578,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.5555/258734
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 24th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -435,6 +588,11 @@ editions:
           role: chair
       organizing:
         - name: G. Scott Owen
+    counts:
+      submissions:
+        overall:
+          submitted: 265
+          accepted: 48
   1998:
     location: Orlando, Florida, USA
     when:
@@ -448,6 +606,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/280814
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 25th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -455,6 +616,11 @@ editions:
           role: chair
       organizing:
         - name: Walt Bransford
+    counts:
+      submissions:
+        overall:
+          submitted: 303
+          accepted: 45
   1999:
     title: 26th International Conference on Computer Graphics and Interactive Techniques
     when:
@@ -469,12 +635,20 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.5555/311535
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     committees:
       program:
         - name: Alyn P. Rockwood
           role: chair
       organizing:
         - name: Warren N. Waggenspack Jr.
+    counts:
+      submissions:
+        overall:
+          submitted: 320
+          accepted: 52
   2000:
     title: 27th International Conference on Computer Graphics and Interactive Techniques
     deadlines:
@@ -492,12 +666,20 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.5555/344779
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     committees:
       program:
         - name: Kurt Akeley
           role: chair
       organizing:
         - name: Jackie White
+    counts:
+      submissions:
+        overall:
+          submitted: 304
+          accepted: 59
   2001:
     location: Los Angeles, California, USA
     when:
@@ -511,6 +693,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/383259
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 28th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -518,6 +703,11 @@ editions:
           role: chair
       organizing:
         - name: Lynn Pocock-Williams
+    counts:
+      submissions:
+        overall:
+          submitted: 300
+          accepted: 65
   2002:
     location: San Antonio, Texas, USA
     when:
@@ -529,6 +719,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/566570
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 29th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -536,6 +729,11 @@ editions:
           role: chair
       organizing:
         - name: Tom Appolloni
+    counts:
+      submissions:
+        overall:
+          submitted: 358
+          accepted: 67
   2003:
     title: 30th International Conference on Computer Graphics and Interactive Techniques
     deadlines:
@@ -552,12 +750,20 @@ editions:
       - type: website
         url: https://history.siggraph.org/conference/siggraph-2003-30th-annual-conference-on-computer-graphics-and-interactive-techniques/
         label: Conference archive
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     committees:
       program:
         - name: Jessica K. Hodgins
           role: chair
       organizing:
         - name: Alyn P. Rockwood
+    counts:
+      submissions:
+        overall:
+          submitted: 424
+          accepted: 81
   2004:
     location: Los Angeles, California, USA
     when:
@@ -570,6 +776,9 @@ editions:
       - type: website
         url: https://erikdemaine.org/papers/Refolding_SIGGRAPH2004/
         label: Example technical sketch
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 31st International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -577,6 +786,11 @@ editions:
           role: chair
       organizing:
         - name: Dena Slothower DeBry
+    counts:
+      submissions:
+        overall:
+          submitted: 478
+          accepted: 83
   2005:
     location: Los Angeles, California, USA
     when:
@@ -588,6 +802,9 @@ editions:
       - type: website
         url: https://history.siggraph.org/conference/siggraph-2005-32nd-annual-conference-on-computer-graphics-and-interactive-techniques/
         label: Conference archive
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 32nd International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -595,6 +812,11 @@ editions:
           role: chair
       organizing:
         - name: James L. Mohler
+    counts:
+      submissions:
+        overall:
+          submitted: 461
+          accepted: 98
   2006:
     location: Boston, Massachusetts, USA
     when:
@@ -606,6 +828,9 @@ editions:
       - type: website
         url: https://history.siggraph.org/conference/siggraph-2006-33rd-annual-conference-on-computer-graphics-and-interactive-techniques/
         label: Conference archive
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 33rd International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -613,6 +838,11 @@ editions:
           role: chair
       organizing:
         - name: John C. Finnegan
+    counts:
+      submissions:
+        overall:
+          submitted: 474
+          accepted: 86
   2007:
     location: San Diego, California, USA
     when:
@@ -622,6 +852,9 @@ editions:
       - type: website
         url: https://history.siggraph.org/conference/siggraph-2007-34th-annual-conference-on-computer-graphics-and-interactive-techniques/
         label: Conference archive
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 34th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -629,6 +862,11 @@ editions:
           role: chair
       organizing:
         - name: Joe Marks
+    counts:
+      submissions:
+        overall:
+          submitted: 455
+          accepted: 108
   2008:
     location: Los Angeles, California, USA
     when:
@@ -638,6 +876,9 @@ editions:
       - type: website
         url: https://history.siggraph.org/conference/siggraph-2008-35th-annual-conference-on-computer-graphics-and-interactive-techniques/
         label: Conference archive
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 35th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -645,6 +886,11 @@ editions:
           role: chair
       organizing:
         - name: Jacquelyn A. Martino
+    counts:
+      submissions:
+        overall:
+          submitted: 518
+          accepted: 90
   2009:
     location: New Orleans, Louisiana, USA
     when:
@@ -659,6 +905,9 @@ editions:
       - type: website
         url: https://doi.org/10.1145/1576246
         label: Technical papers statistics
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 36th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -682,6 +931,9 @@ editions:
       - type: website
         url: https://history.siggraph.org/conference/siggraph-2010-37th-annual-conference-on-computer-graphics-and-interactive-techniques/
         label: Conference archive
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 37th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -689,6 +941,11 @@ editions:
           role: chair
       organizing:
         - name: Terrence Masson
+    counts:
+      submissions:
+        overall:
+          submitted: 390
+          accepted: 103
   2011:
     location: Vancouver, British Columbia, Canada
     when:
@@ -700,6 +957,9 @@ editions:
       - type: website
         url: https://history.siggraph.org/conference/siggraph-2011-38th-annual-conference-on-computer-graphics-and-interactive-techniques/
         label: Conference archive
+      - type: source
+        url: https://dl.acm.org/doi/10.1145/344779#acceptance-rates
+        label: ACM historical acceptance statistics
     title: 38th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -707,6 +967,11 @@ editions:
           role: chair
       organizing:
         - name: Peter Braccio
+    counts:
+      submissions:
+        overall:
+          submitted: 432
+          accepted: 82
   2012:
     location: Los Angeles, California, USA
     when:
@@ -850,6 +1115,9 @@ editions:
       - type: website
         url: https://history.siggraph.org/conference/siggraph-2018-45th-annual-conference-on-computer-graphics-and-interactive-techniques/
         label: Conference archive
+      - type: source
+        url: https://www.cs.columbia.edu/cg/wetcloth/frontmatter.pdf
+        label: Technical papers preface
     title: 45th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -857,6 +1125,11 @@ editions:
           role: chair
       organizing:
         - name: Roy C. Anthony
+    counts:
+      submissions:
+        overall:
+          submitted: 464
+          accepted: 128
   2019:
     location: Los Angeles, California, USA
     when:
@@ -920,6 +1193,12 @@ editions:
       submissions:
         overall:
           submitted: 444
+    deadlines:
+      - milestone: registration
+        at: 2021-10-18
+        reference: https://www.siggraph.org/wp-content/uploads/2023/02/ACM-SIGGRAPH-Annual-Report-2021_2022.pdf#page=6
+        tier: regular
+        label: Last day to register for online access
   2022:
     location: Vancouver, British Columbia, Canada
     when:
@@ -934,6 +1213,9 @@ editions:
       - type: website
         url: https://www.siggraph.org/wp-content/uploads/2023/02/ACM-SIGGRAPH-Annual-Report-2021_2022.pdf
         label: Technical papers statistics
+      - type: source
+        url: https://www.siggraph.org/wp-content/uploads/2023/02/ACM-SIGGRAPH-Annual-Report-2021_2022.pdf#page=5
+        label: ACM SIGGRAPH annual report
     title: 49th International Conference on Computer Graphics and Interactive Techniques
     committees:
       program:
@@ -954,11 +1236,42 @@ editions:
       - milestone: camera-ready
         at: 2022-05-03T22:00:00Z
         reference: https://s2022.siggraph.org/program/technical-papers/
+      - milestone: notification
+        at: 2022-03-06T22:00:00+00:00
+        reference: https://s2022.siggraph.org/program/technical-papers/
+        id: reviews
+        label: Reviews available
+      - milestone: submission
+        at: 2022-03-11T22:00:00+00:00
+        reference: https://s2022.siggraph.org/program/technical-papers/
+        id: rebuttal
+        label: Author rebuttal
+        deliverable: rebuttal
+      - milestone: submission
+        at: 2022-04-26T22:00:00+00:00
+        reference: https://s2022.siggraph.org/program/technical-papers/
+        id: revision
+        label: Revised paper for final review
+        deliverable: revision
+      - milestone: submission
+        at: 2022-06-06T22:00:00+00:00
+        reference: https://s2022.siggraph.org/program/technical-papers/
+        id: fast-forward
+        label: Papers Fast Forward video
+        deliverable: video
     counts:
       submissions:
         overall:
           submitted: 610
           accepted: 194
+        acceptedAs:
+          Journal papers: 133
+          Conference papers: 61
+        by-track:
+          Journal-only submissions:
+            submitted: 257
+          Dual-track submissions:
+            submitted: 353
     notes:
       - The 194 accepted submissions comprised 133 journal articles and 61 conference papers.
   2023:
@@ -969,6 +1282,12 @@ editions:
     links:
       - type: website
         url: https://s2023.siggraph.org/
+      - type: source
+        url: https://s2023.siggraph.org/technical-papers-committee/index.html
+        label: Technical papers committee
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3588432
+        label: Technical papers preface
     title: 50th International Conference on Computer Graphics and Interactive Techniques
     deadlines:
       - milestone: submission-registration
@@ -983,6 +1302,208 @@ editions:
       - milestone: camera-ready
         at: 2023-05-02T22:00:00Z
         reference: https://s2023.siggraph.org/program/technical-papers/
+      - milestone: notification
+        at: 2023-03-05T22:00:00+00:00
+        reference: https://s2023.siggraph.org/program/technical-papers/
+        id: reviews
+        label: Reviews available
+      - milestone: submission
+        at: 2023-03-10T22:00:00+00:00
+        reference: https://s2023.siggraph.org/program/technical-papers/
+        id: rebuttal
+        label: Author rebuttal
+        deliverable: rebuttal
+      - milestone: submission
+        at: 2023-04-25T22:00:00+00:00
+        reference: https://s2023.siggraph.org/program/technical-papers/
+        id: revision
+        label: Revised paper for final review
+        deliverable: revision
+      - milestone: submission
+        at: 2023-07-07T22:00:00+00:00
+        reference: https://s2023.siggraph.org/program/technical-papers/
+        id: fast-forward
+        label: Papers Fast Forward video
+        deliverable: video
+    committees:
+      program:
+        - name: Alla Sheffer
+          role: chair
+        - name: Michael Wimmer
+          role: assistant chair
+        - name: Maneesh Agrawala
+        - name: Kavita Bala
+        - name: Bernd Bickel
+        - name: Tao Ju
+        - name: Jaakko Lehtinen
+        - name: Ming Lin
+        - name: Xin Tong
+        - name: Michiel van de Panne
+        - name: Chris Wojtan
+        - name: Kun Zhou
+        - name: Denis Zorin
+        - name: Miika Aittala
+        - name: Hadar Averbuch-Elor
+        - name: Moritz Baecher
+        - name: Christopher Batty
+        - name: Mirela Ben-Chen
+        - name: Bedrich Benes
+        - name: Amit H. Bermano
+        - name: Florence Bertails-Descoubes
+        - name: Mikhail Bessmeltsev
+        - name: David Bommes
+        - name: Tamy Boubekeur
+        - name: Adrien Bousseau
+        - name: Derek Bradley
+        - name: Marcel Campen
+        - name: Nathan Carr
+        - name: Duygu Ceylan
+        - name: Siddhartha Chaudhuri
+        - name: Jiawen Chen
+        - name: Fanny Chevalier
+        - name: Piotr Didyk
+        - name: Julie Digne
+        - name: Elmar Eisemann
+        - name: Ohad Fried
+        - name: Chi Wing Fu
+        - name: Lin Gao
+        - name: Eitan Grinspun
+        - name: Yulia Gryaditskaya
+        - name: Diego Gutierrez
+        - name: Rana Hanocka
+        - name: Peter Hedman
+        - name: Felix Heide
+        - name: Jessica Hodgins
+        - name: Ruizhen Hu
+        - name: Jia-Bin Huang
+        - name: Jin Huang
+        - name: Takeo Igarashi
+        - name: Wenzel Jakob
+        - name: Anton Kaplanyan
+        - name: Danny Kaufman
+        - name: Vladimir Kim
+        - name: Taku Komura
+        - name: Mina Konakovic-Lukovic
+        - name: Sylvain Lefebvre
+        - name: Anat Levin
+        - name: Wilmot Li
+        - name: Lingjie Liu
+        - name: Marco Livesu
+        - name: Rafal K. Mantiuk
+        - name: Belen Masia
+        - name: James McCann
+        - name: Dominik Michels
+        - name: Rahul Narain
+        - name: Michael Neff
+        - name: Carol O’Sullivan
+        - name: Nico Pietroni
+        - name: Yael Pritch
+        - name: Jing Ren
+        - name: Tobias Ritschel
+        - name: Holly Rushmeier
+        - name: Manolis Savva
+        - name: Adriana Schulz
+        - name: Ariel Shamir
+        - name: Tianjia Shao
+        - name: Tamar Shinar
+        - name: Melina Skouras
+        - name: Philipp Slusallek
+        - name: Markus Steinberger
+        - name: Hao Su
+        - name: Shinjiro Sueda
+        - name: Andrea Tagliasacchi
+        - name: Bernhard Thomaszewski
+        - name: Beibei Wang
+        - name: Rui Wang
+        - name: Bin Wang
+        - name: Huamin Wang
+        - name: Wenping Wang
+        - name: Li-Yi Wei
+        - name: Gordon Wetzstein
+        - name: Alexander Wilkie
+        - name: Feng Xu
+        - name: Ling-Qi Yan
+        - name: Yuting Ye
+        - name: Lap-Fai Yu
+        - name: Shuang Zhao
+        - name: Yi Zhou
+        - name: Bo Zhu
+        - name: Andrew Adams
+          role: conflict of interest coordinator
+        - name: Marco Attene
+          role: conflict of interest coordinator
+        - name: Robert Bridson
+          role: conflict of interest coordinator
+        - name: Angel Chang
+          role: conflict of interest coordinator
+        - name: Stelian Coros
+          role: conflict of interest coordinator
+        - name: Eugene	 d’Eon
+          role: conflict of interest coordinator
+        - name: Iliyan Georgiev
+          role: conflict of interest coordinator
+        - name: Michael Gharbi
+          role: conflict of interest coordinator
+        - name: Toshiya Hachisuka
+          role: conflict of interest coordinator
+        - name: Bernhard Kerbl
+          role: conflict of interest coordinator
+        - name: Sung-Hee Lee
+          role: conflict of interest coordinator
+        - name: Céline Loscos
+          role: conflict of interest coordinator
+        - name: Wojciech Matusik
+          role: conflict of interest coordinator
+        - name: Matthew O’Toole
+          role: conflict of interest coordinator
+        - name: Michael Rubinstein
+          role: conflict of interest coordinator
+        - name: Eli Shechtman
+          role: conflict of interest coordinator
+        - name: Peter-Pike Sloan
+          role: conflict of interest coordinator
+        - name: Marc Stamminger
+          role: conflict of interest coordinator
+        - name: Kartic Subr
+          role: conflict of interest coordinator
+        - name: Daniel Sykora
+          role: conflict of interest coordinator
+        - name: Matthias Teschner
+          role: conflict of interest coordinator
+        - name: Christian Theobalt
+          role: conflict of interest coordinator
+        - name: Nils Thuerey
+          role: conflict of interest coordinator
+        - name: Amir Vaxman
+          role: conflict of interest coordinator
+        - name: Nicholas Vining
+          role: conflict of interest coordinator
+        - name: Michael Wand
+          role: conflict of interest coordinator
+        - name: Tim Weyrich
+          role: conflict of interest coordinator
+        - name: Emily Whiting
+          role: conflict of interest coordinator
+        - name: Changxi Zheng
+          role: conflict of interest coordinator
+    counts:
+      submissions:
+        overall:
+          submitted: 611
+          accepted: 212
+        acceptedAs:
+          Journal papers: 126
+          Conference papers: 86
+        by-track:
+          Journal-only submissions:
+            submitted: 240
+            accepted: 103
+          Dual-track submissions:
+            submitted: 371
+            accepted: 109
+        breakdown:
+          - label: Journal papers invited from other issues of ACM TOG
+            count: 27
   2024:
     location: Denver, Colorado, USA
     when:
@@ -993,6 +1514,12 @@ editions:
         url: https://s2024.siggraph.org/
       - type: website
         url: https://eriszhang.github.io/assets/pdf/3675116.fm.pdf
+        label: Technical papers preface
+      - type: source
+        url: https://s2024.siggraph.org/technical-papers-committee/
+        label: Technical papers committee
+      - type: source
+        url: https://eriszhang.github.io/assets/pdf/3675116.fm.pdf#page=17
         label: Technical papers preface
     title: 51st International Conference on Computer Graphics and Interactive Techniques
     deadlines:
@@ -1008,14 +1535,215 @@ editions:
       - milestone: camera-ready
         at: 2024-04-30T22:00:00Z
         reference: https://s2024.siggraph.org/program/technical-papers/
+      - milestone: notification
+        at: 2024-03-05T22:00:00+00:00
+        reference: https://s2024.siggraph.org/program/technical-papers/
+        id: reviews
+        label: Reviews available
+      - milestone: submission
+        at: 2024-03-10T22:00:00+00:00
+        reference: https://s2024.siggraph.org/program/technical-papers/
+        id: rebuttal
+        label: Author rebuttal
+        deliverable: rebuttal
+      - milestone: submission
+        at: 2024-04-23T22:00:00+00:00
+        reference: https://s2024.siggraph.org/program/technical-papers/
+        id: revision
+        label: Revised paper for final review
+        deliverable: revision
+      - milestone: submission
+        at: 2024-06-24T22:00:00+00:00
+        reference: https://s2024.siggraph.org/program/technical-papers/
+        id: fast-forward
+        label: Papers Fast Forward video
+        deliverable: video
     counts:
       submissions:
-        overall:
-          submitted: 844
-          accepted: 252
+        by-track:
+          Journal-only submissions:
+            submitted: 192
+          Dual-track submissions:
+            submitted: 652
         acceptedAs:
           journal: 118
           conference: 134
+        breakdown:
+          - label: Journal papers invited from other issues of ACM TOG
+            count: 27
+        overall:
+          submitted: 844
+          accepted: 252
+    committees:
+      program:
+        - name: Denis Zorin
+          role: chair
+        - name: Wojciech Jarosz
+          role: assistant chair
+        - name: Takeo Igarashi
+        - name: Tao Ju
+        - name: Paul Kry
+        - name: Tzu-Mao Li
+        - name: Sylvain Paris
+        - name: Mark Pauly
+        - name: Tobias Ritschel
+        - name: Szymon Rusinkiewicz
+        - name: Ariel Shamir
+        - name: Peter-Pike Sloan
+        - name: Olga Sorkine-Hornung
+        - name: Wenping Wang
+        - name: Alexander Wilkie
+        - name: Hao (Richard) Zhang
+        - name: Shuang Zhao
+        - name: Mridul Aanjaneya
+        - name: Maneesh Agrawala
+        - name: Marc Alexa
+        - name: Moritz Baecher
+        - name: Jernej Barbic
+        - name: Gilbert Bernstein
+        - name: Florence Bertails-Descoubes
+        - name: Benedikt Bitterli
+        - name: David Bommes
+        - name: Tamy Boubekeur
+        - name: Adrien Bousseau
+        - name: Nathan Carr
+        - name: Siddhartha Chaudhuri
+        - name: Albert Chern
+        - name: David Coeurjolly
+        - name: Daniel Cohen-Or
+        - name: Stelian Coros
+        - name: Keenan Crane
+        - name: Carsten Dachsbacher
+        - name: Angela Dai
+        - name: Abe Davis
+        - name: Paul Debevec
+        - name: Yue Dong
+        - name: George Drettakis
+        - name: Tao Du
+        - name: Elmar Eisemann
+        - name: Kayvon Fatahalian
+        - name: Hongbo Fu
+        - name: Lin Gao
+        - name: Iliyan Georgiev
+        - name: Michael Gharbi
+        - name: Yotam Gingold
+        - name: Ioannis Gkioulekas
+        - name: Eitan Grinspun
+        - name: Adrien Gruson
+        - name: Johannes Hanika
+        - name: Miloš Hašan
+        - name: Wolfgang Heidrich
+        - name: Aaron Hertzmann
+        - name: Nicolas Holzschuch
+        - name: Ruizhen Hu
+        - name: Jin Huang
+        - name: Qixing Huang
+        - name: Hui Huang
+        - name: Doug James
+        - name: Adrian Jarabo
+        - name: Nima Kalantari
+        - name: Anton Kaplanyan
+        - name: Michael Kazhdan
+        - name: Vladimir Kim
+        - name: Min H. Kim
+        - name: Timothy Langlois
+        - name: Douglas Lanman
+        - name: Sylvain Lefebvre
+        - name: Jaakko Lehtinen
+        - name: Anat Levin
+        - name: David Levin
+        - name: Minchen Li
+        - name: Libin Liu
+        - name: Marco Livesu
+        - name: Stephen Lombardi
+        - name: Chongyang Ma
+        - name: Steve Marschner
+        - name: Rachel McDonnell
+        - name: Pooran Memari
+        - name: Karol Myszkowski
+        - name: Vidya Narayanan
+        - name: Junyong Noh
+        - name: Zherong Pan
+        - name: Julian Panetta
+        - name: Fabio Pellacini
+        - name: Yifan Peng
+        - name: Nico Pietroni
+        - name: Soren Pirk
+        - name: Roi Poranne
+        - name: Kari Pulli
+        - name: Ravi Ramamoorthi
+        - name: Jing Ren
+        - name: Holly Rushmeier
+        - name: Teseo Schneider
+        - name: Pradeep Sen
+        - name: Ana Serrano
+        - name: Eftychios Sifakis
+        - name: Gurprit Singh
+        - name: Melina Skouras
+        - name: Justin Solomon
+        - name: Marc Stamminger
+        - name: Shlomi Steinberg
+        - name: Markus Steinberger
+        - name: Shinjiro Sueda
+        - name: Robert Sumner
+        - name: Qi Sun
+        - name: Ping Tan
+        - name: Marco Tarini
+        - name: Joseph Teran
+        - name: Bernhard Thomaszewski
+        - name: James Henri Tompkin
+        - name: Xin Tong
+        - name: Changhe Tu
+        - name: Ashok Veeraraghavan
+        - name: Etienne Vouga
+        - name: Yifan Wang
+        - name: Beibei Wang
+        - name: Ofir Weber
+        - name: Gordon Wetzstein
+        - name: Chris Wojtan
+        - name: Jungdam Won
+        - name: Tien-Tsin Wong
+        - name: Peter Wonka
+        - name: Chris Wyman
+        - name: Shiqing Xin
+        - name: Yin Yang
+        - name: Jingyi Yu
+        - name: Cem Yuksel
+        - name: Tizian Zeltner
+        - name: Cecilia Zhang
+        - name: Nanxuan Zhao
+        - name: Youyi Zheng
+        - name: Changxi Zheng
+        - name: Miika Aittala
+          role: conflict of interest coordinator
+        - name: Mikhail Bessmeltsev
+          role: conflict of interest coordinator
+        - name: Eugene d’Eon
+          role: conflict of interest coordinator
+        - name: Sophie Joerg
+          role: conflict of interest coordinator
+        - name: Yangyan Li
+          role: conflict of interest coordinator
+        - name: James McCann
+          role: conflict of interest coordinator
+        - name: Victor Ostromoukhov
+          role: conflict of interest coordinator
+        - name: Michael Rubinstein
+          role: conflict of interest coordinator
+        - name: Eli Shechtman
+          role: conflict of interest coordinator
+        - name: Kartic Subr
+          role: conflict of interest coordinator
+        - name: Matthias Teschner
+          role: conflict of interest coordinator
+        - name: Amir Vaxman
+          role: conflict of interest coordinator
+        - name: Hongzhi Wu
+          role: conflict of interest coordinator
+        - name: Kai Xu
+          role: conflict of interest coordinator
+        - name: Bo Zhu
+          role: conflict of interest coordinator
   2025:
     location: Vancouver, British Columbia, Canada
     when:
@@ -1024,6 +1752,12 @@ editions:
     links:
       - type: website
         url: https://s2025.siggraph.org/
+      - type: source
+        url: https://s2025.siggraph.org/technical-papers-committee/
+        label: Technical papers committee
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3721238
+        label: Technical papers preface
     title: 52nd International Conference on Computer Graphics and Interactive Techniques
     deadlines:
       - milestone: submission-registration
@@ -1038,10 +1772,240 @@ editions:
       - milestone: camera-ready
         at: 2025-05-06T22:00:00Z
         reference: https://s2025.siggraph.org/program/technical-papers/
+      - milestone: notification
+        at: 2025-03-06T22:00:00+00:00
+        reference: https://s2025.siggraph.org/program/technical-papers/
+        id: reviews
+        label: Reviews available
+      - milestone: submission
+        at: 2025-03-13T22:00:00+00:00
+        reference: https://s2025.siggraph.org/program/technical-papers/
+        id: rebuttal
+        label: Author rebuttal
+        deliverable: rebuttal
+      - milestone: submission
+        at: 2025-04-29T22:00:00+00:00
+        reference: https://s2025.siggraph.org/program/technical-papers/
+        id: revision
+        label: Revised paper for final review
+        deliverable: revision
+      - milestone: submission
+        at: 2025-06-30T22:00:00+00:00
+        reference: https://s2025.siggraph.org/program/technical-papers/
+        id: fast-forward
+        label: Papers Fast Forward video
+        deliverable: video
     committees:
       program:
-        - name: Richard Zhang
+        - name: Hao (Richard) Zhang
           role: chair
+        - name: Adriana Schulz
+          role: assistant chair
+        - name: Maneesh Agrawala
+        - name: Mirela Ben-Chen
+        - name: Bernd Bickel
+        - name: Peter Yichen Chen
+        - name: Daniel Cohen-Or
+        - name: Elmar Eisemann
+        - name: Hongbo Fu
+        - name: Qixing Huang
+        - name: Michael Kazhdan
+        - name: Vladimir Kim
+        - name: Paul Kry
+        - name: Ming Lin
+        - name: Dani Lischinski
+        - name: Belen Masia
+        - name: Derek Nowrouzezahrai
+        - name: Manolis Savva
+        - name: Eli Shechtman
+        - name: Wenping Wang
+        - name: Beibei Wang
+        - name: Michael Wimmer
+        - name: Shuang Zhao
+        - name: Noam Aigerman
+        - name: Yagiz Aksoy
+        - name: Sheldon Andrews
+        - name: Jernej Barbic
+        - name: Christopher Batty
+        - name: Amit H. Bermano
+        - name: Mikhail Bessmeltsev
+        - name: Bin Chen
+        - name: Wenzheng Chen
+        - name: Zhiqin Chen
+        - name: Albert Chern
+        - name: Edward Chien
+        - name: Zhaopeng Cui
+        - name: Angela Dai
+        - name: Abe Davis
+        - name: Paul Debevec
+        - name: Zhao Dong
+        - name: Chi Wing Fu
+        - name: Rinon Gal
+        - name: Xifeng Gao
+        - name: Iliyan Georgiev
+        - name: Michael Gharbi
+        - name: Yotam Gingold
+        - name: Ioannis Gkioulekas
+        - name: Minglun Gong
+        - name: Adrien Gruson
+        - name: Yulia Gryaditskaya
+        - name: Rana Hanocka
+        - name: Miloš Hašan
+        - name: Aaron Hertzmann
+        - name: Jing Hua
+        - name: Haibin Huang
+        - name: Nima Kalantari
+        - name: Min H. Kim
+        - name: Johannes Kopf
+        - name: Timothy Langlois
+        - name: Douglas Lanman
+        - name: Mackenzie Leake
+        - name: Thomas Leimkühler
+        - name: David Levin
+        - name: Manyi Li
+        - name: Minchen Li
+        - name: David B. Lindell
+        - name: Lingjie Liu
+        - name: Hsueh-Ti Derek Liu
+        - name: Libin Liu
+        - name: Céline Loscos
+        - name: Min Lu
+        - name: Chongyang Ma
+        - name: Ali Mahdavi-Amiri
+        - name: Steve Marschner
+        - name: Przemyslaw Musialski
+        - name: Karol Myszkowski
+        - name: Zherong Pan
+        - name: Or Patashnik
+        - name: Xue Bin Peng
+        - name: Yifan Peng
+        - name: Soren Pirk
+        - name: Yingying Ren
+        - name: Szymon Rusinkiewicz
+        - name: Teseo Schneider
+        - name: Camille Schreck
+        - name: Silvia Sellán
+        - name: Pradeep Sen
+        - name: Nicholas Sharp
+        - name: Maria Shugrina
+        - name: Eftychios Sifakis
+        - name: Karan Singh
+        - name: Gurprit Singh
+        - name: Srinath Sridhar
+        - name: Marc Stamminger
+        - name: Oded Stein
+        - name: Shlomi Steinberg
+        - name: Qi Sun
+        - name: Ping Tan
+        - name: James Henri Tompkin
+        - name: Oliver van Kaick
+        - name: Yael Vinker
+        - name: Stephanie Wang
+        - name: Li-Yi Wei
+        - name: Emily Whiting
+        - name: Jungdam Won
+        - name: Hongzhi Wu
+        - name: Chris Wyman
+        - name: Mengqi Xia
+        - name: Kun Xu
+        - name: Guandao Yang
+        - name: Shan Yang
+        - name: Yin Yang
+        - name: Yuting Ye
+        - name: Kangxue Yin
+        - name: Fenggen Yu
+        - name: Jingyi Yu
+        - name: Cem Yuksel
+        - name: Cecilia Zhang
+        - name: Eugene Zhang
+        - name: Nanxuan Zhao
+        - name: Haisen Zhao
+        - name: Changxi Zheng
+        - name: Bo Zhu
+        - name: Andreas Aristidou
+          role: conflict of interest coordinator
+        - name: Vahid Babaei
+          role: conflict of interest coordinator
+        - name: Xuejin Chen
+          role: conflict of interest coordinator
+        - name: Nuttapong Chentanez
+          role: conflict of interest coordinator
+        - name: Mengyu Chu
+          role: conflict of interest coordinator
+        - name: David Coeurjolly
+          role: conflict of interest coordinator
+        - name: Carsten Dachsbacher
+          role: conflict of interest coordinator
+        - name: Yue Dong
+          role: conflict of interest coordinator
+        - name: Tao Du
+          role: conflict of interest coordinator
+        - name: Matthew Fisher
+          role: conflict of interest coordinator
+        - name: Ohad Fried
+          role: conflict of interest coordinator
+        - name: Xiao-Ming Fu
+          role: conflict of interest coordinator
+        - name: Elena Garces
+          role: conflict of interest coordinator
+        - name: Paul Guerrero
+          role: conflict of interest coordinator
+        - name: Qi Guo
+          role: conflict of interest coordinator
+        - name: Ludovic Hoyet
+          role: conflict of interest coordinator
+        - name: Sung-Hee Lee
+          role: conflict of interest coordinator
+        - name: Tzu-Mao Li
+          role: conflict of interest coordinator
+        - name: Maud Marchal
+          role: conflict of interest coordinator
+        - name: James McCann
+          role: conflict of interest coordinator
+        - name: Sauradip Nag
+          role: conflict of interest coordinator
+        - name: Rahul Narain
+          role: conflict of interest coordinator
+        - name: Vidya Narayanan
+          role: conflict of interest coordinator
+        - name: Sida Peng
+          role: conflict of interest coordinator
+        - name: Michal Piovarci
+          role: conflict of interest coordinator
+        - name: Andrew Selle
+          role: conflict of interest coordinator
+        - name: Ana Serrano
+          role: conflict of interest coordinator
+        - name: I-Chao Shen
+          role: conflict of interest coordinator
+        - name: Peng Song
+          role: conflict of interest coordinator
+        - name: Sebastian Starke
+          role: conflict of interest coordinator
+        - name: Daniel Sýkora
+          role: conflict of interest coordinator
+        - name: Yizhi Wang
+          role: conflict of interest coordinator
+        - name: Tim Weyrich
+          role: conflict of interest coordinator
+        - name: Sai-Kit Yeung
+          role: conflict of interest coordinator
+    counts:
+      submissions:
+        overall:
+          submitted: 972
+          accepted: 306
+        acceptedAs:
+          Journal papers: 132
+          Conference papers: 174
+        by-track:
+          Journal-only submissions:
+            submitted: 201
+          Dual-track submissions:
+            submitted: 771
+        breakdown:
+          - label: Journal papers invited from other issues of ACM TOG
+            count: 24
   2026:
     location: Los Angeles, California, USA
     when:
@@ -1053,6 +2017,12 @@ editions:
       - type: website
         url: https://paperity.org/p/376888037/tog-45-4-editorial
         label: Technical papers statistics
+      - type: source
+        url: https://doi.org/10.1145/3815597
+        label: Technical papers editorial
+      - type: source
+        url: https://s2026.siggraph.org/technical-papers-committee/
+        label: Technical papers committee
     title: 53rd International Conference on Computer Graphics and Interactive Techniques
     deadlines:
       - milestone: submission-registration
@@ -1067,18 +2037,267 @@ editions:
       - milestone: camera-ready
         at: 2026-05-06T22:00:00Z
         reference: https://s2026.siggraph.org/program/technical-papers/
+      - milestone: notification
+        at: 2026-03-05T22:00:00+00:00
+        reference: https://s2026.siggraph.org/program/technical-papers/
+        id: reviews
+        label: Reviews available
+      - milestone: submission
+        at: 2026-03-12T22:00:00+00:00
+        reference: https://s2026.siggraph.org/program/technical-papers/
+        id: rebuttal
+        label: Author rebuttal
+        deliverable: rebuttal
+      - milestone: submission
+        at: 2026-04-29T22:00:00+00:00
+        reference: https://s2026.siggraph.org/program/technical-papers/
+        id: revision
+        label: Revised paper for final review
+        deliverable: revision
+      - milestone: submission
+        at: 2026-06-08T22:00:00+00:00
+        reference: https://s2026.siggraph.org/program/technical-papers/
+        id: fast-forward
+        label: Papers Fast Forward video
+        deliverable: video
     committees:
       program:
         - name: Mirela Ben-Chen
           role: chair
+        - name: Justin Solomon
+          role: assistant chair
+        - name: Jernej Barbic
+        - name: Mario Botsch
+        - name: Tamy Boubekeur
+        - name: Peter Yichen Chen
+        - name: Daniel Cohen-Or
+        - name: Julie Dorsey
+        - name: Hongbo Fu
+        - name: Yotam Gingold
+        - name: Felix Heide
+        - name: Wolfgang Heidrich
+        - name: Aaron Hertzmann
+        - name: Takeo Igarashi
+        - name: Doug James
+        - name: Adrian Jarabo
+        - name: Michael Kazhdan
+        - name: Min H. Kim
+        - name: Theodore Kim
+        - name: Paul Kry
+        - name: Dani Lischinski
+        - name: Niloy Mitra
+        - name: Sylvain Paris
+        - name: Ravi Ramamoorthi
+        - name: Szymon Rusinkiewicz
+        - name: Manolis Savva
+        - name: Eftychios Sifakis
+        - name: Ping Tan
+        - name: Bernhard Thomaszewski
+        - name: Xin Tong
+        - name: Amir Vaxman
+        - name: Huamin Wang
+        - name: Alexander Wilkie
+        - name: Kun Zhou
+        - name: Denis Zorin
+        - name: Rameen Abdal
+        - name: Kfir Aberman
+        - name: Noam Aigerman
+        - name: Marc Alexa
+        - name: Hadar Averbuch-Elor
+        - name: Seung-Hwan Baek
+        - name: Amit H. Bermano
+        - name: David Bommes
+        - name: Adrien Bousseau
+        - name: Derek Bradley
+        - name: Duygu Ceylan
+        - name: Menglei Chai
+        - name: Praneeth Chakravarthula
+        - name: Alexandre Chapiro
+        - name: Renjie Chen
+        - name: Sunghyun Cho
+        - name: Suyeon Choi
+        - name: Bailin Deng
+        - name: Zhigang Deng
+        - name: Piotr Didyk
+        - name: Jeppe Revall Frisvad
+        - name: Lin Gao
+        - name: Kyle Genova
+        - name: Mark Gillespie
+        - name: Oliver Gross
+        - name: Diego Gutierrez
+        - name: Toshiya Hachisuka
+        - name: Rana Hanocka
+        - name: Ruizhen Hu
+        - name: Qixing Huang
+        - name: Alec Jacobson
+        - name: Wenzel Jakob
+        - name: Wojciech Jarosz
+        - name: Danny Kaufman
+        - name: Petr Kellnhofer
+        - name: Young Min Kim
+        - name: Mina Konakovic Lukovic
+        - name: Anat Levin
+        - name: Bruno Lévy
+        - name: Changjian Li
+        - name: Hao Li
+        - name: Manyi Li
+        - name: Wilmot Li
+        - name: Daqi Lin
+        - name: Difan Liu
+        - name: Lin Lu
+        - name: Min Lu
+        - name: Ahmed Mahmoud
+        - name: Rafał K. Mantiuk
+        - name: Maud Marchal
+        - name: Wojciech Matusik
+        - name: James McCann
+        - name: Dominik Michels
+        - name: Zahra Montazeri
+        - name: Ken Museth
+        - name: Przemyslaw Musialski
+        - name: Rahul Narain
+        - name: Derek Nowrouzezahrai
+        - name: Victor Ostromoukhov
+        - name: Or Patashnik
+        - name: Adithya Pediredla
+        - name: Pieter Peers
+        - name: Roi Poranne
+        - name: Yingying Ren
+        - name: Tobias Ritschel
+        - name: Holly Rushmeier
+        - name: Scott Schaefer
+        - name: Adriana Schulz
+        - name: Silvia Sellan
+        - name: Nicholas Sharp
+        - name: I-Chao Shen
+        - name: Tamar Shinar
+        - name: Zhixin Shu
+        - name: Maria Shugrina
+        - name: Olga Sorkine-Hornung
+        - name: Oded Stein
+        - name: Kartic Subr
+        - name: Shinjiro Sueda
+        - name: Tiancheng Sun
+        - name: Minhyuk Sung
+        - name: Ayush Tewari
+        - name: Yiying Tong
+        - name: Sergey Tulyakov
+        - name: Nobuyuki Umetani
+        - name: Ashok Veeraraghavan
+        - name: Nicholas Vining
+        - name: Yael Vinker
+        - name: Etienne Vouga
+        - name: Beibei Wang
+        - name: Rui Wang
+        - name: Stephanie Wang
+        - name: Tuanfeng Wang
+        - name: Li-Yi Wei
+        - name: Tomer Weiss
+        - name: Ruben Wiersma
+        - name: Kui Wu
+        - name: Lifan Wu
+        - name: Mengqi Xia
+        - name: Feng Xu
+        - name: Kun Xu
+        - name: Yinghao Xu
+        - name: Zexiang Xu
+        - name: Yuting Ye
+        - name: Eugene Zhang
+        - name: Haisen Zhao
+        - name: Shuang Zhao
+        - name: Qingnan Zhou
+        - name: Yang Zhou
+        - name: Yi Zhou
+        - name: Junqiu Zhu
+        - name: Miika Aittala
+          role: conflict of interest coordinator
+        - name: Andreas Aristidou
+          role: conflict of interest coordinator
+        - name: Marco Attene
+          role: conflict of interest coordinator
+        - name: Mikhail Bessmeltsev
+          role: conflict of interest coordinator
+        - name: Nathan Carr
+          role: conflict of interest coordinator
+        - name: Siddhartha Chaudhuri
+          role: conflict of interest coordinator
+        - name: Xuejin Chen
+          role: conflict of interest coordinator
+        - name: Mengyu Chu
+          role: conflict of interest coordinator
+        - name: David Coeurjolly
+          role: conflict of interest coordinator
+        - name: Yue Dong
+          role: conflict of interest coordinator
+        - name: Tao Du
+          role: conflict of interest coordinator
+        - name: Matthew Fisher
+          role: conflict of interest coordinator
+        - name: Xiao-Ming Fu
+          role: conflict of interest coordinator
+        - name: Elena Garces
+          role: conflict of interest coordinator
+        - name: Michael Gharbi
+          role: conflict of interest coordinator
+        - name: Binh-Son Hua
+          role: conflict of interest coordinator
+        - name: Nima Kalantari
+          role: conflict of interest coordinator
+        - name: Manfred Lau
+          role: conflict of interest coordinator
+        - name: Sung-Hee Lee
+          role: conflict of interest coordinator
+        - name: David Levin
+          role: conflict of interest coordinator
+        - name: Jing Liao
+          role: conflict of interest coordinator
+        - name: Ming Lin
+          role: conflict of interest coordinator
+        - name: Yebin Liu
+          role: conflict of interest coordinator
+        - name: Vidya Narayanan
+          role: conflict of interest coordinator
+        - name: Jaesik Park
+          role: conflict of interest coordinator
+        - name: Sida Peng
+          role: conflict of interest coordinator
+        - name: Nico Pietroni
+          role: conflict of interest coordinator
+        - name: Jing Ren
+          role: conflict of interest coordinator
+        - name: Pradeep Sen
+          role: conflict of interest coordinator
+        - name: Peng Song
+          role: conflict of interest coordinator
+        - name: Sebastian Starke
+          role: conflict of interest coordinator
+        - name: Christian Theobalt
+          role: conflict of interest coordinator
+        - name: Bin Wang
+          role: conflict of interest coordinator
+        - name: Andy Wilson
+          role: conflict of interest coordinator
+        - name: Hongzhi Wu
+          role: conflict of interest coordinator
+        - name: Kai Xu
+          role: conflict of interest coordinator
+        - name: Fenggen Yu
+          role: conflict of interest coordinator
     counts:
       submissions:
-        overall:
-          submitted: 1177
-          accepted: 327
+        by-track:
+          Journal-only submissions:
+            submitted: 216
+            accepted: 97
+          Dual-track submissions:
+            submitted: 961
+            accepted: 230
         acceptedAs:
           journal: 132
           conference: 195
+        overall:
+          submitted: 1177
+          accepted: 327
   2027:
     location: Anaheim, California, USA
     when:
@@ -1101,6 +2320,29 @@ editions:
       - milestone: camera-ready
         at: 2027-05-11
         reference: https://s2027.siggraph.org/program/technical-papers/
+      - milestone: notification
+        at: 2027-03-08T22:00:00+00:00
+        reference: https://s2027.siggraph.org/program/technical-papers/
+        id: reviews
+        label: Reviews available
+      - milestone: submission
+        at: 2027-03-15T22:00:00+00:00
+        reference: https://s2027.siggraph.org/program/technical-papers/
+        id: rebuttal
+        label: Author rebuttal
+        deliverable: rebuttal
+      - milestone: submission
+        at: 2027-05-04T22:00:00+00:00
+        reference: https://s2027.siggraph.org/program/technical-papers/
+        id: revision
+        label: Revised paper for final review
+        deliverable: revision
+      - milestone: submission
+        at: 2027-06-25T22:00:00+00:00
+        reference: https://s2027.siggraph.org/program/technical-papers/
+        id: fast-forward
+        label: Papers Fast Forward video
+        deliverable: video
     committees:
       program:
         - name: Tamy Boubekeur
