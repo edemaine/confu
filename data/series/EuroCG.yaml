@@ -98,6 +98,13 @@ editions:
         label: Series website
       - type: website
         url: http://tizian.cs.uni-bonn.de/EuroCG93/index.html
+      - type: source
+        url: https://www.eurocg.org/tizian.cs.uni-bonn.de/EuroCG93/index.html
+        label: Organizer archive
+    committees:
+      organizing:
+        - name: Rolf Klein
+        - name: Christian Icking
   1994:
     title: 10th European Workshop on Computational Geometry
     when:
@@ -113,7 +120,7 @@ editions:
         label: Booklet of abstracts
   1995:
     title: 11th European Workshop on Computational Geometry
-    location: Linz, Austria
+    location: Hagenberg im Mühlkreis, Austria
     links:
       - type: website
         url: http://eurocg.org/
@@ -121,9 +128,22 @@ editions:
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/1995.pdf
         label: Booklet of abstracts
+      - type: source
+        url: https://www.computational-geometry.org/abstracts/eurocg/1995.pdf#page=74
+        label: Organizer archive
     when:
-      start: 1995-03-17
-      end: 1995-03-18
+      start: 1995-03-23
+      end: 1995-03-24
+    committees:
+      organizing:
+        - name: Sabine Stifter
+          role: chair
+        - name: Anita Zwettler
+    deadlines:
+      - milestone: registration
+        at: 1995-02-28
+        reference: https://www.computational-geometry.org/abstracts/eurocg/1995.pdf#page=74
+        tier: regular
   1996:
     title: 12th European Workshop on Computational Geometry
     deadlines:
@@ -150,6 +170,13 @@ editions:
       - url: https://www.eurocg.org/EWCG96.CFP.html
         type: cfp
         label: Second call for participation
+    committees:
+      organizing:
+        - name: Klaus H. Hinrichs
+          role: chair
+        - name: Eveline Egelkamp
+        - name: Andreas Brinkmann
+        - name: Andreas Voigtmann
   1997:
     title: 13th European Workshop on Computational Geometry
     deadlines:
@@ -291,6 +318,14 @@ editions:
         at: 2003-02-18
       - milestone: hotel
         at: 2003-02-18
+      - milestone: submission
+        at: 2003-01-07
+        reference: https://www.eurocg.org/www.geometrylab.de/EuroCG03/cfp.pdf
+        deliverable: abstract
+      - milestone: registration
+        at: 2003-02-18
+        reference: https://www.eurocg.org/www.geometrylab.de/EuroCG03/cfp.pdf
+        tier: regular
     when:
       start: 2003-03-24
       end: 2003-03-26
@@ -306,6 +341,15 @@ editions:
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/2003.pdf
         label: Booklet of abstracts
+      - type: cfp
+        url: https://www.eurocg.org/www.geometrylab.de/EuroCG03/cfp.pdf
+        label: Original call for papers
+    committees:
+      organizing:
+        - name: Rolf Klein
+          role: chair
+        - name: Annette Ebbers-Baumann
+        - name: Mariele Knepper
   2004:
     title: 20th European Workshop on Computational Geometry
     deadlines:
@@ -364,6 +408,17 @@ editions:
       submissions:
         overall:
           accepted: 53
+    committees:
+      program:
+        - name: Mark de Berg
+        - name: Joachim Gudmundsson
+        - name: René van Oostrum
+        - name: Bettina Speckmann
+      organizing:
+        - name: Mark de Berg
+        - name: Joachim Gudmundsson
+        - name: Bettina Speckmann
+        - name: Micha Streppel
   2006:
     title: 22nd European Workshop on Computational Geometry
     deadlines:
@@ -398,6 +453,17 @@ editions:
           accepted: 56
       registrations:
         total: 88
+    committees:
+      program:
+        - name: Ioannis Emiris
+        - name: Menelaos Karavelas
+        - name: Leonidas Palios
+      organizing:
+        - name: Ioannis Emiris
+        - name: Menelaos Karavelas
+        - name: Christos Konaxis
+        - name: Leonidas Palios
+        - name: George Tzoumas
   2007:
     title: 23rd European Workshop on Computational Geometry
     deadlines:
@@ -664,6 +730,15 @@ editions:
         - name: Christian Sohler
         - name: Jan Vahrenhold
           role: chair
+      organizing:
+        - name: Fabian Gieseke
+        - name: Jörn Gödel
+        - name: Gundel Jankord
+        - name: Jan Vahrenhold
+    counts:
+      submissions:
+        overall:
+          submitted: 85
   2011:
     title: 27th European Workshop on Computational Geometry
     deadlines:
@@ -818,6 +893,33 @@ editions:
       - milestone: registration
         at: 2013-02-18
         tier: early
+    committees:
+      program:
+        - name: Sándor Fekete
+          role: chair
+        - name: Dominique Attali
+        - name: Erin Chambers
+        - name: Tamal Dey
+        - name: Jie Gao
+        - name: Joachim Giesen
+        - name: Sariel Har-Peled
+        - name: Michael Hemmer
+        - name: Ferran Hurtado
+        - name: Michael Kerber
+        - name: David Kirkpatrick
+        - name: Christian Knauer
+        - name: Alexander Kröller
+        - name: Marc van Kreveld
+        - name: Sylvain Lazard
+        - name: Maarten Löffler
+        - name: Alex López-Ortíz
+        - name: Henk Meijer
+        - name: Joe Mitchell
+        - name: Christiane Schmidt
+        - name: Bettina Speckmann
+        - name: Monique Teillaud
+        - name: Jan Vahrenhold
+        - name: Carola Wenk
   2014:
     title: 30th European Workshop on Computational Geometry
     deadlines:
@@ -934,6 +1036,41 @@ editions:
         overall:
           submitted: 77
           accepted: 66
+    committees:
+      program:
+        - name: Prosenjit Bose
+        - name: Gerth Stølting Brodal
+        - name: Andrej Brodnik
+        - name: Sergio Cabello
+        - name: Paz Carmi
+        - name: Eric Colin de Verdiere
+        - name: Mark de Berg
+        - name: Erik Demaine
+        - name: Vida Dujmovic
+        - name: Sandor Fekete
+        - name: Bob Fraser
+        - name: Meng He
+        - name: Matthew Katz
+        - name: Rolf Klein
+        - name: Jan Kratochvil
+        - name: Stefan Langerman
+        - name: Alejandro Lopez-Ortiz
+        - name: Martin Milanič
+        - name: Neža Mramor-Kosta
+        - name: Ian Munro
+        - name: Patrick Nicholson
+        - name: Bengt J. Nilsson
+        - name: Evanthia Papadopoulou
+        - name: Tomaž Pisanski
+        - name: Pedro Ramos
+        - name: Borut Robič
+        - name: Gunter Rote
+        - name: Shakhar Smorodinsky
+        - name: Bettina Speckmann
+        - name: Marc van Kreveld
+        - name: Uli Wagner
+        - name: Primož Škraba
+        - name: Borut Žalik
   2016:
     title: 32nd European Workshop on Computational Geometry
     deadlines:
@@ -1837,6 +1974,8 @@ editions:
       - milestone: registration
         at: 2026-03-17T23:59:00-12:00
         tier: regular
+    notes:
+      - The final programme contained 94 contributed talks. The business meeting minutes record 95 accepted submissions.
   2027:
     title: 43rd European Workshop on Computational Geometry
     deadlines:

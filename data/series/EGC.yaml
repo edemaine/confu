@@ -32,6 +32,9 @@ editions:
       - type: source
         url: https://egc2025.unican.es/35-years-of-egc/
         label: Series history
+      - type: source
+        url: https://dccg.upc.edu/people/ferran/mypapers.html
+        label: Proceedings citation
   1994:
     title: 5th Encuentros de Geometría Computacional
     location: Santander, Spain
@@ -39,6 +42,14 @@ editions:
       - type: source
         url: https://egc2025.unican.es/35-years-of-egc/
         label: Series history
+      - type: source
+        url: https://personales.unican.es/santosf/CVO.pdf#page=21
+        label: Organizing committee member’s CV
+    notes:
+      - The meeting was held in March 1994.
+    committees:
+      organizing:
+        - name: Francisco Santos
   1995:
     title: 6th Encuentros de Geometría Computacional
     location: Universitat Politècnica de Catalunya, Barcelona, Spain
@@ -49,6 +60,8 @@ editions:
       - type: source
         url: https://dialnet.unirioja.es/congreso/1936
         label: Proceedings catalog
+      - type: proceedings
+        url: https://documat.unirioja.es/congreso/edicion/2748
   1997:
     title: 7th Encuentros de Geometría Computacional
     location: Madrid, Spain
@@ -59,6 +72,8 @@ editions:
       - type: source
         url: https://dialnet.unirioja.es/congreso/1936
         label: Proceedings catalog
+      - type: proceedings
+        url: https://documat.unirioja.es/congreso/edicion/16985
   1999:
     title: 8th Encuentros de Geometría Computacional
     location: Castelló de la Plana, Spain
@@ -99,6 +114,9 @@ editions:
       - type: program
         url: https://congreso.us.es/egc03/programa.htm
         label: Program
+      - type: program
+        url: https://congreso.us.es/egc03/Programa.pdf
+        label: Programme PDF
     committees:
       organizing:
         - name: Natalia de Castro
@@ -199,6 +217,9 @@ editions:
         previous:
           - at: 2007-05-08
             reason: rescheduled
+      - milestone: notification
+        at: 2007-04-20
+        reference: https://www.infor.uva.es/egc07/fechas.html
     links:
       - type: website
         url: http://www.infor.uva.es/egc07/
@@ -213,6 +234,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20070630035856id_/http://www.infor.uva.es/egc07/fechas.html
         label: Archived revised important dates
+      - type: cfp
+        url: https://www.infor.uva.es/egc07/fechas.html
+        label: Updated important dates
     plenary:
       - name: Stefan Langerman
         affiliation: Université libre de Bruxelles

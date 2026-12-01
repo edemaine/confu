@@ -1116,6 +1116,10 @@ editions:
         at: 2016-05-06
       - milestone: camera-ready
         at: 2016-05-13
+    relationships:
+      - type: part-of
+        series: IGS
+        edition: 2016
   2017:
     when:
       start: 2017-06-19
@@ -1723,6 +1727,10 @@ editions:
         at: 2019-05-15
       - milestone: camera-ready
         at: 2019-05-20
+    relationships:
+      - type: part-of
+        series: IGS
+        edition: 2019
   2020:
     when:
       start: 2020-06-02
@@ -2506,6 +2514,10 @@ editions:
         previous:
           - at: 2023-06-05T23:59:00Z
             reason: rescheduled
+    relationships:
+      - type: part-of
+        series: IGS
+        edition: 2023
   2024:
     when:
       start: 2024-07-12
@@ -3178,3 +3190,7 @@ editions:
         id: second-round-decision
       - milestone: camera-ready
         at: 2027-05-17
+    relationships:
+      - type: part-of
+        series: IGS
+        edition: 2027

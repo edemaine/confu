@@ -35,6 +35,9 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/1995
+      - type: program
+        url: https://conferences.visionbib.com/1995/solid-model-5-95-info.html
+        label: Contemporary announcement and program
     acronym: SM
   1997:
     title: 4th ACM Symposium on Solid Modeling and Applications
@@ -66,6 +69,9 @@ editions:
     links:
       - type: website
         url: http://www.engin.umich.edu/dept/meam/deslab/cadcam/ACMSM/
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg00023.html
+        label: Second call for papers
   2001:
     title: 6th ACM Symposium on Solid Modeling and Applications
     when:
@@ -97,6 +103,9 @@ editions:
     links:
       - type: website
         url: http://www.mpi-sb.mpg.de/conferences/sm02/index.html
+      - type: cfp
+        url: https://conferences.mpi-inf.mpg.de/sm02/CfP/CfP_SM02.pdf
+        label: Original call for papers
   2003:
     acronym: SM
     title: 8th ACM Symposium on Solid Modeling and Applications
@@ -146,6 +155,9 @@ editions:
         label: Solid Modeling Association conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/2004
+      - type: source
+        url: https://diglib.eg.org/server/api/core/bitstreams/9cf0b0f6-642b-4f6d-b09f-29a72f534e8c/content
+        label: Proceedings preface and committees
     relationships:
       - type: successor
         series: SPM
@@ -162,6 +174,16 @@ editions:
         - name: Nicholas Patrikalakis
           affiliation: MIT
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 60
+          accepted: 40
+        notes:
+          - The preface reports 20 full papers and 20 poster papers selected for presentation and publication.
+        acceptedAs:
+          Full papers: 20
+          Poster papers: 20
   2005:
     title: 10th ACM Symposium on Solid and Physical Modeling
     deadlines:
@@ -409,6 +431,31 @@ editions:
         - name: Michael Wozny
           affiliation: Rensselaer Polytechnic Institute
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2009-03-16
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm09/index.html
+        deliverable: paper
+      - milestone: registration
+        at: 2009-09-08
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm09/index.html
+        tier: regular
+      - milestone: submission-registration
+        at: 2009-03-01
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm09/index.html
+        deliverable: abstract
+      - milestone: submission
+        at: 2009-05-15
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm09/index.html
+        deliverable: talk
+        label: Contributed talks and posters
+        id: contributed-talks
+      - milestone: submission
+        at: 2009-05-15
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm09/index.html
+        deliverable: proposal
+        label: Minisymposia
+        id: minisymposia
   2010:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -438,6 +485,21 @@ editions:
         - name: Anath Fischer
           affiliation: Technion, Israel
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2010-02-22
+        reference: https://solidmodeling.org/2010/
+        deliverable: paper
+      - milestone: notification
+        at: 2010-04-30
+        reference: https://solidmodeling.org/2010/
+      - milestone: camera-ready
+        at: 2010-06-01
+        reference: https://solidmodeling.org/2010/
+      - milestone: submission-registration
+        at: 2010-02-01
+        reference: https://solidmodeling.org/2010/
+        deliverable: abstract
   2011:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -474,6 +536,31 @@ editions:
         - name: Timothy L. Strotman
           affiliation: Siemens PLM Software, USA
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2011-04-25
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm11/index.html
+        deliverable: paper
+      - milestone: registration
+        at: 2011-09-26T16:00:00-04:00
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm11/index.html
+        tier: regular
+      - milestone: submission-registration
+        at: 2011-04-18
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm11/index.html
+        deliverable: abstract
+      - milestone: submission
+        at: 2011-06-10
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm11/index.html
+        deliverable: talk
+        label: Contributed talks and posters
+        id: contributed-talks
+      - milestone: submission
+        at: 2011-06-10
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm11/index.html
+        deliverable: proposal
+        label: Minisymposia
+        id: minisymposia
   2012:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -486,6 +573,12 @@ editions:
       - type: source
         url: https://solidmodeling.org/spm-conferences/
         label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg01773.html
+        label: Original call for papers
+      - type: source
+        url: https://www.ams.sunysb.edu/~jsbm/events12.html
+        label: Extended abstract deadline
     committees:
       program:
         - name: Stefanie Hahmann
@@ -501,6 +594,38 @@ editions:
         - name: Sebti Foufou
           affiliation: Qatar University, Qatar and University of Burgundy, France
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2012-04-02
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01773.html
+        deliverable: paper
+      - milestone: notification
+        at:
+          month: 2012-07
+          part: mid
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01773.html
+      - milestone: camera-ready
+        at: 2012-07-27
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01773.html
+      - milestone: submission-registration
+        at: 2012-03-30
+        reference: https://www.ams.sunysb.edu/~jsbm/events12.html
+        deliverable: abstract
+        previous:
+          - at: 2012-03-25
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2012-05
+          part: mid
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01773.html
+        id: first-review
+        label: First review notification
+      - milestone: final
+        at: 2012-06-21
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01773.html
+        id: revision
+        label: Revised papers
   2013:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -537,6 +662,31 @@ editions:
         - name: Wenping Wang
           affiliation: Hong Kong University, Hong Kong
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2013-04-15
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm13/index.html
+        deliverable: paper
+      - milestone: registration
+        at: 2013-10-14T16:00:00-04:00
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm13/index.html
+        tier: regular
+      - milestone: submission-registration
+        at: 2013-04-08
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm13/index.html
+        deliverable: abstract
+      - milestone: submission
+        at: 2013-07-01
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm13/index.html
+        deliverable: talk
+        label: Contributed talks and posters
+        id: contributed-talks
+      - milestone: submission
+        at: 2013-07-01
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm13/index.html
+        deliverable: proposal
+        label: Minisymposia
+        id: minisymposia
   2014:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -549,6 +699,12 @@ editions:
       - type: source
         url: https://solidmodeling.org/spm-conferences/
         label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://solidmodeling.org/2014/home/home-importantdates.html
+        label: Important dates
+      - type: source
+        url: https://solidmodeling.org/2014/committee.html
+        label: Committee roster
     committees:
       program:
         - name: Kai Hormann
@@ -576,6 +732,31 @@ editions:
         - name: Charlie C.L. Wang
           affiliation: The Chinese University of Hong Kong, Hong Kong
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2014-04-08
+        reference: https://solidmodeling.org/2014/home/home-importantdates.html
+        deliverable: paper
+      - milestone: notification
+        at: 2014-07-17
+        reference: https://solidmodeling.org/2014/home/home-importantdates.html
+      - milestone: camera-ready
+        at: 2014-08-01
+        reference: https://solidmodeling.org/2014/home/home-importantdates.html
+      - milestone: submission-registration
+        at: 2014-03-30
+        reference: https://solidmodeling.org/2014/home/home-importantdates.html
+        deliverable: abstract
+      - milestone: notification
+        at: 2014-05-22
+        reference: https://solidmodeling.org/2014/home/home-importantdates.html
+        id: first-review
+        label: First review notification
+      - milestone: final
+        at: 2014-06-09
+        reference: https://solidmodeling.org/2014/home/home-importantdates.html
+        id: revision
+        label: Revised papers
   2015:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -606,6 +787,47 @@ editions:
         - name: Horea Ilies
           affiliation: University of Connecticut
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2015-03-27
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+        deliverable: paper
+      - milestone: notification
+        at: 2015-06-26
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+      - milestone: camera-ready
+        at: 2015-07-10
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+      - milestone: registration
+        at: 2015-09-14
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+        tier: regular
+      - milestone: submission-registration
+        at: 2015-03-20
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+        deliverable: abstract
+      - milestone: submission
+        at: 2015-06-08
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+        deliverable: talk
+        label: Contributed talks and posters
+        id: contributed-talks
+      - milestone: submission
+        at: 2015-06-08
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+        deliverable: proposal
+        label: Minisymposia
+        id: minisymposia
+      - milestone: notification
+        at: 2015-05-22
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+        id: first-review
+        label: First review notification
+      - milestone: final
+        at: 2015-06-12
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
+        id: revision
+        label: Revised papers
   2016:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -633,6 +855,10 @@ editions:
         - name: Konrad Polthier
           affiliation: Freie Universitaet Berlin
           role: chair
+    relationships:
+      - type: part-of
+        series: IGS
+        edition: 2016
   2017:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -675,6 +901,9 @@ editions:
       - type: source
         url: https://solidmodeling.org/spm-conferences/
         label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
+        label: BCAM call and deadlines
     committees:
       program:
         - name: Jessica Zhang
@@ -696,6 +925,35 @@ editions:
         - name: Helmut Pottman
           affiliation: TU Wien
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2018-02-16T23:59:00+00:00
+        reference: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
+        deliverable: paper
+      - milestone: notification
+        at: 2018-04-20T23:59:00+00:00
+        reference: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
+      - milestone: camera-ready
+        at: 2018-04-27T23:59:00+00:00
+        reference: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
+      - milestone: submission-registration
+        at: 2018-02-02T23:59:00+00:00
+        reference: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
+        deliverable: abstract
+      - milestone: notification
+        at: 2018-03-26T23:59:00+00:00
+        reference: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
+        id: first-review
+        label: First review notification
+      - milestone: final
+        at: 2018-04-13T23:59:00+00:00
+        reference: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
+        id: revision
+        label: Revised papers
+      - milestone: notification
+        at: 2018-05-01T23:59:00+00:00
+        reference: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
+        deliverable: poster
   2019:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -751,6 +1009,10 @@ editions:
       - milestone: camera-ready
         at: 2019-04-29
         deliverable: paper
+    relationships:
+      - type: part-of
+        series: IGS
+        edition: 2019
   2020:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -1304,6 +1566,10 @@ editions:
         overall:
           submitted: 54
           accepted: 16
+    relationships:
+      - type: part-of
+        series: IGS
+        edition: 2023
   2024:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -1852,3 +2118,7 @@ editions:
       - milestone: camera-ready
         at: 2027-05-24T23:59:00-12:00
         deliverable: paper
+    relationships:
+      - type: part-of
+        series: IGS
+        edition: 2027
