@@ -370,8 +370,27 @@ editions:
         label: IASS symposium history
       - type: website
         url: https://iass2012.wordpress.com/about/
+      - type: cfp
+        url: https://iass2012.wordpress.com/call-for-papers/
     notes:
       - "Symposium theme: IASS-APCS 2012: From Spatial Structures to Space Structures."
+    deadlines:
+      - milestone: submission
+        at: 2011-09-30
+        deliverable: abstract
+        reference: https://iass2012.wordpress.com/call-for-papers/
+      - milestone: notification
+        at: 2011-10-21
+        deliverable: abstract
+        reference: https://iass2012.wordpress.com/call-for-papers/
+      - milestone: submission
+        at: 2012-01-15
+        deliverable: paper
+        reference: https://iass2012.wordpress.com/call-for-papers/
+      - milestone: registration
+        at: 2012-02-28
+        tier: early
+        reference: https://iass2012.wordpress.com/call-for-papers/
   2013:
     when:
       start: 2013-09-23
@@ -504,8 +523,38 @@ editions:
       - type: proceedings
         url: https://iass-structures.org/Proceedings-Info
         label: IASS proceedings archive
+      - type: source
+        url: https://web.archive.org/web/20160401000000/http://iass2016.jp/dates/dates_en.html
+        label: Important dates
     notes:
       - "Symposium theme: Spatial Structures in the 21st Century."
+    deadlines:
+      - milestone: submission
+        at: 2016-03-14
+        deliverable: abstract
+        reference: https://web.archive.org/web/20160401000000/http://iass2016.jp/dates/dates_en.html
+        previous:
+          - at: 2016-02-29
+            reason: extended
+      - milestone: notification
+        at: 2016-04-15
+        deliverable: abstract
+        reference: https://web.archive.org/web/20160401000000/http://iass2016.jp/dates/dates_en.html
+        previous:
+          - at: 2016-03-31
+            reason: rescheduled
+      - milestone: submission
+        at: 2016-05-31
+        deliverable: paper
+        reference: https://web.archive.org/web/20160401000000/http://iass2016.jp/dates/dates_en.html
+      - milestone: notification
+        at: 2016-06-30
+        deliverable: paper
+        reference: https://web.archive.org/web/20160401000000/http://iass2016.jp/dates/dates_en.html
+      - milestone: registration
+        at: 2016-07-31
+        tier: early
+        reference: https://web.archive.org/web/20160401000000/http://iass2016.jp/dates/dates_en.html
   2017:
     when:
       start: 2017-09-25
@@ -561,6 +610,9 @@ editions:
       - type: source
         url: https://congress.cimne.com/formandforce2019/frontal/Autor.asp
         label: Instructions for authors
+      - type: source
+        url: http://congress.cimne.com/Formandforce2019/frontal/Dates.asp
+        label: Important dates
     notes:
       - "Symposium theme: IASS 60th Anniversary: Form and Force."
     committees:
@@ -578,6 +630,23 @@ editions:
       - milestone: camera-ready
         at: 2019-05-31
         reference: https://congress.cimne.com/formandforce2019/frontal/Autor.asp
+      - milestone: submission
+        at: 2019-03-01
+        deliverable: abstract
+        reference: http://congress.cimne.com/Formandforce2019/frontal/Dates.asp
+      - milestone: notification
+        at: 2019-03-26
+        deliverable: abstract
+        reference: http://congress.cimne.com/Formandforce2019/frontal/Dates.asp
+      - milestone: registration
+        at: 2019-05-31
+        tier: early
+        reference: http://congress.cimne.com/Formandforce2019/frontal/Dates.asp
+      - milestone: registration
+        at: 2019-05-31
+        tier: regular
+        label: Author registration
+        reference: http://congress.cimne.com/Formandforce2019/frontal/Dates.asp
   2021:
     when:
       start: 2021-08-23
@@ -626,25 +695,53 @@ editions:
         label: IASS proceedings archive
       - type: cfp
         url: https://www.aconf.org/conf_179327/news/4507.html
+      - type: cfp
+        url: https://iass2022.aconf.org/news/4580.html
     notes:
       - "Symposium theme: IASS-APCS 2022: Innovation-Sustainability-Legacy."
       - The Beijing organizers held the symposium online, jointly with the Asia-Pacific Conference on Spatial Structures.
     deadlines:
       - milestone: submission
-        at: 2022-05-31
+        at: 2022-03-31
         deliverable: abstract
-        reference: https://www.aconf.org/conf_179327/news/4507.html
+        reference: https://iass2022.aconf.org/news/4580.html
+        previous:
+          - at: 2022-01-31
+            reason: extended
       - milestone: submission
-        at: 2022-07-12
+        at: 2022-06-30
         deliverable: paper
-        reference: https://www.aconf.org/conf_179327/news/4507.html
+        reference: https://iass2022.aconf.org/news/4580.html
+        previous:
+          - at: 2022-04-30
+            reason: extended
+          - at: 2022-05-31
+            reason: extended
+          - at: 2022-06-15
+            reason: extended
       - milestone: notification
-        at: 2022-07-21
+        at: 2022-07-15
         deliverable: paper
-        reference: https://www.aconf.org/conf_179327/news/4507.html
+        reference: https://iass2022.aconf.org/news/4580.html
+        previous:
+          - at: 2022-05-31
+            reason: rescheduled
+          - at: 2022-06-30
+            reason: rescheduled
       - milestone: camera-ready
         at: 2022-07-31
         reference: https://www.aconf.org/conf_179327/news/4507.html
+      - milestone: notification
+        at: 2022-04-30
+        deliverable: abstract
+        reference: https://iass2022.aconf.org/news/4580.html
+        previous:
+          - at: 2022-02-28
+            reason: rescheduled
+      - milestone: registration
+        at: 2022-07-15
+        tier: early
+        reference: https://iass2022.aconf.org/news/4580.html
   2023:
     when:
       start: 2023-07-10
@@ -659,8 +756,29 @@ editions:
       - type: proceedings
         url: https://iass-structures.org/Proceedings-Info
         label: IASS proceedings archive
+      - type: cfp
+        url: https://web.archive.org/web/20230401000000/https://www.iass2023.org.au/
     notes:
       - "Symposium theme: Integration of Design and Fabrication."
+    deadlines:
+      - milestone: submission
+        at: 2023-01-31
+        deliverable: abstract
+        reference: https://web.archive.org/web/20230401000000/https://www.iass2023.org.au/
+      - milestone: notification
+        at:
+          month: 2023-02
+          part: mid
+        deliverable: abstract
+        reference: https://web.archive.org/web/20230401000000/https://www.iass2023.org.au/
+      - milestone: submission
+        at: 2023-03-31
+        deliverable: paper
+        reference: https://web.archive.org/web/20230401000000/https://www.iass2023.org.au/
+      - milestone: notification
+        at: 2023-04-30
+        deliverable: paper
+        reference: https://web.archive.org/web/20230401000000/https://www.iass2023.org.au/
   2024:
     when:
       start: 2024-08-26

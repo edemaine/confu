@@ -53,6 +53,19 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip1997.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/44-IAPR-TC10.pdf
+    deadlines:
+      - milestone: submission
+        at: 1997-01-31
+        deliverable: abstract
+        reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/44-IAPR-TC10.pdf
+      - milestone: notification
+        at: 1997-04-25
+        reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/44-IAPR-TC10.pdf
+      - milestone: camera-ready
+        at: 1997-06-13
+        reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/44-IAPR-TC10.pdf
   1998:
     when:
       start: 1998-10-04
@@ -184,6 +197,19 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip2007.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://www.2007.ieeeicip.org/www.securecms.com/icip2007/default.html
+    deadlines:
+      - milestone: submission
+        at: 2007-01-19
+        deliverable: paper
+        reference: https://www.2007.ieeeicip.org/www.securecms.com/icip2007/default.html
+      - milestone: notification
+        at: 2007-04-27
+        reference: https://www.2007.ieeeicip.org/www.securecms.com/icip2007/default.html
+      - milestone: camera-ready
+        at: 2007-06-08
+        reference: https://www.2007.ieeeicip.org/www.securecms.com/icip2007/default.html
   2008:
     when:
       start: 2008-10-12
@@ -195,6 +221,27 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip2008.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://www.icip08.org/CallForPapers.asp
+    deadlines:
+      - milestone: submission
+        at: 2008-01-18
+        deliverable: paper
+        reference: https://www.icip08.org/CallForPapers.asp
+      - milestone: notification
+        at: 2008-04-29
+        reference: https://www.icip08.org/CallForPapers.asp
+      - milestone: camera-ready
+        at: 2008-07-21
+        reference: https://www.icip08.org/CallForPapers.asp
+        previous:
+          - at: 2008-06-15
+            reason: extended
+      - milestone: registration
+        at: 2008-07-21
+        tier: regular
+        label: Author registration
+        reference: https://www.icip08.org/CallForPapers.asp
   2009:
     when:
       start: 2009-11-07
@@ -243,6 +290,29 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://icip2012.com/
+    deadlines:
+      - milestone: submission
+        at: 2012-01-19
+        deliverable: paper
+        reference: https://icip2012.com/
+        previous:
+          - at: 2012-01-12
+            reason: extended
+      - milestone: notification
+        at: 2012-04-17
+        reference: https://icip2012.com/
+      - milestone: camera-ready
+        at: 2012-05-18
+        reference: https://icip2012.com/
+      - milestone: registration
+        at: 2012-06-15
+        tier: regular
+        label: Author registration
+        reference: https://icip2012.com/
+      - milestone: registration
+        at: 2012-07-24
+        tier: early
+        reference: https://icip2012.com/
   2013:
     when:
       start: 2013-09-15
@@ -269,6 +339,27 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://icip2014.wp.imt.fr/
+      - type: cfp
+        url: https://icip2014.wp.imt.fr/paper-submission/
+    deadlines:
+      - milestone: submission
+        at: 2014-02-14
+        deliverable: paper
+        reference: https://icip2014.wp.imt.fr/paper-submission/
+        previous:
+          - at: 2014-01-31
+            reason: extended
+      - milestone: notification
+        at: 2014-05-21
+        reference: https://icip2014.wp.imt.fr/paper-submission/
+      - milestone: camera-ready
+        at: 2014-06-08
+        reference: https://icip2014.wp.imt.fr/paper-submission/
+      - milestone: registration
+        at: 2014-06-15
+        tier: regular
+        label: Author registration
+        reference: https://icip2014.wp.imt.fr/paper-submission/
   2015:
     when:
       start: 2015-09-27
@@ -285,6 +376,8 @@ editions:
       - type: source
         url: https://www.2015.ieeeicip.org/www.icip2015.org/doc/Program-ICIP2015.pdf
         label: Conference paper statistics
+      - type: cfp
+        url: https://icip2015.org/papersubmission.html
     counts:
       submissions:
         overall:
@@ -296,6 +389,21 @@ editions:
           role: chair
         - name: Jean-Philippe Thiran
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2015-01-30
+        deliverable: paper
+        reference: https://icip2015.org/papersubmission.html
+        previous:
+          - at: 2015-01-15
+            reason: extended
+      - milestone: notification
+        at: 2015-04-30
+        reference: https://icip2015.org/papersubmission.html
+      - milestone: submission
+        at: 2015-05-21
+        deliverable: revision
+        reference: https://icip2015.org/papersubmission.html
   2016:
     when:
       start: 2016-09-25
@@ -325,6 +433,9 @@ editions:
       - type: source
         url: https://www.2017.ieeeicip.org/Committee.html
         label: Conference committees
+      - type: source
+        url: https://www.2017.ieeeicip.org/ImportantDates.html
+        label: Important dates
     committees:
       organizing:
         - name: Xinggang Lin
@@ -340,6 +451,17 @@ editions:
           role: chair
         - name: Yu-Jin Zhang
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2017-02-07
+        deliverable: paper
+        reference: https://www.2017.ieeeicip.org/ImportantDates.html
+      - milestone: notification
+        at: 2017-05-08
+        reference: https://www.2017.ieeeicip.org/ImportantDates.html
+      - milestone: camera-ready
+        at: 2017-05-31
+        reference: https://www.2017.ieeeicip.org/ImportantDates.html
   2018:
     when:
       start: 2018-10-07
@@ -366,6 +488,27 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://2019.ieeeicip.org/
+      - type: cfp
+        url: https://cmsworkshops.com/ICIP2019/Papers.asp
+    deadlines:
+      - milestone: submission
+        at: 2019-02-08
+        deliverable: paper
+        reference: https://cmsworkshops.com/ICIP2019/Papers.asp
+        previous:
+          - at: 2019-01-31
+            reason: extended
+      - milestone: notification
+        at: 2019-04-30
+        reference: https://cmsworkshops.com/ICIP2019/Papers.asp
+      - milestone: camera-ready
+        at: 2019-05-15
+        reference: https://cmsworkshops.com/ICIP2019/Papers.asp
+      - milestone: registration
+        at: 2019-05-15
+        tier: regular
+        label: Author registration
+        reference: https://cmsworkshops.com/ICIP2019/Papers.asp
   2020:
     when:
       start: 2020-10-25
@@ -424,6 +567,46 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://www.2021.ieeeicip.org/
+      - type: cfp
+        url: https://cmsworkshops.com/ICIP2021/Papers.asp
+    deadlines:
+      - milestone: submission
+        at: 2021-01-25
+        deliverable: paper
+        reference: https://cmsworkshops.com/ICIP2021/Papers.asp
+        previous:
+          - at: 2021-01-13
+            reason: extended
+      - milestone: submission
+        at: 2021-02-20
+        deliverable: paper
+        label: Special session papers
+        reference: https://cmsworkshops.com/ICIP2021/Papers.asp
+        previous:
+          - at: 2021-02-14
+            reason: extended
+      - milestone: notification
+        at: 2021-04-14
+        label: Reviews available
+        reference: https://cmsworkshops.com/ICIP2021/Papers.asp
+      - milestone: submission
+        at: 2021-04-21
+        deliverable: rebuttal
+        reference: https://cmsworkshops.com/ICIP2021/Papers.asp
+      - milestone: notification
+        at: 2021-05-19
+        reference: https://cmsworkshops.com/ICIP2021/Papers.asp
+      - milestone: camera-ready
+        at: 2021-06-16
+        reference: https://cmsworkshops.com/ICIP2021/Papers.asp
+      - milestone: registration
+        at: 2021-07-22
+        tier: regular
+        label: Author registration
+        reference: https://cmsworkshops.com/ICIP2021/Papers.asp
+        previous:
+          - at: 2021-06-25
+            reason: extended
   2022:
     when:
       start: 2022-10-16
@@ -638,19 +821,27 @@ editions:
         url: https://2027.ieeeicip.org/important-dates/
     deadlines:
       - milestone: submission
-        at: 2027-03-31
+        at: 2027-03-31T23:59:00-12:00
         deliverable: paper
         reference: https://2027.ieeeicip.org/important-dates/
       - milestone: notification
-        at: 2027-08-06
+        at: 2027-08-06T23:59:00-12:00
         reference: https://2027.ieeeicip.org/important-dates/
       - milestone: camera-ready
-        at: 2027-08-11
+        at: 2027-08-11T23:59:00-12:00
         reference: https://2027.ieeeicip.org/important-dates/
       - milestone: registration
-        at: 2027-08-25
+        at: 2027-08-25T23:59:00-12:00
         notes:
           - Author registration
+        reference: https://2027.ieeeicip.org/important-dates/
+      - milestone: notification
+        at: 2027-06-25T23:59:00-12:00
+        label: Reviews available
+        reference: https://2027.ieeeicip.org/important-dates/
+      - milestone: submission
+        at: 2027-07-07T23:59:00-12:00
+        deliverable: rebuttal
         reference: https://2027.ieeeicip.org/important-dates/
   2028:
     when:

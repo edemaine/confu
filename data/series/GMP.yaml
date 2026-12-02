@@ -70,6 +70,8 @@ editions:
       - type: source
         url: https://www.asiagraphics.org/GMPConferences
         label: AsiaGraphics conference archive
+      - type: cfp
+        url: https://www.myhyun.com/m/3652
     counts:
       submissions:
         overall:
@@ -86,6 +88,14 @@ editions:
           role: chair
         - name: Guozhao Wang
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2003-09-30
+        deliverable: paper
+        reference: https://www.myhyun.com/m/3652
+      - milestone: notification
+        at: 2003-11-25
+        reference: https://www.myhyun.com/m/3652
   2006:
     location: Pittsburgh, Pennsylvania, USA
     when:
@@ -110,16 +120,28 @@ editions:
         at: 2006-03-08
         reference: https://www.contrib.andrew.cmu.edu/org/GMP2006/GMP2006-CFP.pdf
         deliverable: abstract
+        previous:
+          - at: 2006-02-15
+            reason: extended
       - milestone: submission
         at: 2006-03-12
         reference: https://www.contrib.andrew.cmu.edu/org/GMP2006/GMP2006-CFP.pdf
         deliverable: paper
+        previous:
+          - at: 2006-03-01
+            reason: extended
       - milestone: notification
         at: 2006-04-22
         reference: https://www.contrib.andrew.cmu.edu/org/GMP2006/GMP2006-CFP.pdf
+        previous:
+          - at: 2006-04-15
+            reason: rescheduled
       - milestone: camera-ready
         at: 2006-05-07
         reference: https://www.contrib.andrew.cmu.edu/org/GMP2006/GMP2006-CFP.pdf
+        previous:
+          - at: 2006-05-01
+            reason: extended
     counts:
       submissions:
         overall:
@@ -524,6 +546,8 @@ editions:
       - type: source
         url: https://asiagraphics.org/GMPConferences
         label: AsiaGraphics conference archive
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg02310.html
     specialIssues:
       - Computer Aided Geometric Design
     counts:
@@ -531,6 +555,15 @@ editions:
         overall:
           submitted: 72
           accepted: 21
+    deadlines:
+      - milestone: submission
+        at: 2016-11-03
+        deliverable: abstract
+        reference: https://sarielhp.org/research/CG/compgeom/msg02310.html
+      - milestone: submission
+        at: 2016-11-10
+        deliverable: paper
+        reference: https://sarielhp.org/research/CG/compgeom/msg02310.html
   2018:
     location: Aachen, Germany
     when:
@@ -993,6 +1026,8 @@ editions:
       - type: source
         url: https://asiagraphics.org/GMPConferences
         label: AsiaGraphics conference archive
+      - type: cfp
+        url: https://asiagraphics.org/docs/AG-Newsletter-Issue8.pdf
     specialIssues:
       - Computer Aided Geometric Design
     counts:
@@ -1017,6 +1052,29 @@ editions:
           role: chair
         - name: Changhe Tu
           role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2023-12-11T23:59:59Z
+        deliverable: abstract
+        reference: https://asiagraphics.org/docs/AG-Newsletter-Issue8.pdf
+      - milestone: submission
+        at: 2023-12-18T23:59:59Z
+        deliverable: paper
+        reference: https://asiagraphics.org/docs/AG-Newsletter-Issue8.pdf
+      - milestone: notification
+        at: 2024-02-18
+        label: First review notification
+        reference: https://asiagraphics.org/docs/AG-Newsletter-Issue8.pdf
+      - milestone: final
+        at: 2024-03-17T23:59:59Z
+        label: Revised papers
+        reference: https://asiagraphics.org/docs/AG-Newsletter-Issue8.pdf
+      - milestone: notification
+        at: 2024-03-31
+        reference: https://asiagraphics.org/docs/AG-Newsletter-Issue8.pdf
+      - milestone: camera-ready
+        at: 2024-04-14
+        reference: https://asiagraphics.org/docs/AG-Newsletter-Issue8.pdf
   2025:
     location: St. Louis, Missouri, USA
     when:
@@ -1036,6 +1094,9 @@ editions:
       - type: cfp
         url: https://sarielhp.org/research/CG/compgeom/msg03421.html
         label: Second call for papers
+      - type: source
+        url: https://sites.wustl.edu/gmp2025/registration/
+        label: Registration deadlines
     specialIssues:
       - Computer Aided Geometric Design
     counts:
@@ -1071,6 +1132,10 @@ editions:
         reference: https://sarielhp.org/research/CG/compgeom/msg03421.html
         id: revision
         label: Revised papers
+      - milestone: registration
+        at: 2025-05-01
+        tier: regular
+        reference: https://sites.wustl.edu/gmp2025/registration/
     committees:
       program:
         - name: Klaus Hildebrandt

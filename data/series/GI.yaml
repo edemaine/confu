@@ -277,6 +277,8 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi1996-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/30-IAPR-TC10.pdf#page=7
     title: Graphics Interface 1996
     counts:
       submissions:
@@ -301,6 +303,11 @@ editions:
         - name: Demetri Terzopoulos
         - name: Marceli Wein
         - name: Brian Wyvill
+    deadlines:
+      - milestone: submission
+        at: 1995-10-31
+        deliverable: paper
+        reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/30-IAPR-TC10.pdf#page=7
   1997:
     location: Kelowna, British Columbia, Canada
     when:
@@ -383,6 +390,20 @@ editions:
         notes:
           - posters and videos
           - HARDCOPY
+      - milestone: notification
+        at: 1999-02-01
+        reference: https://web.archive.org/web/19990209153007/http://www.dgp.toronto.edu/gi99/CFP.html
+      - milestone: camera-ready
+        at: 1999-03-29
+        reference: https://web.archive.org/web/19990209153007/http://www.dgp.toronto.edu/gi99/CFP.html
+      - milestone: notification
+        at: 1999-04-02
+        deliverable: poster
+        reference: https://web.archive.org/web/19990209153007/http://www.dgp.toronto.edu/gi99/CFP.html
+      - milestone: notification
+        at: 1999-04-02
+        deliverable: video
+        reference: https://web.archive.org/web/19990209153007/http://www.dgp.toronto.edu/gi99/CFP.html
     when:
       start: 1999-06-02
       end: 1999-06-04
@@ -396,6 +417,8 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi1999-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/19990209153007/http://www.dgp.toronto.edu/gi99/CFP.html
     title: Graphics Interface 1999
     counts:
       submissions:
@@ -505,6 +528,14 @@ editions:
         at: 2001-04-16
         reference: https://graphicsinterface.org/wp-content/uploads/gi2000-frontmatter.pdf#page=10
         deliverable: poster
+      - milestone: submission
+        at: 2001-03-26
+        deliverable: video
+        reference: https://graphicsinterface.org/wp-content/uploads/gi2000-frontmatter.pdf#page=10
+      - milestone: notification
+        at: 2001-04-16
+        deliverable: video
+        reference: https://graphicsinterface.org/wp-content/uploads/gi2000-frontmatter.pdf#page=10
     committees:
       program:
         - name: Benjamin Watson
@@ -534,12 +565,33 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://web.archive.org/web/20011212182935/http://www.cs.yorku.ca/~gi2002/CFP.htm
     title: Graphics Interface 2002
     counts:
       submissions:
         overall:
           submitted: 96
           accepted: 26
+    deadlines:
+      - milestone: submission
+        at: 2001-11-19
+        deliverable: paper
+        reference: https://web.archive.org/web/20011212182935/http://www.cs.yorku.ca/~gi2002/CFP.htm
+      - milestone: notification
+        at: 2002-02-18
+        reference: https://web.archive.org/web/20011212182935/http://www.cs.yorku.ca/~gi2002/CFP.htm
+      - milestone: submission
+        at: 2002-03-01
+        deliverable: poster
+        reference: https://web.archive.org/web/20011212182935/http://www.cs.yorku.ca/~gi2002/CFP.htm
+      - milestone: submission
+        at: 2002-03-01
+        deliverable: video
+        reference: https://web.archive.org/web/20011212182935/http://www.cs.yorku.ca/~gi2002/CFP.htm
+      - milestone: camera-ready
+        at: 2002-03-22
+        reference: https://web.archive.org/web/20011212182935/http://www.cs.yorku.ca/~gi2002/CFP.htm
   2003:
     location: Halifax, Nova Scotia, Canada
     when:
@@ -593,6 +645,8 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi2004-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20040607180608/http://www.dgp.toronto.edu/GI2004/
     title: Graphics Interface 2004
     counts:
       submissions:
@@ -630,6 +684,11 @@ editions:
         - name: Roel Vertegaal
         - name: Oleg Veryovka
         - name: Michiel van de Panne
+    deadlines:
+      - milestone: submission
+        at: 2004-04-05
+        deliverable: poster
+        reference: https://web.archive.org/web/20040607180608/http://www.dgp.toronto.edu/GI2004/
   2005:
     location: Victoria, British Columbia, Canada
     when:
@@ -717,6 +776,8 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi2006-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.cs.usask.ca/~gutwin/gi/cfp.html
     title: Graphics Interface 2006
     counts:
       submissions:
@@ -729,6 +790,27 @@ editions:
           role: chair
         - name: Stephen Mann
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2005-11-21T17:00:00-08:00
+        deliverable: paper
+        label: Graphics papers
+        reference: https://www.cs.usask.ca/~gutwin/gi/cfp.html
+      - milestone: submission
+        at: 2005-12-19T17:00:00-08:00
+        deliverable: paper
+        label: HCI papers
+        reference: https://www.cs.usask.ca/~gutwin/gi/cfp.html
+      - milestone: notification
+        at: 2006-02-24
+        reference: https://www.cs.usask.ca/~gutwin/gi/cfp.html
+      - milestone: camera-ready
+        at: 2006-03-12
+        reference: https://www.cs.usask.ca/~gutwin/gi/cfp.html
+      - milestone: submission
+        at: 2006-03-26
+        deliverable: poster
+        reference: https://www.cs.usask.ca/~gutwin/gi/cfp.html
   2007:
     location: Montréal, Québec, Canada
     when:
@@ -741,6 +823,8 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi2007-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20070205001825/http://www.csc.ncsu.edu/faculty/healey/GI_2007/index.html
     title: Graphics Interface 2007
     counts:
       submissions:
@@ -753,6 +837,17 @@ editions:
           role: chair
         - name: Edward Lank
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2006-12-22T17:00:00-08:00
+        deliverable: paper
+        reference: https://web.archive.org/web/20070205001825/http://www.csc.ncsu.edu/faculty/healey/GI_2007/index.html
+      - milestone: notification
+        at: 2007-02-19
+        reference: https://web.archive.org/web/20070205001825/http://www.csc.ncsu.edu/faculty/healey/GI_2007/index.html
+      - milestone: camera-ready
+        at: 2007-03-14
+        reference: https://web.archive.org/web/20070205001825/http://www.csc.ncsu.edu/faculty/healey/GI_2007/index.html
   2008:
     location: Windsor, Ontario, Canada
     when:
@@ -765,6 +860,8 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi2008-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20080201000000/http://www.hvilab.iat.sfu.ca/GI2008/
     title: Graphics Interface 2008
     counts:
       submissions:
@@ -777,6 +874,21 @@ editions:
           role: chair
         - name: Lyn Bartram
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2007-12-21
+        deliverable: paper
+        reference: https://web.archive.org/web/20080201000000/http://www.hvilab.iat.sfu.ca/GI2008/
+      - milestone: notification
+        at: 2008-02-19
+        reference: https://web.archive.org/web/20080201000000/http://www.hvilab.iat.sfu.ca/GI2008/
+      - milestone: camera-ready
+        at: 2008-03-14
+        reference: https://web.archive.org/web/20080201000000/http://www.hvilab.iat.sfu.ca/GI2008/
+      - milestone: submission
+        at: 2008-03-31T17:00:00-08:00
+        deliverable: poster
+        reference: https://web.archive.org/web/20080201000000/http://www.hvilab.iat.sfu.ca/GI2008/
   2009:
     location: Kelowna, British Columbia, Canada
     when:
@@ -801,12 +913,41 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: http://people.scs.carleton.ca/~mould/gi2010/
+      - type: cfp
+        url: http://people.scs.carleton.ca/~mould/gi2010/CFP.html
+      - type: source
+        url: http://people.scs.carleton.ca/~mould/gi2010/registration.html
+        label: Registration deadlines
     title: Graphics Interface 2010
     counts:
       submissions:
         overall:
           submitted: 88
           accepted: 36
+    deadlines:
+      - milestone: submission
+        at: 2009-12-21T23:59:00-08:00
+        deliverable: paper
+        reference: http://people.scs.carleton.ca/~mould/gi2010/
+        previous:
+          - at: 2009-12-16T23:59:00-08:00
+            reason: extended
+      - milestone: notification
+        at: 2010-02-23
+        reference: http://people.scs.carleton.ca/~mould/gi2010/
+      - milestone: camera-ready
+        at: 2010-03-12T17:00:00-08:00
+        reference: http://people.scs.carleton.ca/~mould/gi2010/
+      - milestone: submission
+        at: 2010-04-21T17:00:00-08:00
+        deliverable: poster
+        reference: http://people.scs.carleton.ca/~mould/gi2010/CFP.html
+      - milestone: registration
+        at: 2010-04-30
+        tier: early
+        reference: http://people.scs.carleton.ca/~mould/gi2010/registration.html
   2011:
     location: St. John's, Newfoundland and Labrador, Canada
     when:
@@ -816,12 +957,43 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://web.cs.dal.ca/~sbrooks/gi2011/
+      - type: source
+        url: https://web.cs.dal.ca/~sbrooks/gi2011/registration.html
+        label: Registration deadlines
     title: Graphics Interface 2011
     counts:
       submissions:
         overall:
           submitted: 74
           accepted: 29
+    deadlines:
+      - milestone: submission
+        at: 2010-12-20T23:59:00-08:00
+        deliverable: paper
+        reference: https://web.cs.dal.ca/~sbrooks/gi2011/
+        previous:
+          - at: 2010-12-18
+            reason: extended
+      - milestone: notification
+        at: 2011-03-03
+        reference: https://web.cs.dal.ca/~sbrooks/gi2011/
+      - milestone: camera-ready
+        at: 2011-03-18
+        reference: https://web.cs.dal.ca/~sbrooks/gi2011/
+      - milestone: submission
+        at: 2011-04-15T23:59:00-08:00
+        deliverable: poster
+        reference: https://web.cs.dal.ca/~sbrooks/gi2011/
+      - milestone: notification
+        at: 2011-04-25
+        deliverable: poster
+        reference: https://web.cs.dal.ca/~sbrooks/gi2011/
+      - milestone: registration
+        at: 2011-04-30
+        tier: early
+        reference: https://web.cs.dal.ca/~sbrooks/gi2011/registration.html
   2012:
     location: Toronto, Ontario, Canada
     when:
@@ -834,6 +1006,11 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi2012-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.cs.dal.ca/~sbrooks/gi2012/CFP.html
+      - type: source
+        url: https://web.cs.dal.ca/~sbrooks/gi2012/registration.html
+        label: Registration deadlines
     title: Graphics Interface 2012
     counts:
       submissions:
@@ -851,6 +1028,24 @@ editions:
           role: chair
         - name: Kirstie Hawkey
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2011-12-22T23:59:00-08:00
+        deliverable: paper
+        reference: https://web.cs.dal.ca/~sbrooks/gi2012/CFP.html
+        previous:
+          - at: 2011-12-20
+            reason: extended
+      - milestone: notification
+        at: 2012-03-03
+        reference: https://web.cs.dal.ca/~sbrooks/gi2012/CFP.html
+      - milestone: camera-ready
+        at: 2012-03-18
+        reference: https://web.cs.dal.ca/~sbrooks/gi2012/CFP.html
+      - milestone: registration
+        at: 2012-04-30
+        tier: early
+        reference: https://web.cs.dal.ca/~sbrooks/gi2012/registration.html
   2013:
     location: Regina, Saskatchewan, Canada
     when:
@@ -860,12 +1055,35 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://web.archive.org/web/20130201000000/http://pages.cpsc.ucalgary.ca/~samavati/gi2013/CFP.html
+      - type: cfp
+        url: https://web.archive.org/web/20130201000000/http://pages.cpsc.ucalgary.ca/~samavati/gi2013/posters.html
     title: Graphics Interface 2013
     counts:
       submissions:
         overall:
           submitted: 68
           accepted: 29
+    deadlines:
+      - milestone: submission
+        at: 2012-12-18T23:59:00-08:00
+        deliverable: paper
+        reference: https://web.archive.org/web/20130201000000/http://pages.cpsc.ucalgary.ca/~samavati/gi2013/CFP.html
+      - milestone: notification
+        at: 2013-03-03
+        reference: https://web.archive.org/web/20130201000000/http://pages.cpsc.ucalgary.ca/~samavati/gi2013/CFP.html
+      - milestone: camera-ready
+        at: 2013-03-18
+        reference: https://web.archive.org/web/20130201000000/http://pages.cpsc.ucalgary.ca/~samavati/gi2013/CFP.html
+      - milestone: submission
+        at: 2013-04-05T23:59:00-08:00
+        deliverable: poster
+        reference: https://web.archive.org/web/20130201000000/http://pages.cpsc.ucalgary.ca/~samavati/gi2013/posters.html
+      - milestone: notification
+        at: 2013-04-15
+        deliverable: poster
+        reference: https://web.archive.org/web/20130201000000/http://pages.cpsc.ucalgary.ca/~samavati/gi2013/posters.html
   2014:
     location: Montréal, Québec, Canada
     when:
@@ -878,6 +1096,11 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi2014-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.cs.mcgill.ca/~kry/gi2014/CFP.html
+      - type: source
+        url: https://www.cs.mcgill.ca/~kry/gi2014/registration.html
+        label: Registration deadlines
     title: Graphics Interface 2014
     counts:
       submissions:
@@ -895,6 +1118,29 @@ editions:
           role: chair
         - name: Andrea Bunt
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2013-12-18T23:59:00-08:00
+        deliverable: paper
+        reference: https://www.cs.mcgill.ca/~kry/gi2014/CFP.html
+      - milestone: notification
+        at: 2014-02-20
+        reference: https://www.cs.mcgill.ca/~kry/gi2014/CFP.html
+      - milestone: camera-ready
+        at: 2014-03-10
+        reference: https://www.cs.mcgill.ca/~kry/gi2014/CFP.html
+      - milestone: submission
+        at: 2014-03-14T23:59:00-08:00
+        deliverable: poster
+        reference: https://www.cs.mcgill.ca/~kry/gi2014/CFP.html
+      - milestone: notification
+        at: 2014-03-25
+        deliverable: poster
+        reference: https://www.cs.mcgill.ca/~kry/gi2014/CFP.html
+      - milestone: registration
+        at: 2014-04-07
+        tier: early
+        reference: https://www.cs.mcgill.ca/~kry/gi2014/registration.html
   2015:
     location: Halifax, Nova Scotia, Canada
     when:
@@ -938,6 +1184,13 @@ editions:
       - type: proceedings
         url: https://graphicsinterface.org/wp-content/uploads/gi2016-frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016/submissions/cfp/
+      - type: cfp
+        url: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016/submissions/call-for-posters/
+      - type: source
+        url: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016
+        label: Registration deadlines
     title: Graphics Interface 2016
     counts:
       submissions:
@@ -957,6 +1210,38 @@ editions:
           role: chair
         - name: Karyn Moffatt
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2015-12-23
+        deliverable: paper
+        label: Graphics papers
+        reference: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016/submissions/cfp/
+        previous:
+          - at: 2015-12-18T23:59:00-08:00
+            reason: extended
+      - milestone: submission
+        at: 2015-12-18T23:59:00-08:00
+        deliverable: paper
+        label: HCI papers
+        reference: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016/submissions/cfp/
+      - milestone: notification
+        at: 2016-02-25
+        reference: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016/submissions/cfp/
+      - milestone: camera-ready
+        at: 2016-03-14
+        reference: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016/submissions/cfp/
+      - milestone: submission
+        at: 2016-03-21T23:59:00-05:00
+        deliverable: poster
+        reference: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016/submissions/call-for-posters/
+      - milestone: notification
+        at: 2016-03-27
+        deliverable: poster
+        reference: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016/submissions/call-for-posters/
+      - milestone: registration
+        at: 2016-04-20
+        tier: early
+        reference: https://web.archive.org/web/20160201000000/http://graphicsinterface.org/conference/2016
   2017:
     location: Edmonton, Alberta, Canada
     when:
@@ -1028,6 +1313,8 @@ editions:
         label: Society conference archive
       - type: cfp
         url: https://conferences.graphicsinterface.org/2019/submissions/cfp/
+      - type: cfp
+        url: https://web.archive.org/web/20190201000000/http://graphicsinterface.org/conference/2019/submissions/call-for-posters/
     title: Graphics Interface 2019
     counts:
       submissions:
@@ -1045,6 +1332,26 @@ editions:
       - milestone: camera-ready
         at: 2019-03-18T23:59:00-05:00
         reference: https://conferences.graphicsinterface.org/2019/submissions/cfp/
+      - milestone: submission
+        at: 2019-03-29T23:59:00-05:00
+        deliverable: poster
+        label: Poster deadline A
+        reference: https://web.archive.org/web/20190201000000/http://graphicsinterface.org/conference/2019/submissions/call-for-posters/
+      - milestone: notification
+        at: 2019-04-12
+        deliverable: poster
+        label: Poster deadline A
+        reference: https://web.archive.org/web/20190201000000/http://graphicsinterface.org/conference/2019/submissions/call-for-posters/
+      - milestone: submission
+        at: 2019-04-26T23:59:00-05:00
+        deliverable: poster
+        label: Poster deadline B
+        reference: https://web.archive.org/web/20190201000000/http://graphicsinterface.org/conference/2019/submissions/call-for-posters/
+      - milestone: notification
+        at: 2019-05-10
+        deliverable: poster
+        label: Poster deadline B
+        reference: https://web.archive.org/web/20190201000000/http://graphicsinterface.org/conference/2019/submissions/call-for-posters/
   2020:
     location: Online
     when:

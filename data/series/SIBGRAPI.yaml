@@ -596,6 +596,8 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2011.pdf
         label: Society meeting minutes
+      - type: cfp
+        url: https://arquivo.sbmac.org.br/eventos.php?eid=109&tipo=
     counts:
       submissions:
         overall:
@@ -603,6 +605,25 @@ editions:
           accepted: 46
         notes:
           - Main full papers.
+    deadlines:
+      - milestone: submission-registration
+        at: 2011-04-23
+        deliverable: abstract
+        reference: https://arquivo.sbmac.org.br/eventos.php?eid=109&tipo=
+      - milestone: submission
+        at: 2011-05-01
+        deliverable: paper
+        reference: https://arquivo.sbmac.org.br/eventos.php?eid=109&tipo=
+      - milestone: notification
+        at: 2011-06-03
+        label: Reviews available
+        reference: https://arquivo.sbmac.org.br/eventos.php?eid=109&tipo=
+      - milestone: notification
+        at: 2011-06-20
+        reference: https://arquivo.sbmac.org.br/eventos.php?eid=109&tipo=
+      - milestone: camera-ready
+        at: 2011-07-10
+        reference: https://arquivo.sbmac.org.br/eventos.php?eid=109&tipo=
   2012:
     location: Ouro Preto, Brazil
     when:
@@ -615,6 +636,8 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2012.pdf
         label: Society meeting minutes
+      - type: cfp
+        url: https://groups.google.com/g/spc-l/c/6y-hrTRsEME
     counts:
       submissions:
         overall:
@@ -638,6 +661,17 @@ editions:
       program:
         - name: Carla Maria Dal Sasso Freitas
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2012-05-04
+        deliverable: paper
+        reference: https://groups.google.com/g/spc-l/c/6y-hrTRsEME
+      - milestone: notification
+        at: 2012-06-17
+        reference: https://groups.google.com/g/spc-l/c/6y-hrTRsEME
+      - milestone: camera-ready
+        at: 2012-07-06
+        reference: https://groups.google.com/g/spc-l/c/6y-hrTRsEME
   2013:
     location: Arequipa, Peru
     when:
@@ -650,6 +684,8 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2013.pdf
         label: Society meeting minutes
+      - type: cfp
+        url: https://ucsp.edu.pe/sibgrapi2013/index.php/eproceedings/
     counts:
       submissions:
         overall:
@@ -671,6 +707,33 @@ editions:
       program:
         - name: Luciana Nedel
           role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2013-05-04
+        reference: https://ucsp.edu.pe/sibgrapi2013/index.php/eproceedings/
+      - milestone: submission
+        at: 2013-05-08
+        deliverable: paper
+        reference: https://ucsp.edu.pe/sibgrapi2013/index.php/eproceedings/
+        previous:
+          - at: 2013-04-21
+            reason: extended
+          - at: 2013-04-29
+            reason: extended
+      - milestone: notification
+        at: 2013-06-10
+        reference: https://ucsp.edu.pe/sibgrapi2013/index.php/eproceedings/
+        previous:
+          - at: 2013-06-03
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2013-07-12
+        reference: https://ucsp.edu.pe/sibgrapi2013/index.php/eproceedings/
+        previous:
+          - at: 2013-06-23
+            reason: extended
+          - at: 2013-07-05
+            reason: extended
   2014:
     location: Rio de Janeiro, Brazil
     when:
@@ -683,6 +746,8 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2014.pdf
         label: Society meeting minutes
+      - type: cfp
+        url: https://emap.github.io/sibgrapi-2014/
     counts:
       submissions:
         overall:
@@ -706,6 +771,17 @@ editions:
       program:
         - name: Anderson Rocha
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2014-04-25
+        deliverable: paper
+        reference: https://emap.github.io/sibgrapi-2014/
+      - milestone: notification
+        at: 2014-06-15
+        reference: https://emap.github.io/sibgrapi-2014/
+      - milestone: camera-ready
+        at: 2014-06-30
+        reference: https://emap.github.io/sibgrapi-2014/
   2015:
     location: Salvador, Brazil
     when:
@@ -840,6 +916,8 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2019.pdf
         label: Society meeting minutes
+      - type: cfp
+        url: https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2019/001519.html
     counts:
       submissions:
         overall:
@@ -857,6 +935,17 @@ editions:
       program:
         - name: Marcos Lage
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2019-06-13
+        deliverable: paper
+        reference: https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2019/001519.html
+      - milestone: notification
+        at: 2019-07-20
+        reference: https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2019/001519.html
+      - milestone: camera-ready
+        at: 2019-07-31
+        reference: https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2019/001519.html
   2020:
     location: Online
     when:
@@ -884,6 +973,30 @@ editions:
           Computers & Graphics:
             submitted: 31
             accepted: 10
+    deadlines:
+      - milestone: submission
+        at: 2020-07-19
+        deliverable: paper
+        reference: https://sibgrapi2020.cin.ufpe.br/
+        previous:
+          - at: 2020-07-03
+            reason: extended
+          - at: 2020-07-10
+            reason: extended
+          - at: 2020-07-17
+            reason: extended
+      - milestone: notification
+        at: 2020-09-02
+        reference: https://sibgrapi2020.cin.ufpe.br/
+        previous:
+          - at: 2020-08-28
+            reason: extended
+      - milestone: camera-ready
+        at: 2020-09-30
+        reference: https://sibgrapi2020.cin.ufpe.br/
+        previous:
+          - at: 2020-09-11
+            reason: extended
   2021:
     location: Online
     when:

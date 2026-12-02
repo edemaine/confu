@@ -47,6 +47,12 @@ editions:
       - milestone: submission
         at: 1995-06-20
         reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/30-IAPR-TC10.pdf#page=7
+      - milestone: notification
+        at: 1995-09-15
+        reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/30-IAPR-TC10.pdf#page=7
+      - milestone: camera-ready
+        at: 1995-11-01
+        reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/30-IAPR-TC10.pdf#page=7
   1997:
     location: Hiroshima, Japan
     links:
@@ -60,6 +66,14 @@ editions:
     when:
       start: 1997-09-29
       end: 1997-09-30
+    deadlines:
+      - milestone: submission
+        at: 1997-03-20
+        deliverable: paper
+        reference: https://iapr.org/docs/newsletters/1997-Vol-19-No-1.pdf#page=9
+      - milestone: camera-ready
+        at: 1997-08-01
+        reference: https://iapr.org/docs/newsletters/1997-Vol-19-No-1.pdf#page=9
   1999:
     location: Chennai, India
     links:
@@ -1119,6 +1133,8 @@ editions:
       - type: website
         url: https://isaim2024.cs.ou.edu/iwcia.html
         label: Workshop history
+      - type: cfp
+        url: https://easychair.org/cfp/iwcia2022
     title: 21st International Workshop on Combinatorial Image Analysis
     counts:
       submissions:
@@ -1161,6 +1177,22 @@ editions:
         - name: László Varga
         - name: Petra Wiederhold
         - name: Jinhui Xu
+    deadlines:
+      - milestone: submission
+        at: 2022-03-14
+        deliverable: paper
+        reference: https://easychair.org/cfp/iwcia2022
+      - milestone: notification
+        at: 2022-04-15
+        reference: https://easychair.org/cfp/iwcia2022
+      - milestone: camera-ready
+        at: 2022-04-30
+        reference: https://easychair.org/cfp/iwcia2022
+      - milestone: registration
+        at: 2022-04-30
+        tier: regular
+        label: Author registration
+        reference: https://easychair.org/cfp/iwcia2022
   2024:
     location: Fort Lauderdale, Florida, USA
     when:
