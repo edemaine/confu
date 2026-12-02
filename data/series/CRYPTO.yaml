@@ -195,6 +195,11 @@ editions:
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
     title: 15th Annual International Cryptology Conference
+    deadlines:
+      - milestone: registration
+        at: 1995-07-14
+        tier: early
+        reference: https://www.iacr.org/conferences/c95/
   1996:
     location: Santa Barbara, California, USA
     when:
@@ -211,6 +216,8 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-540-68697-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/c96/c96call.html
     title: 16th Annual International Cryptology Conference
     committees:
       program:
@@ -236,6 +243,16 @@ editions:
           accepted: 30
     notes:
       - The proceedings report 115 papers considered and 15 additional submissions rejected without review.
+    deadlines:
+      - milestone: submission
+        at: 1996-02-14
+        reference: https://www.iacr.org/conferences/c96/c96call.html
+      - milestone: notification
+        at: 1996-04-22
+        reference: https://www.iacr.org/conferences/c96/c96call.html
+      - milestone: camera-ready
+        at: 1996-06-01
+        reference: https://www.iacr.org/conferences/c96/c96call.html
   1997:
     location: Santa Barbara, California, USA
     when:
@@ -252,6 +269,11 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-540-69528-8/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/c97/c97cfp.html
+      - type: source
+        url: https://www.iacr.org/conferences/c97/index.html
+        label: Registration deadlines
     title: 17th Annual International Cryptology Conference
     committees:
       program:
@@ -270,6 +292,20 @@ editions:
         - name: Michael J. Wiener
         - name: Rebecca Wright
         - name: Yuliang Zheng
+    deadlines:
+      - milestone: submission
+        at: 1997-02-13
+        reference: https://www.iacr.org/conferences/c97/c97cfp.html
+      - milestone: notification
+        at: 1997-04-21
+        reference: https://www.iacr.org/conferences/c97/c97cfp.html
+      - milestone: camera-ready
+        at: 1997-05-30
+        reference: https://www.iacr.org/conferences/c97/c97cfp.html
+      - milestone: registration
+        at: 1997-07-12
+        tier: early
+        reference: https://www.iacr.org/conferences/c97/index.html
   1998:
     location: Santa Barbara, California, USA
     when:
@@ -286,6 +322,10 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-540-68462-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/c98/c98cfp.html
+      - type: cfp
+        url: https://www.iacr.org/conferences/c98/submit.html
     title: 18th Annual International Cryptology Conference
     committees:
       program:
@@ -312,6 +352,16 @@ editions:
         overall:
           submitted: 144
           accepted: 33
+    deadlines:
+      - milestone: submission
+        at: 1998-02-16T17:00:00-05:00
+        reference: https://www.iacr.org/conferences/c98/submit.html
+      - milestone: notification
+        at: 1998-04-30
+        reference: https://www.iacr.org/conferences/c98/c98cfp.html
+      - milestone: camera-ready
+        at: 1998-06-05
+        reference: https://www.iacr.org/conferences/c98/c98cfp.html
   1999:
     location: Santa Barbara, California, USA
     when:
@@ -328,6 +378,11 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-540-48405-9/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://iacr.org/conferences/c99/cfp.pdf
+      - type: source
+        url: https://www.iacr.org/conferences/crypto99/registration.html
+        label: Registration deadlines
     title: 19th Annual International Cryptology Conference
     committees:
       program:
@@ -354,6 +409,20 @@ editions:
         overall:
           submitted: 167
           accepted: 38
+    deadlines:
+      - milestone: submission
+        at: 1999-02-08T17:00:00-05:00
+        reference: https://iacr.org/conferences/c99/cfp.pdf
+      - milestone: notification
+        at: 1999-04-22
+        reference: https://iacr.org/conferences/c99/cfp.pdf
+      - milestone: camera-ready
+        at: 1999-05-28
+        reference: https://iacr.org/conferences/c99/cfp.pdf
+      - milestone: registration
+        at: 1999-07-16
+        tier: early
+        reference: https://www.iacr.org/conferences/crypto99/registration.html
   2000:
     title: 20th Annual IACR Crypto Conference
     deadlines:
@@ -363,6 +432,10 @@ editions:
         at: 2000-04-26
       - milestone: camera-ready
         at: 2000-05-30
+      - milestone: registration
+        at: 2000-06-30
+        tier: early
+        reference: https://www.iacr.org/conferences/crypto2000/registration.html
     when:
       start: 2000-08-20
       end: 2000-08-24
@@ -375,6 +448,9 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://www.iacr.org/conferences/crypto2000/registration.html
+        label: Registration deadlines
   2001:
     location: Santa Barbara, California, USA
     when:
@@ -386,13 +462,18 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2001/cfp.html
     title: 21st Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2001-02-12
+        at: 2001-02-12T17:00:00-05:00
         reference: https://www.iacr.org/conferences/crypto2001/cfp.html
       - milestone: notification
         at: 2001-04-25
+        reference: https://www.iacr.org/conferences/crypto2001/cfp.html
+      - milestone: camera-ready
+        at: 2001-05-29
         reference: https://www.iacr.org/conferences/crypto2001/cfp.html
   2002:
     title: 22nd Annual IACR Crypto Conference
@@ -467,6 +548,8 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-540-45146-4/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2003/cfp.html
     title: 23rd Annual International Cryptology Conference
     committees:
       program:
@@ -497,6 +580,16 @@ editions:
         overall:
           submitted: 169
           accepted: 34
+    deadlines:
+      - milestone: submission
+        at: 2003-02-10T18:00:00-08:00
+        reference: https://www.iacr.org/conferences/crypto2003/cfp.html
+      - milestone: notification
+        at: 2003-04-28
+        reference: https://www.iacr.org/conferences/crypto2003/cfp.html
+      - milestone: camera-ready
+        at: 2003-05-26
+        reference: https://www.iacr.org/conferences/crypto2003/cfp.html
   2004:
     location: Santa Barbara, California, USA
     when:
@@ -513,13 +606,18 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-540-28628-8/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2004/cfp.html
     title: 24th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2004-02-10
+        at: 2004-02-10T18:00:00-08:00
         reference: https://www.iacr.org/conferences/crypto2004/cfp.html
       - milestone: notification
         at: 2004-04-30
+        reference: https://www.iacr.org/conferences/crypto2004/cfp.html
+      - milestone: camera-ready
+        at: 2004-05-26
         reference: https://www.iacr.org/conferences/crypto2004/cfp.html
     committees:
       program:
@@ -569,13 +667,18 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-540-31870-5/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2005/cfp.html
     title: 25th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2005-02-14
+        at: 2005-02-14T18:00:00-05:00
         reference: https://www.iacr.org/conferences/crypto2005/cfp.html
       - milestone: notification
         at: 2005-05-06
+        reference: https://www.iacr.org/conferences/crypto2005/cfp.html
+      - milestone: camera-ready
+        at: 2005-05-30
         reference: https://www.iacr.org/conferences/crypto2005/cfp.html
     committees:
       program:
@@ -621,14 +724,26 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://link.springer.com/book/10.1007/11818175
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2006/cfp.html
+      - type: source
+        url: https://www.iacr.org/conferences/crypto2006/registration.html
+        label: Registration deadlines
     title: 26th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2006-02-23
+        at: 2006-02-23T17:00:00-08:00
         reference: https://www.iacr.org/conferences/crypto2006/cfp.html
       - milestone: notification
         at: 2006-05-02
         reference: https://www.iacr.org/conferences/crypto2006/cfp.html
+      - milestone: camera-ready
+        at: 2006-06-05T17:00:00-07:00
+        reference: https://www.iacr.org/conferences/crypto2006/cfp.html
+      - milestone: registration
+        at: 2006-07-24
+        tier: early
+        reference: https://www.iacr.org/conferences/crypto2006/registration.html
   2007:
     location: Santa Barbara, California, USA
     when:
@@ -645,14 +760,26 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-540-74143-5/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2007/cfp.html
+      - type: source
+        url: https://www.iacr.org/conferences/crypto2007/registration.html
+        label: Registration deadlines
     title: 27th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2007-02-19
+        at: 2007-02-19T17:00:00-05:00
         reference: https://www.iacr.org/conferences/crypto2007/cfp.html
       - milestone: notification
         at: 2007-05-07
         reference: https://www.iacr.org/conferences/crypto2007/cfp.html
+      - milestone: camera-ready
+        at: 2007-06-05
+        reference: https://www.iacr.org/conferences/crypto2007/cfp.html
+      - milestone: registration
+        at: 2007-07-20
+        tier: early
+        reference: https://www.iacr.org/conferences/crypto2007/registration.html
     committees:
       program:
         - name: Amos Beimel
@@ -707,11 +834,19 @@ editions:
     title: 28th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2008-02-18
-        reference: https://www.iacr.org/conferences/crypto2008/cfp.html
+        at: 2008-02-18T23:59:00-08:00
+        reference: https://www.iacr.org/conferences/crypto2008/
       - milestone: notification
         at: 2008-05-05
         reference: https://www.iacr.org/conferences/crypto2008/cfp.html
+      - milestone: submission
+        at: 2008-07-08
+        label: Student travel awards
+        reference: https://www.iacr.org/conferences/crypto2008/
+      - milestone: registration
+        at: 2008-07-18
+        tier: early
+        reference: https://www.iacr.org/conferences/crypto2008/
     committees:
       program:
         - name: Boaz Barak
@@ -769,14 +904,26 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-642-03356-8/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2009/cfp.html
+      - type: source
+        url: https://www.iacr.org/conferences/crypto2009/registration.html
+        label: Registration deadlines
     title: 29th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2009-02-13
+        at: 2009-02-13T12:00:00-08:00
         reference: https://www.iacr.org/conferences/crypto2009/cfp.html
       - milestone: notification
         at: 2009-04-30
         reference: https://www.iacr.org/conferences/crypto2009/cfp.html
+      - milestone: camera-ready
+        at: 2009-06-01
+        reference: https://www.iacr.org/conferences/crypto2009/cfp.html
+      - milestone: registration
+        at: 2009-07-16
+        tier: early
+        reference: https://www.iacr.org/conferences/crypto2009/registration.html
     committees:
       program:
         - name: Masayuki Abe
@@ -830,13 +977,18 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-642-14623-7/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2010/cfp.php
     title: 30th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2010-02-18
+        at: 2010-02-18T18:00:00-05:00
         reference: https://www.iacr.org/conferences/crypto2010/cfp.php
       - milestone: notification
         at: 2010-04-30
+        reference: https://www.iacr.org/conferences/crypto2010/cfp.php
+      - milestone: camera-ready
+        at: 2010-05-28
         reference: https://www.iacr.org/conferences/crypto2010/cfp.php
     committees:
       program:
@@ -968,6 +1120,8 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-642-32009-5/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2012/cfp-2012.html
     title: 32nd Annual International Cryptology Conference
     committees:
       program:
@@ -1014,6 +1168,20 @@ editions:
         overall:
           submitted: 225
           accepted: 48
+    deadlines:
+      - milestone: submission
+        at: 2012-07-27
+        label: Student travel awards
+        reference: https://www.iacr.org/conferences/crypto2012/
+      - milestone: submission
+        at: 2012-02-17T23:59:00+00:00
+        reference: https://www.iacr.org/conferences/crypto2012/cfp-2012.html
+      - milestone: notification
+        at: 2012-04-30
+        reference: https://www.iacr.org/conferences/crypto2012/cfp-2012.html
+      - milestone: camera-ready
+        at: 2012-06-01
+        reference: https://www.iacr.org/conferences/crypto2012/cfp-2012.html
   2013:
     location: Santa Barbara, California, USA
     when:
@@ -1030,6 +1198,10 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-642-40041-4/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2013/
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2013/cfp-2013.html
     title: 33rd Annual International Cryptology Conference
     committees:
       program:
@@ -1074,6 +1246,24 @@ editions:
         - name: Frederik Vercauteren
         - name: Xiaoyun Wang
         - name: Daniel Wichs
+    deadlines:
+      - milestone: submission
+        at: 2013-04-04T22:00:00+00:00
+        deliverable: rebuttal
+        reference: https://www.iacr.org/conferences/crypto2013/
+      - milestone: submission
+        at: 2013-02-15T22:00:00+00:00
+        reference: https://www.iacr.org/conferences/crypto2013/cfp-2013.html
+      - milestone: notification
+        at: 2013-04-01
+        label: Reviews available
+        reference: https://www.iacr.org/conferences/crypto2013/cfp-2013.html
+      - milestone: notification
+        at: 2013-05-06
+        reference: https://www.iacr.org/conferences/crypto2013/cfp-2013.html
+      - milestone: camera-ready
+        at: 2013-06-08
+        reference: https://www.iacr.org/conferences/crypto2013/cfp-2013.html
   2014:
     location: Santa Barbara, California, USA
     when:
@@ -1090,13 +1280,30 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-662-44371-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2014/callforpapers.html
     title: 34th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2014-02-10
+        at: 2014-02-10T22:00:00+00:00
         reference: https://www.iacr.org/conferences/crypto2014/callforpapers.html
       - milestone: notification
         at: 2014-05-19
+        reference: https://www.iacr.org/conferences/crypto2014/callforpapers.html
+      - milestone: registration
+        at: 2014-08-14
+        label: Registration closes
+        reference: https://www.iacr.org/conferences/crypto2014/
+      - milestone: notification
+        at: 2014-04-14
+        label: Reviews available
+        reference: https://www.iacr.org/conferences/crypto2014/callforpapers.html
+      - milestone: submission
+        at: 2014-04-17T22:00:00+00:00
+        deliverable: rebuttal
+        reference: https://www.iacr.org/conferences/crypto2014/callforpapers.html
+      - milestone: camera-ready
+        at: 2014-06-13
         reference: https://www.iacr.org/conferences/crypto2014/callforpapers.html
     committees:
       program:
@@ -1159,17 +1366,23 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-662-47989-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2015/
     title: 35th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2015-02-11
-        reference: https://www.iacr.org/conferences/crypto2015/callforpapers.html
+        at: 2015-02-11T17:00:00-05:00
+        reference: https://www.iacr.org/conferences/crypto2015/
       - milestone: notification
         at: 2015-05-09
         reference: https://www.iacr.org/conferences/crypto2015/callforpapers.html
       - milestone: camera-ready
         at: 2015-06-12
         reference: https://www.iacr.org/conferences/crypto2015/callforpapers.html
+      - milestone: notification
+        at: 2015-07-06
+        label: Student travel awards
+        reference: https://www.iacr.org/conferences/crypto2015/
     committees:
       program:
         - name: Michel Abdalla
@@ -1234,14 +1447,22 @@ editions:
     title: 36th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2016-02-09
-        reference: https://www.iacr.org/conferences/crypto2016/callforpapers.html
+        at: 2016-02-09T15:00:00-08:00
+        reference: https://www.iacr.org/conferences/crypto2016/
       - milestone: notification
         at: 2016-05-06
         reference: https://www.iacr.org/conferences/crypto2016/callforpapers.html
       - milestone: camera-ready
         at: 2016-06-03
         reference: https://www.iacr.org/conferences/crypto2016/callforpapers.html
+      - milestone: registration
+        at: 2016-07-31T23:59:00-06:00
+        tier: early
+        reference: https://www.iacr.org/conferences/crypto2016/
+      - milestone: registration
+        at: 2016-08-10T00:01:00-07:00
+        label: Registration closes
+        reference: https://www.iacr.org/conferences/crypto2016/
     committees:
       program:
         - name: Alex Biryukov
@@ -1309,6 +1530,10 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-319-63688-7/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2017/
+      - type: cfp
+        url: https://www.iacr.org/conferences/crypto2017/callforpapers.html
     title: 37th Annual International Cryptology Conference
     committees:
       program:
@@ -1359,6 +1584,27 @@ editions:
         overall:
           submitted: 311
           accepted: 72
+    deadlines:
+      - milestone: notification
+        at: 2017-05-08
+        reference: https://www.iacr.org/conferences/crypto2017/
+      - milestone: camera-ready
+        at: 2017-06-05
+        reference: https://www.iacr.org/conferences/crypto2017/
+      - milestone: submission
+        at: 2017-07-15
+        label: Student travel awards
+        reference: https://www.iacr.org/conferences/crypto2017/
+      - milestone: registration
+        at: 2017-07-20
+        tier: early
+        reference: https://www.iacr.org/conferences/crypto2017/
+      - milestone: submission
+        at: 2017-02-09T22:00:00+00:00
+        reference: https://www.iacr.org/conferences/crypto2017/callforpapers.html
+        previous:
+          - at: 2017-02-09T03:00:00+00:00
+            reason: extended
   2018:
     location: Santa Barbara, California, USA
     when:
@@ -1375,6 +1621,8 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-319-96884-1/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://crypto.iacr.org/2018/
     title: 38th Annual International Cryptology Conference
     committees:
       program:
@@ -1439,6 +1687,19 @@ editions:
       - milestone: camera-ready
         at: 2018-06-03
         reference: https://crypto.iacr.org/2018/
+      - milestone: submission
+        at: 2018-01-10
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://crypto.iacr.org/2018/
+      - milestone: notification
+        at: 2018-04-01
+        label: Reviews available
+        reference: https://crypto.iacr.org/2018/
+      - milestone: submission
+        at: 2018-04-04
+        deliverable: rebuttal
+        reference: https://crypto.iacr.org/2018/
   2019:
     location: Santa Barbara, California, USA
     when:
@@ -1455,6 +1716,8 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-030-26948-7/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://crypto.iacr.org/2019/
     title: 39th Annual International Cryptology Conference
     committees:
       program:
@@ -1530,6 +1793,10 @@ editions:
       - milestone: camera-ready
         at: 2019-06-02
         reference: https://crypto.iacr.org/2019/
+      - milestone: submission
+        at: 2019-03-29
+        deliverable: rebuttal
+        reference: https://crypto.iacr.org/2019/
   2020:
     location: Online
     when:
@@ -1549,14 +1816,22 @@ editions:
     title: 40th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2020-02-11
-        reference: https://crypto.iacr.org/2020/callforpapers.php
+        at: 2020-02-11T21:00:00+00:00
+        reference: https://crypto.iacr.org/2020/
       - milestone: notification
         at: 2020-05-15
         reference: https://crypto.iacr.org/2020/callforpapers.php
       - milestone: camera-ready
         at: 2020-06-22
         reference: https://crypto.iacr.org/2020/callforpapers.php
+      - milestone: notification
+        at: 2020-04-03
+        label: Reviews available
+        reference: https://crypto.iacr.org/2020/
+      - milestone: submission
+        at: 2020-04-10
+        deliverable: rebuttal
+        reference: https://crypto.iacr.org/2020/
     committees:
       program:
         - name: Adi Akavia
@@ -1632,20 +1907,36 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-030-84242-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://crypto.iacr.org/2021/papersubmission.php
     title: 41st Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2021-02-24
-        reference: https://crypto.iacr.org/2021/callforpapers.php
+        at: 2021-02-24T21:00:00+00:00
+        reference: https://crypto.iacr.org/2021/
       - milestone: notification
-        at: 2021-04-23
+        at: 2021-04-16
         id: first-round
         notes:
           - First-round notification
-        reference: https://crypto.iacr.org/2021/callforpapers.php
+        reference: https://crypto.iacr.org/2021/papersubmission.php
       - milestone: notification
         at: 2021-05-21
         reference: https://crypto.iacr.org/2021/callforpapers.php
+      - milestone: submission
+        at: 2021-03-20T23:59:00+00:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://crypto.iacr.org/2021/
+      - milestone: notification
+        at: 2021-04-01
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://crypto.iacr.org/2021/
+      - milestone: submission
+        at: 2021-04-23
+        deliverable: rebuttal
+        reference: https://crypto.iacr.org/2021/
     committees:
       program:
         - name: Abhi Shelat
@@ -1729,11 +2020,15 @@ editions:
     title: 42nd Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2022-02-16
-        reference: https://crypto.iacr.org/2022/callforpapers.php
+        at: 2022-02-16T23:59:00-12:00
+        reference: https://crypto.iacr.org/2022/
       - milestone: notification
         at: 2022-05-19
         reference: https://crypto.iacr.org/2022/callforpapers.php
+      - milestone: notification
+        at: 2022-04-15
+        label: Early rejections
+        reference: https://crypto.iacr.org/2022/
     committees:
       program:
         - name: Shweta Agarwal
@@ -1829,6 +2124,11 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-031-38557-5/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://crypto.iacr.org/2023/registration.php
+      - type: source
+        url: https://crypto.iacr.org/2023/importantdates.php
+        label: Important dates
     title: 43rd Annual International Cryptology Conference
     committees:
       program:
@@ -1939,6 +2239,29 @@ editions:
         overall:
           submitted: 479
           accepted: 124
+    deadlines:
+      - milestone: registration
+        at: 2023-07-12
+        tier: early
+        reference: https://crypto.iacr.org/2023/registration.php
+      - milestone: submission
+        at: 2023-06-10
+        label: Student travel awards
+        reference: https://crypto.iacr.org/2023/registration.php
+      - milestone: submission
+        at: 2023-02-16T18:00:00-05:00
+        reference: https://crypto.iacr.org/2023/importantdates.php
+      - milestone: notification
+        at: 2023-04-04
+        label: Early rejections
+        reference: https://crypto.iacr.org/2023/importantdates.php
+      - milestone: submission
+        at: 2023-04-12
+        deliverable: rebuttal
+        reference: https://crypto.iacr.org/2023/importantdates.php
+      - milestone: notification
+        at: 2023-05-05
+        reference: https://crypto.iacr.org/2023/importantdates.php
   2024:
     location: Santa Barbara, California, USA
     when:
@@ -1955,6 +2278,8 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-031-68376-3/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://crypto.iacr.org/2024/
     title: 44th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
@@ -1972,6 +2297,27 @@ editions:
       - milestone: camera-ready
         at: 2024-05-31
         reference: https://crypto.iacr.org/2024/callforpapers.php
+      - milestone: submission
+        at: 2024-03-15
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://crypto.iacr.org/2024/
+      - milestone: submission
+        at: 2024-04-12
+        deliverable: rebuttal
+        reference: https://crypto.iacr.org/2024/
+      - milestone: submission
+        at: 2024-05-31
+        label: Artifacts
+        reference: https://crypto.iacr.org/2024/
+      - milestone: registration
+        at: 2024-07-17
+        tier: early
+        reference: https://crypto.iacr.org/2024/
+      - milestone: registration
+        at: 2024-08-11
+        label: Registration closes
+        reference: https://crypto.iacr.org/2024/
     committees:
       program:
         - name: Masayuki Abe
@@ -2112,8 +2458,8 @@ editions:
     title: 45th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2025-02-13
-        reference: https://crypto.iacr.org/2025/callforpapers.php
+        at: 2025-02-13T23:59:00-12:00
+        reference: https://crypto.iacr.org/2025/
       - milestone: notification
         at: 2025-04-07
         id: first-round
@@ -2126,6 +2472,10 @@ editions:
       - milestone: camera-ready
         at: 2025-06-05
         reference: https://crypto.iacr.org/2025/callforpapers.php
+      - milestone: submission
+        at: 2025-04-12
+        deliverable: rebuttal
+        reference: https://crypto.iacr.org/2025/
     committees:
       program:
         - name: Martin R. Albrecht
@@ -2249,8 +2599,8 @@ editions:
     title: 46th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
-        at: 2026-02-12
-        reference: https://crypto.iacr.org/2026/callforpapers.php
+        at: 2026-02-12T23:59:00-08:00
+        reference: https://crypto.iacr.org/2026/
       - milestone: notification
         at: 2026-04-07
         id: first-round
@@ -2263,6 +2613,19 @@ editions:
       - milestone: camera-ready
         at: 2026-06-08
         reference: https://crypto.iacr.org/2026/callforpapers.php
+      - milestone: submission
+        at: 2026-04-13
+        deliverable: rebuttal
+        reference: https://crypto.iacr.org/2026/
+      - milestone: registration
+        at: 2026-07-26
+        tier: early
+        reference: https://crypto.iacr.org/2026/
+      - milestone: submission
+        at: 2026-08-17T22:00:00-07:00
+        deliverable: talk
+        label: Rump session
+        reference: https://crypto.iacr.org/2026/
     committees:
       program:
         - name: Damiano Abram

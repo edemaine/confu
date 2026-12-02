@@ -119,6 +119,19 @@ editions:
       - type: source
         url: https://maa.org/mathfest-programs-archive/
         label: MAA program archive
+      - type: cfp
+        url: https://personal.math.ubc.ca/~cayf/September02NL.html
+    deadlines:
+      - milestone: submission
+        at: 2002-10-07
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://personal.math.ubc.ca/~cayf/September02NL.html
+      - milestone: submission
+        at: 2002-10-16
+        deliverable: proposal
+        label: Contributed paper session proposals
+        reference: https://personal.math.ubc.ca/~cayf/September02NL.html
   2004:
     when:
       start: 2004-08-11
@@ -140,6 +153,14 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/mf2005-program.pdf
         label: Conference program
+      - type: cfp
+        url: https://old.maa.org/sites/default/files/pdf/pubs/apr04.pdf#page=26
+    deadlines:
+      - milestone: submission
+        at: 2004-10-12
+        deliverable: proposal
+        label: Contributed paper session proposals
+        reference: https://old.maa.org/sites/default/files/pdf/pubs/apr04.pdf#page=26
   2006:
     when:
       start: 2006-08-10
@@ -152,6 +173,20 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/mf2006-program.pdf
         label: Conference program
+      - type: cfp
+        url: https://www.mddcvasection.org/newsletters/spring2006.pdf
+    deadlines:
+      - milestone: submission
+        at: 2006-05-23
+        deliverable: abstract
+        reference: https://www.mddcvasection.org/newsletters/spring2006.pdf
+      - milestone: submission
+        at:
+          month: 2006-06
+          part: late
+        deliverable: abstract
+        label: Student paper sessions
+        reference: https://www.mddcvasection.org/newsletters/spring2006.pdf
   2007:
     when:
       start: 2007-08-03
@@ -212,6 +247,13 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/MathFest2011_Abstracts.pdf
         label: Conference program
+      - type: cfp
+        url: https://www.mddcvasection.org/newsletters/spring2011.pdf
+    deadlines:
+      - milestone: submission
+        at: 2011-04-30
+        deliverable: abstract
+        reference: https://www.mddcvasection.org/newsletters/spring2011.pdf
   2012:
     when:
       start: 2012-08-02
@@ -224,6 +266,14 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/mf2012_program.pdf
         label: Conference program
+      - type: cfp
+        url: https://maa.org/maa-mathfest-archive/
+    deadlines:
+      - milestone: submission
+        at: 2012-06-08
+        deliverable: abstract
+        label: Student paper sessions
+        reference: https://maa.org/maa-mathfest-archive/
   2013:
     when:
       start: 2013-07-31
@@ -236,6 +286,14 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/2013mathfest_program.pdf
         label: Conference program
+      - type: source
+        url: https://iubmath.wordpress.com/2013/06/
+        label: Registration deadlines
+    deadlines:
+      - milestone: registration
+        at: 2013-06-14
+        tier: early
+        reference: https://iubmath.wordpress.com/2013/06/
   2014:
     when:
       start: 2014-08-06
@@ -248,6 +306,13 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/MAA-MathFest-2014-Program-Final.pdf
         label: Conference program
+      - type: cfp
+        url: https://iubmath.wordpress.com/2014/04/
+    deadlines:
+      - milestone: submission
+        at: 2014-04-30
+        deliverable: abstract
+        reference: https://iubmath.wordpress.com/2014/04/
   2015:
     when:
       start: 2015-08-05
@@ -292,6 +357,14 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/webMAAMathFestFINAL7-17-17.pdf
         label: Conference program
+      - type: cfp
+        url: https://sites.google.com/a/umich.edu/math-reu/conferences
+    deadlines:
+      - milestone: submission
+        at: 2017-06-02
+        deliverable: abstract
+        label: Student paper sessions
+        reference: https://sites.google.com/a/umich.edu/math-reu/conferences
   2018:
     when:
       start: 2018-08-01
@@ -369,11 +442,22 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/2023MAAProgramFINAL-TAMPA.pdf
         label: Conference program
+      - type: source
+        url: https://ilasic.org/ilas-net-archive-2023/
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2023-04-30T23:59:00-04:00
         deliverable: abstract
         label: Themed contributed paper sessions
+        reference: https://ilasic.org/ilas-net-archive-2023/
+      - milestone: registration
+        at: 2023-04-15
+        tier: early
+        reference: https://ilasic.org/ilas-net-archive-2023/
+      - milestone: registration
+        at: 2023-06-30
+        tier: regular
         reference: https://ilasic.org/ilas-net-archive-2023/
   2024:
     when:
@@ -399,6 +483,8 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/07/MAA-MathFest-2025-Printed-Program.pdf
         label: Conference program
+      - type: cfp
+        url: https://maa.org/wp-content/uploads/2024/12/MAA-MathFest-2025-Panel-Poster-Town-Hall-Workshop-Proposal-Instructions-A.pdf#page=1
     deadlines:
       - milestone: submission
         at: 2024-10-15
@@ -410,6 +496,11 @@ editions:
         deliverable: abstract
         label: Contributed paper abstracts
         reference: https://maa.org/wp-content/uploads/2024/09/MAA-MathFest-2025-Contributed-Paper-Session-Proposal-Instructions.pdf
+      - milestone: submission
+        at: 2024-12-15
+        deliverable: proposal
+        label: Panels, town halls, workshops, and poster sessions
+        reference: https://maa.org/wp-content/uploads/2024/12/MAA-MathFest-2025-Panel-Poster-Town-Hall-Workshop-Proposal-Instructions-A.pdf#page=1
   2026:
     when:
       start: 2026-08-05

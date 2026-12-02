@@ -36,6 +36,11 @@ editions:
           role: co-chair
         - name: Jude Shavlik
           role: co-chair
+    deadlines:
+      - milestone: registration
+        at: 1993-06-01
+        tier: early
+        reference: https://groups.google.com/g/comp.ai/c/plWzqPQqkwo
   1994:
     when:
       start: 1994-08-14
@@ -384,6 +389,40 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: cfp
+        url: https://ismb2006.cbi.cnptia.embrapa.br/paper_call.html
+      - type: cfp
+        url: https://ismb2006.cbi.cnptia.embrapa.br/poster_guide_sched.html
+    deadlines:
+      - milestone: submission
+        at: 2006-03-01
+        deliverable: paper
+        reference: https://ismb2006.cbi.cnptia.embrapa.br/paper_call.html
+      - milestone: notification
+        at: 2006-04-18
+        reference: https://ismb2006.cbi.cnptia.embrapa.br/paper_call.html
+      - milestone: submission
+        at: 2006-05-08
+        deliverable: poster
+        reference: https://ismb2006.cbi.cnptia.embrapa.br/poster_guide_sched.html
+      - milestone: notification
+        at: 2006-06-01
+        deliverable: poster
+        reference: https://ismb2006.cbi.cnptia.embrapa.br/poster_guide_sched.html
+      - milestone: registration
+        at: 2006-06-26
+        tier: early
+        reference: https://ismb2006.cbi.cnptia.embrapa.br/poster_guide_sched.html
+      - milestone: submission
+        at: 2006-07-15
+        deliverable: poster
+        label: Late posters
+        reference: https://ismb2006.cbi.cnptia.embrapa.br/poster_guide_sched.html
+      - milestone: notification
+        at: 2006-07-22
+        deliverable: poster
+        label: Late posters
+        reference: https://ismb2006.cbi.cnptia.embrapa.br/poster_guide_sched.html
   2007:
     when:
       start: 2007-07-21
@@ -447,11 +486,19 @@ editions:
       - type: source
         url: https://doi.org/10.1093/bioinformatics/bts281
         label: Proceedings editorial
+      - type: cfp
+        url: https://www.iscb.org/about-iscb/society-communications/announcements/2012-feb24-ismb2012-lastcall-highlights-papers
     counts:
       submissions:
         overall:
           submitted: 268
           accepted: 35
+    deadlines:
+      - milestone: submission
+        at: 2012-03-02
+        deliverable: abstract
+        label: Highlights
+        reference: https://www.iscb.org/about-iscb/society-communications/announcements/2012-feb24-ismb2012-lastcall-highlights-papers
   2013:
     when:
       start: 2013-07-19
@@ -463,6 +510,25 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: cfp
+        url: https://www.iscb.org/about-iscb/society-communications/announcements/2012-dec15-ismb-eccb-2013-call-for-proceedings-deadlinejan07-2013
+      - type: cfp
+        url: https://www.iscb.org/about-iscb/society-communications/announcements/2012-oct17-ismbeccb2013-call-special-sessions-proceedings-tech-track
+    deadlines:
+      - milestone: submission
+        at: 2013-01-07
+        deliverable: paper
+        reference: https://www.iscb.org/about-iscb/society-communications/announcements/2012-dec15-ismb-eccb-2013-call-for-proceedings-deadlinejan07-2013
+      - milestone: submission
+        at: 2012-10-26
+        deliverable: proposal
+        label: Symposium proposals
+        reference: https://www.iscb.org/about-iscb/society-communications/announcements/2012-oct17-ismbeccb2013-call-special-sessions-proceedings-tech-track
+      - milestone: submission
+        at: 2013-04-26
+        deliverable: proposal
+        label: Technology track
+        reference: https://www.iscb.org/about-iscb/society-communications/announcements/2012-oct17-ismbeccb2013-call-special-sessions-proceedings-tech-track
   2014:
     when:
       start: 2014-07-11
@@ -472,6 +538,13 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: cfp
+        url: https://www.iscb.org/about-iscb/society-communications/announcements/2014-jan10-final-call-proceedings-submissions-ismb2014
+    deadlines:
+      - milestone: submission
+        at: 2014-01-10
+        deliverable: paper
+        reference: https://www.iscb.org/about-iscb/society-communications/announcements/2014-jan10-final-call-proceedings-submissions-ismb2014
   2015:
     when:
       start: 2015-07-10
@@ -520,6 +593,42 @@ editions:
         at: 2016-04-20
         label: Final acceptance notification
         reference: https://www.iscb.org/ismb2016/key-dates
+      - milestone: submission
+        at: 2016-03-11
+        deliverable: abstract
+        label: Highlights
+        reference: https://www.iscb.org/ismb2016/key-dates
+      - milestone: notification
+        at: 2016-04-25
+        label: Highlights
+        reference: https://www.iscb.org/ismb2016/key-dates
+      - milestone: submission
+        at: 2016-03-10
+        deliverable: poster
+        reference: https://www.iscb.org/ismb2016/key-dates
+      - milestone: notification
+        at: 2016-04-08
+        deliverable: poster
+        reference: https://www.iscb.org/ismb2016/key-dates
+      - milestone: submission
+        at: 2016-05-05
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismb2016/key-dates
+      - milestone: notification
+        at: 2016-05-19
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismb2016/key-dates
+      - milestone: submission
+        at: 2016-04-04
+        deliverable: paper
+        label: Late-breaking results
+        reference: https://www.iscb.org/ismb2016/key-dates
+      - milestone: notification
+        at: 2016-04-25
+        label: Late-breaking results
+        reference: https://www.iscb.org/ismb2016/key-dates
   2017:
     when:
       start: 2017-07-21
@@ -558,6 +667,24 @@ editions:
       - milestone: notification
         at: 2017-04-06
         label: Final acceptance notification
+        reference: https://www.iscb.org/ismbeccb2017/key-dates
+      - milestone: submission
+        at: 2017-05-15
+        deliverable: poster
+        reference: https://www.iscb.org/ismbeccb2017/key-dates
+      - milestone: notification
+        at: 2017-05-31
+        deliverable: poster
+        reference: https://www.iscb.org/ismbeccb2017/key-dates
+      - milestone: submission
+        at: 2017-06-05
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismbeccb2017/key-dates
+      - milestone: notification
+        at: 2017-06-12
+        deliverable: poster
+        label: Late posters
         reference: https://www.iscb.org/ismbeccb2017/key-dates
   2018:
     when:
@@ -604,6 +731,31 @@ editions:
       - milestone: notification
         at: 2018-04-02
         label: Final acceptance notification
+        reference: https://www.iscb.org/ismb2018/key-dates
+      - milestone: submission
+        at: 2018-04-05
+        deliverable: talk
+        reference: https://www.iscb.org/ismb2018/key-dates
+      - milestone: notification
+        at: 2018-05-03
+        deliverable: talk
+        reference: https://www.iscb.org/ismb2018/key-dates
+      - milestone: submission
+        at: 2018-05-01
+        deliverable: poster
+        reference: https://www.iscb.org/ismb2018/key-dates
+      - milestone: notification
+        at: 2018-05-22
+        deliverable: poster
+        reference: https://www.iscb.org/ismb2018/key-dates
+      - milestone: submission
+        at: 2018-01-30
+        deliverable: proposal
+        label: Symposium proposals
+        reference: https://www.iscb.org/ismb2018/key-dates
+      - milestone: registration
+        at: 2018-06-07
+        tier: early
         reference: https://www.iscb.org/ismb2018/key-dates
     counts:
       submissions:
@@ -696,6 +848,39 @@ editions:
       - milestone: notification
         at: 2019-04-08
         label: Final acceptance notification
+        reference: https://www.iscb.org/ismbeccb2019/key-dates
+      - milestone: submission
+        at: 2019-04-11
+        deliverable: abstract
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismbeccb2019/key-dates
+      - milestone: notification
+        at: 2019-05-09
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismbeccb2019/key-dates
+      - milestone: submission
+        at: 2019-05-15
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismbeccb2019/key-dates
+      - milestone: notification
+        at: 2019-05-23
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismbeccb2019/key-dates
+      - milestone: registration
+        at: 2019-06-20
+        tier: early
+        reference: https://www.iscb.org/ismbeccb2019/key-dates
+      - milestone: submission
+        at: 2018-12-17
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://www.iscb.org/ismbeccb2019/key-dates
+      - milestone: notification
+        at: 2019-01-31
+        deliverable: proposal
+        label: Tutorial proposals
         reference: https://www.iscb.org/ismbeccb2019/key-dates
     committees:
       program:
@@ -814,6 +999,39 @@ editions:
         at: 2020-04-13
         label: Final acceptance notification
         reference: https://www.iscb.org/ismb2020/key-dates
+      - milestone: submission
+        at: 2020-04-30
+        deliverable: abstract
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismb2020/key-dates
+      - milestone: notification
+        at: 2020-05-14
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismb2020/key-dates
+      - milestone: submission
+        at: 2020-05-28
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismb2020/key-dates
+      - milestone: notification
+        at: 2020-06-04
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismb2020/key-dates
+      - milestone: submission
+        at: 2020-01-30
+        deliverable: proposal
+        label: Symposium proposals
+        reference: https://www.iscb.org/ismb2020/key-dates
+      - milestone: submission
+        at: 2020-05-07
+        deliverable: proposal
+        label: Technology track
+        reference: https://www.iscb.org/ismb2020/key-dates
+      - milestone: notification
+        at: 2020-05-28
+        label: Technology track
+        reference: https://www.iscb.org/ismb2020/key-dates
     committees:
       program:
         - name: Nadia El-Mabrouk
@@ -931,6 +1149,44 @@ editions:
       - milestone: notification
         at: 2021-04-12
         label: Final acceptance notification
+        reference: https://www.iscb.org/ismbeccb2021/key-dates
+      - milestone: submission
+        at: 2020-12-14
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://www.iscb.org/ismbeccb2021/key-dates
+      - milestone: notification
+        at: 2021-01-29
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://www.iscb.org/ismbeccb2021/key-dates
+      - milestone: submission
+        at: 2021-05-06T23:59:00-04:00
+        deliverable: abstract
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismbeccb2021/key-dates
+      - milestone: notification
+        at: 2021-05-27
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismbeccb2021/key-dates
+      - milestone: submission
+        at: 2021-06-03T23:59:00-04:00
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismbeccb2021/key-dates
+      - milestone: notification
+        at: 2021-06-10
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismbeccb2021/key-dates
+      - milestone: submission
+        at: 2021-05-13
+        deliverable: proposal
+        label: Technology track
+        reference: https://www.iscb.org/ismbeccb2021/key-dates
+      - milestone: notification
+        at: 2021-06-03
+        label: Technology track
         reference: https://www.iscb.org/ismbeccb2021/key-dates
     counts:
       submissions:
@@ -1058,6 +1314,44 @@ editions:
         at: 2022-04-04
         label: Final acceptance notification
         reference: https://www.iscb.org/ismb2022/key-dates
+      - milestone: submission
+        at: 2021-12-13T23:59:00-12:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://www.iscb.org/ismb2022/key-dates
+      - milestone: notification
+        at: 2022-01-28
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://www.iscb.org/ismb2022/key-dates
+      - milestone: submission
+        at: 2022-04-21T23:59:00-12:00
+        deliverable: abstract
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismb2022/key-dates
+      - milestone: notification
+        at: 2022-05-12
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismb2022/key-dates
+      - milestone: submission
+        at: 2022-05-19T23:59:00-12:00
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismb2022/key-dates
+      - milestone: notification
+        at: 2022-05-26
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismb2022/key-dates
+      - milestone: submission
+        at: 2022-05-05T23:59:00-12:00
+        deliverable: proposal
+        label: Technology track
+        reference: https://www.iscb.org/ismb2022/key-dates
+      - milestone: notification
+        at: 2022-05-26
+        label: Technology track
+        reference: https://www.iscb.org/ismb2022/key-dates
     counts:
       submissions:
         overall:
@@ -1180,6 +1474,29 @@ editions:
         at: 2023-04-10
         label: Final acceptance notification
         reference: https://www.iscb.org/ismbeccb2023/key-dates
+      - milestone: submission
+        at: 2023-04-20
+        deliverable: abstract
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismbeccb2023/key-dates
+      - milestone: notification
+        at: 2023-05-11
+        label: Abstracts and posters
+        reference: https://www.iscb.org/ismbeccb2023/key-dates
+      - milestone: submission
+        at: 2023-05-18
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismbeccb2023/key-dates
+      - milestone: notification
+        at: 2023-05-25
+        deliverable: poster
+        label: Late posters
+        reference: https://www.iscb.org/ismbeccb2023/key-dates
+      - milestone: registration
+        at: 2023-06-16
+        label: Author registration
+        reference: https://www.iscb.org/ismbeccb2023/key-dates
     counts:
       submissions:
         overall:
@@ -1291,6 +1608,8 @@ editions:
       - type: source
         url: https://www.iscb.org/ismb2024/organizers/conference-chairs
         label: Conference chairs
+      - type: cfp
+        url: https://www.iscb.org/ismb2024/call-for-submissions/tech-track
     deadlines:
       - milestone: submission
         at: 2024-01-25
@@ -1312,6 +1631,10 @@ editions:
         at: 2024-04-02
         label: Final acceptance notification
         reference: https://www.iscb.org/ismb2024/key-dates
+      - milestone: notification
+        at: 2024-05-24
+        label: Technology track
+        reference: https://www.iscb.org/ismb2024/call-for-submissions/tech-track
     counts:
       submissions:
         overall:
@@ -1560,6 +1883,8 @@ editions:
       - type: source
         url: https://www.iscb.org/ismb2026/organizers/conference-chairs
         label: Conference chairs
+      - type: cfp
+        url: https://www.iscb.org/ismb2026/call-for-submissions/tech-track
     deadlines:
       - milestone: submission
         at: 2026-01-20T23:59:00-12:00
@@ -1581,6 +1906,10 @@ editions:
         at: 2026-04-02
         label: Final acceptance notification
         reference: https://www.iscb.org/ismb2026/key-dates
+      - milestone: notification
+        at: 2026-05-12
+        label: Technology track
+        reference: https://www.iscb.org/ismb2026/call-for-submissions/tech-track
     counts:
       submissions:
         overall:
@@ -1625,6 +1954,8 @@ editions:
       - type: source
         url: https://www.iscb.org/ismbeccb2027/organizers/conference-chairs
         label: Conference chairs
+      - type: cfp
+        url: https://www.iscb.org/ismbeccb2027/call-for-submissions/tech-track
     deadlines:
       - milestone: submission
         at: 2027-01-14T23:59:00-12:00
@@ -1646,6 +1977,10 @@ editions:
         at: 2027-03-30
         label: Final acceptance notification
         reference: https://www.iscb.org/ismbeccb2027/key-dates
+      - milestone: notification
+        at: 2027-05-18
+        label: Technology track
+        reference: https://www.iscb.org/ismbeccb2027/call-for-submissions/tech-track
     committees:
       program:
         - name: Anaïs Baudot

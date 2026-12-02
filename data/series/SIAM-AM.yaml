@@ -319,6 +319,13 @@ editions:
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/an94/am94.htm
         label: Archived conference website
+      - type: cfp
+        url: https://netlib.org/na-digest-html/94/v94n3.html
+    deadlines:
+      - milestone: submission
+        at: 1994-01-24
+        deliverable: abstract
+        reference: https://netlib.org/na-digest-html/94/v94n3.html
   1995:
     when:
       start: 1995-10-23
@@ -328,11 +335,18 @@ editions:
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/an95/an95home.htm
         label: Archived conference website
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/an95/reg.htm
+        label: Registration deadlines
     deadlines:
       - milestone: registration
         at: 1995-10-09
         tier: early
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/an95/an95home.htm
+      - milestone: registration
+        at: 1995-10-09
+        tier: regular
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/an95/reg.htm
   1996:
     when:
       start: 1996-07-22
@@ -386,12 +400,36 @@ editions:
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/an99/index.htm
         label: Archived conference website
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/an99/cfpindex.htm
+    deadlines:
+      - milestone: submission
+        at: 1998-11-16
+        deliverable: proposal
+        label: Minisymposium proposals
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/an99/cfpindex.htm
+      - milestone: submission
+        at: 1998-11-16
+        deliverable: abstract
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/an99/cfpindex.htm
+      - milestone: notification
+        at: 1998-12-15
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/an99/cfpindex.htm
   2000:
     deadlines:
       - milestone: submission
         at: 2000-02-22
         notes:
           - extended
+      - milestone: submission
+        at: 2000-02-22
+        deliverable: proposal
+        label: Minisymposium proposals
+        reference: https://netlib.org/na-digest-html/00/v00n06.html
+      - milestone: submission
+        at: 2000-02-22
+        deliverable: abstract
+        reference: https://netlib.org/na-digest-html/00/v00n06.html
     when:
       start: 2000-07-10
       end: 2000-07-14
@@ -402,6 +440,8 @@ editions:
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/an00/index.htm
         label: Archived conference website
+      - type: cfp
+        url: https://netlib.org/na-digest-html/00/v00n06.html
   2001:
     when:
       start: 2001-07-09
@@ -443,6 +483,18 @@ editions:
       - type: source
         url: https://na-digest.coecis.cornell.edu/na-digest-html/03/v03n15.html
         label: Official schedule announcement
+      - type: cfp
+        url: https://netlib.org/na-digest-html/02/v02n50.html
+    deadlines:
+      - milestone: submission
+        at: 2003-01-03
+        deliverable: proposal
+        label: Minisymposium proposals
+        reference: https://netlib.org/na-digest-html/02/v02n50.html
+      - milestone: submission
+        at: 2003-01-23
+        deliverable: abstract
+        reference: https://netlib.org/na-digest-html/02/v02n50.html
   2004:
     when:
       start: 2004-07-12
@@ -452,6 +504,18 @@ editions:
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/an04/index.html
         label: Archived conference website
+      - type: cfp
+        url: https://netlib.org/na-digest-html/03/v03n50.html
+    deadlines:
+      - milestone: submission
+        at: 2003-12-16
+        deliverable: proposal
+        label: Minisymposium proposals
+        reference: https://netlib.org/na-digest-html/03/v03n50.html
+      - milestone: submission
+        at: 2004-01-13
+        deliverable: abstract
+        reference: https://netlib.org/na-digest-html/03/v03n50.html
   2005:
     when:
       start: 2005-07-11
@@ -470,6 +534,14 @@ editions:
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/an06/index.html
         label: Archived conference website
+      - type: source
+        url: https://na-digest.coecis.cornell.edu/na-digest-html/06/v06n16.html
+        label: Registration deadlines
+    deadlines:
+      - milestone: registration
+        at: 2006-06-07
+        tier: regular
+        reference: https://na-digest.coecis.cornell.edu/na-digest-html/06/v06n16.html
   2008:
     when:
       start: 2008-07-07
@@ -527,6 +599,26 @@ editions:
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/an10/roundup.php.html
         label: Archived conference website
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/an10/
+    deadlines:
+      - milestone: submission
+        at: 2010-01-12
+        deliverable: proposal
+        label: Minisymposium proposals
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/an10/
+      - milestone: submission
+        at: 2010-02-02
+        deliverable: abstract
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/an10/
+      - milestone: submission
+        at: 2009-12-12
+        label: Student travel awards
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/an10/
+      - milestone: registration
+        at: 2010-06-14
+        tier: regular
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/an10/
   2012:
     when:
       start: 2012-07-09

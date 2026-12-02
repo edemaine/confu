@@ -404,6 +404,11 @@ editions:
       - type: source
         url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6E667798EF7BA04B60E42B6E45C47F21/S0263574799001654a.pdf/ifr_news.pdf
         label: Conference record
+    deadlines:
+      - milestone: submission
+        at: 1999-03-31
+        deliverable: abstract
+        reference: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6E667798EF7BA04B60E42B6E45C47F21/S0263574799001654a.pdf/ifr_news.pdf
   2000:
     title: 31st International Symposium on Robotics
     deadlines:
@@ -459,6 +464,26 @@ editions:
       - type: source
         url: https://www.dlr.de/de/rm/forschung/robotersysteme/mobile-plattformen/robutler-2002-2005/veroffentlichungen
         label: Conference record
+      - type: cfp
+        url: https://lists1.man.lodz.pl/pipermail/odlew-pl/2002/12/att-0014/SYMPOSIUM_ISR_2004_Call_for_paper.pdf#page=1
+    deadlines:
+      - milestone: submission
+        at:
+          month: 2003-02
+        status: tentative
+        deliverable: abstract
+        reference: https://lists1.man.lodz.pl/pipermail/odlew-pl/2002/12/att-0014/SYMPOSIUM_ISR_2004_Call_for_paper.pdf#page=1
+      - milestone: notification
+        at:
+          month: 2003-04
+        status: tentative
+        reference: https://lists1.man.lodz.pl/pipermail/odlew-pl/2002/12/att-0014/SYMPOSIUM_ISR_2004_Call_for_paper.pdf#page=1
+      - milestone: submission
+        at:
+          month: 2003-10
+        status: tentative
+        deliverable: paper
+        reference: https://lists1.man.lodz.pl/pipermail/odlew-pl/2002/12/att-0014/SYMPOSIUM_ISR_2004_Call_for_paper.pdf#page=1
   2005:
     when:
       start: 2005-11-29
@@ -519,6 +544,13 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/isr/2010.html
         label: Conference record
+      - type: cfp
+        url: https://www.automate.org/robotics/news/isr-robotik-2010
+    deadlines:
+      - milestone: submission
+        at: 2009-11-13
+        deliverable: abstract
+        reference: https://www.automate.org/robotics/news/isr-robotik-2010
   2011:
     when:
       start: 2011-03-21
@@ -539,6 +571,22 @@ editions:
       - type: source
         url: https://news.uad.ac.id/call-of-paper-the-43rd-international-symposium-on-robotics-isr/
         label: Conference record
+    deadlines:
+      - milestone: submission
+        at: 2012-01-10
+        deliverable: proposal
+        label: Symposium proposals
+        reference: https://news.uad.ac.id/call-of-paper-the-43rd-international-symposium-on-robotics-isr/
+      - milestone: submission
+        at: 2012-02-10
+        deliverable: abstract
+        reference: https://news.uad.ac.id/call-of-paper-the-43rd-international-symposium-on-robotics-isr/
+      - milestone: notification
+        at: 2012-03-10
+        reference: https://news.uad.ac.id/call-of-paper-the-43rd-international-symposium-on-robotics-isr/
+      - milestone: camera-ready
+        at: 2012-04-10
+        reference: https://news.uad.ac.id/call-of-paper-the-43rd-international-symposium-on-robotics-isr/
   2013:
     when:
       start: 2013-10-24
@@ -569,6 +617,13 @@ editions:
       - type: source
         url: https://www.automate.org/news/keynotes-announced-for-the-automate-conference
         label: Conference record
+      - type: cfp
+        url: https://www.automate.org/news/automate-2015-to-host-international-symposium-on-robotics
+    deadlines:
+      - milestone: submission
+        at: 2014-09-30
+        deliverable: abstract
+        reference: https://www.automate.org/news/automate-2015-to-host-international-symposium-on-robotics
   2016:
     when:
       start: 2016-06-21

@@ -75,6 +75,8 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/279069
+      - type: cfp
+        url: https://raw.githubusercontent.com/recomb-conference/recomb1998/main/recomb1.html
     committees:
       program:
         - name: Pavel Pevzner
@@ -84,6 +86,13 @@ editions:
         - name: Craig Benham
         - name: Martin Farach
         - name: Eugene Kolker
+    deadlines:
+      - milestone: submission
+        at: 1997-10-20
+        reference: https://raw.githubusercontent.com/recomb-conference/recomb1998/main/recomb1.html
+      - milestone: notification
+        at: 1997-12-15
+        reference: https://raw.githubusercontent.com/recomb-conference/recomb1998/main/recomb1.html
   1999:
     location: Lyon, France
     when:
@@ -100,6 +109,8 @@ editions:
       - type: website
         url: https://recomb.org/recomb1999/committees.html
         label: Program committee
+      - type: cfp
+        url: https://recomb.org/recomb1999/callposters.html
     committees:
       program:
         - name: Sorin Istrail
@@ -142,6 +153,15 @@ editions:
         - name: Gregory Kucherov
         - name: " Sophie Schbath"
         - name: " Annick Theis-Viémont"
+    deadlines:
+      - milestone: submission
+        at: 1999-02-15
+        deliverable: poster
+        reference: https://recomb.org/recomb1999/callposters.html
+      - milestone: notification
+        at: 1999-02-22
+        deliverable: poster
+        reference: https://recomb.org/recomb1999/callposters.html
   2000:
     title: 4th Annual International Conference on Computational Molecular Biology
     deadlines:
@@ -294,6 +314,10 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://dl.acm.org/doi/proceedings/10.1145/974614
+      - type: cfp
+        url: https://recomb.org/recomb2004/paper_submission.html
+      - type: cfp
+        url: https://recomb.org/recomb2004/poster_submit.html
     committees:
       program:
         - name: Dan Gusfield
@@ -307,6 +331,14 @@ editions:
         - name: Dana Jermanis
         - name: Chris Smith
         - name: Peggy Wagner
+    deadlines:
+      - milestone: submission
+        at: 2003-09-19
+        reference: https://recomb.org/recomb2004/paper_submission.html
+      - milestone: submission
+        at: 2004-01-16T23:59:00+10:00
+        deliverable: poster
+        reference: https://recomb.org/recomb2004/poster_submit.html
   2005:
     location: Cambridge, Massachusetts, USA
     when:
@@ -537,6 +569,11 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-540-78839-3/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://recomb.org/recomb2008/cfp.html
+      - type: source
+        url: https://recomb.org/recomb2008/registration.html
+        label: Registration deadlines
     committees:
       program:
         - name: Martin Vingron
@@ -614,6 +651,31 @@ editions:
         overall:
           submitted: 193
           accepted: 34
+    deadlines:
+      - milestone: submission
+        at: 2007-09-24T12:00:00+00:00
+        reference: https://recomb.org/recomb2008/cfp.html
+      - milestone: notification
+        at: 2007-12-10
+        reference: https://recomb.org/recomb2008/cfp.html
+      - milestone: camera-ready
+        at: 2008-01-18
+        reference: https://recomb.org/recomb2008/cfp.html
+      - milestone: submission
+        at: 2008-01-21
+        deliverable: poster
+        reference: https://recomb.org/recomb2008/cfp.html
+        previous:
+          - at: 2008-01-14
+            reason: extended
+      - milestone: notification
+        at: 2008-02-04
+        deliverable: poster
+        reference: https://recomb.org/recomb2008/cfp.html
+      - milestone: registration
+        at: 2008-02-20
+        tier: early
+        reference: https://recomb.org/recomb2008/registration.html
   2009:
     location: Tucson, Arizona, USA
     when:
@@ -659,6 +721,8 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-642-12683-3/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://recomb.org/recomb2010/cfp.html
     committees:
       program:
         - name: Bonnie Berger
@@ -731,6 +795,25 @@ editions:
         overall:
           submitted: 176
           accepted: 36
+    deadlines:
+      - milestone: submission
+        at: 2009-10-05
+        reference: https://recomb.org/recomb2010/cfp.html
+      - milestone: notification
+        at: 2009-12-08
+        reference: https://recomb.org/recomb2010/cfp.html
+      - milestone: submission
+        at: 2010-01-06
+        deliverable: abstract
+        label: Highlights
+        reference: https://recomb.org/recomb2010/cfp.html
+      - milestone: notification
+        at: 2010-01-27
+        label: Highlights
+        reference: https://recomb.org/recomb2010/cfp.html
+      - milestone: camera-ready
+        at: 2010-02-07
+        reference: https://recomb.org/recomb2010/cfp.html
   2011:
     location: Vancouver, British Columbia, Canada
     when:
@@ -1297,6 +1380,32 @@ editions:
         at: 2016-03-01
         tier: early
         reference: https://recomb.org/recomb2016/registration.html
+      - milestone: submission
+        at: 2015-10-26
+        reference: https://recomb.org/recomb2016/
+      - milestone: notification
+        at: 2015-12-15
+        reference: https://recomb.org/recomb2016/
+      - milestone: camera-ready
+        at: 2016-01-15
+        reference: https://recomb.org/recomb2016/
+      - milestone: submission
+        at: 2016-01-15
+        deliverable: abstract
+        label: Highlights
+        reference: https://recomb.org/recomb2016/
+      - milestone: notification
+        at: 2016-01-30
+        label: Highlights
+        reference: https://recomb.org/recomb2016/
+      - milestone: submission
+        at: 2016-02-15
+        deliverable: poster
+        reference: https://recomb.org/recomb2016/
+      - milestone: notification
+        at: 2016-02-22
+        deliverable: poster
+        reference: https://recomb.org/recomb2016/
     counts:
       submissions:
         overall:
@@ -1392,6 +1501,53 @@ editions:
       submissions:
         overall:
           submitted: 184
+    deadlines:
+      - milestone: submission
+        at: 2016-11-01T17:00:00-04:00
+        reference: https://recomb.org/recomb2017/
+        previous:
+          - at: 2016-10-28
+            reason: extended
+      - milestone: notification
+        at: 2016-12-16
+        reference: https://recomb.org/recomb2017/
+      - milestone: camera-ready
+        at: 2017-01-25T17:00:00-05:00
+        reference: https://recomb.org/recomb2017/
+        previous:
+          - at: 2017-01-16
+            reason: extended
+      - milestone: submission
+        at: 2017-01-20T17:00:00-05:00
+        deliverable: abstract
+        label: Highlights
+        reference: https://recomb.org/recomb2017/
+      - milestone: notification
+        at: 2017-02-03
+        label: Highlights
+        reference: https://recomb.org/recomb2017/
+      - milestone: submission
+        at: 2017-02-17T17:00:00-05:00
+        deliverable: poster
+        reference: https://recomb.org/recomb2017/
+      - milestone: notification
+        at: 2017-02-24
+        deliverable: poster
+        reference: https://recomb.org/recomb2017/
+      - milestone: submission
+        at: 2017-03-06T17:00:00-05:00
+        label: Student travel awards
+        reference: https://recomb.org/recomb2017/
+        previous:
+          - at: 2017-02-27
+            reason: extended
+      - milestone: registration
+        at: 2017-03-13T17:00:00-04:00
+        tier: early
+        reference: https://recomb.org/recomb2017/
+        previous:
+          - at: 2017-03-06
+            reason: extended
   2018:
     location: Paris, France
     when:
@@ -1505,6 +1661,8 @@ editions:
       - type: website
         url: https://link.springer.com/content/pdf/bfm:978-3-030-17083-7/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://recomb.org/recomb2019/submit.html
     committees:
       program:
         - name: Lenore J. Cowen
@@ -1593,6 +1751,37 @@ editions:
           accepted: 37
     notes:
       - The proceedings report 204 initial submissions and 175 eligible submissions after withdrawals and moves to other tracks.
+    deadlines:
+      - milestone: submission
+        at: 2018-10-30
+        reference: https://recomb.org/recomb2019/submit.html
+      - milestone: submission
+        at: 2018-11-05
+        deliverable: revision
+        label: Pre-review revisions
+        reference: https://recomb.org/recomb2019/submit.html
+        previous:
+          - at: 2018-11-01
+            reason: extended
+      - milestone: notification
+        at: 2018-12-18
+        reference: https://recomb.org/recomb2019/submit.html
+      - milestone: camera-ready
+        at: 2019-01-14
+        reference: https://recomb.org/recomb2019/submit.html
+      - milestone: submission
+        at: 2019-01-31
+        deliverable: abstract
+        label: Highlights
+        reference: https://recomb.org/recomb2019/submit.html
+      - milestone: notification
+        at: 2019-02-21
+        label: Highlights
+        reference: https://recomb.org/recomb2019/submit.html
+      - milestone: submission
+        at: 2019-02-01
+        deliverable: poster
+        reference: https://recomb.org/recomb2019/submit.html
   2020:
     location: Online
     when:

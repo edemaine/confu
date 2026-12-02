@@ -342,11 +342,18 @@ editions:
       - type: source
         url: https://mathopt.zib.de/pdfs/wolfe_memoir.pdf
         label: Symposium history and presentation totals
+      - type: cfp
+        url: https://www.ams.org/journals/notices/197901/197901FullIssue.pdf#page=75
     counts:
       submissions:
         breakdown:
           - label: Papers presented (approximately)
             count: 450
+    deadlines:
+      - milestone: submission
+        at: 1979-03-01
+        deliverable: abstract
+        reference: https://www.ams.org/journals/notices/197901/197901FullIssue.pdf#page=75
   1982:
     title: 11th International Symposium on Mathematical Programming
     location: Bonn, Germany
@@ -470,6 +477,8 @@ editions:
       - type: source
         url: https://www.math.uwaterloo.ca/~bico/ismp/ismp1988_program.pdf
         label: Symposium dates
+      - type: cfp
+        url: https://mathopt.zib.de/Old-Optima-Issues/optima22.pdf#page=1
     when:
       start: 1988-08-29
       end: 1988-09-02
@@ -567,6 +576,15 @@ editions:
         breakdown:
           - label: Papers scheduled in the technical program (approximately)
             count: 630
+    deadlines:
+      - milestone: submission
+        at: 1988-05-01
+        deliverable: abstract
+        reference: https://mathopt.zib.de/Old-Optima-Issues/optima22.pdf#page=1
+      - milestone: registration
+        at: 1988-05-01
+        tier: early
+        reference: https://mathopt.zib.de/Old-Optima-Issues/optima22.pdf#page=1
   1991:
     title: 14th International Symposium on Mathematical Programming
     location: Amsterdam, Netherlands
@@ -577,6 +595,17 @@ editions:
       - type: source
         url: https://mathopt.zib.de/Old-Optima-Issues/optima31.pdf
         label: Society newsletter
+      - type: cfp
+        url: https://mathopt.zib.de/Old-Optima-Issues/optima31.pdf#page=2
+    deadlines:
+      - milestone: submission
+        at: 1991-06-01
+        deliverable: abstract
+        reference: https://mathopt.zib.de/Old-Optima-Issues/optima31.pdf#page=2
+      - milestone: registration
+        at: 1991-04-01
+        tier: early
+        reference: https://mathopt.zib.de/Old-Optima-Issues/optima31.pdf#page=2
   1994:
     title: 15th International Symposium on Mathematical Programming
     location: Ann Arbor, Michigan, USA
@@ -607,6 +636,21 @@ editions:
       - type: source
         url: https://mathopt.zib.de/?nav=ismp
         label: Society edition history
+      - type: cfp
+        url: https://netlib.org/na-digest-html/96/v96n45.html
+    deadlines:
+      - milestone: submission-registration
+        at: 1997-03-15
+        deliverable: abstract
+        reference: https://netlib.org/na-digest-html/96/v96n45.html
+      - milestone: registration
+        at: 1997-03-15
+        tier: regular
+        reference: https://netlib.org/na-digest-html/96/v96n45.html
+      - milestone: submission
+        at: 1997-05-01
+        deliverable: abstract
+        reference: https://netlib.org/na-digest-html/96/v96n45.html
   2006:
     title: 19th International Symposium on Mathematical Programming
     location: Rio de Janeiro, Brazil
