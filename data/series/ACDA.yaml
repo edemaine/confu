@@ -1,0 +1,530 @@
+id: ACDA
+acronym: ACDA
+title: SIAM Conference on Applied and Computational Discrete Algorithms
+topics:
+  - algorithms
+  - combinatorics
+links:
+  - type: website
+    url: https://www.siam.org/conferences-events/siam-conferences/acda27/
+    label: Series website
+  - type: source
+    url: https://dblp.org/db/conf/acda/index.html
+    label: Historical archive
+editions:
+  2021:
+    when:
+      start: 2021-07-19
+      end: 2021-07-21
+    location: Online
+    links:
+      - type: website
+        url: https://www.siam.org/conferences/cm/conference/acda21
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611976830
+      - type: cfp
+        url: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/2020/12/?count=50
+        label: Call for papers
+      - type: source
+        url: https://www.siam.org/publications/siam-news/articles/recapping-the-inaugural-2021-siam-conference-on-applied-and-computational-discrete-algorithms/
+        label: SIAM News conference report
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/acda21/
+    relationships:
+      - type: sibling
+        series: SIAM AM
+        edition: 2021
+    deadlines:
+      - milestone: submission
+        at: 2021-03-01
+        deliverable: paper
+        reference: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/2020/12/?count=50
+      - milestone: notification
+        at: 2021-05-03
+        reference: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/2020/12/?count=50
+      - milestone: camera-ready
+        at: 2021-06-01
+        reference: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/2020/12/?count=50
+    counts:
+      submissions:
+        overall:
+          submitted: 56
+          accepted: 21
+        breakdown:
+          - label: Accepted non-archival abstracts
+            count: 11
+    committees:
+      organizing:
+        - name: Bruce Hendrickson
+          role: co-chair
+          affiliation: Lawrence Livermore National Laboratory, U.S.
+        - name: Blair D. Sullivan
+          role: co-chair
+          affiliation: University of Utah, U.S.
+        - name: Rob Bisseling
+          affiliation: University of Utrecht, the Netherlands
+        - name: Christine Heitsch
+          affiliation: Georgia Institute of Technology, U.S.
+        - name: Monika Henzinger
+          affiliation: University of Vienna, Austria
+        - name: Cynthia Phillips
+          affiliation: Sandia National Labs, U.S.
+        - name: Cliff Stein
+          affiliation: Columbia University, U.S.
+        - name: David Williamson
+          affiliation: Cornell University, U.S.
+      program:
+        - name: Michael Bender
+          role: co-chair
+          affiliation: Stony Brook University, U.S.
+        - name: John Gilbert
+          role: co-chair
+          affiliation: University of California, Santa Barbara, U.S.
+        - name: David Bader
+          affiliation: New Jersey Institute of Technology, U.S.
+        - name: Austin Benson
+          affiliation: Cornell University, U.S.
+        - name: Jon Berry
+          affiliation: Sandia National Laboratories, U.S.
+        - name: Aydin Buluc
+          affiliation: Lawrence Berkeley National Laboratory, U.S.
+        - name: Ümit Çatalyürek
+          affiliation: Georgia Institute of Technology, U.S.
+        - name: Tzu-Yi Chen
+          affiliation: Pomona College, U.S.
+        - name: Alex Conway
+          affiliation: VMware Research, U.S.
+        - name: Tim Davis
+          affiliation: Texas A&M University, U.S.
+        - name: Maryam Dehnavi
+          affiliation: University of Toronto, Canada
+        - name: Lori Diachin
+          affiliation: Livermore National Laboratory, U.S.
+        - name: Anne Driemel
+          affiliation: University of Bonn, Germany
+        - name: Martin Farach-Colton
+          affiliation: Rutgers University, U.S.
+        - name: Sándor Fekete
+          affiliation: TU Braunschweig, Germany
+        - name: Jeremy Fineman
+          affiliation: Georgetown University, U.S.
+        - name: Assefaw Gebremedhin
+          affiliation: Washington State University, U.S.
+        - name: Phil Gibbons
+          affiliation: Carnegie Mellon University, U.S.
+        - name: Michael Goodrich
+          affiliation: University of California, Irvine, U.S.
+        - name: Oded Green
+          affiliation: NVIDIA, U.S.
+        - name: Laura Grigori
+          affiliation: INRIA, France
+        - name: Paul Hovland
+          affiliation: Argonne National Laboratory, U.S.
+        - name: Rob Johnson
+          affiliation: VMware Research, U.S.
+        - name: Jeremy Kepner
+          affiliation: MIT Lincoln Laboratory, U.S.
+        - name: Stephen Kobourov
+          affiliation: University of Arizona, U.S.
+        - name: Sherry Li
+          affiliation: Lawrence Berkeley National Laboratory, U.S.
+        - name: Ivana Ljubic
+          affiliation: ESSEC Paris, France
+        - name: Kamesh Madduri
+          affiliation: Penn State University, U.S.
+        - name: Fredrik Manne
+          affiliation: University of Bergen, Norway
+        - name: Samuel McCauley
+          affiliation: Williams College, U.S.
+        - name: Nicole Megow
+          affiliation: University of Bremen, Germany
+        - name: Michael Mitzenmacher
+          affiliation: Harvard University, U.S.
+        - name: Jose Moreira
+          affiliation: IBM, U.S.
+        - name: Ben Moseley
+          affiliation: Carnegie Mellon University, U.S.
+        - name: Jelani Nelson
+          affiliation: University of California, Berkeley, U.S.
+        - name: Guillaume Pallez
+          affiliation: INRIA, France
+        - name: Prashant Pandey
+          affiliation: Lawrence Berkeley National Laboratory/University of California, Berkeley, U.S.
+        - name: Rob Patro
+          affiliation: University of Maryland, U.S.
+        - name: Richard Peng
+          affiliation: Georgia Institute of Technology, U.S.
+        - name: Ali Pinar
+          affiliation: Sandia National Laboratories, U.S.
+        - name: Alex Pothen
+          affiliation: Purdue University, U.S.
+        - name: Emilie Purvine
+          affiliation: Pacific Northwest National Laboratory, U.S.
+        - name: Eva Rotenberg
+          affiliation: Technical University of Denmark, Denmark
+        - name: Peter Sanders
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: TB Schardl
+          affiliation: MIT, U.S.
+        - name: Julian Shun
+          affiliation: MIT, U.S.
+        - name: Sabine Storandt
+          affiliation: University of Konstanz, Germany
+        - name: Yihan Sun
+          affiliation: University of California, Riverside, U.S.
+        - name: David Tench
+          affiliation: Stony Brook University, U.S.
+        - name: Shanghua Teng
+          affiliation: University of Southern California, U.S.
+        - name: Sivan Toledo
+          affiliation: Tel Aviv University, Israel
+        - name: Denis Trystam
+          affiliation: Grenoble Institute of Technology, France
+        - name: Rich Vuduc
+          affiliation: Georgia Tech, U.S.
+        - name: Andrea Walther
+          affiliation: Humboldt-Universität zu Berlin, Germany
+        - name: Ulrike Yang
+          affiliation: Livermore National Laboratory, U.S.
+  2023:
+    when:
+      start: 2023-05-31
+      end: 2023-06-02
+    location: Seattle, Washington, USA
+    links:
+      - type: website
+        url: https://www.siam.org/conferences/cm/conference/acda23
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611977714
+      - type: cfp
+        url: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/2022/12/?page=2
+        label: Call for papers
+      - type: source
+        url: https://connect.informs.org/discussion/deadline-extended-siam-acda-23-papertalk-registration-deadline-is-now-january-16-1
+        label: Submission deadline extension
+      - type: source
+        url: https://www.siam.org/media/ijyjeymu/2023businessmeetingacda_minutes.pdf
+        label: SIAM activity group meeting minutes
+      - type: source
+        url: https://epubs.siam.org/doi/pdf/10.1137/1.9781611977714.fm
+        label: Proceedings front matter
+    notes:
+      - Colocated with the SIAM Conference on Optimization.
+      - The submission breakdown follows the SIAM activity group minutes. The proceedings preface reports 49 archival and 11 non-archival submissions, which also sum to 60.
+    deadlines:
+      - milestone: submission-registration
+        at: 2023-01-16
+        deliverable: abstract
+        reference: https://connect.informs.org/discussion/deadline-extended-siam-acda-23-papertalk-registration-deadline-is-now-january-16-1
+      - milestone: submission
+        at: 2023-01-23
+        deliverable: paper
+        reference: https://connect.informs.org/discussion/deadline-extended-siam-acda-23-papertalk-registration-deadline-is-now-january-16-1
+    counts:
+      submissions:
+        overall:
+          submitted: 48
+          accepted: 21
+        breakdown:
+          - label: Submitted non-archival presentations
+            count: 12
+          - label: Accepted non-archival presentations
+            count: 6
+          - label: Submitted posters
+            count: 16
+          - label: Accepted posters
+            count: 10
+    committees:
+      organizing:
+        - name: Lenore Cowen
+          role: co-chair
+          affiliation: Tufts University
+        - name: Uwe Naumann
+          role: co-chair
+          affiliation: RWTH Aachen University
+      program:
+        - name: David Shmoys
+          role: co-chair
+          affiliation: Cornell University
+        - name: Jonathan Berry
+          role: co-chair
+          affiliation: Sandia National Laboratories
+  2025:
+    when:
+      start: 2025-07-30
+      end: 2025-08-01
+    location: Montréal, Québec, Canada
+    links:
+      - type: website
+        url: https://www.siam.org/conferences-events/past-event-archive/acda25/
+      - type: proceedings
+        url: https://doi.org/10.1137/1.9781611979084
+      - type: cfp
+        url: https://www.siam.org/conferences-events/past-event-archive/acda25/submissions/
+        label: Call for papers
+      - type: source
+        url: https://easychair.org/cfp/acda25
+        label: Organizing and program committees
+      - type: source
+        url: https://epubs.siam.org/doi/pdf/10.1137/1.9781611979084.fm?download=true
+        label: Proceedings front matter
+    relationships:
+      - type: sibling
+        series: SIAM AM
+        edition: 2025
+    deadlines:
+      - milestone: submission-registration
+        at: 2025-02-10
+        deliverable: abstract
+        reference: https://www.siam.org/conferences-events/past-event-archive/acda25/submissions/
+      - milestone: submission
+        at: 2025-02-17
+        deliverable: paper
+        reference: https://www.siam.org/conferences-events/past-event-archive/acda25/submissions/
+      - milestone: notification
+        at:
+          month: 2025-03
+        reference: https://www.siam.org/conferences-events/past-event-archive/acda25/submissions/
+      - milestone: camera-ready
+        at: 2025-05-08
+        reference: https://www.siam.org/conferences-events/past-event-archive/acda25/submissions/
+      - milestone: submission
+        at: 2025-04-14
+        deliverable: poster
+        reference: https://www.siam.org/conferences-events/past-event-archive/acda25/submissions/
+      - milestone: registration
+        at: 2025-06-24
+        tier: early
+        reference: https://www.siam.org/conferences-events/past-event-archive/acda25/
+    committees:
+      organizing:
+        - name: Martin Farach-Colton
+          role: co-chair
+          affiliation: New York University
+        - name: Bora Uçar
+          role: co-chair
+          affiliation: ENS Lyon
+      program:
+        - name: Alex Conway
+          role: co-chair
+          affiliation: Cornell University
+        - name: Alex Pothen
+          role: co-chair
+          affiliation: Purdue University
+        - name: Haim Avron
+          affiliation: Tel Aviv University, Israel
+        - name: Ariful Azad
+          affiliation: Texas A&M, U.S.
+        - name: Rob Bisseling
+          affiliation: Utrecht University, Netherlands
+        - name: Martin Buecker
+          affiliation: University of Jena, Germany
+        - name: David Coudert
+          affiliation: INRIA, France
+        - name: Laxman Dhulipala
+          affiliation: University of Maryland, U.S.
+        - name: S M Ferdous
+          affiliation: Pacific Northwest National Lab, U.S.
+        - name: Inge Li Gørtz
+          affiliation: Technical University, Denmark
+        - name: Oded Green
+          affiliation: NVIDIA Corporation, U.S.
+        - name: Rajesh Jayaram
+          affiliation: Google Research, U.S.
+        - name: Kamer Kaya
+          affiliation: Sabanci University, Turkey
+        - name: Johannes Langguth
+          affiliation: Simula Corporation, Norway
+        - name: Kamesh Madduri
+          affiliation: Penn State, U.S.
+        - name: Samuel McCauley
+          affiliation: Williams College, U.S
+        - name: Henning Meyerhenke
+          affiliation: Humboldt University, Germany
+        - name: Sri Hari Krishna Narayanan
+          affiliation: Argonne National Lab, U.S.
+        - name: Uwe Naumann
+          affiliation: RWTH Aachen University, Germany
+        - name: Stefan Neumann
+          affiliation: KTH, Sweden
+        - name: Prashant Pandey
+          affiliation: Northeastern University, U.S.
+        - name: Cynthia Phillips
+          affiliation: Sandia National Lab, U.S.
+        - name: Simon Puglisi
+          affiliation: University of Helsinki, Finland
+        - name: Olaf Schenk
+          affiliation: Università della Svizzera Italiana, Switzerland
+        - name: Christiane Schmidt
+          affiliation: Linkoping University, Sweden
+        - name: Christian Schulz
+          affiliation: Heidelberg University, U.S.
+        - name: Gregory Schwartzman
+          affiliation: Japan Advanced Institute of Science and Technology, Japan
+        - name: Maria Serna
+          affiliation: UPC Barcelona, Spain
+        - name: George Slota
+          affiliation: Rensselaer Polytechnic Institute, U.S.
+        - name: Yihan Sun
+          affiliation: University of California, Riverside, U.S.
+        - name: David Tench
+          affiliation: Lawrence Berkeley Lab, U.S.
+        - name: Sharma Thankachen
+          affiliation: North Carolina State University, U.S.
+        - name: Sivan Toledo
+          affiliation: Tel Aviv University, Israel
+        - name: Miroslav Tuma
+          affiliation: Charles University, Czechia
+        - name: Ali Vakilian
+          affiliation: Toyota Technological Institute at Chicago, U.S.
+        - name: Nate Veldt
+          affiliation: Texas A&M, U.S.
+        - name: Anil Vullikanti
+          affiliation: University of Virginia, U.S.
+        - name: Maria Blesa
+          affiliation: Universitat Politecnica de Catalunya, Spain
+        - name: Erik Boman
+          affiliation: Sandia National Labs, U.S.
+        - name: John Gilbert
+          affiliation: University of California Santa Barbara, U.S.
+        - name: Kathrin Hanauer
+          affiliation: University of Vienna, Austria
+        - name: Illya Hicks
+          affiliation: Rice University, U.S.
+        - name: Vahab Mirrokni
+          affiliation: Google, U.S.
+        - name: Sabine Storandt
+          affiliation: University of Konstanz, Germany
+    counts:
+      submissions:
+        overall:
+          submitted: 47
+          accepted: 24
+        breakdown:
+          - label: Submitted non-archival abstracts
+            count: 27
+          - label: Accepted non-archival talks
+            count: 16
+  2027:
+    when:
+      start: 2027-02-22
+      end: 2027-02-24
+    location: Pittsburgh, Pennsylvania, USA
+    links:
+      - type: website
+        url: https://www.siam.org/conferences-events/siam-conferences/acda27/
+      - type: cfp
+        url: https://www.siam.org/conferences-events/siam-conferences/acda27/submissions/
+        label: Call for papers
+    notes:
+      - Held jointly with the SIAM Conference on Computational Science and Engineering.
+    deadlines:
+      - milestone: submission-registration
+        at: 2026-09-08T23:59:00-12:00
+        deliverable: abstract
+        reference: https://www.siam.org/conferences-events/siam-conferences/acda27/submissions/
+      - milestone: submission
+        at: 2026-09-15T23:59:00-12:00
+        deliverable: paper
+        reference: https://www.siam.org/conferences-events/siam-conferences/acda27/submissions/
+      - milestone: notification
+        at: 2026-11-02
+        reference: https://www.siam.org/conferences-events/siam-conferences/acda27/submissions/
+      - milestone: camera-ready
+        at: 2026-11-23
+        reference: https://www.siam.org/conferences-events/siam-conferences/acda27/submissions/
+      - milestone: submission
+        at: 2026-11-12
+        deliverable: poster
+        reference: https://www.siam.org/conferences-events/siam-conferences/acda27/
+      - milestone: registration
+        at: 2027-01-29
+        tier: early
+        reference: https://www.siam.org/conferences-events/siam-conferences/acda27/
+    committees:
+      organizing:
+        - name: Paul Hovland
+          role: co-chair
+          affiliation: Argonne National Laboratory, U.S.
+        - name: Henning Meyerhenke
+          role: co-chair
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Emilie Purvine
+          affiliation: Pacific Northwest National Laboratory, U.S.
+        - name: Sivan Toledo
+          affiliation: Tel-Aviv University, Israel
+        - name: Ali Vakilian
+          affiliation: Virginia Tech, U.S.
+        - name: Albert-Jan Yzelman
+          affiliation: Huawei Technologies, Switzerland
+        - name: Kamer Kaya
+          affiliation: Sabanci University, Turkey
+        - name: Uwe Naumann
+          affiliation: RWTH Aachen University, Germany
+        - name: Irene Finocchi
+          affiliation: LUISS University Rome, Italy
+      program:
+        - name: Gonzalo Navarro
+          role: co-chair
+          affiliation: University of Chile, Chile
+        - name: Yihan Sun
+          role: co-chair
+          affiliation: University of California Riverside, Riverside, U.S.
+        - name: David A. Bader
+          affiliation: New Jersey Institute of Technology, U.S.
+        - name: Thomas Bläsius
+          affiliation: Karlsruhe Institute of Technology, Germany
+        - name: Guy Blelloch
+          affiliation: Carnegie Mellon University, U.S.
+        - name: Rezaul Chowdhury
+          affiliation: State University of New York at Stony Brook, U.S.
+        - name: Alex Conway
+          affiliation: Cornell Tech, U.S.
+        - name: Laxman Dhulipala
+          affiliation: University of Maryland, U.S.
+        - name: Xiaojun Dong
+          affiliation: Category Labs, U.S.
+        - name: Jeremy Fineman
+          affiliation: Georgetown University, U.S.
+        - name: Assefaw Gebremedhin
+          affiliation: Washington State University, U.S
+        - name: Yan Gu
+          affiliation: University of California, Riverside, U.S.
+        - name: Ioannis Koutis
+          affiliation: New Jersey Institute of Technology, U.S.
+        - name: Jakub Łącki
+          affiliation: Google Research, U.S
+        - name: Susana Ladra
+          affiliation: University of A Coruña, Spain
+        - name: Andrea Lodi
+          affiliation: Cornell Tech, U.S.
+        - name: Prashant Pandey
+          affiliation: Northeastern University, U.S.
+        - name: Richard Peng
+          affiliation: Carnegie Mellon University, U.S.
+        - name: Manuel Penschuck
+          affiliation: University of Southern Denmark, Denmark
+        - name: Samantha Petti
+          affiliation: Tufts University, U.S.
+        - name: Ilya Safro
+          affiliation: University of Delaware, U.S.
+        - name: Olaf Schenk
+          affiliation: Universita della Svizzera italiana, Switzerland
+        - name: Christian Schulz
+          affiliation: Heidelberg University, Germany
+        - name: Julian Shun
+          affiliation: Massachusetts Institute of Technology, U.S.
+        - name: George M Slota
+          affiliation: Rensselaer Polytechnic Institute, U.S.
+        - name: Sabine Storandt
+          affiliation: University of Konstanz, Germany
+        - name: Blair D. Sullivan
+          affiliation: University of Utah, U.S.
+        - name: Vaishali Surianarayanan
+          affiliation: UC Santa Cruz, U.S.
+        - name: Hans Vandierendonck
+          affiliation: Queen's University Belfast, UK
+        - name: Letong Wang
+          affiliation: DePaul University, U.S.
+        - name: Yi Zhou
+          affiliation: University of Electronic Science and Technology of China, China
