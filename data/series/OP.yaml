@@ -65,6 +65,8 @@ editions:
         label: SIAG/OPT conference history
       - type: cfp
         url: https://na-digest.coecis.cornell.edu/na-digest-html/95/v95n42.html
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/an95/upcoming.htm
     title: 5th SIAM Conference on Optimization
     deadlines:
       - milestone: registration
@@ -72,12 +74,9 @@ editions:
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/op96/op96home.htm
         tier: early
       - milestone: submission
-        at: 1995-12-15
-        reference: https://na-digest.coecis.cornell.edu/na-digest-html/95/v95n42.html
-        deliverable: paper
-      - milestone: notification
-        at: 1996-03-15
-        reference: https://na-digest.coecis.cornell.edu/na-digest-html/95/v95n42.html
+        at: 1995-11-06
+        deliverable: abstract
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/an95/upcoming.htm
   1999:
     location: Atlanta, Georgia, USA
     when:
@@ -89,12 +88,27 @@ editions:
       - type: website
         url: https://siagoptimization.github.io/
         label: SIAG/OPT conference history
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/op99/cfpindex.htm
     title: 6th SIAM Conference on Optimization
     deadlines:
       - milestone: registration
         at: 1999-04-08
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/op99/
         tier: early
+      - milestone: submission
+        at: 1998-10-01
+        deliverable: proposal
+        tracks:
+          - minisymposium
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op99/cfpindex.htm
+      - milestone: submission
+        at: 1998-10-30
+        deliverable: abstract
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op99/cfpindex.htm
+      - milestone: notification
+        at: 1998-11-23
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op99/cfpindex.htm
   2002:
     deadlines:
       - milestone: submission
@@ -128,7 +142,24 @@ editions:
       - type: website
         url: https://siagoptimization.github.io/
         label: SIAG/OPT conference history
+      - type: cfp
+        url: https://web.archive.org/web/20041010083244id_/http://www.siam.org/meetings/op05/participation.htm
     title: 8th SIAM Conference on Optimization
+    deadlines:
+      - milestone: submission
+        at: 2004-10-18
+        deliverable: proposal
+        tracks:
+          - minisymposium
+        reference: https://web.archive.org/web/20041010083244id_/http://www.siam.org/meetings/op05/participation.htm
+      - milestone: submission
+        at: 2004-11-15
+        deliverable: abstract
+        reference: https://web.archive.org/web/20041010083244id_/http://www.siam.org/meetings/op05/participation.htm
+      - milestone: notification
+        at:
+          month: 2004-12
+        reference: https://web.archive.org/web/20041010083244id_/http://www.siam.org/meetings/op05/participation.htm
   2008:
     location: Boston, Massachusetts, USA
     when:
@@ -140,6 +171,11 @@ editions:
       - type: website
         url: https://siagoptimization.github.io/
         label: SIAG/OPT conference history
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/op08/participation.php.html
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/op08/reginfo.php.html
+        label: Registration deadlines
     title: 9th SIAM Conference on Optimization
     committees:
       organizing:
@@ -155,6 +191,31 @@ editions:
         - name: Katya Scheinberg
         - name: Claudia Sagastizabal
         - name: Jie Sun
+    deadlines:
+      - milestone: submission
+        at: 2007-11-08
+        deliverable: proposal
+        tracks:
+          - minisymposium
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op08/participation.php.html
+        previous:
+          - at: 2007-10-09
+            reason: extended
+      - milestone: submission
+        at: 2007-11-15
+        deliverable: abstract
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op08/participation.php.html
+        previous:
+          - at: 2007-11-08
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2007-12
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op08/participation.php.html
+      - milestone: registration
+        at: 2008-04-10T16:00:00-04:00
+        tier: early
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op08/reginfo.php.html
   2011:
     location: Darmstadt, Germany
     when:
@@ -176,9 +237,12 @@ editions:
         deliverable: proposal
         track: minisymposium
       - milestone: submission
-        at: 2010-11-15
-        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op11/
+        at: 2010-11-22
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op11/submissions.php.html
         deliverable: abstract
+        previous:
+          - at: 2010-11-15
+            reason: extended
       - milestone: submission
         at: 2011-03-11
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/op11/
@@ -268,6 +332,8 @@ editions:
       - type: website
         url: https://siagoptimization.github.io/
         label: SIAG/OPT conference history
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/op17/submissions.php.html
     title: 12th SIAM Conference on Optimization
     deadlines:
       - milestone: submission
@@ -286,6 +352,11 @@ editions:
         at: 2017-04-24
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/op17/
         tier: early
+      - milestone: notification
+        at:
+          month: 2017-02
+          part: mid
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/op17/submissions.php.html
     committees:
       organizing:
         - name: Michael Friedlander
@@ -314,9 +385,33 @@ editions:
       - type: website
         url: https://siagoptimization.github.io/
         label: SIAG/OPT conference history
+      - type: cfp
+        url: https://web.archive.org/web/20201229182646/https://www.siam.org/conferences/cm/submissions-and-deadlines/op21-submissions-deadlines
+      - type: source
+        url: https://web.archive.org/web/20210813030133id_/https://www.siam.org/conferences/cm/registration/op21-registration
+        label: Registration deadlines
     title: 13th SIAM Conference on Optimization
     notes:
       - The 2020 conference planned for Hong Kong was postponed and held online in 2021.
+    deadlines:
+      - milestone: submission
+        at: 2021-01-13T23:59:00-05:00
+        deliverable: proposal
+        tracks:
+          - minisymposium
+        reference: https://web.archive.org/web/20201229182646/https://www.siam.org/conferences/cm/submissions-and-deadlines/op21-submissions-deadlines
+      - milestone: submission
+        at: 2021-02-03T23:59:00-05:00
+        deliverable: abstract
+        reference: https://web.archive.org/web/20201229182646/https://www.siam.org/conferences/cm/submissions-and-deadlines/op21-submissions-deadlines
+      - milestone: notification
+        at:
+          month: 2021-03
+        reference: https://web.archive.org/web/20201229182646/https://www.siam.org/conferences/cm/submissions-and-deadlines/op21-submissions-deadlines
+      - milestone: registration
+        at: 2021-07-16
+        tier: early
+        reference: https://web.archive.org/web/20210813030133id_/https://www.siam.org/conferences/cm/registration/op21-registration
   2023:
     location: Seattle, Washington, USA
     when:
@@ -328,6 +423,11 @@ editions:
       - type: website
         url: https://siagoptimization.github.io/
         label: SIAG/OPT conference history
+      - type: cfp
+        url: https://web.archive.org/web/20230208020106id_/https://www.siam.org/conferences/cm/submissions-and-deadlines/op23-submissions-deadlines
+      - type: source
+        url: https://web.archive.org/web/20230529225625id_/https://www.siam.org/conferences/cm/registration/op23-registration
+        label: Registration deadlines
     title: 14th SIAM Conference on Optimization
     committees:
       organizing:
@@ -347,6 +447,25 @@ editions:
         - name: Ali Pinar
         - name: Fred Roosta
         - name: Johannes O. Royset
+    deadlines:
+      - milestone: submission
+        at: 2022-11-15T23:59:00-05:00
+        deliverable: proposal
+        tracks:
+          - minisymposium
+        reference: https://web.archive.org/web/20230208020106id_/https://www.siam.org/conferences/cm/submissions-and-deadlines/op23-submissions-deadlines
+      - milestone: submission
+        at: 2022-12-12T23:59:00-05:00
+        deliverable: abstract
+        reference: https://web.archive.org/web/20230208020106id_/https://www.siam.org/conferences/cm/submissions-and-deadlines/op23-submissions-deadlines
+      - milestone: notification
+        at:
+          month: 2023-02
+        reference: https://web.archive.org/web/20230208020106id_/https://www.siam.org/conferences/cm/submissions-and-deadlines/op23-submissions-deadlines
+      - milestone: registration
+        at: 2023-05-03
+        tier: early
+        reference: https://web.archive.org/web/20230529225625id_/https://www.siam.org/conferences/cm/registration/op23-registration
   2026:
     location: Edinburgh, Scotland, UK
     when:
@@ -363,7 +482,7 @@ editions:
     title: 15th SIAM Conference on Optimization
     deadlines:
       - milestone: submission
-        at: 2025-11-13
+        at: 2025-11-13T23:59:00-05:00
         reference: https://www.siam.org/conferences-events/past-event-archive/op26/submissions/
         deliverable: abstract
       - milestone: submission

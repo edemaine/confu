@@ -100,6 +100,10 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: website
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=1998
+      - type: cfp
+        url: https://web.archive.org/web/19980623061507id_/http://www.diku.dk/announce/conferences/ecco98/proceedings.html
+      - type: cfp
+        url: https://web.archive.org/web/19980224024946id_/http://www.diku.dk/announce/conferences/ecco98/
     when:
       start: 1998-05-27
       end: 1998-05-29
@@ -111,6 +115,24 @@ editions:
         - name: Jakob Krarup
         - name: Oli B. G. Madsen
         - name: Jørgen Tind
+    deadlines:
+      - milestone: submission
+        at: 1998-09-01
+        deliverable: paper
+        label: Post-conference special issue
+        reference: https://web.archive.org/web/19980623061507id_/http://www.diku.dk/announce/conferences/ecco98/proceedings.html
+      - milestone: submission
+        at: 1998-02-01
+        deliverable: abstract
+        reference: https://web.archive.org/web/19980224024946id_/http://www.diku.dk/announce/conferences/ecco98/
+      - milestone: notification
+        at: 1998-02-15
+        reference: https://web.archive.org/web/19980224024946id_/http://www.diku.dk/announce/conferences/ecco98/
+      - milestone: registration
+        at: 1998-03-15
+        tier: regular
+        label: Registration payment
+        reference: https://web.archive.org/web/19980224024946id_/http://www.diku.dk/announce/conferences/ecco98/
   1999:
     location: Île de Bendor, France
     title: Conference of the European Chapter on Combinatorial Optimization
@@ -186,6 +208,13 @@ editions:
         at: 2002-03-31
         reference: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2002
         deliverable: abstract
+        previous:
+          - at: 2002-02-28
+            reason: extended
+      - milestone: registration
+        at: 2002-03-31
+        tier: early
+        reference: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2002
         previous:
           - at: 2002-02-28
             reason: extended
@@ -976,6 +1005,9 @@ editions:
       - type: website
         url: https://ecco2026.campus.ciencias.ulisboa.pt/node/1
         label: Committees
+      - type: source
+        url: https://ecco2026.campus.ciencias.ulisboa.pt/node/2
+        label: Registration deadlines
     relationships:
       - type: concurrent-with
         series: CO
@@ -991,6 +1023,14 @@ editions:
       - milestone: notification
         at: 2026-04-11
         reference: https://ecco2026.campus.ciencias.ulisboa.pt/
+      - milestone: registration
+        at: 2026-04-17
+        tier: early
+        reference: https://ecco2026.campus.ciencias.ulisboa.pt/node/2
+      - milestone: registration
+        at: 2026-04-17
+        label: Author registration
+        reference: https://ecco2026.campus.ciencias.ulisboa.pt/node/2
     committees:
       program:
         - name: Alain Hertz

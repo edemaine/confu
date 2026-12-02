@@ -52,6 +52,39 @@ editions:
       - type: source
         url: https://www.cogsys.cs.uni-tuebingen.de/publikationen/publications_search_result.php?year=2007
         label: Proceedings citation
+      - type: cfp
+        url: http://ecmr07.informatik.uni-freiburg.de/downloads/ECMR07-sCfP-2007-02-27.pdf
+      - type: source
+        url: http://ecmr07.informatik.uni-freiburg.de/dates.html
+        label: Important dates
+    deadlines:
+      - milestone: submission
+        at: 2007-04-16
+        deliverable: paper
+        reference: http://ecmr07.informatik.uni-freiburg.de/downloads/ECMR07-sCfP-2007-02-27.pdf
+      - milestone: notification
+        at: 2007-06-18
+        reference: http://ecmr07.informatik.uni-freiburg.de/dates.html
+        previous:
+          - at: 2007-05-28
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2007-07-09
+        reference: http://ecmr07.informatik.uni-freiburg.de/dates.html
+        previous:
+          - at: 2007-06-29
+            reason: rescheduled
+      - milestone: registration
+        at: 2007-07-09
+        tier: early
+        reference: http://ecmr07.informatik.uni-freiburg.de/dates.html
+        previous:
+          - at: 2007-06-29
+            reason: rescheduled
+      - milestone: notification
+        at: 2007-07-30
+        label: Presentation format
+        reference: http://ecmr07.informatik.uni-freiburg.de/dates.html
   2009:
     when:
       start: 2009-09-23
@@ -63,12 +96,48 @@ editions:
       - type: source
         url: https://www.croris.hr/crosbi/publikacija/knjiga/6685
         label: Proceedings summary
+      - type: cfp
+        url: https://web.archive.org/web/20111005101158id_/http://www.ecmr09.fer.hr/ecmr09cfp.pdf
+      - type: source
+        url: https://web.archive.org/web/20090731212045id_/http://www.ecmr09.fer.hr/dates.html
+        label: Important dates
     notes:
       - The conference took place in Mlini, near Dubrovnik.
     counts:
       submissions:
         overall:
           accepted: 49
+    deadlines:
+      - milestone: submission
+        at: 2009-04-27
+        deliverable: paper
+        reference: https://web.archive.org/web/20111005101158id_/http://www.ecmr09.fer.hr/ecmr09cfp.pdf
+      - milestone: notification
+        at: 2009-06-22
+        reference: https://web.archive.org/web/20090731212045id_/http://www.ecmr09.fer.hr/dates.html
+        previous:
+          - at: 2009-06-15
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2009-07-03
+        reference: https://web.archive.org/web/20090731212045id_/http://www.ecmr09.fer.hr/dates.html
+        previous:
+          - at: 2009-06-29
+            reason: rescheduled
+      - milestone: registration
+        at: 2009-07-03
+        tier: early
+        reference: https://web.archive.org/web/20090731212045id_/http://www.ecmr09.fer.hr/dates.html
+        previous:
+          - at: 2009-06-29
+            reason: extended
+      - milestone: registration
+        at: 2009-07-03
+        label: Author registration
+        reference: https://web.archive.org/web/20090731212045id_/http://www.ecmr09.fer.hr/dates.html
+        previous:
+          - at: 2009-06-29
+            reason: extended
   2011:
     when:
       start: 2011-09-07
@@ -77,6 +146,23 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/ecmr/ecmr2011.html
+      - type: cfp
+        url: https://web.archive.org/web/20191112215558id_/http://130.243.105.49/Agora/ECMR2011/
+    deadlines:
+      - milestone: submission
+        at: 2011-04-22
+        deliverable: paper
+        reference: https://web.archive.org/web/20191112215558id_/http://130.243.105.49/Agora/ECMR2011/
+      - milestone: notification
+        at: 2011-06-13
+        reference: https://web.archive.org/web/20191112215558id_/http://130.243.105.49/Agora/ECMR2011/
+      - milestone: camera-ready
+        at: 2011-07-11
+        reference: https://web.archive.org/web/20191112215558id_/http://130.243.105.49/Agora/ECMR2011/
+      - milestone: registration
+        at: 2011-07-11
+        tier: early
+        reference: https://web.archive.org/web/20191112215558id_/http://130.243.105.49/Agora/ECMR2011/
   2013:
     when:
       start: 2013-09-25
@@ -424,6 +510,8 @@ editions:
       - type: source
         url: https://lcas.lincoln.ac.uk/ecmr-usb/media/about.html
         label: Program committee
+      - type: cfp
+        url: https://web.archive.org/web/20150302022748/http://lcas.lincoln.ac.uk/ecmr15/?q=node/6
     counts:
       submissions:
         overall:
@@ -533,6 +621,21 @@ editions:
       organizing:
         - name: Tom Duckett
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2015-04-14
+        deliverable: paper
+        reference: https://web.archive.org/web/20150302022748/http://lcas.lincoln.ac.uk/ecmr15/?q=node/6
+      - milestone: notification
+        at: 2015-06-15
+        reference: https://web.archive.org/web/20150302022748/http://lcas.lincoln.ac.uk/ecmr15/?q=node/6
+      - milestone: camera-ready
+        at: 2015-07-01
+        reference: https://web.archive.org/web/20150302022748/http://lcas.lincoln.ac.uk/ecmr15/?q=node/6
+      - milestone: registration
+        at: 2015-07-01
+        tier: early
+        reference: https://web.archive.org/web/20150302022748/http://lcas.lincoln.ac.uk/ecmr15/?q=node/6
   2017:
     when:
       start: 2017-09-06
@@ -541,6 +644,27 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/ecmr/ecmr2017.html
+      - type: source
+        url: https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/ecmr/2017/ecmr2017.ensta-paristech.fr/main/dates/index.html
+        label: Important dates
+    deadlines:
+      - milestone: submission
+        at: 2017-05-15T23:59:00-12:00
+        deliverable: paper
+        reference: https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/ecmr/2017/ecmr2017.ensta-paristech.fr/main/dates/index.html
+        previous:
+          - at: 2017-05-02
+            reason: extended
+      - milestone: notification
+        at: 2017-06-27
+        reference: https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/ecmr/2017/ecmr2017.ensta-paristech.fr/main/dates/index.html
+      - milestone: camera-ready
+        at: 2017-07-14
+        reference: https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/ecmr/2017/ecmr2017.ensta-paristech.fr/main/dates/index.html
+      - milestone: registration
+        at: 2017-07-19
+        tier: early
+        reference: https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/ecmr/2017/ecmr2017.ensta-paristech.fr/main/dates/index.html
   2019:
     when:
       start: 2019-09-04
@@ -816,6 +940,40 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/ecmr/ecmr2023.html
+      - type: source
+        url: https://ecmr2023.isr.uc.pt/important-dates/
+        label: Important dates
+      - type: cfp
+        url: https://ecmr2023.isr.uc.pt/call-for-workshops/
+    deadlines:
+      - milestone: submission
+        at: 2023-05-01
+        deliverable: paper
+        reference: https://ecmr2023.isr.uc.pt/important-dates/
+        previous:
+          - at: 2023-04-17
+            reason: extended
+      - milestone: notification
+        at: 2023-06-15
+        reference: https://ecmr2023.isr.uc.pt/important-dates/
+      - milestone: camera-ready
+        at: 2023-07-10
+        reference: https://ecmr2023.isr.uc.pt/important-dates/
+      - milestone: registration
+        at: 2023-07-15
+        tier: early
+        reference: https://ecmr2023.isr.uc.pt/important-dates/
+      - milestone: submission
+        at: 2023-04-20
+        deliverable: proposal
+        tracks:
+          - Workshops and tutorials
+        reference: https://ecmr2023.isr.uc.pt/call-for-workshops/
+      - milestone: notification
+        at: 2023-05-04
+        tracks:
+          - Workshops and tutorials
+        reference: https://ecmr2023.isr.uc.pt/call-for-workshops/
   2025:
     when:
       start: 2025-09-02
@@ -831,6 +989,8 @@ editions:
       - type: source
         url: https://ecmr2025.dei.unipd.it/organization-2/
         label: Organizers and program committee
+      - type: cfp
+        url: https://ecmr2025.dei.unipd.it/call-for-late-breaking-results/
     deadlines:
       - milestone: submission
         at: 2025-05-04T23:59:00-12:00
@@ -858,11 +1018,16 @@ editions:
           - Workshops and tutorials
         reference: https://ecmr2025.dei.unipd.it/#dates
       - milestone: submission
-        at: 2025-08-05
+        at: 2025-08-05T23:59:00-12:00
         deliverable: paper
         tracks:
           - Late-breaking results
-        reference: https://ecmr2025.dei.unipd.it/#dates
+        reference: https://ecmr2025.dei.unipd.it/call-for-late-breaking-results/
+      - milestone: notification
+        at: 2025-08-09
+        tracks:
+          - Late-breaking results
+        reference: https://ecmr2025.dei.unipd.it/call-for-late-breaking-results/
     committees:
       program:
         - name: Lounis Adouane

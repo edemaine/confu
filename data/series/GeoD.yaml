@@ -13,12 +13,20 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
       - type: website
         url: https://na-digest.coecis.cornell.edu/na-digest-html/87/v87n69.html
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/GD1987.pdf#page=17
+        label: Registration deadlines
     location: Albany, New York, USA
     notes:
       - Listed by SIAM under geometric design as its 1987 Conference on Applied Geometry.
     when:
       start: 1987-07-20
       end: 1987-07-24
+    deadlines:
+      - milestone: registration
+        at: 1987-07-16
+        tier: early
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/GD1987.pdf#page=17
   1989:
     title: SIAM Conference on Geometric Design
     links:
@@ -28,10 +36,20 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
       - type: website
         url: https://netlib.org/na-digest-html/89/v89n26.html
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/GD1989.pdf#page=2
     location: Tempe, Arizona, USA
     when:
       start: 1989-11-06
       end: 1989-11-10
+    deadlines:
+      - milestone: registration
+        at: 1989-10-30
+        tier: early
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/GD1989.pdf#page=2
+      - milestone: hotel
+        at: 1989-10-16
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/GD1989.pdf#page=2
   1991:
     title: SIAM Conference on Geometric Design
     links:
@@ -39,10 +57,20 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/GD1991.pdf
       - type: website
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
+      - type: cfp
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/GD1991.pdf#page=2
     location: Tempe, Arizona, USA
     when:
       start: 1991-11-04
       end: 1991-11-08
+    deadlines:
+      - milestone: registration
+        at: 1991-10-25
+        tier: early
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/GD1991.pdf#page=2
+      - milestone: hotel
+        at: 1991-10-07
+        reference: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/GD1991.pdf#page=2
   1993:
     title: SIAM Conference on Geometric Design
     links:
@@ -52,6 +80,8 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
       - type: website
         url: https://www.netlib.org/na-digest-html/93/v93n33.html
+      - type: cfp
+        url: https://netlib.org/na-digest-html/93/v93n12.html
     location: Tempe, Arizona, USA
     when:
       start: 1993-11-01
@@ -61,6 +91,10 @@ editions:
         at: 1993-10-18
         reference: https://netlib.org/na-digest-html/93/v93n33.html
         tier: early
+      - milestone: submission
+        at: 1993-03-29
+        deliverable: abstract
+        reference: https://netlib.org/na-digest-html/93/v93n12.html
   1995:
     location: Nashville, Tennessee, USA
     when:
@@ -900,6 +934,8 @@ editions:
         url: https://www.siam.org/media/ooxneppu/2025-siag-gd-charter-renewal.pdf
       - type: website
         url: https://www.siam.org/conferences-events/past-event-archive/gd19/
+      - type: cfp
+        url: https://web.archive.org/web/20191121134205id_/https://www.siam.org/conferences/cm/submissions-and-deadlines/gd19-submissions-deadlines
     when:
       start: 2019-06-17
       end: 2019-06-19
@@ -927,6 +963,27 @@ editions:
           role: chair
         - name: Michael A. Scott
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2019-01-18
+        deliverable: proposal
+        tracks:
+          - minisymposium
+        reference: https://web.archive.org/web/20191121134205id_/https://www.siam.org/conferences/cm/submissions-and-deadlines/gd19-submissions-deadlines
+        previous:
+          - at: 2018-11-15
+            reason: extended
+      - milestone: submission
+        at: 2019-02-08
+        deliverable: abstract
+        reference: https://web.archive.org/web/20191121134205id_/https://www.siam.org/conferences/cm/submissions-and-deadlines/gd19-submissions-deadlines
+        previous:
+          - at: 2018-12-13
+            reason: extended
+      - milestone: notification
+        at:
+          month: 2019-03
+        reference: https://web.archive.org/web/20191121134205id_/https://www.siam.org/conferences/cm/submissions-and-deadlines/gd19-submissions-deadlines
   2021:
     location: Online
     title: SIAM Conference on Computational Geometric Design
@@ -973,6 +1030,27 @@ editions:
           role: chair
         - name: Jörg Peters
           role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2021-02-01T23:59:00-05:00
+        deliverable: abstract
+        reference: https://easychair.org/cfp/siam-gd2021
+      - milestone: submission
+        at: 2021-02-08T23:59:00-05:00
+        deliverable: paper
+        reference: https://easychair.org/cfp/siam-gd2021
+      - milestone: notification
+        at: 2021-03-22
+        label: First review
+        reference: https://easychair.org/cfp/siam-gd2021
+      - milestone: submission
+        at: 2021-04-12T23:59:00-05:00
+        deliverable: revision
+        reference: https://easychair.org/cfp/siam-gd2021
+      - milestone: notification
+        at: 2021-05-03
+        label: Second review
+        reference: https://easychair.org/cfp/siam-gd2021
   2023:
     location: Genoa, Italy
     title: SIAM Conference on Computational Geometric Design
@@ -1080,6 +1158,9 @@ editions:
       - milestone: notification
         at:
           month: 2025-04
+        reference: https://www.siam.org/conferences-events/past-event-archive/gd25/submissions/
+      - milestone: hotel
+        at: 2025-06-24
         reference: https://www.siam.org/conferences-events/past-event-archive/gd25/submissions/
   2027:
     location: Singapore

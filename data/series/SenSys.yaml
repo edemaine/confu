@@ -9,8 +9,7 @@ links:
     url: https://sensys.acm.org/
     label: Series website
 notes:
-  - In 2026, SenSys, the International Conference on Information Processing in Sensor Networks (IPSN), and the International Conference on Internet-of-Things Design and Implementation (IoTDI) merged under
-    the SenSys name.
+  - In 2026, SenSys, the International Conference on Information Processing in Sensor Networks (IPSN), and the International Conference on Internet-of-Things Design and Implementation (IoTDI) merged under the SenSys name.
 editions:
   2003:
     when:
@@ -23,6 +22,45 @@ editions:
         url: https://sensys.acm.org/2003/
       - type: proceedings
         url: https://dblp.org/db/conf/sensys/sensys2003.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2003-04-01
+        deliverable: abstract
+        reference: https://sensys.acm.org/2003/
+      - milestone: submission
+        at: 2003-04-08
+        deliverable: paper
+        reference: https://sensys.acm.org/2003/
+      - milestone: notification
+        at: 2003-06-27
+        reference: https://sensys.acm.org/2003/
+      - milestone: camera-ready
+        at: 2003-08-01
+        reference: https://sensys.acm.org/2003/
+      - milestone: submission
+        at: 2003-07-06
+        deliverable: demo
+        reference: https://sensys.acm.org/2003/
+      - milestone: submission
+        at: 2003-07-11
+        deliverable: poster
+        reference: https://sensys.acm.org/2003/
+      - milestone: notification
+        at: 2003-07-29
+        deliverable: poster
+        reference: https://sensys.acm.org/2003/
+      - milestone: notification
+        at: 2003-08-01
+        deliverable: demo
+        reference: https://sensys.acm.org/2003/
+      - milestone: registration
+        at: 2003-10-15
+        tier: early
+        reference: https://sensys.acm.org/2003/
+      - milestone: registration
+        at: 2003-10-29
+        tier: regular
+        reference: https://sensys.acm.org/2003/
   2004:
     when:
       start: 2004-11-03
@@ -34,6 +72,29 @@ editions:
         url: https://sensys.acm.org/2004/
       - type: proceedings
         url: https://dblp.org/db/conf/sensys/sensys2004.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2004-04-02
+        deliverable: abstract
+        reference: https://sensys.acm.org/2004/
+      - milestone: submission
+        at: 2004-04-09
+        deliverable: paper
+        reference: https://sensys.acm.org/2004/
+      - milestone: notification
+        at: 2004-06-29
+        reference: https://sensys.acm.org/2004/
+      - milestone: camera-ready
+        at: 2004-08-25
+        reference: https://sensys.acm.org/2004/
+      - milestone: submission
+        at: 2004-07-16
+        deliverable: poster
+        reference: https://sensys.acm.org/2004/
+      - milestone: registration
+        at: 2004-10-15
+        tier: early
+        reference: https://sensys.acm.org/2004/
   2005:
     when:
       start: 2005-11-02
@@ -48,6 +109,8 @@ editions:
       - type: source
         url: https://sensys.acm.org/2005/committees.htm
         label: Committee roster
+      - type: cfp
+        url: https://sensys.acm.org/2005/callforpapers.html
     committees:
       program:
         - name: Hari Balakrishnan
@@ -104,6 +167,21 @@ editions:
         - name: Jason Redi
           role: chair
           affiliation: BBN Technologies
+    deadlines:
+      - milestone: submission-registration
+        at: 2005-04-01
+        deliverable: abstract
+        reference: https://sensys.acm.org/2005/callforpapers.html
+      - milestone: submission
+        at: 2005-04-08
+        deliverable: paper
+        reference: https://sensys.acm.org/2005/callforpapers.html
+      - milestone: notification
+        at: 2005-07-08
+        reference: https://sensys.acm.org/2005/callforpapers.html
+      - milestone: camera-ready
+        at: 2005-08-23
+        reference: https://sensys.acm.org/2005/callforpapers.html
   2006:
     when:
       start: 2006-10-31
@@ -115,6 +193,23 @@ editions:
         url: https://sensys.acm.org/2006/
       - type: proceedings
         url: https://dblp.org/db/conf/sensys/sensys2006.html
+      - type: cfp
+        url: https://web.archive.org/web/20060408162914/http://sensys.acm.org/2006/participate.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2006-03-30T23:59:00-05:00
+        deliverable: abstract
+        reference: https://web.archive.org/web/20060408162914/http://sensys.acm.org/2006/participate.html
+      - milestone: submission
+        at: 2006-04-06T23:59:00-04:00
+        deliverable: paper
+        reference: https://web.archive.org/web/20060408162914/http://sensys.acm.org/2006/participate.html
+      - milestone: notification
+        at: 2006-06-29
+        reference: https://web.archive.org/web/20060408162914/http://sensys.acm.org/2006/participate.html
+      - milestone: camera-ready
+        at: 2006-08-22
+        reference: https://web.archive.org/web/20060408162914/http://sensys.acm.org/2006/participate.html
   2007:
     when:
       start: 2007-11-06
@@ -126,6 +221,26 @@ editions:
         url: https://sensys.acm.org/2007/
       - type: proceedings
         url: https://dblp.org/db/conf/sensys/sensys2007.html
+      - type: cfp
+        url: https://sensys.acm.org/2007/Call%20for%20Papers.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2007-04-10T23:59:00-04:00
+        deliverable: abstract
+        reference: https://sensys.acm.org/2007/Call%20for%20Papers.html
+      - milestone: submission
+        at: 2007-04-18T23:59:00-04:00
+        deliverable: paper
+        reference: https://sensys.acm.org/2007/Call%20for%20Papers.html
+        previous:
+          - at: 2007-04-17
+            reason: extended
+      - milestone: notification
+        at: 2007-07-02
+        reference: https://sensys.acm.org/2007/Call%20for%20Papers.html
+      - milestone: camera-ready
+        at: 2007-08-30
+        reference: https://sensys.acm.org/2007/Call%20for%20Papers.html
   2008:
     when:
       start: 2008-11-05
@@ -137,6 +252,23 @@ editions:
         url: https://sensys.acm.org/2008/
       - type: proceedings
         url: https://dblp.org/db/conf/sensys/sensys2008.html
+      - type: cfp
+        url: https://www.ieee-security.org/Calendar/cfps/cfp-SenSys2008.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2008-04-07T17:00:00-04:00
+        deliverable: abstract
+        reference: https://www.ieee-security.org/Calendar/cfps/cfp-SenSys2008.html
+      - milestone: submission
+        at: 2008-04-14T17:00:00-04:00
+        deliverable: paper
+        reference: https://www.ieee-security.org/Calendar/cfps/cfp-SenSys2008.html
+      - milestone: notification
+        at: 2008-07-18
+        reference: https://www.ieee-security.org/Calendar/cfps/cfp-SenSys2008.html
+      - milestone: camera-ready
+        at: 2008-08-25
+        reference: https://www.ieee-security.org/Calendar/cfps/cfp-SenSys2008.html
   2009:
     when:
       start: 2009-11-04
@@ -151,6 +283,13 @@ editions:
       - type: source
         url: https://sensys.acm.org/2009/committees.htm
         label: Committee roster
+      - type: cfp
+        url: https://sensys.acm.org/2009/callforpapers.html
+      - type: source
+        url: https://sensys.acm.org/2009/registration.htm
+        label: Registration deadlines
+      - type: cfp
+        url: https://sensys.acm.org/2009/callfordemos.html
     committees:
       program:
         - name: Jie Liu
@@ -205,6 +344,37 @@ editions:
         - name: David Culler
           role: chair
           affiliation: University of California, Berkeley
+    deadlines:
+      - milestone: submission-registration
+        at: 2009-04-01T23:59:00-04:00
+        deliverable: abstract
+        reference: https://sensys.acm.org/2009/callforpapers.html
+      - milestone: submission
+        at: 2009-04-08T23:59:00-04:00
+        deliverable: paper
+        reference: https://sensys.acm.org/2009/callforpapers.html
+      - milestone: notification
+        at: 2009-07-20
+        reference: https://sensys.acm.org/2009/callforpapers.html
+      - milestone: registration
+        at: 2009-10-15
+        tier: early
+        reference: https://sensys.acm.org/2009/registration.htm
+      - milestone: submission
+        at: 2009-07-26
+        status: tentative
+        deliverable: demo
+        reference: https://sensys.acm.org/2009/callfordemos.html
+      - milestone: notification
+        at: 2009-08-10
+        status: tentative
+        deliverable: demo
+        reference: https://sensys.acm.org/2009/callfordemos.html
+      - milestone: camera-ready
+        at: 2009-09-07
+        status: tentative
+        deliverable: demo
+        reference: https://sensys.acm.org/2009/callfordemos.html
   2010:
     when:
       start: 2010-11-03
@@ -222,6 +392,9 @@ editions:
       - type: source
         url: https://sensys.acm.org/2010/committees.html
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2010/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2010-04-01T23:59:00-05:00
@@ -234,6 +407,10 @@ editions:
       - milestone: notification
         at: 2010-07-20
         reference: https://sensys.acm.org/2010/cfp.html
+      - milestone: registration
+        at: 2010-10-06
+        tier: early
+        reference: https://sensys.acm.org/2010/registration.html
     committees:
       organizing:
         - name: Jan Beutel
@@ -303,6 +480,9 @@ editions:
       - type: source
         url: https://sensys.acm.org/2011/committees.html
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2011/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2011-04-01T23:59:00-05:00
@@ -315,6 +495,10 @@ editions:
       - milestone: notification
         at: 2011-07-15
         reference: https://sensys.acm.org/2011/cfp.html
+      - milestone: registration
+        at: 2011-10-02
+        tier: early
+        reference: https://sensys.acm.org/2011/registration.html
     committees:
       organizing:
         - name: Jie Liu
@@ -389,6 +573,9 @@ editions:
       - type: source
         url: https://people.cs.rutgers.edu/~dz220/Publication.html
         label: Submission counts reported by an author
+      - type: source
+        url: https://sensys.acm.org/2012/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2012-04-01T23:59:00-07:00
@@ -401,6 +588,10 @@ editions:
       - milestone: notification
         at: 2012-07-16
         reference: https://sensys.acm.org/2012/cfp.html
+      - milestone: registration
+        at: 2012-10-07
+        tier: early
+        reference: https://sensys.acm.org/2012/registration.html
     committees:
       organizing:
         - name: Rasit Eskicioglu
@@ -507,6 +698,11 @@ editions:
       - type: source
         url: https://sensys.acm.org/2014/people/
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2014/registration/
+        label: Registration deadlines
+      - type: cfp
+        url: https://sensys.acm.org/2014/downloads/sensys14-cfp.pdf
     committees:
       program:
         - name: Prabal Dutta
@@ -570,6 +766,41 @@ editions:
           affiliation: Intel Labs
         - name: Yunhao Liu
           affiliation: Tsinghua University
+    deadlines:
+      - milestone: notification
+        at: 2014-07-15
+        reference: https://sensys.acm.org/2014/
+      - milestone: camera-ready
+        at: 2014-09-01
+        reference: https://sensys.acm.org/2014/
+      - milestone: submission
+        at: 2014-08-04
+        label: Posters and demos
+        reference: https://sensys.acm.org/2014/
+      - milestone: notification
+        at: 2014-08-28
+        label: Posters and demos
+        reference: https://sensys.acm.org/2014/
+      - milestone: camera-ready
+        at: 2014-09-15
+        label: Posters and demos
+        reference: https://sensys.acm.org/2014/
+      - milestone: registration
+        at: 2014-10-06T23:59:00-04:00
+        tier: early
+        reference: https://sensys.acm.org/2014/registration/
+      - milestone: registration
+        at: 2014-09-25T23:59:00-07:00
+        label: Author registration
+        reference: https://sensys.acm.org/2014/registration/
+      - milestone: submission-registration
+        at: 2014-03-28T23:59:00-05:00
+        deliverable: abstract
+        reference: https://sensys.acm.org/2014/downloads/sensys14-cfp.pdf
+      - milestone: submission
+        at: 2014-04-04T23:59:00-05:00
+        deliverable: paper
+        reference: https://sensys.acm.org/2014/downloads/sensys14-cfp.pdf
   2015:
     when:
       start: 2015-11-01
@@ -587,6 +818,9 @@ editions:
       - type: source
         url: https://sensys.acm.org/2015/people/
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2015/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2015-04-03T23:59:00-12:00
@@ -599,6 +833,14 @@ editions:
       - milestone: notification
         at: 2015-07-17
         reference: https://sensys.acm.org/2015/cfp/
+      - milestone: registration
+        at: 2015-10-07T23:59:00-07:00
+        tier: early
+        reference: https://sensys.acm.org/2015/registration/
+      - milestone: registration
+        at: 2015-09-25T23:59:00-07:00
+        label: Author registration
+        reference: https://sensys.acm.org/2015/registration/
     committees:
       program:
         - name: Tarek Abdelzaher
@@ -682,6 +924,9 @@ editions:
       - type: source
         url: https://sensys.acm.org/2016/people/
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2016/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2016-04-03T23:59:00-12:00
@@ -694,6 +939,14 @@ editions:
       - milestone: notification
         at: 2016-07-17
         reference: https://sensys.acm.org/2016/cfp/
+      - milestone: registration
+        at: 2016-10-13T23:59:00-07:00
+        tier: early
+        reference: https://sensys.acm.org/2016/registration/
+      - milestone: registration
+        at: 2016-10-13T23:59:00-07:00
+        label: Author registration
+        reference: https://sensys.acm.org/2016/registration/
     committees:
       program:
         - name: Lama Nachman
@@ -790,6 +1043,9 @@ editions:
       - type: source
         url: https://sensys.acm.org/2017/people/
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2017/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2017-04-03T23:59:00-12:00
@@ -819,6 +1075,10 @@ editions:
         tracks:
           - New directions
         reference: https://sensys.acm.org/2017/cfp/
+      - milestone: registration
+        at: 2017-10-13T23:59:00-07:00
+        tier: early
+        reference: https://sensys.acm.org/2017/registration/
     committees:
       program:
         - name: Luca Mottola
@@ -934,6 +1194,9 @@ editions:
       - type: source
         url: https://sensys.acm.org/2018/people/
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2018/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2018-04-01T23:59:00+00:00
@@ -949,6 +1212,10 @@ editions:
       - milestone: camera-ready
         at: 2018-09-20T23:59:00+00:00
         reference: https://sensys.acm.org/2018/cfp/
+      - milestone: registration
+        at: 2018-10-20
+        tier: early
+        reference: https://sensys.acm.org/2018/registration/
     committees:
       program:
         - name: Tian He
@@ -981,6 +1248,9 @@ editions:
       - type: source
         url: https://sensys.acm.org/2019/people/
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2019/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2019-04-05T23:59:00-12:00
@@ -996,6 +1266,10 @@ editions:
       - milestone: camera-ready
         at: 2019-09-20T23:59:00-12:00
         reference: https://sensys.acm.org/2019/cfp/
+      - milestone: registration
+        at: 2019-10-18T23:59:00-04:00
+        tier: early
+        reference: https://sensys.acm.org/2019/registration/
     committees:
       program:
         - name: Gian Pietro Picco
@@ -1031,6 +1305,8 @@ editions:
       - type: source
         url: https://sensys.acm.org/2020/resources/documents/sensys20-cfp.pdf
         label: Initial call for papers
+      - type: cfp
+        url: https://sensys.acm.org/2020/cfp/
     committees:
       program:
         - name: Pei Zhang
@@ -1051,13 +1327,66 @@ editions:
         at: 2020-07-03T23:59:00-12:00
         deliverable: abstract
         reference: https://dbjapan.dbsj.org/archives/list/dbjapan%40dbsj.org/latest?count=200&page=9
+        previous:
+          - at: 2020-03-27T23:59:00-12:00
+            reason: extended
+          - at: 2020-04-10T23:59:00-12:00
+            reason: extended
       - milestone: submission
         at: 2020-07-10T23:59:00-12:00
         deliverable: paper
         reference: https://dbjapan.dbsj.org/archives/list/dbjapan%40dbsj.org/latest?count=200&page=9
+        previous:
+          - at: 2020-04-06T23:59:00-12:00
+            reason: extended
+          - at: 2020-04-17T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2020-09-11
         reference: https://dbjapan.dbsj.org/archives/list/dbjapan%40dbsj.org/latest?count=200&page=9
+        previous:
+          - at: 2020-06-20
+            reason: rescheduled
+      - milestone: submission
+        at: 2020-06-15T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://sensys.acm.org/2020/cfp/
+        previous:
+          - at: 2020-06-08T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2020-06-22
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://sensys.acm.org/2020/cfp/
+      - milestone: submission
+        at: 2020-09-18
+        deliverable: paper
+        label: Workshop papers
+        reference: https://sensys.acm.org/2020/cfp/
+      - milestone: notification
+        at: 2020-10-09
+        label: Workshop papers
+        reference: https://sensys.acm.org/2020/cfp/
+      - milestone: submission
+        at: 2020-10-02T23:59:00-12:00
+        label: Posters and demos
+        reference: https://sensys.acm.org/2020/cfp/
+        previous:
+          - at: 2020-09-25T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2020-10-15
+        label: Posters and demos
+        reference: https://sensys.acm.org/2020/cfp/
+        previous:
+          - at: 2020-10-13
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2020-10-20
+        label: Posters and demos
+        reference: https://sensys.acm.org/2020/cfp/
     notes:
       - The meeting moved online from Yokohama, Japan.
   2021:
@@ -1074,6 +1403,9 @@ editions:
       - type: source
         url: https://sensys.acm.org/2021/organization/
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2021/registration/
+        label: Registration deadlines
     committees:
       program:
         - name: Rong Zheng
@@ -1222,6 +1554,37 @@ editions:
         - name: Fernando Boavida
           role: co-chair
           affiliation: University of Coimbra, Portugal
+    deadlines:
+      - milestone: submission-registration
+        at: 2021-05-28T23:59:00-12:00
+        deliverable: abstract
+        reference: https://sensys.acm.org/2021/
+      - milestone: submission
+        at: 2021-06-04T23:59:00-12:00
+        deliverable: paper
+        reference: https://sensys.acm.org/2021/
+      - milestone: notification
+        at: 2021-09-08
+        reference: https://sensys.acm.org/2021/
+      - milestone: camera-ready
+        at: 2021-10-01
+        reference: https://sensys.acm.org/2021/
+      - milestone: submission
+        at: 2021-08-20
+        label: Journal paper presentations
+        reference: https://sensys.acm.org/2021/
+      - milestone: notification
+        at: 2021-09-15
+        label: Journal paper presentations
+        reference: https://sensys.acm.org/2021/
+      - milestone: registration
+        at: 2021-10-20
+        tier: early
+        reference: https://sensys.acm.org/2021/registration/
+      - milestone: registration
+        at: 2021-11-14
+        tier: late
+        reference: https://sensys.acm.org/2021/registration/
   2022:
     when:
       start: 2022-11-06
@@ -1239,6 +1602,9 @@ editions:
       - type: source
         url: https://sensys.acm.org/2022/people/
         label: Committee roster
+      - type: source
+        url: https://sensys.acm.org/2022/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2022-06-14T23:59:00-12:00
@@ -1264,6 +1630,14 @@ editions:
         at:
           month: 2022-10
         reference: https://sensys.acm.org/2022/cfp/
+      - milestone: registration
+        at: 2022-10-15T23:59:00-04:00
+        tier: early
+        reference: https://sensys.acm.org/2022/registration/
+      - milestone: registration
+        at: 2022-11-05T23:59:00-04:00
+        tier: regular
+        reference: https://sensys.acm.org/2022/registration/
     committees:
       program:
         - name: Jie Gao
@@ -1429,6 +1803,8 @@ editions:
       - type: cfp
         url: https://sensys.acm.org/2023/
         label: Call for papers
+      - type: cfp
+        url: https://sensys.acm.org/2023/cfp/
     deadlines:
       - milestone: submission-registration
         at: 2023-06-22T23:59:00-12:00
@@ -1442,9 +1818,8 @@ editions:
         at: 2023-09-19
         reference: https://sensys.acm.org/2023/
       - milestone: camera-ready
-        at:
-          month: 2023-10
-        reference: https://sensys.acm.org/2023/
+        at: 2023-10-23
+        reference: https://sensys.acm.org/2023/cfp/
   2024:
     when:
       start: 2024-11-04
@@ -1462,6 +1837,11 @@ editions:
       - type: source
         url: https://www.linkedin.com/posts/rui-tan-8293791a_honored-to-serve-as-pc-co-chair-of-this-22nd-activity-7262409617157038080-8c4I
         label: Program co-chair’s conference report
+      - type: cfp
+        url: https://sensys.acm.org/2024/cfp/
+      - type: source
+        url: https://sensys.acm.org/2024/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2024-06-24T23:59:00-12:00
@@ -1474,6 +1854,39 @@ editions:
       - milestone: notification
         at: 2024-09-18
         reference: https://sensys.acm.org/2024/cfp/index.html
+      - milestone: submission
+        at: 2024-05-15T23:59:00-12:00
+        deliverable: proposal
+        label: Workshops and tutorials
+        reference: https://sensys.acm.org/2024/cfp/
+      - milestone: notification
+        at: 2024-05-25
+        label: Workshops and tutorials
+        reference: https://sensys.acm.org/2024/cfp/
+      - milestone: submission
+        at: 2024-09-04T23:59:00-12:00
+        deliverable: paper
+        label: Workshop papers
+        reference: https://sensys.acm.org/2024/cfp/
+      - milestone: notification
+        at: 2024-10-02
+        label: Workshop papers
+        reference: https://sensys.acm.org/2024/cfp/
+      - milestone: camera-ready
+        at: 2024-10-16T23:59:00-12:00
+        label: Workshop papers
+        reference: https://sensys.acm.org/2024/cfp/
+      - milestone: registration
+        at: 2024-10-18
+        tier: early
+        reference: https://sensys.acm.org/2024/registration/
+        previous:
+          - at: 2024-10-13
+            reason: extended
+      - milestone: registration
+        at: 2024-11-03
+        tier: regular
+        reference: https://sensys.acm.org/2024/registration/
     counts:
       submissions:
         overall:
@@ -1508,6 +1921,9 @@ editions:
       - type: source
         url: https://www.linkedin.com/posts/isuranirmal_it-was-a-great-opportunity-to-present-our-activity-7326090297103265792-O0IZ
         label: Conference report with submission counts
+      - type: source
+        url: https://cps-iot-week2025.ics.uci.edu/registration.php#main
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2024-11-14T23:59:00-12:00
@@ -1516,6 +1932,14 @@ editions:
       - milestone: notification
         at: 2025-01-21
         reference: https://sensys.acm.org/2025/cfp.html
+      - milestone: registration
+        at: 2025-04-14
+        tier: early
+        reference: https://cps-iot-week2025.ics.uci.edu/registration.php#main
+      - milestone: registration
+        at: 2025-05-02
+        tier: regular
+        reference: https://cps-iot-week2025.ics.uci.edu/registration.php#main
     committees:
       organizing:
         - name: Mani Srivastava
@@ -1812,6 +2236,48 @@ editions:
         tracks:
           - Second round
         reference: https://sensys.acm.org/2026/cfp.html
+      - milestone: registration
+        at: 2026-03-31T23:59:00-12:00
+        label: Author registration
+        reference: https://sensys.acm.org/2026/cfp.html
+      - milestone: submission-registration
+        at: 2025-07-01T23:59:00-12:00
+        deliverable: abstract
+        tracks:
+          - First round
+        reference: https://sensys.acm.org/2026/
+        previous:
+          - at: 2025-06-24T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2025-07-01T23:59:00-12:00
+        deliverable: paper
+        tracks:
+          - First round
+        reference: https://sensys.acm.org/2026/
+      - milestone: notification
+        at: 2025-09-21
+        tracks:
+          - First round
+        reference: https://sensys.acm.org/2026/
+      - milestone: submission
+        at: 2026-02-20T23:59:00-12:00
+        label: Posters and demos
+        reference: https://sensys.acm.org/2026/
+        previous:
+          - at: 2026-02-13T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2026-03-13T23:59:00-12:00
+        label: Posters and demos
+        reference: https://sensys.acm.org/2026/
+        previous:
+          - at: 2026-02-27T23:59:00-12:00
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2026-03-31T23:59:00-12:00
+        label: Posters and demos
+        reference: https://sensys.acm.org/2026/
     committees:
       program:
         - name: Jeremy Gummeson
@@ -2051,6 +2517,8 @@ editions:
       - type: source
         url: https://sensys.acm.org/2027/tpc_committee.html
         label: Committee roster
+      - type: cfp
+        url: https://sensys.acm.org/2027/cfe.html
     deadlines:
       - milestone: submission-registration
         at: 2026-05-29T23:59:00-12:00
@@ -2086,6 +2554,26 @@ editions:
         tracks:
           - Second round
         reference: https://sensys.acm.org/2027/cfp.html
+      - milestone: notification
+        at: 2026-07-17
+        label: Early notification
+        tracks:
+          - First round
+        reference: https://sensys.acm.org/2027/cfp.html
+      - milestone: notification
+        at: 2026-12-17
+        label: Early notification
+        tracks:
+          - Second round
+        reference: https://sensys.acm.org/2027/cfp.html
+      - milestone: submission
+        at: 2026-12-01
+        label: Artifacts
+        reference: https://sensys.acm.org/2027/cfe.html
+      - milestone: notification
+        at: 2027-01-15
+        label: Artifact evaluation
+        reference: https://sensys.acm.org/2027/cfe.html
     committees:
       program:
         - name: Wen Hu

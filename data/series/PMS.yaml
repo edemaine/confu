@@ -77,11 +77,17 @@ editions:
         at: 1999-09-15
       - milestone: notification
         at: 1999-12-15
+        previous:
+          - at: 1999-11-01
+            reason: rescheduled
       - milestone: camera-ready
         at: 2000-01-21
       - milestone: registration
         at: 2000-01-31
         tier: early
+        previous:
+          - at: 1999-12-15
+            reason: extended
     when:
       start: 2000-04-17
       end: 2000-04-19
@@ -93,6 +99,8 @@ editions:
         url: https://www.euro-online.org/websites/pms/7th-workshop/
       - type: website
         url: https://pms.euro-online.org/upcomming-activities/
+      - type: cfp
+        url: https://www.mathprog.org/Optima-Issues/optima61.pdf#page=13
   2002:
     location: Valencia, Spain
     when:
@@ -137,6 +145,27 @@ editions:
         url: https://www.euro-online.org/websites/pms/11th-workshop/
       - type: website
         url: https://pms.euro-online.org/upcomming-activities/
+      - type: cfp
+        url: https://pages.di.unipi.it/bigi/europt/Newsletter8-EUROPT.pdf#page=14
+    deadlines:
+      - milestone: submission
+        at: 2007-11-12
+        deliverable: extended-abstract
+        reference: https://pages.di.unipi.it/bigi/europt/Newsletter8-EUROPT.pdf#page=14
+      - milestone: notification
+        at: 2007-12-12
+        reference: https://pages.di.unipi.it/bigi/europt/Newsletter8-EUROPT.pdf#page=14
+      - milestone: camera-ready
+        at: 2008-01-21
+        reference: https://pages.di.unipi.it/bigi/europt/Newsletter8-EUROPT.pdf#page=14
+      - milestone: registration
+        at: 2008-02-15
+        tier: early
+        reference: https://pages.di.unipi.it/bigi/europt/Newsletter8-EUROPT.pdf#page=14
+      - milestone: registration
+        at: 2008-02-15
+        label: Author registration
+        reference: https://pages.di.unipi.it/bigi/europt/Newsletter8-EUROPT.pdf#page=14
   2010:
     location: Tours, France
     when:
@@ -183,11 +212,32 @@ editions:
         url: https://pms.euro-online.org/upcomming-activities/
       - type: cfp
         url: https://www.euro-online.org/media_site/newsletters/EURO_Newsletter_37_April_12_2016.pdf#page=21
+      - type: cfp
+        url: https://web.archive.org/web/20200810191000/https://congresos.adeituv.es/pms2016/paginas/pagina_290_4.en.html
     deadlines:
       - milestone: submission
         at: 2015-11-29
         reference: https://www.euro-online.org/media_site/newsletters/EURO_Newsletter_37_April_12_2016.pdf#page=21
         deliverable: extended-abstract
+        previous:
+          - at: 2015-10-30
+            reason: extended
+          - at: 2015-11-15
+            reason: extended
+      - milestone: notification
+        at: 2016-02-05
+        reference: https://web.archive.org/web/20200810191000/https://congresos.adeituv.es/pms2016/paginas/pagina_290_4.en.html
+      - milestone: camera-ready
+        at: 2016-02-26
+        reference: https://web.archive.org/web/20200810191000/https://congresos.adeituv.es/pms2016/paginas/pagina_290_4.en.html
+      - milestone: registration
+        at: 2016-03-10
+        tier: early
+        reference: https://web.archive.org/web/20200810191000/https://congresos.adeituv.es/pms2016/paginas/pagina_290_4.en.html
+      - milestone: registration
+        at: 2016-04-01
+        tier: late
+        reference: https://web.archive.org/web/20200810191000/https://congresos.adeituv.es/pms2016/paginas/pagina_290_4.en.html
   2018:
     location: Rome, Italy
     when:
@@ -275,6 +325,10 @@ editions:
       - type: proceedings
         url: https://pms.euro-online.org/wp-content/uploads/2023/10/book-extended-abstracts-pms2020-2021.pdf
         label: Book of extended abstracts
+      - type: cfp
+        url: https://pms2020.sciencesconf.org/resource/page/id/3.html?lang=en
+      - type: cfp
+        url: https://pms2020.sciencesconf.org/resource/news9ed2.html?lang=en
     notes:
       - The Toulouse organizers postponed the 2020 workshop and held it online in 2021.
     counts:
@@ -327,6 +381,35 @@ editions:
         - name: Pierre Lopez
         - name: Tom Portoleau
         - name: Louis Rivière
+    deadlines:
+      - milestone: submission
+        at: 2021-02-20
+        deliverable: extended-abstract
+        reference: https://pms2020.sciencesconf.org/resource/page/id/3.html?lang=en
+      - milestone: notification
+        at: 2021-03-20
+        reference: https://pms2020.sciencesconf.org/resource/page/id/3.html?lang=en
+      - milestone: camera-ready
+        at: 2021-04-08
+        reference: https://pms2020.sciencesconf.org/resource/page/id/3.html?lang=en
+      - milestone: registration
+        at: 2021-04-16
+        tier: regular
+        reference: https://pms2020.sciencesconf.org/resource/page/id/3.html?lang=en
+      - milestone: submission
+        at: 2021-04-16
+        deliverable: video
+        reference: https://pms2020.sciencesconf.org/resource/page/id/3.html?lang=en
+      - milestone: submission
+        at: 2019-11-15
+        deliverable: extended-abstract
+        label: Original call
+        reference: https://pms2020.sciencesconf.org/resource/news9ed2.html?lang=en
+      - milestone: registration
+        at: 2020-03-02
+        tier: early
+        label: Originally scheduled workshop
+        reference: https://pms2020.sciencesconf.org/resource/news9ed2.html?lang=en
   2022:
     location: Ghent, Belgium
     when:
@@ -429,6 +512,11 @@ editions:
         at: 2024-03-01
         reference: https://www.pms2024.unibe.ch/general_information/important_dates/
         label: Presenting author registration
+      - milestone: submission
+        at: 2024-11-15
+        deliverable: paper
+        label: Post-conference special issue
+        reference: https://www.pms2024.unibe.ch/general_information/important_dates/
     notes:
       - The organizers scheduled acceptance notifications after February 1, 2024.
     counts:

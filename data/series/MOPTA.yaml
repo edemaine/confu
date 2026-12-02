@@ -32,6 +32,11 @@ editions:
     when:
       start: 2002-08-01
       end: 2002-08-03
+    deadlines:
+      - milestone: registration
+        at: 2002-06-30
+        tier: early
+        reference: https://netlib.org/na-digest-html/02/v02n25.html
   2003:
     location: Hamilton, Ontario, Canada
     links:
@@ -39,9 +44,23 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2009/?page_id=633
       - type: website
         url: https://www.ams.sunysb.edu/~jsbm/events03.html
+      - type: cfp
+        url: https://www.mathprog.org/Optima-Issues/optima69.pdf#page=7
     when:
       start: 2003-07-30
       end: 2003-08-01
+    deadlines:
+      - milestone: submission
+        at: 2003-04-30
+        deliverable: abstract
+        reference: https://www.mathprog.org/Optima-Issues/optima69.pdf#page=7
+      - milestone: notification
+        at: 2003-05-31
+        reference: https://www.mathprog.org/Optima-Issues/optima69.pdf#page=7
+      - milestone: registration
+        at: 2003-06-30
+        tier: early
+        reference: https://www.mathprog.org/Optima-Issues/optima69.pdf#page=7
   2004:
     location: Hamilton, Ontario, Canada
     links:
@@ -89,9 +108,25 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2009/?page_id=633
       - type: website
         url: https://coral.ise.lehigh.edu/terlaky/files/2020/02/tt-vit017.pdf#page=17
+      - type: source
+        url: https://web.archive.org/web/20060709023944id_/http://www.stats.uwaterloo.ca/stats_navigation/Mopta/important_dates.shtml
+        label: Important dates
     when:
       start: 2006-07-24
       end: 2006-07-26
+    deadlines:
+      - milestone: submission
+        at: 2006-05-21
+        deliverable: abstract
+        reference: https://web.archive.org/web/20060709023944id_/http://www.stats.uwaterloo.ca/stats_navigation/Mopta/important_dates.shtml
+      - milestone: submission
+        at: 2006-06-21
+        deliverable: poster
+        reference: https://web.archive.org/web/20060709023944id_/http://www.stats.uwaterloo.ca/stats_navigation/Mopta/important_dates.shtml
+      - milestone: registration
+        at: 2006-06-04
+        tier: early
+        reference: https://web.archive.org/web/20060709023944id_/http://www.stats.uwaterloo.ca/stats_navigation/Mopta/important_dates.shtml
   2007:
     location: Hamilton, Ontario, Canada
     links:
@@ -99,6 +134,13 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2009/?page_id=633
       - type: website
         url: https://lsec.cc.ac.cn/~optim/2007-ICCOPT%20Book.pdf
+      - type: cfp
+        url: https://netlib.org/na-digest-html/07/v07n18.html
+      - type: source
+        url: https://netlib.org/na-digest-html/07/v07n24.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://pages.di.unipi.it/bigi/europt/Newsletter5-EUROPT.pdf#page=4
     notes:
       - Held jointly with the Second International Conference on Continuous Optimization.
     when:
@@ -111,6 +153,25 @@ editions:
       program:
         - name: Henry Wolkowicz
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2007-05-14
+        deliverable: abstract
+        reference: https://netlib.org/na-digest-html/07/v07n18.html
+        previous:
+          - at: 2007-04-30
+            reason: extended
+      - milestone: registration
+        at: 2007-06-15
+        tier: early
+        reference: https://netlib.org/na-digest-html/07/v07n24.html
+        previous:
+          - at: 2007-05-28
+            reason: extended
+      - milestone: submission
+        at: 2007-05-28
+        deliverable: poster
+        reference: https://pages.di.unipi.it/bigi/europt/Newsletter5-EUROPT.pdf#page=4
   2008:
     location: Guelph, Ontario, Canada
     links:
@@ -228,6 +289,15 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2012/
       - type: website
         url: https://coral.ise.lehigh.edu/mopta2027/past-moptas/
+    deadlines:
+      - milestone: submission
+        at: 2012-05-21
+        deliverable: abstract
+        reference: https://coral.ise.lehigh.edu/mopta2012/
+      - milestone: submission
+        at: 2012-05-31
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/mopta2012/
   2013:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -247,6 +317,10 @@ editions:
         at: 2013-07-12
         reference: https://coral.ise.lehigh.edu/mopta2013/
         tier: early
+      - milestone: submission
+        at: 2013-06-14
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/mopta2013/
   2014:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -270,6 +344,10 @@ editions:
         at: 2014-08-12
         reference: https://coral.ise.lehigh.edu/mopta2014/
         tier: regular
+      - milestone: submission
+        at: 2014-06-13
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/mopta2014/
   2015:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -293,6 +371,10 @@ editions:
         at: 2015-07-10
         reference: https://coral.ise.lehigh.edu/~mopta2015/
         tier: regular
+      - milestone: submission
+        at: 2015-05-24
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/~mopta2015/
   2016:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -316,6 +398,18 @@ editions:
         at: 2016-08-15
         reference: https://coral.ise.lehigh.edu/~mopta2016/
         tier: regular
+      - milestone: submission
+        at: 2016-06-17T23:59:00-04:00
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/~mopta2016/
+        previous:
+          - at: 2016-06-15T23:59:00-04:00
+            reason: extended
+      - milestone: registration
+        at: 2016-06-30
+        tier: early
+        label: Author registration
+        reference: https://coral.ise.lehigh.edu/~mopta2016/
   2017:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -339,6 +433,10 @@ editions:
         at: 2017-08-13
         reference: https://coral.ise.lehigh.edu/~mopta2017/
         tier: regular
+      - milestone: submission
+        at: 2017-06-23
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/~mopta2017/
   2018:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -358,6 +456,10 @@ editions:
         at: 2018-06-29
         reference: https://coral.ise.lehigh.edu/~mopta2018/
         tier: early
+      - milestone: submission
+        at: 2018-06-30
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/~mopta2018/
   2019:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -381,6 +483,10 @@ editions:
         at: 2019-08-10
         reference: https://coral.ise.lehigh.edu/~mopta2019/
         tier: regular
+      - milestone: submission
+        at: 2019-05-19T23:59:00-07:00
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/~mopta2019/
   2021:
     location: Online
     when:
@@ -391,6 +497,8 @@ editions:
         url: https://coral.ise.lehigh.edu/~mopta2021/
       - type: website
         url: https://coral.ise.lehigh.edu/mopta2027/past-moptas/
+      - type: cfp
+        url: https://coral.ise.lehigh.edu/~mopta2020/
     notes:
       - The 2020 conference was postponed to 2021.
       - Talks were presented online. Registered on-site participants in Bethlehem could attend screenings and the in-person social program.
@@ -399,14 +507,107 @@ editions:
         at: 2021-07-12
         reference: https://coral.ise.lehigh.edu/~mopta2021/
         deliverable: abstract
+        previous:
+          - at: 2020-06-28
+            reason: rescheduled
       - milestone: registration
         at: 2021-07-19
         reference: https://coral.ise.lehigh.edu/~mopta2021/
         tier: early
+        previous:
+          - at: 2020-06-28
+            reason: rescheduled
       - milestone: registration
         at: 2021-07-26
         reference: https://coral.ise.lehigh.edu/~mopta2021/
         tier: regular
+        previous:
+          - at: 2020-08-05
+            reason: rescheduled
+      - milestone: submission
+        at: 2021-05-21T23:59:00-04:00
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/~mopta2021/
+  2022:
+    title: "International Conference on Continuous Optimization and Modeling and Optimization: Theory and Applications"
+    location: Bethlehem, Pennsylvania, USA
+    when:
+      start: 2022-07-25
+      end: 2022-07-28
+    links:
+      - type: website
+        url: https://iccopt2022.lehigh.edu/
+      - type: program
+        url: https://iccopt2022.lehigh.edu/files/program/ICCOPT2022_Program.pdf
+      - type: cfp
+        url: https://iccopt2022.lehigh.edu/registration-and-deadlines/
+      - type: cfp
+        url: https://coral.ise.lehigh.edu/iccopt2022/files/2021/12/AIMMS-MOPTA-2022-Competition.pdf#page=3
+    notes:
+      - Held jointly with the Seventh International Conference on Continuous Optimization. The summer school took place July 23–24.
+    committees:
+      organizing:
+        - name: Daniel P. Robinson
+          role: chair
+        - name: Frank E. Curtis
+          role: chair
+        - name: Tommaso Giovannelli
+        - name: Aida Khajavirad
+        - name: Michael O’Neill
+        - name: Ted Ralphs
+        - name: Karmel S. Shehadeh
+        - name: Tamás Terlaky
+        - name: Luis Zuluaga
+      program:
+        - name: Steve Wright
+          role: chair
+        - name: Xiaojun Chen
+        - name: Roberto Cominetti
+        - name: Frank E. Curtis
+        - name: Alex d’Aspremont
+        - name: Maryam Fazel
+        - name: Tito Homem-de-Mello
+        - name: Fatma Kilinc-Karzan
+        - name: Michal Kocvara
+        - name: Daniel P. Robinson
+        - name: Kim-Chuan Toh
+        - name: Michael Ulbrich
+    deadlines:
+      - milestone: submission
+        at: 2022-02-01
+        deliverable: proposal
+        label: Invited sessions
+        reference: https://iccopt2022.lehigh.edu/registration-and-deadlines/
+      - milestone: submission
+        at: 2022-03-22
+        deliverable: proposal
+        label: Talk and activity proposals
+        reference: https://iccopt2022.lehigh.edu/registration-and-deadlines/
+      - milestone: registration
+        at: 2022-04-15
+        tier: early
+        reference: https://iccopt2022.lehigh.edu/registration-and-deadlines/
+      - milestone: submission
+        at: 2022-04-29
+        deliverable: abstract
+        label: Accepted talks
+        reference: https://iccopt2022.lehigh.edu/registration-and-deadlines/
+      - milestone: submission
+        at: 2022-04-29
+        deliverable: abstract
+        label: Poster competition
+        reference: https://iccopt2022.lehigh.edu/registration-and-deadlines/
+        previous:
+          - at: 2022-04-15
+            reason: extended
+      - milestone: registration
+        at: 2022-06-01
+        tier: regular
+        reference: https://iccopt2022.lehigh.edu/registration-and-deadlines/
+      - milestone: submission
+        at: 2022-05-15T23:59:00-04:00
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/iccopt2022/files/2021/12/AIMMS-MOPTA-2022-Competition.pdf#page=3
   2023:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -434,6 +635,10 @@ editions:
         at: 2023-08-07
         reference: https://coral.ise.lehigh.edu/~mopta2023/
         tier: regular
+      - milestone: submission
+        at: 2023-05-31T23:59:00-04:00
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/~mopta2023/
   2024:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -461,6 +666,15 @@ editions:
         at: 2024-08-05
         reference: https://coral.ise.lehigh.edu/~mopta2024/
         tier: regular
+      - milestone: submission
+        at: 2024-05-15T23:59:00-04:00
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/~mopta2024/
+      - milestone: submission
+        at: 2024-10-30
+        deliverable: paper
+        label: Post-conference special issue
+        reference: https://coral.ise.lehigh.edu/~mopta2024/
   2025:
     location: Ponta Delgada, Portugal
     when:
@@ -487,6 +701,14 @@ editions:
         at: 2025-05-01
         reference: https://coral.ise.lehigh.edu/mopta2025/
         tier: late
+      - milestone: submission
+        at: 2025-04-01
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/mopta2025/
+      - milestone: registration
+        at: 2025-04-12
+        label: Tour registration
+        reference: https://coral.ise.lehigh.edu/mopta2025/
     committees:
       organizing:
         - name: Tommaso Giovannelli
@@ -529,6 +751,10 @@ editions:
         at: 2026-08-04
         reference: https://coral.ise.lehigh.edu/mopta2026/
         tier: regular
+      - milestone: submission
+        at: 2026-05-15
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/mopta2026/
     committees:
       organizing:
         - name: Zahra Khatti
@@ -573,6 +799,10 @@ editions:
         at: 2027-08-03
         reference: https://coral.ise.lehigh.edu/mopta2027/
         tier: regular
+      - milestone: submission
+        at: 2027-05-15
+        label: Modeling competition
+        reference: https://coral.ise.lehigh.edu/mopta2027/
     committees:
       organizing:
         - name: Josline Mwape
