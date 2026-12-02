@@ -27,6 +27,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp1996.html
+      - type: cfp
+        url: https://icfpconference.hosting.acm.org/archived/icfp1996/www.cs.indiana.edu/icfp96/icfp96-cfp.html
     committees:
       organizing:
         - name: Robert Harper
@@ -34,6 +36,17 @@ editions:
       program:
         - name: R. Kent Dybvig
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1995-10-27
+        deliverable: paper
+        reference: https://icfpconference.hosting.acm.org/archived/icfp1996/www.cs.indiana.edu/icfp96/icfp96-cfp.html
+      - milestone: notification
+        at: 1995-12-22
+        reference: https://icfpconference.hosting.acm.org/archived/icfp1996/www.cs.indiana.edu/icfp96/icfp96-cfp.html
+      - milestone: camera-ready
+        at: 1996-01-27
+        reference: https://icfpconference.hosting.acm.org/archived/icfp1996/www.cs.indiana.edu/icfp96/icfp96-cfp.html
   1997:
     when:
       start: 1997-06-09
@@ -50,6 +63,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp1997.html
+      - type: cfp
+        url: https://icfpconference.org/archived/icfp1997/www.science.uva.nl/research/func/cfp.html
     committees:
       organizing:
         - name: Simon Peyton Jones
@@ -57,6 +72,11 @@ editions:
       program:
         - name: Mads Tofte
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1996-11-18T13:00:00Z
+        deliverable: abstract
+        reference: https://icfpconference.org/archived/icfp1997/www.science.uva.nl/research/func/cfp.html
   1998:
     when:
       start: 1998-09-26
@@ -70,6 +90,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp1998.html
+      - type: cfp
+        url: https://groups.csail.mit.edu/mac/ftpdir/scheme-mail/HTML/rrrs-1998/msg00112.html
     committees:
       organizing:
         - name: Matthias Felleisen
@@ -77,6 +99,17 @@ editions:
       program:
         - name: Paul Hudak/Christian Queinnec
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1998-04-15T12:00:00Z
+        deliverable: paper
+        reference: https://groups.csail.mit.edu/mac/ftpdir/scheme-mail/HTML/rrrs-1998/msg00112.html
+      - milestone: notification
+        at: 1998-06-21
+        reference: https://groups.csail.mit.edu/mac/ftpdir/scheme-mail/HTML/rrrs-1998/msg00112.html
+      - milestone: camera-ready
+        at: 1998-07-14
+        reference: https://groups.csail.mit.edu/mac/ftpdir/scheme-mail/HTML/rrrs-1998/msg00112.html
   1999:
     when:
       start: 1999-09-27
@@ -100,6 +133,11 @@ editions:
       program:
         - name: Peter Lee
           role: chair
+    deadlines:
+      - milestone: registration
+        at: 1999-08-27
+        tier: early
+        reference: https://icfpconference.hosting.acm.org/archived/icfp1999/pauillac.inria.fr/pli/icfp/index.html
   2000:
     when:
       start: 2000-09-18
@@ -210,6 +248,9 @@ editions:
       - milestone: submission
         at: 2003-03-29T18:00:00-05:00
         deliverable: paper
+        previous:
+          - at: 2003-03-20
+            reason: extended
       - milestone: notification
         at: 2003-05-19
       - milestone: camera-ready
@@ -247,6 +288,10 @@ editions:
         at: 2004-05-26
       - milestone: camera-ready
         at: 2004-07-07
+      - milestone: submission
+        at: 2004-05-19T23:00:00-11:00
+        deliverable: rebuttal
+        reference: https://icfpconference.hosting.acm.org/archived/icfp2004/www.cs.indiana.edu/icfp04/cfp/cfp.html
   2005:
     when:
       start: 2005-09-26
@@ -263,6 +308,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2005.html
+      - type: cfp
+        url: https://mailman.haskell.org/archives/list/haskell%40haskell.org/thread/XHIWHJO5XNWMLW3CHM4MJJRXN27EADG2/
     committees:
       organizing:
         - name: Oliver Danvy
@@ -270,6 +317,21 @@ editions:
       program:
         - name: Benjamin Pierce
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2005-04-13T18:00:00-04:00
+        deliverable: paper
+        reference: https://mailman.haskell.org/archives/list/haskell%40haskell.org/thread/XHIWHJO5XNWMLW3CHM4MJJRXN27EADG2/
+      - milestone: submission
+        at: 2005-05-21
+        deliverable: rebuttal
+        reference: https://mailman.haskell.org/archives/list/haskell%40haskell.org/thread/XHIWHJO5XNWMLW3CHM4MJJRXN27EADG2/
+      - milestone: notification
+        at: 2005-06-03
+        reference: https://mailman.haskell.org/archives/list/haskell%40haskell.org/thread/XHIWHJO5XNWMLW3CHM4MJJRXN27EADG2/
+      - milestone: camera-ready
+        at: 2005-07-10
+        reference: https://mailman.haskell.org/archives/list/haskell%40haskell.org/thread/XHIWHJO5XNWMLW3CHM4MJJRXN27EADG2/
   2006:
     when:
       start: 2006-09-18
@@ -286,6 +348,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2006.html
+      - type: cfp
+        url: http://icfp06.cs.uchicago.edu/icfp06-cfp.html
     committees:
       organizing:
         - name: John Reppy
@@ -293,6 +357,21 @@ editions:
       program:
         - name: Julia Lawall
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2006-04-07T23:00:00-11:00
+        deliverable: paper
+        reference: http://icfp06.cs.uchicago.edu/icfp06-cfp.html
+      - milestone: submission
+        at: 2006-05-16T23:00:00-11:00
+        deliverable: rebuttal
+        reference: http://icfp06.cs.uchicago.edu/icfp06-cfp.html
+      - milestone: notification
+        at: 2006-05-27
+        reference: http://icfp06.cs.uchicago.edu/icfp06-cfp.html
+      - milestone: camera-ready
+        at: 2006-06-26
+        reference: http://icfp06.cs.uchicago.edu/icfp06-cfp.html
   2007:
     when:
       start: 2007-10-01
@@ -306,6 +385,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2007.html
+      - type: cfp
+        url: https://icfpconference.hosting.acm.org/archived/icfp2007/icfp07.eecs.harvard.edu/cfp.html
     committees:
       organizing:
         - name: Ralf Hinze
@@ -313,6 +394,17 @@ editions:
       program:
         - name: Norman Ramsey
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2007-04-06T11:00:00-11:00
+        deliverable: paper
+        reference: https://icfpconference.hosting.acm.org/archived/icfp2007/icfp07.eecs.harvard.edu/cfp.html
+      - milestone: notification
+        at: 2007-06-08
+        reference: https://icfpconference.hosting.acm.org/archived/icfp2007/icfp07.eecs.harvard.edu/cfp.html
+      - milestone: camera-ready
+        at: 2007-07-20
+        reference: https://icfpconference.hosting.acm.org/archived/icfp2007/icfp07.eecs.harvard.edu/cfp.html
   2008:
     when:
       start: 2008-09-22
@@ -326,6 +418,11 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2008.html
+      - type: cfp
+        url: https://icfpconference.hosting.acm.org/icfp2008/cfp/cfp.html
+      - type: source
+        url: https://icfpconference.hosting.acm.org/icfp2008/
+        label: Registration deadlines
     committees:
       organizing:
         - name: James Hook
@@ -333,6 +430,29 @@ editions:
       program:
         - name: Peter Thiemann
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2008-04-02T09:00:00-11:00
+        deliverable: paper
+        reference: https://icfpconference.hosting.acm.org/icfp2008/cfp/cfp.html
+      - milestone: submission
+        at: 2008-05-21T09:00:00-11:00
+        deliverable: rebuttal
+        reference: https://icfpconference.hosting.acm.org/icfp2008/cfp/cfp.html
+      - milestone: notification
+        at: 2008-06-16T09:00:00-11:00
+        reference: https://icfpconference.hosting.acm.org/icfp2008/cfp/cfp.html
+      - milestone: camera-ready
+        at: 2008-07-09T09:00:00-11:00
+        reference: https://icfpconference.hosting.acm.org/icfp2008/cfp/cfp.html
+      - milestone: registration
+        at: 2008-08-20
+        tier: early
+        reference: https://icfpconference.hosting.acm.org/icfp2008/
+      - milestone: registration
+        at: 2008-09-22
+        tier: late
+        reference: https://icfpconference.hosting.acm.org/icfp2008/
   2009:
     when:
       start: 2009-08-31
@@ -346,6 +466,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2009.html
+      - type: cfp
+        url: http://web.cecs.pdx.edu/~apt/icfp09_cfp.html
     committees:
       organizing:
         - name: Graham Hutton
@@ -353,6 +475,17 @@ editions:
       program:
         - name: Andrew Tolmach
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2009-03-02T20:00:00Z
+        deliverable: paper
+        reference: http://web.cecs.pdx.edu/~apt/icfp09_cfp.html
+      - milestone: notification
+        at: 2009-05-05T20:00:00Z
+        reference: http://web.cecs.pdx.edu/~apt/icfp09_cfp.html
+      - milestone: camera-ready
+        at: 2009-06-08T20:00:00Z
+        reference: http://web.cecs.pdx.edu/~apt/icfp09_cfp.html
   2010:
     when:
       start: 2010-09-27
@@ -366,6 +499,11 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2010.html
+      - type: cfp
+        url: https://icfpconference.hosting.acm.org/icfp2010/cfp.html
+      - type: source
+        url: https://icfpconference.hosting.acm.org/icfp2010/
+        label: Registration deadlines
     committees:
       organizing:
         - name: Paul Hudak
@@ -373,6 +511,25 @@ editions:
       program:
         - name: Stephanie Weirich
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2010-04-02T14:00:00Z
+        deliverable: paper
+        reference: https://icfpconference.hosting.acm.org/icfp2010/cfp.html
+      - milestone: submission
+        at: 2010-05-26T14:00:00Z
+        deliverable: rebuttal
+        reference: https://icfpconference.hosting.acm.org/icfp2010/cfp.html
+      - milestone: notification
+        at: 2010-06-07T14:00:00Z
+        reference: https://icfpconference.hosting.acm.org/icfp2010/cfp.html
+      - milestone: camera-ready
+        at: 2010-07-26T14:00:00Z
+        reference: https://icfpconference.hosting.acm.org/icfp2010/cfp.html
+      - milestone: registration
+        at: 2010-08-30
+        tier: early
+        reference: https://icfpconference.hosting.acm.org/icfp2010/
   2011:
     when:
       start: 2011-09-19
@@ -386,6 +543,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2011.html
+      - type: cfp
+        url: https://icfpconference.hosting.acm.org/icfp2011/cfp.html
     committees:
       organizing:
         - name: Manuel Chakravarty
@@ -395,6 +554,25 @@ editions:
       program:
         - name: Olivier Danvy
           role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2011-03-17T14:00:00Z
+        deliverable: abstract
+        reference: https://icfpconference.hosting.acm.org/icfp2011/cfp.html
+      - milestone: submission
+        at: 2011-03-24T14:00:00Z
+        deliverable: paper
+        reference: https://icfpconference.hosting.acm.org/icfp2011/cfp.html
+      - milestone: submission
+        at: 2011-05-19T14:00:00Z
+        deliverable: rebuttal
+        reference: https://icfpconference.hosting.acm.org/icfp2011/cfp.html
+      - milestone: notification
+        at: 2011-05-30
+        reference: https://icfpconference.hosting.acm.org/icfp2011/cfp.html
+      - milestone: camera-ready
+        at: 2011-07-01
+        reference: https://icfpconference.hosting.acm.org/icfp2011/cfp.html
   2012:
     when:
       start: 2012-09-09
@@ -408,6 +586,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2012.html
+      - type: cfp
+        url: https://icfpconference.hosting.acm.org/icfp2012/cfp.html
     committees:
       organizing:
         - name: Peter Thiemann
@@ -415,6 +595,21 @@ editions:
       program:
         - name: Robby Findler
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2012-03-12T14:00:00Z
+        deliverable: paper
+        reference: https://icfpconference.hosting.acm.org/icfp2012/cfp.html
+      - milestone: submission
+        at: 2012-05-09T14:00:00Z
+        deliverable: rebuttal
+        reference: https://icfpconference.hosting.acm.org/icfp2012/cfp.html
+      - milestone: notification
+        at: 2012-05-28
+        reference: https://icfpconference.hosting.acm.org/icfp2012/cfp.html
+      - milestone: camera-ready
+        at: 2012-07-02
+        reference: https://icfpconference.hosting.acm.org/icfp2012/cfp.html
   2013:
     when:
       start: 2013-09-25
@@ -428,6 +623,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2013.html
+      - type: cfp
+        url: https://icfpconference.hosting.acm.org/icfp2013/cfp.html
     committees:
       organizing:
         - name: Greg Morrisett
@@ -435,6 +632,25 @@ editions:
       program:
         - name: Tarmo Uustalu
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2013-03-28T23:59:00-11:00
+        deliverable: paper
+        reference: https://icfpconference.hosting.acm.org/icfp2013/cfp.html
+      - milestone: submission
+        at: 2013-05-24
+        deliverable: rebuttal
+        reference: https://icfpconference.hosting.acm.org/icfp2013/cfp.html
+      - milestone: notification
+        at: 2013-06-07
+        reference: https://icfpconference.hosting.acm.org/icfp2013/cfp.html
+      - milestone: camera-ready
+        at: 2013-07-17
+        reference: https://icfpconference.hosting.acm.org/icfp2013/cfp.html
+      - milestone: registration
+        at: 2013-08-22
+        tier: early
+        reference: https://icfpconference.hosting.acm.org/icfp2013/cfp.html
   2014:
     when:
       start: 2014-09-01
@@ -451,6 +667,11 @@ editions:
       - type: source
         url: https://www.icfpconference.org/icfp2014/program.pdf
         label: Conference program and statistics
+      - type: cfp
+        url: https://icfpconference.hosting.acm.org/icfp2014/cfp.html
+      - type: source
+        url: https://icfpconference.hosting.acm.org/icfp2014/
+        label: Registration deadlines
     committees:
       organizing:
         - name: Johan Jeuring
@@ -463,6 +684,25 @@ editions:
         overall:
           submitted: 97
           accepted: 28
+    deadlines:
+      - milestone: submission
+        at: 2014-03-01T23:59:00-11:00
+        deliverable: paper
+        reference: https://icfpconference.hosting.acm.org/icfp2014/cfp.html
+      - milestone: submission
+        at: 2014-04-26T00:00:00-11:00
+        deliverable: rebuttal
+        reference: https://icfpconference.hosting.acm.org/icfp2014/cfp.html
+      - milestone: notification
+        at: 2014-05-05
+        reference: https://icfpconference.hosting.acm.org/icfp2014/cfp.html
+      - milestone: camera-ready
+        at: 2014-06-11
+        reference: https://icfpconference.hosting.acm.org/icfp2014/cfp.html
+      - milestone: registration
+        at: 2014-08-03
+        tier: early
+        reference: https://icfpconference.hosting.acm.org/icfp2014/
   2015:
     when:
       start: 2015-08-31
@@ -476,6 +716,8 @@ editions:
         label: SIGPLAN conference history
       - type: proceedings
         url: https://dblp.org/db/conf/icfp/icfp2015.html
+      - type: cfp
+        url: https://icfpconference.hosting.acm.org/icfp2015/cfp.html
     committees:
       organizing:
         - name: Kathleen Fisher
@@ -483,6 +725,25 @@ editions:
       program:
         - name: John Reppy
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2015-02-27T23:59:00-11:00
+        deliverable: paper
+        reference: https://icfpconference.hosting.acm.org/icfp2015/cfp.html
+      - milestone: submission
+        at: 2015-04-24T00:00:00-11:00
+        deliverable: rebuttal
+        reference: https://icfpconference.hosting.acm.org/icfp2015/cfp.html
+      - milestone: notification
+        at: 2015-05-01
+        reference: https://icfpconference.hosting.acm.org/icfp2015/cfp.html
+      - milestone: camera-ready
+        at: 2015-06-12
+        reference: https://icfpconference.hosting.acm.org/icfp2015/cfp.html
+      - milestone: registration
+        at: 2015-08-03
+        tier: early
+        reference: https://icfpconference.hosting.acm.org/icfp2015/cfp.html
   2016:
     when:
       start: 2016-09-18
@@ -504,6 +765,9 @@ editions:
       - type: source
         url: https://icfp16.sigplan.org/committee/icfp-2016-papers-program-committee
         label: Program committee
+      - type: source
+        url: https://icfp16.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Jacques Garrigue
@@ -519,6 +783,14 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2016-05-20
+      - milestone: submission
+        at: 2016-05-05T15:00:00Z
+        deliverable: rebuttal
+        reference: https://icfp16.sigplan.org/track/icfp-2016-papers
+      - milestone: registration
+        at: 2016-08-17
+        tier: early
+        reference: https://icfp16.sigplan.org/attending/registration
     counts:
       submissions:
         overall:
@@ -545,6 +817,9 @@ editions:
       - type: source
         url: https://icfp17.sigplan.org/committee/icfp-2017-papers-program-committee
         label: Program committee
+      - type: source
+        url: https://icfp17.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Jeremy Gibbons
@@ -602,6 +877,18 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2017-05-01T23:59:59-12:00
+      - milestone: submission
+        at: 2017-04-20T15:00:00Z
+        deliverable: rebuttal
+        reference: https://icfp17.sigplan.org/track/icfp-2017-papers
+      - milestone: submission
+        at: 2017-06-05
+        deliverable: revision
+        reference: https://icfp17.sigplan.org/track/icfp-2017-papers
+      - milestone: registration
+        at: 2017-08-04
+        tier: early
+        reference: https://icfp17.sigplan.org/attending/registration
     counts:
       submissions:
         overall:
@@ -628,6 +915,9 @@ editions:
       - type: source
         url: https://icfp18.sigplan.org/committee/icfp-2018-papers-program-committee
         label: Program committee
+      - type: source
+        url: https://icfp18.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Robby Findler
@@ -682,6 +972,14 @@ editions:
         deliverable: paper
         id: revision
         label: Revised paper deadline
+      - milestone: submission
+        at: 2018-05-05T14:00:00Z
+        deliverable: rebuttal
+        reference: https://icfp18.sigplan.org/track/icfp-2018-papers
+      - milestone: registration
+        at: 2018-08-27
+        tier: early
+        reference: https://icfp18.sigplan.org/attending/registration
     counts:
       submissions:
         overall:
@@ -705,6 +1003,9 @@ editions:
       - type: source
         url: https://icfp19.sigplan.org/committee/icfp-2019-papers-program-committee
         label: Program committee
+      - type: source
+        url: https://icfp19.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Derek Dreyer
@@ -728,6 +1029,14 @@ editions:
         at: 2019-06-14T23:59:59-12:00
       - milestone: camera-ready
         at: 2019-06-25T23:59:59-12:00
+      - milestone: submission
+        at: 2019-04-19T14:00:00Z
+        deliverable: rebuttal
+        reference: https://icfp19.sigplan.org/track/icfp-2019-papers
+      - milestone: registration
+        at: 2019-07-18
+        tier: early
+        reference: https://icfp19.sigplan.org/attending/registration
   2020:
     when:
       start: 2020-08-23
@@ -747,6 +1056,9 @@ editions:
         label: Program committee
       - type: cfp
         url: https://icfp20.sigplan.org/track/icfp-2020-papers
+      - type: source
+        url: https://icfp20.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Stephanie Weirich
@@ -802,6 +1114,10 @@ editions:
         at: 2020-06-19T23:59:59-12:00
       - milestone: camera-ready
         at: 2020-07-01T23:59:59-12:00
+      - milestone: registration
+        at: 2020-08-08
+        tier: early
+        reference: https://icfp20.sigplan.org/attending/registration
   2021:
     when:
       start: 2021-08-22
@@ -821,6 +1137,9 @@ editions:
       - type: source
         url: https://icfp21.sigplan.org/committee/icfp-2021-papers-program-committee
         label: Program committee
+      - type: source
+        url: https://icfp21.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Sukyoung Ryu
@@ -905,6 +1224,14 @@ editions:
         at: 2021-06-18T23:59:59-12:00
       - milestone: camera-ready
         at: 2021-06-30T23:59:59-12:00
+      - milestone: submission
+        at: 2021-04-23T17:00:00Z
+        deliverable: rebuttal
+        reference: https://icfp21.sigplan.org/track/icfp-2021-papers
+      - milestone: registration
+        at: 2021-08-07
+        tier: early
+        reference: https://icfp21.sigplan.org/attending/registration
   2022:
     when:
       start: 2022-09-11
@@ -927,6 +1254,9 @@ editions:
       - type: source
         url: https://icfp22.sigplan.org/track/icfp-2022-papers#event-overview
         label: Accepted papers
+      - type: source
+        url: https://icfp22.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Andrej Bauer
@@ -1035,6 +1365,10 @@ editions:
         at: 2022-06-30T23:59:59-12:00
       - milestone: camera-ready
         at: 2022-07-21T23:59:59-12:00
+      - milestone: registration
+        at: 2022-08-15
+        tier: early
+        reference: https://icfp22.sigplan.org/attending/registration
     counts:
       submissions:
         overall:
@@ -1061,6 +1395,9 @@ editions:
       - type: source
         url: https://icfp23.sigplan.org/track/icfp-2023-papers#event-overview
         label: Accepted papers
+      - type: source
+        url: https://icfp23.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Nikhil Swamy
@@ -1186,6 +1523,10 @@ editions:
         at: 2023-06-27T23:59:59-12:00
       - milestone: camera-ready
         at: 2023-07-18T23:59:59-12:00
+      - milestone: registration
+        at: 2023-08-05
+        tier: early
+        reference: https://icfp23.sigplan.org/attending/registration
     counts:
       submissions:
         overall:
@@ -1212,6 +1553,9 @@ editions:
       - type: source
         url: https://icfp24.sigplan.org/track/icfp-2024-papers
         label: Program committee
+      - type: source
+        url: https://icfp24.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Marco Gaboardi
@@ -1326,6 +1670,10 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2024-05-20T23:59:59-12:00
+      - milestone: registration
+        at: 2024-08-03
+        tier: early
+        reference: https://icfp24.sigplan.org/attending/registration
     counts:
       submissions:
         overall:
@@ -1352,6 +1700,9 @@ editions:
       - type: source
         url: https://icfp25.sigplan.org/track/icfp-2025-papers
         label: Program committee
+      - type: source
+        url: https://icfp25.sigplan.org/attending/registration
+        label: Registration deadlines
     committees:
       organizing:
         - name: Ilya Sergey
@@ -1502,6 +1853,10 @@ editions:
         at: 2025-06-27T23:59:59-12:00
       - milestone: camera-ready
         at: 2025-07-11T23:59:59-12:00
+      - milestone: registration
+        at: 2025-08-31T23:59:00-12:00
+        tier: early
+        reference: https://icfp25.sigplan.org/attending/registration
     counts:
       submissions:
         overall:

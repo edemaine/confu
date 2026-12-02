@@ -164,7 +164,14 @@ editions:
       - type: website
         url: https://arith34.org/archive.html
         label: Symposium archive
+      - type: cfp
+        url: https://netlib.org/na-digest-html/02/v02n29.html
     title: 16th IEEE Symposium on Computer Arithmetic
+    deadlines:
+      - milestone: submission
+        at: 2002-10-15
+        deliverable: paper
+        reference: https://netlib.org/na-digest-html/02/v02n29.html
   2005:
     location: Hyannis, Massachusetts, USA
     when:
@@ -183,7 +190,9 @@ editions:
         notes:
           - extended
       - milestone: notification
-        at: 2007-02-28
+        at:
+          month: 2007-02
+        reference: https://www.lirmm.fr/arith18/
       - milestone: camera-ready
         at: 2007-03-30
       - milestone: registration
@@ -368,7 +377,26 @@ editions:
       - type: website
         url: https://arith34.org/archive.html
         label: Symposium archive
+      - type: cfp
+        url: https://grouper.ieee.org/groups/1788/email/msg07995.html
     title: 22nd IEEE Symposium on Computer Arithmetic
+    deadlines:
+      - milestone: submission-registration
+        at: 2014-10-26
+        deliverable: abstract
+        reference: https://grouper.ieee.org/groups/1788/email/msg07995.html
+      - milestone: submission
+        at: 2014-11-02
+        deliverable: paper
+        reference: https://grouper.ieee.org/groups/1788/email/msg07995.html
+      - milestone: notification
+        at:
+          month: 2015-02
+        reference: https://grouper.ieee.org/groups/1788/email/msg07995.html
+      - milestone: camera-ready
+        at:
+          month: 2015-03
+        reference: https://grouper.ieee.org/groups/1788/email/msg07995.html
   2016:
     location: Santa Clara, California, USA
     when:
@@ -378,7 +406,26 @@ editions:
       - type: website
         url: https://arith34.org/archive.html
         label: Symposium archive
+      - type: cfp
+        url: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/thread/STIJ2JZHXBZERG4FSU7OROL34QEZITAU/
     title: 23rd IEEE Symposium on Computer Arithmetic
+    deadlines:
+      - milestone: submission-registration
+        at: 2015-10-21
+        deliverable: abstract
+        reference: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/thread/STIJ2JZHXBZERG4FSU7OROL34QEZITAU/
+      - milestone: submission
+        at: 2015-11-04
+        deliverable: paper
+        reference: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/thread/STIJ2JZHXBZERG4FSU7OROL34QEZITAU/
+      - milestone: notification
+        at:
+          month: 2016-02
+        reference: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/thread/STIJ2JZHXBZERG4FSU7OROL34QEZITAU/
+      - milestone: camera-ready
+        at:
+          month: 2016-03
+        reference: https://mailman3.cels.anl.gov/archives/list/hpc-announce%40lists.mcs.anl.gov/thread/STIJ2JZHXBZERG4FSU7OROL34QEZITAU/
   2017:
     location: London, England, UK
     when:
@@ -446,7 +493,32 @@ editions:
       - type: website
         url: https://arith34.org/archive.html
         label: Symposium archive
+      - type: cfp
+        url: https://lists.seas.upenn.edu/pipermail/types-announce/2018/007835.html
     title: 26th IEEE Symposium on Computer Arithmetic
+    deadlines:
+      - milestone: submission
+        at: 2018-11-30
+        deliverable: proposal
+        reference: https://lists.seas.upenn.edu/pipermail/types-announce/2018/007835.html
+      - milestone: submission-registration
+        at: 2019-01-14
+        deliverable: abstract
+        reference: https://lists.seas.upenn.edu/pipermail/types-announce/2018/007835.html
+      - milestone: submission
+        at: 2019-01-21
+        deliverable: paper
+        reference: https://lists.seas.upenn.edu/pipermail/types-announce/2018/007835.html
+      - milestone: notification
+        at:
+          month: 2019-04
+          part: early
+        reference: https://lists.seas.upenn.edu/pipermail/types-announce/2018/007835.html
+      - milestone: camera-ready
+        at:
+          month: 2019-04
+          part: mid
+        reference: https://lists.seas.upenn.edu/pipermail/types-announce/2018/007835.html
   2020:
     links:
       - type: website
@@ -644,6 +716,14 @@ editions:
         reference: https://arith2022.arithsymposium.org/
       - milestone: camera-ready
         at: 2022-07-17
+        reference: https://arith2022.arithsymposium.org/
+      - milestone: submission
+        at: 2022-06-23
+        deliverable: rebuttal
+        reference: https://arith2022.arithsymposium.org/
+      - milestone: notification
+        at: 2022-06-20
+        label: Reviews available
         reference: https://arith2022.arithsymposium.org/
   2023:
     location: Portland, Oregon, USA
@@ -862,6 +942,14 @@ editions:
       - milestone: notification
         at: 2025-02-14
         reference: https://arith2025.org/call.html
+      - milestone: registration
+        at: 2025-04-04
+        tier: early
+        reference: https://arith2025.org/
+      - milestone: registration
+        at: 2025-05-03
+        tier: late
+        reference: https://arith2025.org/
     committees:
       program:
         - name: Guillaume Melquiond

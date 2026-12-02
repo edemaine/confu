@@ -112,6 +112,22 @@ editions:
       - type: source
         url: https://dcfs07.ics.upjs.sk/index.html%3Fpage%3Dvenue.html
         label: Conference venue
+      - type: cfp
+        url: https://dcfs2007.ics.upjs.sk/files/DCFS07Call.pdf
+    deadlines:
+      - milestone: submission
+        at: 2007-04-04
+        deliverable: paper
+        reference: https://dcfs2007.ics.upjs.sk/files/DCFS07Call.pdf
+        previous:
+          - at: 2007-03-20
+            reason: extended
+      - milestone: notification
+        at: 2007-05-05
+        reference: https://dcfs2007.ics.upjs.sk/files/DCFS07Call.pdf
+      - milestone: camera-ready
+        at: 2007-05-30
+        reference: https://dcfs2007.ics.upjs.sk/files/DCFS07Call.pdf
   2008:
     when:
       start: 2008-07-16
@@ -354,6 +370,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-09704-6/1
         label: Proceedings preface and committees
+      - type: cfp
+        url: https://www.math.utu.fi/projects/dcfs2014/index.html
     counts:
       submissions:
         overall:
@@ -390,6 +408,20 @@ editions:
           affiliation: Carnegie Mellon University, USA
         - name: Damien Woods
           affiliation: California Institute of Technology, USA
+    deadlines:
+      - milestone: submission
+        at: 2014-04-18
+        deliverable: paper
+        reference: https://www.math.utu.fi/projects/dcfs2014/index.html
+        previous:
+          - at: 2014-04-11
+            reason: extended
+      - milestone: notification
+        at: 2014-05-16
+        reference: https://www.math.utu.fi/projects/dcfs2014/index.html
+      - milestone: camera-ready
+        at: 2014-05-30
+        reference: https://www.math.utu.fi/projects/dcfs2014/index.html
   2015:
     when:
       start: 2015-06-25
@@ -458,6 +490,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-41114-9/1
         label: Proceedings preface and committees
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2016/02/dmanet-dcfs-2016-final-call-for-papers.html
     counts:
       submissions:
         overall:
@@ -526,6 +560,20 @@ editions:
           affiliation: University of Waterloo, Canada
         - name: Bianca Truthe
           affiliation: Justus-Liebig-Universität Gießen, Germany
+    deadlines:
+      - milestone: submission
+        at: 2016-03-04T23:59:00-12:00
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2016/02/dmanet-dcfs-2016-final-call-for-papers.html
+        previous:
+          - at: 2016-03-01
+            reason: extended
+      - milestone: notification
+        at: 2016-04-07
+        reference: https://dmatheorynet.blogspot.com/2016/02/dmanet-dcfs-2016-final-call-for-papers.html
+      - milestone: camera-ready
+        at: 2016-04-15
+        reference: https://dmatheorynet.blogspot.com/2016/02/dmanet-dcfs-2016-final-call-for-papers.html
   2017:
     when:
       start: 2017-07-03
@@ -540,6 +588,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-60252-3/1
         label: Proceedings preface and committees
+      - type: cfp
+        url: https://dmanetarchives.blogspot.com/2016/12/dmanet-digest-vol-106-issue-16.html
     counts:
       submissions:
         overall:
@@ -601,6 +651,17 @@ editions:
           affiliation: Stellenbosch University, South Africa
         - name: Abuzer Yakarylmaz
           affiliation: University of Latvia, Rīga, Latvia
+    deadlines:
+      - milestone: submission
+        at: 2017-03-01
+        deliverable: paper
+        reference: https://dmanetarchives.blogspot.com/2016/12/dmanet-digest-vol-106-issue-16.html
+      - milestone: notification
+        at: 2017-04-15
+        reference: https://dmanetarchives.blogspot.com/2016/12/dmanet-digest-vol-106-issue-16.html
+      - milestone: camera-ready
+        at: 2017-04-25
+        reference: https://dmanetarchives.blogspot.com/2016/12/dmanet-digest-vol-106-issue-16.html
   2018:
     when:
       start: 2018-07-25
@@ -615,6 +676,12 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-94631-3/1
         label: Proceedings preface and committees
+      - type: source
+        url: https://cs.smu.ca/~dcfs2018/dates.html
+        label: Important dates
+      - type: source
+        url: https://cs.smu.ca/~dcfs2018/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -702,6 +769,24 @@ editions:
           affiliation: Ural State University, Russia
         - name: Abuzer Yakaryilmaz
           affiliation: University of Latvia, Riga, Latvia
+    deadlines:
+      - milestone: submission
+        at: 2018-03-25
+        deliverable: paper
+        reference: https://cs.smu.ca/~dcfs2018/dates.html
+        previous:
+          - at: 2018-03-15
+            reason: extended
+      - milestone: notification
+        at: 2018-04-27
+        reference: https://cs.smu.ca/~dcfs2018/dates.html
+      - milestone: camera-ready
+        at: 2018-05-08
+        reference: https://cs.smu.ca/~dcfs2018/dates.html
+      - milestone: registration
+        at: 2018-06-27
+        tier: early
+        reference: https://cs.smu.ca/~dcfs2018/registration.html
   2019:
     when:
       start: 2019-07-17
@@ -808,6 +893,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-62536-8/1
         label: Proceedings preface and committees
+      - type: cfp
+        url: https://www.informatik.uni-giessen.de/dcfs/dcfs2020.html
     notes:
       - The in-person conference was canceled. The organizers published the refereed proceedings and made prerecorded talks available. The dates and location are those originally scheduled.
     title: International Conference on Descriptional Complexity of Formal Systems (in-person meeting canceled)
@@ -867,6 +954,17 @@ editions:
           affiliation: Justus Liebig University, Germany
         - name: György Vaszil
           affiliation: University of Debrecen, Hungary
+    deadlines:
+      - milestone: submission
+        at: 2020-06-29
+        deliverable: paper
+        reference: https://www.informatik.uni-giessen.de/dcfs/dcfs2020.html
+      - milestone: notification
+        at: 2020-08-18
+        reference: https://www.informatik.uni-giessen.de/dcfs/dcfs2020.html
+      - milestone: camera-ready
+        at: 2020-09-03
+        reference: https://www.informatik.uni-giessen.de/dcfs/dcfs2020.html
   2021:
     when:
       start: 2021-09-05
@@ -888,6 +986,10 @@ editions:
       - milestone: submission
         at: 2021-06-29
         deliverable: paper
+        reference: https://toc.yonsei.ac.kr/dcfs2021/home.html
+      - milestone: submission
+        at: 2021-07-04
+        deliverable: revision
         reference: https://toc.yonsei.ac.kr/dcfs2021/home.html
     counts:
       submissions:
@@ -958,6 +1060,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-13257-5/1
         label: Proceedings preface and committees
+      - type: cfp
+        url: https://konferencia.unideb.hu/en/previous-editions-dcfs-2022
     counts:
       submissions:
         overall:
@@ -1038,6 +1142,23 @@ editions:
           affiliation: University of Debrecen, Hungary
         - name: György Vaszil
           affiliation: University of Debrecen, Hungary
+    deadlines:
+      - milestone: submission
+        at: 2022-04-24
+        deliverable: paper
+        reference: https://konferencia.unideb.hu/en/previous-editions-dcfs-2022
+        previous:
+          - at: 2022-04-10
+            reason: extended
+      - milestone: notification
+        at: 2022-05-23
+        reference: https://konferencia.unideb.hu/en/previous-editions-dcfs-2022
+        previous:
+          - at: 2022-05-16
+            reason: extended
+      - milestone: camera-ready
+        at: 2022-05-29
+        reference: https://konferencia.unideb.hu/en/previous-editions-dcfs-2022
   2023:
     when:
       start: 2023-07-04
@@ -1155,6 +1276,8 @@ editions:
         url: https://sites.google.com/scu.edu/dcfs24
       - type: cfp
         url: https://sites.google.com/scu.edu/dcfs24
+      - type: cfp
+        url: https://sites.google.com/scu.edu/dcfs24/call-for-papers
     notes:
       - The organizers canceled the conference on April 15, 2024. The dates and location are those originally scheduled.
     deadlines:
@@ -1165,6 +1288,18 @@ editions:
           - at: 2024-03-01
             reason: extended
         reference: https://sites.google.com/scu.edu/dcfs24
+      - milestone: notification
+        at: 2024-04-26
+        reference: https://sites.google.com/scu.edu/dcfs24/call-for-papers
+        previous:
+          - at: 2024-04-02
+            reason: extended
+      - milestone: camera-ready
+        at: 2024-05-10
+        reference: https://sites.google.com/scu.edu/dcfs24/call-for-papers
+        previous:
+          - at: 2024-04-11
+            reason: extended
   2025:
     when:
       start: 2025-07-22
@@ -1293,6 +1428,9 @@ editions:
         previous:
           - at: 2026-04-17
             reason: rescheduled
+        reference: https://research.cs.queensu.ca/dcfs2026/
+      - milestone: camera-ready
+        at: 2026-05-01
         reference: https://research.cs.queensu.ca/dcfs2026/
     counts:
       submissions:

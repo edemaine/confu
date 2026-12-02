@@ -149,7 +149,15 @@ editions:
       - type: website
         url: https://combinatorics2022.unibs.it/Previous/
         label: Conference archive
+      - type: source
+        url: https://web.archive.org/web/20060505070152/http://www.dma.unina.it/~combinatorics2006/ades.html
+        label: Registration deadlines
     title: Combinatorics 2006
+    deadlines:
+      - milestone: registration
+        at: 2006-03-31
+        tier: early
+        reference: https://web.archive.org/web/20060505070152/http://www.dma.unina.it/~combinatorics2006/ades.html
   2008:
     location: Costermano, Italy
     when:
@@ -161,7 +169,22 @@ editions:
       - type: website
         url: https://combinatorics2022.unibs.it/Previous/
         label: Conference archive
+      - type: cfp
+        url: https://luca-giuzzi.unibs.it/combinatorics08/register/
     title: Combinatorics 2008
+    deadlines:
+      - milestone: registration
+        at: 2008-02-01
+        tier: early
+        reference: https://luca-giuzzi.unibs.it/combinatorics08/register/
+      - milestone: submission
+        at: 2008-04-15
+        deliverable: abstract
+        reference: https://luca-giuzzi.unibs.it/combinatorics08/register/
+      - milestone: registration
+        at: 2008-06-01
+        tier: regular
+        reference: https://luca-giuzzi.unibs.it/combinatorics08/register/
   2010:
     location: Verbania, Italy
     when:
@@ -183,7 +206,15 @@ editions:
       - type: website
         url: https://combinatorics2022.unibs.it/Previous/
         label: Conference archive
+      - type: cfp
+        url: https://web.archive.org/web/20130228093806/http://combinatorics.dmi.unipg.it/
     title: Combinatorics 2012
+    deadlines:
+      - milestone: submission
+        at: 2012-10-20
+        deliverable: abstract
+        label: Proceedings abstract
+        reference: https://web.archive.org/web/20130228093806/http://combinatorics.dmi.unipg.it/
   2014:
     location: Gaeta, Italy
     when:
@@ -239,6 +270,11 @@ editions:
         at: 2022-03-20
         reference: https://combinatorics2022.unibs.it/
         tier: regular
+      - milestone: registration
+        at: 2022-04-30
+        tier: regular
+        label: Registration payment
+        reference: https://combinatorics2022.unibs.it/
     notes:
       - The 2020 conference was postponed to 2022.
   2024:
@@ -249,6 +285,8 @@ editions:
     links:
       - type: website
         url: https://sites.google.com/view/combinatorics2024/
+      - type: cfp
+        url: https://sites.google.com/view/combinatorics2024/registration-news
     title: Combinatorics 2024
     committees:
       program:
@@ -259,6 +297,19 @@ editions:
         - name: Massimo Giulietti
         - name: Alessandro Montinaro
         - name: Francesco Pavese
+    deadlines:
+      - milestone: registration
+        at: 2024-02-24
+        tier: early
+        reference: https://sites.google.com/view/combinatorics2024/registration-news
+      - milestone: submission
+        at: 2024-03-20
+        deliverable: abstract
+        reference: https://sites.google.com/view/combinatorics2024/registration-news
+      - milestone: registration
+        at: 2024-05-07
+        tier: late
+        reference: https://sites.google.com/view/combinatorics2024/registration-news
   2026:
     location: Naples, Italy
     when:

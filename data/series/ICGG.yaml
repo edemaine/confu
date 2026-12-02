@@ -255,6 +255,12 @@ editions:
       - type: source
         url: https://www.graphicscience.jp/about/7_list_detail.html
         label: Japan Society for Graphic Science historical report
+      - type: cfp
+        url: https://www.graphicscience.jp/journal_data/files/126_file.pdf#page=35
+      - type: cfp
+        url: https://blog-assets.solidworks.com/uploads/sites/3/icggflyer_ver_2009-06-1.pdf#page=2
+      - type: cfp
+        url: https://www.graphicscience.jp/journal_data/files/127_file.pdf#page=55
     notes:
       - The society reports 198 participants.
     counts:
@@ -264,6 +270,32 @@ editions:
             count: 140
           - label: Posters presented
             count: 24
+    deadlines:
+      - milestone: submission
+        at: 2010-01-05
+        deliverable: abstract
+        reference: https://www.graphicscience.jp/journal_data/files/126_file.pdf#page=35
+        previous:
+          - at: 2009-12-15
+            reason: extended
+      - milestone: notification
+        at: 2010-01-30
+        reference: https://blog-assets.solidworks.com/uploads/sites/3/icggflyer_ver_2009-06-1.pdf#page=2
+      - milestone: camera-ready
+        at: 2010-04-30
+        reference: https://blog-assets.solidworks.com/uploads/sites/3/icggflyer_ver_2009-06-1.pdf#page=2
+      - milestone: registration
+        at: 2010-05-15
+        tier: early
+        reference: https://blog-assets.solidworks.com/uploads/sites/3/icggflyer_ver_2009-06-1.pdf#page=2
+      - milestone: registration
+        at: 2010-05-31
+        tier: regular
+        reference: https://www.graphicscience.jp/journal_data/files/127_file.pdf#page=55
+      - milestone: submission
+        at: 2010-03-31
+        deliverable: poster
+        reference: https://www.graphicscience.jp/journal_data/files/127_file.pdf#page=55
   2012:
     title: 15th International Conference on Geometry and Graphics
     location: Montréal, Quebec, Canada
@@ -292,6 +324,27 @@ editions:
     links:
       - type: website
         url: https://isgg.net/isgg-conference-series/
+      - type: cfp
+        url: https://www.graphicscience.jp/journal_data/files/141_file.pdf#page=43
+    deadlines:
+      - milestone: submission
+        at: 2014-01-13
+        deliverable: abstract
+        reference: https://www.graphicscience.jp/journal_data/files/141_file.pdf#page=43
+      - milestone: notification
+        at: 2014-03-05
+        reference: https://www.graphicscience.jp/journal_data/files/141_file.pdf#page=43
+      - milestone: registration
+        at: 2014-05-05
+        tier: early
+        reference: https://www.graphicscience.jp/journal_data/files/141_file.pdf#page=43
+      - milestone: camera-ready
+        at: 2014-06-16
+        reference: https://www.graphicscience.jp/journal_data/files/141_file.pdf#page=43
+      - milestone: registration
+        at: 2014-07-11
+        tier: regular
+        reference: https://www.graphicscience.jp/journal_data/files/141_file.pdf#page=43
   2016:
     title: 17th International Conference on Geometry and Graphics
     location: Beijing, China
@@ -377,6 +430,9 @@ editions:
         at: 2018-06-30
         reference: https://www.icgg2018.polimi.it/
         tier: regular
+        previous:
+          - at: 2018-06-15
+            reason: extended
       - milestone: registration
         at: 2018-05-31
         reference: https://www.icgg2018.polimi.it/
@@ -495,6 +551,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-63403-2/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.dgfgg.de/DGfGG_site/tagungen.php
     notes:
       - The 2020 edition was postponed and held online in January 2021.
     counts:
@@ -563,6 +621,11 @@ editions:
         - name: Yasushi Yamaguchi
         - name: Yuanjun He
         - name: Zhendong Niu
+    deadlines:
+      - milestone: submission
+        at: 2020-01-27
+        deliverable: abstract
+        reference: https://www.dgfgg.de/DGfGG_site/tagungen.php
   2022:
     title: 20th International Conference on Geometry and Graphics
     location: Online
@@ -579,6 +642,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-031-13588-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://patio.fadu.edu.uy/novedades/xx-conferencia-internacional-de-geometria-y-graficos/
     notes:
       - The meeting was held online and hosted from São Paulo, Brazil.
     counts:
@@ -662,6 +727,22 @@ editions:
         - name: Mirjana Devetaković
         - name: Nobuhiro Yamahata
         - name: Zorana Jeli
+    deadlines:
+      - milestone: submission
+        at: 2022-02-07
+        deliverable: paper
+        reference: https://patio.fadu.edu.uy/novedades/xx-conferencia-internacional-de-geometria-y-graficos/
+      - milestone: camera-ready
+        at: 2022-04-18
+        reference: https://patio.fadu.edu.uy/novedades/xx-conferencia-internacional-de-geometria-y-graficos/
+      - milestone: registration
+        at: 2022-05-15
+        tier: early
+        reference: https://patio.fadu.edu.uy/novedades/xx-conferencia-internacional-de-geometria-y-graficos/
+      - milestone: registration
+        at: 2022-06-15
+        tier: regular
+        reference: https://patio.fadu.edu.uy/novedades/xx-conferencia-internacional-de-geometria-y-graficos/
   2024:
     title: 21th International Conference on Geometry and Graphics
     location: Kitakyushu, Japan

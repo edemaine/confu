@@ -108,6 +108,16 @@ editions:
     links:
       - type: website
         url: https://www.geocities.ws/saeed_salehi/afl02.html
+      - type: cfp
+        url: https://saeedsalehi.ir/pdf/conf/AFL02.pdf
+    deadlines:
+      - milestone: submission
+        at: 2002-04-30
+        deliverable: abstract
+        reference: https://saeedsalehi.ir/pdf/conf/AFL02.pdf
+      - milestone: notification
+        at: 2002-05-15
+        reference: https://saeedsalehi.ir/pdf/conf/AFL02.pdf
   2005:
     when:
       start: 2005-05-17
@@ -128,10 +138,23 @@ editions:
       - type: source
         url: https://acta.bibl.u-szeged.hu/12872/1/AFL2008Preface_2009_ActaCybernetica.pdf
         label: Editors’ conference report
+      - type: cfp
+        url: https://flmanea.blogspot.com/2007/10/afl-2008.html
     counts:
       submissions:
         overall:
           accepted: 24
+    deadlines:
+      - milestone: submission
+        at: 2008-03-07
+        deliverable: paper
+        reference: https://flmanea.blogspot.com/2007/10/afl-2008.html
+      - milestone: notification
+        at: 2008-04-20
+        reference: https://flmanea.blogspot.com/2007/10/afl-2008.html
+      - milestone: camera-ready
+        at: 2008-05-04
+        reference: https://flmanea.blogspot.com/2007/10/afl-2008.html
   2011:
     when:
       start: 2011-08-17
@@ -335,6 +358,33 @@ editions:
         overall:
           submitted: 23
           accepted: 18
+    deadlines:
+      - milestone: submission
+        at: 2023-06-04
+        deliverable: paper
+        reference: https://afl2023.uni-eszterhazy.hu/
+        previous:
+          - at: 2023-05-28
+            reason: extended
+      - milestone: notification
+        at: 2023-07-07
+        reference: https://afl2023.uni-eszterhazy.hu/
+        previous:
+          - at: 2023-07-02
+            reason: extended
+      - milestone: camera-ready
+        at: 2023-07-31
+        reference: https://afl2023.uni-eszterhazy.hu/
+        previous:
+          - at: 2023-07-09
+            reason: extended
+      - milestone: registration
+        at: 2023-08-25
+        tier: regular
+        reference: https://afl2023.uni-eszterhazy.hu/
+        previous:
+          - at: 2023-08-22
+            reason: extended
   2026:
     when:
       start: 2026-09-07

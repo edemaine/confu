@@ -133,9 +133,20 @@ editions:
       - type: website
         url: https://www.netlib.org/na-digest-html/90/v90n36.html
         label: Conference dates
+      - type: cfp
+        url: https://netlib.org/na-digest-html/90/v90n36.html
     when:
       start: 1991-09-02
       end: 1991-09-06
+    deadlines:
+      - milestone: submission
+        at: 1990-12-10
+        deliverable: paper
+        reference: https://netlib.org/na-digest-html/90/v90n36.html
+      - milestone: submission
+        at: 1991-06-01
+        deliverable: poster
+        reference: https://netlib.org/na-digest-html/90/v90n36.html
   1992:
     location: Cambridge, England, UK
     links:
@@ -155,9 +166,22 @@ editions:
       - type: website
         url: https://www.sigmod.org/publications/dblp/db/journals/cgf/cgf12.html
         label: Conference dates
+      - type: cfp
+        url: https://ercim-news.ercim.eu/images/stories/01-18/ERCIM_NEWS_11.pdf#page=27
     when:
       start: 1993-09-06
       end: 1993-09-10
+    deadlines:
+      - milestone: submission
+        at: 1993-01-08
+        deliverable: paper
+        reference: https://ercim-news.ercim.eu/images/stories/01-18/ERCIM_NEWS_11.pdf#page=27
+      - milestone: notification
+        at: 1993-03-12
+        reference: https://ercim-news.ercim.eu/images/stories/01-18/ERCIM_NEWS_11.pdf#page=27
+      - milestone: camera-ready
+        at: 1993-04-12
+        reference: https://ercim-news.ercim.eu/images/stories/01-18/ERCIM_NEWS_11.pdf#page=27
   1994:
     location: Oslo, Norway
     links:
@@ -294,6 +318,8 @@ editions:
       - type: website
         url: https://conferences.mpi-inf.mpg.de/eg2002/eg02Prog.pdf
         label: Conference record
+      - type: cfp
+        url: https://conferences.visionbib.com/2002/eg-9-02-call.html
     when:
       start: 2002-09-02
       end: 2002-09-06
@@ -303,6 +329,30 @@ editions:
           role: chair
         - name: Hans-Peter Seidel
           role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2002-01-30
+        deliverable: abstract
+        reference: https://conferences.visionbib.com/2002/eg-9-02-call.html
+      - milestone: submission
+        at: 2002-02-04
+        deliverable: paper
+        reference: https://conferences.visionbib.com/2002/eg-9-02-call.html
+      - milestone: notification
+        at: 2002-03-19
+        reference: https://conferences.visionbib.com/2002/eg-9-02-call.html
+      - milestone: camera-ready
+        at: 2002-04-08
+        reference: https://conferences.visionbib.com/2002/eg-9-02-call.html
+      - milestone: submission
+        at: 2002-04-10
+        deliverable: paper
+        label: Short papers
+        reference: https://conferences.visionbib.com/2002/eg-9-02-call.html
+      - milestone: notification
+        at: 2002-05-14
+        label: Short papers
+        reference: https://conferences.visionbib.com/2002/eg-9-02-call.html
   2003:
     location: Granada, Spain
     links:
@@ -343,6 +393,14 @@ editions:
         url: http://www.cg.tuwien.ac.at/events/EG06/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/253
+      - type: source
+        url: https://www.cg.tuwien.ac.at/events/EG06/registration.php.html
+        label: Registration deadlines
+    deadlines:
+      - milestone: registration
+        at: 2006-06-15
+        tier: early
+        reference: https://www.cg.tuwien.ac.at/events/EG06/registration.php.html
   2007:
     location: Prague, Czech Republic
     when:
@@ -404,11 +462,43 @@ editions:
         url: http://www.eurographics2012.it/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/292
+      - type: source
+        url: http://www.eurographics2012.it/important_dates.html
+        label: Important dates
     deadlines:
       - milestone: registration
         at: 2012-03-23
         tier: early
         reference: http://www.eurographics2012.it/registration.html
+      - milestone: submission-registration
+        at: 2011-09-23T23:59:00Z
+        deliverable: abstract
+        reference: http://www.eurographics2012.it/important_dates.html
+      - milestone: submission
+        at: 2011-09-30T23:59:00Z
+        deliverable: paper
+        reference: http://www.eurographics2012.it/important_dates.html
+      - milestone: notification
+        at: 2011-11-28
+        label: Initial paper decision
+        reference: http://www.eurographics2012.it/important_dates.html
+      - milestone: submission
+        at: 2011-12-09T23:59:00Z
+        deliverable: paper
+        label: Short papers
+        reference: http://www.eurographics2012.it/important_dates.html
+      - milestone: notification
+        at: 2012-01-23
+        label: Short papers
+        reference: http://www.eurographics2012.it/important_dates.html
+      - milestone: submission
+        at: 2012-02-17T23:59:00Z
+        deliverable: poster
+        reference: http://www.eurographics2012.it/important_dates.html
+      - milestone: notification
+        at: 2012-03-12
+        deliverable: poster
+        reference: http://www.eurographics2012.it/important_dates.html
   2013:
     location: Girona, Spain
     when:
@@ -419,11 +509,35 @@ editions:
         url: http://eg2013.udg.edu/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/298
+      - type: source
+        url: http://eg2013.udg.edu/importantDates.shtml
+        label: Important dates
     deadlines:
       - milestone: registration
         at: 2013-03-11
         tier: early
         reference: http://eg2013.udg.edu/registration.shtml
+      - milestone: submission-registration
+        at: 2012-09-21T23:59:00Z
+        deliverable: abstract
+        reference: http://eg2013.udg.edu/importantDates.shtml
+      - milestone: submission
+        at: 2012-09-28T23:59:00Z
+        deliverable: paper
+        reference: http://eg2013.udg.edu/importantDates.shtml
+      - milestone: notification
+        at: 2012-12-07
+        label: Initial paper decision
+        reference: http://eg2013.udg.edu/importantDates.shtml
+      - milestone: submission
+        at: 2012-12-11T23:59:00Z
+        deliverable: paper
+        label: Short papers
+        reference: http://eg2013.udg.edu/importantDates.shtml
+      - milestone: notification
+        at: 2013-01-29
+        label: Short papers
+        reference: http://eg2013.udg.edu/importantDates.shtml
   2014:
     location: Strasbourg, France
     when:
@@ -434,6 +548,40 @@ editions:
         url: http://eg2014.unistra.fr/
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/7703
+      - type: cfp
+        url: https://eg2014.unistra.fr/html/submitters/full_papers.html
+      - type: source
+        url: https://eg2014.unistra.fr/html/attendees/registration.html
+        label: Registration deadlines
+      - type: source
+        url: https://eg2014.unistra.fr/html/submitters/important_dates.html
+        label: Registration deadlines
+    deadlines:
+      - milestone: submission-registration
+        at: 2013-09-20T23:59:00Z
+        deliverable: abstract
+        reference: https://eg2014.unistra.fr/html/submitters/full_papers.html
+      - milestone: submission
+        at: 2013-09-27T23:59:00Z
+        deliverable: paper
+        reference: https://eg2014.unistra.fr/html/submitters/full_papers.html
+      - milestone: notification
+        at: 2013-11-22
+        label: Initial paper decision
+        reference: https://eg2014.unistra.fr/html/submitters/full_papers.html
+      - milestone: submission
+        at: 2013-11-11
+        deliverable: rebuttal
+        label: Full papers rebuttal
+        reference: https://eg2014.unistra.fr/html/submitters/full_papers.html
+      - milestone: registration
+        at: 2014-02-11
+        tier: early
+        reference: https://eg2014.unistra.fr/html/attendees/registration.html
+      - milestone: registration
+        at: 2014-04-02
+        tier: regular
+        reference: https://eg2014.unistra.fr/html/submitters/important_dates.html
   2015:
     location: Zurich, Switzerland
     when:
@@ -449,11 +597,11 @@ editions:
         label: Important dates
     deadlines:
       - milestone: submission-registration
-        at: 2014-09-19
+        at: 2014-09-19T23:59:59Z
         reference: http://www.eurographics2015.ch/important-dates
         deliverable: abstract
       - milestone: submission
-        at: 2014-09-26
+        at: 2014-09-26T23:59:59Z
         reference: http://www.eurographics2015.ch/important-dates
         deliverable: paper
       - milestone: notification
@@ -461,6 +609,23 @@ editions:
         reference: http://www.eurographics2015.ch/important-dates
         id: initial-decision
         label: Initial paper decision
+      - milestone: submission
+        at: 2014-12-09T23:59:59Z
+        deliverable: paper
+        label: Short papers
+        reference: http://www.eurographics2015.ch/important-dates
+      - milestone: notification
+        at: 2015-02-03
+        label: Short papers
+        reference: http://www.eurographics2015.ch/important-dates
+      - milestone: submission
+        at: 2015-02-06T23:59:59Z
+        deliverable: poster
+        reference: http://www.eurographics2015.ch/important-dates
+      - milestone: notification
+        at: 2015-03-06
+        deliverable: poster
+        reference: http://www.eurographics2015.ch/important-dates
   2016:
     location: Lisbon, Portugal
     when:
@@ -476,11 +641,11 @@ editions:
         label: Important dates
     deadlines:
       - milestone: submission-registration
-        at: 2015-09-18
+        at: 2015-09-18T23:59:59Z
         reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
         deliverable: abstract
       - milestone: submission
-        at: 2015-09-25
+        at: 2015-09-25T23:59:59Z
         reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
         deliverable: paper
       - milestone: notification
@@ -488,6 +653,23 @@ editions:
         reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
         id: initial-decision
         label: Initial paper decision
+      - milestone: submission
+        at: 2015-12-11T23:59:59Z
+        deliverable: paper
+        label: Short papers
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: notification
+        at: 2016-02-05
+        label: Short papers
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: submission
+        at: 2016-02-19T23:59:59Z
+        deliverable: poster
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: notification
+        at: 2016-03-11
+        deliverable: poster
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
   2017:
     location: Lyon, France
     when:
@@ -501,6 +683,8 @@ editions:
       - type: source
         url: https://diglib.eg.org/server/api/core/bitstreams/c1b4583d-c22d-4658-8dd3-8920b7d9cc2b/content
         label: Full papers proceedings front matter
+      - type: cfp
+        url: https://eg2017.projet.liris.cnrs.fr/000000096.html
     committees:
       program:
         - name: Loïc Barthe
@@ -659,6 +843,31 @@ editions:
           affiliation: Oregon State University, USA
         - name: Kun Zhou
           affiliation: Zhejiang University, China
+    deadlines:
+      - milestone: submission-registration
+        at: 2016-10-07
+        deliverable: abstract
+        reference: https://eg2017.projet.liris.cnrs.fr/000000096.html
+      - milestone: submission
+        at: 2016-10-14
+        deliverable: paper
+        reference: https://eg2017.projet.liris.cnrs.fr/000000096.html
+      - milestone: notification
+        at: 2016-12-23
+        label: Initial paper decision
+        reference: https://eg2017.projet.liris.cnrs.fr/000000096.html
+      - milestone: submission
+        at: 2017-01-05
+        deliverable: paper
+        label: Short papers
+        reference: https://eg2017.projet.liris.cnrs.fr/000000096.html
+      - milestone: notification
+        at: 2017-02-27
+        label: Short papers
+        reference: https://eg2017.projet.liris.cnrs.fr/000000096.html
+        previous:
+          - at: 2017-02-24
+            reason: extended
   2018:
     location: Delft, Netherlands
     when:
@@ -1003,6 +1212,34 @@ editions:
       - milestone: camera-ready
         at: 2020-03-06
         reference: https://conferences.eg.org/egev20/dates/
+      - milestone: submission
+        at: 2019-12-20T23:59:00Z
+        deliverable: paper
+        label: Short papers
+        reference: https://conferences.eg.org/egev20/dates/
+      - milestone: notification
+        at: 2020-02-12T23:59:00Z
+        label: Short papers
+        reference: https://conferences.eg.org/egev20/dates/
+      - milestone: camera-ready
+        at: 2020-03-09T23:59:00Z
+        label: Short papers
+        reference: https://conferences.eg.org/egev20/dates/
+        previous:
+          - at: 2020-03-02T23:59:00Z
+            reason: extended
+      - milestone: submission
+        at: 2020-02-14T23:59:00Z
+        deliverable: poster
+        reference: https://conferences.eg.org/egev20/dates/
+      - milestone: notification
+        at: 2020-03-06T23:59:00Z
+        deliverable: poster
+        reference: https://conferences.eg.org/egev20/dates/
+      - milestone: camera-ready
+        at: 2020-03-27T23:59:00Z
+        deliverable: poster
+        reference: https://conferences.eg.org/egev20/dates/
   2021:
     location: Online
     when:
@@ -1186,6 +1423,19 @@ editions:
         label: Full papers rebuttal
       - milestone: camera-ready
         at: 2021-02-22
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+      - milestone: submission
+        at: 2020-12-21
+        deliverable: paper
+        label: Short papers
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+      - milestone: notification
+        at: 2021-02-15
+        label: Short papers
+        reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
+      - milestone: camera-ready
+        at: 2021-03-21
+        label: Short papers
         reference: https://conferences.eg.org/eg2021/for-submitters/important-dates/
   2022:
     location: Reims, France
@@ -1391,6 +1641,23 @@ editions:
         reference: https://eg2022.univ-reims.fr/su-full-papers.html
         id: camera-ready
         label: Full paper camera-ready
+      - milestone: submission
+        at: 2021-12-19T23:59:00Z
+        deliverable: paper
+        label: Short papers
+        reference: https://eg2022.univ-reims.fr/su-important-dates.html
+      - milestone: notification
+        at: 2022-02-14
+        label: Short papers
+        reference: https://eg2022.univ-reims.fr/su-important-dates.html
+      - milestone: submission
+        at: 2022-02-25T23:59:00Z
+        deliverable: poster
+        reference: https://eg2022.univ-reims.fr/su-important-dates.html
+      - milestone: notification
+        at: 2022-03-14
+        deliverable: poster
+        reference: https://eg2022.univ-reims.fr/su-important-dates.html
   2023:
     location: Saarbrücken, Germany
     when:
@@ -1404,6 +1671,13 @@ editions:
       - type: source
         url: https://diglib.eg.org/server/api/core/bitstreams/4a87a91b-5055-46c3-8db4-b4aa6ee17f24/content
         label: Full papers proceedings front matter
+      - type: source
+        url: https://eg2023.saarland-informatics-campus.de/registration/
+        label: Registration deadlines
+      - type: cfp
+        url: https://eg2023.saarland-informatics-campus.de/short-papers/
+      - type: cfp
+        url: https://eg2023.saarland-informatics-campus.de/call-for-posters/
     deadlines:
       - milestone: submission-registration
         at: 2022-09-23
@@ -1423,6 +1697,39 @@ editions:
       - milestone: camera-ready
         at: 2023-02-17
         reference: https://eg2023.saarland-informatics-campus.de/su-full-papers/
+      - milestone: registration
+        at: 2023-03-31
+        tier: early
+        reference: https://eg2023.saarland-informatics-campus.de/registration/
+      - milestone: registration
+        at: 2023-04-28
+        tier: regular
+        reference: https://eg2023.saarland-informatics-campus.de/registration/
+      - milestone: submission
+        at: 2022-12-20T23:59:00Z
+        deliverable: paper
+        label: Short papers
+        reference: https://eg2023.saarland-informatics-campus.de/short-papers/
+      - milestone: notification
+        at: 2023-02-17
+        label: Short papers
+        reference: https://eg2023.saarland-informatics-campus.de/short-papers/
+      - milestone: camera-ready
+        at: 2023-03-23
+        label: Short papers
+        reference: https://eg2023.saarland-informatics-campus.de/short-papers/
+      - milestone: submission
+        at: 2023-03-10
+        deliverable: poster
+        reference: https://eg2023.saarland-informatics-campus.de/call-for-posters/
+      - milestone: notification
+        at: 2023-03-15
+        deliverable: poster
+        reference: https://eg2023.saarland-informatics-campus.de/call-for-posters/
+      - milestone: camera-ready
+        at: 2023-03-29
+        deliverable: poster
+        reference: https://eg2023.saarland-informatics-campus.de/call-for-posters/
     committees:
       program:
         - name: Karol Myszkowski
@@ -1583,6 +1890,9 @@ editions:
       - type: website
         url: https://diglib.eg.org/server/api/core/bitstreams/32255fc1-d8c2-4932-a76a-05a00c5e3012/content
         label: Full papers preface
+      - type: source
+        url: https://eg2024.cyens.org.cy/important-dates/
+        label: Important dates
     deadlines:
       - milestone: submission-registration
         at: 2023-09-28
@@ -1602,6 +1912,27 @@ editions:
       - milestone: camera-ready
         at: 2024-02-29
         reference: https://eg2024.cyens.org.cy/call-for-main-track-papers/
+      - milestone: submission
+        at: 2024-02-01
+        deliverable: revision
+        label: Revised full papers
+        reference: https://eg2024.cyens.org.cy/important-dates/
+      - milestone: submission
+        at: 2024-01-05
+        deliverable: paper
+        label: Short papers
+        reference: https://eg2024.cyens.org.cy/important-dates/
+      - milestone: notification
+        at: 2024-02-23
+        label: Short papers
+        reference: https://eg2024.cyens.org.cy/important-dates/
+      - milestone: camera-ready
+        at: 2024-03-25
+        label: Short papers
+        reference: https://eg2024.cyens.org.cy/important-dates/
+        previous:
+          - at: 2024-03-22
+            reason: extended
     committees:
       organizing:
         - name: Yiorgos Chrysanthou
