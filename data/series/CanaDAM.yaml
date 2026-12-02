@@ -111,6 +111,14 @@ editions:
         deliverable: abstract
         notes:
           - Minisymposium abstracts
+      - milestone: notification
+        at: 2008-12-15
+        label: Minisymposium proposals
+        reference: https://canadam.org/archives/2009/dates_e.html
+      - milestone: notification
+        at: 2009-01-31
+        deliverable: abstract
+        reference: https://canadam.org/archives/2009/dates_e.html
     committees:
       program:
         - name: Jean-Paul Allouche
@@ -697,6 +705,11 @@ editions:
       - type: program
         url: https://canadam.org/archives/2023/files/CanaDAM-program.pdf
         label: Complete conference program
+      - type: source
+        url: https://pages.mtu.edu/~kreher/ABOUTME/BICA/CanaDAM2023.pdf#page=2
+        label: Registration deadlines
+      - type: cfp
+        url: https://canadam.org/archives/2023/deadlines.html
     committees:
       program:
         - name: Michael Albert
@@ -757,6 +770,33 @@ editions:
           affiliation: University of Victoria
         - name: Amarpreet Rattan
           affiliation: Simon Fraser University
+    deadlines:
+      - milestone: registration
+        at: 2023-04-04
+        tier: early
+        reference: https://pages.mtu.edu/~kreher/ABOUTME/BICA/CanaDAM2023.pdf#page=2
+      - milestone: submission
+        at: 2023-03-03
+        deliverable: proposal
+        reference: https://canadam.org/archives/2023/deadlines.html
+        previous:
+          - at: 2023-02-17
+            reason: extended
+      - milestone: submission
+        at: 2023-03-03
+        deliverable: abstract
+        reference: https://canadam.org/archives/2023/deadlines.html
+        previous:
+          - at: 2023-02-24
+            reason: extended
+      - milestone: notification
+        at: 2023-03-10
+        deliverable: abstract
+        reference: https://canadam.org/archives/2023/deadlines.html
+      - milestone: registration
+        at: 2023-05-25
+        tier: regular
+        reference: https://canadam.org/archives/2023/deadlines.html
   2025:
     title: 10th Canadian Discrete and Algorithmic Mathematics Conference
     topics:

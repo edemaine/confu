@@ -68,7 +68,19 @@ editions:
       - type: website
         url: http://www.cs.bme.hu/~jh2027/
         label: Conference archive
+      - type: cfp
+        url: https://web.archive.org/web/20050206210610/http://www.cs.bme.hu/~jh2005/
     title: 4th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
+    deadlines:
+      - milestone: submission
+        at: 2005-02-21
+        reference: https://web.archive.org/web/20050206210610/http://www.cs.bme.hu/~jh2005/
+      - milestone: notification
+        at: 2005-03-21
+        reference: https://web.archive.org/web/20050206210610/http://www.cs.bme.hu/~jh2005/
+      - milestone: camera-ready
+        at: 2005-04-18
+        reference: https://web.archive.org/web/20050206210610/http://www.cs.bme.hu/~jh2005/
   2007:
     location: Sendai, Japan
     when:
@@ -165,11 +177,17 @@ editions:
     title: 8th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     deadlines:
       - milestone: submission
-        at: 2013-02-15
+        at: 2013-03-01
         reference: http://www.cs.bme.hu/jh2013/
+        previous:
+          - at: 2013-02-15
+            reason: extended
       - milestone: notification
-        at: 2013-03-15
+        at: 2013-03-31
         reference: http://www.cs.bme.hu/jh2013/
+        previous:
+          - at: 2013-03-15
+            reason: rescheduled
       - milestone: camera-ready
         at: 2013-04-15
         reference: http://www.cs.bme.hu/jh2013/
@@ -208,6 +226,9 @@ editions:
       - milestone: camera-ready
         at: 2017-04-15
         reference: http://cs.bme.hu/jh2017/
+      - milestone: registration
+        at: 2017-04-30
+        reference: http://cs.bme.hu/jh2017/
     committees:
       organizing:
         - name: Kristóf Bérczi
@@ -227,11 +248,24 @@ editions:
       - type: website
         url: http://www.cs.bme.hu/~jh2027/
         label: Conference archive
+      - type: cfp
+        url: https://www.opt.mist.i.u-tokyo.ac.jp/hj2019/call-for-papers/
     title: 11th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     deadlines:
       - milestone: submission
-        at: 2019-02-17
+        at: 2019-02-28
         reference: https://www.opt.mist.i.u-tokyo.ac.jp/hj2019/
+        previous:
+          - at: 2019-02-17
+            reason: extended
+      - milestone: notification
+        at: 2019-03-10
+        deliverable: abstract
+        reference: https://www.opt.mist.i.u-tokyo.ac.jp/hj2019/call-for-papers/
+      - milestone: camera-ready
+        at: 2019-03-25
+        deliverable: abstract
+        reference: https://www.opt.mist.i.u-tokyo.ac.jp/hj2019/call-for-papers/
     committees:
       program:
         - name: Hiroshi Hirai
@@ -267,6 +301,12 @@ editions:
       - milestone: camera-ready
         at: 2023-02-21
         reference: http://cs.bme.hu/~jh2023/
+      - milestone: notification
+        at: 2023-01-29
+        reference: http://cs.bme.hu/~jh2023/
+        previous:
+          - at: 2023-01-17
+            reason: rescheduled
     committees:
       organizing:
         - name: Kristóf Bérczi

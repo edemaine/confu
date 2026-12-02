@@ -54,6 +54,21 @@ editions:
         label: SIGMOBILE conference history
       - type: proceedings
         url: https://dblp.org/db/conf/mobihoc/mobihoc2001.html
+    deadlines:
+      - milestone: submission
+        at: 2001-05-22
+        deliverable: paper
+        reference: https://www.sigmobile.org/mobihoc/2001/
+      - milestone: notification
+        at: 2001-07-23
+        reference: https://www.sigmobile.org/mobihoc/2001/
+      - milestone: camera-ready
+        at: 2001-08-06
+        reference: https://www.sigmobile.org/mobihoc/2001/
+      - milestone: registration
+        at: 2001-09-13
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2001/
   2002:
     when:
       start: 2002-06-09
@@ -68,6 +83,13 @@ editions:
         label: SIGMOBILE conference history
       - type: proceedings
         url: https://dblp.org/db/conf/mobihoc/mobihoc2002.html
+    deadlines:
+      - milestone: notification
+        at: 2002-03-04
+        reference: https://www.sigmobile.org/mobihoc/2002/
+      - milestone: camera-ready
+        at: 2002-03-22
+        reference: https://www.sigmobile.org/mobihoc/2002/
   2003:
     when:
       start: 2003-06-01
@@ -87,15 +109,32 @@ editions:
         label: Call for papers
     deadlines:
       - milestone: submission
-        at: 2002-12-02
+        at: 2002-12-05T23:59:00-08:00
         deliverable: paper
-        reference: https://www.sigmobile.org/mobihoc/2003/cfp.html
+        reference: https://www.sigmobile.org/mobihoc/2003/
+        previous:
+          - at: 2002-12-02
+            reason: extended
       - milestone: notification
         at: 2003-02-17
         reference: https://www.sigmobile.org/mobihoc/2003/cfp.html
       - milestone: camera-ready
-        at: 2003-03-15
-        reference: https://www.sigmobile.org/mobihoc/2003/cfp.html
+        at: 2003-03-22
+        reference: https://www.sigmobile.org/mobihoc/2003/
+        previous:
+          - at: 2003-03-15
+            reason: extended
+      - milestone: submission-registration
+        at: 2002-12-02T23:59:00-08:00
+        reference: https://www.sigmobile.org/mobihoc/2003/
+      - milestone: submission
+        at: 2003-01-06T23:59:00-08:00
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobihoc/2003/
+      - milestone: registration
+        at: 2003-05-02
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2003/
   2004:
     when:
       start: 2004-05-24
@@ -124,6 +163,14 @@ editions:
       - milestone: camera-ready
         at: 2004-03-25
         reference: https://www.sigmobile.org/mobihoc/2004/cfp.html
+      - milestone: registration
+        at: 2004-04-21T12:00:00+09:00
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2004/
+      - milestone: registration
+        at: 2004-05-14T12:00:00+09:00
+        tier: regular
+        reference: https://www.sigmobile.org/mobihoc/2004/
   2005:
     when:
       start: 2005-05-25
@@ -138,6 +185,35 @@ editions:
         label: SIGMOBILE conference history
       - type: proceedings
         url: https://dblp.org/db/conf/mobihoc/mobihoc2005.html
+      - type: source
+        url: https://www.sigmobile.org/mobihoc/2005/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2005/mobihoc2005cfp.pdf
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2005/instruction.html
+    deadlines:
+      - milestone: registration
+        at: 2005-05-11T17:00:00-05:00
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2005/registration.html
+      - milestone: submission-registration
+        at: 2004-12-13T17:00:00-05:00
+        deliverable: abstract
+        reference: https://www.sigmobile.org/mobihoc/2005/mobihoc2005cfp.pdf
+      - milestone: submission
+        at: 2004-12-20T17:00:00-05:00
+        deliverable: paper
+        reference: https://www.sigmobile.org/mobihoc/2005/mobihoc2005cfp.pdf
+      - milestone: notification
+        at: 2005-03-27
+        reference: https://www.sigmobile.org/mobihoc/2005/mobihoc2005cfp.pdf
+      - milestone: camera-ready
+        at: 2005-04-12
+        reference: https://www.sigmobile.org/mobihoc/2005/instruction.html
+        previous:
+          - at: 2005-04-10
+            reason: extended
   2006:
     when:
       start: 2006-05-22
@@ -152,6 +228,30 @@ editions:
         label: SIGMOBILE conference history
       - type: proceedings
         url: https://dblp.org/db/conf/mobihoc/mobihoc2006.html
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2006/cfp.pdf#page=1
+    deadlines:
+      - milestone: submission-registration
+        at: 2005-12-02T17:00:00-05:00
+        reference: https://www.sigmobile.org/mobihoc/2006/cfp.pdf#page=1
+      - milestone: submission
+        at: 2005-12-09T17:00:00-05:00
+        deliverable: paper
+        reference: https://www.sigmobile.org/mobihoc/2006/cfp.pdf#page=1
+      - milestone: notification
+        at: 2006-03-27
+        reference: https://www.sigmobile.org/mobihoc/2006/cfp.pdf#page=1
+      - milestone: camera-ready
+        at: 2006-04-10
+        reference: https://www.sigmobile.org/mobihoc/2006/cfp.pdf#page=1
+      - milestone: submission
+        at: 2006-03-15
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobihoc/2006/cfp.pdf#page=1
+      - milestone: registration
+        at: 2006-05-05
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2006/
   2007:
     when:
       start: 2007-09-09
@@ -169,6 +269,9 @@ editions:
       - type: source
         url: https://www.cs.rice.edu/~dbj/pubs/sigmobile-report2008.pdf
         label: SIGMOBILE annual report
+      - type: source
+        url: https://www.sigmobile.org/mobihoc/2007/Dates.shtml
+        label: Important dates
     counts:
       submissions:
         overall:
@@ -178,6 +281,37 @@ editions:
       - type: concurrent-with
         series: MobiCom
         edition: 2007
+    deadlines:
+      - milestone: submission-registration
+        at: 2007-01-16T17:00:00-08:00
+        deliverable: abstract
+        reference: https://www.sigmobile.org/mobihoc/2007/Dates.shtml
+      - milestone: submission
+        at: 2007-01-23T17:00:00-08:00
+        deliverable: paper
+        reference: https://www.sigmobile.org/mobihoc/2007/Dates.shtml
+      - milestone: notification
+        at: 2007-05-01
+        reference: https://www.sigmobile.org/mobihoc/2007/Dates.shtml
+      - milestone: camera-ready
+        at: 2007-06-12
+        reference: https://www.sigmobile.org/mobihoc/2007/Dates.shtml
+      - milestone: submission
+        at: 2007-06-09T17:00:00-05:00
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobihoc/2007/Dates.shtml
+      - milestone: submission
+        at: 2007-06-18
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobihoc/2007/Dates.shtml
+      - milestone: registration
+        at: 2007-08-17
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2007/Dates.shtml
+      - milestone: registration
+        at: 2007-08-27
+        tier: regular
+        reference: https://www.sigmobile.org/mobihoc/2007/Dates.shtml
   2008:
     when:
       start: 2008-05-26
@@ -192,6 +326,37 @@ editions:
         label: SIGMOBILE conference history
       - type: proceedings
         url: https://dblp.org/db/conf/mobihoc/mobihoc2008.html
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2008/idates.shtml
+    deadlines:
+      - milestone: submission-registration
+        at: 2007-11-19
+        deliverable: abstract
+        reference: https://www.sigmobile.org/mobihoc/2008/idates.shtml
+      - milestone: submission
+        at: 2007-11-29T18:00:00-05:00
+        deliverable: paper
+        reference: https://www.sigmobile.org/mobihoc/2008/idates.shtml
+        previous:
+          - at: 2007-11-28T17:00:00-08:00
+            reason: extended
+      - milestone: notification
+        at: 2008-02-28
+        reference: https://www.sigmobile.org/mobihoc/2008/idates.shtml
+      - milestone: submission
+        at: 2008-03-07
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobihoc/2008/idates.shtml
+      - milestone: camera-ready
+        at: 2008-03-14
+        reference: https://www.sigmobile.org/mobihoc/2008/idates.shtml
+        previous:
+          - at: 2008-03-22
+            reason: extended
+      - milestone: notification
+        at: 2008-03-18
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobihoc/2008/idates.shtml
   2009:
     when:
       start: 2009-05-18
@@ -280,6 +445,9 @@ editions:
       - type: cfp
         url: https://www.sigmobile.org/mobihoc/2011/call.html
         label: Call for papers
+      - type: source
+        url: https://www.sigmobile.org/mobihoc/2011/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2010-11-12T20:00:00-05:00
@@ -295,6 +463,10 @@ editions:
       - milestone: camera-ready
         at: 2011-04-01
         reference: https://www.sigmobile.org/mobihoc/2011/call.html
+      - milestone: registration
+        at: 2011-04-15T23:59:00-06:00
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2011/registration.html
   2012:
     when:
       start: 2012-06-11
@@ -315,6 +487,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2012/committee.html
         label: Committee roster
+      - type: source
+        url: https://www.sigmobile.org/mobihoc/2012/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2011-11-09
@@ -330,6 +505,10 @@ editions:
       - milestone: camera-ready
         at: 2012-04-02
         reference: https://www.sigmobile.org/mobihoc/2012/call.html
+      - milestone: registration
+        at: 2012-05-11T23:59:00-04:00
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2012/registration.html
     committees:
       program:
         - name: Anima Anandkumar
@@ -433,6 +612,9 @@ editions:
       - type: cfp
         url: https://www.sigmobile.org/mobihoc/2013/callforpapers.html
         label: Call for papers
+      - type: source
+        url: https://www.sigmobile.org/mobihoc/2013/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2012-12-13
@@ -445,6 +627,22 @@ editions:
       - milestone: notification
         at: 2013-05-12
         reference: https://www.sigmobile.org/mobihoc/2013/callforpapers.html
+      - milestone: submission
+        at: 2013-06-15
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobihoc/2013/
+      - milestone: registration
+        at: 2013-07-12T23:59:00-05:00
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2013/registration.html
+        previous:
+          - at: 2013-07-05
+            reason: extended
+      - milestone: registration
+        at: 2013-06-18
+        tier: regular
+        label: Author registration
+        reference: https://www.sigmobile.org/mobihoc/2013/registration.html
   2014:
     when:
       start: 2014-08-11
@@ -462,6 +660,11 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2014/committees.html
         label: Committee roster
+      - type: source
+        url: https://www.sigmobile.org/mobihoc/2014/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://old.sigmobile.org/mobihoc/2014/callfor.html
     committees:
       organizing:
         - name: Jie Wu
@@ -474,6 +677,37 @@ editions:
         - name: Saswati Sarkar
           role: co-chair
           affiliation: University of Pennsylvania
+    deadlines:
+      - milestone: registration
+        at: 2014-06-24T23:59:00-04:00
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2014/registration.html
+      - milestone: submission-registration
+        at: 2014-01-17
+        deliverable: abstract
+        reference: https://old.sigmobile.org/mobihoc/2014/callfor.html
+      - milestone: submission
+        at: 2014-01-24
+        deliverable: paper
+        reference: https://old.sigmobile.org/mobihoc/2014/callfor.html
+      - milestone: notification
+        at: 2014-06-01
+        reference: https://old.sigmobile.org/mobihoc/2014/callfor.html
+      - milestone: camera-ready
+        at: 2014-06-18
+        reference: https://old.sigmobile.org/mobihoc/2014/callfor.html
+      - milestone: submission
+        at: 2014-06-10
+        deliverable: poster
+        reference: https://old.sigmobile.org/mobihoc/2014/callfor.html
+      - milestone: notification
+        at: 2014-06-17
+        deliverable: poster
+        reference: https://old.sigmobile.org/mobihoc/2014/callfor.html
+      - milestone: camera-ready
+        at: 2014-06-24
+        deliverable: poster
+        reference: https://old.sigmobile.org/mobihoc/2014/callfor.html
   2015:
     when:
       start: 2015-06-22
@@ -777,6 +1011,8 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2017/tpc/
         label: Committee roster
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2017/camera-ready/
     deadlines:
       - milestone: submission-registration
         at: 2017-01-13T23:59:00-05:00
@@ -789,6 +1025,9 @@ editions:
       - milestone: notification
         at: 2017-04-01
         reference: https://www.sigmobile.org/mobihoc/2017/cfp/
+      - milestone: camera-ready
+        at: 2017-06-02T23:59:00-07:00
+        reference: https://www.sigmobile.org/mobihoc/2017/camera-ready/
     committees:
       organizing:
         - name: Aditya Gopalan
@@ -985,6 +1224,8 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2018/tpc.html
         label: Committee roster
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2018/camera-ready.html
     deadlines:
       - milestone: submission-registration
         at: 2017-12-15T23:59:00-08:00
@@ -997,6 +1238,9 @@ editions:
       - milestone: notification
         at: 2018-03-16
         reference: https://www.sigmobile.org/mobihoc/2018/cfp.html
+      - milestone: camera-ready
+        at: 2018-05-18T23:59:00-07:00
+        reference: https://www.sigmobile.org/mobihoc/2018/camera-ready.html
     committees:
       organizing:
         - name: Mario Gerla
@@ -1219,6 +1463,8 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2019/tpc.html
         label: Committee roster
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2019/camera-ready.html
     deadlines:
       - milestone: submission-registration
         at: 2018-12-21T23:59:00-08:00
@@ -1231,6 +1477,9 @@ editions:
       - milestone: notification
         at: 2019-03-29
         reference: https://www.sigmobile.org/mobihoc/2019/cfp.html
+      - milestone: camera-ready
+        at: 2019-04-25T23:59:00-07:00
+        reference: https://www.sigmobile.org/mobihoc/2019/camera-ready.html
     committees:
       organizing:
         - name: Chiara Petrioli
@@ -1467,6 +1716,8 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2020/tpc.html
         label: Committee roster
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2020/camera-ready.html
     deadlines:
       - milestone: submission-registration
         at: 2019-12-06
@@ -1479,6 +1730,9 @@ editions:
       - milestone: notification
         at: 2020-04-12
         reference: https://www.sigmobile.org/mobihoc/2020/cfp.html
+      - milestone: camera-ready
+        at: 2020-07-31T23:59:00-07:00
+        reference: https://www.sigmobile.org/mobihoc/2020/camera-ready.html
     committees:
       organizing:
         - name: Eylem Ekici
@@ -1693,6 +1947,8 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2021/tpc.html
         label: Committee roster
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2021/camera-ready.html
     deadlines:
       - milestone: submission-registration
         at: 2020-12-12T23:59:00-05:00
@@ -1705,6 +1961,9 @@ editions:
       - milestone: notification
         at: 2021-05-02
         reference: https://www.sigmobile.org/mobihoc/2021/cfp.html
+      - milestone: camera-ready
+        at: 2021-06-10T23:59:00-07:00
+        reference: https://www.sigmobile.org/mobihoc/2021/camera-ready.html
     committees:
       organizing:
         - name: Huadong Ma
@@ -1919,6 +2178,8 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2022/tpc.html
         label: Committee roster
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2022/camera_ready.html
     deadlines:
       - milestone: submission-registration
         at: 2022-03-04T23:59:00-05:00
@@ -1931,6 +2192,13 @@ editions:
       - milestone: notification
         at: 2022-07-15
         reference: https://www.sigmobile.org/mobihoc/2022/cfp.html
+      - milestone: camera-ready
+        at: 2022-08-15T23:59:00-04:00
+        reference: https://www.sigmobile.org/mobihoc/2022/camera_ready.html
+      - milestone: camera-ready
+        at: 2022-09-03T23:59:00-12:00
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobihoc/2022/camera_ready.html
     committees:
       organizing:
         - name: Song Chong
@@ -2131,6 +2399,8 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2023/tpc.html
         label: Committee roster
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2023/camera-ready.html
     deadlines:
       - milestone: submission-registration
         at: 2023-03-10T23:59:00-05:00
@@ -2143,6 +2413,14 @@ editions:
       - milestone: notification
         at: 2023-07-14
         reference: https://www.sigmobile.org/mobihoc/2023/cfp.html
+      - milestone: camera-ready
+        at: 2023-08-21T23:59:00-04:00
+        reference: https://www.sigmobile.org/mobihoc/2023/camera-ready.html
+      - milestone: registration
+        at: 2023-08-21T23:59:00-04:00
+        tier: regular
+        label: Author registration
+        reference: https://www.sigmobile.org/mobihoc/2023/camera-ready.html
     committees:
       organizing:
         - name: Suresh Subramaniam
@@ -2368,6 +2646,8 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2024/tpc.html
         label: Committee roster
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2024/camera-ready.html
     deadlines:
       - milestone: submission-registration
         at: 2024-04-14T23:59:00-04:00
@@ -2380,6 +2660,14 @@ editions:
       - milestone: notification
         at: 2024-07-28
         reference: https://www.sigmobile.org/mobihoc/2024/cfp.html
+      - milestone: camera-ready
+        at: 2024-08-28
+        reference: https://www.sigmobile.org/mobihoc/2024/camera-ready.html
+      - milestone: registration
+        at: 2024-08-28
+        tier: regular
+        label: Author registration
+        reference: https://www.sigmobile.org/mobihoc/2024/camera-ready.html
     committees:
       organizing:
         - name: Symeon Papavassiliou
@@ -2618,6 +2906,8 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2025/tpc.html
         label: Committee roster
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2025/camera-ready.html
     deadlines:
       - milestone: submission-registration
         at: 2025-03-30T23:59:00-04:00
@@ -2630,6 +2920,14 @@ editions:
       - milestone: notification
         at: 2025-07-26
         reference: https://www.sigmobile.org/mobihoc/2025/cfp.html
+      - milestone: camera-ready
+        at: 2025-09-12
+        reference: https://www.sigmobile.org/mobihoc/2025/camera-ready.html
+      - milestone: registration
+        at: 2025-09-12
+        tier: regular
+        label: Author registration
+        reference: https://www.sigmobile.org/mobihoc/2025/camera-ready.html
     committees:
       organizing:
         - name: Ashutosh Sabharwal
@@ -2903,6 +3201,11 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2026/tpc.html
         label: Committee roster
+      - type: source
+        url: https://www.sigmobile.org/mobihoc/2026/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.sigmobile.org/mobihoc/2026/camera-ready.html
     deadlines:
       - milestone: submission-registration
         at: 2026-04-13T23:59:00-12:00
@@ -2916,13 +3219,17 @@ editions:
         at: 2026-08-23
         reference: https://www.sigmobile.org/mobihoc/2026/cfp.html
       - milestone: camera-ready
-        at: 2026-09-30
-        reference: https://www.sigmobile.org/mobihoc/2026/cfp.html
+        at: 2026-09-30T23:59:00-04:00
+        reference: https://www.sigmobile.org/mobihoc/2026/camera-ready.html
       - milestone: registration
-        at: 2026-09-28
+        at: 2026-09-28T23:59:00-04:00
         id: author
         label: Author registration
-        reference: https://www.sigmobile.org/mobihoc/2026/cfp.html
+        reference: https://www.sigmobile.org/mobihoc/2026/camera-ready.html
+      - milestone: registration
+        at: 2026-10-15
+        tier: early
+        reference: https://www.sigmobile.org/mobihoc/2026/registration.html
     committees:
       organizing:
         - name: Akihiro Nakao

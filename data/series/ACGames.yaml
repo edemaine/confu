@@ -293,6 +293,10 @@ editions:
         label: Proceedings front matter
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-12993-3
+      - type: cfp
+        url: https://www.game-ai-forum.org/icga-tournaments/news_item.php?id=42
+      - type: cfp
+        url: https://www.game-ai-forum.org/icga-tournaments/news_item.php?id=39
     counts:
       submissions:
         overall:
@@ -333,6 +337,20 @@ editions:
         - name: Jos Uiterwijk
         - name: Mark Winands
         - name: Jan van Zanten
+    deadlines:
+      - milestone: submission
+        at: 2009-03-09
+        deliverable: paper
+        reference: https://www.game-ai-forum.org/icga-tournaments/news_item.php?id=42
+        previous:
+          - at: 2009-02-20
+            reason: extended
+      - milestone: notification
+        at: 2009-04-10
+        reference: https://www.game-ai-forum.org/icga-tournaments/news_item.php?id=39
+      - milestone: camera-ready
+        at: 2009-05-01
+        reference: https://www.game-ai-forum.org/icga-tournaments/news_item.php?id=39
   2011:
     title: 13th International Conference on Advances in Computer Games
     when:
@@ -643,6 +661,10 @@ editions:
         at: 2017-04-24
         reference: https://acg2017.wordpress.com/
         tier: early
+      - milestone: registration
+        at: 2017-05-31
+        tier: regular
+        reference: https://acg2017.wordpress.com/
   2019:
     title: 16th International Conference on Advances in Computer Games
     when:

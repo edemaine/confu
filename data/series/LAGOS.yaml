@@ -100,6 +100,8 @@ editions:
       - type: source
         url: http://www.dii.uchile.cl/~lagos07/committees.html
         label: Program committee
+      - type: cfp
+        url: https://web.archive.org/web/20070305123050/http://www.dii.uchile.cl/~lagos07/submissions.html
     counts:
       submissions:
         overall:
@@ -157,6 +159,15 @@ editions:
           affiliation: USP, Brazil
         - name: Andrés Weintraub
           affiliation: U. Chile, Chile
+    deadlines:
+      - milestone: submission
+        at: 2007-05-31
+        deliverable: abstract
+        reference: https://web.archive.org/web/20070305123050/http://www.dii.uchile.cl/~lagos07/submissions.html
+      - milestone: notification
+        at: 2007-08-15
+        deliverable: abstract
+        reference: https://web.archive.org/web/20070305123050/http://www.dii.uchile.cl/~lagos07/submissions.html
   2009:
     when:
       start: 2009-11-03
@@ -417,8 +428,11 @@ editions:
           accepted: 62
     deadlines:
       - milestone: submission
-        at: "2014-11-25T23:59:00Z"
+        at: 2014-11-25T23:59:00Z
         deliverable: paper
+        previous:
+          - at: 2014-11-10
+            reason: extended
       - milestone: notification
         at: 2015-02-03
         deliverable: paper
@@ -497,11 +511,26 @@ editions:
         label: Conference dates
       - type: website
         url: https://lipn.univ-paris13.fr/Lagos2017/
+      - type: cfp
+        url: https://www.ifors.org/lagos17-ix-latin-and-american-algorithms-graphs-and-optimization-symposium/
+      - type: cfp
+        url: https://www.euro-online.org/media_site/newsletters/EURO_Newsletter_53_September_08_2017.pdf#page=18
     counts:
       submissions:
         overall:
           submitted: 124
           accepted: 53
+    deadlines:
+      - milestone: submission
+        at: 2017-03-31
+        deliverable: paper
+        reference: https://www.euro-online.org/media_site/newsletters/EURO_Newsletter_53_September_08_2017.pdf#page=18
+        previous:
+          - at: 2017-03-10T23:59:00Z
+            reason: extended
+      - milestone: notification
+        at: 2017-05-10
+        reference: https://www.ifors.org/lagos17-ix-latin-and-american-algorithms-graphs-and-optimization-symposium/
   2019:
     when:
       start: 2019-06-02
@@ -519,11 +548,24 @@ editions:
       - type: source
         url: https://pesc.coppe.ufrj.br/~celina/ftp/lagos2019.pdf
         label: Series history presented at LAGOS 2019
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2018/11/dmanet-lagos-2019-deadline-extension.html
     counts:
       submissions:
         overall:
           submitted: 101
           accepted: 66
+    deadlines:
+      - milestone: submission
+        at: 2018-11-26T23:55:00Z
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2018/11/dmanet-lagos-2019-deadline-extension.html
+        previous:
+          - at: 2018-11-11T23:55:00Z
+            reason: extended
+      - milestone: notification
+        at: 2019-02-15
+        reference: https://dmatheorynet.blogspot.com/2018/11/dmanet-lagos-2019-deadline-extension.html
   2021:
     when:
       start: 2021-05-17
@@ -773,12 +815,21 @@ editions:
       - milestone: submission
         at: 2023-04-12
         deliverable: paper
+        previous:
+          - at: 2023-04-01
+            reason: extended
       - milestone: notification
         at: 2023-06-12
         deliverable: paper
+        previous:
+          - at: 2023-06-01
+            reason: rescheduled
       - milestone: camera-ready
         at: 2023-07-02
         deliverable: paper
+        previous:
+          - at: 2023-06-26
+            reason: extended
     counts:
       submissions:
         overall:

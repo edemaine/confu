@@ -126,6 +126,15 @@ editions:
         at: 2006-06-03
       - milestone: camera-ready
         at: 2006-07-03
+      - milestone: registration
+        at: 2006-07-03
+        tier: regular
+        label: Author registration
+        reference: https://rgai.sed.hu/~dgci/
+      - milestone: registration
+        at: 2006-08-14
+        tier: early
+        reference: https://rgai.sed.hu/~dgci/
     when:
       start: 2006-10-25
       end: 2006-10-27
@@ -141,6 +150,9 @@ editions:
       - type: source
         url: https://projet.liris.cnrs.fr/tc18/archived_news.html
         label: IAPR conference announcements
+      - type: source
+        url: https://rgai.sed.hu/~dgci/
+        label: Registration deadlines
     committees:
       program:
         - name: Reneta Barneva
@@ -185,6 +197,10 @@ editions:
         at: 2007-09-18
       - milestone: notification
         at: 2007-12-19
+      - milestone: registration
+        at: 2008-02-08
+        tier: early
+        reference: https://dgci2008.projet.liris.cnrs.fr/registration.html
     when:
       start: 2008-04-16
       end: 2008-04-18
@@ -197,6 +213,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-79126-3/1
         label: Proceedings front matter
+      - type: source
+        url: https://dgci2008.projet.liris.cnrs.fr/registration.html
+        label: Registration deadlines
     committees:
       organizing:
         - name: David Coeurjolly
@@ -358,6 +377,8 @@ editions:
       - type: source
         url: https://link.springer.com/conference/dgci
         label: Publisher’s edition index
+      - type: cfp
+        url: https://ai.stanford.edu/~suresh/theory/conf/cfp-old.html
     committees:
       program:
         - name: Y. Bertrand
@@ -385,6 +406,11 @@ editions:
         breakdown:
           - label: Chapters listed in the proceedings
             count: 20
+    deadlines:
+      - milestone: submission
+        at: 1997-06-12
+        deliverable: paper
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-old.html
   1999:
     title: 8th International Conference on Discrete Geometry for Computer Imagery
     location: Marne-la-Vallée, France
@@ -434,6 +460,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/10.1007/3-540-45986-3.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://iapr.org/docs/newsletters/2001-Vol-23-No-3.pdf#page=8
     committees:
       program:
         - name: E. Andres
@@ -458,6 +486,14 @@ editions:
         acceptedAs:
           oral: 22
           poster: 13
+    deadlines:
+      - milestone: submission
+        at: 2001-09-14
+        deliverable: paper
+        reference: https://iapr.org/docs/newsletters/2001-Vol-23-No-3.pdf#page=8
+      - milestone: camera-ready
+        at: 2001-12-14
+        reference: https://iapr.org/docs/newsletters/2001-Vol-23-No-3.pdf#page=8
   2003:
     title: 11th International Conference on Discrete Geometry for Computer Imagery
     location: Naples, Italy
@@ -470,6 +506,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/10.1007/b94107.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://iapr.org/docs/newsletters/2003-Vol-25-No-1.pdf#page=7
     committees:
       program:
         - name: Eric Andrès
@@ -503,6 +541,14 @@ editions:
         acceptedAs:
           oral: 23
           poster: 26
+    deadlines:
+      - milestone: submission
+        at: 2003-03-15
+        deliverable: paper
+        reference: https://iapr.org/docs/newsletters/2003-Vol-25-No-1.pdf#page=7
+      - milestone: notification
+        at: 2003-06-15
+        reference: https://iapr.org/docs/newsletters/2003-Vol-25-No-1.pdf#page=7
   2009:
     title: 15th International Conference on Discrete Geometry for Computer Imagery
     location: Montréal, Québec, Canada
@@ -518,6 +564,8 @@ editions:
       - type: source
         url: https://projet.liris.cnrs.fr/tc18/archived_news.html
         label: IAPR submission-extension announcement
+      - type: cfp
+        url: https://tc18.liris.cnrs.fr/newsletters/newsletterMarch2009.html
     committees:
       program:
         - name: Reneta Barneva
@@ -548,6 +596,9 @@ editions:
         deliverable: paper
         notes:
           - Extended deadline
+        previous:
+          - at: 2009-04-01
+            reason: extended
   2011:
     title: 16th International Conference on Discrete Geometry for Computer Imagery
     location: Nancy, France
@@ -564,6 +615,9 @@ editions:
         url: https://iapr.org/archives/dgci2011/index.php.html
       - type: program
         url: https://iapr.org/archives/dgci2011/program.php.html
+      - type: source
+        url: https://iapr.org/archives/dgci2011/registration.php.html
+        label: Registration deadlines
     committees:
       program:
         - name: Renata Barneva
@@ -606,6 +660,15 @@ editions:
       - milestone: notification
         at: 2011-02-10
         deliverable: demonstration proposal
+      - milestone: registration
+        at: 2011-01-15
+        tier: regular
+        label: Author registration
+        reference: https://iapr.org/archives/dgci2011/registration.php.html
+      - milestone: registration
+        at: 2011-02-21
+        tier: early
+        reference: https://iapr.org/archives/dgci2011/registration.php.html
   2013:
     title: 17th International Conference on Discrete Geometry for Computer Imagery
     location: Seville, Spain
@@ -731,6 +794,9 @@ editions:
       - type: source
         url: https://projet.liris.cnrs.fr/tc18/archived_news.html
         label: IAPR call for papers announcement
+      - type: source
+        url: https://tc18.liris.cnrs.fr/newsletters/newsletterFeb2016.html
+        label: Registration deadlines
     committees:
       program:
         - name: Joost Batenburg
@@ -772,6 +838,10 @@ editions:
       - milestone: submission
         at: 2015-10-18
         deliverable: paper
+      - milestone: registration
+        at: 2016-02-22
+        tier: early
+        reference: https://tc18.liris.cnrs.fr/newsletters/newsletterFeb2016.html
   2017:
     title: 20th International Conference on Discrete Geometry for Computer Imagery
     location: Vienna, Austria

@@ -50,6 +50,13 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/cig/cig2007.html
         label: Proceedings bibliography
+      - type: cfp
+        url: https://citeseerx.ist.psu.edu/document?doi=591578ef9e340675af2dfabfab564074d1f9fd26&repid=rep1&type=pdf#page=3
+    deadlines:
+      - milestone: submission
+        at: 2006-10-31
+        deliverable: paper
+        reference: https://citeseerx.ist.psu.edu/document?doi=591578ef9e340675af2dfabfab564074d1f9fd26&repid=rep1&type=pdf#page=3
   2008:
     title: IEEE Symposium on Computational Intelligence and Games
     location: Perth, Western Australia, Australia
@@ -61,6 +68,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/cig/cig2008.html
         label: Proceedings bibliography
+      - type: cfp
+        url: https://togelius.blogspot.com/2008/07/cig-2008-special-session-on-coevolution.html
+    deadlines:
+      - milestone: submission
+        at: 2008-08-15
+        deliverable: paper
+        label: Coevolution in Games special session
+        reference: https://togelius.blogspot.com/2008/07/cig-2008-special-session-on-coevolution.html
   2009:
     title: IEEE Symposium on Computational Intelligence and Games
     location: Milan, Italy
@@ -78,6 +93,8 @@ editions:
       - type: source
         url: https://togelius.blogspot.com/2009/01/cig-2009-cfp.html
         label: Original call and organizers
+      - type: cfp
+        url: https://evolution.sigevo.org/issues/SIGEVOlution0303.pdf#page=27
     deadlines:
       - milestone: submission
         at: 2009-05-22
@@ -95,6 +112,10 @@ editions:
         id: tutorial-submission
         deliverable: proposal
         label: Tutorial proposals
+      - milestone: camera-ready
+        at: 2009-07-31
+        status: tentative
+        reference: https://evolution.sigevo.org/issues/SIGEVOlution0303.pdf#page=27
     committees:
       program:
         - name: Sung-Bae Cho
@@ -193,6 +214,19 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/cig/cig2012.html
         label: Proceedings bibliography
+      - type: cfp
+        url: https://web.archive.org/web/20120324195844/http://geneura.ugr.es/cig2012/cfp.html
+    deadlines:
+      - milestone: submission
+        at: 2012-04-15
+        deliverable: paper
+        reference: https://web.archive.org/web/20120324195844/http://geneura.ugr.es/cig2012/cfp.html
+      - milestone: notification
+        at: 2012-06-01
+        reference: https://web.archive.org/web/20120324195844/http://geneura.ugr.es/cig2012/cfp.html
+      - milestone: camera-ready
+        at: 2012-06-15
+        reference: https://web.archive.org/web/20120324195844/http://geneura.ugr.es/cig2012/cfp.html
   2013:
     title: IEEE Conference on Computational Intelligence and Games
     location: Niagara Falls, Ontario, Canada
@@ -204,6 +238,28 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/cig/cig2013.html
         label: Proceedings bibliography
+      - type: cfp
+        url: https://web.archive.org/web/20130401033945/http://eldar.mathstat.uoguelph.ca/dashlock/CIG2013
+    deadlines:
+      - milestone: submission
+        at: 2013-04-07
+        deliverable: paper
+        reference: https://web.archive.org/web/20130401033945/http://eldar.mathstat.uoguelph.ca/dashlock/CIG2013
+        previous:
+          - at: 2013-03-01
+            reason: extended
+      - milestone: notification
+        at: 2013-05-29
+        reference: https://web.archive.org/web/20130401033945/http://eldar.mathstat.uoguelph.ca/dashlock/CIG2013
+        previous:
+          - at: 2013-05-01
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2013-06-15
+        reference: https://web.archive.org/web/20130401033945/http://eldar.mathstat.uoguelph.ca/dashlock/CIG2013
+        previous:
+          - at: 2013-06-01
+            reason: extended
   2014:
     title: IEEE Conference on Computational Intelligence and Games
     location: Dortmund, Germany
@@ -215,6 +271,13 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/cig/cig2014.html
         label: Proceedings bibliography
+      - type: cfp
+        url: https://evolution.sigevo.org/issues/SIGEVOlution0602.pdf#page=36
+    deadlines:
+      - milestone: submission
+        at: 2014-04-01
+        deliverable: paper
+        reference: https://evolution.sigevo.org/issues/SIGEVOlution0602.pdf#page=36
   2015:
     title: IEEE Conference on Computational Intelligence and Games
     location: Tainan, Taiwan
@@ -226,6 +289,13 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/cig/cig2015.html
         label: Proceedings bibliography
+      - type: cfp
+        url: https://computational-intelligence.blogspot.com/2014/10/reminder-conference-paper-deadline-for.html
+    deadlines:
+      - milestone: submission
+        at: 2015-04-02
+        deliverable: paper
+        reference: https://computational-intelligence.blogspot.com/2014/10/reminder-conference-paper-deadline-for.html
   2016:
     title: IEEE Conference on Computational Intelligence and Games
     location: Santorini, Greece
@@ -261,6 +331,11 @@ editions:
         deliverable: paper
         id: auxiliary-submission
         label: Competition, vision, and demo papers
+      - milestone: registration
+        at: 2016-07-01
+        tier: early
+        label: Author registration
+        reference: https://www.rc.uoi.gr/index.php/nea-anakoinoseis/genika-nea/1670-cig-2016-4th-call-for-papers
     committees:
       program:
         - name: Georgios N. Yannakakis
@@ -317,6 +392,8 @@ editions:
         url: https://project.dke.maastrichtuniversity.nl/games/files/proceedings-CIG2018.pdf
       - type: cfp
         url: https://www.maastrichtuniversity.nl/events/conference-computational-intelligence-and-games-cig2018
+      - type: cfp
+        url: https://ieee-cis.blogspot.com/2018/01/
     counts:
       submissions:
         overall:
@@ -348,6 +425,17 @@ editions:
         deliverable: proposal
         id: competition-submission
         label: Competition proposals
+      - milestone: notification
+        at: 2018-05-01
+        reference: https://ieee-cis.blogspot.com/2018/01/
+      - milestone: camera-ready
+        at: 2018-06-01
+        reference: https://ieee-cis.blogspot.com/2018/01/
+      - milestone: registration
+        at: 2018-06-15
+        tier: early
+        label: Author registration
+        reference: https://ieee-cis.blogspot.com/2018/01/
     committees:
       program:
         - name: Yngvi Björnsson
@@ -547,6 +635,50 @@ editions:
         at: 2019-06-30
         reference: https://ewh.ieee.org/conf/cog/2019/registration/
         tier: early
+      - milestone: submission
+        at: 2019-03-24
+        deliverable: paper
+        label: Full papers
+        reference: https://ewh.ieee.org/conf/cog/2019/
+      - milestone: notification
+        at: 2019-04-30
+        label: Full papers
+        reference: https://ewh.ieee.org/conf/cog/2019/
+      - milestone: camera-ready
+        at: 2019-05-28
+        label: Full papers
+        reference: https://ewh.ieee.org/conf/cog/2019/
+      - milestone: submission
+        at: 2019-05-14
+        deliverable: paper
+        label: Auxiliary papers
+        reference: https://ewh.ieee.org/conf/cog/2019/
+      - milestone: notification
+        at: 2019-06-04
+        label: Auxiliary papers
+        reference: https://ewh.ieee.org/conf/cog/2019/
+      - milestone: camera-ready
+        at: 2019-06-25
+        label: Auxiliary papers
+        reference: https://ewh.ieee.org/conf/cog/2019/
+      - milestone: submission
+        at: 2019-06-13
+        deliverable: talk
+        label: Industry talks
+        reference: https://ewh.ieee.org/conf/cog/2019/
+      - milestone: notification
+        at: 2019-07-13
+        label: Industry talks
+        reference: https://ewh.ieee.org/conf/cog/2019/
+      - milestone: submission
+        at: 2019-02-15
+        deliverable: proposal
+        label: Tutorial and competition proposals
+        reference: https://ewh.ieee.org/conf/cog/2019/
+      - milestone: notification
+        at: 2019-03-12
+        label: Tutorial and competition proposals
+        reference: https://ewh.ieee.org/conf/cog/2019/
     counts:
       submissions:
         notes:
@@ -679,6 +811,9 @@ editions:
         id: full-submission
         label: Full papers
         deliverable: paper
+        previous:
+          - at: 2021-04-09
+            reason: extended
       - milestone: notification
         at: 2021-05-21
         reference: https://ieee-cog.org/2021/
@@ -709,6 +844,10 @@ editions:
         reference: https://ieee-cog.org/2021/
         tier: regular
         label: Author and speaker registration
+      - milestone: registration
+        at: 2021-07-05
+        tier: early
+        reference: https://ieee-cog.org/2021/
   2022:
     location: Online
     when:
@@ -787,6 +926,41 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/cig/cog2023.html
         label: Proceedings bibliography
+      - type: cfp
+        url: https://web.archive.org/web/20230330030658/https://2023.ieee-cog.org/
+    deadlines:
+      - milestone: submission-registration
+        at: 2023-03-17T23:59:00-12:00
+        deliverable: abstract
+        reference: https://web.archive.org/web/20230330030658/https://2023.ieee-cog.org/
+      - milestone: submission
+        at: 2023-03-24T23:59:00-12:00
+        deliverable: paper
+        label: Full papers
+        reference: https://web.archive.org/web/20230330030658/https://2023.ieee-cog.org/
+      - milestone: submission
+        at: 2023-05-14
+        deliverable: paper
+        label: Auxiliary papers
+        reference: https://web.archive.org/web/20230330030658/https://2023.ieee-cog.org/
+      - milestone: camera-ready
+        at: 2023-05-28
+        label: Full papers
+        reference: https://web.archive.org/web/20230330030658/https://2023.ieee-cog.org/
+      - milestone: camera-ready
+        at: 2023-06-25
+        label: Auxiliary papers
+        reference: https://web.archive.org/web/20230330030658/https://2023.ieee-cog.org/
+      - milestone: submission
+        at: 2023-02-27
+        deliverable: proposal
+        label: Tutorial and competition proposals
+        reference: https://web.archive.org/web/20230330030658/https://2023.ieee-cog.org/
+      - milestone: submission
+        at: 2023-06-11
+        deliverable: talk
+        label: Industry talks
+        reference: https://web.archive.org/web/20230330030658/https://2023.ieee-cog.org/
   2024:
     location: Milan, Italy
     when:
@@ -796,6 +970,35 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/cig/cog2024.html
         label: Proceedings bibliography
+      - type: cfp
+        url: https://groups.google.com/g/comp.ai.genetic/c/j38yRKLnNNk
+    deadlines:
+      - milestone: submission
+        at: 2024-03-01
+        deliverable: paper
+        label: Full papers
+        reference: https://groups.google.com/g/comp.ai.genetic/c/j38yRKLnNNk
+      - milestone: notification
+        at: 2024-04-15
+        label: Full papers
+        reference: https://groups.google.com/g/comp.ai.genetic/c/j38yRKLnNNk
+      - milestone: submission
+        at: 2024-04-28
+        deliverable: paper
+        label: Auxiliary papers
+        reference: https://groups.google.com/g/comp.ai.genetic/c/j38yRKLnNNk
+      - milestone: notification
+        at: 2024-05-28
+        label: Auxiliary papers
+        reference: https://groups.google.com/g/comp.ai.genetic/c/j38yRKLnNNk
+      - milestone: camera-ready
+        at: 2024-06-07
+        reference: https://groups.google.com/g/comp.ai.genetic/c/j38yRKLnNNk
+      - milestone: registration
+        at: 2024-06-07
+        tier: early
+        label: Author registration
+        reference: https://groups.google.com/g/comp.ai.genetic/c/j38yRKLnNNk
   2025:
     location: Lisbon, Portugal
     when:
@@ -954,6 +1157,11 @@ editions:
         at: 2026-07-07
         reference: https://www.cog2026.org/
         tier: early
+      - milestone: registration
+        at: 2026-07-07
+        tier: early
+        label: Author registration
+        reference: https://www.cog2026.org/
     counts:
       submissions:
         overall:
