@@ -9,11 +9,11 @@ Confu is a rewrite of Erik Demaine’s List of Events. Read more [about Confu](h
 - **[Timeline](https://confu.org/)** lists upcoming conferences and deadlines. Use **Show** to select date types and **Show earlier dates** to browse the past.
 - **[Calendar](https://confu.org/calendar/)** shows the same dates one month at a time. Clicking a date in Timeline or on an event page opens it in Calendar.
 - **[Events](https://confu.org/events/)** lists series alphabetically. Open a series and choose a year for dates, venues, calls for papers, proceedings, committees, and plenary speakers where available. Series pages also show venue maps and plots of paper counts, acceptance rates, and registration counts when the data supports them.
-- **[Topics](https://confu.org/topics/)** explains the topics in **My topics**, with links to matching events and related arXiv categories.
+- The **[Topics guide](https://confu.org/topics/)** explains the topics in the **Topics** filter, with links to matching events and related arXiv categories.
 
 The header on each series and edition page links to GitHub. **History** shows changes to the series data file, and hovering over it gives the date of the latest change. **Raw** opens the YAML file. **Edit** opens GitHub’s editor so you can propose a change in a pull request. **Report** opens an issue draft with the series or edition and a link to the page already filled in.
 
-The search box matches event acronyms (including former ones), titles, years, locations, and topics. Check **People** beneath the search box while typing to also search committee members and plenary speakers. This loads a separate index on demand. **My topics** remembers your selected topics in your browser. Search and filter settings can be shared by copying the URL.
+The search box matches event acronyms (including former ones), titles, years, locations, and topics. Check **People** beneath the search box while typing to also search committee members and plenary speakers. This loads a separate index on demand. **Topics** filters events by subject. Search and filter settings can be shared by copying the URL.
 
 In Timeline or Calendar, open **iCalendar** to download the filtered dates as an `.ics` file. Use the [iCalendar subscriptions page](https://confu.org/ical/) to subscribe to all dates, conferences, or submission deadlines in your calendar app.
 

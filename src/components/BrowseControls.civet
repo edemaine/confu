@@ -65,6 +65,9 @@ export default function BrowseControls(props)
     <div class="browse-controls">
       <form class="search-control" role="search" action={sitePath('/events/')} onSubmit={submitSearch} onFocusIn={enterSearch} onKeyDown={closeSearchOptions}>
         <input class="control" type="search" name="q" aria-label="Search events" placeholder="Search events" value={props.section ? query() : undefined} onInput={inputSearch} onClick={() => setOptionsDismissed(false)} />
+        <Show when={!props.section && selectedTopics()}>
+          {(topics) => <input type="hidden" name="topics" value={topics().join(',')} />}
+        </Show>
         <Show when={hasQuery()}>
           <div class="search-options" hidden={optionsDismissed()}>
             <label class="search-people" title={peopleHelp}>
@@ -76,7 +79,7 @@ export default function BrowseControls(props)
         </Show>
       </form>
       <details class="topic-picker" ref={picker} onKeyDown={closeOnEscape}>
-        <summary class="control">My topics<Show when={selectedTopics()}>{(topics) => <span>{topics().length}</span>}</Show></summary>
+        <summary class="control">Topics<Show when={selectedTopics()}>{(topics) => <span>{topics().length}</span>}</Show></summary>
         <div class="topic-menu">
           <div class="topic-menu-heading">
             <label class="topic-option"><input type="checkbox" checked={choices().length === props.topics.length} prop:indeterminate={choices().length > 0 && choices().length < props.topics.length} onChange={(event) => updateTopics(event.currentTarget.checked ? null : [])} /> All topics</label>

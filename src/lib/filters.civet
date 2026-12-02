@@ -21,16 +21,8 @@ export function readFilters(knownTopics)
     updateUrl({q: value.trim() || null, keywords: null})
   setSearchPeople(params.get('people') === '1')
   setQueryReady(true)
-  normalizeTopics := (topics) -> [...new Set(topics.map(canonicalTopic).filter((topic) => knownTopics.includes(topic)))]
-  if params.has('topics')
-    setSelectedTopics(normalizeTopics(params.get('topics').split(',')))
-    return
-  try
-    saved := JSON.parse(localStorage.getItem('confu-topics') ?? 'null')
-    if Array.isArray(saved)
-      setSelectedTopics(normalizeTopics(saved))
-  catch
-    // Keep the default when storage is unavailable.
+  topics := params.get('topics')
+  setSelectedTopics(topics === null ? null : [...new Set(topics.split(',').map(canonicalTopic).filter((topic) => knownTopics.includes(topic)))])
 
 export function updateUrl(values)
   url := new URL(location.href)
@@ -60,10 +52,6 @@ export function showsDateType(type)
 export function updateTopics(value)
   setSelectedTopics(value)
   updateUrl({topics: value?.join(',') ?? null})
-  try
-    localStorage.setItem('confu-topics', JSON.stringify(value))
-  catch
-    // The selection still applies through the URL.
 
 export function filteredHref(href, values = {})
   params := new URLSearchParams(values)
