@@ -1,0 +1,793 @@
+id: IoTDI
+acronym: IoTDI
+title: ACM/IEEE International Conference on Internet-of-Things Design and Implementation
+topics:
+  - networks
+  - parallel
+links:
+  - type: website
+    url: https://conferences.computer.org/iotDI/index.html
+    label: Series website
+  - type: source
+    url: https://dblp.org/db/conf/iotdi/index.html
+    label: Historical archive
+notes:
+  - The last standalone edition was held in 2024. The communities met together at SenSys in 2025 and continued as a unified conference under the SenSys name from 2026.
+editions:
+  2016:
+    when:
+      start: 2016-04-04
+      end: 2016-04-08
+    location: Berlin, Germany
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/iotdi/2016.html
+      - type: website
+        url: https://conferences.computer.org/iotDI/prev/2016/
+      - type: source
+        url: https://conferences.computer.org/iotDI/prev/2016/papers/9948z010.pdf
+        label: Program chairs’ report
+      - type: source
+        url: https://conferences.computer.org/iotDI/prev/2016/papers/9948z013.pdf
+        label: Program committee
+    counts:
+      submissions:
+        overall:
+          submitted: 55
+          accepted: 14
+        acceptedAs:
+          full: 11
+          short: 3
+        breakdown:
+          - label: Invited papers
+            count: 8
+    committees:
+      program:
+        - name: Karl-Erik Arzen
+          affiliation: Lund University, Sweden
+        - name: Ken Birman
+          affiliation: Cornell University, USA
+        - name: Matteo Ceriotti
+          affiliation: University of Duisburg-Essen, Germany
+        - name: Romit Roy Choudhury
+          affiliation: University of Illinois at Urbana Champaign, USA
+        - name: Giancarlo Fortino
+          affiliation: Università della Calabria, Italy
+        - name: Mario Gerla
+          affiliation: UCLA, USA
+        - name: Marco Gruteser
+          affiliation: Rutgers University, USA
+        - name: Yuan He
+          affiliation: Tsinghua University, China
+        - name: Tei-Wei Kuo
+          affiliation: National Taiwan University, Taiwan
+        - name: Jeff Kephart
+          affiliation: IBM Research, USA
+        - name: Mo Li
+          affiliation: Nanyang Technological University, Singapore
+        - name: Xue Liu
+          affiliation: McGill University, Canada
+        - name: Jie Liu
+          affiliation: Microsoft Research, USA
+        - name: Huadong Ma
+          affiliation: Beijing Univ. of Posts & Telecommunications, China
+        - name: Rahul Mangharam
+          affiliation: University of Pennsylvania, USA
+        - name: George Pappas
+          affiliation: University of Pennsylvania, USA
+        - name: Manish Parashar
+          affiliation: Rutgers University, USA
+        - name: Gian Pietro Picco
+          affiliation: University of Trento, Italy
+        - name: Dario Pompili
+          affiliation: Rutgers University, USA
+        - name: Mahadev Satyanarayanan
+          affiliation: Carnegie Mellon University, USA
+        - name: Rick Schlichting
+          affiliation: AT&T Labs, USA
+        - name: Mani Srivastava
+          affiliation: UCLA, USA
+        - name: Ralf Steinmetz
+          affiliation: TU Darmstadt, Germany
+        - name: Neeraj Suri
+          affiliation: TU Darmstadt, Germany
+        - name: Silvia Santini
+          affiliation: TU Dresden, Germany
+        - name: Lothar Thiele
+          affiliation: ETH Zurich, Switzerland
+        - name: Eduardo Tovar
+          affiliation: ISEP, Portugal
+        - name: Philippas Tsigas
+          affiliation: Chalmers University, Sweden
+        - name: Thiemo Voigt
+          affiliation: SICS, Sweden
+        - name: Xinbing Wang
+          affiliation: Shanghai Jiaotong University, China
+        - name: Adam Wolisz
+          affiliation: TU Berlin, Germany
+        - name: Tarek Abdelzaher
+          role: co-chair
+          affiliation: University of Illinois, USA
+        - name: Jiannong Cao
+          role: co-chair
+          affiliation: Hong Kong Polytechnic University, China
+        - name: Pedro Marrón
+          role: co-chair
+          affiliation: University of Duisburg-Essen, Germany
+  2017:
+    when:
+      start: 2017-04-18
+      end: 2017-04-21
+    location: Pittsburgh, Pennsylvania, USA
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/iotdi/2017.html
+      - type: website
+        url: https://conferences.computer.org/iotDI/prev/2017/
+      - type: source
+        url: https://conferences.computer.org/iotDI/prev/2017/dates.htm
+        label: Important dates
+    relationships:
+      - type: concurrent-with
+        series: IPSN
+        edition: 2017
+    deadlines:
+      - milestone: submission
+        at: 2016-10-07
+        deliverable: abstract
+      - milestone: submission
+        at: 2016-10-14
+        deliverable: paper
+      - milestone: notification
+        at: 2017-01-15
+  2018:
+    when:
+      start: 2018-04-17
+      end: 2018-04-20
+    location: Orlando, Florida, USA
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/iotdi/2018.html
+      - type: website
+        url: https://conferences.computer.org/iotDI/prev/2018/
+      - type: source
+        url: https://conferences.computer.org/iotDI/prev/2018/com.html
+        label: Program committee
+    deadlines:
+      - milestone: submission
+        at: 2017-10-06T23:59:59-12:00
+        deliverable: abstract
+        previous:
+          - at: 2017-09-29
+            reason: extended
+      - milestone: submission
+        at: 2017-10-13T23:59:59-12:00
+        deliverable: paper
+        previous:
+          - at: 2017-10-06
+            reason: extended
+      - milestone: notification
+        at: 2018-01-15
+      - milestone: registration
+        at: 2018-03-16
+        tier: early
+  2019:
+    when:
+      start: 2019-04-15
+      end: 2019-04-18
+    location: Montréal, Québec, Canada
+    links:
+      - type: proceedings
+        url: https://dblp.org/rec/conf/iotdi/2019.html
+      - type: website
+        url: https://conferences.computer.org/iotDI/prev/2019/
+    deadlines:
+      - milestone: submission
+        at: 2018-10-10T23:59:59-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2018-10-17T23:59:59-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2019-01-18T23:59:59-12:00
+      - milestone: camera-ready
+        at: 2019-02-15T23:59:59-12:00
+  2020:
+    when:
+      start: 2020-04-21
+      end: 2020-04-24
+    location: Online
+    links:
+      - type: website
+        url: https://conferences.computer.org/iotDI/2020/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/iotdi/2020.html
+      - type: cfp
+        url: https://conferences.computer.org/iotDI/2020/cfp.html
+      - type: source
+        url: https://conferences.computer.org/iotDI/2020/committee.html
+        label: Program committee
+    notes:
+      - Moved online from Sydney, Australia.
+    relationships:
+      - type: concurrent-with
+        series: IPSN
+        edition: 2020
+    deadlines:
+      - milestone: submission
+        at: 2019-10-16T23:59:59-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2019-10-23T23:59:59-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2020-01-15
+      - milestone: camera-ready
+        at: 2020-03-06
+    committees:
+      program:
+        - name: Valerie Issarny
+          role: co-chair
+          affiliation: INRIA, France
+        - name: Archan Misra
+          role: co-chair
+          affiliation: SMU, Singapore
+        - name: Rajesh Balan
+          affiliation: Singapore Management University, Singapore
+        - name: Stefano Basagni
+          affiliation: Northeastern University, USA
+        - name: Sourav Bhattacharya
+          affiliation: Samsung, UK
+        - name: Lucy Cherkasova
+          affiliation: ARM Research, USA
+        - name: Octav Chipara
+          affiliation: University of Iowa, USA
+        - name: Isabelle Chrisment
+          affiliation: University of Lorraine, France
+        - name: Siobhan Clarke
+          affiliation: Trinity College Dublin, Ireland
+        - name: Falko Dressler
+          affiliation: University of Paderborn, Germany
+        - name: Marisol Garcia Valls
+          affiliation: University Politecnica de Valencia, Spain
+        - name: Dimitrios Georgakopoulos
+          affiliation: Swinburne University of Technology, Australia
+        - name: Silvia Giordano
+          affiliation: SUPSI, Switzerland
+        - name: Omprakash Gnawali
+          affiliation: University of Houston, USA
+        - name: Mahanth Gowda
+          affiliation: Penn State University, USA
+        - name: Tao Gu
+          affiliation: RMIT University, Australia
+        - name: Tian Guo
+          affiliation: Worcester Polytechnic Institute, USA
+        - name: Jun Han
+          affiliation: National University of Singapore, Singapore
+        - name: Yuan He
+          affiliation: Tsinghua University, China
+        - name: Josiah Hester
+          affiliation: Northwestern University, USA
+        - name: David Irwin
+          affiliation: UMASS Amherst, USA
+        - name: Kasthuri Jayarajah
+          affiliation: Singapore Management University, Singapore
+        - name: Salil Kanhere
+          affiliation: University of New South Wales, Australia
+        - name: Ajay Kattepur
+          affiliation: Ericsson research, India
+        - name: Fahim Kawsar
+          affiliation: Nokia Bell Labs, UK
+        - name: Taekyoung (Ted) Kwon
+          affiliation: Seoul National University, South Korea
+        - name: Stephen Lee
+          affiliation: University of Pittsburgh, USA
+        - name: Mo Li
+          affiliation: Nanyang Technological University, Singapore
+        - name: Valeria Loscri
+          affiliation: INRIA, France
+        - name: Julie McCann
+          affiliation: Imperial College London, UK
+        - name: Mirco Musolesi
+          affiliation: University College London, UK
+        - name: Klara Nahrstedt
+          affiliation: University of Illinois at Urbana-Champaign, USA
+        - name: Akshay Nambi
+          affiliation: Microsoft Research, India
+        - name: Shahriar Nirjon
+          affiliation: UNC Chapel Hill, USA
+        - name: Andrea Passarella
+          affiliation: IIT-CNR, Italy
+        - name: Umakishore Ramachandran
+          affiliation: Georgia Tech, USA
+        - name: Kui Ren
+          affiliation: Zhejiang University, China
+        - name: Weisong Shi
+          affiliation: Wayne State University, USA
+        - name: Junehwa Song
+          affiliation: KAIST, Korea
+        - name: Rui Tan
+          affiliation: Nanyang Technological University, Singapore
+        - name: Nalini Venkatasubramanian
+          affiliation: UC Irvine, USA
+        - name: Guoliang Xing
+          affiliation: The Chinese University of Hong Kong, HK
+        - name: Weitao Xu
+          affiliation: City University of Hong Kong, HK
+        - name: Mi Zhang
+          affiliation: Michigan State University, USA
+  2021:
+    when:
+      start: 2021-05-18
+      end: 2021-05-21
+    location: Online
+    links:
+      - type: website
+        url: https://conferences.computer.org/iotDI/2021/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/iotdi/2021.html
+      - type: cfp
+        url: https://conferences.computer.org/iotDI/2021/cfp.html
+      - type: source
+        url: https://conferences.computer.org/iotDI/2021/committee.html
+        label: Program committee
+    notes:
+      - Moved online from Charlottesville, Virginia.
+    relationships:
+      - type: concurrent-with
+        series: IPSN
+        edition: 2021
+    deadlines:
+      - milestone: submission
+        at: 2020-10-19T23:59:59-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2020-10-26T23:59:59-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2021-01-19T23:59:59-12:00
+      - milestone: camera-ready
+        at: 2021-03-07T23:59:59-12:00
+    committees:
+      program:
+        - name: Akshay Nambi
+          affiliation: Microsoft Research, India
+        - name: Andrea Passarella
+          affiliation: IIT-CNR, Italy
+        - name: Arkady Zaslavsky
+          affiliation: Deakin University, Australia
+        - name: Bhaskar Krishnamachari
+          affiliation: University of Southern California, USA
+        - name: Chenyang Lu
+          affiliation: Washington University in St. Louis, USA
+        - name: Christian Becker
+          affiliation: University of Mannheim, Germany
+        - name: Dimitrios Georgakopoulos
+          affiliation: Swinburne University of Technology, Australia
+        - name: Dong Chen
+          affiliation: Florida International University, USA
+        - name: Fahim Kawsar
+          affiliation: Nokia Bell Labs, UK
+        - name: Fan Wu
+          affiliation: Shanghai Jiao Tong University, China
+        - name: Guoliang Xing
+          affiliation: The Chinese University of Hong Kong, HK
+        - name: In Kee Kim
+          affiliation: University of Georgia, USA
+        - name: Isabelle Chrisment
+          affiliation: University of Lorraine, France
+        - name: Jay Pavagadhi
+          affiliation: Olak, USA
+        - name: Jie Gao
+          affiliation: Stony Brook University, USA
+        - name: Josiah Hester
+          affiliation: Northwestern University, USA
+        - name: Jun Han
+          affiliation: National University of Singapore, Singapore
+        - name: Kay Romer
+          affiliation: Graz University of Technology, Austria
+        - name: Klara Nahrstedt
+          affiliation: University of Illinois at Urbana-Champaign, USA
+        - name: Kui Ren
+          affiliation: Zhejiang University, China
+        - name: Luyang Liu
+          affiliation: Google, USA
+        - name: Mahanth Gowda
+          affiliation: Penn State University, USA
+        - name: Mahbub Hassan
+          affiliation: University of New South Wales, Australia
+        - name: Marisol Garcia Valls
+          affiliation: University Politecnica de Valencia, Spain
+        - name: Mi Zhang
+          affiliation: Michigan State University, USA
+        - name: Polly Huang
+          affiliation: National Taiwan University
+        - name: Przemyslaw Pawelczak
+          affiliation: Delft University of Technology, Netherlands
+        - name: Qin Lv
+          affiliation: University of Colorado Boulder, USA
+        - name: Rui Tan
+          affiliation: Nanyang Technological University, Singapore
+        - name: Shahriar Nirjon
+          affiliation: UNC Chapel Hill, USA
+        - name: Siobhan Clarke
+          affiliation: Trinity College Dublin, Ireland
+        - name: Stefano Basagni
+          affiliation: Northeastern University, USA
+        - name: Umakishore Ramachandran
+          affiliation: Georgia Tech, USA
+        - name: Valeria Loscri
+          affiliation: INRIA, France
+        - name: Weisong Shi
+          affiliation: Wayne State University, USA
+        - name: Yingying (Jennifer) Chen
+          affiliation: Rutgers University, USA
+        - name: Yuan He
+          affiliation: Tsinghua University, China
+        - name: Yuanqin Zheng
+          affiliation: Hong Kong Polytechnic University, HK
+        - name: Yunxin Liu
+          affiliation: Microsoft Research Asia, China
+  2022:
+    when:
+      start: 2022-05-04
+      end: 2022-05-06
+    location: Online
+    links:
+      - type: website
+        url: https://conferences.computer.org/iotDI/2022/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/iotdi/2022.html
+      - type: cfp
+        url: https://conferences.computer.org/iotDI/2022/cfp.html
+      - type: source
+        url: https://conferences.computer.org/iotDI/2022/committee.html
+        label: Program committee
+    notes:
+      - Moved online from Milan, Italy.
+    relationships:
+      - type: concurrent-with
+        series: IPSN
+        edition: 2022
+    deadlines:
+      - milestone: submission
+        at: 2021-10-22T23:59:59-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2021-10-29T23:59:59-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2022-01-17
+    committees:
+      program:
+        - name: Stefano Basagni
+          affiliation: Northeastern University, USA
+        - name: Christian Becker
+          affiliation: University of Mannheim, Germany
+        - name: Olivier Berder
+          affiliation: IRISA, France
+        - name: Dong Chen
+          affiliation: Florida International University, USA
+        - name: Kang Chen
+          affiliation: Southern Illinois University, USA
+        - name: Yingying Chen
+          affiliation: Rutgers University, USA
+        - name: Liang Cheng
+          affiliation: University of Toledo, USA
+        - name: Isabelle Chrisment
+          affiliation: Telecom Nancy / Inria, France
+        - name: Zheng Dong
+          affiliation: Wayne State University, USA
+        - name: Marisol Garcia-Valls
+          affiliation: Universitat Politecnica de Valencia, Spain
+        - name: Mahanth Gowda
+          affiliation: Penn State University, USA
+        - name: Jun Han
+          affiliation: Yonsei University, South Korea
+        - name: Mahbub Hassan
+          affiliation: University of New South Wales, Australia
+        - name: Liang He
+          affiliation: University of Colorado Denver, USA
+        - name: Yuan He
+          affiliation: Tsinghua University, China
+        - name: Jingtong Hu
+          affiliation: University of Pittsburgh, USA
+        - name: Polly Huang
+          affiliation: National Taiwan University, Taiwan
+        - name: Fahim Kawsar
+          affiliation: Bell Labs, UK
+        - name: In Kee Kim
+          affiliation: University of Georgia, USA
+        - name: Bhaskar Krishnamachari
+          affiliation: University of Southern California, USA
+        - name: Zhenjiang Li
+          affiliation: City University of Hong Kong, China
+        - name: Felix Lin
+          affiliation: University of Virginia, USA
+        - name: Feng Lin
+          affiliation: Zhejiang University, China
+        - name: Luyang Liu
+          affiliation: Google Research, USA
+        - name: Yunxin Liu
+          affiliation: Tsinghua University, China
+        - name: Valeria Loscri
+          affiliation: Inria Lille, France
+        - name: Chenyang Lu
+          affiliation: Washington University in St. Louis, USA
+        - name: Pedro Marron
+          affiliation: University of Duisburg-Essen, Germany
+        - name: Klara Nahrstedt
+          affiliation: University of Illinois at Urbana-Champaign, USA
+        - name: Akshay Nambi
+          affiliation: Microsoft Research, India
+        - name: Shahriar Nirjon
+          affiliation: UNC Chapel Hill, USA
+        - name: Andrea Passarella
+          affiliation: National Research Council of Italy, Italy
+        - name: Przemysław Pawełczak
+          affiliation: Delft University of Technology, Netherlands
+        - name: Xiaohui Peng
+          affiliation: Chinese Academy of Sciences, China
+        - name: Kishore Ramachandran
+          affiliation: Georgia Tech, USA
+        - name: Kui Ren
+          affiliation: Zhejiang University, China
+        - name: Abusayeed Saifullah
+          affiliation: Iowa State University, USA
+        - name: Longfei Shangguan
+          affiliation: University of Pittsburgh/Microsoft, USA
+        - name: Rui Tan
+          affiliation: Nanyang Technological University, Singapore
+        - name: Dong Wang
+          affiliation: University of Illinois at Urbana-Champaign, USA
+        - name: Chenshu Wu
+          affiliation: The University of Hong Kong, China
+        - name: Guoliang Xing
+          affiliation: The Chinese University of Hong Kong, China
+        - name: Arkady Zaslavsky
+          affiliation: Deakin University, Australia
+        - name: Mi Zhang
+          affiliation: Michigan State University, USA
+        - name: Yuanqing Zheng
+          affiliation: The Hong Kong Polytechnic University, HK
+        - name: Wan Du
+          affiliation: University of California Merced, USA
+        - name: Philip Lundrigan
+          affiliation: Brigham Young University, USA
+  2023:
+    when:
+      start: 2023-05-09
+      end: 2023-05-12
+    location: San Antonio, Texas, USA
+    links:
+      - type: website
+        url: https://conferences.computer.org/iotDI/2023/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/iotdi/2023.html
+      - type: cfp
+        url: https://conferences.computer.org/iotDI/2023/cfp.html
+      - type: source
+        url: https://conferences.computer.org/iotDI/2023/committee.html
+        label: Program committee
+    relationships:
+      - type: concurrent-with
+        series: IPSN
+        edition: 2023
+    deadlines:
+      - milestone: submission
+        at: 2022-10-31T23:59:59-12:00
+        deliverable: abstract
+      - milestone: submission
+        at: 2022-10-31T23:59:59-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2023-01-20
+      - milestone: camera-ready
+        at: 2023-03-22T23:59:59-12:00
+    committees:
+      program:
+        - name: Nirupama Bulusu
+          role: co-chair
+          affiliation: Portland State University, USA
+        - name: Shahriar Nirjon
+          role: co-chair
+          affiliation: University of North Carolina at Chapel Hill, USA
+        - name: Fawad Ahmad
+          affiliation: Rochester Institute of Technology, USA
+        - name: Elisa Bertino
+          affiliation: Purdue University, USA
+        - name: Jayson Boubin
+          affiliation: Binghamton University, USA
+        - name: Nirupama Bulusu
+          affiliation: Portland State University, USA
+        - name: Patrizio Dazzi
+          affiliation: University of Pisa, Italy
+        - name: Akshay Gadre
+          affiliation: University of Washington, USA
+        - name: Linke Guo
+          affiliation: Clemson University, USA
+        - name: Jun Han
+          affiliation: Yonsei University, Korea
+        - name: Ting He
+          affiliation: Pennsylvania State University, USA
+        - name: Bill Howe
+          affiliation: University of Washington, USA
+        - name: Wen Hu
+          affiliation: University of New South Wales, Australia
+        - name: Bashima Islam
+          affiliation: Worcester Polytechnic Institute, USA
+        - name: Ang Li
+          affiliation: Qualcomm AI
+        - name: Shan Lin
+          affiliation: Stonybrook University, USA
+        - name: Chenyang Lu
+          affiliation: Washington University St. Louis, USA
+        - name: Phil Lundrigan
+          affiliation: Brigham Young University, USA
+        - name: Jun Luo
+          affiliation: Nanyang Technological University, Singapore
+        - name: Meiyi Ma
+          affiliation: Vanderbilt University, USA
+        - name: David Mohaisen
+          affiliation: University of Central Florida, USA
+        - name: VP Nguyen
+          affiliation: University of Texas, Arlington, USA
+        - name: Shahriar Nirjon
+          affiliation: University of North Carolina, Chapel Hill, USA
+        - name: Shijia Pan
+          affiliation: University of California, Merced, USA
+        - name: Venkatesha Prasad
+          affiliation: Delft University of Technology, Netherlands
+        - name: Sarah Masud Preum
+          affiliation: Dartmouth College, USA
+        - name: Chen Qian
+          affiliation: University of California, Santa Cruz, USA
+        - name: Nader Sehatbakhsh
+          affiliation: University of California, Los Angeles, USA
+        - name: Cigdem Sengul
+          affiliation: Brunel University, United Kingdom
+        - name: Elahe Soltanaghai
+          affiliation: University of Illinois Urbana Champaign, USA
+        - name: Sanjib Sur
+          affiliation: University of South Carolina, USA
+        - name: Ambuj Varshney
+          affiliation: National University of Singapore, Singapore
+        - name: Qing Wang
+          affiliation: Delft University of Technology, Netherlands
+        - name: Tilman Wolf
+          affiliation: University of Massachusetts, Amherst, USA
+        - name: Mimi Xie
+          affiliation: University of Texas, San Antonio, USA
+        - name: Zhenyu Yan
+          affiliation: Chinese University of Hong Kong, Hong Kong
+        - name: Yu Yang
+          affiliation: Lehigh University, USA
+        - name: Shuochao Yao
+          affiliation: George Mason University, USA
+        - name: Yuanqing Zheng
+          affiliation: The Hong Kong Polytechnic University, Hong Kong
+        - name: Pengfei Zhou
+          affiliation: University of Pittsburgh, USA
+  2024:
+    when:
+      start: 2024-05-13
+      end: 2024-05-16
+    location: Hong Kong, China
+    links:
+      - type: website
+        url: https://conferences.computer.org/iotDI/2024/
+      - type: proceedings
+        url: https://dblp.org/rec/conf/iotdi/2024.html
+      - type: source
+        url: https://sensys.acm.org/
+        label: Successor conference history
+      - type: cfp
+        url: https://conferences.computer.org/iotDI/2024/cfp.html
+      - type: source
+        url: https://conferences.computer.org/iotDI/2024/committee.html
+        label: Program committee
+    relationships:
+      - type: merged-into
+        series: SenSys
+        edition: 2025
+      - type: concurrent-with
+        series: IPSN
+        edition: 2024
+    deadlines:
+      - milestone: submission
+        at: 2023-10-31T23:59:59-12:00
+        deliverable: abstract
+        previous:
+          - at: 2023-10-24T23:59:59-12:00
+            reason: extended
+      - milestone: submission
+        at: 2023-10-31T23:59:59-12:00
+        deliverable: paper
+      - milestone: notification
+        at: 2024-01-20T23:59:59-12:00
+      - milestone: camera-ready
+        at: 2024-03-08T23:59:59-12:00
+    committees:
+      program:
+        - name: Bhaskar Krishnamachari
+          role: co-chair
+          affiliation: University of Southern California, USA
+        - name: Jianping Wang
+          role: co-chair
+          affiliation: City University of Hong Kong, China
+        - name: Jayson Boubin
+          affiliation: Binghamton University, USA
+        - name: Nirupama Bulusu
+          affiliation: Portland State University, USA
+        - name: Shan Lin
+          affiliation: Stonybrook University, USA
+        - name: Chenyang Lu
+          affiliation: Washington University St. Louis, USA
+        - name: Phil Lundrigan
+          affiliation: Brigham Young University, USA
+        - name: Shijia Pan
+          affiliation: University of California, Merced, USA
+        - name: Venkatesha Prasad
+          affiliation: Delft University of Technology, Netherlands
+        - name: Chen Qian
+          affiliation: University of California, Santa Cruz, USA
+        - name: Nader Sehatbakhsh
+          affiliation: University of California, Los Angeles, USA
+        - name: Cigdem Sengul
+          affiliation: Brunel University, United Kingdom
+        - name: Qing Wang
+          affiliation: Delft University of Technology, Netherlands
+        - name: Tilman Wolf
+          affiliation: University of Massachusetts, Amherst, USA
+        - name: Zhenyu Yan
+          affiliation: Chinese University of Hong Kong, Hong Kong
+        - name: Shuochao Yao
+          affiliation: George Mason University, USA
+        - name: Pengfei Zhou
+          affiliation: University of Pittsburgh, USA
+        - name: Ashok Samraj Thangarajan
+          affiliation: Nokia Bell Labs, Cambridge, UK
+        - name: Zhehui Zhang
+          affiliation: UCLA, USA
+        - name: Dong Chen
+          affiliation: COLORADO SCHOOL OF MINES, USA
+        - name: Yu Chen
+          affiliation: SUNY Binghamton
+        - name: Wenqiang (Winston) Chen
+          affiliation: MIT, USA
+        - name: Gowri Sankar Ramachandran
+          affiliation: Queensland University of Technology, Australia
+        - name: Mi Zhang
+          affiliation: Ohio State University, USA
+        - name: Ozlem Durmaz Incel
+          affiliation: Bogazici University, Turkey
+        - name: JeongGil Ko
+          affiliation: Yonsei University, Seoul Korea
+        - name: Mohammad Malekzadeh
+          affiliation: Nokia Bell Labs, Cambridge, UK
+        - name: Abdelwahed Khamis
+          affiliation: CSIRO, Australia
+        - name: Hyung-Sin Kim
+          affiliation: Seoul National University
+        - name: Ang Li
+          affiliation: Qualcomm AI
+        - name: Sandip Chakraborty
+          affiliation: Indian Institute of Technology Kharagpur
+        - name: Meiyi Ma
+          affiliation: Vanderbilt University, USA
+        - name: Zhenjiang Li
+          affiliation: City University of Hong Kong
+        - name: Weitao Xu
+          affiliation: City University of Hong Kong
+        - name: Jun Huang
+          affiliation: City University of Hong Kong
+        - name: Qun Song
+          affiliation: Delft University of Technology, Netherlands
+        - name: Yu Yang
+          affiliation: Lehigh University, USA
+        - name: PeiZheng Guo
+          affiliation: Google, USA
+        - name: Marco Zuniga
+          affiliation: Delft University of Technology
+        - name: Yuanqing Zheng
+          affiliation: The Hong Kong Polytechnic University, Hong Kong
