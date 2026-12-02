@@ -39,6 +39,11 @@ editions:
         url: https://conferences.visionbib.com/1995/solid-model-5-95-info.html
         label: Contemporary announcement and program
     acronym: SM
+    deadlines:
+      - milestone: registration
+        at: 1995-04-07
+        tier: early
+        reference: https://conferences.visionbib.com/1995/solid-model-5-95-info.html
   1997:
     title: 4th ACM Symposium on Solid Modeling and Applications
     when:
@@ -840,6 +845,8 @@ editions:
       - type: source
         url: https://solidmodeling.org/spm-conferences/
         label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
     committees:
       program:
         - name: Mario Botsch
@@ -859,6 +866,34 @@ editions:
       - type: part-of
         series: IGS
         edition: 2016
+    deadlines:
+      - milestone: submission-registration
+        at: 2016-01-31
+        deliverable: abstract
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
+      - milestone: submission
+        at: 2016-02-07
+        deliverable: paper
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
+      - milestone: notification
+        at: 2016-04-01
+        label: First review notification
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
+      - milestone: submission
+        at: 2016-04-17
+        deliverable: revision
+        label: Revised full papers
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
+      - milestone: notification
+        at: 2016-04-24
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
+      - milestone: camera-ready
+        at: 2016-05-01
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
+      - milestone: submission
+        at: 2016-05-01
+        deliverable: poster
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
   2017:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -871,6 +906,8 @@ editions:
       - type: source
         url: https://solidmodeling.org/spm-conferences/
         label: Solid Modeling Association conference archive
+      - type: cfp
+        url: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
     committees:
       program:
         - name: Mario Botsch
@@ -889,6 +926,41 @@ editions:
         - name: Vadim Shapiro
           affiliation: University of Wisconsin–Madison & ICSI
           role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2017-02-18T23:59:00Z
+        deliverable: abstract
+        reference: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+      - milestone: submission
+        at: 2017-03-03T23:59:00Z
+        deliverable: paper
+        reference: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+        previous:
+          - at: 2017-02-24T23:59:00Z
+            reason: extended
+      - milestone: notification
+        at: 2017-04-10T23:59:00Z
+        label: First review notification
+        reference: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+      - milestone: submission
+        at: 2017-04-21T23:59:00Z
+        deliverable: revision
+        label: Revised full papers
+        reference: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+      - milestone: notification
+        at: 2017-04-28T23:59:00Z
+        reference: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+      - milestone: camera-ready
+        at: 2017-05-05T23:59:00Z
+        reference: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+      - milestone: submission
+        at: 2017-05-05T23:59:00Z
+        deliverable: poster
+        reference: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+      - milestone: notification
+        at: 2017-05-12T23:59:00Z
+        deliverable: poster
+        reference: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
   2018:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -1104,6 +1176,11 @@ editions:
         label: SIAM event archive
       - type: program
         url: https://meetings.siam.org/program.cfm?CONFCODE=gd21
+      - type: source
+        url: https://web.archive.org/web/20210826142704/https://www.siam.org/conferences/cm/registration/gdspm21-registration
+        label: Registration deadlines
+      - type: cfp
+        url: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
     committees:
       program:
         - name: Michael Barton
@@ -1283,6 +1360,42 @@ editions:
         - name: Jorg Peters
           affiliation: University of Florida
           role: chair
+    deadlines:
+      - milestone: registration
+        at: 2021-09-20T23:59:00-04:00
+        tier: early
+        reference: https://web.archive.org/web/20210826142704/https://www.siam.org/conferences/cm/registration/gdspm21-registration
+      - milestone: submission-registration
+        at: 2021-03-05
+        deliverable: abstract
+        reference: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
+      - milestone: submission
+        at: 2021-03-12
+        deliverable: paper
+        reference: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
+      - milestone: notification
+        at: 2021-04-23
+        label: First review notification
+        reference: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
+      - milestone: submission
+        at: 2021-05-14
+        deliverable: revision
+        label: Revised full papers
+        reference: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
+      - milestone: notification
+        at: 2021-06-04
+        reference: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
+      - milestone: camera-ready
+        at: 2021-06-18
+        reference: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
+      - milestone: submission
+        at: 2021-04-19T23:59:00-04:00
+        deliverable: proposal
+        reference: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
+      - milestone: submission
+        at: 2021-05-03T23:59:00-04:00
+        label: Contributed talks and posters
+        reference: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
   2022:
     title: Symposium on Solid and Physical Modeling
     when:

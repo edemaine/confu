@@ -159,7 +159,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://gaia.cs.umass.edu/tccc/infocom96/registration.html
+        label: Registration deadlines
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: registration
+        at: 1996-02-23
+        tier: early
+        reference: https://gaia.cs.umass.edu/tccc/infocom96/registration.html
   1997:
     location: Kobe, Japan
     when:
@@ -205,6 +213,19 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: cfp
+        url: https://www.isi.edu/websites/tcpsat/list/archive/0846.html
+    deadlines:
+      - milestone: submission
+        at: 1999-07-05T23:59:00-04:00
+        deliverable: paper
+        reference: https://www.isi.edu/websites/tcpsat/list/archive/0846.html
+      - milestone: notification
+        at: 1999-10-31
+        reference: https://www.isi.edu/websites/tcpsat/list/archive/0846.html
+      - milestone: camera-ready
+        at: 1999-12-03
+        reference: https://www.isi.edu/websites/tcpsat/list/archive/0846.html
   2001:
     location: Anchorage, Alaska, USA
     when:
@@ -214,7 +235,20 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: cfp
+        url: https://www.cs.columbia.edu/~hgs/infocom/2001/cfp2001.pdf
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission
+        at: 2000-07-05
+        deliverable: paper
+        reference: https://www.cs.columbia.edu/~hgs/infocom/2001/cfp2001.pdf
+      - milestone: notification
+        at: 2000-10-31
+        reference: https://www.cs.columbia.edu/~hgs/infocom/2001/cfp2001.pdf
+      - milestone: camera-ready
+        at: 2000-12-31
+        reference: https://www.cs.columbia.edu/~hgs/infocom/2001/cfp2001.pdf
   2002:
     location: New York, New York, USA
     when:
@@ -224,7 +258,20 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: cfp
+        url: https://mailarchive.ietf.org/arch/msg/tcpimpl/Lhy7HMY63C4G2kfskGZv1XXMhAI/
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission
+        at: 2001-07-31
+        deliverable: paper
+        reference: https://mailarchive.ietf.org/arch/msg/tcpimpl/Lhy7HMY63C4G2kfskGZv1XXMhAI/
+      - milestone: notification
+        at: 2001-11-14
+        reference: https://mailarchive.ietf.org/arch/msg/tcpimpl/Lhy7HMY63C4G2kfskGZv1XXMhAI/
+      - milestone: camera-ready
+        at: 2001-12-20
+        reference: https://mailarchive.ietf.org/arch/msg/tcpimpl/Lhy7HMY63C4G2kfskGZv1XXMhAI/
   2003:
     location: San Francisco, California, USA
     when:
@@ -234,7 +281,25 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: cfp
+        url: https://mailarchive.ietf.org/arch/msg/tcpsat/m_1NX256ZKrm3-i79iqPKf1ibRU/
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission
+        at: 2002-07-10
+        deliverable: paper
+        reference: https://mailarchive.ietf.org/arch/msg/tcpsat/m_1NX256ZKrm3-i79iqPKf1ibRU/
+      - milestone: submission
+        at: 2002-09-30
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://mailarchive.ietf.org/arch/msg/tcpsat/m_1NX256ZKrm3-i79iqPKf1ibRU/
+      - milestone: notification
+        at: 2002-10-25
+        reference: https://mailarchive.ietf.org/arch/msg/tcpsat/m_1NX256ZKrm3-i79iqPKf1ibRU/
+      - milestone: camera-ready
+        at: 2002-12-19
+        reference: https://mailarchive.ietf.org/arch/msg/tcpsat/m_1NX256ZKrm3-i79iqPKf1ibRU/
   2004:
     location: Hong Kong
     when:
@@ -244,7 +309,20 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: cfp
+        url: https://mailarchive.ietf.org/arch/msg/tcpimpl/5NGdld2hulO5CiNBol4u7zWAcLc/
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission
+        at: 2003-07-01
+        deliverable: paper
+        reference: https://mailarchive.ietf.org/arch/msg/tcpimpl/5NGdld2hulO5CiNBol4u7zWAcLc/
+      - milestone: notification
+        at: 2003-10-30
+        reference: https://mailarchive.ietf.org/arch/msg/tcpimpl/5NGdld2hulO5CiNBol4u7zWAcLc/
+      - milestone: camera-ready
+        at: 2003-12-19
+        reference: https://mailarchive.ietf.org/arch/msg/tcpimpl/5NGdld2hulO5CiNBol4u7zWAcLc/
   2005:
     title: 24th Annual Joint Conference of the IEEE Communications Society on Computer Communications
     deadlines:
@@ -285,7 +363,20 @@ editions:
     links:
       - type: website
         url: https://mail.vldb.org/dblp/db/conf/infocom/index.html
+      - type: cfp
+        url: https://infocom06.ccaba.upc.edu/cfp2006.pdf#page=1
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission
+        at: 2005-07-06
+        deliverable: paper
+        reference: https://infocom06.ccaba.upc.edu/cfp2006.pdf#page=1
+      - milestone: notification
+        at: 2005-10-31
+        reference: https://infocom06.ccaba.upc.edu/cfp2006.pdf#page=1
+      - milestone: camera-ready
+        at: 2005-12-18
+        reference: https://infocom06.ccaba.upc.edu/cfp2006.pdf#page=1
   2007:
     location: Anchorage, Alaska, USA
     when:
@@ -303,7 +394,27 @@ editions:
     links:
       - type: website
         url: https://mail.vldb.org/dblp/db/conf/infocom/index.html
+      - type: cfp
+        url: https://infocom2008.ieee-infocom.org/
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2007-06-25T23:59:00-07:00
+        reference: https://infocom2008.ieee-infocom.org/
+      - milestone: submission
+        at: 2007-07-02T23:59:00-07:00
+        deliverable: paper
+        reference: https://infocom2008.ieee-infocom.org/
+      - milestone: notification
+        at: 2007-11-12
+        reference: https://infocom2008.ieee-infocom.org/
+      - milestone: camera-ready
+        at: 2008-01-15
+        reference: https://infocom2008.ieee-infocom.org/
+      - milestone: registration
+        at: 2008-03-16
+        tier: early
+        reference: https://infocom2008.ieee-infocom.org/
   2009:
     location: Rio de Janeiro, Brazil
     when:
@@ -312,7 +423,20 @@ editions:
     links:
       - type: website
         url: https://infocom2009.ieee-infocom.org/
+      - type: cfp
+        url: https://web.archive.org/web/20081012140508/http://www.ieee-infocom.org/2009/
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2008-08-22
+        reference: https://web.archive.org/web/20081012140508/http://www.ieee-infocom.org/2009/
+      - milestone: submission
+        at: 2008-08-29
+        deliverable: paper
+        reference: https://web.archive.org/web/20081012140508/http://www.ieee-infocom.org/2009/
+      - milestone: notification
+        at: 2008-12-22
+        reference: https://web.archive.org/web/20081012140508/http://www.ieee-infocom.org/2009/
   2010:
     location: San Diego, California, USA
     when:
@@ -321,7 +445,21 @@ editions:
     links:
       - type: website
         url: https://dblp.org/db/conf/infocom/index.html
+      - type: cfp
+        url: https://web.archive.org/web/20091113045925/http://www.ieee-infocom.org/2010/
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2009-07-24T23:59:00-07:00
+        deliverable: abstract
+        reference: https://web.archive.org/web/20091113045925/http://www.ieee-infocom.org/2010/
+      - milestone: submission
+        at: 2009-07-31T23:59:00-07:00
+        deliverable: paper
+        reference: https://web.archive.org/web/20091113045925/http://www.ieee-infocom.org/2010/
+      - milestone: notification
+        at: 2009-11-21
+        reference: https://web.archive.org/web/20091113045925/http://www.ieee-infocom.org/2010/
   2011:
     location: Shanghai, China
     when:
@@ -330,7 +468,21 @@ editions:
     links:
       - type: website
         url: https://infocom2011.ieee-infocom.org/
+      - type: cfp
+        url: https://web.archive.org/web/20100913063730/http://www.ieee-infocom.org/2011/
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2010-07-23T23:59:00-07:00
+        deliverable: abstract
+        reference: https://web.archive.org/web/20100913063730/http://www.ieee-infocom.org/2011/
+      - milestone: submission
+        at: 2010-07-30T23:59:00-07:00
+        deliverable: paper
+        reference: https://web.archive.org/web/20100913063730/http://www.ieee-infocom.org/2011/
+      - milestone: notification
+        at: 2010-11-21
+        reference: https://web.archive.org/web/20100913063730/http://www.ieee-infocom.org/2011/
   2012:
     location: Orlando, Florida, USA
     when:
@@ -339,7 +491,34 @@ editions:
     links:
       - type: website
         url: https://dblp.org/db/conf/infocom/index.html
+      - type: cfp
+        url: https://infocom2012.ieee-infocom.org/
+      - type: cfp
+        url: https://infocom2012.ieee-infocom.org/registration.html
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2011-07-22T20:59:00-07:00
+        deliverable: abstract
+        reference: https://infocom2012.ieee-infocom.org/
+      - milestone: submission
+        at: 2011-07-29T20:59:00-07:00
+        deliverable: paper
+        reference: https://infocom2012.ieee-infocom.org/
+      - milestone: notification
+        at: 2011-11-21
+        reference: https://infocom2012.ieee-infocom.org/
+      - milestone: camera-ready
+        at: 2012-01-15
+        reference: https://infocom2012.ieee-infocom.org/
+      - milestone: registration
+        at: 2012-01-15
+        label: Author registration
+        reference: https://infocom2012.ieee-infocom.org/registration.html
+      - milestone: registration
+        at: 2012-02-25
+        tier: early
+        reference: https://infocom2012.ieee-infocom.org/registration.html
   2013:
     location: Turin, Italy
     when:
@@ -357,7 +536,45 @@ editions:
     links:
       - type: website
         url: https://infocom2014.ieee-infocom.org/
+      - type: cfp
+        url: https://www.mail-archive.com/tccc@lists.cs.columbia.edu/msg06623.html
+      - type: cfp
+        url: https://web.archive.org/web/20140419060809/http://infocom2014.ieee-infocom.org/
+      - type: cfp
+        url: https://web.archive.org/web/20141210145516/http://infocom2014.ieee-infocom.org/Attendee_Reg_INFO.html
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2013-07-21T23:59:00-04:00
+        deliverable: abstract
+        reference: https://www.mail-archive.com/tccc@lists.cs.columbia.edu/msg06623.html
+      - milestone: submission
+        at: 2013-07-28T23:59:00-04:00
+        deliverable: paper
+        reference: https://www.mail-archive.com/tccc@lists.cs.columbia.edu/msg06623.html
+      - milestone: notification
+        at: 2013-11-25
+        reference: https://www.mail-archive.com/tccc@lists.cs.columbia.edu/msg06623.html
+      - milestone: camera-ready
+        at: 2014-01-15
+        reference: https://web.archive.org/web/20140419060809/http://infocom2014.ieee-infocom.org/
+      - milestone: submission
+        at: 2013-08-15
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://web.archive.org/web/20140419060809/http://infocom2014.ieee-infocom.org/
+      - milestone: submission
+        at: 2013-12-15
+        label: Posters and demos
+        reference: https://web.archive.org/web/20140419060809/http://infocom2014.ieee-infocom.org/
+      - milestone: registration
+        at: 2014-01-15
+        label: Author registration
+        reference: https://web.archive.org/web/20141210145516/http://infocom2014.ieee-infocom.org/Attendee_Reg_INFO.html
+      - milestone: registration
+        at: 2014-02-28
+        label: Poster and demo author registration
+        reference: https://web.archive.org/web/20141210145516/http://infocom2014.ieee-infocom.org/Attendee_Reg_INFO.html
   2015:
     location: Hong Kong
     when:
@@ -366,7 +583,21 @@ editions:
     links:
       - type: website
         url: https://infocom2015.ieee-infocom.org/
+      - type: cfp
+        url: https://infocom2015.ieee-infocom.org/sites/infocom2015.ieee-infocom.org/files/u38/INFOCOM%202015%20CFP.pdf#page=1
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2014-07-23T23:59:00-04:00
+        deliverable: abstract
+        reference: https://infocom2015.ieee-infocom.org/sites/infocom2015.ieee-infocom.org/files/u38/INFOCOM%202015%20CFP.pdf#page=1
+      - milestone: submission
+        at: 2014-07-30T23:59:00-04:00
+        deliverable: paper
+        reference: https://infocom2015.ieee-infocom.org/sites/infocom2015.ieee-infocom.org/files/u38/INFOCOM%202015%20CFP.pdf#page=1
+      - milestone: notification
+        at: 2014-11-17
+        reference: https://infocom2015.ieee-infocom.org/sites/infocom2015.ieee-infocom.org/files/u38/INFOCOM%202015%20CFP.pdf#page=1
   2016:
     location: San Francisco, California, USA
     when:
@@ -375,7 +606,37 @@ editions:
     links:
       - type: website
         url: https://infocom2016.ieee-infocom.org/
+      - type: cfp
+        url: https://infocom2016.ieee-infocom.org/content/final-camera-ready-paper-submission-main-conference.html
+      - type: cfp
+        url: https://infocom2016.ieee-infocom.org/attendees/registration.html
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2015-07-24T23:59:00-04:00
+        deliverable: abstract
+        reference: https://infocom2016.ieee-infocom.org/
+      - milestone: submission
+        at: 2015-07-31T23:59:00-04:00
+        deliverable: paper
+        reference: https://infocom2016.ieee-infocom.org/
+      - milestone: notification
+        at: 2015-11-27T23:59:00-04:00
+        reference: https://infocom2016.ieee-infocom.org/
+        previous:
+          - at: 2015-11-20T23:59:00-04:00
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2016-02-01
+        reference: https://infocom2016.ieee-infocom.org/content/final-camera-ready-paper-submission-main-conference.html
+      - milestone: registration
+        at: 2016-02-01
+        label: Author registration
+        reference: https://infocom2016.ieee-infocom.org/attendees/registration.html
+      - milestone: registration
+        at: 2016-03-24
+        tier: early
+        reference: https://infocom2016.ieee-infocom.org/attendees/registration.html
   2017:
     location: Atlanta, Georgia, USA
     when:
@@ -384,7 +645,41 @@ editions:
     links:
       - type: website
         url: https://infocom2017.ieee-infocom.org/
+      - type: cfp
+        url: https://infocom2017.ieee-infocom.org/authors/call-for-papers.html
+      - type: cfp
+        url: https://infocom2017.ieee-infocom.org/attendees/registration.html
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2016-07-22T23:59:00-04:00
+        deliverable: abstract
+        reference: https://infocom2017.ieee-infocom.org/authors/call-for-papers.html
+      - milestone: submission
+        at: 2016-07-29T23:59:00-04:00
+        deliverable: paper
+        reference: https://infocom2017.ieee-infocom.org/authors/call-for-papers.html
+      - milestone: notification
+        at: 2016-11-25T23:59:00-04:00
+        reference: https://infocom2017.ieee-infocom.org/authors/call-for-papers.html
+      - milestone: camera-ready
+        at: 2017-01-27
+        reference: https://infocom2017.ieee-infocom.org/
+        previous:
+          - at: 2017-01-20
+            reason: extended
+      - milestone: registration
+        at: 2017-01-20
+        label: Author registration
+        reference: https://infocom2017.ieee-infocom.org/attendees/registration.html
+      - milestone: registration
+        at: 2017-04-02
+        tier: early
+        reference: https://infocom2017.ieee-infocom.org/attendees/registration.html
+      - milestone: registration
+        at: 2017-04-10
+        label: Poster and demo author registration
+        reference: https://infocom2017.ieee-infocom.org/attendees/registration.html
   2018:
     location: Honolulu, Hawaii, USA
     when:
@@ -398,6 +693,10 @@ editions:
         label: Technical program committee
       - type: cfp
         url: https://infocom2018.ieee-infocom.org/authors/call-papers-main-conference.html
+      - type: cfp
+        url: https://infocom2018.ieee-infocom.org/authors/final-camera-ready-paper-submission-main-conference.html
+      - type: cfp
+        url: https://infocom2018.ieee-infocom.org/registration/policies-and-procedures.html
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -883,6 +1182,20 @@ editions:
       - milestone: notification
         at: 2017-11-27T23:59:00-04:00
         reference: https://infocom2018.ieee-infocom.org/authors/call-papers-main-conference.html
+      - milestone: camera-ready
+        at: 2018-01-15T17:00:00-05:00
+        reference: https://infocom2018.ieee-infocom.org/authors/final-camera-ready-paper-submission-main-conference.html
+        previous:
+          - at: 2018-01-05
+            reason: extended
+      - milestone: registration
+        at: 2018-01-10
+        label: Author registration
+        reference: https://infocom2018.ieee-infocom.org/registration/policies-and-procedures.html
+      - milestone: registration
+        at: 2018-03-26
+        label: Poster and demo author registration
+        reference: https://infocom2018.ieee-infocom.org/registration/policies-and-procedures.html
   2019:
     location: Paris, France
     when:
@@ -899,6 +1212,8 @@ editions:
       - type: website
         url: https://infocom2019.ieee-infocom.org/chairs-messages.html
         label: Technical program chairs’ report
+      - type: cfp
+        url: https://infocom2019.ieee-infocom.org/guidelines-final-paper-submission-technical-papers-main-conference.html
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -1365,9 +1680,12 @@ editions:
         - name: Marco Zuniga
     deadlines:
       - milestone: submission-registration
-        at: 2018-07-24T23:59:00-04:00
+        at: 2018-07-31T23:59:00-04:00
         reference: https://infocom2019.ieee-infocom.org/call-papers-main-conference.html
         deliverable: abstract
+        previous:
+          - at: 2018-07-24T23:59:00-04:00
+            reason: extended
       - milestone: submission
         at: 2018-07-31T23:59:00-04:00
         reference: https://infocom2019.ieee-infocom.org/call-papers-main-conference.html
@@ -1375,6 +1693,9 @@ editions:
       - milestone: notification
         at: 2018-11-30T23:59:00-04:00
         reference: https://infocom2019.ieee-infocom.org/call-papers-main-conference.html
+      - milestone: camera-ready
+        at: 2019-01-18T17:00:00-05:00
+        reference: https://infocom2019.ieee-infocom.org/guidelines-final-paper-submission-technical-papers-main-conference.html
     counts:
       submissions:
         overall:
@@ -1388,7 +1709,36 @@ editions:
     links:
       - type: website
         url: https://dblp.org/db/conf/infocom/index.html
+      - type: cfp
+        url: https://infocom2020.ieee-infocom.org/call-papers-main-conference.html
+      - type: cfp
+        url: https://infocom2020.ieee-infocom.org/final-paper-submission-instructions-main-conference.html
+      - type: cfp
+        url: https://infocom2020.ieee-infocom.org/registration/important-information-authors.html
     title: IEEE International Conference on Computer Communications
+    deadlines:
+      - milestone: submission-registration
+        at: 2019-07-24T23:59:00-04:00
+        deliverable: abstract
+        reference: https://infocom2020.ieee-infocom.org/call-papers-main-conference.html
+      - milestone: submission
+        at: 2019-07-31T23:59:00-04:00
+        deliverable: paper
+        reference: https://infocom2020.ieee-infocom.org/call-papers-main-conference.html
+      - milestone: notification
+        at: 2019-12-14
+        reference: https://infocom2020.ieee-infocom.org/call-papers-main-conference.html
+      - milestone: camera-ready
+        at: 2020-01-17T17:00:00-05:00
+        reference: https://infocom2020.ieee-infocom.org/final-paper-submission-instructions-main-conference.html
+      - milestone: registration
+        at: 2020-01-17
+        label: Author registration
+        reference: https://infocom2020.ieee-infocom.org/registration/important-information-authors.html
+      - milestone: registration
+        at: 2020-04-13
+        label: Poster and demo author registration
+        reference: https://infocom2020.ieee-infocom.org/registration/important-information-authors.html
   2021:
     location: Online
     when:
@@ -1402,6 +1752,10 @@ editions:
         label: Technical program committee
       - type: cfp
         url: https://infocom2021.ieee-infocom.org/authors/call-papers-main-conference.html
+      - type: cfp
+        url: https://infocom2021.ieee-infocom.org/authors/final-paper-submission-instructions-main-conference.html
+      - type: cfp
+        url: https://infocom2021.ieee-infocom.org/registration/registration-fees.html
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -1901,6 +2255,13 @@ editions:
       - milestone: notification
         at: 2020-12-04
         reference: https://infocom2021.ieee-infocom.org/authors/call-papers-main-conference.html
+      - milestone: camera-ready
+        at: 2021-01-15T17:00:00-05:00
+        reference: https://infocom2021.ieee-infocom.org/authors/final-paper-submission-instructions-main-conference.html
+      - milestone: registration
+        at: 2021-01-15
+        label: Author registration
+        reference: https://infocom2021.ieee-infocom.org/registration/registration-fees.html
   2022:
     location: Online
     when:
@@ -1914,6 +2275,10 @@ editions:
         label: Technical program committee
       - type: cfp
         url: https://infocom2022.ieee-infocom.org/authors/call-papers-main-conference.html
+      - type: cfp
+        url: https://infocom2022.ieee-infocom.org/authors/final-paper-submission-instructions-main-conference.html
+      - type: cfp
+        url: https://infocom2022.ieee-infocom.org/registration/important-information-authors.html
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -2390,6 +2755,17 @@ editions:
       - milestone: notification
         at: 2021-12-03
         reference: https://infocom2022.ieee-infocom.org/authors/call-papers-main-conference.html
+      - milestone: camera-ready
+        at: 2022-01-14T23:59:00-05:00
+        reference: https://infocom2022.ieee-infocom.org/authors/final-paper-submission-instructions-main-conference.html
+      - milestone: registration
+        at: 2022-01-07
+        label: Author registration
+        reference: https://infocom2022.ieee-infocom.org/registration/important-information-authors.html
+      - milestone: registration
+        at: 2022-03-07
+        label: Poster and demo author registration
+        reference: https://infocom2022.ieee-infocom.org/registration/important-information-authors.html
   2023:
     location: Hoboken, New Jersey, USA
     when:
@@ -2884,6 +3260,18 @@ editions:
       - milestone: notification
         at: 2022-12-02
         reference: https://infocom2023.ieee-infocom.org/authors/call-papers-main-conference
+      - milestone: camera-ready
+        at: 2023-01-13T23:59:00-05:00
+        reference: https://infocom2023.ieee-infocom.org/
+      - milestone: submission
+        at: 2023-04-10T23:59:00-04:00
+        deliverable: video
+        label: Virtual presentations
+        reference: https://infocom2023.ieee-infocom.org/
+      - milestone: submission
+        at: 2023-05-09T23:59:00-04:00
+        label: Presentation slides
+        reference: https://infocom2023.ieee-infocom.org/
     counts:
       submissions:
         overall:
@@ -2905,6 +3293,8 @@ editions:
       - type: website
         url: https://infocom2024.ieee-infocom.org/program/chairs-messages
         label: Technical program chairs’ report
+      - type: cfp
+        url: https://infocom2024.ieee-infocom.org/registration
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -3418,6 +3808,13 @@ editions:
       - milestone: notification
         at: 2023-12-01
         reference: https://infocom2024.ieee-infocom.org/authors/call-papers-main-conference
+      - milestone: camera-ready
+        at: 2024-01-12T23:59:00-05:00
+        reference: https://infocom2024.ieee-infocom.org/
+      - milestone: registration
+        at: 2024-01-15
+        label: Author registration
+        reference: https://infocom2024.ieee-infocom.org/registration
     counts:
       submissions:
         overall:
@@ -3439,6 +3836,8 @@ editions:
       - type: website
         url: https://infocom2025.ieee-infocom.org/program/chairs-messages
         label: Technical program chairs’ report
+      - type: cfp
+        url: https://infocom2025.ieee-infocom.org/registration
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -3917,6 +4316,17 @@ editions:
       - milestone: notification
         at: 2024-12-06
         reference: https://infocom2025.ieee-infocom.org/authors/call-papers-main-conference
+      - milestone: camera-ready
+        at: 2025-01-10T23:59:00-05:00
+        reference: https://infocom2025.ieee-infocom.org/
+      - milestone: registration
+        at: 2025-01-10
+        label: Author registration
+        reference: https://infocom2025.ieee-infocom.org/registration
+      - milestone: registration
+        at: 2025-03-01
+        label: Poster and demo author registration
+        reference: https://infocom2025.ieee-infocom.org/registration
     counts:
       submissions:
         overall:
@@ -3932,19 +4342,33 @@ editions:
         url: https://infocom2026.ieee-infocom.org/
       - type: cfp
         url: https://infocom2026.ieee-infocom.org/authors
+      - type: cfp
+        url: https://infocom2026.ieee-infocom.org/call-papers
+      - type: cfp
+        url: https://infocom2026.ieee-infocom.org/final-paper-submission-guidelines-main-conference
+      - type: source
+        url: https://infocom2026.ieee-infocom.org/registration
+        label: Registration deadlines
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
-        at: 2025-07-24
-        reference: https://infocom2026.ieee-infocom.org/authors
+        at: 2025-07-24T23:59:00-12:00
+        reference: https://infocom2026.ieee-infocom.org/call-papers
         deliverable: abstract
       - milestone: submission
-        at: 2025-07-31
-        reference: https://infocom2026.ieee-infocom.org/authors
+        at: 2025-07-31T23:59:00-12:00
+        reference: https://infocom2026.ieee-infocom.org/call-papers
         deliverable: paper
       - milestone: notification
         at: 2025-12-08
         reference: https://infocom2026.ieee-infocom.org/authors
+      - milestone: camera-ready
+        at: 2026-01-09T23:59:00-05:00
+        reference: https://infocom2026.ieee-infocom.org/final-paper-submission-guidelines-main-conference
+      - milestone: registration
+        at: 2026-04-17
+        tier: early
+        reference: https://infocom2026.ieee-infocom.org/registration
   2027:
     location: Honolulu, Hawaii, USA
     when:
@@ -3955,15 +4379,17 @@ editions:
         url: https://infocom2027.ieee-infocom.org/
       - type: cfp
         url: https://infocom2027.ieee-infocom.org/authors
+      - type: cfp
+        url: https://infocom2027.ieee-infocom.org/call-papers
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
-        at: 2026-07-24
-        reference: https://infocom2027.ieee-infocom.org/authors
+        at: 2026-07-24T23:59:00-12:00
+        reference: https://infocom2027.ieee-infocom.org/call-papers
         deliverable: abstract
       - milestone: submission
-        at: 2026-07-31
-        reference: https://infocom2027.ieee-infocom.org/authors
+        at: 2026-07-31T23:59:00-12:00
+        reference: https://infocom2027.ieee-infocom.org/call-papers
         deliverable: paper
       - milestone: notification
         at: 2026-10-09

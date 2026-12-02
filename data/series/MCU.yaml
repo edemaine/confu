@@ -21,10 +21,17 @@ editions:
       - type: website
         url: https://dblp.org/db/conf/mcu/index.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://www.ifip.org/images/stories/ifip/public/Newsletter/1983to2003/1997-sep.pdf#page=12
     title: 2nd International Conference on Machines, Computations and Universality
     when:
       start: 1998-03-23
       end: 1998-03-27
+    deadlines:
+      - milestone: submission
+        at: 1997-09-30
+        deliverable: paper
+        reference: https://www.ifip.org/images/stories/ifip/public/Newsletter/1983to2003/1997-sep.pdf#page=12
   2001:
     location: Chișinău, Moldova
     when:
@@ -33,7 +40,23 @@ editions:
     links:
       - type: website
         url: https://www-old.sigmod.org/publications/dblp/db/conf/mcu/index.html
+      - type: cfp
+        url: https://categories.org.au/archives/list/categories-list%40categories.org.au/thread/7VO43WJ5DY6OWBNUZETTDAWGXZ2WE5FI/
     title: 3rd International Conference on Machines, Computations and Universality
+    deadlines:
+      - milestone: submission
+        at: 2000-12-15
+        deliverable: paper
+        reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/thread/7VO43WJ5DY6OWBNUZETTDAWGXZ2WE5FI/
+        previous:
+          - at: 2000-12-01
+            reason: extended
+      - milestone: notification
+        at: 2001-02-01
+        reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/thread/7VO43WJ5DY6OWBNUZETTDAWGXZ2WE5FI/
+      - milestone: camera-ready
+        at: 2001-02-15
+        reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/thread/7VO43WJ5DY6OWBNUZETTDAWGXZ2WE5FI/
   2004:
     location: Saint Petersburg, Russia
     when:
@@ -52,11 +75,17 @@ editions:
       - milestone: registration
         at: 2007-07-31
         tier: early
+      - milestone: submission
+        at: 2007-03-04
+        deliverable: paper
+        reference: https://www.illc.uva.nl/NewsandEvents/Archives/2007/
     links:
       - type: website
         url: http://www.univ-orleans.fr/lifo/Manifestations/MCU07/
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-540-74593-8
+      - type: cfp
+        url: https://www.illc.uva.nl/NewsandEvents/Archives/2007/
     fees:
       registration:
         currency: EUR
@@ -82,7 +111,23 @@ editions:
     links:
       - type: website
         url: https://arxiv.org/abs/1309.0094
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2013/03/dmanet-submission-deadline-extension_28.html
     title: 6th International Conference on Machines, Computations and Universality
+    deadlines:
+      - milestone: submission
+        at: 2013-04-14
+        deliverable: abstract
+        reference: https://dmatheorynet.blogspot.com/2013/03/dmanet-submission-deadline-extension_28.html
+        previous:
+          - at: 2013-03-31
+            reason: extended
+      - milestone: notification
+        at: 2013-05-17
+        reference: https://dmatheorynet.blogspot.com/2013/03/dmanet-submission-deadline-extension_28.html
+      - milestone: camera-ready
+        at: 2013-06-14
+        reference: https://dmatheorynet.blogspot.com/2013/03/dmanet-submission-deadline-extension_28.html
   2015:
     location: Famagusta, Cyprus
     when:
@@ -91,6 +136,8 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-319-23111-2
+      - type: cfp
+        url: https://mcu2015.emu.edu.tr/en/call-for-papers
     title: 7th International Conference on Machines, Computations and Universality
     counts:
       submissions:
@@ -121,6 +168,17 @@ editions:
         - name: Klaus Sutner
         - name: György Vaszil
         - name: Sergey Verlan
+    deadlines:
+      - milestone: submission
+        at: 2015-03-26
+        deliverable: paper
+        reference: https://mcu2015.emu.edu.tr/en/call-for-papers
+      - milestone: notification
+        at: 2015-05-27
+        reference: https://mcu2015.emu.edu.tr/en/call-for-papers
+      - milestone: camera-ready
+        at: 2015-06-20
+        reference: https://mcu2015.emu.edu.tr/en/call-for-papers
   2018:
     location: Fontainebleau, France
     when:
@@ -129,6 +187,11 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-319-92402-1
+      - type: source
+        url: https://ucnc2018.lacl.fr/registration/
+        label: Registration deadlines
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2018/02/dmanet-machines-computations-and.html?m=0
     title: 8th International Conference on Machines, Computations and Universality
     counts:
       submissions:
@@ -166,6 +229,25 @@ editions:
         - name: Maurice Margenstern
         - name: Kenichi Morita
         - name: Arto Salomaa
+    deadlines:
+      - milestone: registration
+        at: 2018-05-24
+        tier: early
+        reference: https://ucnc2018.lacl.fr/registration/
+      - milestone: submission-registration
+        at: 2018-02-16
+        deliverable: abstract
+        reference: https://dmatheorynet.blogspot.com/2018/02/dmanet-machines-computations-and.html?m=0
+      - milestone: submission
+        at: 2018-02-19
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2018/02/dmanet-machines-computations-and.html?m=0
+      - milestone: notification
+        at: 2018-03-27
+        reference: https://dmatheorynet.blogspot.com/2018/02/dmanet-machines-computations-and.html?m=0
+      - milestone: camera-ready
+        at: 2018-04-09
+        reference: https://dmatheorynet.blogspot.com/2018/02/dmanet-machines-computations-and.html?m=0
   2022:
     location: Debrecen, Hungary
     when:
@@ -176,6 +258,8 @@ editions:
         url: https://erikdemaine.org/papers/DCL_MCU2022/
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-031-13502-6
+      - type: cfp
+        url: https://konferencia.unideb.hu/sites/default/files/upload_documents/cfp-mcu2022-2nd-ext.pdf#page=1
     title: 9th International Conference on Machines, Computations and Universality
     counts:
       submissions:
@@ -205,6 +289,20 @@ editions:
         - name: Kumbakonam Govindarajan
         - name: György Vaszil
         - name: Sergey Verlan
+    deadlines:
+      - milestone: submission
+        at: 2022-05-08
+        deliverable: paper
+        reference: https://konferencia.unideb.hu/sites/default/files/upload_documents/cfp-mcu2022-2nd-ext.pdf#page=1
+        previous:
+          - at: 2022-04-24
+            reason: extended
+      - milestone: notification
+        at: 2022-05-23
+        reference: https://konferencia.unideb.hu/sites/default/files/upload_documents/cfp-mcu2022-2nd-ext.pdf#page=1
+      - milestone: camera-ready
+        at: 2022-06-05
+        reference: https://konferencia.unideb.hu/sites/default/files/upload_documents/cfp-mcu2022-2nd-ext.pdf#page=1
   2024:
     location: Nice, France
     when:
@@ -213,6 +311,8 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-031-81202-6
+      - type: cfp
+        url: https://easychair.org/cfp/MCU-2024
     title: 10th International Conference on Machines, Computations and Universality
     counts:
       submissions:
@@ -247,6 +347,17 @@ editions:
         - name: Agustín Riscos-Núnez
         - name: György Vaszil
         - name: Serghei Verlan
+    deadlines:
+      - milestone: submission
+        at: 2024-04-17
+        deliverable: paper
+        reference: https://easychair.org/cfp/MCU-2024
+      - milestone: notification
+        at: 2024-05-14
+        reference: https://easychair.org/cfp/MCU-2024
+      - milestone: camera-ready
+        at: 2024-05-20
+        reference: https://easychair.org/cfp/MCU-2024
   2026:
     location: Trier, Germany
     when:

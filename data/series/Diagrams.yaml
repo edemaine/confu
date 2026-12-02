@@ -16,6 +16,10 @@ editions:
       - milestone: registration
         at: 2000-07-31
         tier: early
+      - milestone: submission
+        at: 2000-04-17
+        deliverable: poster
+        reference: https://www.cl.cam.ac.uk/events/diag2000/dates.html
     when:
       start: 2000-09-01
       end: 2000-09-03
@@ -26,6 +30,9 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: source
+        url: https://www.cl.cam.ac.uk/events/diag2000/dates.html
+        label: Important dates
     title: 1st International Conference on the Theory and Application of Diagrams
   2002:
     location: Pine Mountain, Georgia, USA
@@ -38,6 +45,8 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: cfp
+        url: https://people.cs.kuleuven.be/~dirk.craeynest/ada-belgium/events/02/020418-diagrams.html
     title: 2nd International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -92,6 +101,25 @@ editions:
         acceptedAs:
           long-paper: 21
           poster: 19
+    deadlines:
+      - milestone: submission-registration
+        at: 2001-11-02
+        deliverable: abstract
+        reference: https://people.cs.kuleuven.be/~dirk.craeynest/ada-belgium/events/02/020418-diagrams.html
+      - milestone: submission
+        at: 2001-11-16
+        deliverable: paper
+        reference: https://people.cs.kuleuven.be/~dirk.craeynest/ada-belgium/events/02/020418-diagrams.html
+      - milestone: notification
+        at: 2002-01-11
+        reference: https://people.cs.kuleuven.be/~dirk.craeynest/ada-belgium/events/02/020418-diagrams.html
+      - milestone: camera-ready
+        at: 2002-01-25
+        reference: https://people.cs.kuleuven.be/~dirk.craeynest/ada-belgium/events/02/020418-diagrams.html
+      - milestone: registration
+        at: 2002-03-01
+        tier: early
+        reference: https://people.cs.kuleuven.be/~dirk.craeynest/ada-belgium/events/02/020418-diagrams.html
   2004:
     location: Cambridge, England, UK
     when:
@@ -103,6 +131,8 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: cfp
+        url: https://listser1000v.linguistlist.org/issues/14/14-2402.html
     title: 3rd International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -148,6 +178,41 @@ editions:
       organizing:
         - name: Alan Blackwell
         - name: Mateja Jamnik
+    deadlines:
+      - milestone: submission-registration
+        at: 2003-09-12
+        reference: https://listser1000v.linguistlist.org/issues/14/14-2402.html
+        previous:
+          - at: 2003-09-05
+            reason: extended
+      - milestone: submission
+        at: 2003-09-26
+        deliverable: paper
+        reference: https://listser1000v.linguistlist.org/issues/14/14-2402.html
+      - milestone: submission
+        at: 2003-09-26
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://listser1000v.linguistlist.org/issues/14/14-2402.html
+      - milestone: submission
+        at: 2003-11-12
+        deliverable: poster
+        reference: https://listser1000v.linguistlist.org/issues/14/14-2402.html
+      - milestone: notification
+        at: 2003-11-16
+        reference: https://listser1000v.linguistlist.org/issues/14/14-2402.html
+      - milestone: notification
+        at: 2003-11-16
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://listser1000v.linguistlist.org/issues/14/14-2402.html
+      - milestone: notification
+        at: 2003-11-23
+        deliverable: poster
+        reference: https://listser1000v.linguistlist.org/issues/14/14-2402.html
+      - milestone: camera-ready
+        at: 2003-12-15
+        reference: https://listser1000v.linguistlist.org/issues/14/14-2402.html
   2006:
     location: Stanford, California, USA
     when:
@@ -159,6 +224,9 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: source
+        url: https://diagrams-conference.org/2006/dates.shtml
+        label: Important dates
     title: 4th International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -205,6 +273,43 @@ editions:
         - name: Barbara Tversky
       organizing:
         - name: Dave Barker-Plummer
+    deadlines:
+      - milestone: submission-registration
+        at: 2006-01-04
+        reference: https://diagrams-conference.org/2006/dates.shtml
+      - milestone: submission
+        at: 2006-01-20
+        deliverable: paper
+        reference: https://diagrams-conference.org/2006/dates.shtml
+      - milestone: submission
+        at: 2006-01-20
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2006/dates.shtml
+      - milestone: submission
+        at: 2006-01-27
+        deliverable: abstract
+        label: Abstracts and posters
+        reference: https://diagrams-conference.org/2006/dates.shtml
+      - milestone: notification
+        at: 2006-02-24
+        reference: https://diagrams-conference.org/2006/dates.shtml
+      - milestone: notification
+        at: 2006-02-24
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2006/dates.shtml
+      - milestone: notification
+        at: 2006-03-03
+        label: Abstracts and posters
+        reference: https://diagrams-conference.org/2006/dates.shtml
+      - milestone: camera-ready
+        at: 2006-03-24
+        reference: https://diagrams-conference.org/2006/dates.shtml
+      - milestone: registration
+        at: 2006-05-14
+        tier: early
+        reference: https://diagrams-conference.org/2006/dates.shtml
   2008:
     location: Herrsching am Ammersee, Germany
     when:
@@ -216,6 +321,9 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: source
+        url: https://diagrams-conference.org/2008/important_dates.php
+        label: Important dates
     title: 5th International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -279,6 +387,43 @@ editions:
         acceptedAs:
           long-paper: 19
           short-paper: 6
+    deadlines:
+      - milestone: submission-registration
+        at: 2008-03-20
+        deliverable: abstract
+        reference: https://diagrams-conference.org/2008/important_dates.php
+      - milestone: submission
+        at: 2008-04-01
+        deliverable: paper
+        reference: https://diagrams-conference.org/2008/important_dates.php
+      - milestone: submission
+        at: 2008-04-01
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2008/important_dates.php
+      - milestone: submission
+        at: 2008-04-11
+        deliverable: poster
+        reference: https://diagrams-conference.org/2008/important_dates.php
+      - milestone: notification
+        at: 2008-05-16
+        reference: https://diagrams-conference.org/2008/important_dates.php
+      - milestone: notification
+        at: 2008-05-16
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2008/important_dates.php
+      - milestone: notification
+        at: 2008-05-23
+        deliverable: poster
+        reference: https://diagrams-conference.org/2008/important_dates.php
+      - milestone: camera-ready
+        at: 2008-06-13
+        reference: https://diagrams-conference.org/2008/important_dates.php
+      - milestone: registration
+        at: 2008-07-27
+        tier: early
+        reference: https://diagrams-conference.org/2008/important_dates.php
   2010:
     location: Portland, Oregon, USA
     when:
@@ -290,6 +435,9 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: source
+        url: https://diagrams-conference.org/2010/content/important-dates.html
+        label: Important dates
     title: 6th International Conference on the Theory and Application of Diagrams
     committees:
       organizing:
@@ -301,6 +449,61 @@ editions:
         acceptedAs:
           long-paper: 14
           short-paper: 8
+    deadlines:
+      - milestone: submission-registration
+        at: 2010-01-08
+        deliverable: abstract
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: submission
+        at: 2010-01-25
+        deliverable: paper
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: submission
+        at: 2010-01-25
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: submission
+        at: 2010-01-25
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: submission
+        at: 2010-02-01
+        deliverable: poster
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: notification
+        at: 2010-02-08
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: notification
+        at: 2010-03-01
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: notification
+        at: 2010-03-01
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: notification
+        at: 2010-03-08
+        deliverable: poster
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: camera-ready
+        at: 2010-03-29
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: submission
+        at: 2010-04-05
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: notification
+        at: 2010-04-19
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
+      - milestone: camera-ready
+        at: 2010-05-30
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2010/content/important-dates.html
   2012:
     location: Canterbury, England, UK
     when:
@@ -403,6 +606,38 @@ editions:
         at: 2012-06-20
         reference: https://diagrams-conference.org/2012/content/important-dates.html
         tier: regular
+      - milestone: submission
+        at: 2011-11-24
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2012/content/important-dates.html
+      - milestone: notification
+        at: 2011-12-13
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2012/content/important-dates.html
+      - milestone: submission
+        at: 2011-12-17
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2012/content/important-dates.html
+      - milestone: notification
+        at: 2012-02-06
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2012/content/important-dates.html
+      - milestone: submission
+        at: 2012-03-29
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2012/content/important-dates.html
+      - milestone: notification
+        at: 2012-04-19
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2012/content/important-dates.html
+      - milestone: camera-ready
+        at: 2012-05-03
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2012/content/important-dates.html
   2014:
     location: Melbourne, Victoria, Australia
     when:
@@ -414,6 +649,9 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: source
+        url: https://diagrams-conference.org/2014/important-dates
+        label: Important dates
     title: 8th International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -429,6 +667,29 @@ editions:
           long-paper: 15
           short-paper: 9
           poster: 9
+    deadlines:
+      - milestone: submission
+        at: 2013-11-22
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2014/important-dates
+      - milestone: submission
+        at: 2014-01-06
+        deliverable: paper
+        reference: https://diagrams-conference.org/2014/important-dates
+      - milestone: submission
+        at: 2014-01-10
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2014/important-dates
+      - milestone: submission
+        at: 2014-04-18
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2014/important-dates
+      - milestone: registration
+        at: 2014-05-29
+        tier: early
+        reference: https://diagrams-conference.org/2014/important-dates
   2016:
     location: Philadelphia, Pennsylvania, USA
     when:
@@ -440,6 +701,9 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: source
+        url: https://diagrams-conference.org/2016/important-dates.html
+        label: Important dates
     title: 9th International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -494,6 +758,40 @@ editions:
           poster: 11
         overall:
           submitted: 48
+    deadlines:
+      - milestone: submission-registration
+        at: 2016-01-18
+        deliverable: abstract
+        reference: https://diagrams-conference.org/2016/important-dates.html
+      - milestone: submission
+        at: 2016-01-25
+        deliverable: paper
+        reference: https://diagrams-conference.org/2016/important-dates.html
+      - milestone: submission
+        at: 2016-01-18
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2016/important-dates.html
+      - milestone: submission
+        at: 2016-01-18
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2016/important-dates.html
+      - milestone: notification
+        at: 2016-02-26
+        label: First review notification
+        reference: https://diagrams-conference.org/2016/important-dates.html
+      - milestone: notification
+        at: 2016-03-14
+        reference: https://diagrams-conference.org/2016/important-dates.html
+      - milestone: submission
+        at: 2016-03-21
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2016/important-dates.html
+      - milestone: registration
+        at: 2016-05-31
+        tier: early
+        reference: https://diagrams-conference.org/2016/important-dates.html
   2018:
     location: Edinburgh, Scotland, UK
     when:
@@ -628,6 +926,8 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: cfp
+        url: https://diagrams-conference.org/2020/2020/index.html@p=25.html
     title: 11th International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -700,6 +1000,43 @@ editions:
           non-archival-abstract: 8
         overall:
           submitted: 91
+    deadlines:
+      - milestone: submission-registration
+        at: 2020-02-07
+        deliverable: abstract
+        reference: https://diagrams-conference.org/2020/2020/index.html@p=25.html
+        previous:
+          - at: 2020-01-24
+            reason: extended
+      - milestone: submission
+        at: 2020-02-14
+        deliverable: paper
+        reference: https://diagrams-conference.org/2020/2020/index.html@p=25.html
+        previous:
+          - at: 2020-01-31
+            reason: extended
+      - milestone: submission
+        at: 2020-02-14
+        deliverable: abstract
+        label: Abstracts and posters
+        reference: https://diagrams-conference.org/2020/2020/index.html@p=25.html
+        previous:
+          - at: 2020-02-07
+            reason: extended
+      - milestone: submission
+        at: 2020-04-19
+        deliverable: rebuttal
+        reference: https://diagrams-conference.org/2020/2020/index.html@p=25.html
+      - milestone: notification
+        at: 2020-04-27
+        reference: https://diagrams-conference.org/2020/2020/index.html@p=25.html
+      - milestone: camera-ready
+        at: 2020-05-15
+        reference: https://diagrams-conference.org/2020/2020/index.html@p=25.html
+      - milestone: submission
+        at: 2020-06-19
+        deliverable: video
+        reference: https://diagrams-conference.org/2020/2020/index.html@p=25.html
   2021:
     location: Online
     when:
@@ -711,6 +1048,8 @@ editions:
       - type: website
         url: https://diagrams-conference.org/previous-conferences/
         label: Series history
+      - type: cfp
+        url: https://diagrams-conference.org/2021/2021/index.html@p=25.html
     title: 12th International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -796,6 +1135,64 @@ editions:
           submitted: 94
         notes:
           - Six poster presentations were non-archival.
+    deadlines:
+      - milestone: submission-registration
+        at: 2021-04-14
+        deliverable: abstract
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+        previous:
+          - at: 2021-04-01
+            reason: extended
+      - milestone: submission
+        at: 2021-04-21
+        deliverable: paper
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+        previous:
+          - at: 2021-04-08
+            reason: extended
+      - milestone: submission
+        at: 2021-04-21
+        deliverable: abstract
+        label: Abstracts and posters
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+        previous:
+          - at: 2021-04-15
+            reason: extended
+      - milestone: submission
+        at: 2021-06-07
+        deliverable: rebuttal
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+      - milestone: notification
+        at: 2021-06-16
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+      - milestone: camera-ready
+        at: 2021-07-05
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+      - milestone: submission
+        at: 2021-04-30
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+      - milestone: notification
+        at: 2021-06-16
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+      - milestone: submission
+        at: 2021-06-21
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+      - milestone: notification
+        at: 2021-07-19
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+      - milestone: camera-ready
+        at: 2021-08-09
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
+      - milestone: registration
+        at: 2021-09-23
+        reference: https://diagrams-conference.org/2021/2021/index.html@p=25.html
   2022:
     location: Rome, Italy
     when:
@@ -809,6 +1206,8 @@ editions:
         label: Series history
       - type: cfp
         url: https://www.infovis.org/archives/list/infovis%40infovis.org/2022/4/?page=2
+      - type: cfp
+        url: https://diagrams-conference.org/2022/index.html@p=25.html
     title: 13th International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -885,9 +1284,58 @@ editions:
         at: 2022-03-31
         reference: https://www.infovis.org/archives/list/infovis%40infovis.org/2022/4/?page=2
         deliverable: abstract
+        previous:
+          - at: 2022-03-17
+            reason: extended
       - milestone: submission
         at: 2022-04-07
         reference: https://www.infovis.org/archives/list/infovis%40infovis.org/2022/4/?page=2
+        previous:
+          - at: 2022-03-24
+            reason: extended
+      - milestone: submission
+        at: 2022-04-07
+        deliverable: abstract
+        label: Abstracts and posters
+        reference: https://diagrams-conference.org/2022/index.html@p=25.html
+        previous:
+          - at: 2022-03-31
+            reason: extended
+      - milestone: submission
+        at: 2022-05-23
+        deliverable: rebuttal
+        reference: https://diagrams-conference.org/2022/index.html@p=25.html
+      - milestone: notification
+        at: 2022-05-31
+        reference: https://diagrams-conference.org/2022/index.html@p=25.html
+      - milestone: camera-ready
+        at: 2022-06-20
+        reference: https://diagrams-conference.org/2022/index.html@p=25.html
+      - milestone: submission
+        at: 2022-03-06
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2022/index.html@p=25.html
+      - milestone: notification
+        at: 2022-03-13
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2022/index.html@p=25.html
+      - milestone: submission
+        at: 2022-06-21
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2022/index.html@p=25.html
+        previous:
+          - at: 2022-06-06
+            reason: extended
+      - milestone: notification
+        at: 2022-07-18
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2022/index.html@p=25.html
+      - milestone: camera-ready
+        at: 2022-08-11
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2022/index.html@p=25.html
   2024:
     location: Münster, Germany
     when:
@@ -1007,6 +1455,38 @@ editions:
       - milestone: camera-ready
         at: 2024-06-21
         reference: https://diagrams-conference.org/2024/dates/
+      - milestone: submission
+        at: 2024-05-24
+        deliverable: rebuttal
+        reference: https://diagrams-conference.org/2024/dates/
+      - milestone: submission
+        at: 2024-03-01
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2024/dates/
+      - milestone: notification
+        at: 2024-03-15
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2024/dates/
+      - milestone: submission
+        at: 2024-04-01
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2024/dates/
+      - milestone: notification
+        at: 2024-04-15
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2024/dates/
+      - milestone: submission
+        at: 2024-05-31
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2024/dates/
+      - milestone: notification
+        at: 2024-06-21
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2024/dates/
   2026:
     location: Tallinn, Estonia
     when:
@@ -1052,6 +1532,38 @@ editions:
         reference: https://diagrams-conference.org/2026/dates/
       - milestone: camera-ready
         at: 2026-05-24
+        reference: https://diagrams-conference.org/2026/dates/
+      - milestone: submission
+        at: 2026-05-03
+        deliverable: rebuttal
+        reference: https://diagrams-conference.org/2026/dates/
+      - milestone: submission
+        at: 2026-04-15
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2026/dates/
+      - milestone: notification
+        at: 2026-04-30
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://diagrams-conference.org/2026/dates/
+      - milestone: submission
+        at: 2026-04-15
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2026/dates/
+      - milestone: notification
+        at: 2026-04-30
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://diagrams-conference.org/2026/dates/
+      - milestone: submission
+        at: 2026-05-15
+        label: Graduate Symposium
+        reference: https://diagrams-conference.org/2026/dates/
+      - milestone: notification
+        at: 2026-05-29
+        label: Graduate Symposium
         reference: https://diagrams-conference.org/2026/dates/
     committees:
       program:
