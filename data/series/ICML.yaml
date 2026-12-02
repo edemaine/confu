@@ -133,6 +133,11 @@ editions:
       submissions:
         overall:
           accepted: 128
+    deadlines:
+      - milestone: submission
+        at: 1991-03-01
+        deliverable: paper
+        reference: https://groups.google.com/g/sci.psychology.digest/c/hxfGjSKoyBM
   1992:
     when:
       start: 1992-07-01
@@ -217,10 +222,33 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://groups.google.com/g/comp.ai.fuzzy/c/CfnHZHTnTNg
     counts:
       submissions:
         overall:
           accepted: 65
+    deadlines:
+      - milestone: submission
+        at: 1995-12-15
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://groups.google.com/g/comp.ai.fuzzy/c/CfnHZHTnTNg
+      - milestone: submission
+        at: 1996-01-21
+        deliverable: paper
+        reference: https://groups.google.com/g/comp.ai.fuzzy/c/CfnHZHTnTNg
+      - milestone: notification
+        at: 1996-01-31
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://groups.google.com/g/comp.ai.fuzzy/c/CfnHZHTnTNg
+      - milestone: notification
+        at: 1996-03-08
+        reference: https://groups.google.com/g/comp.ai.fuzzy/c/CfnHZHTnTNg
+      - milestone: camera-ready
+        at: 1996-04-06
+        reference: https://groups.google.com/g/comp.ai.fuzzy/c/CfnHZHTnTNg
   1997:
     when:
       start: 1997-07-08
@@ -232,10 +260,35 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: source
+        url: https://icml.cc/Conferences/1997/
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.kdnuggets.com/news/96/n32.html
     counts:
       submissions:
         overall:
           accepted: 48
+    deadlines:
+      - milestone: registration
+        at: 1997-06-02
+        tier: early
+        reference: https://icml.cc/Conferences/1997/
+      - milestone: submission-registration
+        at: 1997-01-20
+        deliverable: paper
+        label: Title page
+        reference: https://www.kdnuggets.com/news/96/n32.html
+      - milestone: submission
+        at: 1997-01-22
+        deliverable: paper
+        reference: https://www.kdnuggets.com/news/96/n32.html
+      - milestone: notification
+        at: 1997-03-24
+        reference: https://www.kdnuggets.com/news/96/n32.html
+      - milestone: camera-ready
+        at: 1997-04-18
+        reference: https://www.kdnuggets.com/news/96/n32.html
   1998:
     when:
       start: 1998-07-24
@@ -247,10 +300,28 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://icml.cc/Conferences/1998/callForPapers.html
     counts:
       submissions:
         overall:
           accepted: 66
+    deadlines:
+      - milestone: submission-registration
+        at: 1998-02-27
+        deliverable: paper
+        label: Title page
+        reference: https://icml.cc/Conferences/1998/callForPapers.html
+      - milestone: submission
+        at: 1998-03-02
+        deliverable: paper
+        reference: https://icml.cc/Conferences/1998/callForPapers.html
+      - milestone: notification
+        at: 1998-04-17
+        reference: https://icml.cc/Conferences/1998/callForPapers.html
+      - milestone: camera-ready
+        at: 1998-05-11
+        reference: https://icml.cc/Conferences/1998/callForPapers.html
   1999:
     when:
       start: 1999-06-27
@@ -262,10 +333,52 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://icml.cc/Conferences/1999/cfp.html
     counts:
       submissions:
         overall:
           accepted: 54
+    deadlines:
+      - milestone: submission-registration
+        at: 1999-01-28
+        deliverable: paper
+        label: Title page
+        reference: https://icml.cc/Conferences/1999/cfp.html
+      - milestone: submission
+        at: 1999-02-01
+        deliverable: paper
+        reference: https://icml.cc/Conferences/1999/cfp.html
+      - milestone: notification
+        at: 1999-03-27
+        reference: https://icml.cc/Conferences/1999/cfp.html
+      - milestone: camera-ready
+        at: 1999-04-19
+        reference: https://icml.cc/Conferences/1999/cfp.html
+      - milestone: submission
+        at: 1999-01-10
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/1999/cfp.html
+      - milestone: notification
+        at: 1999-02-01
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/1999/cfp.html
+      - milestone: camera-ready
+        at: 1999-06-01
+        label: Workshop papers
+        reference: https://icml.cc/Conferences/1999/cfp.html
+      - milestone: submission
+        at: 1999-01-10
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/1999/cfp.html
+      - milestone: notification
+        at: 1999-02-01
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/1999/cfp.html
   2000:
     when:
       start: 2000-06-29
@@ -279,10 +392,21 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://icml.cc/Conferences/2000/cfp.html
     counts:
       submissions:
         overall:
           accepted: 151
+    deadlines:
+      - milestone: submission-registration
+        at: 2000-01-24
+        deliverable: abstract
+        reference: https://icml.cc/Conferences/2000/cfp.html
+      - milestone: submission
+        at: 2000-01-31
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2000/cfp.html
   2001:
     when:
       start: 2001-06-28
@@ -294,10 +418,23 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://www.cs.williams.edu/~andrea/Carla/cfp.html
     counts:
       submissions:
         overall:
           accepted: 80
+    deadlines:
+      - milestone: submission
+        at: 2001-01-29
+        deliverable: paper
+        reference: https://www.cs.williams.edu/~andrea/Carla/cfp.html
+      - milestone: notification
+        at: 2001-03-19
+        reference: https://www.cs.williams.edu/~andrea/Carla/cfp.html
+      - milestone: camera-ready
+        at: 2001-04-16
+        reference: https://www.cs.williams.edu/~andrea/Carla/cfp.html
   2002:
     when:
       start: 2002-07-08
@@ -311,10 +448,30 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://icml.cc/Conferences/2002/icml-ins.pdf
+      - type: cfp
+        url: https://icml.cc/Conferences/2002/cfp_2002.html
     counts:
       submissions:
         overall:
           accepted: 87
+    deadlines:
+      - milestone: camera-ready
+        at: 2002-04-19
+        reference: https://icml.cc/Conferences/2002/icml-ins.pdf
+      - milestone: submission
+        at: 2002-02-01
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2002/cfp_2002.html
+      - milestone: notification
+        at: 2002-03-22
+        reference: https://icml.cc/Conferences/2002/cfp_2002.html
+      - milestone: submission
+        at: 2002-04-15
+        deliverable: revision
+        label: Revised papers
+        reference: https://icml.cc/Conferences/2002/cfp_2002.html
   2003:
     when:
       start: 2003-08-21
@@ -328,10 +485,27 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://icml.cc/Conferences/2003/CFP.html
     counts:
       submissions:
         overall:
           accepted: 116
+    deadlines:
+      - milestone: submission
+        at: 2003-02-21
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2003/CFP.html
+      - milestone: notification
+        at: 2003-05-02
+        reference: https://icml.cc/Conferences/2003/CFP.html
+      - milestone: camera-ready
+        at: 2003-05-23
+        reference: https://icml.cc/Conferences/2003/CFP.html
+      - milestone: notification
+        at: 2003-05-30
+        label: Final decision on conditionally accepted papers
+        reference: https://icml.cc/Conferences/2003/CFP.html
   2004:
     when:
       start: 2004-07-04
@@ -343,11 +517,37 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2004/summary.pdf
         label: Conference statistics
+      - type: cfp
+        url: https://groups.google.com/g/comp.theory.info-retrieval/c/6xr2l9k455I
     counts:
       submissions:
         overall:
           submitted: 368
           accepted: 118
+    deadlines:
+      - milestone: submission
+        at: 2003-12-19
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://groups.google.com/g/comp.theory.info-retrieval/c/6xr2l9k455I
+      - milestone: notification
+        at: 2004-01-07
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://groups.google.com/g/comp.theory.info-retrieval/c/6xr2l9k455I
+      - milestone: submission
+        at: 2004-04-02
+        deliverable: paper
+        label: Workshop papers
+        reference: https://groups.google.com/g/comp.theory.info-retrieval/c/6xr2l9k455I
+      - milestone: notification
+        at: 2004-04-16
+        label: Workshop papers
+        reference: https://groups.google.com/g/comp.theory.info-retrieval/c/6xr2l9k455I
+      - milestone: camera-ready
+        at: 2004-05-07
+        label: Workshop papers
+        reference: https://groups.google.com/g/comp.theory.info-retrieval/c/6xr2l9k455I
   2005:
     when:
       start: 2005-08-07
@@ -361,10 +561,38 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://www.mail-archive.com/ml%40isle.org/msg00041.html
+      - type: cfp
+        url: https://icml.cc/Conferences/2005/student_scholarship.php.html
     counts:
       submissions:
         overall:
           accepted: 134
+    deadlines:
+      - milestone: submission
+        at: 2005-03-08T23:59:59+01:00
+        deliverable: paper
+        reference: https://www.mail-archive.com/ml%40isle.org/msg00041.html
+      - milestone: notification
+        at: 2005-05-09
+        reference: https://www.mail-archive.com/ml%40isle.org/msg00041.html
+      - milestone: camera-ready
+        at: 2005-06-01
+        reference: https://www.mail-archive.com/ml%40isle.org/msg00041.html
+      - milestone: notification
+        at: 2005-06-15
+        label: Final decision on conditionally accepted papers
+        reference: https://www.mail-archive.com/ml%40isle.org/msg00041.html
+      - milestone: submission
+        at: 2005-04-01
+        deliverable: paper
+        label: Workshop papers
+        reference: https://www.mail-archive.com/ml%40isle.org/msg00041.html
+      - milestone: submission
+        at: 2005-06-07T23:59:00-05:00
+        label: Financial aid applications
+        reference: https://icml.cc/Conferences/2005/student_scholarship.php.html
   2006:
     when:
       start: 2006-06-25
@@ -381,10 +609,21 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://www-ml.cs.umass.edu/conferences.html
     counts:
       submissions:
         overall:
           accepted: 140
+    deadlines:
+      - milestone: submission
+        at: 2006-01-30
+        deliverable: abstract
+        reference: https://www-ml.cs.umass.edu/conferences.html
+      - milestone: submission
+        at: 2006-02-06
+        deliverable: paper
+        reference: https://www-ml.cs.umass.edu/conferences.html
   2007:
     when:
       start: 2007-06-20
@@ -413,6 +652,18 @@ editions:
       - milestone: camera-ready
         at: 2007-06-08
         reference: https://icml.cc/Conferences/2007/
+      - milestone: notification
+        at: 2007-03-12
+        label: Reviews available
+        reference: https://icml.cc/Conferences/2007/
+      - milestone: submission
+        at: 2007-03-20
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2007/
+      - milestone: registration
+        at: 2007-06-08
+        tier: regular
+        reference: https://icml.cc/Conferences/2007/
     committees:
       program:
         - name: Zoubin Ghahramani
@@ -434,10 +685,28 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: cfp
+        url: https://icml.cc/Conferences/2008/cfp.shtml.html
     counts:
       submissions:
         overall:
           accepted: 160
+    deadlines:
+      - milestone: submission
+        at: 2008-02-08T20:00:00+00:00
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2008/cfp.shtml.html
+      - milestone: notification
+        at: 2008-03-17
+        label: Reviews available
+        reference: https://icml.cc/Conferences/2008/cfp.shtml.html
+      - milestone: notification
+        at: 2008-04-07
+        status: tentative
+        reference: https://icml.cc/Conferences/2008/cfp.shtml.html
+      - milestone: camera-ready
+        at: 2008-05-02T20:00:00+00:00
+        reference: https://icml.cc/Conferences/2008/cfp.shtml.html
   2009:
     when:
       start: 2009-06-14
@@ -453,10 +722,46 @@ editions:
         url: https://icml.cc/Conferences/2009/
       - type: cfp
         url: https://icml.cc/Conferences/2009/cfp.html
+      - type: source
+        url: https://icml.cc/Conferences/2009/dates.html
+        label: Important dates
     deadlines:
       - milestone: notification
         at: 2009-04-20
         reference: https://icml.cc/Conferences/2009/cfp.html
+      - milestone: submission
+        at: 2009-01-26T23:59:00-11:00
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2009/dates.html
+      - milestone: notification
+        at: 2009-02-02
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2009/dates.html
+      - milestone: submission
+        at: 2009-02-06
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2009/dates.html
+      - milestone: notification
+        at: 2009-02-20
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2009/dates.html
+      - milestone: notification
+        at: 2009-03-02
+        label: Reviews available
+        reference: https://icml.cc/Conferences/2009/dates.html
+        previous:
+          - at: 2009-02-27
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2009-04-22
+        reference: https://icml.cc/Conferences/2009/dates.html
+      - milestone: registration
+        at: 2009-05-24
+        tier: early
+        reference: https://icml.cc/Conferences/2009/dates.html
   2010:
     when:
       start: 2010-06-21
@@ -473,6 +778,28 @@ editions:
       - milestone: notification
         at: 2010-04-16
         reference: https://icml.cc/Conferences/2010/dates.html
+      - milestone: submission
+        at: 2010-01-18
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2010/dates.html
+      - milestone: submission
+        at: 2010-02-01T23:59:00-11:00
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2010/dates.html
+      - milestone: submission
+        at: 2010-02-13
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2010/dates.html
+      - milestone: submission
+        at: 2010-03-09
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2010/dates.html
+      - milestone: registration
+        at: 2010-05-16
+        tier: early
+        reference: https://icml.cc/Conferences/2010/dates.html
   2011:
     when:
       start: 2011-06-28
@@ -486,12 +813,47 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2011/organization.php.html
         label: Historical archive
+      - type: source
+        url: https://icml.cc/Conferences/2011/dates.php.html
+        label: Important dates
     committees:
       program:
         - name: Lise Getoor
           role: chair
         - name: Tobias Scheffer
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2011-01-14
+        deliverable: proposal
+        label: Workshop and tutorial proposals
+        reference: https://icml.cc/Conferences/2011/dates.php.html
+      - milestone: submission
+        at: 2011-02-01
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2011/dates.php.html
+      - milestone: submission
+        at: 2011-03-30
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2011/dates.php.html
+      - milestone: notification
+        at: 2011-04-19
+        reference: https://icml.cc/Conferences/2011/dates.php.html
+      - milestone: submission
+        at: 2011-04-26
+        label: Student travel awards
+        reference: https://icml.cc/Conferences/2011/dates.php.html
+      - milestone: camera-ready
+        at: 2011-05-05
+        reference: https://icml.cc/Conferences/2011/dates.php.html
+      - milestone: notification
+        at: 2011-05-06
+        label: Registration waiver awards
+        reference: https://icml.cc/Conferences/2011/dates.php.html
+      - milestone: registration
+        at: 2011-05-24
+        tier: early
+        reference: https://icml.cc/Conferences/2011/dates.php.html
   2012:
     when:
       start: 2012-06-26
@@ -515,6 +877,24 @@ editions:
       - milestone: notification
         at: 2012-04-30
         reference: https://icml.cc/Conferences/2012/call-for-papers/index.html
+      - milestone: submission
+        at: 2012-02-10
+        deliverable: proposal
+        label: Workshop and tutorial proposals
+        reference: https://icml.cc/Conferences/2012/call-for-papers/index.html
+      - milestone: submission
+        at: 2012-04-12
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2012/call-for-papers/index.html
+      - milestone: submission
+        at: 2012-05-07
+        deliverable: paper
+        label: Workshop papers
+        reference: https://icml.cc/Conferences/2012/call-for-papers/index.html
+      - milestone: notification
+        at: 2012-05-21
+        label: Workshop papers
+        reference: https://icml.cc/Conferences/2012/call-for-papers/index.html
     committees:
       program:
         - name: John Langford
@@ -534,6 +914,63 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://icml.cc/Conferences/2013/
+      - type: cfp
+        url: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+    deadlines:
+      - milestone: submission
+        at: 2012-10-01T23:59:00+00:00
+        deliverable: paper
+        label: Cycle I
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: submission
+        at: 2012-11-15
+        deliverable: rebuttal
+        label: Cycle I
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: notification
+        at: 2012-12-04
+        label: Cycle I
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: camera-ready
+        at: 2013-01-07
+        label: Cycle I
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: submission
+        at: 2012-12-15T23:59:00+00:00
+        deliverable: paper
+        label: Cycle II
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: submission
+        at: 2013-01-27
+        deliverable: rebuttal
+        label: Cycle II
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: notification
+        at: 2013-02-15
+        label: Cycle II
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: camera-ready
+        at: 2013-03-15
+        label: Cycle II
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: submission
+        at: 2013-02-15T23:59:00+00:00
+        deliverable: paper
+        label: Cycle III
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: submission
+        at: 2013-03-31
+        deliverable: rebuttal
+        label: Cycle III
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: notification
+        at: 2013-04-15
+        label: Cycle III
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - milestone: camera-ready
+        at: 2013-05-08
+        label: Cycle III
+        reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
   2014:
     when:
       start: 2014-06-21
@@ -550,12 +987,51 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2014/index/article/18.htm
         label: Historical archive
+      - type: cfp
+        url: https://icml.cc/Conferences/2014/index/article/13.htm
     committees:
       program:
         - name: Eric P. Xing
           role: chair
         - name: Tony Jebara
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2013-10-04
+        deliverable: paper
+        label: Cycle I
+        reference: https://icml.cc/Conferences/2014/index/article/13.htm
+      - milestone: submission
+        at: 2013-11-17
+        deliverable: rebuttal
+        label: Cycle I
+        reference: https://icml.cc/Conferences/2014/index/article/13.htm
+      - milestone: notification
+        at: 2013-12-09
+        label: Cycle I
+        reference: https://icml.cc/Conferences/2014/index/article/13.htm
+      - milestone: camera-ready
+        at: 2014-01-10
+        label: Cycle I
+        reference: https://icml.cc/Conferences/2014/index/article/13.htm
+      - milestone: submission
+        at: 2014-01-31
+        deliverable: paper
+        label: Cycle II
+        reference: https://icml.cc/Conferences/2014/index/article/13.htm
+      - milestone: submission
+        at: 2014-03-19
+        deliverable: rebuttal
+        label: Cycle II
+        reference: https://icml.cc/Conferences/2014/index/article/13.htm
+      - milestone: notification
+        at: 2014-04-12
+        label: Cycle II
+        reference: https://icml.cc/Conferences/2014/index/article/13.htm
+      - milestone: camera-ready
+        at: 2014-05-12
+        label: Cycle II
+        reference: https://icml.cc/Conferences/2014/index/article/13.htm
   2015:
     when:
       start: 2015-07-06
@@ -572,12 +1048,26 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2015/index.html%3Fp=39.html
         label: Historical archive
+      - type: cfp
+        url: https://icml.cc/Conferences/2015/index.html%3Fp=47.html
     committees:
       program:
         - name: Francis Bach
           role: chair
         - name: David Blei
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2015-03-31
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2015/
+      - milestone: notification
+        at: 2015-04-25
+        reference: https://icml.cc/Conferences/2015/
+      - milestone: submission
+        at: 2015-02-06T23:59:00+00:00
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2015/index.html%3Fp=47.html
   2016:
     when:
       start: 2016-06-19
@@ -591,6 +1081,18 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://icml.cc/Conferences/2016/
+      - type: cfp
+        url: https://icml.cc/Conferences/2016/index.html%3Fp=1786.html
+      - type: cfp
+        url: https://icml.cc/2016/index.html%3Fp%3D47.html
+    deadlines:
+      - milestone: camera-ready
+        at: 2016-05-25T23:59:00+00:00
+        reference: https://icml.cc/Conferences/2016/index.html%3Fp=1786.html
+      - milestone: submission
+        at: 2016-02-05T23:59:00+00:00
+        deliverable: paper
+        reference: https://icml.cc/2016/index.html%3Fp%3D47.html
   2017:
     when:
       start: 2017-08-06
@@ -607,12 +1109,33 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2017/Committees
         label: Historical archive
+      - type: cfp
+        url: https://icml.cc/Conferences/2017/Dates
     committees:
       program:
         - name: Doina Precup
           role: chair
         - name: Yee Whye Teh
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2017-02-02T10:00:00+11:00
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2017/Dates
+      - milestone: submission
+        at: 2017-04-22T08:59:00+10:00
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2017/Dates
+      - milestone: notification
+        at: 2017-05-13T08:59:00+10:00
+        reference: https://icml.cc/Conferences/2017/Dates
+      - milestone: camera-ready
+        at: 2017-06-14T09:00:00+10:00
+        reference: https://icml.cc/Conferences/2017/Dates
+      - milestone: registration
+        at: 2017-06-23T09:59:00+10:00
+        tier: early
+        reference: https://icml.cc/Conferences/2017/Dates
   2018:
     when:
       start: 2018-07-10
@@ -631,6 +1154,8 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2018/Committees
         label: Historical archive
+      - type: cfp
+        url: https://icml.cc/Conferences/2018/CallForPapers
     deadlines:
       - milestone: notification
         at: 2018-05-12T00:59:00+02:00
@@ -638,6 +1163,24 @@ editions:
       - milestone: camera-ready
         at: 2018-06-08T00:59:00+02:00
         reference: https://icml.cc/Conferences/2018/Dates
+      - milestone: submission
+        at: 2018-01-30T00:59:00+01:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2018/Dates
+      - milestone: submission
+        at: 2018-03-03T08:59:00+01:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2018/Dates
+      - milestone: registration
+        at: 2018-06-01T01:59:00+02:00
+        tier: early
+        reference: https://icml.cc/Conferences/2018/Dates
+      - milestone: submission
+        at: 2018-02-09T23:59:00+00:00
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2018/CallForPapers
     committees:
       program:
         - name: Jennifer Dy
@@ -660,12 +1203,45 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2019/Committees
         label: Historical archive
+      - type: cfp
+        url: https://icml.cc/Conferences/2019/Dates
     committees:
       program:
         - name: Kamalika Chaudhuri
           role: chair
         - name: Ruslan Salakhutdinov
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2019-01-18T15:59:00-08:00
+        deliverable: abstract
+        reference: https://icml.cc/Conferences/2019/Dates
+      - milestone: submission
+        at: 2019-01-23T15:59:00-08:00
+        deliverable: paper
+        reference: https://icml.cc/Conferences/2019/Dates
+      - milestone: submission
+        at: 2019-01-31T15:59:00-08:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2019/Dates
+      - milestone: submission
+        at: 2019-02-22T18:00:00-08:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2019/Dates
+      - milestone: submission
+        at: 2019-03-14T23:59:00-07:00
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2019/Dates
+      - milestone: notification
+        at: 2019-04-24T15:59:00-07:00
+        status: tentative
+        reference: https://icml.cc/Conferences/2019/Dates
+      - milestone: registration
+        at: 2019-05-29T12:00:00-07:00
+        tier: early
+        reference: https://icml.cc/Conferences/2019/Dates
   2020:
     when:
       start: 2020-07-13
@@ -695,6 +1271,33 @@ editions:
         reference: https://icml.cc/Conferences/2020/Dates
       - milestone: notification
         at: 2020-06-01T13:59:00+02:00
+        reference: https://icml.cc/Conferences/2020/Dates
+      - milestone: submission
+        at: 2020-02-21T23:59:00-12:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2020/Dates
+      - milestone: notification
+        at: 2020-03-08T08:59:00+01:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2020/Dates
+      - milestone: submission
+        at: 2020-06-14T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2020/Dates
+      - milestone: submission
+        at: 2020-06-15T23:59:00-12:00
+        deliverable: video
+        reference: https://icml.cc/Conferences/2020/Dates
+      - milestone: submission
+        at: 2020-06-29T23:59:00-12:00
+        deliverable: revision
+        label: Near camera-ready papers
+        reference: https://icml.cc/Conferences/2020/Dates
+      - milestone: camera-ready
+        at: 2020-08-14T23:59:00-12:00
         reference: https://icml.cc/Conferences/2020/Dates
     committees:
       program:
@@ -735,6 +1338,34 @@ editions:
       - milestone: camera-ready
         at: 2021-06-11T23:59:00+00:00
         reference: https://icml.cc/Conferences/2021/Dates
+      - milestone: submission
+        at: 2021-03-27T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2021/Dates
+      - milestone: submission
+        at: 2021-02-26T23:59:00-12:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2021/Dates
+      - milestone: notification
+        at: 2021-05-08T01:00:00+00:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2021/Dates
+      - milestone: submission
+        at: 2021-03-05T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2021/Dates
+      - milestone: notification
+        at: 2021-04-03T01:00:00+00:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2021/Dates
+      - milestone: submission
+        at: 2021-06-20T23:59:00-12:00
+        deliverable: video
+        reference: https://icml.cc/Conferences/2021/Dates
     committees:
       program:
         - name: Marina Meila
@@ -774,6 +1405,34 @@ editions:
       - milestone: camera-ready
         at: 2022-06-16T23:59:00-12:00
         reference: https://icml.cc/Conferences/2022/Dates
+      - milestone: submission
+        at: 2022-04-11T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2022/Dates
+      - milestone: registration
+        at: 2022-06-11T06:59:00+00:00
+        tier: early
+        reference: https://icml.cc/Conferences/2022/Dates
+      - milestone: submission
+        at: 2022-02-26T23:59:00-12:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2022/Dates
+      - milestone: notification
+        at: 2022-05-08T01:00:00+00:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2022/Dates
+      - milestone: submission
+        at: 2022-02-23T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2022/Dates
+      - milestone: notification
+        at: 2022-03-16T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2022/Dates
     committees:
       organizing:
         - name: Kamalika Chaudhuri
@@ -810,6 +1469,41 @@ editions:
         reference: https://icml.cc/Conferences/2023/Dates
       - milestone: camera-ready
         at: 2023-05-31T23:59:00-12:00
+        reference: https://icml.cc/Conferences/2023/Dates
+      - milestone: notification
+        at: 2023-03-13T23:59:00-12:00
+        label: Reviews available
+        reference: https://icml.cc/Conferences/2023/Dates
+      - milestone: submission
+        at: 2023-03-19T19:00:00+00:00
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2023/Dates
+      - milestone: notification
+        at: 2023-04-24T23:59:00-12:00
+        reference: https://icml.cc/Conferences/2023/Dates
+      - milestone: registration
+        at: 2023-06-17T06:59:00+00:00
+        tier: early
+        reference: https://icml.cc/Conferences/2023/Dates
+      - milestone: submission
+        at: 2023-02-17T23:59:00-12:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2023/Dates
+      - milestone: notification
+        at: 2023-05-12T23:59:00-12:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2023/Dates
+      - milestone: submission
+        at: 2023-02-16T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2023/Dates
+      - milestone: notification
+        at: 2023-03-16T22:00:00+00:00
+        deliverable: proposal
+        label: Workshop proposals
         reference: https://icml.cc/Conferences/2023/Dates
     committees:
       organizing:
@@ -850,6 +1544,31 @@ editions:
         reference: https://icml.cc/Conferences/2024/Dates
       - milestone: camera-ready
         at: 2024-05-29T23:59:00-12:00
+        reference: https://icml.cc/Conferences/2024/Dates
+      - milestone: notification
+        at: 2024-03-20T23:59:00-12:00
+        label: Reviews available
+        reference: https://icml.cc/Conferences/2024/Dates
+      - milestone: submission
+        at: 2024-03-28T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2024/Dates
+      - milestone: notification
+        at: 2024-05-01T23:59:00-12:00
+        reference: https://icml.cc/Conferences/2024/Dates
+      - milestone: registration
+        at: 2024-06-15T06:59:00+00:00
+        tier: early
+        reference: https://icml.cc/Conferences/2024/Dates
+      - milestone: submission
+        at: 2024-02-15T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2024/Dates
+      - milestone: notification
+        at: 2024-03-27T22:00:00+00:00
+        deliverable: proposal
+        label: Workshop proposals
         reference: https://icml.cc/Conferences/2024/Dates
     counts:
       registrations:
@@ -904,6 +1623,45 @@ editions:
       - milestone: camera-ready
         at: 2025-06-09T23:59:00-12:00
         reference: https://icml.cc/Conferences/2025/Dates
+      - milestone: submission
+        at: 2025-03-31T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2025/Dates
+      - milestone: submission
+        at: 2025-02-10T23:59:00-12:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2025/Dates
+      - milestone: submission
+        at: 2025-02-10T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2025/Dates
+      - milestone: notification
+        at: 2025-03-18T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2025/Dates
+      - milestone: camera-ready
+        at: 2025-07-14T19:00:00+00:00
+        label: Workshop papers
+        reference: https://icml.cc/Conferences/2025/Dates
+      - milestone: submission
+        at: 2025-06-15T23:59:00-12:00
+        deliverable: video
+        reference: https://icml.cc/Conferences/2025/Dates
+      - milestone: registration
+        at: 2025-05-31T23:59:00-12:00
+        tier: early
+        reference: https://icml.cc/Conferences/2025/Dates
+      - milestone: submission
+        at: 2025-05-30T23:59:00-12:00
+        label: Financial aid applications
+        reference: https://icml.cc/Conferences/2025/Dates
+      - milestone: notification
+        at: 2025-06-12T23:59:00-12:00
+        label: Financial aid applications
+        reference: https://icml.cc/Conferences/2025/Dates
     committees:
       organizing:
         - name: Aarti Singh
@@ -951,6 +1709,37 @@ editions:
       - milestone: notification
         at: 2026-04-30T23:59:00-12:00
         reference: https://icml.cc/Conferences/2026/Dates
+      - milestone: submission
+        at: 2026-03-30T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://icml.cc/Conferences/2026/Dates
+      - milestone: submission
+        at: 2026-02-06T23:59:00-12:00
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://icml.cc/Conferences/2026/Dates
+      - milestone: submission
+        at: 2026-02-13T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2026/Dates
+      - milestone: notification
+        at: 2026-03-20T23:59:00-12:00
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://icml.cc/Conferences/2026/Dates
+      - milestone: registration
+        at: 2026-05-24T23:59:00-12:00
+        tier: early
+        reference: https://icml.cc/Conferences/2026/Dates
+      - milestone: submission
+        at: 2026-05-18T23:59:00-12:00
+        label: Financial aid applications
+        reference: https://icml.cc/Conferences/2026/Dates
+      - milestone: notification
+        at: 2026-06-01T23:59:00-12:00
+        label: Financial aid applications
+        reference: https://icml.cc/Conferences/2026/Dates
     committees:
       organizing:
         - name: Tong Zhang
@@ -985,6 +1774,8 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2027/ProgramCommittee
         label: Full program committee
+      - type: cfp
+        url: https://icml.cc/Conferences/2027/Dates
     deadlines:
       - milestone: submission
         at: 2027-01-14T23:59:00-12:00
@@ -997,6 +1788,10 @@ editions:
       - milestone: notification
         at: 2027-05-03
         reference: https://icml.cc/Conferences/2027/CallForPapers
+      - milestone: notification
+        at: 2027-02-23
+        label: Phase 1 notification
+        reference: https://icml.cc/Conferences/2027/Dates
     committees:
       organizing:
         - name: Marina Meilă

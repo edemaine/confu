@@ -74,6 +74,10 @@ editions:
       - milestone: registration
         at: 2005-04-01
         tier: early
+      - milestone: registration
+        at: 2005-05-15
+        tier: late
+        reference: http://www.stat.jyu.fi/icors2005/dates.htm
   2006:
     when:
       start: 2006-07-16
@@ -227,6 +231,9 @@ editions:
       - type: source
         url: https://icors2016.sciencesconf.org/resource/page/id/3.html
         label: Important dates
+      - type: source
+        url: https://stat.ethz.ch/pipermail/statlist/2016-March/000975.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2016-03-25
@@ -239,6 +246,10 @@ editions:
       - milestone: registration
         at: 2016-06-20
         tier: regular
+      - milestone: registration
+        at: 2016-05-20
+        tier: early
+        reference: https://stat.ethz.ch/pipermail/statlist/2016-March/000975.html
   2017:
     when:
       start: 2017-07-03
@@ -261,6 +272,13 @@ editions:
       - type: source
         url: https://icors2026.ankara.edu.tr/
         label: Organizer’s edition history
+      - type: cfp
+        url: https://www.mstnet.hu/naptar/ICORS2018.pdf
+    deadlines:
+      - milestone: submission
+        at: 2018-03-31
+        deliverable: abstract
+        reference: https://www.mstnet.hu/naptar/ICORS2018.pdf
   2019:
     when:
       start: 2019-05-28
@@ -272,8 +290,34 @@ editions:
       - type: source
         url: https://icors2026.ankara.edu.tr/
         label: Organizer’s edition history
+      - type: cfp
+        url: https://revistas.espol.edu.ec/index.php/matematica/en/announcement/view/8
     notes:
       - Joint meeting with the Latin American Conference on Statistical Computing.
+    deadlines:
+      - milestone: submission
+        at: 2019-03-15
+        label: Financial aid applications
+        reference: https://revistas.espol.edu.ec/index.php/matematica/en/announcement/view/8
+      - milestone: submission
+        at: 2019-03-22
+        deliverable: abstract
+        reference: https://revistas.espol.edu.ec/index.php/matematica/en/announcement/view/8
+      - milestone: notification
+        at: 2019-04-12
+        reference: https://revistas.espol.edu.ec/index.php/matematica/en/announcement/view/8
+      - milestone: notification
+        at: 2019-04-12
+        label: Financial aid applications
+        reference: https://revistas.espol.edu.ec/index.php/matematica/en/announcement/view/8
+      - milestone: registration
+        at: 2019-04-17
+        tier: early
+        reference: https://revistas.espol.edu.ec/index.php/matematica/en/announcement/view/8
+      - milestone: registration
+        at: 2019-05-17
+        tier: regular
+        reference: https://revistas.espol.edu.ec/index.php/matematica/en/announcement/view/8
   2021:
     when:
       start: 2021-09-20
@@ -360,6 +404,8 @@ editions:
       - type: source
         url: https://icors2023.sciencesconf.org/resource/page/id/10.html?lang=en
         label: Scientific committee
+      - type: cfp
+        url: https://icors2023.sciencesconf.org/resource/page/id/3.html?lang=en
     deadlines:
       - milestone: submission
         at: 2023-02-13
@@ -372,6 +418,9 @@ editions:
       - milestone: registration
         at: 2023-03-19
         tier: early
+        previous:
+          - at: 2023-01-31
+            reason: extended
       - milestone: registration
         at: 2023-05-07
         tier: regular

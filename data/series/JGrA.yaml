@@ -45,6 +45,11 @@ editions:
         url: https://web.archive.org/web/20030220162907/www.sciences.univ-nantes.fr/irin/JGA02/Index/indexD.html
       - type: website
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
+    deadlines:
+      - milestone: registration
+        at: 2002-03-15
+        tier: regular
+        reference: https://web.archive.org/web/20030220162907/www.sciences.univ-nantes.fr/irin/JGA02/Index/indexD.html
   2003:
     location: Dijon, France
     title: 5th Journées Graphes et Algorithmes
@@ -58,6 +63,11 @@ editions:
     when:
       start: 2003-04-03
       end: 2003-04-04
+    deadlines:
+      - milestone: registration
+        at: 2003-03-15
+        tier: regular
+        reference: https://web.archive.org/web/20030212191125/https://www-le2i.u-bourgogne.fr/jga2003/
   2004:
     location: Grenoble, France
     title: 6th Journées Graphes et Algorithmes
@@ -343,6 +353,20 @@ editions:
         url: https://jga2021.sciencesconf.org/
       - type: website
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
+      - type: cfp
+        url: https://jga2021.sciencesconf.org/resource/page/id/3.html?lang=fr
+      - type: source
+        url: https://jga2021.sciencesconf.org/index/closed.html?lang=fr
+        label: Registration deadlines
+    deadlines:
+      - milestone: submission
+        at: 2021-10-15
+        deliverable: abstract
+        reference: https://jga2021.sciencesconf.org/resource/page/id/3.html?lang=fr
+      - milestone: registration
+        at: 2021-11-10
+        tier: regular
+        reference: https://jga2021.sciencesconf.org/index/closed.html?lang=fr
   2022:
     location: Paris, France
     when:

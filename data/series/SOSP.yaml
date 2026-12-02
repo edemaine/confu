@@ -140,6 +140,22 @@ editions:
         label: Conference history
       - type: website
         url: https://sosp.org/1989
+      - type: cfp
+        url: https://groups.google.com/g/comp.os.research/c/V2dCqlI24Lo
+    deadlines:
+      - milestone: submission
+        at: 1989-03-13
+        status: tentative
+        deliverable: paper
+        reference: https://groups.google.com/g/comp.os.research/c/V2dCqlI24Lo
+      - milestone: notification
+        at: 1989-06-09
+        status: tentative
+        reference: https://groups.google.com/g/comp.os.research/c/V2dCqlI24Lo
+      - milestone: camera-ready
+        at: 1989-09-11
+        status: tentative
+        reference: https://groups.google.com/g/comp.os.research/c/V2dCqlI24Lo
   1991:
     when:
       start: 1991-10-13
@@ -184,6 +200,14 @@ editions:
         label: Conference history
       - type: website
         url: https://sosp.org/1997
+      - type: cfp
+        url: https://groups.google.com/g/cu.cs.grads/c/FlKKsNk0NjM
+    deadlines:
+      - milestone: submission
+        at: 1997-03-09
+        status: tentative
+        deliverable: paper
+        reference: https://groups.google.com/g/cu.cs.grads/c/FlKKsNk0NjM
   1999:
     when:
       start: 1999-12-12
@@ -195,6 +219,22 @@ editions:
         label: Conference history
       - type: website
         url: https://sosp.org/1999
+      - type: cfp
+        url: https://www.sigops.org/s/conferences/sosp/1999/CFP/CallForPapers.html
+    deadlines:
+      - milestone: submission
+        at: 1999-05-24T23:59:00-07:00
+        deliverable: paper
+        reference: https://www.sigops.org/s/conferences/sosp/1999/CFP/CallForPapers.html
+        previous:
+          - at: 1999-05-17
+            reason: extended
+      - milestone: notification
+        at: 1999-08-20
+        reference: https://www.sigops.org/s/conferences/sosp/1999/CFP/CallForPapers.html
+      - milestone: camera-ready
+        at: 1999-09-24
+        reference: https://www.sigops.org/s/conferences/sosp/1999/CFP/CallForPapers.html
   2001:
     when:
       start: 2001-10-21
@@ -209,11 +249,35 @@ editions:
       - type: source
         url: https://ptacts.uspto.gov/ptacts/public-informations/petitions/1496048/download-documents?artifactId=B1wwmB-XI6zfa_HkY9YHewHb1PB402q86jQwzfP7zqR20UYCuTNqaX4
         label: Copy of proceedings front matter
+      - type: cfp
+        url: https://sosp.org/2001/CFP.html
+      - type: source
+        url: https://www.sosp.org/2001/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
           submitted: 85
           accepted: 17
+    deadlines:
+      - milestone: submission
+        at: 2001-03-26
+        deliverable: paper
+        reference: https://sosp.org/2001/CFP.html
+      - milestone: notification
+        at: 2001-06-18
+        reference: https://sosp.org/2001/CFP.html
+      - milestone: camera-ready
+        at: 2001-07-30
+        reference: https://sosp.org/2001/CFP.html
+      - milestone: registration
+        at: 2001-09-16
+        tier: early
+        reference: https://www.sosp.org/2001/registration.html
+      - milestone: registration
+        at: 2001-10-19
+        tier: regular
+        reference: https://www.sosp.org/2001/registration.html
   2003:
     when:
       start: 2003-10-19
@@ -225,6 +289,19 @@ editions:
         label: Conference history
       - type: website
         url: https://sosp.org/2003
+      - type: cfp
+        url: https://www.cs.rochester.edu/meetings/sosp2003/sospCFP.pdf
+    deadlines:
+      - milestone: submission
+        at: 2003-03-24
+        deliverable: paper
+        reference: https://www.cs.rochester.edu/meetings/sosp2003/sospCFP.pdf
+      - milestone: notification
+        at: 2003-06-16
+        reference: https://www.cs.rochester.edu/meetings/sosp2003/sospCFP.pdf
+      - milestone: camera-ready
+        at: 2003-07-31
+        reference: https://www.cs.rochester.edu/meetings/sosp2003/sospCFP.pdf
   2005:
     when:
       start: 2005-10-23
@@ -236,6 +313,52 @@ editions:
         label: Conference history
       - type: website
         url: https://sosp.org/2005
+      - type: source
+        url: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+        label: Important dates
+    deadlines:
+      - milestone: submission
+        at: 2005-03-25
+        deliverable: paper
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+      - milestone: notification
+        at: 2005-06-15
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+      - milestone: camera-ready
+        at: 2005-08-12
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+      - milestone: registration
+        at: 2005-09-30
+        tier: early
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+      - milestone: submission
+        at: 2005-07-01
+        deliverable: poster
+        label: Poster deadline A
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+      - milestone: notification
+        at: 2005-07-15
+        deliverable: poster
+        label: Poster deadline A
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+      - milestone: submission
+        at: 2005-09-22
+        deliverable: poster
+        label: Poster deadline B
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+      - milestone: notification
+        at: 2005-10-08
+        deliverable: poster
+        label: Poster deadline B
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+      - milestone: submission
+        at: 2005-08-30
+        label: Student travel awards
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
+      - milestone: notification
+        at: 2005-09-15
+        label: Student travel awards
+        reference: https://www.sigops.org/s/conferences/sosp/2005/dates.htm
   2007:
     when:
       start: 2007-10-14
@@ -247,6 +370,24 @@ editions:
         label: Conference history
       - type: website
         url: https://sosp.org/2007
+      - type: cfp
+        url: https://www.sigops.org/s/conferences/sosp/2007/cfp-sosp2007.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2007-03-12T23:59:00-04:00
+        deliverable: abstract
+        reference: https://www.sigops.org/s/conferences/sosp/2007/cfp-sosp2007.html
+      - milestone: submission
+        at: 2007-03-19T23:59:00-04:00
+        deliverable: paper
+        reference: https://www.sigops.org/s/conferences/sosp/2007/cfp-sosp2007.html
+      - milestone: notification
+        at: 2007-06-18
+        status: tentative
+        reference: https://www.sigops.org/s/conferences/sosp/2007/cfp-sosp2007.html
+      - milestone: camera-ready
+        at: 2007-08-09
+        reference: https://www.sigops.org/s/conferences/sosp/2007/cfp-sosp2007.html
   2009:
     when:
       start: 2009-10-11
@@ -264,6 +405,11 @@ editions:
       - type: source
         url: https://www.sigops.org/s/conferences/sosp/2009/organizers.html
         label: Committee roster
+      - type: source
+        url: https://www.sigops.org/s/conferences/sosp/2009/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.sigops.org/s/conferences/sosp/2009/posterCFP.html
     deadlines:
       - milestone: submission-registration
         at: 2009-03-02T23:59:00-08:00
@@ -279,6 +425,22 @@ editions:
       - milestone: camera-ready
         at: 2009-08-03
         reference: https://www.sigops.org/s/conferences/sosp/2009/cfp.html
+      - milestone: registration
+        at: 2009-09-01
+        tier: early
+        reference: https://www.sigops.org/s/conferences/sosp/2009/registration.html
+      - milestone: registration
+        at: 2009-10-01
+        tier: late
+        reference: https://www.sigops.org/s/conferences/sosp/2009/registration.html
+      - milestone: submission
+        at: 2009-08-17T16:59:00-07:00
+        deliverable: poster
+        reference: https://www.sigops.org/s/conferences/sosp/2009/posterCFP.html
+      - milestone: notification
+        at: 2009-09-01
+        deliverable: poster
+        reference: https://www.sigops.org/s/conferences/sosp/2009/posterCFP.html
     committees:
       program:
         - name: Tom Anderson
@@ -371,6 +533,11 @@ editions:
       - type: source
         url: https://www.sigops.org/s/conferences/sosp/2011/organizers.html
         label: Committee roster
+      - type: cfp
+        url: https://www.sigops.org/announce/Mar11Sigops.htm
+      - type: source
+        url: https://www.sigops.org/announce/Sep11Sigops.htm
+        label: Registration deadlines
     committees:
       program:
         - name: Peter Druschel
@@ -453,6 +620,19 @@ editions:
         - name: Ted Wobber
           role: chair
           affiliation: MSR Silicon Valley
+    deadlines:
+      - milestone: submission-registration
+        at: 2011-03-11
+        deliverable: abstract
+        reference: https://www.sigops.org/announce/Mar11Sigops.htm
+      - milestone: submission
+        at: 2011-03-18
+        deliverable: paper
+        reference: https://www.sigops.org/announce/Mar11Sigops.htm
+      - milestone: registration
+        at: 2011-09-07
+        tier: early
+        reference: https://www.sigops.org/announce/Sep11Sigops.htm
   2013:
     when:
       start: 2013-11-03
@@ -464,6 +644,47 @@ editions:
         label: Conference history
       - type: website
         url: https://sosp.org/2013
+      - type: cfp
+        url: https://sigops.org/s/conferences/sosp/2013/cfp.html
+      - type: source
+        url: https://sigops.org/s/conferences/sosp/2013/registration.html
+        label: Registration deadlines
+    deadlines:
+      - milestone: submission
+        at: 2012-12-07
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://sigops.org/s/conferences/sosp/2013/cfp.html
+      - milestone: submission-registration
+        at: 2013-03-21T23:59:00+00:00
+        deliverable: abstract
+        reference: https://sigops.org/s/conferences/sosp/2013/cfp.html
+      - milestone: submission
+        at: 2013-03-28T23:59:00+00:00
+        deliverable: paper
+        reference: https://sigops.org/s/conferences/sosp/2013/cfp.html
+      - milestone: notification
+        at: 2013-07-01
+        reference: https://sigops.org/s/conferences/sosp/2013/cfp.html
+      - milestone: submission
+        at: 2013-08-20
+        deliverable: poster
+        reference: https://sigops.org/s/conferences/sosp/2013/cfp.html
+      - milestone: submission
+        at: 2013-08-23
+        label: Student travel awards
+        reference: https://sigops.org/s/conferences/sosp/2013/cfp.html
+      - milestone: camera-ready
+        at: 2013-09-15
+        reference: https://sigops.org/s/conferences/sosp/2013/cfp.html
+      - milestone: registration
+        at: 2013-09-07T23:59:00-04:00
+        tier: early
+        reference: https://sigops.org/s/conferences/sosp/2013/registration.html
+      - milestone: registration
+        at: 2013-10-27T23:59:00-04:00
+        tier: regular
+        reference: https://sigops.org/s/conferences/sosp/2013/registration.html
   2015:
     when:
       start: 2015-10-04
@@ -478,6 +699,8 @@ editions:
       - type: source
         url: https://www.sigops.org/s/conferences/sosp/2015/organizers.html
         label: Committee roster
+      - type: cfp
+        url: https://sigops.org/s/conferences/sosp/2015/website/index.html
     committees:
       program:
         - name: Steven Hand
@@ -493,6 +716,22 @@ editions:
         - name: Ethan Miller
           role: chair
           affiliation: UC Santa Cruz
+    deadlines:
+      - milestone: submission-registration
+        at: 2015-03-19T23:59:00+00:00
+        deliverable: abstract
+        reference: https://sigops.org/s/conferences/sosp/2015/website/index.html
+      - milestone: submission
+        at: 2015-03-26T23:59:00+00:00
+        deliverable: paper
+        reference: https://sigops.org/s/conferences/sosp/2015/website/index.html
+      - milestone: notification
+        at: 2015-06-29
+        reference: https://sigops.org/s/conferences/sosp/2015/website/index.html
+      - milestone: registration
+        at: 2015-09-03
+        tier: early
+        reference: https://sigops.org/s/conferences/sosp/2015/website/index.html
   2017:
     when:
       start: 2017-10-28
@@ -507,6 +746,10 @@ editions:
       - type: source
         url: https://www.sigops.org/s/conferences/sosp/2017/organizers.html
         label: Committee roster
+      - type: cfp
+        url: https://sigops.org/s/conferences/sosp/2017/call-for-papers.html
+      - type: cfp
+        url: https://sigops.org/s/conferences/sosp/2017/call-for-posters.html
     committees:
       program:
         - name: Lorenzo Alvisi
@@ -641,6 +884,30 @@ editions:
         - name: Lidong Zhou
           role: co-chair
           affiliation: Microsoft
+    deadlines:
+      - milestone: submission-registration
+        at: 2017-04-14T23:59:00+00:00
+        deliverable: abstract
+        reference: https://sigops.org/s/conferences/sosp/2017/call-for-papers.html
+      - milestone: submission
+        at: 2017-04-21T23:59:00+00:00
+        deliverable: paper
+        reference: https://sigops.org/s/conferences/sosp/2017/call-for-papers.html
+      - milestone: submission
+        at: 2017-07-24
+        deliverable: rebuttal
+        reference: https://sigops.org/s/conferences/sosp/2017/call-for-papers.html
+      - milestone: notification
+        at: 2017-08-07T23:59:00+00:00
+        reference: https://sigops.org/s/conferences/sosp/2017/call-for-papers.html
+      - milestone: submission
+        at: 2017-09-20T23:59:59+00:00
+        deliverable: poster
+        reference: https://sigops.org/s/conferences/sosp/2017/call-for-posters.html
+      - milestone: notification
+        at: 2017-09-27
+        deliverable: poster
+        reference: https://sigops.org/s/conferences/sosp/2017/call-for-posters.html
   2019:
     when:
       start: 2019-10-27
@@ -658,6 +925,9 @@ editions:
       - type: source
         url: https://www.sigops.org/s/conferences/sosp/2019/organizers.html
         label: Committee roster
+      - type: source
+        url: https://www.sigops.org/s/conferences/sosp/2019/
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2019-04-17T23:59:00+00:00
@@ -673,6 +943,14 @@ editions:
       - milestone: camera-ready
         at: 2019-08-30
         reference: https://www.sigops.org/s/conferences/sosp/2019/cfp.html
+      - milestone: registration
+        at: 2019-09-15
+        tier: early
+        reference: https://www.sigops.org/s/conferences/sosp/2019/
+      - milestone: registration
+        at: 2019-10-15
+        tier: regular
+        reference: https://www.sigops.org/s/conferences/sosp/2019/
     committees:
       organizing:
         - name: Tim Brecht
@@ -799,6 +1077,39 @@ editions:
         label: Conference history
       - type: website
         url: https://sosp.org/2021
+      - type: cfp
+        url: https://sosp2021.mpi-sws.org//cfp.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2021-04-30T14:59:00-07:00
+        deliverable: abstract
+        reference: https://sosp2021.mpi-sws.org//cfp.html
+      - milestone: submission
+        at: 2021-05-07T14:59:00-07:00
+        deliverable: paper
+        reference: https://sosp2021.mpi-sws.org//cfp.html
+      - milestone: notification
+        at: 2021-07-20
+        label: Reviews available
+        reference: https://sosp2021.mpi-sws.org//cfp.html
+      - milestone: submission
+        at: 2021-07-23T14:59:00-07:00
+        deliverable: rebuttal
+        reference: https://sosp2021.mpi-sws.org//cfp.html
+      - milestone: notification
+        at: 2021-08-09
+        reference: https://sosp2021.mpi-sws.org//cfp.html
+      - milestone: submission-registration
+        at: 2021-08-13
+        label: Artifacts
+        reference: https://sosp2021.mpi-sws.org//cfp.html
+      - milestone: submission
+        at: 2021-08-20
+        label: Artifacts
+        reference: https://sosp2021.mpi-sws.org//cfp.html
+      - milestone: camera-ready
+        at: 2021-09-27
+        reference: https://sosp2021.mpi-sws.org//cfp.html
   2023:
     when:
       start: 2023-10-23
@@ -810,6 +1121,39 @@ editions:
         label: Conference history
       - type: website
         url: https://sosp.org/2023
+      - type: cfp
+        url: https://sosp2023.mpi-sws.org//cfp.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2023-04-10T23:59:00-04:00
+        deliverable: abstract
+        reference: https://sosp2023.mpi-sws.org//cfp.html
+      - milestone: submission
+        at: 2023-04-17T23:59:00-04:00
+        deliverable: paper
+        reference: https://sosp2023.mpi-sws.org//cfp.html
+      - milestone: notification
+        at: 2023-07-01
+        label: Reviews available
+        reference: https://sosp2023.mpi-sws.org//cfp.html
+      - milestone: submission
+        at: 2023-07-06
+        deliverable: rebuttal
+        reference: https://sosp2023.mpi-sws.org//cfp.html
+      - milestone: notification
+        at: 2023-07-16
+        reference: https://sosp2023.mpi-sws.org//cfp.html
+      - milestone: submission-registration
+        at: 2023-07-21T18:00:00-04:00
+        label: Artifacts
+        reference: https://sosp2023.mpi-sws.org//cfp.html
+      - milestone: submission
+        at: 2023-07-28T18:00:00-04:00
+        label: Artifacts
+        reference: https://sosp2023.mpi-sws.org//cfp.html
+      - milestone: camera-ready
+        at: 2023-09-11
+        reference: https://sosp2023.mpi-sws.org//cfp.html
   2024:
     when:
       start: 2024-11-04
@@ -830,6 +1174,8 @@ editions:
       - type: source
         url: https://www.sigops.org/s/conferences/sosp/2024/organizers.html
         label: Committee roster
+      - type: cfp
+        url: https://sigops.org/s/conferences/sosp/2024/cfpo.html
     counts:
       submissions:
         overall:
@@ -850,6 +1196,14 @@ editions:
       - milestone: camera-ready
         at: 2024-09-23
         reference: https://www.sigops.org/s/conferences/sosp/2024/cfp.html
+      - milestone: submission
+        at: 2024-09-20T23:59:59-12:00
+        deliverable: poster
+        reference: https://sigops.org/s/conferences/sosp/2024/cfpo.html
+      - milestone: notification
+        at: 2024-10-06
+        deliverable: poster
+        reference: https://sigops.org/s/conferences/sosp/2024/cfpo.html
     committees:
       program:
         - name: Andrea Arpaci-Dusseau
@@ -1030,6 +1384,11 @@ editions:
       - type: source
         url: https://www.sigops.org/s/conferences/sosp/2025/organizers.html
         label: Committee roster
+      - type: cfp
+        url: https://sigops.org/s/conferences/sosp/2025/cfpo.html
+      - type: source
+        url: https://sigops.org/s/conferences/sosp/2025//registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2025-04-10T23:59:00-07:00
@@ -1045,6 +1404,24 @@ editions:
       - milestone: camera-ready
         at: 2025-09-01
         reference: https://www.sigops.org/s/conferences/sosp/2025/cfp.html
+      - milestone: submission
+        at: 2025-09-07T23:59:59-12:00
+        deliverable: poster
+        reference: https://sigops.org/s/conferences/sosp/2025/cfpo.html
+        previous:
+          - at: 2025-09-01
+            reason: extended
+      - milestone: notification
+        at: 2025-09-15
+        deliverable: poster
+        reference: https://sigops.org/s/conferences/sosp/2025/cfpo.html
+        previous:
+          - at: 2025-09-08
+            reason: extended
+      - milestone: registration
+        at: 2025-09-08
+        tier: early
+        reference: https://sigops.org/s/conferences/sosp/2025//registration.html
     committees:
       program:
         - name: Rebecca Isaacs
@@ -1227,6 +1604,8 @@ editions:
       - type: source
         url: https://www.sigops.org/s/conferences/sosp/2026/organizers.html
         label: Committee roster
+      - type: cfp
+        url: https://sigops.org/s/conferences/sosp/2026/cfpo.html
     deadlines:
       - milestone: submission-registration
         at: 2026-03-26T23:59:00-12:00
@@ -1242,6 +1621,14 @@ editions:
       - milestone: camera-ready
         at: 2026-08-28
         reference: https://www.sigops.org/s/conferences/sosp/2026/cfp.html
+      - milestone: submission
+        at: 2026-07-10T23:59:00-12:00
+        deliverable: poster
+        reference: https://sigops.org/s/conferences/sosp/2026/cfpo.html
+      - milestone: notification
+        at: 2026-07-20
+        deliverable: poster
+        reference: https://sigops.org/s/conferences/sosp/2026/cfpo.html
     committees:
       program:
         - name: Angela Demke Brown

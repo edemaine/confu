@@ -298,12 +298,18 @@ editions:
             count: 166
     deadlines:
       - milestone: submission
-        at: 2006-08-18
-        reference: https://link.springer.com/book/10.1007/11941378
+        at: 2006-08-18T00:00:00Z
+        reference: https://web.archive.org/web/20070730160102/https://www.isical.ac.in/~indocrypt/right.html
       - milestone: submission
-        at: 2006-08-21
-        reference: https://link.springer.com/book/10.1007/11941378
+        at: 2006-08-21T12:00:00Z
+        reference: https://web.archive.org/web/20070730160102/https://www.isical.ac.in/~indocrypt/right.html
         deliverable: revision
+      - milestone: notification
+        at: 2006-09-22
+        reference: https://web.archive.org/web/20070730160102/https://www.isical.ac.in/~indocrypt/right.html
+      - milestone: camera-ready
+        at: 2006-10-02
+        reference: https://web.archive.org/web/20070730160102/https://www.isical.ac.in/~indocrypt/right.html
     committees:
       program:
         - name: Michel Abdalla
@@ -456,6 +462,8 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-10628-6
+      - type: cfp
+        url: https://2009.indocrypt.org/
     title: 10th International Conference on Cryptology in India
     counts:
       submissions:
@@ -502,6 +510,17 @@ editions:
         - name: P.K. Saxena
         - name: Jean-Pierre Tillich
         - name: C.E. Veni Madhavan
+    deadlines:
+      - milestone: submission
+        at: 2009-08-14
+        deliverable: paper
+        reference: https://2009.indocrypt.org/
+      - milestone: notification
+        at: 2009-09-28
+        reference: https://2009.indocrypt.org/
+      - milestone: camera-ready
+        at: 2009-10-02
+        reference: https://2009.indocrypt.org/
   2010:
     location: Hyderabad, India
     when:
@@ -516,6 +535,17 @@ editions:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-17401-8
     title: 11th International Conference on Cryptology in India
+    deadlines:
+      - milestone: submission
+        at: 2010-07-30
+        deliverable: paper
+        reference: https://web.archive.org/web/20200105094110/http://indocrypt2010.uwaterloo.ca/
+      - milestone: notification
+        at: 2010-09-17
+        reference: https://web.archive.org/web/20200105094110/http://indocrypt2010.uwaterloo.ca/
+      - milestone: camera-ready
+        at: 2010-09-24
+        reference: https://web.archive.org/web/20200105094110/http://indocrypt2010.uwaterloo.ca/
   2011:
     location: Chennai, India
     when:
@@ -623,7 +653,20 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-34931-7
+      - type: cfp
+        url: https://www.math.auckland.ac.nz/~sgal018/indocrypt2012/IndoFlyer.pdf
     title: 13th International Conference on Cryptology in India
+    deadlines:
+      - milestone: submission
+        at: 2012-07-23
+        deliverable: paper
+        reference: https://www.math.auckland.ac.nz/~sgal018/indocrypt2012/IndoFlyer.pdf
+      - milestone: notification
+        at: 2012-09-03
+        reference: https://www.math.auckland.ac.nz/~sgal018/indocrypt2012/IndoFlyer.pdf
+      - milestone: camera-ready
+        at: 2012-09-17
+        reference: https://www.math.auckland.ac.nz/~sgal018/indocrypt2012/IndoFlyer.pdf
   2013:
     location: Mumbai, India
     when:
@@ -675,6 +718,10 @@ editions:
       - milestone: camera-ready
         at: 2013-09-09
         reference: https://link.springer.com/book/10.1007/978-3-319-03515-4
+      - milestone: registration
+        at: 2013-10-30
+        tier: early
+        reference: https://web.archive.org/web/20141103183056/http://indocrypt.hbni.ac.in/
     committees:
       program:
         - name: Martin R. Albrecht
@@ -730,6 +777,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-319-13039-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-13039-2/1
+        label: Proceedings preface
     title: 15th International Conference on Cryptology in India
     counts:
       submissions:
@@ -740,6 +790,9 @@ editions:
       - milestone: submission
         at: 2014-07-28
         reference: https://link.springer.com/book/10.1007/978-3-319-13039-2
+      - milestone: camera-ready
+        at: 2014-09-22
+        reference: https://link.springer.com/content/pdf/bfm:978-3-319-13039-2/1
     committees:
       program:
         - name: Martin Albrecht
@@ -892,6 +945,28 @@ editions:
         - name: Jean-Pierre Seifert
         - name: Sourav Sen Gupta
         - name: François-Xavier Standaert
+    deadlines:
+      - milestone: submission
+        at: 2016-08-02T23:00:00+05:30
+        deliverable: paper
+        reference: https://web.archive.org/web/20170910120313/http://indocrypt2016.iiitd.edu.in/
+        previous:
+          - at: 2016-07-25
+            reason: extended
+      - milestone: notification
+        at: 2016-09-19
+        reference: https://web.archive.org/web/20170910120313/http://indocrypt2016.iiitd.edu.in/
+        previous:
+          - at: 2016-09-12
+            reason: rescheduled
+          - at: 2016-09-16
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2016-10-05
+        reference: https://web.archive.org/web/20170910120313/http://indocrypt2016.iiitd.edu.in/
+        previous:
+          - at: 2016-10-03
+            reason: extended
   2017:
     location: Chennai, India
     when:
@@ -906,6 +981,17 @@ editions:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-319-71667-1
     title: 18th International Conference on Cryptology in India
+    deadlines:
+      - milestone: submission
+        at: 2017-08-27T12:00:00Z
+        deliverable: paper
+        reference: https://web.archive.org/web/20180422012713/http://events.csa.iisc.ernet.in/indocrypt2017
+      - milestone: notification
+        at: 2017-10-05
+        reference: https://web.archive.org/web/20180422012713/http://events.csa.iisc.ernet.in/indocrypt2017
+      - milestone: camera-ready
+        at: 2017-10-15
+        reference: https://web.archive.org/web/20180422012713/http://events.csa.iisc.ernet.in/indocrypt2017
   2018:
     location: New Delhi, India
     when:
@@ -969,6 +1055,20 @@ editions:
         - name: Kazuki Yoneyama
         - name: Yu Yu
         - name: Vassilis Zikas
+    deadlines:
+      - milestone: submission
+        at: 2018-08-30T11:59:00Z
+        deliverable: paper
+        reference: https://www.isical.ac.in/~indocrypt/
+        previous:
+          - at: 2018-08-25
+            reason: extended
+      - milestone: notification
+        at: 2018-10-12
+        reference: https://www.isical.ac.in/~indocrypt/
+      - milestone: camera-ready
+        at: 2018-10-22
+        reference: https://www.isical.ac.in/~indocrypt/
   2019:
     location: Hyderabad, India
     when:
@@ -982,6 +1082,8 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-030-35423-7
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2019/08/dmanet-indocrypt19-deadline-extended-to.html
     title: 20th International Conference on Cryptology in India
     counts:
       submissions:
@@ -1055,6 +1157,17 @@ editions:
         - name: Jiangshan Yu
         - name: Bin Zhang
         - name: Bingsheng Zhang
+    deadlines:
+      - milestone: submission
+        at: 2019-08-20
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2019/08/dmanet-indocrypt19-deadline-extended-to.html
+      - milestone: notification
+        at: 2019-10-01
+        reference: https://dmatheorynet.blogspot.com/2019/08/dmanet-indocrypt19-deadline-extended-to.html
+      - milestone: camera-ready
+        at: 2019-10-20
+        reference: https://dmatheorynet.blogspot.com/2019/08/dmanet-indocrypt19-deadline-extended-to.html
   2020:
     location: Online
     when:
@@ -1222,6 +1335,17 @@ editions:
         - name: Michael Zohner
     notes:
       - The conference was held in Jaipur with remote participation.
+    deadlines:
+      - milestone: submission
+        at: 2021-09-07T11:59:00Z
+        deliverable: paper
+        reference: https://indocrypt2021.lnmiit.ac.in/
+      - milestone: notification
+        at: 2021-10-12
+        reference: https://indocrypt2021.lnmiit.ac.in/
+      - milestone: camera-ready
+        at: 2021-10-22
+        reference: https://indocrypt2021.lnmiit.ac.in/
   2022:
     location: Kolkata, India
     when:
@@ -1235,6 +1359,8 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-031-22912-1
+      - type: cfp
+        url: https://easychair.org/cfp/Indocrypt2022
     title: 23rd International Conference on Cryptology in India
     counts:
       submissions:
@@ -1298,6 +1424,24 @@ editions:
         - name: Alexandre Wallet
         - name: Yuyu Wang
         - name: Jun Xu
+    deadlines:
+      - milestone: submission-registration
+        at: 2022-09-01T23:59:00-12:00
+        deliverable: abstract
+        reference: https://easychair.org/cfp/Indocrypt2022
+      - milestone: submission
+        at: 2022-09-07T23:59:00-12:00
+        deliverable: paper
+        reference: https://easychair.org/cfp/Indocrypt2022
+        previous:
+          - at: 2022-09-01T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2022-10-15
+        reference: https://easychair.org/cfp/Indocrypt2022
+      - milestone: camera-ready
+        at: 2022-10-25
+        reference: https://easychair.org/cfp/Indocrypt2022
   2023:
     location: Sancoale, Goa, India
     when:
@@ -1405,6 +1549,17 @@ editions:
         - name: Tapas Pal
         - name: Venkata Koppula
         - name: Yixin Shen
+    deadlines:
+      - milestone: submission
+        at: 2024-09-20
+        deliverable: paper
+        reference: https://setsindia.in/indocrypt2024/indocrypt
+        previous:
+          - at: 2024-09-08
+            reason: extended
+      - milestone: notification
+        at: 2024-10-18
+        reference: https://setsindia.in/indocrypt2024/indocrypt
   2025:
     location: Bhubaneswar, India
     when:
@@ -1490,6 +1645,18 @@ editions:
         - name: Yixin Shen
         - name: Takashima Katsuyuki
         - name: Steven Duong
+    deadlines:
+      - milestone: submission
+        at: 2025-09-10T23:59:59-12:00
+        deliverable: paper
+        reference: https://www.indocrypt2025.in/
+      - milestone: camera-ready
+        at: 2025-10-20T23:59:59-12:00
+        reference: https://www.indocrypt2025.in/
+      - milestone: registration
+        at: 2025-10-27T23:59:59-12:00
+        label: Author registration
+        reference: https://www.indocrypt2025.in/
   2026:
     location: Bengaluru, India
     when:
