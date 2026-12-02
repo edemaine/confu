@@ -1,9 +1,426 @@
 id: EURO
 acronym: EURO
-title: European Conference on Operations Research
+title: European Conference on Operational Research
 topics:
   - optimization
+links:
+  - type: website
+    url: https://www.euro-online.org/web/pages/312/euro-k-conferences
+    label: Series website
+  - type: source
+    url: https://www.euro-online.org/web/pages/421/activities-list
+    label: Historical archive
 editions:
+  1975:
+    when:
+      start: 1975-01-27
+      end: 1975-01-29
+    location: Brussels, Belgium
+    title: European Conference on Operational Research (EURO I)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 506
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 115
+    committees:
+      program:
+        - name: Hans-Jürgen Zimmermann
+          role: chair
+          affiliation: Germany
+      organizing:
+        - name: Jean-Pierre Brans
+          role: chair
+          affiliation: Belgium
+  1976:
+    when:
+      start: 1976-11-29
+      end: 1976-12-01
+    location: Stockholm, Sweden
+    title: European Conference on Operational Research (EURO II)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 481
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 171
+    committees:
+      program:
+        - name: Marc Roubens
+          role: chair
+          affiliation: Belgium
+      organizing:
+        - name: Sven-Eric Andersson
+          role: chair
+          affiliation: Sweden
+  1979:
+    when:
+      start: 1979-04-09
+      end: 1979-04-11
+    location: Amsterdam, Netherlands
+    title: European Conference on Operational Research (EURO III)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 508
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 276
+    committees:
+      program:
+        - name: Jakob Krarup
+          role: chair
+          affiliation: Denmark
+      organizing:
+        - name: Christiaan Bernhard Tilanus
+          role: chair
+          affiliation: The Netherlands
+  1980:
+    when:
+      start: 1980-07-22
+      end: 1980-07-25
+    location: Cambridge, England, UK
+    title: European Conference on Operational Research (EURO IV)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 610
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 340
+    committees:
+      program:
+        - name: Jean-Pierre Brans
+          role: chair
+          affiliation: Belgium
+      organizing:
+        - name: Maurice Shutler
+          role: chair
+          affiliation: UK
+  1982:
+    when:
+      start: 1982-07-12
+      end: 1982-07-14
+    location: Lausanne, Switzerland
+    title: European Conference on Operational Research (EURO V/TIMS XXV)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 598
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 267
+    committees:
+      program:
+        - name: Brian Haley
+          role: chair
+          affiliation: UK
+      organizing:
+        - name: Dominique de Werra
+          role: chair
+          affiliation: Switzerland
+  1983:
+    when:
+      start: 1983-07-19
+      end: 1983-07-22
+    location: Vienna, Austria
+    title: European Conference on Operational Research (EURO VI)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 488
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 288
+    committees:
+      program:
+        - name: Christer Carlsson
+          role: chair
+          affiliation: Finland
+      organizing:
+        - name: Peter Harhammer
+          role: chair
+          affiliation: Austria
+  1985:
+    when:
+      start: 1985-06-16
+      end: 1985-06-19
+    location: Bologna, Italy
+    title: European Conference on Operational Research (EURO VII)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 550
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 417
+    committees:
+      program:
+        - name: Eric Jacquet-Lagrèze
+          role: chair
+          affiliation: France
+      organizing:
+        - name: Paolo Toth
+          role: chair
+          affiliation: Italy
+  1986:
+    when:
+      start: 1986-09-16
+      end: 1986-09-19
+    location: Lisbon, Portugal
+    title: European Conference on Operational Research (EURO VIII)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 496
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 352
+    committees:
+      program:
+        - name: Rolfe Tomlinson
+          role: chair
+          affiliation: UK
+      organizing:
+        - name: Isabel Themido
+          role: chair
+          affiliation: Portugal
+  1988:
+    when:
+      start: 1988-07-05
+      end: 1988-07-08
+    location: Paris, France
+    title: European Conference on Operational Research (EURO IX/TIMS XXVIII)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 1176
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 925
+    committees:
+      program:
+        - name: Philippe Vincke
+          role: chair
+          affiliation: Belgium
+      organizing:
+        - name: Pierre Tolla
+          role: chair
+          affiliation: France
+  1989:
+    when:
+      start: 1989-06-27
+      end: 1989-06-30
+    location: Belgrade, Yugoslavia
+    title: European Conference on Operational Research (EURO X)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 295
+    committees:
+      program:
+        - name: Rainer Burkard
+          role: chair
+          affiliation: Austria
+      organizing:
+        - name: Vladan Batanovic
+          role: chair
+          affiliation: Yugoslavia
+  1991:
+    when:
+      start: 1991-07-16
+      end: 1991-07-19
+    location: Aachen, Germany
+    title: European Conference on Operational Research (EURO XI)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 743
+    committees:
+      program:
+        - name: Jürg Kohlas
+          role: chair
+          affiliation: Switzerland
+      organizing:
+        - name: Hans-Jürgen Zimmermann
+          role: chair
+          affiliation: Germany
+  1992:
+    when:
+      start: 1992-06-29
+      end: 1992-07-01
+    location: Helsinki, Finland
+    title: European Conference on Operational Research (EURO XII/TIMS XXXI)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 1206
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 935
+    committees:
+      program:
+        - name: Francesco Maffioli
+          role: chair
+          affiliation: Italy
+      organizing:
+        - name: Christer Carlsson
+          role: chair
+          affiliation: Finland
+  1994:
+    when:
+      start: 1994-07-19
+      end: 1994-07-22
+    location: Glasgow, Scotland, UK
+    title: European Conference on Operational Research (EURO XIII/OR 36)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 745
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 596
+    committees:
+      program:
+        - name: Denis Bouyssou
+          role: chair
+          affiliation: France
+      organizing:
+        - name: Valerie Belton
+          role: chair
+          affiliation: UK
+  1995:
+    when:
+      start: 1995-07-03
+      end: 1995-07-06
+    location: Jerusalem, Israel
+    title: European Conference on Operational Research (EURO XIV)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: OR: Towards Intelligent Decision Support."
+    counts:
+      registrations:
+        total: 642
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 620
+    committees:
+      program:
+        - name: Roman Słowiński
+          role: chair
+          affiliation: Poland
+      organizing:
+        - name: Zilla Sinuany-Stern
+          role: chair
+          affiliation: Israel
+  1997:
+    when:
+      start: 1997-07-14
+      end: 1997-07-17
+    location: Barcelona, Spain
+    title: European Conference on Operational Research (EURO XV/INFORMS XXXIV)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 1048
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 962
+    committees:
+      program:
+        - name: Luis Valdares Tavares
+          role: chair
+          affiliation: Portugal
+      organizing:
+        - name: Jaume Barcelo
+          role: chair
+          affiliation: Spain
+  1998:
+    when:
+      start: 1998-07-12
+      end: 1998-07-15
+    location: Brussels, Belgium
+    title: European Conference on Operational Research (EURO XVI)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 760
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 680
+    committees:
+      program:
+        - name: Benedetto Matarazzo
+          role: chair
+          affiliation: Italy
+      organizing:
+        - name: Jacques Teghem
+          role: chair
+          affiliation: Belgium
   2000:
     title: 17th European Conference on Operational Research
     deadlines:
@@ -19,6 +436,27 @@ editions:
     links:
       - type: website
         url: http://www.sztaki.hu/conferences/euro17
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: O.R. for a United Europe."
+    counts:
+      registrations:
+        total: 536
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 502
+    committees:
+      program:
+        - name: Jakob Krarup
+          role: chair
+          affiliation: Denmark
+      organizing:
+        - name: András Prékopa
+          role: chair
+          affiliation: Hungary
   2001:
     title: 18th European Conference on Operations Research
     deadlines:
@@ -27,9 +465,774 @@ editions:
       - milestone: registration
         at: 2001-05-01
     when:
-      start: 2001-07-09
+      start: 2001-07-08
       end: 2001-07-11
     location: Erasmus University Rotterdam, Rotterdam, Netherlands
     links:
       - type: website
         url: http://www.euro2001.org/
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 650
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 586
+    committees:
+      program:
+        - name: Luk Van Wassenhove
+          role: chair
+          affiliation: Belgium
+      organizing:
+        - name: Jo van Nunen
+          role: chair
+          affiliation: The Netherlands
+  2003:
+    when:
+      start: 2003-07-06
+      end: 2003-07-10
+    location: Istanbul, Turkey
+    title: European Conference on Operational Research (EURO XIX/INFORMS)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: New Opportunities for Operations Research."
+    counts:
+      registrations:
+        total: 1641
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 1510
+    committees:
+      program:
+        - name: Gerhard Wäscher
+          role: chair
+          affiliation: Germany
+      organizing:
+        - name: Gülay Barbarosoglu
+          role: chair
+          affiliation: Turkey
+  2004:
+    when:
+      start: 2004-07-04
+      end: 2004-07-07
+    location: Rhodes, Greece
+    title: European Conference on Operational Research (EURO XX)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: OR and the Management of Electronic Services."
+    counts:
+      registrations:
+        total: 530
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 372
+    committees:
+      program:
+        - name: Raymond Bisdorff
+          role: chair
+          affiliation: Luxembourg
+      organizing:
+        - name: Yannis Siskos
+          role: chair
+          affiliation: Greece
+  2006:
+    when:
+      start: 2006-07-02
+      end: 2006-07-05
+    location: Reykjavik, Iceland
+    title: European Conference on Operational Research (EURO XXI)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: OR for Better Management of Sustainable Development."
+    counts:
+      registrations:
+        total: 1541
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 1477
+    committees:
+      program:
+        - name: Tuula Kinnunen
+          role: chair
+          affiliation: Finland
+      organizing:
+        - name: Snjólfur Ólafsson
+          role: chair
+          affiliation: Iceland
+  2007:
+    when:
+      start: 2007-07-08
+      end: 2007-07-11
+    location: Prague, Czech Republic
+    title: European Conference on Operational Research (EURO XXII)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: OR Creates Bridges."
+    counts:
+      registrations:
+        total: 2022
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 1710
+    committees:
+      program:
+        - name: Ulrike Leopold-Wildburger
+          role: chair
+          affiliation: Austria
+      organizing:
+        - name: Josef Jablonský
+          role: chair
+          affiliation: Czech Republic
+  2009:
+    when:
+      start: 2009-07-05
+      end: 2009-07-08
+    location: Bonn, Germany
+    title: European Conference on Operational Research (EURO XXIII)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: OR Creating Competitive Advantage."
+    counts:
+      registrations:
+        total: 2200
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 2000
+    committees:
+      program:
+        - name: Gerhard Woeginger
+          role: chair
+          affiliation: The Netherlands
+      organizing:
+        - name: Erwin Pesch
+          role: chair
+          affiliation: Germany
+  2010:
+    when:
+      start: 2010-07-11
+      end: 2010-07-14
+    location: Lisbon, Portugal
+    title: European Conference on Operational Research (EURO XXIV)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: O.R.: A Tool for Innovation."
+    counts:
+      registrations:
+        total: 2541
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 2351
+    committees:
+      program:
+        - name: Silvano Martello
+          role: chair
+          affiliation: Italy
+      organizing:
+        - name: José Pinto Paixão
+          role: chair
+          affiliation: Portugal
+  2012:
+    when:
+      start: 2012-07-08
+      end: 2012-07-11
+    location: Vilnius, Lithuania
+    title: European Conference on Operational Research (EURO XXV)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: OR Connecting Sciences."
+    counts:
+      registrations:
+        total: 2100
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 2000
+    committees:
+      program:
+        - name: Marielle Christiansen
+          role: chair
+          affiliation: Norway
+      organizing:
+        - name: Leonidas Sakalauskas
+          role: chair
+          affiliation: Lithuania
+  2013:
+    when:
+      start: 2013-07-01
+      end: 2013-07-04
+    location: Rome, Italy
+    title: European Conference on Operational Research (EURO XXVI/INFORMS)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - "Conference theme: All Roads Lead to OR."
+    counts:
+      registrations:
+        total: 3553
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 3116
+    committees:
+      program:
+        - name: Marc Sevaux
+          role: chair
+          affiliation: France
+        - name: David Simchi-Levi
+          role: chair
+          affiliation: USA
+      organizing:
+        - name: Paolo Dell’Olmo
+          role: chair
+          affiliation: Italy
+  2015:
+    when:
+      start: 2015-07-12
+      end: 2015-07-15
+    location: Glasgow, Scotland, UK
+    title: European Conference on Operational Research (EURO XXVII)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 2134
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 1924
+    committees:
+      program:
+        - name: David Pisinger
+          role: chair
+          affiliation: Denmark
+      organizing:
+        - name: Valerie Belton
+          role: chair
+          affiliation: UK
+        - name: Tim Bedford
+          role: chair
+          affiliation: UK
+  2016:
+    when:
+      start: 2016-07-03
+      end: 2016-07-06
+    location: Poznań, Poland
+    title: European Conference on Operational Research (EURO XXVIII)
+    links:
+      - type: website
+        url: https://euro2016.euro-online.org/
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+      - type: source
+        url: https://euro2016.euro-online.org/index.html%3Fp=35.html
+        label: Committees
+    counts:
+      registrations:
+        total: 1825
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 1580
+    committees:
+      program:
+        - name: Daniele Vigo
+          role: chair
+          affiliation: Italy
+        - name: Tolga Bektas
+          affiliation: University of Southampton, United Kingdom
+        - name: Erik Demeulemeester
+          affiliation: KU Leuven, Belgium
+        - name: Wout Dullaert
+          affiliation: VU Amsterdam, Netherlands
+        - name: Salvatore Greco
+          affiliation: University of Catania, Italy
+        - name: Ruth Kaufman
+          affiliation: London School of Economics, United Kingdom
+        - name: Ekaterina Kostina
+          affiliation: University of Heidelberg, Germany
+        - name: Ivana Ljubic
+          affiliation: ESSEC Business School, France
+        - name: Marco Lubbecke
+          affiliation: RWTH Aachen University, Germany
+        - name: Inês Marques
+          affiliation: University of Lisbon, Portugal
+        - name: Mustafa Pinar
+          affiliation: Bilkent University, Turkey
+        - name: Dolores Romero Morales
+          affiliation: Copenhagen Business School, Denmark
+        - name: David Pisinger
+          affiliation: Technical University of Denmark, Denmark
+        - name: Joanna Józefowska
+          affiliation: Poznan University of Technology, Poland
+        - name: Gerhard-Wilhelm Weber
+          affiliation: Middle East Technical University, Turkey
+        - name: Sally Brailsford
+          affiliation: EURO Vice President I (2015), United Kingdom
+        - name: Albert Wagelmans
+          affiliation: EURO Vice President I (2016), Netherlands
+      organizing:
+        - name: Joanna Józefowska
+          role: chair
+          affiliation: Poland
+        - name: Janusz Kacprzyk
+          affiliation: Polish Operational and Systems Research Society, Poland
+        - name: Daniele Vigo
+          affiliation: University of Bologna, Italy
+        - name: Sally Brailsford
+          affiliation: EURO Vice President I (2015), United Kingdom
+        - name: Sarah Fores
+          affiliation: EURO Manager, United Kingdom
+        - name: Jan Węglarz
+          affiliation: Poznan University of Technology, Poland
+        - name: Roman Słowiński
+          affiliation: Poznan University of Technology, Poland
+        - name: Jacek Błażewicz
+          affiliation: Poznan University of Technology, Poland
+        - name: Jan Owsiński
+          affiliation: Polish Operational and Systems Research Society, Poland
+        - name: Maciej Stroiński
+          affiliation: Poznan Supercomputing and Networking Center, Poland
+        - name: Mateusz Cicheński
+          affiliation: Poznan University of Technology, Poland
+        - name: Miłosz Kadziński
+          affiliation: Poznan University of Technology, Poland
+        - name: Grzegorz Pawlak
+          affiliation: Poznan University of Technology, Poland
+        - name: Rafał Różycki
+          affiliation: Poznan University of Technology, Poland
+  2018:
+    when:
+      start: 2018-07-08
+      end: 2018-07-11
+    location: Valencia, Spain
+    title: European Conference on Operational Research (EURO XXIX)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 2432
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 2043
+    committees:
+      program:
+        - name: Greet Vanden Berghe
+          role: chair
+          affiliation: Belgium
+      organizing:
+        - name: Ramón Álvarez-Valdés
+          role: chair
+          affiliation: Spain
+        - name: Rubén Ruiz García
+          role: chair
+          affiliation: Spain
+  2019:
+    when:
+      start: 2019-06-23
+      end: 2019-06-26
+    location: Dublin, Ireland
+    title: European Conference on Operational Research (EURO XXX)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 2431
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 2041
+    committees:
+      program:
+        - name: Luis Gouveia
+          role: chair
+          affiliation: Portugal
+      organizing:
+        - name: Cathal Brugha
+          role: chair
+          affiliation: Ireland
+        - name: Seán McGarraghy
+          role: chair
+          affiliation: Ireland
+  2021:
+    when:
+      start: 2021-07-11
+      end: 2021-07-14
+    location: Athens, Greece
+    title: European Conference on Operational Research (EURO XXXI)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    notes:
+      - EURO reports 355 in-person and 1,753 online participants.
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 2190
+    committees:
+      program:
+        - name: Rudolf Vetschera
+          role: chair
+          affiliation: Austria
+      organizing:
+        - name: Nikolaos Matsatsinis
+          role: chair
+          affiliation: Greece
+        - name: John Psarras
+          role: chair
+          affiliation: Greece
+  2022:
+    when:
+      start: 2022-07-03
+      end: 2022-07-06
+    location: Espoo, Finland
+    title: European Conference on Operational Research (EURO XXXII)
+    links:
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+      - type: source
+        url: https://euro2022.euro-online.org/index.html
+        label: Important dates
+      - type: website
+        url: https://euro2022.euro-online.org/index.html
+    counts:
+      registrations:
+        total: 1897
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 1490
+    committees:
+      program:
+        - name: Dolores Romero Morales
+          role: chair
+          affiliation: Denmark
+      organizing:
+        - name: Antti Punkka
+          role: chair
+          affiliation: Finland
+        - name: Juuso Liesiö
+          role: chair
+          affiliation: Finland
+        - name: Eeva Vilkkumaa
+          role: chair
+          affiliation: Finland
+    deadlines:
+      - milestone: submission
+        at: 2022-03-25
+        deliverable: abstract
+        reference: https://euro2022.euro-online.org/index.html
+        previous:
+          - at: 2022-03-04
+            reason: extended
+      - milestone: notification
+        at: 2022-04-04
+        reference: https://euro2022.euro-online.org/index.html
+      - milestone: registration
+        at: 2022-04-08
+        tier: early
+        reference: https://euro2022.euro-online.org/index.html
+        previous:
+          - at: 2022-03-25
+            reason: extended
+      - milestone: registration
+        at: 2022-04-08
+        id: author
+        label: Author registration
+        reference: https://euro2022.euro-online.org/index.html
+  2024:
+    when:
+      start: 2024-06-30
+      end: 2024-07-03
+    location: Copenhagen, Denmark
+    title: European Conference on Operational Research (EURO XXXIII)
+    links:
+      - type: website
+        url: https://www.euro2024cph.dk/
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    counts:
+      registrations:
+        total: 3026
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 2458
+    committees:
+      program:
+        - name: Marta Szachniuk
+          role: chair
+          affiliation: Poland
+      organizing:
+        - name: Dario Pacino
+          role: chair
+          affiliation: Denmark
+  2025:
+    when:
+      start: 2025-06-22
+      end: 2025-06-25
+    location: Leeds, England, UK
+    title: European Conference on Operational Research (EURO XXXIV)
+    links:
+      - type: website
+        url: https://euro2025leeds.uk/
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+      - type: source
+        url: https://euro2025leeds.uk/key-dates/
+        label: Important dates
+      - type: source
+        url: https://euro2025leeds.uk/programme-committee/
+        label: Programme committee
+    counts:
+      registrations:
+        total: 2116
+      submissions:
+        breakdown:
+          - label: Papers reported by EURO
+            count: 1686
+    committees:
+      program:
+        - name: Rita D'Ecclesia
+          role: chair
+          affiliation: Italy
+        - name: Christian Artigues
+          affiliation: LAAS-CNRS, France
+        - name: Audrius Banaitis
+          affiliation: Vilnius Tech, Lithuania
+        - name: Julia Bennell
+          affiliation: University of Leeds, UK
+        - name: Giancarlo Bigi
+          affiliation: University of Pisa, Italy
+        - name: Sarah Fores
+          affiliation: EURO / University of Leeds, UK
+        - name: Bernard Fortz
+          affiliation: EURO / University of Liège, Belgium
+        - name: Dries Goosens
+          affiliation: University of Ghent, Belgium
+        - name: Florian Jaehn
+          affiliation: Helmut Schmidt University, Germany
+        - name: Karsten Kieckhäfer
+          affiliation: University of Hagen, Germany
+        - name: Miloš Kopa
+          affiliation: Charles University, Czechia
+        - name: Juuso Liesiö
+          affiliation: Aalto University, Finland
+        - name: Seán McGarraghy
+          affiliation: University College Dublin​, Ireland
+        - name: Belén Melián
+          affiliation: University of La Laguna, Spain
+        - name: Ender Özcan
+          affiliation: University of Nottingham, UK
+        - name: Sanne Wøhlk
+          affiliation: Aarhus University, Denmark
+        - name: Luis Miguel Pla
+          affiliation: University of Lleida, Spain
+        - name: Melanie Reuter-Oppermann
+          affiliation: University of Twente, Netherlands
+        - name: Thomas Riis Stidsen
+          affiliation: Technical University of Denmark, Denmark
+        - name: Sibel Salman
+          affiliation: Koç University, Türkiye
+        - name: Sajid Siraj
+          affiliation: University of Leeds, UK
+        - name: Marta Szachniuk
+          affiliation: Poznan University of Technology, Poland
+        - name: Tony Wauters
+          affiliation: KU Leuven, Belgium
+        - name: Gerhard-Wilhelm Weber
+          affiliation: Poznan University of Technology, Poland
+        - name: Marc Weibel
+          affiliation: Zurich University of Applied Sciences, Switzerland
+      organizing:
+        - name: Julia Bennell
+          role: chair
+          affiliation: UK
+        - name: Sajid Siraj
+          role: chair
+          affiliation: UK
+    deadlines:
+      - milestone: submission
+        at: 2025-03-18T23:59:00+00:00
+        deliverable: abstract
+        reference: https://euro2025leeds.uk/key-dates/
+        previous:
+          - at: 2025-03-08T23:59:00+00:00
+            reason: extended
+      - milestone: notification
+        at: 2025-03-23
+        reference: https://euro2025leeds.uk/key-dates/
+      - milestone: registration
+        at: 2025-04-01
+        tier: early
+        reference: https://euro2025leeds.uk/key-dates/
+        previous:
+          - at: 2025-03-30
+            reason: extended
+      - milestone: registration
+        at: 2025-04-23
+        id: author
+        label: Author registration
+        reference: https://euro2025leeds.uk/key-dates/
+        previous:
+          - at: 2025-04-20
+            reason: extended
+      - milestone: registration
+        at: 2025-05-25
+        id: close
+        label: Registration closes
+        reference: https://euro2025leeds.uk/key-dates/
+  2027:
+    when:
+      start: 2027-07-11
+      end: 2027-07-14
+    location: Athens, Greece
+    title: European Conference on Operational Research (EURO XXXV)
+    links:
+      - type: website
+        url: https://euro2027athens.com/welcome/
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+      - type: source
+        url: https://euro2027athens.com/important-days/
+        label: Important dates
+      - type: source
+        url: https://euro2027athens.com/programme-committee/
+        label: Programme committee
+    committees:
+      program:
+        - name: Pascale Zaraté
+          role: chair
+          affiliation: France
+        - name: Marko Bohanec
+          affiliation: Department of Knowledge Technologies, Ljubljana, Slovenia
+        - name: Fatima Dargam
+          affiliation: SIMTECH GmbH, Austria
+        - name: Rita D’Ecclesia
+          affiliation: Sapienza University of Rome, Italy
+        - name: Pavlos Delias
+          affiliation: Democritus University of Thrace, Greece
+        - name: Sarah Fores
+          affiliation: EURO Manager
+        - name: Bernard Fortz
+          affiliation: Management School of Liège University, Belgium
+        - name: L. Alberto Franco
+          affiliation: Democritus University of Thrace, Greece
+        - name: Vanesa Guerrero
+          affiliation: Universidad Carlos III de Madrid, Spain
+        - name: Juuso Liesiö
+          affiliation: Aalto University School of Business, Finland
+        - name: Shaofeng Liu
+          affiliation: University of Plymouth, UK
+        - name: Nikolaos Matsatsinis
+          affiliation: Technical University of Crete, Greece
+        - name: Seán McGarraghy
+          affiliation: University College Dublin, Ireland
+        - name: Ana Barbosa Póvoa
+          affiliation: Instituto Superior Tecnico, University of Lisbon, Portugal
+        - name: Daniel Rehfeldt
+          affiliation: Zuse Institute Berlin, Germany
+        - name: Alberto Santini
+          affiliation: Universitat Pompeu Fabra, Spain
+        - name: Metin Türkay
+          affiliation: Koç University, Türkiye
+        - name: Nikos Tsotsolas
+          affiliation: University of West Attica, Greece
+        - name: Eeva Vilkkumaa
+          affiliation: Aalto University, Finland
+        - name: Gerhard Wilhelm Weber
+          affiliation: Poznan University of Technology, Poland
+      organizing:
+        - name: Nikolaos Matsatsinis
+          role: chair
+          affiliation: Greece
+        - name: Nikos Tsotsolas
+          role: chair
+          affiliation: Greece
+    deadlines:
+      - milestone: submission
+        at: 2027-02-28T23:59:00+00:00
+        deliverable: abstract
+        reference: https://euro2027athens.com/important-days/
+      - milestone: notification
+        at: 2027-03-16
+        reference: https://euro2027athens.com/important-days/
+      - milestone: registration
+        at: 2027-04-01
+        tier: early
+        reference: https://euro2027athens.com/important-days/
+      - milestone: registration
+        at: 2027-05-30
+        id: close
+        label: Registration closes
+        reference: https://euro2027athens.com/important-days/
+      - milestone: registration
+        at: 2027-04-22
+        tier: late
+        reference: https://euro2027athens.com/important-days/
+  2028:
+    when:
+      start: 2028-07-02
+      end: 2028-07-05
+    location: Munich, Germany
+    title: European Conference on Operational Research (EURO XXXVI)
+    links:
+      - type: website
+        url: https://euro2028.eu/
+      - type: source
+        url: https://www.euro-online.org/web/pages/421/activities-list
+        label: EURO conference history
+    committees:
+      program:
+        - name: Juuso Liesiö
+          role: chair
+          affiliation: Finland
+      organizing:
+        - name: Stefan Pickl
+          role: chair
+          affiliation: Germany

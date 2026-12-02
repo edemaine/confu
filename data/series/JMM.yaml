@@ -1,9 +1,551 @@
 id: JMM
 acronym: JMM
-title: Joint Mathematics Meetings of the AMS, MAA
+title: Joint Mathematics Meetings
 topics:
   - math
+links:
+  - type: website
+    url: https://jointmathematicsmeetings.org/jmm
+    label: Series website
 editions:
+  1934-1935:
+    when:
+      start: 1934-12-28
+      end: 1935-01-01
+    location: Pittsburgh, Pennsylvania, USA
+    links:
+      - type: source
+        url: https://www.alleghenymtn.maa.org/brief-section-history
+        label: AMS–MAA meeting record
+  1936:
+    when:
+      start: 1936-12-29
+      end: 1936-12-31
+    location: Durham, North Carolina, USA; Chapel Hill, North Carolina, USA
+    links:
+      - type: source
+        url: https://doi.org/10.1090/S0002-9904-1937-06491-3
+        label: AMS–MAA joint meeting report
+  1940-1941:
+    when:
+      start: 1940-12-30
+      end: 1941-01-01
+    location: Baton Rouge, Louisiana, USA
+    links:
+      - type: source
+        url: https://doi.org/10.1090/S0002-9904-1941-07400-8
+        label: AMS–MAA joint meeting report
+    counts:
+      submissions:
+        breakdown:
+          - label: Research papers given at AMS sessions
+            count: 90
+          - label: Research papers presented in person at AMS sessions
+            count: 40
+    committees:
+      organizing:
+        - name: S. T. Sanders
+          role: chair
+  1955:
+    when:
+      start: 1955-12-27
+      end: 1955-12-30
+    location: Houston, Texas, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/195512/195512FullIssue.pdf#page=3
+        label: AMS–MAA meeting record
+  1956:
+    when:
+      start: 1956-12-27
+      end: 1956-12-29
+    location: Rochester, New York, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/195604/195604FullIssue.pdf#page=2
+        label: AMS–MAA meeting record
+  1958:
+    when:
+      start: 1958-01-28
+      end: 1958-01-31
+    location: Cincinnati, Ohio, USA
+    links:
+      - type: source
+        url: https://www.utsystem.edu/sites/default/files/offices/board-of-regents/board-meetings/dockets/1-1011-1958.pdf#page=35
+        label: AMS–MAA meeting record
+      - type: source
+        url: https://www.ams.org/journals/notices/195708/195708FullIssue.pdf#page=2
+        label: AMS Notices calendar
+  1959:
+    when:
+      start: 1959-01-20
+      end: 1959-01-23
+    location: Philadelphia, Pennsylvania, USA
+    links:
+      - type: source
+        url: https://www.utsystem.edu/sites/default/files/offices/board-of-regents/board-meetings/dockets/3-1314-1959.pdf#page=42
+        label: AMS–MAA meeting record
+      - type: source
+        url: https://www.ams.org/journals/notices/195808/195808FullIssue.pdf#page=2
+        label: AMS Notices calendar
+  1960:
+    when:
+      start: 1960-01-27
+      end: 1960-01-30
+    location: Chicago, Illinois, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/195912/195912FullIssue.pdf#page=3
+        label: AMS Notices meeting record
+  1961:
+    when:
+      start: 1961-01-23
+      end: 1961-01-26
+    location: Washington, DC, USA
+    links:
+      - type: source
+        url: https://doi.org/10.1090/S0002-9904-1961-10568-5
+        label: AMS meeting report
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed papers presented at AMS sessions
+            count: 234
+  1962:
+    when:
+      start: 1962-01-22
+      end: 1962-01-26
+    location: Cincinnati, Ohio, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/196112/1961_12_08_58.pdf#page=5
+        label: AMS–MAA meeting record
+  1963:
+    when:
+      start: 1963-01-24
+      end: 1963-01-27
+    location: Berkeley, California, USA
+    links:
+      - type: source
+        url: https://doi.org/10.1090/S0002-9904-1963-10909-X
+        label: AMS–MAA joint meeting report
+  1964:
+    when:
+      start: 1964-01-23
+      end: 1964-01-27
+    location: Miami, Florida, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/196401/196401FullIssue.pdf#page=5
+        label: AMS Notices meeting record
+    deadlines:
+      - milestone: submission
+        at: 1963-11-26
+        deliverable: abstract
+        reference: https://www.ams.org/journals/notices/196311/196311FullIssue.pdf#page=4
+  1965:
+    when:
+      start: 1965-01-26
+      end: 1965-01-30
+    location: Denver, Colorado, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/196406/196406FullIssue.pdf#page=4
+        label: AMS Notices meeting record
+  1966:
+    when:
+      start: 1966-01-24
+      end: 1966-01-28
+    location: Chicago, Illinois, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/196406/196406FullIssue.pdf#page=4
+        label: AMS Notices meeting record
+  1967:
+    when:
+      start: 1967-01-24
+      end: 1967-01-28
+    location: Houston, Texas, USA
+    links:
+      - type: source
+        url: https://doi.org/10.1090/S0002-9904-1967-11723-3
+        label: AMS–MAA joint meeting record
+      - type: source
+        url: https://www.ams.org/journals/notices/196701/196701FullIssue.pdf#page=5
+        label: Joint meeting program
+  1968:
+    when:
+      start: 1968-01-23
+      end: 1968-01-26
+    location: San Francisco, California, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/196801/196801FullIssue.pdf#page=5
+        label: AMS–MAA joint meeting record
+  1969:
+    when:
+      start: 1969-01-23
+      end: 1969-01-27
+    location: New Orleans, Louisiana, USA
+    links:
+      - type: source
+        url: https://doi.org/10.1090/S0002-9904-1969-12206-8
+        label: AMS–MAA joint meeting record
+      - type: source
+        url: https://www.ams.org/journals/notices/196808/196808FullIssue.pdf#page=4
+        label: AMS Notices meeting announcement
+    deadlines:
+      - milestone: submission
+        at: 1968-11-08
+        deliverable: abstract
+        reference: https://www.ams.org/journals/notices/196808/196808FullIssue.pdf#page=4
+  1970:
+    location: San Antonio, Texas, USA
+    links:
+      - type: source
+        url: https://doi.org/10.1090/S0002-9904-1970-12445-4
+        label: AMS–MAA joint meeting record
+      - type: source
+        url: https://www.ams.org/journals/notices/196911/196911FullIssue.pdf#page=21
+        label: AMS Notices meeting announcement
+    when:
+      start: 1970-01-22
+      end: 1970-01-26
+    deadlines:
+      - milestone: submission
+        at: 1969-11-06
+        deliverable: abstract
+        reference: https://www.ams.org/journals/notices/196911/196911FullIssue.pdf#page=21
+  1971:
+    location: Atlantic City, New Jersey, USA
+    links:
+      - type: source
+        url: https://doi.org/10.1090/S0002-9904-1971-12682-4
+        label: AMS–MAA joint meeting record
+      - type: source
+        url: https://www.ams.org/journals/notices/197010/197010FullIssue.pdf#page=23
+        label: AMS Notices meeting announcement
+    when:
+      start: 1971-01-21
+      end: 1971-01-25
+    deadlines:
+      - milestone: submission
+        at: 1970-11-05
+        deliverable: abstract
+        reference: https://www.ams.org/journals/notices/197010/197010FullIssue.pdf#page=23
+  1972:
+    when:
+      start: 1972-01-17
+      end: 1972-01-20
+    location: Las Vegas, Nevada, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/197201/197201FullIssue.pdf#page=4
+        label: AMS–MAA joint meeting record
+  1973:
+    when:
+      start: 1973-01-25
+      end: 1973-01-28
+    location: Dallas, Texas, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/197211/197211FullIssue.pdf#page=20
+        label: AMS–MAA joint meeting record
+  1974:
+    when:
+      start: 1974-01-13
+      end: 1974-01-18
+    location: San Francisco, California, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/197401/197401FullIssue.pdf#page=4
+        label: AMS–MAA joint meeting record
+  1975:
+    when:
+      start: 1975-01-23
+      end: 1975-01-27
+    location: Washington, DC, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/197411/197411FullIssue.pdf#page=2
+        label: AMS–MAA joint meeting record
+  1976:
+    when:
+      start: 1976-01-22
+      end: 1976-01-26
+    location: San Antonio, Texas, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/197601/197601FullIssue.pdf#page=2
+        label: AMS–MAA joint meeting record
+  1977:
+    when:
+      start: 1977-01-26
+      end: 1977-01-30
+    location: Saint Louis, Missouri, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/197701/197701FullIssue.pdf
+        label: AMS–MAA joint meeting record
+  1978:
+    when:
+      start: 1978-01-04
+      end: 1978-01-08
+    location: Atlanta, Georgia, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/197701/197701FullIssue.pdf#page=2
+        label: AMS–MAA joint meeting record
+  1979:
+    when:
+      start: 1979-01-24
+      end: 1979-01-28
+    location: Biloxi, Mississippi, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/197901/197901FullIssue.pdf#page=4
+        label: AMS–MAA joint meeting record
+  1980:
+    when:
+      start: 1980-01-03
+      end: 1980-01-08
+    location: San Antonio, Texas, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198001/198001FullIssue.pdf#page=4
+        label: AMS–MAA joint meeting record
+  1981:
+    when:
+      start: 1981-01-07
+      end: 1981-01-11
+    location: San Francisco, California, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198101/198101FullIssue.pdf#page=4
+        label: AMS–MAA joint meeting record
+  1982:
+    when:
+      start: 1982-01-13
+      end: 1982-01-16
+    location: Cincinnati, Ohio, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198201/198201FullIssue.pdf#page=22
+        label: AMS–MAA joint meeting record
+  1983:
+    when:
+      start: 1983-01-05
+      end: 1983-01-09
+    location: Denver, Colorado, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198211/198211FullIssue.pdf#page=105
+        label: AMS–MAA joint meeting record
+  1984:
+    when:
+      start: 1984-01-25
+      end: 1984-01-28
+    location: Louisville, Kentucky, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198311/198311FullIssue.pdf#page=59
+        label: AMS–MAA joint meeting record
+  1985:
+    when:
+      start: 1985-01-09
+      end: 1985-01-13
+    location: Anaheim, California, USA
+    links:
+      - type: source
+        url: https://old.maa.org/sites/default/files/pdf/pubs/focus/past_issues/FOCUS_4_5.pdf#page=3
+        label: AMS–MAA joint meeting record
+    deadlines:
+      - milestone: submission
+        at: 1984-11-15
+        deliverable: abstract
+        reference: https://www.ams.org/journals/notices/198410/198410FullIssue.pdf#page=93
+  1986:
+    when:
+      start: 1986-01-07
+      end: 1986-01-11
+    location: New Orleans, Louisiana, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198601/198601FullIssue.pdf#page=59
+        label: AMS–MAA joint meeting record
+  1987:
+    when:
+      start: 1987-01-21
+      end: 1987-01-24
+    location: San Antonio, Texas, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198701/198701FullIssue.pdf#page=51
+        label: AMS–MAA joint meeting record
+  1988:
+    when:
+      start: 1988-01-06
+      end: 1988-01-09
+    location: Atlanta, Georgia, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198801/198801FullIssue.pdf#page=57
+        label: AMS–MAA joint meeting record
+  1989:
+    when:
+      start: 1989-01-11
+      end: 1989-01-14
+    location: Phoenix, Arizona, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198810/198810FullIssue.pdf#page=81
+        label: AMS–MAA joint meeting record
+  1990:
+    when:
+      start: 1990-01-17
+      end: 1990-01-20
+    location: Louisville, Kentucky, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198910/198910FullIssue.pdf#page=67
+        label: AMS–MAA joint meeting record
+  1991:
+    when:
+      start: 1991-01-16
+      end: 1991-01-19
+    location: San Francisco, California, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/199010/199010FullIssue.pdf#page=106
+        label: AMS–MAA joint meeting record
+  1992:
+    when:
+      start: 1992-01-08
+      end: 1992-01-11
+    location: Baltimore, Maryland, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/199110/199110FullIssue.pdf#page=75
+        label: AMS–MAA joint meeting record
+  1993:
+    when:
+      start: 1993-01-13
+      end: 1993-01-16
+    location: San Antonio, Texas, USA
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/199210/199210FullIssue.pdf#page=76
+        label: AMS–MAA joint meeting record
+  1994:
+    when:
+      start: 1994-01-12
+      end: 1994-01-15
+    location: Cincinnati, Ohio, USA
+    links:
+      - type: source
+        url: https://mpdebell.expressions.syr.edu/wp-content/uploads/2023/04/Lorch-Lee-Painful-Path-to-Inclusiveness-chapter-1996.pdf
+        label: Meeting announcement
+  1995:
+    when:
+      start: 1995-01-04
+      end: 1995-01-07
+    location: San Francisco, California, USA
+    links:
+      - type: source
+        url: https://old.maa.org/sites/default/files/pdf/pubs/focus/past_issues/FOCUS_14_5.pdf#page=17
+        label: Meeting announcement
+  1996:
+    when:
+      start: 1996-01-10
+      end: 1996-01-13
+    location: Orlando, Florida, USA
+    links:
+      - type: source
+        url: https://artsci.tamu.edu/mathematics/news-events/peregrinations-presentations/1996pere.html
+        label: Meeting announcement
+  1997:
+    when:
+      start: 1997-01-08
+      end: 1997-01-11
+    location: San Diego, California, USA
+    links:
+      - type: source
+        url: https://old.maa.org/sites/default/files/pdf/pubs/focus/past_issues/FOCUS_16_6.pdf#page=8
+        label: Meeting announcement
+  1998:
+    when:
+      start: 1998-01-07
+      end: 1998-01-10
+    location: Baltimore, Maryland, USA
+    links:
+      - type: source
+        url: https://old.maa.org/sites/default/files/pdf/pubs/focus/past_issues/FOCUS_17_5.pdf
+        label: Meeting announcement
+  1999:
+    when:
+      start: 1999-01-13
+      end: 1999-01-16
+    location: San Antonio, Texas, USA
+    links:
+      - type: source
+        url: https://www.ams.org/notices/199801/mtgs.pdf#page=10
+        label: Meeting announcement
+  2000:
+    when:
+      start: 2000-01-19
+      end: 2000-01-22
+    location: Washington, DC, USA
+    links:
+      - type: website
+        url: https://www.ams.org/meetings/national/jmm/2026_program.html
+  2001:
+    when:
+      start: 2001-01-10
+      end: 2001-01-13
+    location: New Orleans, Louisiana, USA
+    links:
+      - type: website
+        url: https://www.ams.org/meetings/national/jmm/2025_intro.html
+  2002:
+    when:
+      start: 2002-01-06
+      end: 2002-01-09
+    location: San Diego, California, USA
+    links:
+      - type: website
+        url: https://www.ams.org/meetings/national/jmm/2049_intro.html
+  2003:
+    when:
+      start: 2003-01-15
+      end: 2003-01-18
+    location: Baltimore, Maryland, USA
+    links:
+      - type: website
+        url: https://www.ams.org/meetings/national/jmm/2074_intro.html
+  2004:
+    when:
+      start: 2004-01-07
+      end: 2004-01-10
+    location: Phoenix, Arizona, USA
+    links:
+      - type: website
+        url: https://www.ams.org/meetings/national/jmm/2078_intro.html
+  2005:
+    when:
+      start: 2005-01-05
+      end: 2005-01-08
+    location: Atlanta, Georgia, USA
+    links:
+      - type: website
+        url: https://www.ams.org/meetings/national/jmm/2091_intro.html
+  2006:
+    when:
+      start: 2006-01-12
+      end: 2006-01-15
+    location: San Antonio, Texas, USA
+    links:
+      - type: website
+        url: https://www.ams.org/meetings/national/jmm/2095_intro.html
   2007:
     when:
       start: 2007-01-05
@@ -12,3 +554,249 @@ editions:
     links:
       - type: website
         url: http://www.ams.org/amsmtgs/2098_intro.html
+      - type: website
+        url: https://www.ams.org/meetings/national/jmm/2098_intro.html
+  2008:
+    when:
+      start: 2008-01-06
+      end: 2008-01-09
+    location: San Diego, California, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2109_intro.html
+  2009:
+    when:
+      start: 2009-01-05
+      end: 2009-01-08
+    location: Washington, DC, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2110_intro.html
+  2010:
+    when:
+      start: 2010-01-13
+      end: 2010-01-16
+    location: San Francisco, California, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2124_intro.html
+  2011:
+    when:
+      start: 2011-01-06
+      end: 2011-01-09
+    location: New Orleans, Louisiana, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2125_intro.html
+  2012:
+    when:
+      start: 2012-01-04
+      end: 2012-01-07
+    location: Boston, Massachusetts, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2138_intro.html
+  2013:
+    when:
+      start: 2013-01-09
+      end: 2013-01-12
+    location: San Diego, California, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2141_intro.html
+  2014:
+    when:
+      start: 2014-01-15
+      end: 2014-01-18
+    location: Baltimore, Maryland, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2160_intro.html
+  2015:
+    when:
+      start: 2015-01-10
+      end: 2015-01-13
+    location: San Antonio, Texas, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2168_intro.html
+  2016:
+    when:
+      start: 2016-01-06
+      end: 2016-01-09
+    location: Seattle, Washington, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2181_intro.html
+  2017:
+    when:
+      start: 2017-01-04
+      end: 2017-01-07
+    location: Atlanta, Georgia, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2180_intro.html
+  2018:
+    when:
+      start: 2018-01-10
+      end: 2018-01-13
+    location: San Diego, California, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2197_intro.html
+  2019:
+    when:
+      start: 2019-01-16
+      end: 2019-01-19
+    location: Baltimore, Maryland, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2217_intro.html
+  2020:
+    when:
+      start: 2020-01-15
+      end: 2020-01-18
+    location: Denver, Colorado, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2245_intro.html
+  2021:
+    when:
+      start: 2021-01-06
+      end: 2021-01-09
+    location: Online
+    notes:
+      - The scheduled in-person meeting in Washington, DC, moved online.
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2247_intro.html
+  2022:
+    when:
+      start: 2022-04-06
+      end: 2022-04-09
+    location: Online
+    notes:
+      - The conference was originally scheduled for January 5–8 in Seattle, Washington.
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2268_intro.html
+  2023:
+    when:
+      start: 2023-01-04
+      end: 2023-01-07
+    location: Boston, Massachusetts, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2270_intro.html
+      - type: cfp
+        url: https://meetings.ams.org/math/jmm2023/cfp.cgi
+    deadlines:
+      - milestone: submission
+        at: 2022-09-13T23:59:00-04:00
+        deliverable: abstract
+        reference: https://meetings.ams.org/math/jmm2023/cfp.cgi
+      - milestone: notification
+        at: 2022-10-31
+        reference: https://meetings.ams.org/math/jmm2023/cfp.cgi
+  2024:
+    when:
+      start: 2024-01-03
+      end: 2024-01-06
+    location: San Francisco, California, USA
+    links:
+      - type: website
+        url: https://www.ams.org/amsmtgs/2300_intro.html
+      - type: cfp
+        url: https://meetings.ams.org/math/jmm2024/cfp.cgi
+    deadlines:
+      - milestone: submission
+        at: 2023-09-12T23:59:00-04:00
+        deliverable: abstract
+        reference: https://meetings.ams.org/math/jmm2024/cfp.cgi
+  2025:
+    when:
+      start: 2025-01-08
+      end: 2025-01-11
+    location: Seattle, Washington, USA
+    links:
+      - type: website
+        url: https://jointmathematicsmeetings.org/meetings/national/jmm2025/2314_intro
+      - type: cfp
+        url: https://meetings.ams.org/math/jmm2025/cfp.cgi
+    deadlines:
+      - milestone: submission
+        at: 2024-09-10T23:59:00-04:00
+        deliverable: abstract
+        reference: https://meetings.ams.org/math/jmm2025/cfp.cgi
+      - milestone: notification
+        at:
+          month: 2024-10
+          part: mid
+        reference: https://meetings.ams.org/math/jmm2025/cfp.cgi
+  2026:
+    when:
+      start: 2026-01-04
+      end: 2026-01-07
+    location: Washington, DC, USA
+    links:
+      - type: source
+        url: https://jointmathematicsmeetings.org/jmm
+        label: Organizer’s 2026 meeting summary
+      - type: cfp
+        url: https://meetings.ams.org/math/jmm2026/cfp.cgi
+    counts:
+      submissions:
+        breakdown:
+          - label: Sessions
+            count: 574
+    notes:
+      - The organizers report more than 5,500 attendees and more than 3,027 presenters.
+    deadlines:
+      - milestone: submission
+        at: 2025-09-09T23:59:00-04:00
+        deliverable: abstract
+        reference: https://meetings.ams.org/math/jmm2026/cfp.cgi
+      - milestone: notification
+        at:
+          month: 2025-10
+          part: mid
+        reference: https://meetings.ams.org/math/jmm2026/cfp.cgi
+  2027:
+    when:
+      start: 2027-01-12
+      end: 2027-01-15
+    location: Chicago, Illinois, USA
+    links:
+      - type: website
+        url: https://jointmathematicsmeetings.org/jmm
+      - type: cfp
+        url: https://meetings.ams.org/math/jmm2027/cfp.cgi
+      - type: cfp
+        url: https://meetings.ams.org/math/jmm2027/cfs.cgi
+        label: Call for session proposals
+    deadlines:
+      - milestone: submission
+        at: 2026-09-29
+        deliverable: abstract
+        tracks:
+          - Pi Mu Epsilon contributed papers and posters
+        reference: https://meetings.ams.org/math/jmm2027/cfp.cgi
+      - milestone: notification
+        at:
+          month: 2026-10
+        tracks:
+          - Pi Mu Epsilon contributed papers and posters
+        reference: https://meetings.ams.org/math/jmm2027/cfp.cgi
+      - milestone: registration
+        at: 2026-12-01
+        tier: early
+        reference: https://jointmathematicsmeetings.org/jmm
+      - milestone: submission
+        at: 2026-09-15T23:59:00-04:00
+        deliverable: abstract
+        reference: https://meetings.ams.org/math/jmm2027/cfp.cgi
+      - milestone: notification
+        at:
+          month: 2026-10
+          part: late
+        reference: https://meetings.ams.org/math/jmm2027/cfp.cgi
