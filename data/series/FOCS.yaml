@@ -354,6 +354,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.worldradiohistory.com/Archive-Electronics/70s/70/Electronics-1970-03-02.pdf#page=30
+      - type: source
+        url: https://acm-stoc.org/stoc1971/stoc71cfp.pdf
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
@@ -372,6 +375,10 @@ editions:
       - milestone: submission
         at: 1970-05-15
         deliverable: paper
+      - milestone: registration
+        at: 1970-10-20
+        tier: early
+        reference: https://acm-stoc.org/stoc1971/stoc71cfp.pdf
   1971:
     title: 12th Annual Symposium on Switching and Automata Theory
     when:
@@ -839,6 +846,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20250101000000id_/https://ieee-focs.org/focs1981/focs81cfp.pdf
+      - type: source
+        url: https://ieee-focs.org/focs1981/focs81cfp.pdf#page=2
+        label: Program committee
     counts:
       submissions:
         breakdown:
@@ -854,6 +864,19 @@ editions:
         at: 1981-06-15
       - milestone: camera-ready
         at: 1981-08-15
+    committees:
+      program:
+        - name: Edmund Clarke
+        - name: Dexter Kozen
+        - name: H. T. Kung
+        - name: Nicholas Pippenger
+        - name: Arnold L. Rosenberg
+          role: chair
+        - name: Daniel Rosenkrantz
+        - name: Robert Sedgewick
+        - name: Alan Selman
+        - name: I. Hal Sudborough
+        - name: Atsushi Yasuhara
   1982:
     title: 23rd Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -961,11 +984,29 @@ editions:
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/5813/proceeding
         label: IEEE Xplore proceedings
+      - type: program
+        url: https://ieee-focs.org/focs1984/focs84program.pdf#page=1
+        label: Advance program and registration form
+      - type: source
+        url: https://ieee-focs.org/focs1984/focs84program.pdf#page=4
+        label: Advance program listing the program chair
     counts:
       submissions:
         breakdown:
           - label: contributions indexed in IEEE Xplore
             count: 59
+    committees:
+      program:
+        - name: Richard Karp
+          role: chair
+    deadlines:
+      - milestone: registration
+        at: 1984-10-10
+        tier: early
+        reference: https://ieee-focs.org/focs1984/focs84program.pdf#page=1
+      - milestone: hotel
+        at: 1984-10-10
+        reference: https://ieee-focs.org/focs1984/focs84program.pdf#page=1
   1985:
     title: 26th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1145,6 +1186,10 @@ editions:
         at: 1988-08-08
         deliverable: paper
         reference: https://ir.cwi.nl/pub/27512/Nr.%2017%20(april%201988)#page=66
+    committees:
+      program:
+        - name: Dexter Kozen
+          role: chair
   1989:
     title: 30th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1165,6 +1210,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20250101000000id_/https://ieee-focs.org/focs1989/focs89cfp.pdf
+      - type: cfp
+        url: https://ieee-focs.org/focs1989/program.pdf#page=1
     counts:
       submissions:
         breakdown:
@@ -1178,6 +1225,33 @@ editions:
         at: 1989-06-30
       - milestone: camera-ready
         at: 1989-08-15
+      - milestone: registration
+        at: 1989-10-01
+        tier: early
+        reference: https://ieee-focs.org/focs1989/program.pdf#page=1
+      - milestone: hotel
+        at: 1989-10-02T17:00:00-04:00
+        label: Sheraton Imperial Hotel
+        reference: https://ieee-focs.org/focs1989/program.pdf#page=1
+      - milestone: hotel
+        at: 1989-10-14
+        label: Holiday Inn Raleigh-Durham Airport
+        reference: https://ieee-focs.org/focs1989/program.pdf#page=1
+    committees:
+      program:
+        - name: Alok Aggarwal
+        - name: Eric Bach
+        - name: Zvi Galil
+          role: chair
+        - name: Juris Hartmanis
+        - name: Charles Leiserson
+        - name: Rohit Parikh
+        - name: Nicholas Pippenger
+        - name: Charles Rackoff
+        - name: Ray Strong
+        - name: Robert Tarjan
+        - name: Mihalis Yannakakis
+        - name: Frances Yao
   1990:
     title: 31st Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1201,6 +1275,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20250101000000id_/https://ieee-focs.org/focs1990/focs90cfp.pdf
+      - type: source
+        url: https://usenet.trashworldnews.com/?thread=710966
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
@@ -1214,6 +1291,35 @@ editions:
         at: 1990-06-25
       - milestone: camera-ready
         at: 1990-08-10
+      - milestone: registration
+        at: 1990-09-21
+        tier: early
+        reference: https://ieee-focs.org/focs1990/focs90program.pdf
+      - milestone: hotel
+        at: 1990-09-23
+        reference: https://ieee-focs.org/focs1990/focs90program.pdf
+      - milestone: registration
+        at: 1990-09-27
+        notes:
+          - The local arrangements chair said registrations received the following week would still be accepted.
+        tier: late
+        reference: https://usenet.trashworldnews.com/?thread=710966
+    committees:
+      program:
+        - name: Don Coppersmith
+        - name: David Dobkin
+        - name: Greg Frederickson
+        - name: David Haussler
+        - name: Richard Ladner
+        - name: Michael Luby
+        - name: Gary Miller
+        - name: Vijaya Ramachandran
+        - name: Larry Stockmeyer
+        - name: Moshe Vardi
+        - name: Vijay Vazirani
+        - name: Jeff Vitter
+        - name: Mihalis Yannakakis
+          role: chair
   1991:
     title: 32nd Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1232,6 +1338,8 @@ editions:
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/379/proceeding
         label: IEEE Xplore proceedings
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=710774
     counts:
       submissions:
         breakdown:
@@ -1249,6 +1357,29 @@ editions:
         at: 1991-08-23
         tier: early
         reference: https://ieee-focs.org/focs1991/brochure.pdf
+      - milestone: submission
+        at: 1991-03-27
+        deliverable: extended-abstract
+        label: Airmail postmark
+        reference: https://usenet.trashworldnews.com/?thread=710774
+    committees:
+      program:
+        - name: Ravi Boppana
+        - name: Michael Fredman
+        - name: Andrew Goldberg
+        - name: Richard Karp
+        - name: Michael Kearns
+        - name: Maria Klawe
+        - name: Jeffrey Lagarias
+        - name: John Mitchell
+        - name: Noam Nisan
+        - name: David Peleg
+        - name: Charles Rackoff
+        - name: Prabhakar Raghavan
+        - name: John Reif
+        - name: Raimund Seidel
+        - name: Michael Sipser
+          role: chair
   1992:
     title: 33rd Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1284,6 +1415,24 @@ editions:
         at: 1992-10-02
         tier: early
         reference: https://ieee-focs.org/focs1992/brochure.pdf
+    committees:
+      program:
+        - name: Paul Beame
+        - name: Allan Borodin
+        - name: Anne Condon
+        - name: Cynthia Dwork
+        - name: Harold Gabow
+        - name: Russell Impagliazzo
+        - name: Ravi Kannan
+        - name: Nati Linial
+        - name: Michael Luby
+          role: chair
+        - name: Milena Mihail
+        - name: Gary Miller
+        - name: David Peleg
+        - name: Ron Rivest
+        - name: Micha Sharir
+        - name: Moshe Vardi
   1993:
     title: 34th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1319,6 +1468,25 @@ editions:
         at: 1993-10-08
         tier: early
         reference: https://ieee-focs.org/focs1993/brochure.pdf
+    committees:
+      program:
+        - name: Richard Anderson
+        - name: David Eppstein
+        - name: Ronald Fagin
+        - name: Leonidas Guibas
+          role: chair
+        - name: Mauricio Karchmer
+        - name: Michael Kearns
+        - name: Rao Kosaraju
+        - name: Dexter Kozen
+        - name: Stephen Mahaney
+        - name: Nimrod Megiddo
+        - name: Rajeev Motwani
+        - name: Prabhakar Raghavan
+        - name: Shmuel Safra
+        - name: Umesh Vazirani
+        - name: Orli Waarts
+        - name: Emo Welzl
   1994:
     title: 35th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1354,6 +1522,24 @@ editions:
         at: 1994-10-20
         tier: early
         reference: https://ieee-focs.org/focs1994/program.pdf
+    committees:
+      program:
+        - name: Avrim Blum
+        - name: Anne Condon
+        - name: Oded Goldreich
+        - name: Shafi Goldwasser
+          role: chair
+        - name: Johan Håstad
+        - name: Howard Karloff
+        - name: László Lovász
+        - name: Yishay Mansour
+        - name: Friedhelm Meyer auf der Heide
+        - name: Satish Rao
+        - name: Raimund Seidel
+        - name: Victor Shoup
+        - name: Éva Tardos
+        - name: Moshe Vardi
+        - name: Mihalis Yannakakis
   1995:
     title: 36th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1389,6 +1575,24 @@ editions:
         at: 1995-09-22
         tier: early
         reference: https://ieee-focs.org/focs1995/program.pdf
+    committees:
+      program:
+        - name: Pankaj Agarwal
+        - name: László Babai
+        - name: John Canny
+        - name: Edith Cohen
+        - name: Stephen Cook
+        - name: Cynthia Dwork
+        - name: Martin Dyer
+        - name: Uriel Feige
+        - name: Wolfgang Paul
+        - name: Nick Pippenger
+        - name: Serge Plotkin
+        - name: Prabhakar Raghavan
+          role: chair
+        - name: Steven Rudich
+        - name: Umesh Vazirani
+        - name: Andrew Yao
   1996:
     title: 37th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1422,6 +1626,24 @@ editions:
         at: 1996-06-15
       - milestone: camera-ready
         at: 1996-08-05
+    committees:
+      program:
+        - name: Anne Condon
+        - name: Russell Impagliazzo
+        - name: Sandy Irani
+        - name: David Karger
+        - name: Dexter Kozen
+        - name: Rao Kosaraju
+        - name: Michael Luby
+        - name: Carsten Lund
+        - name: Yishay Mansour
+        - name: Rajeev Motwani
+        - name: Michael Paterson
+        - name: Baruch Schieber
+        - name: Martin Tompa
+          role: chair
+        - name: Tandy Warnow
+        - name: Chee Yap
   1997:
     title: 38th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1455,6 +1677,25 @@ editions:
         at: 1997-06-30
       - milestone: camera-ready
         at: 1997-08-16
+    committees:
+      program:
+        - name: Kenneth L. Clarkson
+        - name: Uriel Feige
+        - name: Monika R. Henzinger
+        - name: Tao Jiang
+        - name: Ravi Kannan
+        - name: Anna R. Karlin
+          role: chair
+        - name: Philip N. Klein
+        - name: Hugo Krawczyk
+        - name: Noam Nisan
+        - name: Christos H. Papadimitriou
+        - name: Steven Phillips
+        - name: Greg Plaxton
+        - name: Ronitt Rubinfeld
+        - name: Raimund Seidel
+        - name: Nir Shavit
+        - name: Madhu Sudan
   1998:
     title: 39th Annual Symposium on Foundations of Computer Science
     deadlines:
@@ -1487,6 +1728,25 @@ editions:
         breakdown:
           - label: contributions indexed in IEEE Xplore
             count: 79
+    committees:
+      program:
+        - name: Miklós Ajtai
+        - name: Mihir Bellare
+        - name: Allan Borodin
+        - name: Edith Cohen
+        - name: Sally Goldman
+        - name: David Karger
+        - name: Jon Kleinberg
+        - name: Rajeev Motwani
+          role: chair
+        - name: Seffi Naor
+        - name: Christos Papadimitriou
+        - name: Toni Pitassi
+        - name: Dan Spielman
+        - name: Eli Upfal
+        - name: Emo Welzl
+        - name: David Williamson
+        - name: Frances Yao
   1999:
     title: 40th Annual Symposium on Foundations of Computer Science
     deadlines:
@@ -1524,6 +1784,25 @@ editions:
         breakdown:
           - label: contributions indexed in IEEE Xplore
             count: 67
+    committees:
+      program:
+        - name: Susanne Albers
+        - name: Eric Allender
+        - name: Jim Aspnes
+        - name: Yair Bartal
+        - name: Paul Beame
+          role: chair
+        - name: Andrei Broder
+        - name: Nader Bshouty
+        - name: Oded Goldreich
+        - name: Ming Li
+        - name: Joseph Mitchell
+        - name: Michael Mitzenmacher
+        - name: Dana Randall
+        - name: Satish Rao
+        - name: David Shmoys
+        - name: Peter Shor
+        - name: Luca Trevisan
   2000:
     title: 41st Annual Symposium on Foundations of Computer Science
     deadlines:
@@ -1538,6 +1817,13 @@ editions:
         tier: early
         notes:
           - extended
+        previous:
+          - at: 2000-10-16
+            reason: extended
+        reference: https://ieee-focs.org/focs2000/brochure.pdf
+      - milestone: hotel
+        at: 2000-10-16
+        reference: https://ieee-focs.org/focs2000/brochure.pdf
     when:
       start: 2000-11-12
       end: 2000-11-14
@@ -1563,6 +1849,24 @@ editions:
         breakdown:
           - label: contributions indexed in IEEE Xplore
             count: 66
+    committees:
+      program:
+        - name: Sanjeev Arora
+        - name: Avrim Blum
+          role: chair
+        - name: Faith Fich
+        - name: Leslie Ann Goldberg
+        - name: Michael Goodrich
+        - name: Monika Henzinger
+        - name: Joe Kilian
+        - name: Yishay Mansour
+        - name: R. Ravi
+        - name: Leonard Schulman
+        - name: Michael Sipser
+        - name: Mario Szegedy
+        - name: Umesh Vazirani
+        - name: David Williamson
+        - name: David Zuckerman
   2001:
     title: 42nd Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -1647,6 +1951,9 @@ editions:
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/8411/proceeding
         label: IEEE Xplore proceedings
+      - type: source
+        url: https://ieee-focs.org/focs2002/cfp.html#Program_Committee
+        label: Program committee
     plenary:
       - name: Oded Goldreich
       - name: Éva Tardos
@@ -1656,6 +1963,26 @@ editions:
         breakdown:
           - label: contributions indexed in IEEE Xplore
             count: 79
+    committees:
+      program:
+        - name: Dorit Aharonov
+        - name: Maria Luisa Bonet
+        - name: Bernard Chazelle
+          role: chair
+        - name: Edith Cohen
+        - name: Lance Fortnow
+        - name: Anna Gál
+        - name: Venkatesan Guruswami
+        - name: Piotr Indyk
+        - name: Ravi Kannan
+        - name: Claire Kenyon
+        - name: Yuval Rabani
+        - name: Tal Rabin
+        - name: Omer Reingold
+        - name: Ronitt Rubinfeld
+        - name: David B. Shmoys
+        - name: Dan Spielman
+        - name: Emo Welzl
   2003:
     title: 44th Annual IEEE Symposium on Foundations of Computer Science
     deadlines:
@@ -1695,6 +2022,26 @@ editions:
         breakdown:
           - label: contributions indexed in IEEE Xplore
             count: 65
+    committees:
+      program:
+        - name: Manindra Agrawal
+        - name: Paul Beame
+        - name: Ran Canetti
+        - name: Chandra Chekuri
+        - name: Erik Demaine
+        - name: Monika Henzinger
+        - name: Valentine Kabanets
+        - name: Anna Karlin
+        - name: Jon Kleinberg
+        - name: Eyal Kushilevitz
+        - name: Daniele Micciancio
+        - name: Michael Mitzenmacher
+        - name: Dana Randall
+        - name: Dana Ron
+        - name: Madhu Sudan
+          role: chair
+        - name: John Watrous
+        - name: Avi Wigderson
   2004:
     title: 45th Annual IEEE Symposium on Foundations of Computer Science
     deadlines:

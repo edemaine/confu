@@ -28,12 +28,23 @@ editions:
       - type: source
         url: https://www.netlib.org/na-digest-html/89/v89n33.html
         label: SIAM conference calendar
+      - type: program
+        url: https://usenet.trashworldnews.com/?thread=711315
+        label: Advance program and registration forms
     committees:
       organizing:
         - name: Fan R. K. Chung
           affiliation: Bell Communications Research
         - name: David S. Johnson
           affiliation: AT&T Bell Laboratories
+    deadlines:
+      - milestone: hotel
+        at: 1989-12-31
+        reference: https://usenet.trashworldnews.com/?thread=711315
+      - milestone: registration
+        at: 1990-01-08
+        tier: early
+        reference: https://usenet.trashworldnews.com/?thread=711315
   1991:
     title: 2nd Annual ACM-SIAM Symposium on Discrete Algorithms
     when:
@@ -95,6 +106,9 @@ editions:
         url: https://www.netlib.org/na-digest-html/91/v91n27.html
       - type: cfp
         url: https://netlib.org/na-digest-html/91/v91n44.html
+      - type: source
+        url: https://usenet.trashworldnews.com/?thread=710448
+        label: Program committee
     deadlines:
       - milestone: submission
         at: 1991-07-12
@@ -104,6 +118,24 @@ editions:
       - milestone: camera-ready
         at: 1991-11-08
         reference: https://netlib.org/na-digest-html/91/v91n44.html
+      - milestone: submission
+        at: 1991-07-05
+        deliverable: extended-abstract
+        label: Airmail postmark
+        reference: https://usenet.trashworldnews.com/?thread=710448
+    committees:
+      program:
+        - name: Greg Frederickson
+          role: chair
+        - name: Ron Graham
+        - name: Dorit S. Hochbaum
+        - name: Ellis Johnson
+        - name: S. Rao Kosaraju
+        - name: Michael Luby
+        - name: Nimrod Megiddo
+        - name: Baruch Schieber
+        - name: Pravin Vaidya
+        - name: Frances Yao
   1993:
     title: 4th Annual ACM-SIAM Symposium on Discrete Algorithms
     when:

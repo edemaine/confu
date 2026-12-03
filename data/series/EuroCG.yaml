@@ -58,9 +58,21 @@ editions:
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/1990.pdf
         label: Booklet of abstracts
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/1990.pdf#page=3
+        label: Book of abstracts
     when:
       start: 1990-03-22
       end: 1990-03-23
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the book of abstracts
+            count: 22
+    committees:
+      organizing:
+        - name: Friederike Hoffmann
+        - name: Liisa Wahler
   1991:
     title: 7th European Workshop on Computational Geometry
     location: Bern, Switzerland
@@ -84,6 +96,21 @@ editions:
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/1992.pdf
         label: Booklet of abstracts
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/1992.pdf#page=4
+        label: Book of abstracts
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed abstracts in the workshop program
+            count: 27
+    committees:
+      organizing:
+        - name: Mark de Berg
+        - name: Annerie Deckers
+          role: secretary
+        - name: Mark Overmars
+          role: chair
   1993:
     title: 9th European Workshop on Computational Geometry
     when:
@@ -123,6 +150,22 @@ editions:
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/1994.pdf
         label: Booklet of abstracts
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/1994.pdf#page=7
+        label: Workshop foreword
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/1994.pdf#page=8
+        label: Book of abstracts
+    committees:
+      organizing:
+        - name: Marisa Mazón
+        - name: Tomás Recio
+        - name: Francisco Santos
+    counts:
+      submissions:
+        breakdown:
+          - label: Technical talks in the workshop program
+            count: 24
   1995:
     title: 11th European Workshop on Computational Geometry
     location: Hagenberg im Mühlkreis, Austria
@@ -136,6 +179,9 @@ editions:
       - type: source
         url: https://www.computational-geometry.org/abstracts/eurocg/1995.pdf#page=74
         label: Organizer archive
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/1995.pdf#page=4
+        label: Book of abstracts
     when:
       start: 1995-03-23
       end: 1995-03-24
@@ -149,6 +195,11 @@ editions:
         at: 1995-02-28
         reference: https://www.computational-geometry.org/abstracts/eurocg/1995.pdf#page=74
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Technical talks in the workshop program
+            count: 22
   1996:
     title: 12th European Workshop on Computational Geometry
     deadlines:
@@ -175,6 +226,9 @@ editions:
       - url: https://www.eurocg.org/EWCG96.CFP.html
         type: cfp
         label: Second call for participation
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/1996.pdf#page=5
+        label: Book of abstracts
     committees:
       organizing:
         - name: Klaus H. Hinrichs
@@ -182,6 +236,11 @@ editions:
         - name: Eveline Egelkamp
         - name: Andreas Brinkmann
         - name: Andreas Voigtmann
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed abstracts in the workshop program
+            count: 33
   1997:
     title: 13th European Workshop on Computational Geometry
     deadlines:
@@ -314,6 +373,14 @@ editions:
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/2002.pdf
         label: Booklet of abstracts
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/2002.pdf#page=7
+        label: Book of abstracts
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed abstracts in the book of abstracts
+            count: 30
   2003:
     title: 19th European Workshop on Computational Geometry
     deadlines:
@@ -353,12 +420,20 @@ editions:
       - type: cfp
         url: https://www.eurocg.org/www.geometrylab.de/EuroCG03/cfp.pdf
         label: Original call for papers
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/2003.pdf#page=2
+        label: Book of abstracts
     committees:
       organizing:
         - name: Rolf Klein
           role: chair
         - name: Annette Ebbers-Baumann
         - name: Mariele Knepper
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed abstracts in the book of abstracts
+            count: 39
   2004:
     title: 20th European Workshop on Computational Geometry
     deadlines:
@@ -578,6 +653,9 @@ editions:
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/2008.pdf
         label: Booklet of abstracts
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/2008.pdf
+        label: Program committee
     committees:
       organizing:
         - name: Sylvain Petitjean
@@ -586,6 +664,14 @@ editions:
         - name: Xavier Goaoc
         - name: Marc Pouget
         - name: Laurent Dupont
+      program:
+        - name: Laurent Dupont
+        - name: Hazel Everett
+        - name: Xavier Goaoc
+        - name: Sylvain Lazard
+          role: chair
+        - name: Sylvain Petitjean
+        - name: Marc Pouget
     plenary:
       - name: Pierre Alliez
       - name: Jean Ponce
@@ -902,6 +988,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.ibr.cs.tu-bs.de/alg/eurocg13/
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/2013.pdf#page=7
+        label: Book of abstracts
     deadlines:
       - milestone: submission
         at: 2013-01-07
@@ -940,6 +1029,16 @@ editions:
         - name: Monique Teillaud
         - name: Jan Vahrenhold
         - name: Carola Wenk
+      organizing:
+        - name: Sándor P. Fekete
+          affiliation: TU Braunschweig
+        - name: Christiane Schmidt
+          affiliation: TU Braunschweig
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed abstracts in the book of abstracts
+            count: 62
   2014:
     title: 30th European Workshop on Computational Geometry
     deadlines:
@@ -1197,6 +1296,14 @@ editions:
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/2017.pdf
         label: Booklet of abstracts
+      - type: source
+        url: https://www2.computational-geometry.org/abstracts/eurocg/2017.pdf#page=3
+        label: Book of abstracts
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed abstracts in the book of abstracts
+            count: 71
   2018:
     title: 34th European Workshop on Computational Geometry
     deadlines:
@@ -1301,18 +1408,84 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.eurocg2019.uu.nl/call-for-papers
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg02648.html
+        label: Second call and committee rosters
+      - type: program
+        url: https://www.eurocg2019.uu.nl/programme
+        label: Workshop program
     deadlines:
       - milestone: notification
-        at: 2019-02-13
+        at: 2019-02-13T23:59:00-12:00
+        reference: https://www.eurocg2019.uu.nl/call-for-papers
       - milestone: registration
-        at: 2019-02-27
+        at: 2019-02-27T23:59:00-12:00
         tier: early
+        reference: https://www.eurocg2019.uu.nl/call-for-papers
+        previous:
+          - at: 2019-02-20T23:59:00-12:00
+            reason: extended
       - milestone: camera-ready
-        at: 2019-02-27
+        at: 2019-02-27T23:59:00-12:00
+        reference: https://www.eurocg2019.uu.nl/call-for-papers
       - milestone: submission
         at: 2019-01-09T23:59:00-12:00
         deliverable: extended-abstract
         reference: https://www.eurocg2019.uu.nl/call-for-papers
+    committees:
+      program:
+        - name: Hee-Kap Ahn
+        - name: Dominique Attali
+        - name: Boaz Ben Moshe
+        - name: Carla Binucci
+        - name: Sabine Cornelsen
+        - name: Anne Driemel
+        - name: Brittany Terese Fasy
+        - name: Stefan Felsner
+        - name: Michael Hoffmann
+        - name: John Iacono
+        - name: Matya Katz
+        - name: Jan Kratochvíl
+        - name: Marc van Kreveld
+        - name: Maarten Löffler
+          role: chair
+        - name: Viola Mészáros
+        - name: Wouter Meulemans
+        - name: Martin Nöllenburg
+        - name: Yoshio Okamoto
+        - name: János Pach
+        - name: Alexander Pilz
+        - name: Valentin Polishchuk
+        - name: Ignaz Rutter
+        - name: Christian Scheffer
+        - name: Rodrigo Silveira
+        - name: Jonathan Spreer
+        - name: Frank Staals
+        - name: Darren Strash
+        - name: Alexander Wolff
+      organizing:
+        - name: Ivor van der Hoog
+          affiliation: Utrecht University
+        - name: Mees van de Kerkhof
+          affiliation: Utrecht University
+        - name: Marc van Kreveld
+          affiliation: Utrecht University
+        - name: Maarten Löffler
+          affiliation: Utrecht University
+          role: chair
+        - name: Tillmann Miltzow
+          affiliation: Utrecht University
+        - name: Frank Staals
+          affiliation: Utrecht University
+        - name: Jérôme Urhausen
+          affiliation: Utrecht University
+        - name: Jordi Vermeulen
+          affiliation: Utrecht University
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the workshop program
+            count: 61
   2020:
     title: 36th European Workshop on Computational Geometry
     deadlines:

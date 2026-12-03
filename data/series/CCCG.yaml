@@ -69,6 +69,9 @@ editions:
       - type: source
         url: https://cccg.ca/proceedings/1990/Foreword.pdf
         label: Proceedings foreword
+      - type: program
+        url: https://usenet.trashworldnews.com/?thread=711095
+        label: Final program and accommodation form
     plenary:
       - name: Selim Akl
         affiliation: Queen’s University
@@ -98,6 +101,29 @@ editions:
           affiliation: McGill University
         - name: Jorge Urrutia
           affiliation: University of Ottawa
+      program:
+        - name: Jurek Czyzowicz
+          affiliation: Université du Québec à Hull
+        - name: Frank Dehne
+          affiliation: Carleton University
+        - name: Eduardo Rivera Campo
+          affiliation: Universidad Autónoma Metropolitana
+        - name: Jörg-Rüdiger Sack
+          affiliation: Carleton University
+        - name: Godfried Toussaint
+          affiliation: McGill University
+        - name: Jorge Urrutia
+          affiliation: University of Ottawa
+          role: chair
+    deadlines:
+      - milestone: hotel
+        at: 1990-07-15
+        label: University of Ottawa and Journey’s End
+        reference: https://usenet.trashworldnews.com/?thread=711095
+      - milestone: hotel
+        at: 1990-07-16
+        label: Novotel
+        reference: https://usenet.trashworldnews.com/?thread=711095
   1991:
     title: 3rd Canadian Conference on Computational Geometry
     location: Simon Fraser University, Harbour Centre, Vancouver, British Columbia, Canada
@@ -113,6 +139,8 @@ editions:
       - type: source
         url: https://cccg.ca/proceedings/1991/Foreword.pdf
         label: Proceedings foreword
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=710788
     plenary:
       - name: David Avis
         affiliation: McGill University
@@ -138,6 +166,14 @@ editions:
         - name: Thomas Shermer
           affiliation: Simon Fraser University
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1991-04-05
+        deliverable: extended-abstract
+        reference: https://usenet.trashworldnews.com/?thread=710788
+      - milestone: notification
+        at: 1991-05-31
+        reference: https://usenet.trashworldnews.com/?thread=710788
   1992:
     title: 4th Canadian Conference on Computational Geometry
     location: St. John's, Newfoundland and Labrador, Canada
@@ -247,6 +283,14 @@ editions:
           affiliation: McGill University
         - name: Stephen Wismath
           affiliation: University of Lethbridge
+    deadlines:
+      - milestone: registration
+        at: 1994-07-12
+        tier: early
+        reference: https://groups.google.com/g/info.theorynt/c/spRdjDyMThI
+      - milestone: hotel
+        at: 1994-07-12
+        reference: https://groups.google.com/g/info.theorynt/c/spRdjDyMThI
   1995:
     title: 7th Canadian Conference on Computational Geometry
     location: Quebec City, Quebec, Canada

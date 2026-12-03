@@ -289,6 +289,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-46945-2/1
         type: source
         label: Proceedings front matter
+      - type: program
+        url: https://usenet.trashworldnews.com/?thread=711314
+        label: Advance program and registration forms
     counts:
       submissions:
         overall:
@@ -311,6 +314,14 @@ editions:
         - name: P. Schupp
         - name: J. M. Steyaert
         - name: K. W. Wagner
+    deadlines:
+      - milestone: hotel
+        at: 1990-01-22
+        reference: https://usenet.trashworldnews.com/?thread=711314
+      - milestone: registration
+        at: 1990-02-08
+        tier: early
+        reference: https://usenet.trashworldnews.com/?thread=711314
   1991:
     title: 8th Symposium on Theoretical Aspects of Computer Science
     when:
@@ -609,6 +620,25 @@ editions:
         at: 1997-12-15
         deliverable: paper
         reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-STACS-970910.txt
+    committees:
+      program:
+        - name: Jean Berstel
+        - name: Thomas Ehrhard
+        - name: Jean-Marc Fédou
+        - name: Erich Grädel
+        - name: Monika Henzinger
+        - name: Ulrich Hertrampf
+        - name: Giuseppe Italiano
+        - name: Juhani Karhumäki
+        - name: Daniel Krob
+        - name: J. H. Lutz
+        - name: Christoph Meinel
+          role: co-chair
+        - name: Michel Morvan
+          role: co-chair
+        - name: Friedrich Otto
+        - name: José Rolim
+        - name: Angelika Steger
   1999:
     title: 16th Symposium on Theoretical Aspects of Computer Science
     when:
@@ -1240,6 +1270,32 @@ editions:
           accepted: 54
         notes:
           - The foreword reports more than 238 submissions.
+    committees:
+      program:
+        - name: Markus Bläser
+        - name: Harry Buhrman
+        - name: Thomas Colcombet
+        - name: Anuj Dawar
+        - name: Arnaud Durand
+        - name: Sándor Fekete
+        - name: Ralf Klasing
+        - name: Christian Knauer
+        - name: Piotr Krysta
+        - name: Sylvain Lombardy
+        - name: P. Madhusudan
+        - name: Jean-Yves Marion
+          role: co-chair
+        - name: Pierre McKenzie
+        - name: Rasmus Pagh
+        - name: Boaz Patt-Shamir
+        - name: Christophe Paul
+        - name: Georg Schnitger
+        - name: Thomas Schwentick
+          role: co-chair
+        - name: Helmut Seidl
+        - name: Jiří Sgall
+        - name: Sebastiano Vigna
+        - name: Paul Vitányi
   2011:
     title: 28th International Symposium on Theoretical Aspects of Computer Science
     deadlines:
@@ -1261,11 +1317,40 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2011.i
         label: Proceedings front matter
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol009-stacs2011/LIPIcs.STACS.2011.i/LIPIcs.STACS.2011.i.pdf
+        label: Program committee
     counts:
       submissions:
         overall:
           submitted: 271
           accepted: 54
+    committees:
+      program:
+        - name: Dietmar Berwanger
+        - name: Patrick Briest
+        - name: Christian Choffrut
+        - name: Benjamin Doerr
+        - name: Christoph Dürr
+          role: co-chair
+        - name: Leah Epstein
+        - name: Thomas Erlebach
+        - name: Michele Flammini
+        - name: Nicolas Hanusse
+        - name: Markus Holzer
+        - name: Dániel Marx
+        - name: Claire Mathieu
+        - name: Colin McDiarmid
+        - name: Rolf Niedermeier
+        - name: Nicolas Ollinger
+        - name: Marco Pellegrini
+        - name: Jean-François Raskin
+        - name: Thomas Schwentick
+          role: co-chair
+        - name: Jeffrey Shallit
+        - name: Till Tantau
+        - name: Sophie Tison
+        - name: Ronald de Wolf
   2012:
     title: 29th International Symposium on Theoretical Aspects of Computer Science
     deadlines:
@@ -1289,11 +1374,40 @@ editions:
       - type: source
         url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2012.i
         label: Proceedings front matter
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol014-stacs2012/LIPIcs.STACS.2012.i/LIPIcs.STACS.2012.i.pdf
+        label: Program committee
     counts:
       submissions:
         overall:
           submitted: 273
           accepted: 54
+    committees:
+      program:
+        - name: Vikraman Arvind
+        - name: Manuel Bodirsky
+        - name: Hans Bodlaender
+        - name: Felix Brandt
+        - name: Véronique Bruyère
+        - name: Didier Caucal
+        - name: Stéphane Demri
+        - name: Christoph Dürr
+          role: co-chair
+        - name: Robert Elsässer
+        - name: Anupam Gupta
+        - name: Lane A. Hemaspaandra
+        - name: Stephan Kreutzer
+        - name: Orna Kupferman
+        - name: Dietrich Kuske
+        - name: Seffi Naor
+        - name: Monaldo Mastrolilli
+        - name: Michel de Rougemont
+        - name: Michiel Smid
+        - name: Iain Stewart
+        - name: Heribert Vollmer
+        - name: Igor Walukiewicz
+        - name: Thomas Wilke
+          role: co-chair
   2013:
     title: 30th International Symposium on Theoretical Aspects of Computer Science
     deadlines:
