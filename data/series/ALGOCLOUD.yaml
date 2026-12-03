@@ -33,6 +33,9 @@ editions:
         label: Proceedings preface
       - type: cfp
         url: http://algo2015.upatras.gr/algocloud/
+      - type: source
+        url: http://algo2015.upatras.gr/registration.html
+        label: Registration deadlines
     relationships:
       - type: part-of
         series: ALGO
@@ -91,6 +94,14 @@ editions:
       - milestone: camera-ready
         at: 2015-09-30
         deliverable: paper
+      - milestone: registration
+        at: 2015-07-31T17:00:00+03:00
+        tier: early
+        reference: http://algo2015.upatras.gr/registration.html
+      - milestone: registration
+        at: 2015-08-31T17:00:00+03:00
+        tier: regular
+        reference: http://algo2015.upatras.gr/registration.html
   2016:
     when:
       start: 2016-08-22
@@ -161,9 +172,15 @@ editions:
       - milestone: submission
         at: 2016-07-04
         deliverable: paper
+        previous:
+          - at: 2016-06-20
+            reason: extended
       - milestone: notification
         at: 2016-07-22
         deliverable: paper
+        previous:
+          - at: 2016-07-20
+            reason: rescheduled
       - milestone: camera-ready
         at: 2016-12-12
         deliverable: paper
@@ -184,6 +201,12 @@ editions:
         label: Proceedings preface
       - type: cfp
         url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=352.html
+      - type: program
+        url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=1789.html
+        label: Accepted papers
+      - type: source
+        url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=799.html
+        label: Registration deadlines
     relationships:
       - type: part-of
         series: ALGO
@@ -234,6 +257,18 @@ editions:
       - milestone: notification
         at: 2017-07-25
         deliverable: paper
+      - milestone: registration
+        at: 2017-07-31
+        tier: early
+        reference: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=799.html
+      - milestone: registration
+        at: 2017-08-31
+        tier: regular
+        reference: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=799.html
+    counts:
+      submissions:
+        overall:
+          accepted: 9
   2018:
     when:
       start: 2018-08-20
@@ -327,6 +362,9 @@ editions:
         label: Proceedings preface
       - type: cfp
         url: https://algo2019.ak.in.tum.de/index.php/menue-algocloud/algocloud-importantdates
+      - type: source
+        url: https://web.archive.org/web/20190826030416/https://algo2019.ak.in.tum.de/index.php/algo-registration
+        label: Registration deadlines
     relationships:
       - type: part-of
         series: ALGO
@@ -372,10 +410,91 @@ editions:
       - milestone: notification
         at: 2019-07-29
         deliverable: paper
+      - milestone: registration
+        at: 2019-08-07
+        tier: early
+        reference: https://web.archive.org/web/20190826030416/https://algo2019.ak.in.tum.de/index.php/algo-registration
+      - milestone: registration
+        at: 2019-09-05
+        tier: regular
+        reference: https://web.archive.org/web/20190826030416/https://algo2019.ak.in.tum.de/index.php/algo-registration
     counts:
       submissions:
         overall:
           accepted: 7
+  2020:
+    title: International Symposium on Algorithmic Aspects of Cloud Computing 2020 (cancelled)
+    notes:
+      - The chairs cancelled the September 9–10, 2020 symposium, originally scheduled for Pisa, Italy, during the COVID-19 pandemic.
+    committees:
+      program:
+        - name: Ahmed Ali-Eldin
+          affiliation: UMass, Amherst, USA
+        - name: Olivier Beaumont
+          affiliation: INRIA, France
+        - name: Luiz F. Bittencourt
+          affiliation: University of Campinas, Brazil
+        - name: Ivona Brandic
+          affiliation: Vienna University of Technology, Austria
+        - name: David Breitgand
+          affiliation: IBM Haifa Research Lab, Israel
+        - name: Valeria Cardellini
+          affiliation: University of Roma "Tor Vergata", Italy
+        - name: Fanny Dufossé
+          affiliation: Inria, France
+        - name: Mayank Goswami
+          affiliation: City University of New York, USA
+        - name: Dimitrio Katsaros
+          affiliation: University of Thessaly, Greece
+        - name: Alessandro Vittorio Papadopoulos
+          affiliation: Mälardalen University, Sweden
+        - name: Guillaume Pierre
+          role: co-chair
+          affiliation: IRISA / University of Rennes 1, France
+        - name: Krzysztof Rzadca
+          affiliation: University of Warsaw, Poland
+        - name: Francesco Silvestri
+          affiliation: University of Padova, Italy
+        - name: Nodari Sitchinava
+          affiliation: University of Hawaii at Manoa, USA
+        - name: Animesh Trivedi
+          affiliation: Vrije Universiteit Amsterdam, the Netherlands
+        - name: Kostas Tsichlas
+          role: co-chair
+          affiliation: University of Patras, Greece
+        - name: Przemysław Uznański
+          affiliation: University of Wrocław, Poland
+        - name: Monica Vitali
+          affiliation: Politecnico di Milano, Italy
+      steering:
+        - name: Spyros S. Sioutas
+          affiliation: University of Patras, Greece
+        - name: Peter Triantafillou
+          affiliation: University of Warwick, UK
+        - name: Christos D. Zaroliagis
+          affiliation: University of Patras, Greece
+    links:
+      - type: website
+        url: https://web.archive.org/web/20200923161956/http://algo2020.di.unipi.it/ALGOCLOUD2020/
+    deadlines:
+      - milestone: submission
+        at: 2020-07-08
+        notes:
+          - Announced before the symposium was cancelled.
+        deliverable: paper
+        reference: https://web.archive.org/web/20200923161956/http://algo2020.di.unipi.it/ALGOCLOUD2020/
+        previous:
+          - at: 2020-06-24
+            reason: extended
+      - milestone: notification
+        at: 2020-07-31
+        notes:
+          - Announced before the symposium was cancelled.
+        deliverable: paper
+        reference: https://web.archive.org/web/20200923161956/http://algo2020.di.unipi.it/ALGOCLOUD2020/
+        previous:
+          - at: 2020-07-24
+            reason: rescheduled
   2021:
     when:
       start: 2021-09-06
@@ -461,6 +580,9 @@ editions:
         label: Proceedings preface
       - type: cfp
         url: https://algo-conference.org/2022/algocloud/
+      - type: source
+        url: https://algo-conference.org/2022/registration/
+        label: Registration deadlines
     relationships:
       - type: part-of
         series: ALGO
@@ -493,11 +615,15 @@ editions:
           affiliation: University of Patras, Greece
     deadlines:
       - milestone: submission
-        at: "2022-07-07T23:59:00Z"
+        at: 2022-07-07T23:59:00Z
         deliverable: paper
       - milestone: notification
         at: 2022-07-27
         deliverable: paper
+      - milestone: registration
+        at: 2022-08-14
+        tier: regular
+        reference: https://algo-conference.org/2022/registration/
     counts:
       submissions:
         overall:
@@ -570,11 +696,17 @@ editions:
           accepted: 12
     deadlines:
       - milestone: submission
-        at: "2023-07-12T23:59:00Z"
+        at: 2023-07-12T23:59:00Z
         deliverable: paper
+        previous:
+          - at: 2023-06-30T23:59:00Z
+            reason: extended
       - milestone: notification
         at: 2023-08-07
         deliverable: paper
+        previous:
+          - at: 2023-08-01
+            reason: rescheduled
       - milestone: registration
         at: 2023-08-13
         tier: early
@@ -639,9 +771,15 @@ editions:
       - milestone: submission
         at: 2024-07-07
         deliverable: paper
+        previous:
+          - at: 2024-07-01
+            reason: extended
       - milestone: notification
         at: 2024-08-07
         deliverable: paper
+        previous:
+          - at: 2024-07-31
+            reason: rescheduled
       - milestone: registration
         at: 2024-08-12
         tier: early
@@ -718,6 +856,9 @@ editions:
       - milestone: submission
         at: 2025-07-08T23:59:00-12:00
         deliverable: paper
+        previous:
+          - at: 2025-07-01T23:59:00-12:00
+            reason: extended
       - milestone: notification
         at: 2025-08-01
         deliverable: paper
@@ -741,6 +882,12 @@ editions:
         url: https://algo-conference.org/2026/algocloud/
       - type: cfp
         url: https://algo-conference.org/2026/algocloud/
+      - type: program
+        url: https://algo-conference.org/2026/algocloud/
+        label: Accepted papers
+      - type: source
+        url: https://algo-conference.org/2026/registration/
+        label: Registration deadlines
     relationships:
       - type: part-of
         series: ALGO
@@ -749,12 +896,19 @@ editions:
       - milestone: submission
         at: 2026-07-08
         deliverable: paper
+        previous:
+          - at: 2026-07-03
+            reason: extended
       - milestone: notification
         at: 2026-08-03
         deliverable: paper
       - milestone: camera-ready
         at: 2026-10-15
         deliverable: paper
+      - milestone: registration
+        at: 2026-08-23
+        tier: regular
+        reference: https://algo-conference.org/2026/registration/
     committees:
       program:
         - name: Konstantinos Oikonomou
@@ -795,3 +949,7 @@ editions:
         - name: Georgios Tsoumanis
           role: co-chair
           affiliation: Ionian University, Greece
+    counts:
+      submissions:
+        overall:
+          accepted: 10

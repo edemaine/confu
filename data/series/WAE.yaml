@@ -21,6 +21,8 @@ editions:
       - type: proceedings
         url: https://dblp.dagstuhl.de/db/conf/wae/wae1997.html
         label: Proceedings contents
+      - type: cfp
+        url: https://web.archive.org/web/19970612053549/http://www.dsi.unive.it/~wae97/
     counts:
       submissions:
         overall:
@@ -42,6 +44,17 @@ editions:
           role: chair
         - name: Michael Jünger
         - name: Kurt Mehlhorn
+    deadlines:
+      - milestone: submission
+        at: 1997-06-01
+        deliverable: extended-abstract
+        reference: https://web.archive.org/web/19970612053549/http://www.dsi.unive.it/~wae97/
+      - milestone: notification
+        at: 1997-07-15
+        reference: https://web.archive.org/web/19970612053549/http://www.dsi.unive.it/~wae97/
+      - milestone: camera-ready
+        at: 1997-08-15
+        reference: https://web.archive.org/web/19970612053549/http://www.dsi.unive.it/~wae97/
   1998:
     title: 2nd Workshop on Algorithm Engineering
     deadlines:
@@ -95,6 +108,18 @@ editions:
       - milestone: registration
         at: 1999-06-20
         tier: early
+      - milestone: submission
+        at: 1999-04-09
+        deliverable: paper
+        reference: https://web.archive.org/web/20010526071503/http://www.dcs.kcl.ac.uk/events/wae99/home.html
+      - milestone: notification
+        at: 1999-05-17
+        deliverable: paper
+        reference: https://web.archive.org/web/20010526071503/http://www.dcs.kcl.ac.uk/events/wae99/home.html
+      - milestone: camera-ready
+        at: 1999-06-14
+        deliverable: paper
+        reference: https://web.archive.org/web/20010526071503/http://www.dcs.kcl.ac.uk/events/wae99/home.html
     links:
       - type: website
         url: http://www.dcs.kcl.ac.uk/events/wae99/
@@ -103,6 +128,8 @@ editions:
         label: Proceedings front matter
       - type: proceedings
         url: https://link.springer.com/book/10.1007/3-540-48318-7
+      - type: cfp
+        url: https://web.archive.org/web/20010526071503/http://www.dcs.kcl.ac.uk/events/wae99/home.html
     counts:
       submissions:
         overall:
@@ -198,6 +225,10 @@ editions:
           - extended
       - milestone: notification
         at: 2001-05-20
+      - milestone: registration
+        at: 2001-07-22
+        tier: early
+        reference: https://www.cs.au.dk/~gerth/algo2001/fees.html
     when:
       start: 2001-08-28
       end: 2001-08-31
@@ -214,6 +245,9 @@ editions:
         url: https://cs.au.dk/~gerth/algo2001/wae2001/
       - type: cfp
         url: https://www.cs.au.dk/~gerth/algo2001/wae2001/wae2001cfp.html
+      - type: source
+        url: https://www.cs.au.dk/~gerth/algo2001/fees.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:

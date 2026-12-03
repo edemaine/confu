@@ -336,6 +336,12 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-74180-2/1
         label: Proceedings preface
+      - type: source
+        url: https://cse.iitkgp.ac.in/conf/CALDAM/2018/importantdates.php
+        label: Important dates
+      - type: source
+        url: https://cse.iitkgp.ac.in/conf/CALDAM/2018/registration.php
+        label: Registration deadlines
     committees:
       program:
         - name: John Ebenezer Augustine
@@ -415,6 +421,37 @@ editions:
         overall:
           submitted: 68
           accepted: 23
+    deadlines:
+      - milestone: submission
+        at: 2017-10-03T23:59:00-12:00
+        deliverable: paper
+        reference: https://cse.iitkgp.ac.in/conf/CALDAM/2018/importantdates.php
+        previous:
+          - at: 2017-09-28T23:59:00-12:00
+            reason: extended
+      - milestone: submission
+        at: 2017-10-06T15:00:00+05:30
+        deliverable: paper
+        label: Paper revision
+        reference: https://cse.iitkgp.ac.in/conf/CALDAM/2018/importantdates.php
+      - milestone: notification
+        at: 2017-11-15
+        deliverable: paper
+        reference: https://cse.iitkgp.ac.in/conf/CALDAM/2018/importantdates.php
+        previous:
+          - at: 2017-11-11
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2017-11-30
+        deliverable: paper
+        reference: https://cse.iitkgp.ac.in/conf/CALDAM/2018/importantdates.php
+        previous:
+          - at: 2017-11-28
+            reason: rescheduled
+      - milestone: registration
+        at: 2018-01-01
+        tier: early
+        reference: https://cse.iitkgp.ac.in/conf/CALDAM/2018/registration.php
   2019:
     when:
       start: 2019-02-14
@@ -431,6 +468,9 @@ editions:
         label: Proceedings preface
       - type: cfp
         url: https://easychair.org/cfp/CALDAM-2019
+      - type: source
+        url: https://cse.iitkgp.ac.in/conf/CALDAM/registration.php
+        label: Registration deadlines
     committees:
       program:
         - name: Amitabha Bagchi
@@ -511,6 +551,10 @@ editions:
       - milestone: camera-ready
         at: 2018-11-28
         deliverable: paper
+      - milestone: registration
+        at: 2019-01-01
+        tier: early
+        reference: https://cse.iitkgp.ac.in/conf/CALDAM/registration.php
   2020:
     when:
       start: 2020-02-13
@@ -1226,3 +1270,71 @@ editions:
       - milestone: camera-ready
         at: 2026-11-27T23:59:00-12:00
         deliverable: paper
+    committees:
+      program:
+        - name: Ahmad Biniaz
+          affiliation: University of Windsor, Canada
+        - name: Aida Abiad
+          affiliation: Eindhoven University of Technology, Netherlands
+        - name: Andrzej Dudek
+          affiliation: Western Michigan University, USA
+        - name: Aritra Banik
+          affiliation: Indian Institute of Science Education and Research, India
+        - name: Arti Pandey
+          affiliation: Indian Institute of Technology Ropar, India
+        - name: Bhawani Panda
+          role: co-chair
+          affiliation: Indian Institute of Technology Delhi, India
+        - name: Bodhayan Roy
+          affiliation: Indian Institute of Technology Kharagpur, India
+        - name: Christopher Duffy
+          affiliation: University of Melbourne, Australia
+        - name: Daya Gaur
+          affiliation: University of Lethbridge, Canada
+        - name: Florent Foucaud
+          affiliation: LIMOS, Université Clermont Auvergne, France
+        - name: Gautam K. Das
+          affiliation: Indian Institute of Technology Guwahati, India
+        - name: Hee-Kap Ahn
+          affiliation: POSTECH (Pohang University of Science and Technology), South Korea
+        - name: Indhumathi Raman
+          affiliation: SRM Institute of Science and Technology, India
+        - name: Iztok Peterin
+          affiliation: University of Maribor, Slovenia
+        - name: Jean-Lou De Carufel
+          affiliation: University of Ottawa, Canada
+        - name: Karim Abu-Affash
+          affiliation: Shamoon Academic College of Engineering, Israel
+        - name: Manoj Changat
+          affiliation: University of Kerala, India
+        - name: Michiel Smid
+          affiliation: Carleton University, Canada
+        - name: Neeldhara Misra
+          affiliation: Indian Institute of Technology Gandhinagar, India
+        - name: Niranjan Balachandran
+          affiliation: Indian Institute of Technology Bombay, India
+        - name: Paweł Rzążewski
+          affiliation: Warsaw University of Technology, Poland
+        - name: Rishi Ranjan Singh
+          role: co-chair
+          affiliation: Indian Institute of Technology Bhilai, India
+        - name: Rogers Mathew
+          affiliation: Indian Institute of Technology Hyderabad, India
+        - name: Sagnik Sen
+          affiliation: Indian Institute of Technology Dharwad, India
+        - name: Sandip Das
+          affiliation: Indian Statistical Institute Kolkata, India
+        - name: Sasmita Barik
+          affiliation: Indian Institute of Technology Bhubaneswar, India
+        - name: Sathish Govindarajan
+          affiliation: Indian Institute of Science, India
+        - name: Subrahmanyam Kalyanasundaram
+          affiliation: Indian Institute of Technology Hyderabad, India
+        - name: Sudeshna Kolay
+          affiliation: Indian Institute of Technology Kharagpur, India
+        - name: Sumit Ganguly
+          affiliation: Indian Institute of Technology Kanpur, India
+        - name: Tarkeshwar Singh
+          affiliation: Birla Institute of Technology and Science Goa, India
+        - name: Wolfgang Mulzer
+          affiliation: Freie Universität Berlin, Germany

@@ -110,6 +110,9 @@ editions:
         url: https://dblp.org/db/conf/iccsa/iccsa2004-3.html
       - type: cfp
         url: https://sarielhp.org/research/CG/compgeom/msg00835.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b98053
+        label: Workshop proceedings
     deadlines:
       - milestone: submission
         at: 2004-01-15
@@ -183,6 +186,11 @@ editions:
           affiliation: Danish Environmental Research Institute, Denmark
     notes:
       - The call for papers listed a provisional program committee.
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop proceedings
+            count: 28
   2005:
     when:
       start: 2005-05-09
@@ -191,6 +199,92 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/iccsa/iccsa2005-1.html
+      - type: source
+        url: https://web.archive.org/web/20050109090656/http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
+        label: Workshop call and program committee
+      - type: source
+        url: https://web.archive.org/web/20050119100354/http://www.orient-explorer.com/ICCSA/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.ams.sunysb.edu/~jsbm/events05.html
+    committees:
+      program:
+        - name: Tetsuo Asano
+          affiliation: JAIST, Japan
+        - name: Hervé Brönnimann
+          affiliation: Polytechnic University, USA
+        - name: Sergei Bereg
+          affiliation: University of Texas at Dallas, USA
+        - name: J. A. Rod Blais
+          affiliation: University of Calgary, Canada
+        - name: Brian J. d'Auriol
+          affiliation: University of Texas at El Paso, USA
+        - name: Ovidio Daescu
+          affiliation: University of Texas at Dallas
+        - name: Tamal Dey
+          affiliation: Ohio State University, USA
+        - name: Christopher Gold
+          affiliation: Hong Kong Polytechnic University
+        - name: Osvaldo Gervasi
+          affiliation: University of Perugia, Italy
+        - name: Marina L. Gavrilova
+          affiliation: University of Calgary, Canada
+        - name: Andrés Iglesias
+          affiliation: University de Cantabria, Spain
+        - name: D. T. Lee
+          affiliation: Institute of Information Science, Academia Sinica
+        - name: Jerry Lim
+          affiliation: Institute of High Performance Computing, Singapore
+        - name: Deok-Soo Kim
+          affiliation: Hanyang University, Korea
+        - name: Ivana Kolingerová
+          affiliation: University of West Bohemia, Czech Republic
+        - name: Vipin Kumar
+          affiliation: Army High Performance Computing Center, USA
+        - name: Dimitri Plemenos
+          affiliation: Universite de Limoges, France
+        - name: Val Pinciu
+          affiliation: Southern Connecticut State University, USA
+        - name: Kokichi Sugihara
+          affiliation: University of Tokyo, Japan
+        - name: Václav Skala
+          affiliation: University of West Bohemia, Czech Republic
+        - name: Antoni Sellarès
+          affiliation: Universitat de Girona, Spain
+        - name: Muhammad Sarfraz
+          affiliation: KFUPM, Saudi Arabia
+        - name: Alexei Sourin
+          affiliation: Nanyang Technological University, Singapore
+        - name: Godfried Toussaint
+          affiliation: McGill University, Canada
+        - name: Kenneth Tan
+          affiliation: OptimaNumerics Ltd., UK
+        - name: Chee Yap
+          affiliation: New York University, USA
+        - name: David Zhang
+          affiliation: Hong Kong Polytechnic University
+    deadlines:
+      - milestone: notification
+        at: 2005-01-25
+        deliverable: paper
+        reference: https://web.archive.org/web/20050109090656/http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
+      - milestone: camera-ready
+        at: 2005-02-10
+        deliverable: paper
+        reference: https://web.archive.org/web/20050109090656/http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
+      - milestone: registration
+        at: 2005-02-10
+        tier: regular
+        label: Author registration
+        reference: https://web.archive.org/web/20050109090656/http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
+      - milestone: registration
+        at: 2005-03-15
+        tier: early
+        reference: https://web.archive.org/web/20050119100354/http://www.orient-explorer.com/ICCSA/registration.html
+      - milestone: submission
+        at: 2004-12-17
+        deliverable: paper
+        reference: https://www.ams.sunysb.edu/~jsbm/events05.html
   2006:
     when:
       start: 2006-05-08
@@ -199,6 +293,37 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/iccsa/iccsa2006-1.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/11751540
+        label: Workshop proceedings
+      - type: source
+        url: https://web.archive.org/web/20060207090856/http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
+        label: Workshop call and submissions update
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop proceedings
+            count: 21
+        notes:
+          - The workshop organizers reported more than 50 submissions.
+    deadlines:
+      - milestone: submission
+        at: 2005-12-15
+        deliverable: paper
+        reference: https://web.archive.org/web/20060207090856/http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
+      - milestone: notification
+        at: 2006-01-15
+        deliverable: paper
+        reference: https://web.archive.org/web/20060207090856/http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
+      - milestone: camera-ready
+        at: 2006-02-01
+        deliverable: paper
+        reference: https://web.archive.org/web/20060207090856/http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
+      - milestone: registration
+        at: 2006-02-01
+        tier: regular
+        label: Author registration
+        reference: https://web.archive.org/web/20060207090856/http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
   2007:
     title: 7th Annual International Workshop on Computational Geometry and Application
     deadlines:
@@ -218,10 +343,18 @@ editions:
     links:
       - type: website
         url: http://pages.cpsc.ucalgary.ca/~marina/Newweb/session.htm
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-74472-6
+        label: Workshop proceedings
     relationships:
       - type: concurrent-with
         series: ICCSA
         edition: 2007
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop proceedings
+            count: 12
   2008:
     title: 8th Annual International Workshop on Computational Geometry and Applications
     deadlines:
@@ -299,6 +432,9 @@ editions:
         url: https://dblp.org/db/conf/iccsa/iccsa2011-3.html
       - type: cfp
         url: https://sarielhp.org/research/CG/compgeom/msg01637.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-21931-3
+        label: Workshop proceedings
     committees:
       organizing:
         - name: Marina Gavrilova
@@ -373,6 +509,11 @@ editions:
       - milestone: registration
         at: 2011-04-04
         tier: early
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop proceedings
+            count: 14
   2012:
     when:
       start: 2012-06-18
@@ -381,6 +522,31 @@ editions:
     links:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-31125-3
+      - type: cfp
+        url: https://www.sarielhp.org/research/CG/compgeom/msg01761.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop proceedings
+            count: 9
+    deadlines:
+      - milestone: submission
+        at: 2012-02-05
+        deliverable: paper
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01761.html
+      - milestone: notification
+        at: 2012-03-07
+        deliverable: paper
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01761.html
+      - milestone: camera-ready
+        at: 2012-04-04
+        deliverable: paper
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01761.html
+      - milestone: registration
+        at: 2012-04-04
+        tier: regular
+        label: Author registration
+        reference: https://www.sarielhp.org/research/CG/compgeom/msg01761.html
   2013:
     when:
       start: 2013-06-24
@@ -391,6 +557,9 @@ editions:
         url: https://2013.iccsa.org/sessions.html
       - type: cfp
         url: https://2013.iccsa.org/sessions.html
+      - type: source
+        url: https://2013.iccsa.org/important-dates.html
+        label: Important dates
     committees:
       organizing:
         - name: Marina Gavrilova
@@ -400,6 +569,18 @@ editions:
       - milestone: submission
         at: 2013-02-15
         deliverable: paper
+      - milestone: notification
+        at: 2013-04-15
+        deliverable: paper
+        reference: https://2013.iccsa.org/important-dates.html
+      - milestone: camera-ready
+        at: 2013-05-08
+        deliverable: paper
+        reference: https://2013.iccsa.org/important-dates.html
+      - milestone: registration
+        at: 2013-05-08
+        tier: early
+        reference: https://2013.iccsa.org/important-dates.html
   2014:
     when:
       start: 2014-06-30
@@ -413,6 +594,9 @@ editions:
         label: Conference dates
       - type: cfp
         url: https://2014.iccsa.org/sessions.html
+      - type: source
+        url: https://2014.iccsa.org/important-dates.html
+        label: Important dates
     acronym: CGSA
     title: Workshop on Computational Geometry and Security Applications
     committees:
@@ -427,6 +611,18 @@ editions:
       - milestone: submission
         at: 2014-03-15
         deliverable: paper
+      - milestone: notification
+        at: 2014-04-10
+        deliverable: paper
+        reference: https://2014.iccsa.org/important-dates.html
+      - milestone: camera-ready
+        at: 2014-05-06
+        deliverable: paper
+        reference: https://2014.iccsa.org/important-dates.html
+      - milestone: registration
+        at: 2014-05-06
+        tier: early
+        reference: https://2014.iccsa.org/important-dates.html
   2015:
     when:
       start: 2015-06-22
@@ -440,6 +636,9 @@ editions:
         label: Conference dates
       - type: cfp
         url: https://2015.iccsa.org/workshops.html
+      - type: source
+        url: https://2015.iccsa.org/important-dates.html
+        label: Important dates
     acronym: CGSA
     title: Workshop on Computational Geometry and Security Applications
     committees:
@@ -451,6 +650,18 @@ editions:
       - milestone: submission
         at: 2015-03-30
         deliverable: paper
+      - milestone: notification
+        at: 2015-04-20
+        deliverable: paper
+        reference: https://2015.iccsa.org/important-dates.html
+      - milestone: camera-ready
+        at: 2015-05-08
+        deliverable: paper
+        reference: https://2015.iccsa.org/important-dates.html
+      - milestone: registration
+        at: 2015-05-08
+        tier: early
+        reference: https://2015.iccsa.org/important-dates.html
   2016:
     when:
       start: 2016-07-04
@@ -488,6 +699,9 @@ editions:
         label: Conference dates
       - type: cfp
         url: https://2017.iccsa.org/workshops.html
+      - type: source
+        url: https://2017.iccsa.org/important-dates.html
+        label: Important dates
     acronym: CGSA
     title: Workshop on Computational Geometry and Security Applications
     committees:
@@ -499,6 +713,18 @@ editions:
       - milestone: submission
         at: 2017-03-31
         deliverable: paper
+      - milestone: notification
+        at: 2017-04-28
+        deliverable: paper
+        reference: https://2017.iccsa.org/important-dates.html
+      - milestone: camera-ready
+        at: 2017-05-15
+        deliverable: paper
+        reference: https://2017.iccsa.org/important-dates.html
+      - milestone: registration
+        at: 2017-05-15
+        tier: early
+        reference: https://2017.iccsa.org/important-dates.html
   2018:
     when:
       start: 2018-07-02
@@ -512,6 +738,8 @@ editions:
         label: Conference dates
       - type: cfp
         url: https://2018.iccsa.org/workshops.html
+      - type: cfp
+        url: https://web.archive.org/web/20180831131814/http://www.iccsa.org/early-bird-registration-deadline-extended
     acronym: CGSA
     title: Workshop on Computational Geometry and Security Applications
     committees:
@@ -523,6 +751,14 @@ editions:
       - milestone: submission
         at: 2018-03-31
         deliverable: paper
+      - milestone: camera-ready
+        at: 2018-05-15
+        deliverable: paper
+        reference: https://web.archive.org/web/20180831131814/http://www.iccsa.org/early-bird-registration-deadline-extended
+      - milestone: registration
+        at: 2018-05-15
+        tier: early
+        reference: https://web.archive.org/web/20180831131814/http://www.iccsa.org/early-bird-registration-deadline-extended
   2020:
     when:
       start: 2020-07-01
@@ -538,23 +774,55 @@ editions:
       - type: source
         url: https://2020.iccsa.org/workshops.html
         label: Extended submission deadline
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-030-58808-3?page=2
+        label: Workshop proceedings
+      - type: source
+        url: https://2020.iccsa.org/important-dates.html
+        label: Important dates
+      - type: source
+        url: https://2020.iccsa.org/registration-info.html
+        label: Registration deadlines
     notes:
       - The parent conference moved online from Cagliari, Italy.
     deadlines:
       - milestone: submission
         at: 2020-04-26
         deliverable: paper
+        previous:
+          - at: 2020-03-23
+            reason: extended
       - milestone: camera-ready
-        at: 2020-05-02
+        at: 2020-06-23
         deliverable: paper
+        reference: https://2020.iccsa.org/important-dates.html
+        previous:
+          - at: 2020-05-02
+            reason: rescheduled
       - milestone: registration
         at: 2020-05-02
         tier: early
+      - milestone: notification
+        at: 2020-06-07
+        deliverable: paper
+        reference: https://2020.iccsa.org/important-dates.html
+        previous:
+          - at: 2020-04-07
+            reason: rescheduled
+      - milestone: registration
+        at: 2020-06-24
+        tier: regular
+        reference: https://2020.iccsa.org/registration-info.html
     committees:
       organizing:
         - name: Marina Gavrilova
           role: chair
           affiliation: University of Calgary
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop proceedings
+            count: 3
   2021:
     when:
       start: 2021-09-13
@@ -567,6 +835,9 @@ editions:
         url: https://link.springer.com/book/10.1007/978-3-030-86976-2
       - type: cfp
         url: https://2021.iccsa.org/workshops.html
+      - type: source
+        url: https://2021.iccsa.org/important-dates.html
+        label: Important dates
     committees:
       organizing:
         - name: Marina Gavrilova
@@ -576,3 +847,20 @@ editions:
       - milestone: submission
         at: 2021-05-10
         deliverable: paper
+      - milestone: notification
+        at: 2021-06-06
+        deliverable: paper
+        reference: https://2021.iccsa.org/important-dates.html
+      - milestone: camera-ready
+        at: 2021-07-12
+        deliverable: paper
+        reference: https://2021.iccsa.org/important-dates.html
+      - milestone: registration
+        at: 2021-07-19
+        tier: regular
+        reference: https://2021.iccsa.org/important-dates.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop proceedings
+            count: 4

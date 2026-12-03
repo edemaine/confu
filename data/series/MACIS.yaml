@@ -85,6 +85,9 @@ editions:
         label: ACM SIGSAM series history
       - type: cfp
         url: https://sarielhp.org/research/CG/compgeom/msg01483.html
+      - type: source
+        url: https://mmrc.amss.cas.cn/xz/ASCM/ASCM09/Registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2009-09-15
@@ -92,6 +95,14 @@ editions:
       - milestone: notification
         at: 2009-10-20
         deliverable: paper
+      - milestone: registration
+        at: 2009-11-10
+        tier: early
+        reference: https://mmrc.amss.cas.cn/xz/ASCM/ASCM09/Registration/
+      - milestone: registration
+        at: 2009-11-30
+        tier: regular
+        reference: https://mmrc.amss.cas.cn/xz/ASCM/ASCM09/Registration/
   2011:
     when:
       start: 2011-10-19
@@ -127,6 +138,9 @@ editions:
         label: ACM SIGSAM series history
       - type: cfp
         url: https://conferences.mpi-inf.mpg.de/macis2013/index.html
+      - type: source
+        url: https://conferences.mpi-inf.mpg.de/macis2013/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2013-10-12
@@ -134,6 +148,10 @@ editions:
       - milestone: notification
         at: 2013-11-01
         deliverable: paper
+      - milestone: registration
+        at: 2013-11-15
+        tier: early
+        reference: https://conferences.mpi-inf.mpg.de/macis2013/registration.html
   2015:
     when:
       start: 2015-11-11
@@ -151,6 +169,11 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-32859-1/1
         label: Proceedings preface
+      - type: cfp
+        url: https://macis2015.zib.de/
+      - type: source
+        url: https://macis2015.zib.de/registration.html
+        label: Registration deadlines
     committees:
       program:
         - name: Siegfried Rump
@@ -217,13 +240,28 @@ editions:
         - name: Jinzhao Wu
           affiliation: Guangxi University for Nationalities, China
         - name: Zhiming Zheng
-          affiliation:
-            Peking University, China simonkeicher@googlemail.com with Gröbner Bases CNRS, UMR 7606, LIP6, F-75005, Paris, France Claude-Pierre Jeannerod Invariant Algebras Institute of Computer
-            Science Czech Academy of Sciences and Four Dimensions Results and Techniques Institut für Informatik, Freie Universität Berlin
+          affiliation: Peking University, China simonkeicher@googlemail.com with Gröbner Bases CNRS, UMR 7606, LIP6, F-75005, Paris, France Claude-Pierre Jeannerod Invariant Algebras Institute of Computer Science Czech Academy of Sciences and Four Dimensions Results and Techniques Institut für Informatik, Freie Universität Berlin
     counts:
       submissions:
         overall:
           accepted: 48
+    deadlines:
+      - milestone: submission
+        at: 2015-09-01
+        deliverable: paper
+        reference: https://macis2015.zib.de/
+      - milestone: notification
+        at: 2015-10-01
+        label: Regular papers
+        reference: https://macis2015.zib.de/
+      - milestone: camera-ready
+        at: 2015-11-30
+        deliverable: paper
+        reference: https://macis2015.zib.de/
+      - milestone: registration
+        at: 2015-10-25
+        tier: early
+        reference: https://macis2015.zib.de/registration.html
   2017:
     when:
       start: 2017-11-15
@@ -241,6 +279,13 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-72453-9/1
         label: Proceedings preface
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2017/09/dmanet-macis-2017-deadline-extension.html
+      - type: cfp
+        url: https://web.archive.org/web/20171104061521/https://macis2017.sba-research.org/call-for-papers/
+      - type: source
+        url: https://web.archive.org/web/20171104080504/https://macis2017.sba-research.org/venue-travel-information/registration/
+        label: Registration deadlines
     committees:
       program:
         - name: Johannes Blömer
@@ -303,6 +348,34 @@ editions:
         acceptedAs:
           regular: 28
           short: 8
+    deadlines:
+      - milestone: submission
+        at: 2017-09-17
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2017/09/dmanet-macis-2017-deadline-extension.html
+        previous:
+          - at: 2017-09-03
+            reason: extended
+      - milestone: notification
+        at: 2017-10-09
+        deliverable: paper
+        reference: https://web.archive.org/web/20171104061521/https://macis2017.sba-research.org/call-for-papers/
+        previous:
+          - at: 2017-10-02
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2017-10-15
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2017/09/dmanet-macis-2017-deadline-extension.html
+      - milestone: registration
+        at: 2017-10-16
+        tier: early
+        reference: https://web.archive.org/web/20171104080504/https://macis2017.sba-research.org/venue-travel-information/registration/
+      - milestone: registration
+        at: 2017-10-15
+        tier: regular
+        label: Author registration
+        reference: https://web.archive.org/web/20171104080504/https://macis2017.sba-research.org/venue-travel-information/registration/
   2019:
     when:
       start: 2019-11-13
@@ -320,6 +393,10 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-43120-4/1
         label: Proceedings preface
+      - type: cfp
+        url: https://easychair.org/cfp/MACIS2019
+      - type: cfp
+        url: https://web.archive.org/web/20191002100428/http://macis2019.gtu.edu.tr/index.html
     committees:
       program:
         - name: Daniel Slamanig
@@ -376,3 +453,20 @@ editions:
         acceptedAs:
           regular: 22
           short: 14
+    deadlines:
+      - milestone: submission
+        at: 2019-09-29
+        deliverable: paper
+        reference: https://easychair.org/cfp/MACIS2019
+      - milestone: submission
+        at: 2019-10-11
+        deliverable: poster
+        reference: https://easychair.org/cfp/MACIS2019
+      - milestone: registration
+        at: 2019-10-20
+        tier: early
+        reference: https://web.archive.org/web/20191002100428/http://macis2019.gtu.edu.tr/index.html
+      - milestone: submission
+        at: 2019-10-01
+        label: Funding applications
+        reference: https://web.archive.org/web/20191002100428/http://macis2019.gtu.edu.tr/index.html

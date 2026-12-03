@@ -27,10 +27,21 @@ editions:
         tier: early
       - milestone: camera-ready
         at: 2007-03-02
+        previous:
+          - at: 2007-02-28
+            reason: rescheduled
       - milestone: submission
         at: 2007-05-15
         notes:
           - proceedings
+      - milestone: submission
+        at: 2006-12-15
+        label: Funding applications
+        reference: https://irdta.eu/LATA2007/dates.html
+      - milestone: notification
+        at: 2006-12-31
+        label: Funding applications
+        reference: https://irdta.eu/LATA2007/dates.html
     when:
       start: 2007-03-29
       end: 2007-04-04
@@ -40,6 +51,11 @@ editions:
         url: http://grammars.grlmc.com/LATA2007
       - type: website
         url: https://irdta.eu/LATA2007/
+      - type: source
+        url: https://irdta.eu/LATA2007/dates.html
+        label: Important dates
+      - type: cfp
+        url: https://listserv.linguistlist.org/pipermail/ln/2006-July/003308.html
   2008:
     title: 2nd International Conference on Language and Automata Theory and Applications
     deadlines:
@@ -193,6 +209,11 @@ editions:
         label: Proceedings preface
       - type: website
         url: https://irdta.eu/LATA2009/
+      - type: cfp
+        url: https://lists.seas.upenn.edu/pipermail/types-announce/2008/001136.html
+      - type: source
+        url: https://irdta.eu/LATA2009/dates.php
+        label: Important dates
     committees:
       program:
         - name: Parosh Abdulla
@@ -271,6 +292,47 @@ editions:
         overall:
           submitted: 121
           accepted: 58
+    deadlines:
+      - milestone: registration
+        at: 2009-04-02
+        tier: regular
+        reference: https://lists.seas.upenn.edu/pipermail/types-announce/2008/001136.html
+      - milestone: submission
+        at: 2009-06-22
+        deliverable: paper
+        label: Post-conference special issue
+        reference: https://lists.seas.upenn.edu/pipermail/types-announce/2008/001136.html
+      - milestone: submission
+        at: 2009-07-31
+        label: Extended proceedings
+        reference: https://lists.seas.upenn.edu/pipermail/types-announce/2008/001136.html
+      - milestone: submission
+        at: 2008-10-31
+        deliverable: paper
+        reference: https://irdta.eu/LATA2009/dates.php
+        previous:
+          - at: 2008-10-22
+            reason: extended
+      - milestone: notification
+        at: 2008-12-10
+        deliverable: paper
+        reference: https://irdta.eu/LATA2009/dates.php
+      - milestone: submission
+        at: 2008-12-15
+        label: Funding applications
+        reference: https://irdta.eu/LATA2009/dates.php
+      - milestone: notification
+        at: 2008-12-17
+        label: Funding applications
+        reference: https://irdta.eu/LATA2009/dates.php
+      - milestone: camera-ready
+        at: 2008-12-23
+        deliverable: paper
+        reference: https://irdta.eu/LATA2009/dates.php
+      - milestone: registration
+        at: 2008-12-31
+        tier: early
+        reference: https://irdta.eu/LATA2009/dates.php
   2010:
     when:
       start: 2010-05-24
@@ -287,6 +349,8 @@ editions:
         label: Proceedings preface
       - type: website
         url: https://irdta.eu/LATA2010/
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2009/11/lata-2010-last-call-for-papers.html
     committees:
       program:
         - name: Alberto Apostolico
@@ -400,6 +464,37 @@ editions:
         overall:
           submitted: 115
           accepted: 47
+    deadlines:
+      - milestone: submission
+        at: 2009-12-03
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2009/11/lata-2010-last-call-for-papers.html
+      - milestone: submission
+        at: 2009-12-10
+        deliverable: paper
+        label: Paper revision
+        reference: https://dmatheorynet.blogspot.com/2009/11/lata-2010-last-call-for-papers.html
+      - milestone: notification
+        at: 2010-01-21
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2009/11/lata-2010-last-call-for-papers.html
+      - milestone: camera-ready
+        at: 2010-02-03
+        deliverable: paper
+        reference: https://dmatheorynet.blogspot.com/2009/11/lata-2010-last-call-for-papers.html
+      - milestone: registration
+        at: 2010-02-15
+        tier: early
+        reference: https://dmatheorynet.blogspot.com/2009/11/lata-2010-last-call-for-papers.html
+      - milestone: registration
+        at: 2010-05-14
+        tier: late
+        reference: https://dmatheorynet.blogspot.com/2009/11/lata-2010-last-call-for-papers.html
+      - milestone: submission
+        at: 2010-08-27
+        deliverable: paper
+        label: Post-conference special issue
+        reference: https://dmatheorynet.blogspot.com/2009/11/lata-2010-last-call-for-papers.html
   2011:
     when:
       start: 2011-05-26
@@ -1618,6 +1713,9 @@ editions:
         url: https://conferences-computer.science/lata/2020/
       - type: website
         url: https://irdta.eu/LATA2020/
+      - type: source
+        url: https://conferences-computer.science/lata/2020/cfp/LATA-2020.txt
+        label: Registration deadlines
     notes:
       - The scheduled March 4–6 in-person meeting was postponed. Its papers were presented at the joint 2020 and 2021 meeting in September 2021.
     relationships:
@@ -1739,6 +1837,10 @@ editions:
       - milestone: registration
         at: 2019-12-02T23:59:00+01:00
         tier: early
+      - milestone: registration
+        at: 2020-02-17
+        tier: late
+        reference: https://conferences-computer.science/lata/2020/cfp/LATA-2020.txt
   2021:
     when:
       start: 2021-09-20

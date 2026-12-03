@@ -458,6 +458,18 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-03351-3/1
         label: Proceedings front matter
+      - type: website
+        url: https://web.archive.org/web/20090223094903/http://math.nsc.ru/conference/csr2009/index.shtml
+        label: Archived conference website
+      - type: source
+        url: https://web.archive.org/web/20090328021132/http://math.nsc.ru/conference/csr2009/committees.shtml
+        label: Program committee by track
+      - type: source
+        url: https://web.archive.org/web/20081221152306/http://math.nsc.ru/conference/csr2009/dates.shtml
+        label: Important dates
+      - type: source
+        url: https://web.archive.org/web/20090731121815/http://math.nsc.ru/conference/csr2009/fee.shtml
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -466,44 +478,156 @@ editions:
     committees:
       program:
         - name: Farid Ablayev
+          affiliation: Kazan State University
+          track: Theory
         - name: Sergei Artemov
-        - name: Thomas Ball
+          affiliation: City University of New York
+          track: Theory
         - name: Lev Beklemishev
-        - name: Josh Berdine
+          affiliation: Steklov Inst., Moscow
+          track: Theory
         - name: Véronique Bruyère
+          affiliation: Université de Mons-Hainaut
+          track: Theory
         - name: Cristian Calude
-        - name: Bart Demoen
+          affiliation: University of Auckland
+          track: Theory
         - name: Christian Glaßer
+          affiliation: Universität Würzburg
+          track: Theory
         - name: Dmitry Grigoryev
-        - name: Franjo Ivančić
+          affiliation: Institut de Recherche Mathématique de Rennes
+          track: Theory
         - name: Dietrich Kuske
-        - name: Martin Leucker
-        - name: Rupak Majumdar
+          affiliation: Universität Leipzig
+          track: Theory
         - name: Larisa Maksimova
+          affiliation: IM, Novosibirsk
+          track: Theory
         - name: Andrei Mantsivoda
+          affiliation: Irkutsk State University
+          track: Theory
         - name: Yuri Matiyasevich
+          affiliation: Steklov Institute, St.Petersburg
+          track: Theory
         - name: Elvira Mayordomo
+          affiliation: Universidad de Zaragoza
+          track: Theory
+        - name: Pierre McKenzie
+          affiliation: Université de Montreal
+          track: Theory
         - name: Andrey Morozov
           role: co-chair
-        - name: Pierre McKenzie
-        - name: Greg Morrisett
+          affiliation: IM, Novosibirsk
+          track: Theory
         - name: Jean-Éric Pin
-        - name: Arnd Poetzsch-Heffter
-        - name: Andreas Rossberg
-        - name: Andrey Rybalchenko
-          role: co-chair
+          affiliation: LIAFA, Paris
+          track: Theory
         - name: Kai Salomaa
+          affiliation: Queen's University, Kingston, Canada
+          track: Theory
         - name: Victor Selivanov
-        - name: Alexander Serebrenik
-        - name: Natasha Sharygina
-        - name: Henny Sipma
+          affiliation: Novosibirsk Pedagogical University
+          track: Theory
         - name: Ludwig Staiger
-        - name: Helmut Veith
+          affiliation: Universität Halle-Wittenberg
+          track: Theory
         - name: Andrei Voronkov
+          affiliation: University of Manchester
+          track: Theory
         - name: Klaus W. Wagner
           role: co-chair
+          affiliation: Universität Würzburg
+          track: Theory
+        - name: Thomas Ball
+          affiliation: Microsoft Research
+          track: Applications and Technology
+        - name: Josh Berdine
+          affiliation: Microsoft Research
+          track: Applications and Technology
+        - name: Bart Demoen
+          affiliation: K.U. Leuven
+          track: Applications and Technology
+        - name: Franjo Ivančić
+          affiliation: NEC Laboratories America
+          track: Applications and Technology
+        - name: Martin Leucker
+          affiliation: TU Munich
+          track: Applications and Technology
+        - name: Rupak Majumdar
+          affiliation: University of California, Los Angeles
+          track: Applications and Technology
+        - name: Greg Morrisett
+          affiliation: Harvard University
+          track: Applications and Technology
+        - name: Arnd Poetzsch-Heffter
+          affiliation: University of Kaiserslautern
+          track: Applications and Technology
+        - name: Andreas Rossberg
+          affiliation: MPI-SWS
+          track: Applications and Technology
+        - name: Andrey Rybalchenko
+          role: chair
+          affiliation: MPI-SWS
+          track: Applications and Technology
+        - name: Alexander Serebrenik
+          affiliation: TU Eindhoven
+          track: Applications and Technology
+        - name: Henny Sipma
+          affiliation: Stanford University
+          track: Applications and Technology
+        - name: Natasha Sharygina
+          affiliation: University of Lugano
+          track: Applications and Technology
+        - name: Helmut Veith
+          affiliation: TU Darmstadt
+          track: Applications and Technology
         - name: Eran Yahav
+          affiliation: IBM Research
+          track: Applications and Technology
         - name: Andreas Zeller
+          affiliation: Universität des Saarlandes
+          track: Applications and Technology
+    deadlines:
+      - milestone: submission
+        at: 2008-12-03
+        deliverable: paper
+        tracks:
+          - Theory
+        reference: https://web.archive.org/web/20081221152306/http://math.nsc.ru/conference/csr2009/dates.shtml
+        previous:
+          - at: 2008-11-26
+            reason: extended
+      - milestone: notification
+        at: 2009-02-03
+        deliverable: paper
+        tracks:
+          - Theory
+        reference: https://web.archive.org/web/20081221152306/http://math.nsc.ru/conference/csr2009/dates.shtml
+      - milestone: submission
+        at: 2009-03-15
+        deliverable: paper
+        tracks:
+          - Applications and Technology
+        reference: https://web.archive.org/web/20081221152306/http://math.nsc.ru/conference/csr2009/dates.shtml
+      - milestone: notification
+        at: 2009-04-15
+        deliverable: paper
+        tracks:
+          - Applications and Technology
+        reference: https://web.archive.org/web/20081221152306/http://math.nsc.ru/conference/csr2009/dates.shtml
+      - milestone: camera-ready
+        at: 2009-05-01
+        deliverable: paper
+        tracks:
+          - Applications and Technology
+        reference: https://web.archive.org/web/20081221152306/http://math.nsc.ru/conference/csr2009/dates.shtml
+      - milestone: registration
+        at: 2009-05-29
+        notes:
+          - The organizers requested that participants needing a visa contact them before May 30.
+        label: Visa support
+        reference: https://web.archive.org/web/20090731121815/http://math.nsc.ru/conference/csr2009/fee.shtml
   2010:
     title: 5th International Computer Science Symposium in Russia
     when:
@@ -518,13 +642,25 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-13182-0/1
         label: Proceedings front matter
+      - type: source
+        url: https://logic.pdmi.ras.ru/~csr/mirror/csr2010.antat.ru/old/ImportantDates.html
+        label: Important dates
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2009/11/dmanet-csr-2010-deadline-is-approaching.html
     deadlines:
       - milestone: submission
         at: 2009-12-18T23:59:00+01:00
         deliverable: paper
+        previous:
+          - at: 2009-12-07
+            reason: extended
       - milestone: notification
         at: 2010-01-31
         deliverable: paper
+      - milestone: camera-ready
+        at: 2010-02-28
+        deliverable: paper
+        reference: https://logic.pdmi.ras.ru/~csr/mirror/csr2010.antat.ru/old/ImportantDates.html
     counts:
       submissions:
         overall:
@@ -749,6 +885,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-642-38536-0/1
         label: Proceedings front matter
+      - type: source
+        url: https://web.archive.org/web/20240624042614/https://csr2013.urfu.ru/wiki/index.php/Important_Dates
+        label: Important dates
     counts:
       submissions:
         overall:
@@ -800,6 +939,22 @@ editions:
           affiliation: University of Chicago, USA, and Steklov Mathematical Institute, Russia
         - name: Mikhail Volkov
           affiliation: Ural Federal University, Russia
+    deadlines:
+      - milestone: submission
+        at: 2012-12-20T23:59:00Z
+        deliverable: paper
+        reference: https://web.archive.org/web/20240624042614/https://csr2013.urfu.ru/wiki/index.php/Important_Dates
+        previous:
+          - at: 2012-12-11
+            reason: extended
+      - milestone: notification
+        at: 2013-02-13
+        deliverable: paper
+        reference: https://web.archive.org/web/20240624042614/https://csr2013.urfu.ru/wiki/index.php/Important_Dates
+      - milestone: camera-ready
+        at: 2013-03-08
+        deliverable: paper
+        reference: https://web.archive.org/web/20240624042614/https://csr2013.urfu.ru/wiki/index.php/Important_Dates
   2014:
     title: 9th International Computer Science Symposium in Russia
     when:
@@ -904,6 +1059,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-20297-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20141216083524/http://logic.pdmi.ras.ru/csr2015/
     counts:
       submissions:
         overall:
@@ -953,6 +1110,22 @@ editions:
           affiliation: Vienna University of Technology, Austria
         - name: Nikolay Vereshchagin
           affiliation: Lomonosov Moscow State University, Yandex and NRU HSE, Russia
+    deadlines:
+      - milestone: submission
+        at: 2014-12-20T23:59:00-12:00
+        deliverable: paper
+        reference: https://web.archive.org/web/20141216083524/http://logic.pdmi.ras.ru/csr2015/
+        previous:
+          - at: 2014-12-14T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2015-02-12
+        deliverable: paper
+        reference: https://web.archive.org/web/20141216083524/http://logic.pdmi.ras.ru/csr2015/
+      - milestone: camera-ready
+        at: 2015-02-28
+        deliverable: paper
+        reference: https://web.archive.org/web/20141216083524/http://logic.pdmi.ras.ru/csr2015/
   2016:
     title: 11th International Computer Science Symposium in Russia
     when:
@@ -967,6 +1140,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-34171-2/1
         label: Proceedings front matter
+      - type: source
+        url: https://logic.pdmi.ras.ru/csr2016/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2015-12-11
@@ -979,6 +1155,10 @@ editions:
       - milestone: camera-ready
         at: 2016-02-28
         deliverable: paper
+      - milestone: registration
+        at: 2016-04-01
+        tier: early
+        reference: https://logic.pdmi.ras.ru/csr2016/registration/
     counts:
       submissions:
         overall:
@@ -1048,6 +1228,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-58747-9/1
         label: Proceedings front matter
+      - type: source
+        url: https://logic.pdmi.ras.ru/csr2017/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2016-12-21
@@ -1058,6 +1241,10 @@ editions:
       - milestone: notification
         at: 2017-02-15
         deliverable: paper
+      - milestone: registration
+        at: 2017-04-25
+        tier: early
+        reference: https://logic.pdmi.ras.ru/csr2017/registration/
     counts:
       submissions:
         overall:
@@ -1197,6 +1384,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-19955-5/1
         label: Proceedings front matter
+      - type: source
+        url: https://logic.pdmi.ras.ru/csr2019/register/
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2019-01-03
@@ -1213,6 +1403,10 @@ editions:
       - milestone: camera-ready
         at: 2019-03-18
         deliverable: paper
+      - milestone: registration
+        at: 2019-04-20
+        tier: early
+        reference: https://logic.pdmi.ras.ru/csr2019/register/
     counts:
       submissions:
         overall:
