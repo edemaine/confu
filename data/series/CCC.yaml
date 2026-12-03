@@ -156,6 +156,8 @@ editions:
         label: Conference history
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/476/proceeding
+      - type: cfp
+        url: https://ir.cwi.nl/pub/27512/Nr.%2020%20(oktober%201989)#page=104
     committees:
       program:
         - name: Alan Selman
@@ -165,6 +167,19 @@ editions:
         breakdown:
           - label: published contributions
             count: 32
+    deadlines:
+      - milestone: submission
+        at: 1989-12-01
+        deliverable: paper
+        reference: https://ir.cwi.nl/pub/27512/Nr.%2020%20(oktober%201989)#page=104
+      - milestone: notification
+        at: 1990-02-02
+        deliverable: paper
+        reference: https://ir.cwi.nl/pub/27512/Nr.%2020%20(oktober%201989)#page=104
+      - milestone: camera-ready
+        at: 1990-04-02
+        deliverable: paper
+        reference: https://ir.cwi.nl/pub/27512/Nr.%2020%20(oktober%201989)#page=104
   1991:
     title: 6th Structure in Complexity Theory Conference
     location: University of Chicago, Chicago, Illinois, USA
@@ -270,10 +285,21 @@ editions:
       - type: source
         label: Deadline source
         url: https://ercim-news.ercim.eu/images/stories/01-18/ERCIM_NEWS_15.pdf
+      - type: source
+        url: https://lics.siglog.org/newsletters/10.html
+        label: Program committee
     committees:
       program:
         - name: Uwe Schöning
           role: chair
+        - name: Anne Condon
+        - name: Ricard Gavaldà
+        - name: Juris Hartmanis
+        - name: Ulrich Hertrampf
+        - name: Neil Immerman
+        - name: Noam Nisan
+        - name: Rüdiger Reischuk
+        - name: Leen Torenvliet
     counts:
       submissions:
         breakdown:
@@ -372,6 +398,10 @@ editions:
         at: 1997-02-15
       - milestone: camera-ready
         at: 1997-04-04
+      - milestone: registration
+        at: 1997-05-10
+        tier: early
+        reference: https://computationalcomplexity.org/Archive/1997/program.pdf
     counts:
       submissions:
         overall:
@@ -424,6 +454,10 @@ editions:
         at: 1997-12-05
       - milestone: notification
         at: 1998-02-16
+      - milestone: registration
+        at: 1998-05-29
+        tier: early
+        reference: https://computationalcomplexity.org/Archive/1998/local.html
     counts:
       submissions:
         breakdown:
@@ -662,6 +696,10 @@ editions:
         at: 2003-03-04
       - milestone: camera-ready
         at: 2003-04-18
+      - milestone: registration
+        at: 2003-06-15
+        tier: early
+        reference: https://computationalcomplexity.org/Archive/2003/program.pdf
     when:
       start: 2003-07-07
       end: 2003-07-10

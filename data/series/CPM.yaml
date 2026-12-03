@@ -207,6 +207,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-69214-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://ai.stanford.edu/~suresh/theory/conf/cfp-CPM-970127.txt
     counts:
       submissions:
         overall:
@@ -228,6 +230,17 @@ editions:
         - name: S. Skyum
         - name: E. Ukkonen
         - name: K. Zhang
+    deadlines:
+      - milestone: submission
+        at: 1997-01-27
+        deliverable: extended-abstract
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-CPM-970127.txt
+      - milestone: notification
+        at: 1997-03-24
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-CPM-970127.txt
+      - milestone: camera-ready
+        at: 1997-04-21
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-CPM-970127.txt
   1998:
     title: 9th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -2066,6 +2079,9 @@ editions:
         url: https://www.stringology.org/event/CPM2022/
       - type: cfp
         url: https://web.archive.org/web/20220523134053/https://stringology.org/event/CPM2022/cfp.html
+      - type: source
+        url: https://www.stringology.org/event/CPM2022/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2090,6 +2106,14 @@ editions:
         at: 2022-03-29
       - milestone: camera-ready
         at: 2022-04-12
+      - milestone: registration
+        at: 2022-05-22
+        tier: early
+        reference: https://www.stringology.org/event/CPM2022/registration.html
+      - milestone: registration
+        at: 2022-06-19
+        tier: late
+        reference: https://www.stringology.org/event/CPM2022/registration.html
   2023:
     title: 34th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -2112,6 +2136,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://ligm.univ-eiffel.fr/~juge/cpm2023/cfp.html
+      - type: source
+        url: https://ligm.univ-eiffel.fr/~juge/cpm2023/dates.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2159,6 +2186,14 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2023-03-27
+      - milestone: registration
+        at: 2023-05-28
+        tier: early
+        reference: https://ligm.univ-eiffel.fr/~juge/cpm2023/dates.html
+      - milestone: registration
+        at: 2023-06-22
+        tier: late
+        reference: https://ligm.univ-eiffel.fr/~juge/cpm2023/dates.html
   2024:
     title: 35th Annual Symposium on Combinatorial Pattern Matching
     when:
@@ -2251,6 +2286,9 @@ editions:
         url: https://cpm2025.pangenome.eu/
       - type: cfp
         url: https://cpm2025.pangenome.eu/p/call_for_papers/
+      - type: source
+        url: https://cpm2025.pangenome.eu/p/registration/
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2338,6 +2376,14 @@ editions:
             reason: rescheduled
       - milestone: camera-ready
         at: 2025-04-14
+      - milestone: registration
+        at: 2025-05-20
+        tier: early
+        reference: https://cpm2025.pangenome.eu/p/registration/
+      - milestone: registration
+        at: 2025-06-12
+        tier: late
+        reference: https://cpm2025.pangenome.eu/p/registration/
   2026:
     title: 37th Annual Symposium on Combinatorial Pattern Matching
     when:

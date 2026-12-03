@@ -104,6 +104,8 @@ editions:
       organizing:
         - name: Hartmut Noltemeier
           role: organizer
+    notes:
+      - The proceedings preface describes an invitation-only workshop attended by about 50 researchers from 11 countries.
   1981:
     title: 7th International Workshop on Graph-Theoretic Concepts in Computer Science
     location: Linz, Austria
@@ -166,10 +168,16 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-46950-6/1
         label: WG 1989 history of past workshops
+      - type: source
+        url: https://ir.cwi.nl/pub/27512/Nr.%2010%20(oktober%201984)#page=26
+        label: Contemporary workshop report
     committees:
       organizing:
         - name: Uwe Pape
           role: organizer
+    when:
+      start: 1984-06-13
+      end: 1984-06-15
   1985:
     title: 11th International Workshop on Graph-Theoretic Concepts in Computer Science
     location: Castle Schwanberg, Rödelsee, Germany
@@ -233,6 +241,8 @@ editions:
           role: organizer
         - name: Hans-Jürgen Schneider
           role: organizer
+    notes:
+      - The proceedings preface describes a workshop with a limited number of invited participants and about 60 attendees.
   1988:
     location: Amsterdam, Netherlands
     when:
@@ -252,6 +262,22 @@ editions:
       submissions:
         overall:
           accepted: 31
+    committees:
+      organizing:
+        - name: Jan van Leeuwen
+          affiliation: Utrecht University
+        - name: David W. Matula
+          affiliation: Southern Methodist University
+        - name: Manfred Nagl
+          affiliation: RWTH Aachen
+        - name: Hartmut Noltemeier
+          affiliation: University of Würzburg
+        - name: Hans Jürgen Schneider
+          affiliation: University of Erlangen
+        - name: Emo Welzl
+          affiliation: Free University of Berlin
+        - name: Shmuel Zaks
+          affiliation: Technion
   1989:
     title: 15th International Workshop on Graph-Theoretic Concepts in Computer Science
     location: Castle Rolduc, Kerkrade, Netherlands
@@ -479,6 +505,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-49183-5/1
         label: Proceedings preface
+      - type: cfp
+        url: https://www.cs.cmu.edu/afs/cs.cmu.edu/user/andrzej/www/conf-deadlines-1994.ftp.html
     counts:
       submissions:
         overall:
@@ -508,6 +536,11 @@ editions:
           role: member
         - name: Gottfried Tinhofer
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1994-03-01
+        deliverable: paper
+        reference: https://www.cs.cmu.edu/afs/cs.cmu.edu/user/andrzej/www/conf-deadlines-1994.ftp.html
   1995:
     location: Aachen, Germany
     when:
@@ -751,6 +784,25 @@ editions:
         at: 1999-04-30
       - milestone: camera-ready
         at: 1999-07-25
+    committees:
+      program:
+        - name: Hans Bodlaender
+        - name: Andreas Brandstädt
+        - name: Michel Habib
+        - name: Juraj Hromkovič
+        - name: Michael Kaufmann
+        - name: Luděk Kučera
+        - name: Alberto Marchetti-Spaccamela
+        - name: Ernst Mayr
+        - name: Rolf Möhring
+        - name: Manfred Nagl
+        - name: Hartmut Noltemeier
+        - name: Stephan Olariu
+        - name: Francesco Parisi-Presicce
+        - name: Ondrej Sýkora
+        - name: Gottfried Tinhofer
+        - name: Dorothea Wagner
+        - name: Peter Widmayer
   2000:
     title: 26th International Workshop on Graph-Theoretic Concepts in Computer Science
     deadlines:
@@ -1084,6 +1136,45 @@ editions:
         overall:
           submitted: 125
           accepted: 38
+    committees:
+      program:
+        - name: Hans Bodlaender
+          affiliation: Utrecht, Netherlands
+        - name: Andreas Brandstädt
+          affiliation: Rostock, Germany
+        - name: Bruno Courcelle
+          affiliation: Bordeaux, France
+        - name: Camil Demetrescu
+          affiliation: Rome, Italy
+        - name: Josep Díaz
+          affiliation: Barcelona, Spain
+        - name: Fedor Fomin
+          affiliation: Bergen, Norway
+        - name: Pierre Fraigniaud
+          affiliation: Paris, France
+        - name: Martin C. Golumbic
+          affiliation: Haifa, Israel
+        - name: Michel Habib
+          affiliation: Montpellier, France
+        - name: Michael Kaufmann
+          affiliation: Tübingen, Germany
+        - name: Jan Kratochvíl
+          affiliation: Prague, Czech Republic
+        - name: Dieter Kratsch
+          role: chair
+          affiliation: Metz, France
+        - name: Ernst W. Mayr
+          affiliation: Munich, Germany
+        - name: Haiko Müller
+          affiliation: Leeds, UK
+        - name: Takao Nishizeki
+          affiliation: Tohoku, Japan
+        - name: Jeremy Spinrad
+          affiliation: Nashville, USA
+        - name: Ondrej Sýkora
+          affiliation: Loughborough, UK
+        - name: Bernhard Westfechtel
+          affiliation: Bayreuth, Germany
   2006:
     title: 32nd International Workshop on Graph-Theoretic Concepts in Computer Science
     deadlines:
@@ -1683,6 +1774,10 @@ editions:
         at: 2013-04-30
       - milestone: camera-ready
         at: 2013-07-30
+      - milestone: registration
+        at: 2013-05-15
+        tier: early
+        reference: https://dmatheorynet.blogspot.com/2013/02/final-call-for-papers-wg-2013.html
   2014:
     location: Nouan-le-Fuzelier, France
     when:
@@ -1786,6 +1881,47 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2015-04-28
+    committees:
+      program:
+        - name: Hajo Broersma
+          affiliation: Twente, Netherlands
+        - name: L. Sunil Chandran
+          affiliation: Bangalore, India
+        - name: Jianer Chen
+          affiliation: College Station, USA
+        - name: Victor Chepoi
+          affiliation: Marseille, France
+        - name: Pinar Heggernes
+          affiliation: Bergen, Norway
+        - name: Juraj Hromkovič
+          affiliation: Zurich, Switzerland
+        - name: Klaus Jansen
+          affiliation: Kiel, Germany
+        - name: Michael Kaufmann
+          affiliation: Tübingen, Germany
+        - name: Jan Kratochvíl
+          affiliation: Prague, Czech Republic
+        - name: Dieter Kratsch
+          affiliation: Metz, France
+        - name: Van Bang Le
+          affiliation: Rostock, Germany
+        - name: Ernst W. Mayr
+          role: chair
+          affiliation: Munich, Germany
+        - name: Ross McConnell
+          affiliation: Fort Collins, USA
+        - name: Bojan Mohar
+          affiliation: Burnaby, Canada
+        - name: Haiko Müller
+          affiliation: Leeds, UK
+        - name: Christophe Paul
+          affiliation: Montpellier, France
+        - name: Dieter Rautenbach
+          affiliation: Ulm, Germany
+        - name: Dimitrios Thilikos
+          affiliation: Montpellier and Athens
+        - name: Oren Weimann
+          affiliation: Haifa, Israel
   2016:
     location: Istanbul, Turkey
     when:
@@ -1882,6 +2018,50 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2017-04-24
+    committees:
+      program:
+        - name: Hans L. Bodlaender
+          role: co-chair
+          affiliation: Eindhoven and Utrecht, Netherlands
+        - name: René van Bevern
+          affiliation: Novosibirsk, Russia
+        - name: Andreas Brandstädt
+          affiliation: Rostock, Germany
+        - name: Bart M. P. Jansen
+          affiliation: Eindhoven, Netherlands
+        - name: Iyad Kanj
+          affiliation: Chicago, USA
+        - name: Mamadou M. Kanté
+          affiliation: Aubière, France
+        - name: Michael Kaufmann
+          affiliation: Tübingen, Germany
+        - name: Eun Jung Kim
+          affiliation: Paris, France
+        - name: Christian Komusiewicz
+          affiliation: Jena, Germany
+        - name: Stefan Kratsch
+          affiliation: Bonn, Germany
+        - name: Asaf Levin
+          affiliation: Haifa, Israel
+        - name: Haiko Müller
+          affiliation: Leeds, UK
+        - name: Sang-il Oum
+          affiliation: Daejeon, South Korea
+        - name: Felix Reidl
+          affiliation: Raleigh, USA
+        - name: Saket Saurabh
+          affiliation: Chennai and Bergen
+        - name: Pascal Schweitzer
+          affiliation: Aachen, Germany
+        - name: Jan Arne Telle
+          affiliation: Bergen, Norway
+        - name: Ioan Todinca
+          affiliation: Orléans, France
+        - name: Dimitrios M. Thilikos
+          affiliation: Athens and Montpellier
+        - name: Gerhard J. Woeginger
+          role: co-chair
+          affiliation: Aachen, Germany
   2018:
     location: Cottbus, Germany
     when:

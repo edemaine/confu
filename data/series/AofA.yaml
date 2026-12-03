@@ -89,6 +89,28 @@ editions:
       - type: source
         url: https://www.math.aau.at/AofA/meetings/
         label: Series history
+      - type: source
+        url: https://www.crm.cat/wp-content/uploads/2022/12/mem99an.pdf#page=17
+        label: Organizer’s annual report
+    when:
+      start: 1999-06-14
+      end: 1999-06-18
+    notes:
+      - The Centre de Recerca Matemàtica reported that 52 researchers attended.
+    committees:
+      organizing:
+        - name: Philippe Flajolet
+          affiliation: INRIA Rocquencourt
+        - name: Hosam M. Mahmoud
+          affiliation: George Washington University
+        - name: Conrado Martínez
+          affiliation: Universitat Politècnica de Catalunya
+        - name: Helmut Prodinger
+          affiliation: University of the Witwatersrand
+        - name: Robert Sedgewick
+          affiliation: Princeton University
+        - name: Wojciech Szpankowski
+          affiliation: Purdue University
   2000:
     title: Analysis of Algorithms 2000
     location: Krynica Morska, Poland
@@ -151,6 +173,12 @@ editions:
           affiliation: Purdue University, USA
         - name: Brigitte Vallée
           affiliation: Université de Caen, France
+    deadlines:
+      - milestone: submission
+        at: 2002-12-15
+        deliverable: paper
+        label: Post-conference special issue
+        reference: https://www.geometrie.tuwien.ac.at/AofA2002/
   2003:
     title: Analysis of Algorithms 2003
     location: San Miniato, Italy
@@ -158,6 +186,20 @@ editions:
       - type: source
         url: https://www.math.aau.at/AofA/meetings/
         label: Series history
+      - type: source
+        url: https://www.cs.purdue.edu/homes/spa/vita.pdf#page=30
+        label: Dates and committee member reported by Wojciech Szpankowski
+      - type: source
+        url: https://radar.inria.fr/rapportsactivite/RA2003/algo/algo.pdf#page=12
+        label: Organizer’s activity report
+    when:
+      start: 2003-06-22
+      end: 2003-06-28
+    committees:
+      program:
+        - name: Wojciech Szpankowski
+      organizing:
+        - name: Philippe Flajolet
   2004:
     title: Analysis of Algorithms 2004
     location: MSRI, Berkeley, California, USA
@@ -260,17 +302,26 @@ editions:
         label: Series history
       - type: website
         url: https://luc.devroye.org/aofa2006/
+      - type: source
+        url: https://luc.devroye.org/aofa2006/registration.html
+        label: Registration deadlines
     notes:
       - By invitation.
     committees:
       organizing:
         - name: Luc Devroye
+          affiliation: McGill University
         - name: Ralph Neininger
+          affiliation: Goethe University Frankfurt
       steering:
         - name: Philippe Flajolet
+          affiliation: INRIA
         - name: Donald E. Knuth
+          affiliation: Stanford University
         - name: Robert Sedgewick
+          affiliation: Princeton University
         - name: Wojciech Szpankowski
+          affiliation: Purdue University
     plenary:
       - name: Philippe Chassaing
       - name: Erik Demaine
@@ -279,6 +330,11 @@ editions:
       - name: Svante Janson
       - name: Guy Louchard
       - name: Bruce Reed
+    deadlines:
+      - milestone: registration
+        at: 2006-04-30
+        tier: regular
+        reference: https://luc.devroye.org/aofa2006/registration.html
   2007:
     title: 2007 International Conference on Analysis of Algorithms
     deadlines:
@@ -815,6 +871,21 @@ editions:
         label: Conference history
       - type: website
         url: http://aofa2017.cs.princeton.edu/
+      - type: source
+        url: https://web.archive.org/web/20170409120000/http://aofa2017.cs.princeton.edu/committees/
+        label: Committees
+    committees:
+      steering:
+        - name: Robert Sedgewick
+          role: chair
+        - name: Nicolas Broutin
+        - name: Hsien-Kuei Hwang
+        - name: Conrado Martínez
+        - name: Ralph Neininger
+        - name: Michèle Soria
+      organizing:
+        - name: Jérémie Lumbroso
+        - name: Robert Sedgewick
   2018:
     when:
       start: 2018-06-25
@@ -1124,6 +1195,24 @@ editions:
         label: Conference history
       - type: website
         url: https://www3.stat.sinica.edu.tw/AofA2023/
+      - type: source
+        url: https://web.archive.org/web/20230409120000/https://www3.stat.sinica.edu.tw/AofA2023/
+        label: Organizer archive
+    committees:
+      steering:
+        - name: Frédérique Bassino
+        - name: James Fill
+        - name: Clemens Heuberger
+        - name: Hsien-Kuei Hwang
+        - name: Mark Daniel Ward
+        - name: Bruno Salvy
+      organizing:
+        - name: Michael Fuchs
+          affiliation: National Chengchi University
+        - name: Hsien-Kuei Hwang
+          affiliation: Academia Sinica
+        - name: Guan-Ru Yu
+          affiliation: National Kaohsiung Normal University
   2024:
     when:
       start: 2024-06-17
@@ -1219,6 +1308,15 @@ editions:
         label: Series history
       - type: website
         url: http://www.fields.utoronto.ca/activities/24-25/AofA-2025
+      - type: source
+        url: https://www.fields.utoronto.ca/activities/24-25/AofA-2025
+        label: Host program and organizers
+    committees:
+      organizing:
+        - name: Stephen Melczer
+          affiliation: University of Waterloo
+        - name: Daniel Panario
+          affiliation: Carleton University
   2026:
     when:
       start: 2026-06-22

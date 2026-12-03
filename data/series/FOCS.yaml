@@ -1125,11 +1125,26 @@ editions:
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/219/proceeding
         label: IEEE Xplore proceedings
+      - type: cfp
+        url: https://ir.cwi.nl/pub/27512/Nr.%2017%20(april%201988)#page=66
     counts:
       submissions:
         breakdown:
           - label: contributions indexed in IEEE Xplore
             count: 59
+    deadlines:
+      - milestone: submission
+        at: 1988-05-09
+        deliverable: paper
+        reference: https://ir.cwi.nl/pub/27512/Nr.%2017%20(april%201988)#page=66
+      - milestone: notification
+        at: 1988-06-25
+        deliverable: paper
+        reference: https://ir.cwi.nl/pub/27512/Nr.%2017%20(april%201988)#page=66
+      - milestone: camera-ready
+        at: 1988-08-08
+        deliverable: paper
+        reference: https://ir.cwi.nl/pub/27512/Nr.%2017%20(april%201988)#page=66
   1989:
     title: 30th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1230,6 +1245,10 @@ editions:
         at: 1991-06-05
       - milestone: camera-ready
         at: 1991-07-17
+      - milestone: registration
+        at: 1991-08-23
+        tier: early
+        reference: https://ieee-focs.org/focs1991/brochure.pdf
   1992:
     title: 33rd Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1261,6 +1280,10 @@ editions:
         at: 1992-07-01
       - milestone: camera-ready
         at: 1992-08-19
+      - milestone: registration
+        at: 1992-10-02
+        tier: early
+        reference: https://ieee-focs.org/focs1992/brochure.pdf
   1993:
     title: 34th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1292,6 +1315,10 @@ editions:
         at: 1993-07-12
       - milestone: camera-ready
         at: 1993-08-27
+      - milestone: registration
+        at: 1993-10-08
+        tier: early
+        reference: https://ieee-focs.org/focs1993/brochure.pdf
   1994:
     title: 35th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1323,6 +1350,10 @@ editions:
         at: 1994-07-15
       - milestone: camera-ready
         at: 1994-09-05
+      - milestone: registration
+        at: 1994-10-20
+        tier: early
+        reference: https://ieee-focs.org/focs1994/program.pdf
   1995:
     title: 36th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1354,6 +1385,10 @@ editions:
         at: 1995-06-30
       - milestone: camera-ready
         at: 1995-08-10
+      - milestone: registration
+        at: 1995-09-22
+        tier: early
+        reference: https://ieee-focs.org/focs1995/program.pdf
   1996:
     title: 37th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -1745,6 +1780,9 @@ editions:
       - type: source
         url: https://doi.org/10.1109/SFCS.2005.26
         label: Proceedings front matter
+      - type: source
+        url: https://www.cs.cmu.edu/~FOCS05/program.pdf
+        label: Official program
     notes:
       - Preceded by Frieze Fest.
     plenary:
@@ -1785,6 +1823,16 @@ editions:
         at: 2006-06-26
       - milestone: camera-ready
         at: 2006-08-05
+      - milestone: registration
+        at: 2006-09-27
+        tier: early
+        reference: https://ieee-focs.org/focs2006/register.html
+        previous:
+          - at: 2006-09-18
+            reason: extended
+      - milestone: hotel
+        at: 2006-09-29
+        reference: https://ieee-focs.org/focs2006/register.html
     when:
       start: 2006-10-22
       end: 2006-10-24
@@ -1802,6 +1850,8 @@ editions:
         url: https://ieee-focs.org/focs2006/program.html
       - type: proceedings
         url: http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4031330&isYear=2006
+      - type: cfp
+        url: https://ieee-focs.org/focs2006/register.html
     plenary:
       - name: Richard Karp
       - name: Terry Sejnowski
@@ -1982,6 +2032,13 @@ editions:
         at: 2009-06-25
       - milestone: camera-ready
         at: 2009-08-07
+      - milestone: registration
+        at: 2009-10-01
+        tier: early
+        reference: https://sites.cc.gatech.edu/focs2009/
+      - milestone: hotel
+        at: 2009-10-09
+        reference: https://sites.cc.gatech.edu/focs2009/
     when:
       start: 2009-10-24
       end: 2009-10-27
@@ -2008,6 +2065,8 @@ editions:
       - type: program
         url: https://ieee-focs.org/focs2009/papers.htm
         label: Preliminary accepted papers
+      - type: cfp
+        url: https://sites.cc.gatech.edu/focs2009/
     committees:
       program:
         - name: Sanjeev Arora
@@ -2158,6 +2217,13 @@ editions:
         at: 2011-07-01
       - milestone: camera-ready
         at: 2011-08-15
+      - milestone: registration
+        at: 2011-09-29
+        tier: early
+        reference: https://ieee-focs.org/focs2011/
+      - milestone: hotel
+        at: 2011-09-29
+        reference: https://ieee-focs.org/focs2011/
     when:
       start: 2011-10-23
       end: 2011-10-25
@@ -2174,6 +2240,8 @@ editions:
       - type: source
         url: https://doi.org/10.1137/14097361X
         label: SIAM special-section introduction
+      - type: cfp
+        url: https://ieee-focs.org/focs2011/
     committees:
       program:
         - name: Nir Ailon
@@ -2483,6 +2551,13 @@ editions:
         at: 2015-06-26
       - milestone: camera-ready
         at: 2015-08-14
+      - milestone: registration
+        at: 2015-10-02
+        tier: early
+        reference: https://ieee-focs.org/focs2015/
+      - milestone: hotel
+        at: 2015-09-23
+        reference: https://ieee-focs.org/focs2015/
   2016:
     title: 57th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -2574,6 +2649,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://ieee-focs.org/focs2017/cfp.htm
+      - type: source
+        url: https://ieee-focs.org/focs2017/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2633,6 +2711,10 @@ editions:
         at: 2017-07-01
       - milestone: camera-ready
         at: 2017-08-15
+      - milestone: registration
+        at: 2017-09-25
+        tier: early
+        reference: https://ieee-focs.org/focs2017/registration.html
   2018:
     title: 59th Annual IEEE Symposium on Foundations of Computer Science
     when:
@@ -2719,6 +2801,9 @@ editions:
         label: Submission site
       - type: cfp
         url: https://focs2019.cs.jhu.edu/cfp/
+      - type: source
+        url: https://ieee-focs.org/focs2019/
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2796,6 +2881,19 @@ editions:
           month: 2019-08
           part: mid
         reference: http://focs2019.cs.jhu.edu/cfp/
+      - milestone: registration
+        at: 2019-10-08
+        tier: early
+        reference: https://ieee-focs.org/focs2019/
+      - milestone: submission
+        at: 2019-09-15
+        label: Travel awards
+        reference: https://ieee-focs.org/focs2019/
+      - milestone: submission
+        at: 2019-09-06
+        deliverable: poster
+        label: Job market posters
+        reference: https://ieee-focs.org/focs2019/
   2020:
     title: 61st Annual IEEE Symposium on Foundations of Computer Science
     when:

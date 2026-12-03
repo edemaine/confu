@@ -430,6 +430,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-48211-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://lics.siglog.org/newsletters/4.html
     counts:
       submissions:
         overall:
@@ -471,6 +473,11 @@ editions:
           affiliation: TIFR Bombay
         - name: P.S. Thiagarajan
           affiliation: SPIC Science Foundation Madras
+    deadlines:
+      - milestone: submission
+        at: 1993-05-15
+        deliverable: paper
+        reference: https://lics.siglog.org/newsletters/4.html
   1994:
     title: 14th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -1491,6 +1498,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-77050-3/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://web.archive.org/web/20070608120000/http://www.fsttcs.org/cfp07.pdf
     counts:
       submissions:
         overall:
@@ -1564,6 +1573,19 @@ editions:
           affiliation: U. Hannover
         - name: Hongseok Yang
           affiliation: QMU, London
+    deadlines:
+      - milestone: submission
+        at: 2007-06-17
+        deliverable: paper
+        reference: https://web.archive.org/web/20070608120000/http://www.fsttcs.org/cfp07.pdf
+      - milestone: notification
+        at: 2007-08-19
+        deliverable: paper
+        reference: https://web.archive.org/web/20070608120000/http://www.fsttcs.org/cfp07.pdf
+      - milestone: camera-ready
+        at: 2007-09-17
+        deliverable: paper
+        reference: https://web.archive.org/web/20070608120000/http://www.fsttcs.org/cfp07.pdf
   2008:
     title: 28th Conference on Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -2121,6 +2143,9 @@ editions:
         label: Proceedings preface
       - type: website
         url: https://www.fsttcs.org.in/archives/2014/
+      - type: source
+        url: https://www.fsttcs.org.in/archives/2014/register.php
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2199,6 +2224,10 @@ editions:
         at: 2014-09-15
       - milestone: camera-ready
         at: 2014-10-15
+      - milestone: registration
+        at: 2014-11-15
+        tier: early
+        reference: https://www.fsttcs.org.in/archives/2014/register.php
   2015:
     title: 35th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -2603,6 +2632,14 @@ editions:
         at: 2018-09-24
       - milestone: camera-ready
         at: 2018-10-05
+      - milestone: registration
+        at: 2018-10-31
+        tier: early
+        reference: https://www.fsttcs.org.in/archives/2018/
+      - milestone: registration
+        at: 2018-12-05
+        tier: regular
+        reference: https://www.fsttcs.org.in/archives/2018/
   2019:
     title: 39th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -2878,6 +2915,10 @@ editions:
         at: 2020-09-14
       - milestone: camera-ready
         at: 2020-10-01
+      - milestone: registration
+        at: 2020-12-08T23:59:00-12:00
+        tier: regular
+        reference: https://www.fsttcs.org.in/archives/2020/
   2021:
     title: 41st IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -3006,6 +3047,10 @@ editions:
         at: 2021-09-20
       - milestone: camera-ready
         at: 2021-10-04
+      - milestone: registration
+        at: 2021-12-09
+        tier: regular
+        reference: https://www.fsttcs.org.in/archives/2021/
   2022:
     title: 42nd IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -3140,6 +3185,10 @@ editions:
         at: 2022-09-16
       - milestone: camera-ready
         at: 2022-10-07
+      - milestone: registration
+        at: 2022-11-10T23:59:00-12:00
+        tier: early
+        reference: https://www.fsttcs.org.in/archives/2022/
   2023:
     title: 43rd IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -3424,6 +3473,14 @@ editions:
       - milestone: submission
         at: 2024-07-12
         deliverable: paper
+      - milestone: registration
+        at: 2024-11-24T23:59:00-12:00
+        tier: early
+        reference: https://www.fsttcs.org.in/archives/2024/
+      - milestone: registration
+        at: 2024-12-13T23:59:00-12:00
+        tier: regular
+        reference: https://www.fsttcs.org.in/archives/2024/
   2025:
     title: 45th IARCS Annual Conference on Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -3602,6 +3659,10 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2026-09-15
+      - milestone: registration
+        at: 2026-12-03
+        tier: early
+        reference: https://www.fsttcs.org.in/2026/
     when:
       start: 2026-12-16
       end: 2026-12-18
