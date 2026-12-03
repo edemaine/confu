@@ -20,15 +20,92 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-48096-9/1
         type: source
         label: ALT 1993 proceedings preface
+      - type: source
+        url: https://www-alg.ist.hokudai.ac.jp/~thomas/ALT90/alt90pref.html
+        label: Proceedings preface
     counts:
       submissions:
         overall:
           submitted: 46
+          accepted: 28
         notes:
-          - The submission count was reported in the ALT 1993 proceedings preface.
+          - The ALT 1990 proceedings preface reports 46 extended abstracts submitted, 28 selected papers, and three invited papers.
         breakdown:
           - label: contributed papers in the proceedings
             count: 28
+    committees:
+      program:
+        - name: Setsuo Arikawa
+          role: chair
+          affiliation: Kyushu University
+        - name: Takashi Yokomori
+          role: vice chair
+          affiliation: University of Electro-Communications
+        - name: Dana Angluin
+          affiliation: Yale University
+        - name: Yves Kodratoff
+          affiliation: Université Paris-Sud
+        - name: Robert P. Daley
+          affiliation: University of Pittsburgh
+        - name: Akira Maruoka
+          affiliation: Tohoku University
+        - name: Shuichi Doshita
+          affiliation: Kyoto University
+        - name: Donald Michie
+          affiliation: Turing Institute
+        - name: Koichi Furukawa
+          affiliation: ICOT
+        - name: Masayuki Sato
+          affiliation: Tohoku University
+        - name: Makoto Haraguchi
+          affiliation: Tokyo Institute of Technology
+        - name: Masakazu Shimura
+          affiliation: Tokyo Institute of Technology
+        - name: Hiroshi Imai
+          affiliation: University of Tokyo
+        - name: Takeshi Shinohara
+          affiliation: Kyushu Institute of Technology
+        - name: Yasuyoshi Inagaki
+          affiliation: Nagoya University
+        - name: Yoshihiro Shirai
+          affiliation: Osaka University
+        - name: Hiroshi Inoue
+          affiliation: University of Tokyo
+        - name: Esko Ukkonen
+          affiliation: University of Helsinki
+        - name: Masatoshi Ishikawa
+          affiliation: Kyushu Institute of Technology
+        - name: Manfred K. Warmuth
+          affiliation: UC Santa Cruz
+        - name: Klaus P. Jantke
+          affiliation: Leipzig University of Technology
+      organizing:
+        - name: Setsuo Ohsuga
+          role: chair
+        - name: J. Arima
+        - name: T. Nishida
+        - name: M. Harao
+        - name: T. Nishino
+        - name: S. Honiden
+        - name: H. Ono
+        - name: M. Ishizuka
+        - name: A. Sakurai
+        - name: T. Kanamori
+        - name: T. Sato
+        - name: K. Kobayashi
+        - name: T. Shiino
+        - name: T. Kurokawa
+        - name: Y. Tanaka
+        - name: T. Miyashita
+        - name: M. Uemura
+        - name: H. Nakagawa
+        - name: M. Yamazaki
+        - name: S. Goto
+          role: local arrangements chair
+        - name: H. Motoda
+          role: local arrangements
+        - name: T. Sugawara
+          role: local arrangements
   1991:
     title: 2nd International Workshop on Algorithmic Learning Theory
     when:
@@ -174,6 +251,38 @@ editions:
         breakdown:
           - label: ALT submissions accepted for the co-located AII workshop
             count: 2
+    committees:
+      program:
+        - name: Naoki Abe
+        - name: Dana Angluin
+        - name: Setsuo Arikawa
+          role: chair
+        - name: Jānis Bārzdiņš
+        - name: Alan W. Biermann
+        - name: John Case
+        - name: Robert P. Daley
+        - name: Peter Flach
+        - name: Rūsiņš Freivalds
+        - name: Makoto Haraguchi
+        - name: Hiroshi Imai
+        - name: Bipin Indurkhya
+        - name: Philip D. Laird
+        - name: Yves Kodratoff
+        - name: Akira Maruoka
+        - name: Satoru Miyano
+        - name: Hiroshi Motoda
+        - name: Stephen Muggleton
+        - name: Masayuki Numao
+        - name: Leonard Pitt
+        - name: Yasubumi Sakakibara
+        - name: Peter H. Schmitt
+        - name: Takeshi Shinohara
+        - name: Carl Smith
+        - name: Esko Ukkonen
+        - name: Osamu Watanabe
+        - name: Rolf Wiehagen
+        - name: Takashi Yokomori
+        - name: Thomas Zeugmann
   1995:
     title: 6th International Workshop on Algorithmic Learning Theory
     when:
@@ -194,6 +303,26 @@ editions:
         overall:
           submitted: 46
           accepted: 21
+    committees:
+      program:
+        - name: Naoki Abe
+        - name: Nicolò Cesa-Bianchi
+        - name: Robert P. Daley
+        - name: Peter A. Flach
+        - name: Masami Hagiya
+        - name: Makoto Haraguchi
+        - name: Hiroki Ishizaka
+        - name: Klaus P. Jantke
+        - name: Philip M. Long
+        - name: Yishay Mansour
+        - name: Akira Maruoka
+        - name: Taisuke Sato
+        - name: Arun Sharma
+        - name: Hans Ulrich Simon
+        - name: T. Takagi
+        - name: Takashi Yokomori
+        - name: Thomas Zeugmann
+          role: chair
   1996:
     title: 7th International Workshop on Algorithmic Learning Theory
     when:
@@ -209,6 +338,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-70719-6/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.kdnuggets.com/news/96/n11.html
     counts:
       submissions:
         overall:
@@ -238,6 +369,17 @@ editions:
         - name: Thomas Zeugmann
         - name: Arun Sharma
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1996-04-15
+        deliverable: extended-abstract
+        reference: https://www.kdnuggets.com/news/96/n11.html
+      - milestone: notification
+        at: 1996-06-03
+        reference: https://www.kdnuggets.com/news/96/n11.html
+      - milestone: camera-ready
+        at: 1996-07-01
+        reference: https://www.kdnuggets.com/news/96/n11.html
   1997:
     title: 8th International Conference on Algorithmic Learning Theory
     when:
@@ -253,6 +395,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-69602-5/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://ai.stanford.edu/~suresh/theory/conf/cfp-ALT97-970401.txt
     counts:
       submissions:
         overall:
@@ -262,6 +406,17 @@ editions:
       program:
         - name: Ming Li
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1997-04-01
+        deliverable: extended-abstract
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-ALT97-970401.txt
+      - milestone: notification
+        at: 1997-05-19
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-ALT97-970401.txt
+      - milestone: camera-ready
+        at: 1997-06-16
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-ALT97-970401.txt
   1998:
     title: 9th International Conference on Algorithmic Learning Theory
     when:
@@ -280,6 +435,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://www-alg.ist.hokudai.ac.jp/~thomas/ALT98/alt98c.html
+      - type: cfp
+        url: https://ai.stanford.edu/~suresh/theory/conf/cfp-ALT-980401.txt
     counts:
       submissions:
         overall:
@@ -308,6 +465,10 @@ editions:
       - milestone: submission
         at: 1998-04-14
         deliverable: paper
+        previous:
+          - at: 1998-04-01
+            reason: extended
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-ALT-980401.txt
       - milestone: notification
         at: 1998-05-15
       - milestone: camera-ready
@@ -343,6 +504,21 @@ editions:
         at: 1999-07-10
       - milestone: camera-ready
         at: 1999-08-10
+    committees:
+      program:
+        - name: Nader Bshouty
+        - name: Satoshi Kobayashi
+        - name: Gábor Lugosi
+        - name: Masayuki Numao
+        - name: Robert Schapire
+        - name: Arun Sharma
+        - name: John Shawe-Taylor
+        - name: Ayumi Shinohara
+        - name: Prasad Tadepalli
+        - name: Jun’ichi Takeuchi
+        - name: Akihiro Yamamoto
+        - name: Rolf Wiehagen
+        - name: Thomas Zeugmann
   2000:
     title: 11th International Conference on Algorithmic Learning Theory
     deadlines:
@@ -372,6 +548,21 @@ editions:
         overall:
           submitted: 39
           accepted: 22
+    committees:
+      program:
+        - name: Naoki Abe
+        - name: Mike Bain
+        - name: Peter Bartlett
+        - name: Shai Ben-David
+        - name: Rūsiņš Freivalds
+        - name: Nitin Indurkhya
+        - name: Roni Khardon
+        - name: Eric Martin
+        - name: Yasubumi Sakakibara
+        - name: Takeshi Shinohara
+        - name: Frank Stephan
+        - name: Osamu Watanabe
+        - name: Akihiro Yamamoto
   2001:
     title: 12th International Conference on Algorithmic Learning Theory
     deadlines:
@@ -404,6 +595,23 @@ editions:
         overall:
           submitted: 42
           accepted: 21
+    committees:
+      program:
+        - name: Hiroki Arimura
+        - name: Javed Aslam
+        - name: Peter Bartlett
+        - name: Anselm Blumer
+        - name: Carlos Domingo
+        - name: Colin de la Higuera
+        - name: Steffen Lange
+        - name: Philip Long
+        - name: Eric Martin
+        - name: Atsuyoshi Nakamura
+        - name: Vijay Raghavan
+        - name: Dan Roth
+        - name: John Shawe-Taylor
+        - name: Eiji Takimoto
+        - name: Christino Tamon
   2002:
     title: 13th International Conference on Algorithmic Learning Theory
     when:

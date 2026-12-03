@@ -25,6 +25,11 @@ editions:
       - type: source
         url: https://egc2025.unican.es/35-years-of-egc/
         label: Series history
+      - type: source
+        url: https://personales.unican.es/santosf/CVO-2022-ene.pdf#page=19
+        label: Participant’s CV
+    notes:
+      - The meeting was held in May 1992.
   1993:
     title: 4th Encuentros de Geometría Computacional
     location: Granada, Spain
@@ -35,6 +40,11 @@ editions:
       - type: source
         url: https://dccg.upc.edu/people/ferran/mypapers.html
         label: Proceedings citation
+      - type: source
+        url: https://cgm.cs.mcgill.ca/~godfried/cv/lectures.html
+        label: Invited speaker’s records
+    notes:
+      - Godfried Toussaint lists an invited talk on June 1, 1993.
   1994:
     title: 5th Encuentros de Geometría Computacional
     location: Santander, Spain
@@ -84,6 +94,12 @@ editions:
       - type: source
         url: https://dialnet.unirioja.es/congreso/1936
         label: Proceedings catalog
+      - type: source
+        url: https://www.ubu.es/sites/default/files/articles/files/cv_cu_2023_4.pdf#page=77
+        label: Organizing committee member’s CV
+    committees:
+      organizing:
+        - name: Jorge Badenas Carpio
   2001:
     title: 9th Encuentros de Geometría Computacional
     location: Universitat de Girona, Girona, Spain
@@ -96,6 +112,16 @@ editions:
       - type: source
         url: https://cgm.cs.mcgill.ca/~godfried/cv/lectures.html
         label: Invited lecture record
+      - type: source
+        url: https://gaceta.rsme.es/abrir.php?id=729#page=8
+        label: Proceedings review
+    counts:
+      submissions:
+        breakdown:
+          - label: contributed talks published in the proceedings
+            count: 27
+          - label: invited talks published in the proceedings
+            count: 6
   2003:
     title: 10th Encuentros de Geometría Computacional
     location: Universidad de Sevilla, Seville, Spain
@@ -170,6 +196,9 @@ editions:
       - type: source
         url: https://personales.unican.es/santosf/egc05/inscripcion.htm
         label: Registration and financial support
+      - type: source
+        url: https://personales.unican.es/santosf/CVO.pdf#page=21
+        label: Organizing committee coordinator’s CV
     plenary:
       - name: Prosenjit K. Bose
         affiliation: Carleton University
@@ -182,6 +211,7 @@ editions:
     committees:
       organizing:
         - name: Francisco Santos
+          role: coordinator
           affiliation: Universidad de Cantabria
         - name: Fernando Etayo
           affiliation: Universidad de Cantabria
@@ -464,6 +494,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20151031132800/http://www-ma2.upc.es/egc15/important-dates/?lang=en
+      - type: source
+        url: https://dccg.upc.edu/egc15/en/important-dates/
+        label: Registration deadlines
     plenary:
       - name: Jin Akiyama
         affiliation: Tokyo University of Science
@@ -527,6 +560,13 @@ editions:
         at: 2015-05-14T23:59:00+02:00
       - milestone: camera-ready
         at: 2015-06-02T23:59:00+02:00
+      - milestone: registration
+        at: 2015-06-04T23:59:00+02:00
+        tier: early
+        reference: https://dccg.upc.edu/egc15/en/important-dates/
+      - milestone: hotel
+        at: 2015-06-04T23:59:00+02:00
+        reference: https://dccg.upc.edu/egc15/en/important-dates/
   2017:
     title: 17th Spanish Meeting on Computational Geometry
     location: Universidad de Alicante, Alicante, Spain

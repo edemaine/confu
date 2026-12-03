@@ -95,6 +95,11 @@ editions:
       - type: source
         label: Deadline source
         url: https://netlib.org/na-digest-html/96/v96n15.html
+      - type: cfp
+        url: https://netlib.org/na-digest-html/96/v96n24.html
+      - type: source
+        url: https://netlib.org/na-digest-html/96/v96n32.html
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
@@ -107,12 +112,23 @@ editions:
           role: chair
     deadlines:
       - milestone: submission
-        at: 1996-06-14
+        at: 1996-06-28
         deliverable: paper
+        reference: https://netlib.org/na-digest-html/96/v96n24.html
+        previous:
+          - at: 1996-06-14
+            reason: extended
       - milestone: notification
         at: 1996-07-26
       - milestone: camera-ready
         at: 1996-08-23
+      - milestone: registration
+        at: 1996-09-20
+        tier: early
+        reference: https://netlib.org/na-digest-html/96/v96n32.html
+      - milestone: hotel
+        at: 1996-09-19
+        reference: https://netlib.org/na-digest-html/96/v96n32.html
   1997:
     title: 6th International Meshing Roundtable
     location: Park City, Utah, USA
@@ -162,6 +178,8 @@ editions:
       - type: proceedings
         url: https://web.archive.org/web/20210613135930id_/https://imr.sandia.gov/papers/imr7.html
         label: Sandia proceedings archive
+      - type: cfp
+        url: https://www.robertschneiders.de/meshgeneration/archiv.html
     counts:
       submissions:
         breakdown:
@@ -172,6 +190,11 @@ editions:
         - name: Lori Freitag
           affiliation: Argonne National Laboratory
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1998-06-13
+        deliverable: abstract
+        reference: https://www.robertschneiders.de/meshgeneration/archiv.html
   1999:
     title: 8th International Meshing Roundtable
     deadlines:
@@ -341,6 +364,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2003-February/000715.html
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg00705.html
+        label: Workshop steering committee
     counts:
       submissions:
         breakdown:
@@ -351,6 +377,25 @@ editions:
         - name: Jason Shepherd
           affiliation: Sandia National Laboratories
           role: chair
+      steering:
+        - name: Jason Shepherd
+          role: chair
+          affiliation: Sandia National Laboratories
+        - name: Alper Üngör
+          role: technical papers co-chair
+          affiliation: Duke University
+        - name: L. Paul Chew
+          role: technical papers co-chair
+          affiliation: Cornell University
+        - name: John Steinbrenner
+          role: technical papers co-chair
+          affiliation: Pointwise
+        - name: Eric Hjelmfelt
+          role: industry, BOF and posters co-chair
+          affiliation: Altair Engineering
+        - name: Jamshid Samareh
+          role: government, BOF and short courses co-chair
+          affiliation: NASA Langley
     deadlines:
       - milestone: submission
         at: 2003-05-01
@@ -380,20 +425,40 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.robertschneiders.de/meshgeneration/new.html
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg00950.html
+        label: Organizer’s participation announcement
     counts:
       submissions:
         breakdown:
-          - label: paper downloads listed in the Sandia archive
+          - label: Contributed paper talks in the program
             count: 40
     committees:
       organizing:
         - name: Alper Üngör
-          affiliation: University of Florida
           role: chair
+          affiliation: University of Florida
+        - name: Paul Chew
+          affiliation: Cornell University
+        - name: Byron Hanks
+          affiliation: Sandia National Laboratories
+        - name: Eric Hjelmfelt
+          affiliation: Altair Engineering
+        - name: Jamshid Samareh
+          affiliation: NASA Langley
+        - name: Reza Taghavi
+          affiliation: Simulation Works
     deadlines:
       - milestone: submission
         at: 2004-05-01
         deliverable: paper
+      - milestone: registration
+        at: 2004-08-13
+        tier: early
+        reference: https://sarielhp.org/research/CG/compgeom/msg00950.html
+      - milestone: hotel
+        at: 2004-08-13
+        reference: https://sarielhp.org/research/CG/compgeom/msg00950.html
   2005:
     title: 14th International Meshing Roundtable
     location: San Diego, California, USA
@@ -1021,6 +1086,17 @@ editions:
         tier: early
       - milestone: camera-ready
         at: 2015-09-28
+      - milestone: hotel
+        at: 2015-09-11
+        reference: https://www.sandia.gov/imr/ImportantDates.html
+      - milestone: submission
+        at: 2015-09-28
+        label: Meshing contest
+        reference: https://www.sandia.gov/imr/ImportantDates.html
+      - milestone: submission
+        at: 2015-08-21
+        label: IMR Fellow Award nominations
+        reference: https://www.sandia.gov/imr/ImportantDates.html
   2016:
     title: 25th International Meshing Roundtable
     location: Washington, District of Columbia, USA
@@ -1416,6 +1492,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://meshingroundtable.com/imr32/research-notes/
+      - type: source
+        url: https://meshingroundtable.com/imr32/registration/
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
@@ -1472,6 +1551,10 @@ editions:
           - Research notes
       - milestone: camera-ready
         at: 2024-02-16T23:59:00-12:00
+      - milestone: registration
+        at: 2024-02-05
+        tier: regular
+        reference: https://meshingroundtable.com/imr32/registration/
   2025:
     title: SIAM International Meshing Roundtable Workshop 2025
     location: Fort Worth, Texas, USA
@@ -1503,6 +1586,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://meshingroundtable.com/imr33/research-notes/
+      - type: source
+        url: https://meshingroundtable.com/imr33/registration/
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
@@ -1556,6 +1642,10 @@ editions:
           - Research notes
       - milestone: camera-ready
         at: 2025-02-14T23:59:00-12:00
+      - milestone: registration
+        at: 2025-02-06
+        tier: early
+        reference: https://meshingroundtable.com/imr33/registration/
   2026:
     title: SIAM International Meshing Roundtable Workshop 2026
     location: Berlin, Germany
@@ -1587,6 +1677,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://meshingroundtable.com/imr34/research-notes/
+      - type: source
+        url: https://meshingroundtable.com/imr34/registration/
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
@@ -1656,6 +1749,10 @@ editions:
           - Research notes
       - milestone: camera-ready
         at: 2026-02-01T23:59:00-12:00
+      - milestone: registration
+        at: 2026-03-02
+        tier: early
+        reference: https://meshingroundtable.com/imr34/registration/
   2027:
     title: SIAM International Meshing Roundtable Workshop 2027
     location: Pittsburgh, Pennsylvania, USA

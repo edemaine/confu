@@ -123,6 +123,8 @@ editions:
             count: 45
           - label: papers in the proceedings
             count: 28
+      registrations:
+        total: 74
   1990:
     title: 4th Workshop on Computer Science Logic
     when:
@@ -303,6 +305,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-69201-0/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.cs.cmu.edu/~andrzej/conf-deadlines.ftp.html
     counts:
       submissions:
         overall:
@@ -326,6 +330,11 @@ editions:
         - name: A. Salwicki
         - name: U. Schöning
         - name: W. Thomas
+    deadlines:
+      - milestone: submission
+        at: 1996-05-01
+        deliverable: paper
+        reference: https://www.cs.cmu.edu/~andrzej/conf-deadlines.ftp.html
   1997:
     title: 6th EACSL Annual Conference on Computer Science Logic
     when:
@@ -338,6 +347,8 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-69353-6/1
         label: Proceedings front matter
+      - type: cfp
+        url: https://categories.org.au/archives/list/categories-list%40categories.org.au/1997/4/?page=2
     counts:
       submissions:
         overall:
@@ -362,6 +373,22 @@ editions:
         - name: W. Thomas
           role: chair
         - name: I. Walukiewicz
+    deadlines:
+      - milestone: submission
+        at: 1997-04-15
+        deliverable: paper
+        reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/1997/4/?page=2
+      - milestone: notification
+        at: 1997-06-15
+        reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/1997/4/?page=2
+      - milestone: notification
+        at: 1997-12-15
+        label: Proceedings papers
+        reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/1997/4/?page=2
+      - milestone: submission
+        at: 1997-06-22
+        label: Student grant applications
+        reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/1997/4/?page=2
   1998:
     title: 7th EACSL Annual Conference on Computer Science Logic
     when:
@@ -443,6 +470,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://categories.org.au/archives/list/categories-list@categories.org.au/thread/QTAXP3QVHLNGNFMVIGZKCD35OL6AMSP5/
+      - type: cfp
+        url: https://categories.org.au/archives/list/categories-list%40categories.org.au/latest?count=200&page=39
     counts:
       submissions:
         overall:
@@ -488,6 +517,12 @@ editions:
         tier: early
       - milestone: hotel
         at: 1999-07-15
+      - milestone: notification
+        at: 1999-05-31
+        reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/latest?count=200&page=39
+      - milestone: camera-ready
+        at: 1999-07-12
+        reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/latest?count=200&page=39
   2001:
     title: 10th EACSL Annual Conference on Computer Science Logic
     when:
@@ -2396,6 +2431,14 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2023-10-27T23:59:00-12:00
+      - milestone: registration
+        at: 2024-01-11T23:59:00-12:00
+        tier: early
+        reference: https://csl2024.github.io/Home/
+      - milestone: registration
+        at: 2024-02-14T23:59:00-12:00
+        tier: late
+        reference: https://csl2024.github.io/Home/
   2025:
     title: 33rd EACSL Annual Conference on Computer Science Logic
     when:
@@ -2492,6 +2535,10 @@ editions:
         at: 2024-10-27T23:59:00-12:00
       - milestone: camera-ready
         at: 2024-11-24T23:59:00-12:00
+      - milestone: registration
+        at: 2025-02-06
+        tier: late
+        reference: https://csl2025.github.io/
   2026:
     title: 34th EACSL Annual Conference on Computer Science Logic
     when:
@@ -2621,6 +2668,10 @@ editions:
         at: 2026-10-15T23:59:00-12:00
       - milestone: camera-ready
         at: 2026-11-19T23:59:00-12:00
+      - milestone: registration
+        at: 2027-01-04T23:59:00+00:00
+        tier: early
+        reference: https://csl2027.github.io/
     links:
       - type: website
         url: https://csl2027.github.io/

@@ -37,6 +37,30 @@ editions:
         by-track:
           regular:
             accepted: 29
+    committees:
+      organizing:
+        - name: Eli Gafni
+          affiliation: UCLA
+        - name: Michel Raynal
+          affiliation: IRISA, University of Rennes
+        - name: Nicola Santoro
+          affiliation: Carleton University
+        - name: Jan van Leeuwen
+          role: chair
+          affiliation: University of Utrecht
+        - name: Shmuel Zaks
+          affiliation: Technion
+      program:
+        - name: Eli Gafni
+          affiliation: UCLA
+        - name: Michel Raynal
+          affiliation: IRISA, University of Rennes
+        - name: Nicola Santoro
+          affiliation: Carleton University
+        - name: Jan van Leeuwen
+          affiliation: University of Utrecht
+        - name: Shmuel Zaks
+          affiliation: Technion
   1989:
     acronym: WDAG
     title: International Workshop on Distributed Algorithms
@@ -61,6 +85,24 @@ editions:
             accepted: 26
         notes:
           - The preface reports more than 80 submissions, of which 73 arrived before the deadline.
+    committees:
+      program:
+        - name: Jean-Claude Bermond
+          role: co-chair
+          affiliation: CNRS, LRI Orsay and Sophia Antipolis
+        - name: Friedemann Mattern
+          affiliation: University of Kaiserslautern
+        - name: Michel Raynal
+          role: co-chair
+          affiliation: IRISA
+        - name: Nicola Santoro
+          affiliation: Carleton University and University of Bari
+        - name: Adrian Segall
+          affiliation: Technion
+        - name: Sam Toueg
+          affiliation: Cornell University
+        - name: Paul Vitányi
+          affiliation: CWI and University of Amsterdam
   1990:
     acronym: WDAG
     title: International Workshop on Distributed Algorithms
@@ -74,6 +116,38 @@ editions:
         label: DISC and WDAG bibliography
       - url: https://link.springer.com/book/10.1007/3-540-54099-7
         type: proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-47405-0/1
+        label: Proceedings preface
+    committees:
+      program:
+        - name: Danny Dolev
+          affiliation: IBM Almaden Research Center and Hebrew University
+        - name: Friedemann Mattern
+          affiliation: University of Kaiserslautern
+        - name: Nicola Santoro
+          role: co-chair
+          affiliation: Carleton University
+        - name: Paul Spirakis
+          affiliation: Computer Technology Institute and New York University
+        - name: Richard B. Tan
+          affiliation: University of Oklahoma and University of Utrecht
+        - name: Sam Toueg
+          affiliation: Cornell University
+        - name: Jan van Leeuwen
+          role: co-chair
+          affiliation: University of Utrecht
+        - name: Paul M. B. Vitányi
+          affiliation: CWI and University of Amsterdam
+        - name: Shmuel Zaks
+          affiliation: Technion
+    counts:
+      submissions:
+        by-track:
+          regular:
+            accepted: 28
+        notes:
+          - The proceedings preface reports close to 60 submissions.
   1991:
     acronym: WDAG
     title: International Workshop on Distributed Algorithms
@@ -202,6 +276,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-48799-9/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.cs.cmu.edu/~scandal/conf/cfp-WDAG-950420.txt
     counts:
       submissions:
         by-track:
@@ -231,6 +307,17 @@ editions:
         - name: R. Tan
         - name: S. Toueg
         - name: S. Zaks
+    deadlines:
+      - milestone: submission
+        at: 1994-04-20
+        deliverable: paper
+        reference: https://www.cs.cmu.edu/~scandal/conf/cfp-WDAG-950420.txt
+      - milestone: notification
+        at: 1994-06-10
+        reference: https://www.cs.cmu.edu/~scandal/conf/cfp-WDAG-950420.txt
+      - milestone: camera-ready
+        at: 1994-07-15
+        reference: https://www.cs.cmu.edu/~scandal/conf/cfp-WDAG-950420.txt
   1995:
     acronym: WDAG
     title: International Workshop on Distributed Algorithms
@@ -246,6 +333,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-44783-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://www.cs.cmu.edu/~scandal/conf/cfp-WDAG-950421.txt
     committees:
       program:
         - name: M. Ahamad
@@ -271,6 +360,17 @@ editions:
           regular:
             submitted: 48
             accepted: 18
+    deadlines:
+      - milestone: submission
+        at: 1995-04-21
+        deliverable: paper
+        reference: https://www.cs.cmu.edu/~scandal/conf/cfp-WDAG-950421.txt
+      - milestone: notification
+        at: 1995-06-10
+        reference: https://www.cs.cmu.edu/~scandal/conf/cfp-WDAG-950421.txt
+      - milestone: camera-ready
+        at: 1995-07-01
+        reference: https://www.cs.cmu.edu/~scandal/conf/cfp-WDAG-950421.txt
   1996:
     acronym: WDAG
     title: International Workshop on Distributed Algorithms
@@ -305,6 +405,40 @@ editions:
         at: 1996-06-20
       - milestone: camera-ready
         at: 1996-07-15
+    committees:
+      program:
+        - name: Divyakant Agrawal
+          affiliation: UC Santa Barbara
+        - name: James H. Anderson
+          affiliation: UNC Chapel Hill
+        - name: Hagit Attiya
+          affiliation: Technion
+        - name: Özalp Babaoğlu
+          role: co-chair
+          affiliation: University of Bologna
+        - name: Elmootazbellah N. Elnozahy
+          affiliation: Carnegie Mellon University
+        - name: Alan Fekete
+          affiliation: University of Sydney
+        - name: Prasad Jayanti
+          affiliation: Dartmouth College
+        - name: Shay Kutten
+          affiliation: IBM
+        - name: Dahlia Malkhi
+          affiliation: AT&T Bell Labs
+        - name: Keith Marzullo
+          role: co-chair
+          affiliation: UC San Diego
+        - name: Alessandro Panconesi
+          affiliation: Freie Universität Berlin
+        - name: Michel Raynal
+          affiliation: IRISA
+        - name: Aleta Ricciardi
+          affiliation: University of Texas at Austin
+        - name: Roberto Segala
+          affiliation: University of Bologna
+        - name: Gerard Tel
+          affiliation: Utrecht University
   1997:
     acronym: WDAG
     title: International Workshop on Distributed Algorithms
@@ -336,6 +470,42 @@ editions:
         at: 1997-06-17
       - milestone: camera-ready
         at: 1997-07-10
+    committees:
+      program:
+        - name: Yehuda Afek
+          affiliation: Tel Aviv University
+        - name: Vassos Hadzilacos
+          affiliation: University of Toronto
+        - name: Lefteris Kirousis
+          affiliation: University of Patras and CTI
+        - name: Marios Mavronicolas
+          role: chair
+          affiliation: University of Cyprus
+        - name: Yoram Moses
+          affiliation: Weizmann Institute of Science
+        - name: André Schiper
+          affiliation: EPFL
+        - name: Paul Spirakis
+          affiliation: University of Patras and CTI
+        - name: Paul Vitányi
+          affiliation: CWI
+        - name: Soma Chaudhuri
+          affiliation: Iowa State University
+        - name: Maurice Herlihy
+          affiliation: Brown University
+        - name: Keith Marzullo
+          affiliation: UC San Diego
+        - name: Shlomo Moran
+          affiliation: Technion
+        - name: Rüdiger Reischuk
+          affiliation: University of Lübeck
+        - name: Marc Shapiro
+          affiliation: INRIA
+        - name: Philippas Tsigas
+          role: co-chair
+          affiliation: Max Planck Institute
+        - name: Moti Yung
+          affiliation: CertCo-BTEC
   1998:
     title: International Symposium on Distributed Computing
     deadlines:
@@ -440,6 +610,46 @@ editions:
         at: 1999-06-16
       - milestone: camera-ready
         at: 1999-07-06
+    committees:
+      program:
+        - name: Ángel Álvarez
+          affiliation: Technical University of Madrid
+        - name: Anindya Basu
+          affiliation: Bell Labs
+        - name: Shlomi Dolev
+          affiliation: Ben-Gurion University
+        - name: Cynthia Dwork
+          affiliation: IBM
+        - name: Rachid Guerraoui
+          affiliation: École Polytechnique
+        - name: Vassos Hadzilacos
+          affiliation: University of Toronto
+        - name: Maurice Herlihy
+          affiliation: Brown University
+        - name: Prasad Jayanti
+          role: chair
+          affiliation: Dartmouth College
+        - name: Srinivasan Keshav
+          affiliation: Cornell University
+        - name: Marios Mavronicolas
+          affiliation: University of Connecticut
+        - name: Yoram Moses
+          affiliation: Technion
+        - name: Alessandro Panconesi
+          affiliation: University of Bologna
+        - name: Michael K. Reiter
+          affiliation: Bell Labs
+        - name: Sam Toueg
+          affiliation: Cornell University
+        - name: Moti Yung
+          affiliation: CertCo
+      organizing:
+        - name: Peter Růžička
+          role: local arrangements chair
+        - name: Miroslav Chladný
+          role: publicity and website
+        - name: Rastislav Královič
+          role: publicity and website
   2000:
     title: International Symposium on Distributed Computing
     when:

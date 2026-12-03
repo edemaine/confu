@@ -25,6 +25,12 @@ editions:
         overall:
           submitted: 34
           accepted: 24
+    committees:
+      program:
+        - name: Bengt Aspvall
+        - name: Svante Carlsson
+        - name: Rolf Karlsson
+        - name: Andrzej Lingas
   1990:
     title: 2nd Scandinavian Workshop on Algorithm Theory
     when:
@@ -46,6 +52,41 @@ editions:
         overall:
           submitted: 61
           accepted: 34
+    committees:
+      program:
+        - name: Svante Carlsson
+          affiliation: Lund University
+        - name: John R. Gilbert
+          role: chair
+          affiliation: Xerox PARC and University of Bergen
+        - name: Johan Håstad
+          affiliation: Royal Institute of Technology
+        - name: Thomas Lengauer
+          affiliation: University of Paderborn
+        - name: Andrzej Lingas
+          affiliation: Lund University
+        - name: Olli Nevalainen
+          affiliation: University of Turku
+        - name: Andrzej Proskurowski
+          affiliation: University of Oregon
+        - name: Jörg-Rüdiger Sack
+          affiliation: Carleton University
+        - name: Raimund Seidel
+          affiliation: University of California, Berkeley
+        - name: Jeffrey Scott Vitter
+          affiliation: Brown University
+      organizing:
+        - name: Bengt Aspvall
+          role: chair
+          affiliation: University of Bergen
+        - name: Hjálmtýr Hafsteinsson
+          affiliation: University of Iceland
+        - name: Rolf Karlsson
+          affiliation: Lund University
+        - name: Erik Meineche Schmidt
+          affiliation: University of Aarhus
+        - name: Esko Ukkonen
+          affiliation: University of Helsinki
   1992:
     title: 3rd Scandinavian Workshop on Algorithm Theory
     when:
@@ -133,6 +174,9 @@ editions:
         url: https://staff.ru.is/mmh/swat96/
       - type: cfp
         url: https://magnusmh.is/swat96/swat_cfp.html
+      - type: source
+        url: https://magnusmh.is/swat96/
+        label: Workshop program and committees
     counts:
       submissions:
         overall:
@@ -146,6 +190,58 @@ editions:
         at: 1996-04-01
       - milestone: camera-ready
         at: 1996-04-25
+    committees:
+      program:
+        - name: Susanne Albers
+          affiliation: Max Planck Institute for Informatics
+        - name: Bengt Aspvall
+          affiliation: University of Bergen
+        - name: Ricardo Baeza-Yates
+          affiliation: University of Chile
+        - name: Svante Carlsson
+          affiliation: Luleå University of Technology
+        - name: Magnús M. Halldórsson
+          affiliation: University of Iceland
+        - name: Rolf Karlsson
+          role: co-chair
+          affiliation: Lund University
+        - name: Andrzej Lingas
+          role: co-chair
+          affiliation: Lund University
+        - name: Joseph S. B. Mitchell
+          affiliation: SUNY Stony Brook
+        - name: Takao Nishizeki
+          affiliation: Tohoku University
+        - name: Pekka Orponen
+          affiliation: University of Helsinki
+        - name: Jörg-Rüdiger Sack
+          affiliation: Carleton University
+        - name: Erik M. Schmidt
+          affiliation: Aarhus University
+        - name: Eli Upfal
+          affiliation: IBM Almaden
+        - name: Moti Yung
+          affiliation: IBM Yorktown Heights
+      organizing:
+        - name: Hjálmtýr Hafsteinsson
+          affiliation: University of Iceland
+        - name: Magnús M. Halldórsson
+          affiliation: University of Iceland
+      steering:
+        - name: Bengt Aspvall
+          affiliation: University of Bergen
+        - name: Svante Carlsson
+          affiliation: Luleå University of Technology
+        - name: Hjálmtýr Hafsteinsson
+          affiliation: University of Iceland
+        - name: Rolf Karlsson
+          affiliation: Lund University
+        - name: Andrzej Lingas
+          affiliation: Lund University
+        - name: Erik M. Schmidt
+          affiliation: Aarhus University
+        - name: Esko Ukkonen
+          affiliation: University of Helsinki
   1998:
     title: 6th Scandinavian Workshop on Algorithm Theory
     deadlines:
@@ -205,6 +301,10 @@ editions:
         at: 2000-04-25
       - milestone: hotel
         at: 2000-05-22
+      - milestone: registration
+        at: 2000-05-22
+        tier: early
+        reference: https://web.archive.org/web/20000830075751/http://www.ii.uib.no/swat2000/
     when:
       start: 2000-07-05
       end: 2000-07-07
@@ -266,6 +366,10 @@ editions:
             reason: rescheduled
       - milestone: camera-ready
         at: 2002-04-22
+      - milestone: registration
+        at: 2002-04-22
+        tier: early
+        reference: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2002-March/000575.html
     when:
       start: 2002-07-03
       end: 2002-07-05
@@ -287,6 +391,9 @@ editions:
         url: http://web.archive.org/web/20070112231130/http://www.cs.utu.fi/swat2002/submission.htm
       - type: cfp
         url: http://web.archive.org/web/20070112231149/http://www.cs.utu.fi/swat2002/cfp.htm
+      - type: source
+        url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2002-March/000575.html
+        label: Registration deadlines
     plenary:
       - name: Torben Hagerup
       - name: Heikki Mannila
@@ -450,6 +557,9 @@ editions:
         url: https://doi.org/10.1007/978-3-540-69903-3
       - type: website
         url: https://web.archive.org/web/20101107101126/https://www.cse.chalmers.se/swat2008/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-69903-3/1
+        label: Proceedings preface
     plenary:
       - name: Michael Mitzenmacher
         affiliation: Harvard University
@@ -458,7 +568,8 @@ editions:
     counts:
       submissions:
         overall:
-          submitted: 109
+          submitted: 111
+          accepted: 36
     committees:
       program:
         - name: Mark de Berg
@@ -595,6 +706,10 @@ editions:
         at: 2012-02-24
       - milestone: notification
         at: 2012-04-09
+      - milestone: registration
+        at: 2012-05-16
+        tier: early
+        reference: https://swat2012.helsinki.fi/
     when:
       start: 2012-07-04
       end: 2012-07-06
@@ -738,6 +853,10 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2014-04-14
+      - milestone: registration
+        at: 2014-05-18
+        tier: early
+        reference: https://web.archive.org/web/20161220235925/http://algolog.compute.dtu.dk/swat2014/
   2016:
     title: 15th Scandinavian Symposium and Workshops on Algorithm Theory (SWAT 2016)
     when:
@@ -837,6 +956,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20200210161209id_/http://csconferences.mah.se/swat2018/submission.html
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol101-swat2018/LIPIcs.SWAT.2018/LIPIcs.SWAT.2018.pdf
+        label: Proceedings preface
     counts:
       submissions:
         overall:
@@ -851,6 +973,62 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2018-04-09
+    committees:
+      program:
+        - name: Mikkel Abrahamsen
+          affiliation: University of Copenhagen
+        - name: Joan Boyar
+          affiliation: University of Southern Denmark
+        - name: Jingsen Chen
+          affiliation: Luleå University of Technology
+        - name: Devdatt Dubhashi
+          affiliation: Chalmers University of Technology
+        - name: David Eppstein
+          role: chair
+          affiliation: University of California, Irvine
+        - name: Zachary Friggstad
+          affiliation: University of Alberta
+        - name: Travis Gagie
+          affiliation: Diego Portales University
+        - name: Serge Gaspers
+          affiliation: University of New South Wales
+        - name: Iyad Kanj
+          affiliation: DePaul University
+        - name: Viggo Kann
+          affiliation: KTH Royal Institute of Technology
+        - name: Tsvi Kopelowitz
+          affiliation: University of Waterloo
+        - name: Christian Knauer
+          affiliation: University of Bayreuth
+        - name: Irina Kostitsyna
+          affiliation: Eindhoven University of Technology
+        - name: Shi Li
+          affiliation: University at Buffalo
+        - name: Daniel Lokshtanov
+          affiliation: University of Bergen
+        - name: Matthias Mnich
+          affiliation: Maastricht University and University of Bonn
+        - name: Sang-il Oum
+          affiliation: KAIST
+        - name: Daniel Paulusma
+          affiliation: Durham University
+        - name: Marcin Pilipczuk
+          affiliation: University of Warsaw
+        - name: Benjamin Raichel
+          affiliation: University of Texas at Dallas
+        - name: Marcel Roeloffzen
+          affiliation: National Institute of Informatics
+        - name: Barna Saha
+          affiliation: University of Massachusetts Amherst
+        - name: Jukka Suomela
+          affiliation: Aalto University
+        - name: Haitao Wang
+          affiliation: Utah State University
+      organizing:
+        - name: Jesper Larsson
+          affiliation: Malmö University
+        - name: Bengt J. Nilsson
+          affiliation: Malmö University
   2020:
     title: 17th Scandinavian Symposium and Workshops on Algorithm Theory (SWAT 2020)
     when:
@@ -869,6 +1047,9 @@ editions:
         label: Proceedings preface
       - type: cfp
         url: https://easychair.org/cfp/swat2020
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol162-swat2020/LIPIcs.SWAT.2020/LIPIcs.SWAT.2020.pdf
+        label: Proceedings preface
     counts:
       submissions:
         overall:
@@ -885,6 +1066,78 @@ editions:
         at: 2020-04-11
       - milestone: camera-ready
         at: 2020-04-23
+    committees:
+      program:
+        - name: Peyman Afshani
+          affiliation: Aarhus University
+        - name: Susanne Albers
+          role: chair
+          affiliation: Technical University of Munich
+        - name: Per Austrin
+          affiliation: KTH Royal Institute of Technology
+        - name: Sayan Bhattacharya
+          affiliation: University of Warwick
+        - name: Joan Boyar
+          affiliation: University of Southern Denmark
+        - name: Parinya Chalermsook
+          affiliation: Aalto University
+        - name: Timothy M. Chan
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Faith Ellen
+          affiliation: University of Toronto
+        - name: Travis Gagie
+          affiliation: Dalhousie University
+        - name: Naveen Garg
+          affiliation: IIT Delhi
+        - name: Fabrizio Grandoni
+          affiliation: IDSIA, University of Lugano
+        - name: Roberto Grossi
+          affiliation: University of Pisa
+        - name: Pinar Heggernes
+          affiliation: University of Bergen
+        - name: Thore Husfeldt
+          affiliation: Lund University and IT University of Copenhagen
+        - name: Telikepalli Kavitha
+          affiliation: Tata Institute of Fundamental Research
+        - name: Yusuke Kobayashi
+          affiliation: Kyoto University
+        - name: Kasper Green Larsen
+          affiliation: Aarhus University
+        - name: Daniel Lokshtanov
+          affiliation: University of California, Santa Barbara
+        - name: Benjamin Moseley
+          affiliation: Carnegie Mellon University
+        - name: Wolfgang Mulzer
+          affiliation: Freie Universität Berlin
+        - name: Seth Pettie
+          affiliation: University of Michigan
+        - name: Michał Pilipczuk
+          affiliation: University of Warsaw
+        - name: Hadas Shachnai
+          affiliation: Technion
+        - name: Michiel Smid
+          affiliation: Carleton University
+        - name: Philipp Woelfel
+          affiliation: University of Calgary
+        - name: Christian Wulff-Nilsen
+          affiliation: University of Copenhagen
+        - name: Qin Xin
+          affiliation: University of the Faroe Islands
+      organizing:
+        - name: Qin Xin
+          affiliation: University of the Faroe Islands
+      steering:
+        - name: Lars Arge
+          affiliation: Aarhus University
+        - name: Magnús M. Halldórsson
+          role: chair
+          affiliation: Reykjavík University
+        - name: Andrzej Lingas
+          affiliation: Lund University
+        - name: Jan Arne Telle
+          affiliation: University of Bergen
+        - name: Esko Ukkonen
+          affiliation: University of Helsinki
   2022:
     title: 18th Scandinavian Symposium and Workshops on Algorithm Theory (SWAT 2022)
     when:
@@ -903,6 +1156,9 @@ editions:
         label: Proceedings preface
       - type: cfp
         url: https://easychair.org/cfp/SWAT-2022
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol227-swat2022/LIPIcs.SWAT.2022/LIPIcs.SWAT.2022.pdf
+        label: Proceedings preface
     counts:
       submissions:
         overall:
@@ -914,6 +1170,75 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2022-04-10
+    committees:
+      program:
+        - name: Amir Abboud
+          affiliation: Weizmann Institute of Science
+        - name: Mikkel Abrahamsen
+          affiliation: University of Copenhagen
+        - name: Peyman Afshani
+          affiliation: Aarhus University
+        - name: Yossi Azar
+          affiliation: Tel Aviv University
+        - name: Alkida Balliu
+          affiliation: Gran Sasso Science Institute
+        - name: Soheil Behnezhad
+          affiliation: Stanford University
+        - name: Radu Curticapean
+          affiliation: IT University of Copenhagen
+        - name: Artur Czumaj
+          role: chair
+          affiliation: University of Warwick
+        - name: Andreas Emil Feldmann
+          affiliation: Charles University
+        - name: Sebastian Forster
+          affiliation: University of Salzburg
+        - name: Stefan Funke
+          affiliation: University of Stuttgart
+        - name: Petr Golovach
+          affiliation: University of Bergen
+        - name: Shaofeng Jiang
+          affiliation: Peking University
+        - name: Tomasz Kociumaka
+          affiliation: UC Berkeley
+        - name: Amit Kumar
+          affiliation: IIT Delhi
+        - name: Anil Maheshwari
+          affiliation: Carleton University
+        - name: Dániel Marx
+          affiliation: CISPA Helmholtz Center for Information Security
+        - name: Kitty Meeks
+          affiliation: University of Glasgow
+        - name: Slobodan Mitrović
+          affiliation: UC Davis
+        - name: Pan Peng
+          affiliation: University of Science and Technology of China
+        - name: Valentin Polishchuk
+          affiliation: Linköping University
+        - name: Nicola Prezza
+          affiliation: Ca’ Foscari University of Venice
+        - name: Chris Schwiegelshohn
+          affiliation: Aarhus University
+        - name: Shay Solomon
+          affiliation: Tel Aviv University
+        - name: Uli Wagner
+          affiliation: IST Austria
+        - name: Meirav Zehavi
+          affiliation: Ben-Gurion University of the Negev
+        - name: Rico Zenklusen
+          affiliation: ETH Zurich
+      organizing:
+        - name: Qin Xin
+          affiliation: University of the Faroe Islands
+        - name: Hans Blaasvær
+          role: financial chair
+          affiliation: KT Húsið and University of the Faroe Islands
+        - name: Olavur Ellefsen
+          affiliation: Globe Tracker and University of the Faroe Islands
+        - name: Jogvan Thomsen
+          affiliation: Vinnustovnurin
+        - name: Michael Thomsen
+          affiliation: Vinnustovnurin and University of the Faroe Islands
   2024:
     title: 19th Scandinavian Symposium and Workshops on Algorithm Theory (SWAT 2024)
     when:
@@ -1000,6 +1325,10 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2024-04-02
+      - milestone: registration
+        at: 2024-05-18
+        tier: early
+        reference: https://swat2024.github.io/website/
   2026:
     title: 20th Scandinavian Symposium on Algorithm Theory (SWAT 2026)
     when:

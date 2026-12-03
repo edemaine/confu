@@ -39,6 +39,61 @@ editions:
       - milestone: registration
         at: 1990-07-05
         tier: early
+    committees:
+      program:
+        - name: Toshihide Ibaraki
+          role: chair
+          affiliation: Kyoto University
+        - name: Tetsuo Asano
+          role: co-chair
+          affiliation: Osaka Electro-Communication University
+        - name: Takao Asano
+          affiliation: Sophia University
+        - name: Yoshihide Igarashi
+          affiliation: Gunma University
+        - name: Hiroshi Imai
+          affiliation: University of Tokyo
+        - name: Kazuo Iwano
+          affiliation: IBM Tokyo Research Laboratory
+        - name: Tsutomu Matsumoto
+          affiliation: Yokohama National University
+        - name: Tetsuo Mizoguchi
+          affiliation: Mitsubishi Electric
+        - name: Katsuhiro Nakamura
+          affiliation: NEC
+        - name: Hideo Nakano
+          affiliation: Osaka University
+        - name: Masafumi Yamashita
+          affiliation: Hiroshima University
+        - name: Hiroto Yasuura
+          affiliation: Kyoto University
+      organizing:
+        - name: Akihiro Nozaki
+          role: symposium co-chair
+          affiliation: International Christian University
+        - name: Takao Nishizeki
+          role: symposium co-chair
+          affiliation: Tohoku University
+        - name: Yoshihide Igarashi
+          role: local arrangements chair
+          affiliation: Gunma University
+        - name: Takao Asano
+          role: local arrangements co-chair
+          affiliation: Sophia University
+        - name: Kazuo Hirono
+          affiliation: CSK Corporation
+        - name: Kazuo Iwano
+          affiliation: IBM Tokyo Research Laboratory
+        - name: Mario Nakamori
+          affiliation: Tokyo University of Agriculture and Technology
+        - name: Takeshi Tokuyama
+          affiliation: IBM Tokyo Research Laboratory
+        - name: Shuji Tsukiyama
+          affiliation: Chuo University
+        - name: Shuichi Ueno
+          affiliation: Tokyo Institute of Technology
+        - name: Osamu Watanabe
+          affiliation: Tokyo Institute of Technology
   1991:
     title: International Symposium on Algorithms
     acronym: ISA
@@ -128,10 +183,18 @@ editions:
       - type: source
         label: Deadline source
         url: https://lics.siglog.org/newsletters/6.html
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-57568-5
+        label: Proceedings table of contents
     counts:
       submissions:
         notes:
           - The proceedings preface reports nearly 200 submissions.
+        breakdown:
+          - label: Contributed papers in the proceedings
+            count: 54
+          - label: Invited papers in the proceedings
+            count: 3
     committees:
       program:
         - name: Pranay Chaudhury
@@ -992,7 +1055,15 @@ editions:
       - milestone: notification
         at: 2009-08-30
       - milestone: camera-ready
-        at: 2009-09-15
+        at: 2009-09-25
+        reference: https://theory.utdallas.edu/ISAAC2009/
+        previous:
+          - at: 2009-09-15
+            reason: extended
+      - milestone: registration
+        at: 2009-09-30T23:59:59+02:00
+        tier: early
+        reference: https://theory.utdallas.edu/ISAAC2009/
     when:
       start: 2009-12-16
       end: 2009-12-18
@@ -1207,6 +1278,9 @@ editions:
         url: http://www.csie.ntu.edu.tw/isaac2012
       - type: proceedings
         url: https://doi.org/10.1007/978-3-642-35261-4
+      - type: source
+        url: https://www.csie.ntu.edu.tw/~kmchao/ISAAC_2012_front_matter.pdf
+        label: Proceedings preface
     plenary:
       - name: Timothy M. Chan
         affiliation: University of Waterloo, Canada
@@ -1219,6 +1293,83 @@ editions:
         overall:
           submitted: 174
           accepted: 68
+    committees:
+      program:
+        - name: Greg Aloupis
+          affiliation: Université Libre de Bruxelles
+        - name: Lars Arge
+          affiliation: Aarhus University
+        - name: Tetsuo Asano
+          affiliation: JAIST
+        - name: Franz Aurenhammer
+          affiliation: TU Graz
+        - name: Giorgio Ausiello
+          affiliation: Sapienza University of Rome
+        - name: Timothy M. Chan
+          affiliation: University of Waterloo
+        - name: Kun-Mao Chao
+          role: co-chair
+          affiliation: National Taiwan University
+        - name: Siu-Wing Cheng
+          affiliation: Hong Kong University of Science and Technology
+        - name: Richard Cole
+          affiliation: New York University
+        - name: Bhaskar DasGupta
+          affiliation: University of Illinois Chicago
+        - name: Rudolf Fleischer
+          affiliation: GUtech
+        - name: Cyril Gavoille
+          affiliation: Université de Bordeaux
+        - name: Seok-Hee Hong
+          affiliation: University of Sydney
+        - name: John E. Hopcroft
+          affiliation: Cornell University
+        - name: Tsan-sheng Hsu
+          role: co-chair
+          affiliation: Academia Sinica
+        - name: Hiroshi Imai
+          affiliation: University of Tokyo
+        - name: Kazuo Iwama
+          affiliation: Kyoto University
+        - name: Tao Jiang
+          affiliation: University of California, Riverside
+        - name: Rolf Klein
+          affiliation: University of Bonn
+        - name: Gad M. Landau
+          affiliation: University of Haifa and NYU-Poly
+        - name: Martin Middendorf
+          affiliation: University of Leipzig
+        - name: Heejin Park
+          affiliation: Hanyang University
+        - name: Peter Rossmanith
+          affiliation: RWTH Aachen University
+        - name: Xiaoming Sun
+          affiliation: Chinese Academy of Sciences
+        - name: Chuan Yi Tang
+          affiliation: Providence University
+        - name: Takeshi Tokuyama
+          affiliation: Tohoku University
+        - name: Hsu-Chun Yen
+          affiliation: National Taiwan University
+        - name: Ke Yi
+          affiliation: Hong Kong University of Science and Technology
+        - name: Louxin Zhang
+          affiliation: National University of Singapore
+      organizing:
+        - name: Der-Tsai Lee
+          role: symposium chair
+          affiliation: National Chung Hsing University and Academia Sinica
+        - name: Kun-Mao Chao
+          affiliation: National Taiwan University
+        - name: Feipei Lai
+          affiliation: National Taiwan University
+        - name: Yuh-Dauh Lyuu
+          affiliation: National Taiwan University
+        - name: Hung-Lung Wang
+          role: chair
+          affiliation: National Taipei College of Business
+        - name: Yue-Li Wang
+          affiliation: National Taiwan University of Science and Technology
   2013:
     title: 24th International Symposium on Algorithms and Computation
     when:
@@ -2055,6 +2206,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://isa.hanyang.ac.kr/isaac2022/
+      - type: source
+        url: http://isa.hanyang.ac.kr/isaac2022/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2134,6 +2288,10 @@ editions:
         at: 2022-08-31
       - milestone: camera-ready
         at: 2022-09-30
+      - milestone: registration
+        at: 2022-10-31
+        tier: early
+        reference: http://isa.hanyang.ac.kr/isaac2022/registration.html
   2023:
     title: 34th International Symposium on Algorithms and Computation (ISAAC 2023)
     when:
@@ -2229,6 +2387,14 @@ editions:
         at: 2023-09-04
       - milestone: camera-ready
         at: 2023-09-30
+      - milestone: registration
+        at: 2023-10-15
+        tier: early
+        reference: https://www.kurims.kyoto-u.ac.jp/isaac/isaac2023/
+      - milestone: registration
+        at: 2023-11-25T00:00:00-12:00
+        tier: late
+        reference: https://www.kurims.kyoto-u.ac.jp/isaac/isaac2023/
   2024:
     title: 35th International Symposium on Algorithms and Computation (ISAAC 2024)
     deadlines:
@@ -2239,6 +2405,13 @@ editions:
         at: 2024-09-02
       - milestone: camera-ready
         at: 2024-09-30
+      - milestone: registration
+        at: 2024-12-05T23:59:00-12:00
+        tier: regular
+        reference: https://sites.google.com/view/isaac2024/registration
+        previous:
+          - at: 2024-11-29
+            reason: extended
     when:
       start: 2024-12-09
       end: 2024-12-11
@@ -2259,6 +2432,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://sites.google.com/view/isaac2024/home
+      - type: source
+        url: https://sites.google.com/view/isaac2024/registration
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2502,6 +2678,10 @@ editions:
         at: 2026-09-07
       - milestone: camera-ready
         at: 2026-09-25T23:59:00-12:00
+      - milestone: registration
+        at: 2026-10-31T23:59:00-12:00
+        tier: early
+        reference: https://www.algo-door.com/isaac2026/registration.html
     when:
       start: 2026-12-06
       end: 2026-12-09
@@ -2516,6 +2696,9 @@ editions:
         label: Committees
       - type: accepted-papers
         url: https://www.algo-door.com/isaac2026/accepted-papers.html
+      - type: source
+        url: https://www.algo-door.com/isaac2026/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:

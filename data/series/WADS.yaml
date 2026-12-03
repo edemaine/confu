@@ -24,16 +24,39 @@ editions:
     committees:
       program:
         - name: Selim Akl
+          affiliation: Queen's University
         - name: Frank Dehne
-        - name: Greg Fredrickson
+          affiliation: Carleton University
+        - name: Greg N. Frederickson
+          affiliation: Purdue University
         - name: David Kirkpatrick
+          affiliation: University of British Columbia
         - name: Andrzej Lingas
+          affiliation: Linköping and Lund Universities
         - name: Kurt Mehlhorn
-        - name: JSrg-ROdiger Sack
+          affiliation: Universität des Saarlandes
+        - name: J. Ian Munro
+          affiliation: University of Waterloo
+        - name: Jörg-Rüdiger Sack
+          affiliation: Carleton University
         - name: Nicola Santoro
+          affiliation: Carleton University
         - name: Esko Ukkonen
+          affiliation: University of Helsinki
         - name: Jorge Urrutia
+          affiliation: University of Ottawa
         - name: Derick Wood
+          affiliation: University of Waterloo
+      organizing:
+        - name: Frank Fiala
+          role: local arrangements chair
+          affiliation: Carleton University
+        - name: John Oommen
+          affiliation: Carleton University
+        - name: Ekow Otoo
+          affiliation: Carleton University
+        - name: Robert Probert
+          affiliation: University of Ottawa
   1991:
     title: 2nd Algorithms and Data Structures Symposium
     when:
@@ -204,6 +227,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.cs.cmu.edu/~scandal/conf/cfp-old.html
+      - type: source
+        url: https://web.cs.dal.ca/~arc/publications/3-03/paper.pdf
+        label: Proceedings preface
     counts:
       submissions:
         overall:
@@ -213,6 +239,47 @@ editions:
       - milestone: submission
         at: 1997-03-03
         deliverable: paper
+    committees:
+      program:
+        - name: Frank Dehne
+          role: co-chair
+        - name: Andrew Rau-Chaplin
+          role: co-chair
+        - name: Jörg-Rüdiger Sack
+          role: co-chair
+        - name: Roberto Tamassia
+          role: co-chair
+        - name: Arne Andersson
+        - name: Alberto Apostolico
+        - name: Giorgio Ausiello
+        - name: Chandrajit Bajaj
+        - name: Robert Cypher
+        - name: Leila De Floriani
+        - name: Luc Devroye
+        - name: David Eppstein
+        - name: Martin Farach
+        - name: Afonso Ferreira
+        - name: Pierre Fraigniaud
+        - name: Greg N. Frederickson
+        - name: Michael T. Goodrich
+        - name: Helmut Jürgensen
+        - name: Evangelos Kranakis
+        - name: Hans-Peter Kriegel
+        - name: D. T. Lee
+        - name: Thomas Lengauer
+        - name: Linda Pagli
+        - name: C. Greg Plaxton
+        - name: John Reif
+        - name: Nicola Santoro
+        - name: Paul Spirakis
+        - name: Hal Sudborough
+        - name: Paul Vitányi
+        - name: Peter Widmayer
+        - name: C. K. Wong
+      organizing:
+        - name: Andrew Rau-Chaplin
+          role: conference chair
+          affiliation: TUNS/Dalhousie University
   1999:
     title: 1999 Workshop on Algorithms and Data Structures
     deadlines:
@@ -222,6 +289,10 @@ editions:
         at: 1999-04-30
       - milestone: camera-ready
         at: 1999-05-21
+      - milestone: registration
+        at: 1999-07-09
+        tier: early
+        reference: https://sarielhp.org/research/CG/compgeom/msg00230.html
     when:
       start: 1999-08-12
       end: 1999-08-14
@@ -231,6 +302,12 @@ editions:
         url: http://www.scs.carleton.ca/~wads/
       - type: proceedings
         url: https://doi.org/10.1007/3-540-48447-7
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48447-9/1
+        label: Proceedings preface
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg00230.html
+        label: Registration deadlines
     relationships:
       - type: after
         series: CCCG
@@ -240,6 +317,51 @@ editions:
         overall:
           submitted: 71
           accepted: 32
+    committees:
+      program:
+        - name: Frank Dehne
+          role: co-chair
+        - name: Arvind Gupta
+          role: co-chair
+        - name: Jörg-Rüdiger Sack
+          role: co-chair
+        - name: Roberto Tamassia
+          role: co-chair
+        - name: Arne Andersson
+        - name: Alberto Apostolico
+        - name: Giorgio Ausiello
+        - name: Gianfranco Bilardi
+        - name: Kenneth Clarkson
+        - name: Richard Cleve
+        - name: Michel Cosnard
+        - name: Luc Devroye
+        - name: Patrick Dymond
+        - name: Martin Farach-Colton
+        - name: Pierre Fraigniaud
+        - name: Michael T. Goodrich
+        - name: Ananth Grama
+        - name: J. Mark Keil
+        - name: David Kirkpatrick
+        - name: Ramesh Krishnamurti
+        - name: D. T. Lee
+        - name: Fabrizio Luccio
+        - name: Anil Maheshwari
+        - name: C. Greg Plaxton
+        - name: Andrew Rau-Chaplin
+        - name: John Reif
+        - name: Frank Ruskey
+        - name: Paul Spirakis
+        - name: Lorna Stewart
+        - name: Hal Sudborough
+        - name: Paul Vitányi
+        - name: Peter Widmayer
+        - name: C. K. Wong
+      organizing:
+        - name: Binay Bhattacharya
+        - name: Arvind Gupta
+          role: conference chair
+        - name: Arthur Liestman
+        - name: Thomas Shermer
   2001:
     title: 7th Workshop on Algorithms and Data Structures
     deadlines:
@@ -740,6 +862,9 @@ editions:
         url: https://wads2015.cs.uvic.ca/
       - type: cfp
         url: https://dmatheorynet.blogspot.com/2014/11/wads-2015-call-for-papers.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-21840-3/1
+        label: Proceedings preface
     plenary:
       - name: Bernard Chazelle
         affiliation: Princeton
@@ -751,7 +876,51 @@ editions:
       submissions:
         overall:
           submitted: 148
-          accepted: 54
+          accepted: 51
+    committees:
+      program:
+        - name: Frank Dehne
+          role: co-chair
+          affiliation: Carleton University
+        - name: Jörg-Rüdiger Sack
+          role: co-chair
+          affiliation: Carleton University
+        - name: Ulrike Stege
+          role: co-chair
+          affiliation: University of Victoria
+        - name: Faisal Abu-Khzam
+        - name: Evripidis Bampis
+        - name: Danny Chen
+        - name: Jianer Chen
+        - name: Alfredo Cuzzocrea
+        - name: Mark de Berg
+        - name: Faith Ellen
+        - name: Will Evans
+        - name: Rudolf Fleischer
+        - name: Stefan Funke
+        - name: Michael T. Goodrich
+        - name: Valentine Kabanets
+        - name: Rolf Klein
+        - name: Antonina Kolokolova
+        - name: Mike Langston
+        - name: Ulrich Meyer
+        - name: Matthias Müller-Hannemann
+        - name: Gonzalo Navarro
+        - name: Rolf Niedermeier
+        - name: Kirk Pruhs
+        - name: Roberto Solis-Oba
+        - name: Venkatesh Srinivasan
+        - name: Sergei Vassilvitskii
+        - name: László A. Végh
+        - name: Carola Wenk
+        - name: Peter Widmayer
+        - name: Gerhard Woeginger
+        - name: Ke Yi
+        - name: Norbert Zeh
+      organizing:
+        - name: Ulrike Stege
+          role: conference chair and local arrangements chair
+          affiliation: University of Victoria
   2017:
     title: 15th Algorithms and Data Structures Symposium
     when:
@@ -1047,6 +1216,10 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2025-04-15T23:59:00-12:00
+      - milestone: registration
+        at: 2025-07-15
+        tier: early
+        reference: https://sites.google.com/view/cccgwads-2025/registration
     when:
       start: 2025-08-11
       end: 2025-08-13
@@ -1071,6 +1244,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://sites.google.com/view/cccgwads-2025/wads-2025/dates
+      - type: source
+        url: https://sites.google.com/view/cccgwads-2025/registration
+        label: Registration deadlines
     counts:
       submissions:
         overall:
