@@ -19,6 +19,9 @@ editions:
         label: Workshop date
       - type: proceedings
         url: https://pubs.ams.org/ebooks/dimacs/027/
+      - type: source
+        url: https://narchives.dimacs.rutgers.edu/Workshops/DNA/index.html
+        label: Workshop website and program
     counts:
       submissions:
         breakdown:
@@ -75,6 +78,11 @@ editions:
         url: https://archive.dimacs.rutgers.edu/archive/Workshops/DNA3/index.html
       - type: proceedings
         url: https://pubs.ams.org/ebooks/dimacs/048/
+      - type: source
+        url: https://narchives.dimacs.rutgers.edu/Workshops/DNA3/index-udel.html
+        label: Program committee source
+      - type: cfp
+        url: https://narchives.dimacs.rutgers.edu/Workshops/DNA3/CFP.html
     counts:
       submissions:
         breakdown:
@@ -88,6 +96,28 @@ editions:
         - name: Richard Lipton
         - name: David H. Wood
         - name: Carter Bancroft
+      program:
+        - name: David H. Wood
+          role: chair
+        - name: Lila Kari
+        - name: Richard Lipton
+        - name: John Reif
+        - name: Harvey Rubin
+        - name: Nadrian Seeman
+        - name: Erik Winfree
+    deadlines:
+      - milestone: submission
+        at: 1997-04-01
+        deliverable: paper
+        reference: https://narchives.dimacs.rutgers.edu/Workshops/DNA3/CFP.html
+      - milestone: notification
+        at: 1997-05-01
+        reference: https://narchives.dimacs.rutgers.edu/Workshops/DNA3/CFP.html
+      - milestone: camera-ready
+        at: 1997-05-23
+        deliverable: paper
+        label: Preliminary proceedings
+        reference: https://narchives.dimacs.rutgers.edu/Workshops/DNA3/CFP.html
   1998:
     title: 4th Annual DIMACS Meeting on DNA Based Computers
     when:
@@ -403,7 +433,7 @@ editions:
     title: 9th International Workshop on DNA Based Computers
     when:
       start: 2003-06-01
-      end: 2003-06-03
+      end: 2003-06-04
     location: Madison, Wisconsin, USA
     links:
       - type: proceedings
@@ -411,6 +441,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-24628-2/1
         label: Proceedings front matter
+      - type: source
+        url: https://ndl.ethernet.edu.et/bitstream/123456789/42521/1/62.G.%20Goos%2C%20J.%20Hartmanis.pdf#page=6
+        label: Proceedings preface with event dates and registration count
     counts:
       submissions:
         by-track:
@@ -423,6 +456,8 @@ editions:
             count: 32
           - label: papers listed in the proceedings
             count: 22
+      registrations:
+        total: 106
     committees:
       program:
         - name: Martyn Amos
@@ -1228,6 +1263,9 @@ editions:
           - Track D
       - milestone: hotel
         at: 2011-08-19
+      - milestone: registration
+        at: 2011-09-05
+        reference: http://dna17.caltech.edu/
     when:
       start: 2011-09-19
       end: 2011-09-23
@@ -2307,6 +2345,10 @@ editions:
         at: 2017-07-01
         tracks:
           - Track C
+      - milestone: registration
+        at: 2017-05-31
+        tier: early
+        reference: https://isnsce.org/dna23-call-for-papers-deadline-on-april-1-2017/
   2018:
     title: 24th International Conference on DNA Computing and Molecular Programming
     when:
@@ -2581,6 +2623,9 @@ editions:
         url: https://misl.cs.washington.edu/events/dna25/
       - type: cfp
         url: https://misl.cs.washington.edu/events/dna25/submitting.html
+      - type: source
+        url: https://misl.cs.washington.edu/events/dna25/venue.html
+        label: Registration deadlines
     counts:
       submissions:
         by-track:
@@ -2724,6 +2769,10 @@ editions:
         at: 2019-06-21
         tracks:
           - Track C
+      - milestone: registration
+        at: 2019-06-30
+        tier: early
+        reference: https://misl.cs.washington.edu/events/dna25/venue.html
   2020:
     title: 26th International Conference on DNA Computing and Molecular Programming
     when:
@@ -3183,6 +3232,14 @@ editions:
         at: 2022-06-17
         tracks:
           - Track C
+      - milestone: registration
+        at: 2022-06-24
+        tier: early
+        reference: https://dna28.cs.unm.edu/index.html
+      - milestone: registration
+        at: 2022-08-01
+        tier: regular
+        reference: https://dna28.cs.unm.edu/index.html
   2023:
     title: 29th International Conference on DNA Computing and Molecular Programming
     when:
@@ -3331,6 +3388,14 @@ editions:
         at: 2023-07-24
         tracks:
           - Track C
+      - milestone: registration
+        at: 2023-07-10
+        tier: early
+        reference: https://dna-computing.org/DNA29/
+      - milestone: registration
+        at: 2023-08-01
+        tier: regular
+        reference: https://dna-computing.org/DNA29/
   2024:
     title: 30th International Conference on DNA Computing and Molecular Programming
     when:
@@ -3779,6 +3844,19 @@ editions:
         tier: early
       - milestone: registration
         at: 2026-07-30
+      - milestone: notification
+        at: 2026-07-01
+        deliverable: poster
+        label: Breaking-news posters
+        reference: https://dna32.sciencesconf.org/
+      - milestone: submission
+        at: 2026-07-03
+        label: NSF student travel award applications
+        reference: https://dna32.sciencesconf.org/
+      - milestone: submission
+        at: 2026-07-17
+        label: Seeman student travel award applications
+        reference: https://dna32.sciencesconf.org/
   2027:
     title: 33rd International Conference on DNA Computing and Molecular Programming
     location: Pohang, South Korea

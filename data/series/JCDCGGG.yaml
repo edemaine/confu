@@ -62,15 +62,27 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-46515-7/1
         label: Proceedings front matter
+      - type: source
+        url: https://web.archive.org/web/19981206001439id_/http://ranran.cis.ibaraki.ac.jp:80/jcdcg98/jcdcg98.html
+        label: Organizing committee source
+      - type: source
+        url: https://web.archive.org/web/20001101025439id_/http://ranran.cis.ibaraki.ac.jp:80/jcdcg98/program.html
+        label: Advance program
+      - type: source
+        url: https://web.archive.org/web/19990202064817id_/http://ranran.cis.ibaraki.ac.jp:80/jcdcg98/accommodation.html
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
           - label: contributions in the post-conference proceedings
             count: 28
+          - label: talks listed in the advance program, including invited talks
+            count: 33
     committees:
       organizing:
         - name: Jin Akiyama
           affiliation: Tokai University
+          role: chair
         - name: Kiyoshi Hosono
           affiliation: Tokai University
         - name: Mikio Kano
@@ -78,11 +90,23 @@ editions:
         - name: Takako Kodate
           affiliation: Tokai University
         - name: Toshinori Sakai
-          affiliation: Tokai University
+          affiliation: Tokoha Gakuen University
         - name: Xuehou Tan
           affiliation: Tokai University
         - name: Masatsugu Urabe
           affiliation: Tokai University
+        - name: Nobuyuki Kikuchi
+          affiliation: Tokai University
+        - name: Mari-Jo Ruiz
+          affiliation: Ateneo de Manila University
+        - name: Masao Suzuki
+          affiliation: Tokai University
+        - name: Yoichi Hirano
+          affiliation: Tokai University
+    deadlines:
+      - milestone: hotel
+        at: 1998-11-06
+        reference: https://web.archive.org/web/19990202064817id_/http://ranran.cis.ibaraki.ac.jp:80/jcdcg98/accommodation.html
   1999:
     title: Japan Conference on Discrete and Computational Geometry ’99
     acronym: JCDCG
@@ -107,6 +131,12 @@ editions:
         at: 2000-08-31
         notes:
           - if you submit by July 31
+      - milestone: notification
+        at: 2000-09-25
+        notes:
+          - For abstracts submitted after the July 31 early consideration cutoff.
+        label: Regular decisions
+        reference: https://web.archive.org/web/20000818193724id_/http://gorogoro.cis.ibaraki.ac.jp:80/jcdcg2000/
     when:
       start: 2000-11-22
       end: 2000-11-25
@@ -129,6 +159,8 @@ editions:
       - type: proceedings
         url: https://www.sciencedirect.com/journal/computational-geometry/vol/24/issue/1
         label: Special issue of Computational Geometry
+      - type: cfp
+        url: https://web.archive.org/web/20000818193724id_/http://gorogoro.cis.ibaraki.ac.jp:80/jcdcg2000/
     counts:
       submissions:
         breakdown:
@@ -1010,6 +1042,10 @@ editions:
         previous:
           - at: 2017-06-30
             reason: extended
+      - milestone: registration
+        at: 2017-08-23
+        tier: regular
+        reference: https://web.archive.org/web/20191114020237id_/http://www.jcdcgg.u-tokai.ac.jp/past_conferences/2017.html
     when:
       start: 2017-08-29
       end: 2017-09-01

@@ -29,6 +29,9 @@ editions:
     links:
       - type: website
         url: http://graphdrawing.org/literature/gd93-v2.ps.Z
+      - type: source
+        url: https://cs.brown.edu/people/rtamassi/papers/gdbiblio.pdf#page=36
+        label: Workshop program
     committees:
       organizing:
         - name: Giuseppe Di Battista
@@ -36,6 +39,11 @@ editions:
         - name: Hubert de Fraysseix
         - name: Pierre Rosenstiehl
         - name: Roberto Tamassia
+    counts:
+      submissions:
+        breakdown:
+          - label: presentations listed in the workshop program, including invited lectures
+            count: 49
   1994:
     title: DIMACS International Workshop on Graph Drawing
     when:
@@ -49,6 +57,14 @@ editions:
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=894
       - type: proceedings
         url: https://doi.org/10.1007/3-540-58950-3
+      - type: source
+        url: https://cs.brown.edu/people/rtamassi/gd-94.html
+        label: Workshop website
+      - type: source
+        url: https://groups.google.com/g/info.theorynt/c/9UXMNMWt7OM
+        label: Technical program and acceptance statistics
+      - type: cfp
+        url: https://cs.brown.edu/people/rtamassi/papers/gdbiblio.pdf#page=39
     counts:
       submissions:
         by-track:
@@ -61,6 +77,11 @@ editions:
           demos:
             submitted: 10
             accepted: 10
+        overall:
+          submitted: 90
+        breakdown:
+          - label: submissions accepted in the advance program
+            count: 53
       registrations:
         total: 120
     committees:
@@ -72,7 +93,7 @@ editions:
         - name: Takao Nishizeki
         - name: Stephen North
         - name: Ivan Rival
-        - name: Robeto Tamassia
+        - name: Roberto Tamassia
           role: cochair
         - name: Ioannis G. Tollis
           role: cochair
@@ -80,6 +101,24 @@ editions:
       organizing:
         - name: Roberto Tamassia
         - name: Ioannis G. Tollis
+    deadlines:
+      - milestone: submission
+        at: 1994-07-20
+        deliverable: paper
+        reference: https://cs.brown.edu/people/rtamassi/papers/gdbiblio.pdf#page=39
+      - milestone: notification
+        at: 1994-09-01
+        reference: https://groups.google.com/g/info.theorynt/c/9UXMNMWt7OM
+      - milestone: camera-ready
+        at: 1994-10-10
+        reference: https://groups.google.com/g/info.theorynt/c/9UXMNMWt7OM
+      - milestone: registration
+        at: 1994-09-28
+        tier: early
+        reference: https://groups.google.com/g/info.theorynt/c/9UXMNMWt7OM
+      - milestone: hotel
+        at: 1994-09-15
+        reference: https://groups.google.com/g/info.theorynt/c/9UXMNMWt7OM
   1995:
     title: 3rd International Symposium on Graph Drawing
     when:
@@ -312,6 +351,24 @@ editions:
     deadlines:
       - milestone: submission
         at: 1999-05-26
+      - milestone: notification
+        at: 1999-07-15
+        reference: https://kam.mff.cuni.cz/conferences/GD99/
+      - milestone: registration
+        at: 1999-07-31
+        tier: early
+        reference: https://kam.mff.cuni.cz/conferences/GD99/
+      - milestone: hotel
+        at: 1999-07-31
+        reference: https://kam.mff.cuni.cz/conferences/GD99/
+      - milestone: camera-ready
+        at: 1999-09-18
+        reference: https://kam.mff.cuni.cz/conferences/GD99/
+      - milestone: camera-ready
+        at: 1999-09-15
+        deliverable: paper
+        label: Electronic files
+        reference: https://kam.mff.cuni.cz/conferences/GD99/
     when:
       start: 1999-09-15
       end: 1999-09-19
@@ -321,6 +378,8 @@ editions:
         url: http://www.ms.mff.cuni.cz/gd99
       - type: website
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1731
+      - type: cfp
+        url: https://kam.mff.cuni.cz/conferences/GD99/
     counts:
       submissions:
         overall:
@@ -1413,6 +1472,10 @@ editions:
         deliverable: poster
       - milestone: camera-ready
         at: 2015-09-03
+      - milestone: registration
+        at: 2015-08-28
+        tier: early
+        reference: http://www.csun.edu/gd2015/registration.htm
     when:
       start: 2015-09-24
       end: 2015-09-26
@@ -1425,6 +1488,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-319-27261-0/1
         label: Proceedings preface
+      - type: source
+        url: http://www.csun.edu/gd2015/registration.htm
+        label: Registration deadlines
     plenary:
       - name: Herbert Edelsbrunner
         affiliation: Institute of Science and Technology Austria
@@ -1963,6 +2029,9 @@ editions:
         url: https://graphdrawing.github.io/gd2022/
       - type: cfp
         url: https://graphdrawing.github.io/gd2022/pages/cfp/
+      - type: source
+        url: https://graphdrawing.github.io/gd2022/pages/registration/
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2014,6 +2083,10 @@ editions:
         deliverable: poster
       - milestone: camera-ready
         at: 2022-09-05T23:59:00-07:00
+      - milestone: registration
+        at: 2022-08-31
+        tier: early
+        reference: https://graphdrawing.github.io/gd2022/pages/registration/
   2023:
     title: 31st International Symposium on Graph Drawing and Network Visualization
     when:

@@ -17,10 +17,18 @@ editions:
       - type: source
         url: https://api.pageplace.de/preview/DT0400.9781858118390_A49498800/preview-9781858118390_A49498800.pdf
         label: Proceedings history
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781439870044_A23986324/preview-9781439870044_A23986324.pdf#page=10
+        label: Origami 3 preface
     committees:
       organizing:
         - name: Humiaki Huzita
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: talks at the meeting
+            count: 17
   1994:
     title: 2nd International Meeting of Origami Science and Scientific Origami
     location: Seian University of Art and Design, Otsu, Shiga, Japan
@@ -36,11 +44,17 @@ editions:
       - type: source
         url: https://langorigami.com/article/origami-conferences/
         label: Conference history
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781439870044_A23986324/preview-9781439870044_A23986324.pdf#page=10
+        label: Organizing committee source
     committees:
       organizing:
         - name: Koryo Miura
           role: chair
         - name: Yohei Izutsu
+        - name: Tomoko Fuse
+        - name: Toshikazu Kawasaki
+        - name: Jun Maekawa
   2001:
     title: 3rd International Meeting on Origami in Science, Mathematics, and Education
     deadlines:
@@ -64,6 +78,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20001210063800/http://web.merrimack.edu/~thull/osm/osm.html
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781439870044_A23986324/preview-9781439870044_A23986324.pdf#page=11
+        label: Program committee source
     counts:
       submissions:
         breakdown:
@@ -71,6 +88,9 @@ editions:
             count: 31
     committees:
       organizing:
+        - name: Thomas Hull
+          role: chair
+      program:
         - name: Thomas Hull
           role: chair
   2006:
@@ -305,8 +325,12 @@ editions:
     title: 7th International Meeting on Origami in Science, Mathematics, and Education
     deadlines:
       - milestone: submission
-        at: 2017-12-01
+        at: 2017-12-22
         deliverable: abstract
+        reference: http://osme.info/7osme/
+        previous:
+          - at: 2017-12-01
+            reason: extended
       - milestone: notification
         at: 2018-02-06
         deliverable: abstract

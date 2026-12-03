@@ -29,6 +29,21 @@ editions:
         breakdown:
           - label: contributions in the proceedings archive
             count: 37
+    committees:
+      organizing:
+        - name: Reza Sarhangi
+          role: director
+        - name: Mehri Arfaei
+        - name: Dan Daniel
+        - name: Sarabeth Farney
+        - name: Teri Hackler
+        - name: Bruce Martin
+        - name: David Nichols
+        - name: Patrick Ross
+        - name: Sharon Shetlar
+        - name: Tim Shook
+        - name: Sara Weinert
+        - name: Steve Wilke
   1999:
     title: "2nd Annual Conference of BRIDGES: Mathematical Connections in Art, Music, and Science"
     deadlines:
@@ -67,6 +82,9 @@ editions:
         label: Conference history
       - type: website
         url: https://static1.bridgesmathart.org/past-conferences/1999-2/
+      - type: source
+        url: https://www.ams.org/journals/notices/199901/199901FullIssue.pdf#page=71
+        label: Call for papers in Notices of the AMS
     counts:
       submissions:
         breakdown:
@@ -168,11 +186,24 @@ editions:
         label: Conference history
       - type: website
         url: https://static1.bridgesmathart.org/past-conferences/2002-2/
+      - type: source
+        url: https://archive.bridgesmathart.org/2002/frontmatter.pdf
+        label: Organizing committee source
     counts:
       submissions:
         breakdown:
           - label: contributions in the proceedings archive
             count: 58
+    committees:
+      organizing:
+        - name: Reza Sarhangi
+          role: chair
+        - name: Tiziana Giorgi
+          role: design and graphics chair
+        - name: Diane Luchese
+          role: logistics and space management chair
+        - name: Robert Smits
+          role: registration and invitation chair
   2003:
     title: "6th Annual Conference of BRIDGES: Mathematical Connections in Art, Music, and Science"
     deadlines:
@@ -255,11 +286,20 @@ editions:
         label: Conference history
       - type: website
         url: https://static1.bridgesmathart.org/past-conferences/2005-2/
+      - type: source
+        url: https://archive.bridgesmathart.org/2005/frontmatter.pdf
+        label: Organizing committee source
     counts:
       submissions:
         breakdown:
           - label: contributions in the proceedings archive
             count: 84
+    committees:
+      organizing:
+        - name: Robert V. Moody
+        - name: Ivar Ekeland
+        - name: Reza Sarhangi
+        - name: Christiane Rousseau
   2006:
     title: "9th Annual Conference of BRIDGES: Mathematical Connections in Art, Music, and Science"
     deadlines:
@@ -288,11 +328,19 @@ editions:
         label: Conference history
       - type: website
         url: https://static1.bridgesmathart.org/past-conferences/2006-2/
+      - type: source
+        url: https://archive.bridgesmathart.org/2006/frontmatter.pdf
+        label: Organizing committee source
     counts:
       submissions:
         breakdown:
           - label: contributions in the proceedings archive
             count: 108
+    committees:
+      organizing:
+        - name: Reza Sarhangi
+        - name: Phillip Kent
+        - name: John Sharp
   2007:
     title: "10th Annual Conference of BRIDGES: Mathematics, Music, Art, Architecture, Culture"
     deadlines:
@@ -302,6 +350,11 @@ editions:
         at: 2007-03-25
       - milestone: camera-ready
         at: 2007-04-25
+      - milestone: registration
+        at: 2007-04-25
+        tier: regular
+        label: Author registration
+        reference: https://static1.bridgesmathart.org/2007/2007-call-for-papers.html
     when:
       start: 2007-07-24
       end: 2007-07-27
@@ -317,11 +370,25 @@ editions:
         label: Conference history
       - type: website
         url: https://static1.bridgesmathart.org/past-conferences/2007-2/
+      - type: source
+        url: https://static1.bridgesmathart.org/2007/2007-contact.html
+        label: Organizing committee source
+      - type: source
+        url: https://static1.bridgesmathart.org/2007/2007-call-for-papers.html
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
           - label: contributions in the proceedings archive
             count: 73
+    committees:
+      organizing:
+        - name: Javier Barrallo
+        - name: Reza Sarhangi
+        - name: Angel Fernandez
+        - name: Luis Martin
+        - name: Santiago Sanchez
+        - name: Alberto Zulueta
   2008:
     title: "11th Annual Conference of BRIDGES: Mathematical Connections in Art, Music, and Science"
     deadlines:
@@ -388,6 +455,8 @@ editions:
           role: member
         - name: Godfried T. Toussaint
           role: member
+        - name: Ann Burns
+        - name: Javier Barrallo
   2009:
     title: "12th Annual Conference of BRIDGES: Mathematical Connections in Art, Music, and Science"
     deadlines:
@@ -481,6 +550,27 @@ editions:
         previous:
           - at: 2010-02-01
             reason: extended
+      - milestone: notification
+        at: 2010-03-25
+        reference: https://static1.bridgesmathart.org/past-conferences/bridges-2010/2010-call-for-papers/
+      - milestone: camera-ready
+        at: 2010-04-25
+        reference: https://static1.bridgesmathart.org/past-conferences/bridges-2010/2010-call-for-papers/
+      - milestone: submission
+        at: 2010-03-15
+        deliverable: paper
+        label: Short papers
+        reference: https://static1.bridgesmathart.org/past-conferences/bridges-2010/2010-call-for-papers/
+      - milestone: submission
+        at: 2010-03-01
+        deliverable: paper
+        label: Workshop papers
+        reference: https://static1.bridgesmathart.org/past-conferences/bridges-2010/2010-call-for-papers/
+      - milestone: registration
+        at: 2010-04-25
+        tier: regular
+        label: Author registration
+        reference: https://static1.bridgesmathart.org/past-conferences/bridges-2010/2010-call-for-papers/
     when:
       start: 2010-07-24
       end: 2010-07-28
@@ -499,6 +589,8 @@ editions:
       - type: source
         url: https://archive.bridgesmathart.org/2010/frontmatter.pdf
         label: Proceedings front matter
+      - type: cfp
+        url: https://static1.bridgesmathart.org/past-conferences/bridges-2010/2010-call-for-papers/
     counts:
       submissions:
         breakdown:
@@ -1113,6 +1205,9 @@ editions:
       - type: source
         url: https://archive.bridgesmathart.org/2015/frontmatter.pdf
         label: Proceedings front matter
+      - type: source
+        url: https://static1.bridgesmathart.org/past-conferences/bridges-2015/2015-registration/
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
@@ -1267,6 +1362,10 @@ editions:
         at: 2015-06-01
         tracks:
           - Short Film Festival
+      - milestone: registration
+        at: 2015-07-10
+        tier: regular
+        reference: https://static1.bridgesmathart.org/past-conferences/bridges-2015/2015-registration/
   2016:
     title: Bridges 2016
     location: Jyväskylä, Finland

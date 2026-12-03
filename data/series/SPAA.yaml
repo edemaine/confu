@@ -49,6 +49,31 @@ editions:
         at: 1991-04-09
       - milestone: camera-ready
         at: 1991-05-14
+    committees:
+      program:
+        - name: Richard Anderson
+        - name: Sandeep Bhatt
+        - name: Richard Cole
+        - name: Jim Goodman
+        - name: Mary Jane Irwin
+        - name: Lennart Johnsson
+        - name: Tom Knight
+        - name: H. T. Kung
+        - name: Thomas Lengauer
+        - name: Fabrizio Luccio
+        - name: Yale Patt
+        - name: Patrice Quinton
+        - name: Arnold L. Rosenberg
+          role: chair
+          affiliation: University of Massachusetts
+        - name: Marc Snir
+      organizing:
+        - name: Tom Leighton
+          role: chair
+          affiliation: MIT
+        - name: Bill Aiello
+          role: local arrangements chair
+          affiliation: Bell Communications Research
   1992:
     title: 4th Annual ACM Symposium on Parallel Algorithms and Architectures
     when:
@@ -102,6 +127,22 @@ editions:
       - type: source
         url: https://groups.google.com/g/comp.parallel/c/2cfc6HhQRwU
         label: Advance program and registration
+    committees:
+      program:
+        - name: Gianfranco Bilardi
+        - name: Tom Blank
+        - name: Guy Blelloch
+        - name: David Culler
+        - name: Robert Cypher
+        - name: Torben Hagerup
+        - name: Charles E. Leiserson
+          role: chair
+          affiliation: MIT
+        - name: Trevor N. Mudge
+        - name: Cynthia A. Phillips
+        - name: Steve Scott
+        - name: C. Gregory Plaxton
+        - name: Rob Schreiber
   1995:
     title: 7th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -111,6 +152,10 @@ editions:
         at: 1995-03-30
       - milestone: camera-ready
         at: 1995-04-27
+      - milestone: registration
+        at: 1995-05-31
+        tier: early
+        reference: https://groups.google.com/g/comp.parallel/c/hjkzS7GbV9M
     when:
       start: 1995-06-24
       end: 1995-06-26
@@ -122,11 +167,39 @@ editions:
         url: http://portal.acm.org/toc.cfm?id=215399
       - type: proceedings
         url: https://doi.org/10.1145/215399
+      - type: source
+        url: https://groups.google.com/g/comp.parallel/c/hjkzS7GbV9M
+        label: Program committee source
     counts:
       submissions:
         overall:
           submitted: 101
           accepted: 31
+    committees:
+      program:
+        - name: Marc Snir
+          role: chair
+          affiliation: IBM T. J. Watson Research Center
+        - name: Richard Anderson
+        - name: Arvind
+        - name: Sandeep Bhatt
+        - name: David Culler
+        - name: Dennis Gannon
+        - name: Torben Hagerup
+        - name: Mark Hill
+        - name: Kai Li
+        - name: Vijaya Ramachandran
+        - name: Larry Rudolph
+        - name: Prasoon Tiwari
+      organizing:
+        - name: Charles E. Leiserson
+          role: chair
+          affiliation: MIT
+        - name: Martin Rinard
+        - name: Klaus E. Schauser
+        - name: Tao Yang
+        - name: Bruce Maggs
+        - name: Robert Cypher
   1996:
     title: 8th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -147,11 +220,19 @@ editions:
         url: http://portal.acm.org/toc.cfm?id=237502
       - type: proceedings
         url: https://doi.org/10.1145/237502
+      - type: source
+        url: https://people.csail.mit.edu/cel/Leiserson-CV.pdf#page=5
+        label: Organizing committee source
     counts:
       submissions:
         overall:
           submitted: 106
           accepted: 39
+    committees:
+      organizing:
+        - name: Charles E. Leiserson
+          role: chair
+          affiliation: MIT
   1997:
     title: 9th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -172,11 +253,19 @@ editions:
         url: http://portal.acm.org/toc.cfm?id=258492
       - type: proceedings
         url: https://doi.org/10.1145/258492
+      - type: source
+        url: https://people.csail.mit.edu/cel/Leiserson-CV.pdf#page=5
+        label: Organizing committee source
     counts:
       submissions:
         overall:
           submitted: 97
           accepted: 32
+    committees:
+      organizing:
+        - name: Charles E. Leiserson
+          role: chair
+          affiliation: MIT
   1998:
     title: 10th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -189,6 +278,14 @@ editions:
         at: 1998-03-10
       - milestone: camera-ready
         at: 1998-04-07
+      - milestone: registration
+        at: 1998-04-20
+        tier: early
+        reference: https://spaa.acm.org/1998/index.html
+      - milestone: registration
+        at: 1998-06-01
+        tier: regular
+        reference: https://spaa.acm.org/1998/index.html
     when:
       start: 1998-06-28
       end: 1998-07-02
@@ -275,6 +372,10 @@ editions:
         at: 2000-03-18
       - milestone: camera-ready
         at: 2000-04-15
+      - milestone: registration
+        at: 2000-06-23
+        tier: early
+        reference: https://spaa.acm.org/2000/registration.txt
     when:
       start: 2000-07-09
       end: 2000-07-13
@@ -289,6 +390,9 @@ editions:
       - url: https://spaa.acm.org/2000/index.html
         type: source
         label: Program committee
+      - type: source
+        url: https://spaa.acm.org/2000/registration.txt
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -372,6 +476,14 @@ editions:
         at: 2002-04-26
       - milestone: camera-ready
         at: 2002-05-14
+      - milestone: registration
+        at: 2002-07-22
+        tier: early
+        reference: https://spaa.acm.org/2002/registration.txt
+      - milestone: registration
+        at: 2002-07-29
+        tier: regular
+        reference: https://spaa.acm.org/2002/registration.txt
     when:
       start: 2002-08-11
       end: 2002-08-13
@@ -386,6 +498,9 @@ editions:
       - url: https://spaa.acm.org/2002/index.html
         type: source
         label: Program committee
+      - type: source
+        url: https://spaa.acm.org/2002/registration.txt
+        label: Registration deadlines
     committees:
       program:
         - name: Bruce Maggs
@@ -811,6 +926,10 @@ editions:
         at: 2010-03-12
       - milestone: camera-ready
         at: 2010-04-01
+      - milestone: registration
+        at: 2010-05-13
+        tier: early
+        reference: https://www.cs.jhu.edu/~spaa/2010/register.html
     when:
       start: 2010-06-13
       end: 2010-06-15
@@ -823,6 +942,9 @@ editions:
       - url: https://www.slideserve.com/ayoka/spaa-2011-program-chair-s-report
         type: source
         label: SPAA 2011 program chair’s report
+      - type: source
+        url: https://www.cs.jhu.edu/~spaa/2010/register.html
+        label: Registration deadlines
     committees:
       program:
         - name: Cynthia Phillips
@@ -988,6 +1110,10 @@ editions:
         at: 2012-04-01
       - milestone: camera-ready
         at: 2012-05-01
+      - milestone: registration
+        at: 2012-05-25
+        tier: early
+        reference: https://spaa.acm.org/2012/index.html
   2013:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1005,6 +1131,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://spaa.acm.org/2013/call_for_papers.html
+      - type: source
+        url: https://spaa.acm.org/2013/register.html
+        label: Registration deadlines
     committees:
       program:
         - name: Berthold Vöcking
@@ -1051,6 +1180,10 @@ editions:
         previous:
           - at: 2013-05-14
             reason: rescheduled
+      - milestone: registration
+        at: 2013-06-21
+        tier: early
+        reference: https://spaa.acm.org/2013/register.html
   2014:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1065,6 +1198,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2612669
         type: source
         label: Proceedings front matter
+      - type: source
+        url: https://spaa.acm.org/2014/register.html
+        label: Registration deadlines
     committees:
       program:
         - name: Peter Sanders
@@ -1107,6 +1243,10 @@ editions:
         at: 2014-03-31
       - milestone: camera-ready
         at: 2014-04-30
+      - milestone: registration
+        at: 2014-05-23
+        tier: early
+        reference: https://spaa.acm.org/2014/register.html
   2015:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1121,6 +1261,9 @@ editions:
       - url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2755573
         type: source
         label: Proceedings front matter
+      - type: source
+        url: https://spaa.acm.org/2015/register.html
+        label: Registration deadlines
     committees:
       program:
         - name: Kunal Agrawal
@@ -1164,6 +1307,10 @@ editions:
         at: 2015-03-23
       - milestone: camera-ready
         at: 2015-04-21
+      - milestone: registration
+        at: 2015-05-18
+        tier: early
+        reference: https://spaa.acm.org/2015/register.html
     relationships:
       - type: part-of
         series: FCRC
@@ -1257,6 +1404,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://spaa.acm.org/2017/call_for_papers.html
+      - type: source
+        url: https://spaa.acm.org/2017/register.html
+        label: Registration deadlines
     committees:
       program:
         - name: Mohammad Hajiaghayi
@@ -1320,6 +1470,14 @@ editions:
         at: 2017-04-23
       - milestone: camera-ready
         at: 2017-05-23
+      - milestone: registration
+        at: 2017-06-26
+        tier: early
+        reference: https://spaa.acm.org/2017/register.html
+      - milestone: registration
+        at: 2017-07-17
+        tier: late
+        reference: https://spaa.acm.org/2017/register.html
   2018:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1625,6 +1783,9 @@ editions:
         label: Proceedings front matter
       - type: cfp
         url: https://spaa.acm.org/spaa-2022/cfp-2022/
+      - type: source
+        url: https://spaa.acm.org/spaa-2022/registration-2022/
+        label: Registration deadlines
     committees:
       program:
         - name: I-Ting Angelina Lee
@@ -1683,6 +1844,10 @@ editions:
         at: 2022-05-09
       - milestone: camera-ready
         at: 2022-05-30
+      - milestone: registration
+        at: 2022-07-04
+        tier: early
+        reference: https://spaa.acm.org/spaa-2022/registration-2022/
   2023:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1794,6 +1959,9 @@ editions:
         label: Proceedings front matter
       - type: cfp
         url: https://spaa.acm.org/2024-call-for-papers/
+      - type: source
+        url: https://www.podc.org/podc2024/registration/
+        label: Registration deadlines
     committees:
       program:
         - name: Erez Petrank
@@ -1860,6 +2028,10 @@ editions:
         at: 2024-04-07
       - milestone: camera-ready
         at: 2024-04-28
+      - milestone: registration
+        at: 2024-05-26
+        tier: early
+        reference: https://www.podc.org/podc2024/registration/
   2025:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -2013,6 +2185,9 @@ editions:
         label: ACM proceedings article
       - type: cfp
         url: https://spaa.acm.org/2026-cfp/
+      - type: source
+        url: https://lists.seas.upenn.edu/pipermail/types-announce/2026/012502.html
+        label: Registration deadlines
     counts:
       submissions:
         by-track:
@@ -2107,6 +2282,14 @@ editions:
         at: 2026-05-15T23:59:00-12:00
       - milestone: camera-ready
         at: 2026-06-05T23:59:00-12:00
+      - milestone: registration
+        at: 2026-05-31
+        tier: regular
+        reference: https://lists.seas.upenn.edu/pipermail/types-announce/2026/012502.html
+      - milestone: submission
+        at: 2026-05-01T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://spaa.acm.org/2026-cfp/
   2027:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:

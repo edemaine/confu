@@ -26,6 +26,14 @@ editions:
       - type: source
         url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
         label: Workshop history
+      - type: source
+        url: https://www3.cs.stonybrook.edu/~skiena/vita.pdf#page=39
+        label: Organizing committee source
+    committees:
+      organizing:
+        - name: Esther M. Arkin
+        - name: Joseph S. B. Mitchell
+        - name: Steven Skiena
   1992:
     title: 2nd Annual Fall Workshop on Computational Geometry
     location: Stony Brook, New York, USA
@@ -46,6 +54,14 @@ editions:
       - type: source
         url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
         label: Workshop history
+      - type: source
+        url: https://www3.cs.stonybrook.edu/~skiena/vita.pdf#page=39
+        label: Organizing committee source
+    committees:
+      organizing:
+        - name: Esther M. Arkin
+        - name: Joseph S. B. Mitchell
+        - name: Steven Skiena
   1993:
     title: 3rd Annual Fall Workshop on Computational Geometry
     location: Stony Brook, New York, USA
@@ -67,6 +83,14 @@ editions:
       - type: source
         url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
         label: Workshop history
+      - type: source
+        url: https://www3.cs.stonybrook.edu/~skiena/vita.pdf#page=39
+        label: Organizing committee source
+    committees:
+      organizing:
+        - name: Esther M. Arkin
+        - name: Joseph S. B. Mitchell
+        - name: Steven Skiena
   1994:
     title: 4th Annual Fall Workshop on Computational Geometry
     location: Stony Brook, New York, USA
@@ -108,6 +132,14 @@ editions:
       - type: source
         url: https://www.cs.tufts.edu/r/geometry/FWCG26/history.html
         label: Workshop history
+      - type: source
+        url: https://www3.cs.stonybrook.edu/~skiena/vita.pdf#page=39
+        label: Organizing committee source
+    committees:
+      organizing:
+        - name: Esther M. Arkin
+        - name: Joseph S. B. Mitchell
+        - name: Steven Skiena
   1996:
     acronym: CGC
     title: 1st CGC Workshop on Computational Geometry
@@ -392,6 +424,9 @@ editions:
         at: 2002-10-11
       - milestone: notification
         at: 2002-10-18
+      - milestone: registration
+        at: 2002-11-07
+        reference: https://archive.dimacs.rutgers.edu/Workshops/CompGeom/
     when:
       start: 2002-11-14
       end: 2002-11-15
@@ -834,6 +869,13 @@ editions:
     links:
       - type: website
         url: http://www-cs.engr.ccny.cuny.edu/~peter/fwcg11/
+      - type: source
+        url: https://www.ccny.cuny.edu/compsci/past-news
+        label: Organizing committee source
+    committees:
+      organizing:
+        - name: Peter Brass
+          affiliation: City College of New York
   2012:
     title: 22nd Annual Fall Workshop on Computational Geometry
     deadlines:
@@ -921,6 +963,9 @@ editions:
         at: 2014-10-03T23:59:00-12:00
       - milestone: notification
         at: 2014-10-10
+      - milestone: registration
+        at: 2014-10-20
+        reference: https://web.archive.org/web/20141103124618/http://fwcg14.cse.uconn.edu/2014/08/15/call-for-papers
     when:
       start: 2014-10-31
       end: 2014-11-01
@@ -937,6 +982,25 @@ editions:
       registration:
         rates:
           - amount: "0"
+    committees:
+      program:
+        - name: Don Sheehy
+          role: chair
+          affiliation: University of Connecticut
+        - name: Jonathan Lenchner
+          affiliation: IBM T. J. Watson Research Center
+        - name: Joseph Mitchell
+          affiliation: Stony Brook University
+        - name: Elizabeth Munch
+          affiliation: SUNY Albany
+        - name: Amir Nayyeri
+          affiliation: Oregon State University
+        - name: Tom Peters
+          affiliation: University of Connecticut
+        - name: Jeff Phillips
+          affiliation: University of Utah
+        - name: Val Pinciu
+          affiliation: Southern Connecticut State University
   2015:
     title: 25th Annual Fall Workshop on Computational Geometry
     when:
@@ -1014,6 +1078,9 @@ editions:
             reason: extended
       - milestone: notification
         at: 2016-10-07
+      - milestone: registration
+        at: 2016-10-20
+        reference: https://sarielhp.org/research/CG/compgeom/msg02301.html
     when:
       start: 2016-10-27
       end: 2016-10-28
@@ -1033,6 +1100,30 @@ editions:
       registration:
         rates:
           - amount: "0"
+    committees:
+      program:
+        - name: Peter Brass
+          affiliation: CCNY
+        - name: Chao Chen
+          affiliation: Queens College
+        - name: Mayank Goswami
+          affiliation: Queens College
+        - name: Matthew P. Johnson
+          role: cochair
+          affiliation: Lehman College
+        - name: Joseph S. B. Mitchell
+          role: cochair
+          affiliation: Stony Brook University
+        - name: Elizabeth Munch
+          affiliation: University at Albany
+        - name: Jeff Phillips
+          affiliation: University of Utah
+        - name: Suneeta Ramaswami
+          affiliation: Rutgers University
+        - name: Don Sheehy
+          affiliation: University of Connecticut
+        - name: Jinhui Xu
+          affiliation: University at Buffalo
   2017:
     title: 27th Fall Workshop on Computational Geometry
     deadlines:
@@ -1051,10 +1142,35 @@ editions:
     links:
       - type: website
         url: http://www.ams.stonybrook.edu/~jsbm/fwcg-2017.html
+      - type: source
+        url: https://www.ams.stonybrook.edu/~jsbm/fwcg17/proceedings.pdf#page=1
+        label: Program committee source
     fees:
       registration:
         rates:
           - amount: "0"
+    committees:
+      program:
+        - name: Greg Aloupis
+          affiliation: Tufts University
+        - name: Peter Brass
+          affiliation: City College of New York
+        - name: William Randolph Franklin
+          affiliation: Rensselaer Polytechnic Institute
+        - name: Jie Gao
+          role: cochair
+          affiliation: Stony Brook University
+        - name: Mayank Goswami
+          affiliation: Queens College
+        - name: Matthew P. Johnson
+          affiliation: Lehman College
+        - name: Joseph S. B. Mitchell
+          role: cochair
+          affiliation: Stony Brook University
+        - name: Don Sheehy
+          affiliation: University of Connecticut
+        - name: Jinhui Xu
+          affiliation: University at Buffalo
   2018:
     title: 28th Annual Fall Workshop on Computational Geometry
     when:
@@ -1395,6 +1511,18 @@ editions:
         at: 2025-09-26
       - milestone: notification
         at: 2025-10-10
+      - milestone: camera-ready
+        at: 2025-10-20
+        deliverable: abstract
+        reference: https://www.cs.qc.cuny.edu/goswami/fwcg-2025.html
+      - milestone: submission
+        at: 2025-10-14
+        label: Funding applications
+        reference: https://www.cs.qc.cuny.edu/goswami/fwcg-2025.html
+      - milestone: notification
+        at: 2025-10-20
+        label: Funding applications
+        reference: https://www.cs.qc.cuny.edu/goswami/fwcg-2025.html
     committees:
       program:
         - name: Brittany Fasy

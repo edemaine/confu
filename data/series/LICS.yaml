@@ -1183,6 +1183,10 @@ editions:
         at: 2004-03-27
       - milestone: camera-ready
         at: 2004-04-25
+      - milestone: registration
+        at: 2004-05-31
+        tier: early
+        reference: https://lics.siglog.org/lics04/
   2005:
     when:
       start: 2005-06-26
@@ -1364,6 +1368,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://lics.siglog.org/lics07/
+      - type: source
+        url: https://july2007.ii.uni.wroc.pl/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -1427,6 +1434,10 @@ editions:
         at: 2007-03-19
       - milestone: camera-ready
         at: 2007-04-13
+      - milestone: registration
+        at: 2007-05-31
+        tier: early
+        reference: https://july2007.ii.uni.wroc.pl/registration.html
   2008:
     when:
       start: 2008-06-24
@@ -1517,6 +1528,14 @@ editions:
         at: 2008-03-10
       - milestone: camera-ready
         at: 2008-04-07
+      - milestone: registration
+        at: 2008-06-01
+        tier: early
+        reference: https://lics.siglog.org/lics08/
+      - milestone: registration
+        at: 2008-06-10
+        tier: late
+        reference: https://lics.siglog.org/lics08/
   2009:
     when:
       start: 2009-08-11
@@ -1607,6 +1626,10 @@ editions:
         at: 2009-03-19
       - milestone: camera-ready
         at: 2009-05-25
+      - milestone: registration
+        at: 2009-07-26
+        tier: early
+        reference: https://lics.siglog.org/lics09/
   2010:
     when:
       start: 2010-07-11
@@ -1702,6 +1725,14 @@ editions:
         previous:
           - at: 2010-04-29
             reason: rescheduled
+      - milestone: registration
+        at: 2010-05-17
+        tier: early
+        reference: https://lics.siglog.org/lics10/
+      - milestone: registration
+        at: 2010-06-30
+        tier: regular
+        reference: https://lics.siglog.org/lics10/
   2011:
     when:
       start: 2011-06-21
@@ -1792,6 +1823,18 @@ editions:
         at: 2011-03-07
       - milestone: camera-ready
         at: 2011-04-04
+      - milestone: registration
+        at: 2011-05-31
+        tier: early
+        reference: https://lics.siglog.org/lics11/
+      - milestone: registration
+        at: 2011-06-21
+        tier: regular
+        reference: https://lics.siglog.org/lics11/
+      - milestone: registration
+        at: 2011-06-14
+        label: Online registration
+        reference: https://lics.siglog.org/lics11/
   2012:
     when:
       start: 2012-06-25
@@ -2136,6 +2179,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://lics.siglog.org/lics15/
+      - type: source
+        url: https://www.kurims.kyoto-u.ac.jp/icalp-lics2015/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2221,6 +2267,10 @@ editions:
         at: 2015-03-30
       - milestone: camera-ready
         at: 2015-04-27
+      - milestone: registration
+        at: 2015-06-12
+        tier: early
+        reference: https://www.kurims.kyoto-u.ac.jp/icalp-lics2015/registration.html
   2016:
     when:
       start: 2016-07-05
@@ -2543,6 +2593,10 @@ editions:
         at: 2018-03-31
       - milestone: camera-ready
         at: 2018-05-01
+      - milestone: registration
+        at: 2018-06-06
+        tier: early
+        reference: https://lics.siglog.org/lics18/cfp.php
   2019:
     when:
       start: 2019-06-24
@@ -2562,6 +2616,9 @@ editions:
         url: https://lics.siglog.org/lics20/bm/2-PC-Chair-Report.pdf
       - type: cfp
         url: https://lics.siglog.org/lics19/cfp.php
+      - type: source
+        url: https://lics.siglog.org/lics19/
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2644,6 +2701,17 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2019-03-29
+      - milestone: submission
+        at: 2019-03-08T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://lics.siglog.org/lics19/cfp.php
+      - milestone: registration
+        at: 2019-04-29
+        tier: early
+        reference: https://lics.siglog.org/lics19/
+        previous:
+          - at: 2019-04-22
+            reason: extended
   2020:
     when:
       start: 2020-07-08
@@ -2753,6 +2821,10 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2020-04-10
+      - milestone: submission
+        at: 2020-03-20T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://lics.siglog.org/lics20/cfp.php
   2021:
     when:
       start: 2021-06-29
@@ -2860,6 +2932,11 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2021-03-31
+      - milestone: submission
+        at: 2021-03-14
+        status: tentative
+        deliverable: rebuttal
+        reference: https://lics.siglog.org/lics21/
   2022:
     when:
       start: 2022-08-02
@@ -2985,6 +3062,9 @@ editions:
         label: Proceedings foreword
       - type: cfp
         url: https://lics.siglog.org/lics23/cfp.php
+      - type: source
+        url: https://lics.siglog.org/lics23/registration.php
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -3072,6 +3152,14 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2023-04-05
+      - milestone: registration
+        at: 2023-06-09
+        tier: regular
+        reference: https://lics.siglog.org/lics23/registration.php
+      - milestone: submission
+        at: 2023-03-19T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://lics.siglog.org/lics23/cfp.php
   2024:
     when:
       start: 2024-07-08
@@ -3186,6 +3274,10 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2024-04-15
+      - milestone: submission
+        at: 2024-03-23T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://lics.siglog.org/lics24/cfp.php
   2025:
     when:
       start: 2025-06-23
@@ -3205,6 +3297,9 @@ editions:
         label: Proceedings foreword
       - type: cfp
         url: https://lics.siglog.org/lics25/cfp.php
+      - type: source
+        url: https://lics.siglog.org/lics25/
+        label: Organizing committee source
     counts:
       submissions:
         overall:
@@ -3292,6 +3387,10 @@ editions:
           affiliation: Chiba University
         - name: Nikos Tzevelekos
           affiliation: Queen Mary University of London
+      organizing:
+        - name: Frank Stephan
+          affiliation: National University of Singapore
+        - name: Luke Ong
     deadlines:
       - milestone: submission
         at: 2025-01-16
@@ -3301,6 +3400,14 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2025-04-08
+      - milestone: registration
+        at: 2025-05-01T23:59:00+08:00
+        tier: early
+        reference: https://lics.siglog.org/lics25/
+      - milestone: submission
+        at: 2025-03-20T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://lics.siglog.org/lics25/cfp.php
   2026:
     when:
       start: 2026-07-20
@@ -3320,6 +3427,9 @@ editions:
         url: https://doi.org/10.4230/LIPIcs.LICS.2026.0
       - type: cfp
         url: https://lics.siglog.org/lics26/cfp.php
+      - type: source
+        url: https://www.floc26.org/registration
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -3452,6 +3562,18 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2026-04-16
+      - milestone: registration
+        at: 2026-05-15
+        tier: early
+        reference: https://www.floc26.org/registration
+      - milestone: registration
+        at: 2026-07-13
+        tier: late
+        reference: https://www.floc26.org/registration
+      - milestone: submission
+        at: 2026-03-29T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://lics.siglog.org/lics26/cfp.php
   2027:
     when:
       start: 2027-06-21
@@ -3466,6 +3588,10 @@ editions:
         at: 2027-01-21T23:59:00-12:00
       - milestone: notification
         at: 2027-04-15
+      - milestone: submission
+        at: 2027-03-28T23:59:00-12:00
+        deliverable: rebuttal
+        reference: https://lics.siglog.org/lics27/cfp.php
     links:
       - type: website
         url: https://lics.siglog.org/lics27/
