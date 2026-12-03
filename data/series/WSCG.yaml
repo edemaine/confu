@@ -17,10 +17,20 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/wscg1992/wscg92.htm
         label: Conference record
+      - type: source
+        url: http://wscg.zcu.cz/wscg1992/papers92/Preface_92.pdf#page=2
+        label: Conference statistics
     title: Winter School of Computer Graphics 1992
     committees:
       organizing:
         - name: Václav Skala
+    counts:
+      registrations:
+        total: 46
+      submissions:
+        breakdown:
+          - label: Contributions listed in the proceedings archive
+            count: 16
   1994:
     location: Plzeň, Czech Republic
     when:
@@ -49,10 +59,42 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/wscg1995/wscg95.htm
         label: Conference record
+      - type: source
+        url: http://wscg.zcu.cz/wscg1995/papers95/IPC.pdf#page=1
+        label: Program committee roster
+      - type: source
+        url: http://wscg.zcu.cz/wscg1995/papers95/IPC.pdf#page=2
+        label: Conference statistics
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
         - name: Václav Skala
+          role: co-chair
+        - name: Harold P. Santo
+          role: co-chair
+      program:
+        - name: Václav Skala
+        - name: Harold P. Santo
+        - name: B. Barsky
+        - name: A. Chalmers
+        - name: G. Clapsworthy
+        - name: S. Cunningham
+        - name: J. Day
+        - name: D. Fellner
+        - name: E. Gröller
+        - name: L. Kjelldahl
+        - name: S. Klimenko
+        - name: A. Middleditch
+        - name: V. Mockrzycki
+        - name: D. Paddon
+        - name: H. P. Seidel
+        - name: F. Sillion
+        - name: Nadia Magnenat-Thalmann
+        - name: P. Willis
+    counts:
+      submissions:
+        notes:
+          - The conference chair reported that nearly 50 papers were selected.
   1996:
     location: Plzeň, Czech Republic
     when:
@@ -333,7 +375,12 @@ editions:
     title: 11th International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     deadlines:
       - milestone: submission
-        at: 2002-10-10
+        at: 2002-10-25
+        deliverable: paper
+        reference: https://www.infovis.org/archives/list/infovis%40infovis.org/latest?page=255
+        previous:
+          - at: 2002-10-10
+            reason: extended
     when:
       start: 2003-02-03
       end: 2003-02-07
@@ -347,6 +394,14 @@ editions:
       - type: source
         url: http://wscg.zcu.cz/wscg2003/
         label: Conference program
+      - type: source
+        url: http://wscg.zcu.cz/wscg2003/IPC_2003.pdf
+        label: Program committee roster
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg00659.html
+        label: Program co-chairs
+      - type: cfp
+        url: https://www.infovis.org/archives/list/infovis%40infovis.org/latest?page=255
     counts:
       submissions:
         overall:
@@ -357,8 +412,84 @@ editions:
       organizing:
         - name: Václav Skala
       program:
+        - name: Dirk Bartz
+          role: co-chair
         - name: Václav Skala
-          role: chair
+          role: co-chair
+        - name: Chandrajit Bajaj
+        - name: Ewert Bengtsson
+        - name: Kadi Bouatouch
+        - name: Philippe Bekaert
+        - name: Bedrich Benes
+        - name: Monica Bordegoni
+        - name: Pere Brunet
+        - name: Guido Brunnett
+        - name: Daniel Cohen-Or
+        - name: Sabine Coquillart
+        - name: Victor Debelov
+        - name: José Encarnação
+        - name: Dieter Fellner
+        - name: Leila De Floriani
+        - name: Giovanni Gallo
+        - name: Marina L. Gavrilova
+        - name: Craig Gotsman
+        - name: Eduard Gröller
+        - name: Jörg Haber
+        - name: Helwig Hauser
+        - name: Wolfgang Heidrich
+        - name: Gabor T. Herman
+        - name: Hwan-Gue Cho
+        - name: Min Chen
+        - name: Yiorgos Chrysanthou
+        - name: Andrés Iglesias
+        - name: Erik Jansen
+        - name: Henrik W. Jensen
+        - name: Ioannis Kakadiaris
+        - name: Hyeong-Seok Ko
+        - name: Leif Kobbelt
+        - name: Franz Leberl
+        - name: Tomas A. Möller
+        - name: Laura Moltedo
+        - name: Fionn Murtagh
+        - name: Heinrich Müller
+        - name: Victor Ostromoukhov
+        - name: Carol O’Sullivan
+        - name: Alexander Pasko
+        - name: Francisco Perales
+        - name: Bernard Péroche
+        - name: Frits Post
+        - name: Helmut Pottmann
+        - name: Michael J. Pratt
+        - name: Przemysław Rokita
+        - name: Jarek Rossignac
+        - name: Isaac Rudomin
+        - name: Muhammad Sarfraz
+        - name: Mateu Sbert
+        - name: Nan Schaller
+        - name: Heidrun Schumann
+        - name: Roberto Scopigno
+        - name: Hans-Peter Seidel
+        - name: Stefan Seipel
+        - name: Pavel Slavík
+        - name: Philipp Slusallek
+        - name: Jiří Sochor
+        - name: Michela Spagnuolo
+        - name: Wolfgang Stürzlinger
+        - name: Hiromasa Suzuki
+        - name: László Szirmay-Kalos
+        - name: Gabriel Taubin
+        - name: Nadia Magnenat-Thalmann
+        - name: José C. Teixeira
+        - name: Matthias Teschner
+        - name: Alade Tokuta
+        - name: Juan Carlos Torres
+        - name: Petri Vuorimaa
+        - name: Philip Willis
+        - name: Enhua Wu
+        - name: Shin-Ting Wu
+        - name: Charles Wüthrich
+        - name: Jiří Žára
+        - name: Zhigeng Pan
   2004:
     title: 12th International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     deadlines:

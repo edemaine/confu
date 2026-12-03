@@ -122,9 +122,72 @@ editions:
       - type: website
         url: https://ercim-news.ercim.eu/images/stories/01-18/ERCIM_NEWS_05.pdf
         label: Conference dates
+      - type: source
+        url: https://usenet.trashworldnews.com/?thread=458847
+        label: Program committee roster
     when:
       start: 1990-09-03
       end: 1990-09-07
+    committees:
+      program:
+        - name: David Duce
+          role: co-chair
+        - name: Carlo Vandoni
+          role: co-chair
+        - name: C. Binot
+        - name: W. Boehm
+        - name: P. Bono
+        - name: K. Brodlie
+        - name: P. Brunet
+        - name: S. Coquillart
+        - name: L. Dreschler-Fischer
+        - name: A. Ducrot
+        - name: P. Egloff
+        - name: J. Encarnação
+        - name: B. Falcidieno
+        - name: A. Gagalowicz
+        - name: R. Gnatz
+        - name: M. Gomes
+        - name: P. ten Hagen
+        - name: W. Hansmann
+        - name: R. Hersch
+        - name: F. Hopgood
+        - name: R. Hubbold
+        - name: E. Jansen
+        - name: M. Jern
+        - name: K. Kansy
+        - name: M. Kocher
+        - name: C. Pellegrini
+        - name: F. Post
+        - name: J. Prior
+        - name: W. Purgathofer
+        - name: W. Strasser
+        - name: P. Stucki
+    deadlines:
+      - milestone: submission
+        at: 1989-07-15
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://usenet.trashworldnews.com/?thread=458847
+      - milestone: submission
+        at: 1989-07-15
+        deliverable: proposal
+        label: State-of-the-art reports
+        reference: https://usenet.trashworldnews.com/?thread=458847
+      - milestone: submission
+        at: 1989-11-15
+        deliverable: paper
+        reference: https://usenet.trashworldnews.com/?thread=458847
+      - milestone: notification
+        at: 1990-01-31
+        reference: https://usenet.trashworldnews.com/?thread=458847
+      - milestone: camera-ready
+        at: 1990-03-31
+        reference: https://usenet.trashworldnews.com/?thread=458847
+      - milestone: submission
+        at: 1990-06-15
+        label: Video, film, and slide competitions
+        reference: https://usenet.trashworldnews.com/?thread=458847
   1991:
     location: Vienna, Austria
     links:
@@ -135,6 +198,8 @@ editions:
         label: Conference dates
       - type: cfp
         url: https://netlib.org/na-digest-html/90/v90n36.html
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=455416
     when:
       start: 1991-09-02
       end: 1991-09-06
@@ -147,6 +212,19 @@ editions:
         at: 1991-06-01
         deliverable: poster
         reference: https://netlib.org/na-digest-html/90/v90n36.html
+      - milestone: submission
+        at: 1990-12-10
+        deliverable: proposal
+        label: State-of-the-art reports
+        reference: https://usenet.trashworldnews.com/?thread=455416
+      - milestone: submission
+        at: 1990-12-10
+        label: European Community R&D program
+        reference: https://usenet.trashworldnews.com/?thread=455416
+      - milestone: submission
+        at: 1991-06-01
+        label: Video, film, and slide competitions
+        reference: https://usenet.trashworldnews.com/?thread=455416
   1992:
     location: Cambridge, England, UK
     links:
@@ -421,6 +499,14 @@ editions:
         url: http://www.ics.forth.gr/eg2008
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/264
+      - type: source
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/2/
+        label: Registration deadlines
+    deadlines:
+      - milestone: registration
+        at: 2008-02-27
+        tier: early
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/2/
   2009:
     location: Munich, Germany
     when:
@@ -429,6 +515,62 @@ editions:
     links:
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/269
+      - type: source
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/7/
+        label: Program chairs
+      - type: source
+        url: https://diglib.eg.org/server/api/core/bitstreams/8bd99ae3-3818-476a-b030-ee0633d0ec41/content#page=5
+        label: Conference statistics
+    committees:
+      program:
+        - name: Marc Stamminger
+          role: co-chair
+        - name: Philip Dutré
+          role: co-chair
+    counts:
+      submissions:
+        by-track:
+          Short papers:
+            submitted: 62
+            accepted: 24
+    deadlines:
+      - milestone: submission-registration
+        at: 2008-09-25
+        deliverable: abstract
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/7/
+      - milestone: submission
+        at: 2008-09-30
+        deliverable: paper
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/7/
+      - milestone: submission
+        at: 2008-10-03
+        deliverable: proposal
+        label: State-of-the-art reports
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/7/
+      - milestone: submission
+        at: 2008-10-03
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/7/
+      - milestone: submission
+        at: 2008-12-10
+        deliverable: paper
+        label: Short papers
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/7/
+      - milestone: submission
+        at: 2008-12-10
+        deliverable: paper
+        label: Education papers
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/7/
+      - milestone: submission
+        at: 2008-12-10
+        deliverable: paper
+        label: Areas papers
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/7/
+      - milestone: submission
+        at: 2008-12-10
+        label: Medical Prize
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2008/7/
   2010:
     location: Norrköping, Sweden
     when:
@@ -437,6 +579,53 @@ editions:
     links:
       - type: proceedings
         url: https://diglib.eg.org/handle/10.2312/277
+      - type: source
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
+        label: Program chairs
+    committees:
+      program:
+        - name: Tomas Akenine-Möller
+          role: co-chair
+        - name: Matthias Zwicker
+          role: co-chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2009-09-25
+        deliverable: abstract
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
+      - milestone: submission
+        at: 2009-10-02
+        deliverable: paper
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
+      - milestone: submission
+        at: 2009-10-09
+        deliverable: proposal
+        label: State-of-the-art reports
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
+      - milestone: submission
+        at: 2009-10-09
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
+      - milestone: submission
+        at: 2009-12-11
+        deliverable: paper
+        label: Short papers
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
+      - milestone: submission
+        at: 2009-12-11
+        deliverable: paper
+        label: Education papers
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
+      - milestone: submission
+        at: 2009-12-11
+        deliverable: paper
+        label: Areas papers
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
+      - milestone: submission
+        at: 2010-02-05
+        deliverable: poster
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
   2011:
     location: Llandudno, Wales, UK
     when:
@@ -556,6 +745,11 @@ editions:
       - type: source
         url: https://eg2014.unistra.fr/html/submitters/important_dates.html
         label: Registration deadlines
+      - type: source
+        url: https://eg2014.unistra.fr/html/organization/ipc.html
+        label: Program committee roster
+      - type: cfp
+        url: https://eg2014.unistra.fr/html/submitters/for_submitters.html
     deadlines:
       - milestone: submission-registration
         at: 2013-09-20T23:59:00Z
@@ -582,6 +776,125 @@ editions:
         at: 2014-04-02
         tier: regular
         reference: https://eg2014.unistra.fr/html/submitters/important_dates.html
+      - milestone: submission
+        at: 2013-10-06
+        deliverable: proposal
+        label: State-of-the-art reports
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+      - milestone: notification
+        at: 2013-12-04
+        label: State-of-the-art reports
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+      - milestone: submission
+        at: 2013-10-30
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+      - milestone: notification
+        at: 2013-11-27
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+      - milestone: submission
+        at: 2013-12-06
+        deliverable: paper
+        label: Short papers
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+      - milestone: notification
+        at: 2014-01-29
+        label: Short papers
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+      - milestone: submission
+        at: 2014-01-03
+        deliverable: paper
+        label: Education papers
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+      - milestone: notification
+        at: 2014-01-29
+        label: Education papers
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+      - milestone: submission
+        at: 2014-02-07
+        deliverable: poster
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+      - milestone: notification
+        at: 2014-03-07
+        deliverable: poster
+        reference: https://eg2014.unistra.fr/html/submitters/for_submitters.html
+    committees:
+      program:
+        - name: Jan Kautz
+          role: co-chair
+        - name: Bruno Lévy
+          role: co-chair
+        - name: Marc Alexa
+        - name: Daniel Aliaga
+        - name: Kavita Bala
+        - name: Bedrich Benes
+        - name: Mirela Ben-Chen
+        - name: Florence Bertails-Descoubes
+        - name: Adrien Bousseau
+        - name: Michael Bronstein
+        - name: Pere Brunet
+        - name: Paolo Cignoni
+        - name: Stelian Coros
+        - name: Carsten Dachsbacher
+        - name: Michael Doggett
+        - name: David Ebert
+        - name: Gael Guennebaud
+        - name: Michael Guthe
+        - name: Diego Gutierrez
+        - name: Stefanie Hahmann
+        - name: Hugues Hoppe
+        - name: Alexander Sorkine-Hornung
+        - name: Matthias Hullin
+        - name: Shi-Min Hu
+        - name: Wojciech Jarosz
+        - name: Joaquim Jorge
+        - name: Misha Kazhdan
+        - name: Taku Komura
+        - name: Johannes Kopf
+        - name: Paul Kry
+        - name: Ares Lagae
+        - name: Sylvain Lefebvre
+        - name: Hendrik Lensch
+        - name: Hao Li
+        - name: Ligang Liu
+        - name: Charles Loop
+        - name: Rafal Mantiuk
+        - name: Ralph Martin
+        - name: Ann McNamara
+        - name: Andrew Nealen
+        - name: Derek Nowrouzezahrai
+        - name: Makoto Okabe
+        - name: Victor Ostromoukhov
+        - name: Renato Pajarola
+        - name: Mathias Paulin
+        - name: Fabio Pellacini
+        - name: Nicolas Ray
+        - name: Tobias Ritschel
+        - name: Timo Ropinski
+        - name: Mateu Sbert
+        - name: Scott Schaefer
+        - name: Roberto Scopigno
+        - name: Alla Sheffer
+        - name: Cyril Soler
+        - name: Olga Sorkine-Hornung
+        - name: Kartic Subr
+        - name: Matthias Teschner
+        - name: Daniel Thalmann
+        - name: Charlie Wang
+        - name: Wenping Wang
+        - name: Daniel Weiskopf
+        - name: Rudiger Westermann
+        - name: Tim Weyrich
+        - name: Peter Wonka
+        - name: Tong Xin
+        - name: Rhaleb Zayer
+        - name: Eugene Zhang
+        - name: Hao-Richard Zhang
+        - name: Kun Zhou
+        - name: Matthias Zwicker
   2015:
     location: Zurich, Switzerland
     when:
@@ -639,6 +952,17 @@ editions:
       - type: cfp
         url: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
         label: Important dates
+      - type: source
+        url: https://gpcg.pt/eurographics2016/international-program-commitee/index.htm
+        label: Program committee roster
+      - type: source
+        url: https://gpcg.pt/eurographics2016/local-organizing-commitee/index.htm
+        label: Program chairs
+      - type: source
+        url: https://onlinelibrary.wiley.com/doi/10.1111/cgf.12854
+        label: Conference statistics
+      - type: cfp
+        url: https://gpcg.pt/eurographics2016/full-papers/index.htm
     deadlines:
       - milestone: submission-registration
         at: 2015-09-18T23:59:59Z
@@ -670,6 +994,195 @@ editions:
         at: 2016-03-11
         deliverable: poster
         reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: submission
+        at: 2015-09-11T23:59:59Z
+        deliverable: proposal
+        label: State-of-the-art reports
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: notification
+        at: 2016-01-08
+        label: State-of-the-art reports
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: submission
+        at: 2015-10-23T23:59:59Z
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: notification
+        at: 2015-12-04
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: submission
+        at: 2016-01-15T23:59:59Z
+        deliverable: paper
+        label: Education papers
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: notification
+        at: 2016-02-12
+        label: Education papers
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: submission
+        at: 2015-09-15T23:59:59Z
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: notification
+        at: 2015-09-30
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: submission
+        at: 2016-02-12T23:59:59Z
+        label: Student volunteer applications
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: notification
+        at: 2016-02-26
+        label: Student volunteer applications
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: submission
+        at: 2016-02-26T23:59:59Z
+        deliverable: proposal
+        label: Industrial presentations and exhibition
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: notification
+        at: 2016-03-11
+        label: Industrial presentations and exhibition
+        reference: https://gpcg.pt/eurographics2016/important-dates/index-1.htm
+      - milestone: notification
+        at: 2015-11-13
+        label: Reviews available
+        reference: https://gpcg.pt/eurographics2016/full-papers/index.htm
+      - milestone: submission
+        at: 2015-11-18
+        deliverable: rebuttal
+        label: Full papers rebuttal
+        reference: https://gpcg.pt/eurographics2016/full-papers/index.htm
+      - milestone: submission
+        at: 2015-12-31
+        deliverable: revision
+        label: Revised full papers
+        reference: https://gpcg.pt/eurographics2016/full-papers/index.htm
+      - milestone: notification
+        at: 2016-01-15
+        label: Final decision
+        reference: https://gpcg.pt/eurographics2016/full-papers/index.htm
+      - milestone: camera-ready
+        at: 2016-01-31
+        reference: https://gpcg.pt/eurographics2016/full-papers/index.htm
+    committees:
+      program:
+        - name: Joaquim Jorge
+          role: co-chair
+        - name: Ming C. Lin
+          role: co-chair
+        - name: Abel Gomes
+        - name: Marc Stamminger
+        - name: Aditi Majumder
+        - name: Marco Tarini
+        - name: Andreas Kolb
+        - name: Marie-Paule Cani
+        - name: Andrew Nealen
+        - name: Mario Botsch
+        - name: António Coelho
+        - name: Matthias Zwicker
+        - name: Ariel Shamir
+        - name: Matthias Teschner
+        - name: Beatriz Santos
+        - name: Michael Brown
+        - name: Bernd Bickel
+        - name: Michael Doggett
+        - name: Carol O’Sullivan
+        - name: Michael Wand
+        - name: Celine Loscos
+        - name: Michela Spagnuolo
+        - name: Charlie Wang
+        - name: Miguel Otaduy
+        - name: Christopher Batty
+        - name: Min Tang
+        - name: Claudio Silva
+        - name: Ming Lin
+        - name: Daniel Aliaga
+        - name: Niloy Mitra
+        - name: Daniel Thalmann
+        - name: Nils Thuerey
+        - name: Daniel Cohen-Or
+        - name: Oliver Staadt
+        - name: Daniele Panozzo
+        - name: Pascal Barla
+        - name: Denis Zorin
+        - name: Paul Kry
+        - name: Diego Gutierrez
+        - name: Peter Hall
+        - name: Elmar Eisemann
+        - name: Philipp Slusallek
+        - name: Enhua Wu
+        - name: Pierre Alliez
+        - name: Enrico Gobbetti
+        - name: Pierre Poulin
+        - name: Eric Galin
+        - name: Rafal Mantiuk
+        - name: Erik Reinhard
+        - name: Renato Pajarola
+        - name: Eugene Zhang
+        - name: Roberto Scopigno
+        - name: Faramarz Samavati
+        - name: Ronan Boulic
+        - name: Giuseppe Patanè
+        - name: Ryan Schmidt
+        - name: Hao Li
+        - name: Seungyong Lee
+        - name: Hao (Richard)  Zhang
+        - name: Shi-Min Hu
+        - name: Hendrik Lensch
+        - name: Stefan Bruckner
+        - name: Holly Rushmeier
+        - name: Stefanie Hahmann
+        - name: Hongbo Fu
+        - name: Stelian Coros
+        - name: Hui Huang
+        - name: Sylvain Paris
+        - name: Hujun Bao
+        - name: Taku Komura
+        - name: Issei Fujishiro
+        - name: Tamy Boubekeur
+        - name: Jessica Hodgins
+        - name: Tao Ju
+        - name: Jiri Bittner
+        - name: Theodore Kim
+        - name: João Pereira
+        - name: Timo Ropinski
+        - name: Johannes Kopf
+        - name: Tobias Ritschel
+        - name: Karol Myszkowski
+        - name: Torsten Möller
+        - name: Ken Museth
+        - name: Verónica Orvalho
+        - name: Leif Kobbelt
+        - name: Vlastimil Havran
+        - name: Leila De Floriani
+        - name: Wenping Wang
+        - name: Li-Yi Wei
+        - name: Wojciech Jarosz
+        - name: Ligang Liu
+        - name: Yaron Lipman
+        - name: Loic Barthe
+        - name: Yiorgos Chrysanthou
+        - name: Luís Santos
+        - name: Yizhou Yu
+        - name: Manuel M. Oliveira
+        - name: Yotam Gingold
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 161
+            accepted: 48
+        breakdown:
+          - label: Full-paper abstracts received
+            count: 250
+          - label: Papers recommended for fast-track journal review
+            count: 22
   2017:
     location: Lyon, France
     when:
@@ -881,6 +1394,8 @@ editions:
       - type: source
         url: https://diglib.eg.org/server/api/core/bitstreams/effed5af-bc93-4f78-9303-4424716ffcc7/content
         label: Full papers proceedings front matter
+      - type: cfp
+        url: https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2017/001197.html
     committees:
       program:
         - name: Diego Gutierrez
@@ -1031,6 +1546,16 @@ editions:
           affiliation: Simon Fraser University, Canada
         - name: Kun Zhou
           affiliation: Zhejiang University, China
+    deadlines:
+      - milestone: submission
+        at: 2018-01-12T23:59:00Z
+        deliverable: paper
+        label: Education papers
+        reference: https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2017/001197.html
+      - milestone: notification
+        at: 2018-02-09
+        label: Education papers
+        reference: https://listserv.uni-tuebingen.de/pipermail/ieee_vis/2017/001197.html
   2019:
     location: Genoa, Italy
     when:
@@ -1042,6 +1567,10 @@ editions:
       - type: source
         url: https://diglib.eg.org/server/api/core/bitstreams/e5707f47-175e-4e80-80bf-bae97e05824c/content
         label: Full papers proceedings front matter
+      - type: cfp
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2018/12/
+      - type: cfp
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/thread/MACPCCEZ3KJ5M37ZWB4RVWATJRZW234F/
     committees:
       program:
         - name: Pierre Alliez
@@ -1168,6 +1697,17 @@ editions:
           affiliation: Simon Fraser University, Canada
         - name: Shuang Zhao
           affiliation: UC Irvine, USA
+    deadlines:
+      - milestone: submission
+        at: 2018-12-21
+        deliverable: paper
+        label: Short papers
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2018/12/
+      - milestone: submission
+        at: 2019-01-14
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/thread/MACPCCEZ3KJ5M37ZWB4RVWATJRZW234F/
   2020:
     location: Online
     when:

@@ -41,6 +41,25 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iv/iv1999.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://www.collegeart.org/pdf/caa-news-print-archive/caa-news-01-99.pdf#page=11
+      - type: cfp
+        url: https://www.jstage.jst.go.jp/article/jvrsj/4/1/4_Contents/_pdf#page=1
+      - type: cfp
+        url: https://www.dlib.org/dlib/february99/02clips.html
+    deadlines:
+      - milestone: submission
+        at: 1999-04-01
+        label: Digital Art symposium
+        reference: https://www.collegeart.org/pdf/caa-news-print-archive/caa-news-01-99.pdf#page=11
+      - milestone: submission
+        at: 1999-04-15
+        deliverable: paper
+        reference: https://www.jstage.jst.go.jp/article/jvrsj/4/1/4_Contents/_pdf#page=1
+      - milestone: submission
+        at: 1999-05-10
+        label: Panels, workshops, videos, and other contributions
+        reference: https://www.dlib.org/dlib/february99/02clips.html
   2000:
     when:
       start: 2000-07-19
@@ -620,7 +639,57 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://www.graphicslink.co.uk/IV2019/
+      - type: source
+        url: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+        label: Important dates
     title: 23rd International Conference on Information Visualisation — Part I
+    deadlines:
+      - milestone: submission
+        at: 2019-01-19
+        deliverable: proposal
+        label: Symposium proposals
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: submission
+        at: 2019-03-01
+        label: Digital Art Gallery
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: submission
+        at: 2019-04-01
+        deliverable: paper
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: submission
+        at: 2019-04-01
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: camera-ready
+        at: 2019-05-30
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: registration
+        at: 2019-05-30
+        tier: early
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: submission
+        at: 2019-05-30
+        label: Computer animation
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: submission
+        at: 2019-05-30
+        deliverable: poster
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: submission
+        at: 2019-05-30
+        deliverable: abstract
+        label: Doctoral Research Workshop
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: registration
+        at: 2019-06-01
+        label: Tutorial registration
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
+      - milestone: registration
+        at: 2019-06-15
+        label: Pre-registration
+        reference: https://www.graphicslink.co.uk/IV2019/iv.csites.fct.unl.pt/fr/call-for-papers/important-dates/index.html
   2020:
     when:
       start: 2020-09-07
@@ -823,6 +892,8 @@ editions:
       - type: source
         url: https://iv.csites.fct.unl.pt/iv2023/iv.csites.fct.unl.pt/fi/call-for-papers/important-dates/index.html
         label: Important dates
+      - type: cfp
+        url: https://itp.nyu.edu/opportunities/2023/01/20/call-cfp-d-art-iv-2023/
     deadlines:
       - milestone: submission
         at: 2023-02-01
@@ -833,6 +904,9 @@ editions:
         at: 2023-03-15
         label: Digital Art Gallery
         reference: https://iv.csites.fct.unl.pt/iv2023/iv.csites.fct.unl.pt/fi/call-for-papers/important-dates/index.html
+        previous:
+          - at: 2023-02-15
+            reason: extended
       - milestone: submission
         at: 2023-04-30
         deliverable: paper
@@ -878,6 +952,13 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://www.graphicslink.co.uk/IV2024/
+      - type: cfp
+        url: https://vis.h-da.de/en/2024/call-for-papers-international-information-visualisation-conference-iv-2024/
+    deadlines:
+      - milestone: submission
+        at: 2024-04-01
+        deliverable: proposal
+        reference: https://vis.h-da.de/en/2024/call-for-papers-international-information-visualisation-conference-iv-2024/
   2025:
     when:
       start: 2025-08-05
@@ -894,6 +975,9 @@ editions:
       - type: source
         url: https://iv.csites.fct.unl.pt/iv2025/iv.csites.fct.unl.pt/de/call-for-papers/important-dates/index.html
         label: Important dates
+      - type: source
+        url: https://www.fbi.h-da.de/fileadmin/user_upload/fachbereich-informatik/Main_Menu/Aktuelles/Neuigkeiten/Archiv/2025/VIS_2025-AI_EUt.pdf
+        label: Organizing committee
     deadlines:
       - milestone: submission
         at: 2025-02-01
@@ -936,6 +1020,12 @@ editions:
         at: 2025-07-20
         label: Advance registration
         reference: https://iv.csites.fct.unl.pt/iv2025/iv.csites.fct.unl.pt/de/call-for-papers/important-dates/index.html
+    committees:
+      organizing:
+        - name: Ebad Banissi
+          role: co-chair
+        - name: Kawa Nazemi
+          role: co-chair
   2026:
     when:
       start: 2026-07-28
@@ -982,4 +1072,44 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iv/iv2019-2.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://archive.austms.org.au/Publ/Gazette/2019/Mar19/46%281%29Web.pdf#page=71
+      - type: cfp
+        url: https://graphicslink.co.uk/IV2019/IV2019_VDSML.pdf#page=1
     title: 23rd International Conference on Information Visualisation — Part II
+    deadlines:
+      - milestone: submission
+        at: 2019-03-01
+        deliverable: paper
+        reference: https://archive.austms.org.au/Publ/Gazette/2019/Mar19/46%281%29Web.pdf#page=71
+      - milestone: submission
+        at: 2019-03-01
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://archive.austms.org.au/Publ/Gazette/2019/Mar19/46%281%29Web.pdf#page=71
+      - milestone: camera-ready
+        at: 2019-05-20
+        reference: https://archive.austms.org.au/Publ/Gazette/2019/Mar19/46%281%29Web.pdf#page=71
+      - milestone: registration
+        at: 2019-05-20
+        tier: early
+        reference: https://archive.austms.org.au/Publ/Gazette/2019/Mar19/46%281%29Web.pdf#page=71
+      - milestone: submission
+        at: 2019-04-01
+        deliverable: paper
+        label: Visualization in Data Science and Machine Learning symposium
+        reference: https://graphicslink.co.uk/IV2019/IV2019_VDSML.pdf#page=1
+      - milestone: submission
+        at: 2019-04-01
+        deliverable: proposal
+        label: Visualization in Data Science and Machine Learning symposium tutorials
+        reference: https://graphicslink.co.uk/IV2019/IV2019_VDSML.pdf#page=1
+      - milestone: camera-ready
+        at: 2019-05-20
+        label: Visualization in Data Science and Machine Learning symposium
+        reference: https://graphicslink.co.uk/IV2019/IV2019_VDSML.pdf#page=1
+      - milestone: registration
+        at: 2019-05-20
+        tier: early
+        label: Visualization in Data Science and Machine Learning symposium
+        reference: https://graphicslink.co.uk/IV2019/IV2019_VDSML.pdf#page=1

@@ -20,6 +20,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip1994.html
         label: Proceedings catalog
+      - type: program
+        url: https://conferences.visionbib.com/1994/icip-info.html
+        label: Conference registration form
+    deadlines:
+      - milestone: registration
+        at: 1994-10-10
+        tier: early
+        reference: https://conferences.visionbib.com/1994/icip-info.html
   1995:
     when:
       start: 1995-10-23
@@ -31,6 +39,34 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip1995.html
         label: Proceedings catalog
+      - type: program
+        url: https://conferences.visionbib.com/1995/icip-10-95-register.html
+        label: Advance registration form
+      - type: source
+        url: https://conferences.visionbib.com/1995/icip-10-95-call.html
+        label: Program chairs
+    committees:
+      program:
+        - name: Rama Chellappa
+          role: chair
+      organizing:
+        - name: Bede Liu
+          role: chair
+    deadlines:
+      - milestone: submission
+        at: 1995-02-01
+        deliverable: abstract
+        reference: https://conferences.visionbib.com/1995/icip-10-95-call.html
+      - milestone: notification
+        at: 1995-04-24
+        reference: https://conferences.visionbib.com/1995/icip-10-95-call.html
+      - milestone: camera-ready
+        at: 1995-06-15
+        reference: https://conferences.visionbib.com/1995/icip-10-95-call.html
+      - milestone: registration
+        at: 1995-09-22
+        tier: regular
+        reference: https://conferences.visionbib.com/1995/icip-10-95-register.html
   1996:
     when:
       start: 1996-09-16
@@ -42,6 +78,29 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip1996.html
         label: Proceedings catalog
+      - type: source
+        url: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/41-IAPR-TC10.pdf#page=7
+        label: Registration deadlines
+      - type: cfp
+        url: https://conferences.visionbib.com/1996/range-analysis-9-96-call.html
+    deadlines:
+      - milestone: registration
+        at: 1996-07-29
+        tier: early
+        reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/41-IAPR-TC10.pdf#page=7
+      - milestone: submission
+        at: 1996-02-02
+        deliverable: extended-abstract
+        label: Range Image Analysis special session
+        reference: https://conferences.visionbib.com/1996/range-analysis-9-96-call.html
+      - milestone: notification
+        at: 1996-04-09
+        label: Range Image Analysis special session
+        reference: https://conferences.visionbib.com/1996/range-analysis-9-96-call.html
+      - milestone: camera-ready
+        at: 1996-05-31
+        label: Range Image Analysis special session
+        reference: https://conferences.visionbib.com/1996/range-analysis-9-96-call.html
   1997:
     when:
       start: 1997-10-26
@@ -77,6 +136,19 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip1998.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://conferences.visionbib.com/1998/icip-8-98-call.html
+    deadlines:
+      - milestone: submission
+        at: 1998-01-16
+        deliverable: extended-abstract
+        reference: https://conferences.visionbib.com/1998/icip-8-98-call.html
+      - milestone: notification
+        at: 1998-04-10
+        reference: https://conferences.visionbib.com/1998/icip-8-98-call.html
+      - milestone: camera-ready
+        at: 1998-06-05
+        reference: https://conferences.visionbib.com/1998/icip-8-98-call.html
   1999:
     when:
       start: 1999-10-24
@@ -88,6 +160,13 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip1999.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://conferences.visionbib.com/1999/index.html
+    deadlines:
+      - milestone: submission
+        at: 1999-01-15
+        deliverable: extended-abstract
+        reference: https://conferences.visionbib.com/1999/index.html
   2000:
     when:
       start: 2000-09-10
@@ -99,6 +178,13 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip2000.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://conferences.visionbib.com/2000/icip-9-00-call.html
+    deadlines:
+      - milestone: submission
+        at: 1999-12-10
+        deliverable: abstract
+        reference: https://conferences.visionbib.com/2000/icip-9-00-call.html
   2001:
     when:
       start: 2001-10-07
@@ -112,6 +198,9 @@ editions:
         label: Proceedings catalog
       - type: website
         url: http://icip01.ics.forth.gr
+      - type: source
+        url: https://conferences.visionbib.com/2001/icip-10-01-call.html
+        label: Program chairs
     deadlines:
       - milestone: submission
         at: 2001-01-15
@@ -119,6 +208,16 @@ editions:
         at: 2001-04-02
       - milestone: camera-ready
         at: 2001-05-15
+      - milestone: submission
+        at: 2001-01-15
+        deliverable: extended-abstract
+        reference: https://conferences.visionbib.com/2001/icip-10-01-call.html
+    committees:
+      program:
+        - name: Anastasios N. Venetsanopoulos
+          role: co-chair
+        - name: Thrasyvoulos N. Pappas
+          role: co-chair
   2002:
     when:
       start: 2002-09-22
@@ -130,6 +229,40 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip2002.html
         label: Proceedings catalog
+      - type: source
+        url: https://citeseerx.ist.psu.edu/document?doi=6829a498509d4fbc934b715d371d44733db16d0a&repid=rep1&type=pdf
+        label: Conference statistics
+      - type: cfp
+        url: https://www.cstr.ed.ac.uk/research/conferences/by-cdate-b4.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1281
+          accepted: 747
+        notes:
+          - Overall submission and acceptance totals cover regular papers.
+        breakdown:
+          - label: Special session papers in the program
+            count: 64
+          - label: Total papers in the program
+            count: 811
+    committees:
+      program:
+        - name: Amy Reibman
+          role: co-chair
+        - name: Keith Knox
+          role: co-chair
+      organizing:
+        - name: A. Murat Tekalp
+          role: chair
+    deadlines:
+      - milestone: submission
+        at: 2002-01-10
+        deliverable: extended-abstract
+        reference: https://www.cstr.ed.ac.uk/research/conferences/by-cdate-b4.html
+      - milestone: camera-ready
+        at: 2002-05-10
+        reference: https://www.cstr.ed.ac.uk/research/conferences/by-cdate-b4.html
   2003:
     when:
       start: 2003-09-14
@@ -141,6 +274,24 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip2003.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://conferences.visionbib.com/2003/icip-9-03-call.html
+    deadlines:
+      - milestone: submission
+        at: 2003-01-10
+        deliverable: extended-abstract
+        reference: https://conferences.visionbib.com/2003/icip-9-03-call.html
+      - milestone: notification
+        at: 2003-04-10
+        reference: https://conferences.visionbib.com/2003/icip-9-03-call.html
+      - milestone: camera-ready
+        at: 2003-05-09
+        reference: https://conferences.visionbib.com/2003/icip-9-03-call.html
+      - milestone: submission
+        at: 2002-12-10
+        deliverable: proposal
+        label: Special session proposals
+        reference: https://conferences.visionbib.com/2003/icip-9-03-call.html
   2004:
     when:
       start: 2004-10-24
@@ -152,6 +303,24 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip2004.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://conferences.visionbib.com/2004/icip-10-04-call.html
+    deadlines:
+      - milestone: submission
+        at: 2004-01-10
+        deliverable: extended-abstract
+        reference: https://conferences.visionbib.com/2004/icip-10-04-call.html
+      - milestone: notification
+        at: 2004-04-10
+        reference: https://conferences.visionbib.com/2004/icip-10-04-call.html
+      - milestone: camera-ready
+        at: 2004-05-10
+        reference: https://conferences.visionbib.com/2004/icip-10-04-call.html
+      - milestone: submission
+        at: 2003-12-10
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://conferences.visionbib.com/2004/icip-10-04-call.html
   2005:
     when:
       start: 2005-09-11
@@ -163,6 +332,36 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip2005.html
         label: Proceedings catalog
+      - type: source
+        url: https://conferences.visionbib.com/2005/icip-9-05-call.html
+        label: Program chairs
+    committees:
+      program:
+        - name: Carlo Regazzoni
+          role: chair
+        - name: Francesco De Natale
+          role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 2005-01-10
+        deliverable: extended-abstract
+        reference: https://conferences.visionbib.com/2005/icip-9-05-call.html
+      - milestone: notification
+        at: 2005-04-12
+        reference: https://conferences.visionbib.com/2005/icip-9-05-call.html
+      - milestone: camera-ready
+        at: 2005-05-10
+        reference: https://conferences.visionbib.com/2005/icip-9-05-call.html
+      - milestone: submission
+        at: 2005-01-10
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://conferences.visionbib.com/2005/icip-9-05-call.html
+      - milestone: submission
+        at: 2004-11-30
+        deliverable: proposal
+        label: Special session proposals
+        reference: https://conferences.visionbib.com/2005/icip-9-05-call.html
   2006:
     when:
       start: 2006-10-08
@@ -179,6 +378,8 @@ editions:
       - type: source
         url: http://www.icip2006.org/committee.html
         label: Conference committees
+      - type: cfp
+        url: https://conferences.visionbib.com/2006/icip-10-06-call.html
     committees:
       organizing:
         - name: Monson Hayes
@@ -186,6 +387,17 @@ editions:
       program:
         - name: Yücel Altunbaşak
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2006-01-16
+        deliverable: extended-abstract
+        reference: https://conferences.visionbib.com/2006/icip-10-06-call.html
+      - milestone: notification
+        at: 2006-04-17
+        reference: https://conferences.visionbib.com/2006/icip-10-06-call.html
+      - milestone: camera-ready
+        at: 2006-05-17
+        reference: https://conferences.visionbib.com/2006/icip-10-06-call.html
   2007:
     when:
       start: 2007-09-16
@@ -253,6 +465,34 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip2009.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://conferences.visionbib.com/2009/icip-11-09-call.html
+    deadlines:
+      - milestone: submission
+        at: 2009-02-15
+        deliverable: paper
+        reference: https://conferences.visionbib.com/2009/icip-11-09-call.html
+      - milestone: notification
+        at: 2009-06-10
+        reference: https://conferences.visionbib.com/2009/icip-11-09-call.html
+      - milestone: camera-ready
+        at: 2009-07-25
+        reference: https://conferences.visionbib.com/2009/icip-11-09-call.html
+      - milestone: registration
+        at: 2009-07-30
+        tier: regular
+        label: Author registration
+        reference: https://conferences.visionbib.com/2009/icip-11-09-call.html
+      - milestone: submission
+        at: 2009-06-30
+        deliverable: proposal
+        label: Demo proposals
+        reference: https://conferences.visionbib.com/2009/icip-11-09-call.html
+      - milestone: notification
+        at: 2009-07-30
+        deliverable: proposal
+        label: Demo proposals
+        reference: https://conferences.visionbib.com/2009/icip-11-09-call.html
   2010:
     when:
       start: 2010-09-26
@@ -264,6 +504,37 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icip/icip2010.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://www.wikicfp.com/cfp/servlet/event.showcfp?copyownerid=4976&eventid=1086
+      - type: cfp
+        url: https://signalprocessingsociety.org/our-story/news-updates/2009/12/conference-call-papers-december-2009
+    deadlines:
+      - milestone: notification
+        at: 2010-04-26
+        reference: https://www.wikicfp.com/cfp/servlet/event.showcfp?copyownerid=4976&eventid=1086
+      - milestone: camera-ready
+        at: 2010-05-24
+        reference: https://www.wikicfp.com/cfp/servlet/event.showcfp?copyownerid=4976&eventid=1086
+      - milestone: submission
+        at: 2010-01-25
+        deliverable: paper
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2009/12/conference-call-papers-december-2009
+      - milestone: submission
+        at: 2010-01-25
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2009/12/conference-call-papers-december-2009
+        previous:
+          - at: 2010-01-11
+            reason: extended
+      - milestone: submission
+        at: 2009-12-18
+        deliverable: proposal
+        label: Special session proposals
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2009/12/conference-call-papers-december-2009
+        previous:
+          - at: 2009-12-11
+            reason: extended
   2011:
     when:
       start: 2011-09-11
@@ -277,6 +548,43 @@ editions:
         label: Proceedings catalog
       - type: website
         url: http://www.icip2011.org/
+      - type: source
+        url: https://www.icip2011.org/uploads/Main/ICIP2011%20-%20Call%20for%20Papers.pdf#page=1
+        label: Program chairs
+    committees:
+      program:
+        - name: Pierre Moulin
+          role: co-chair
+        - name: Inald Lagendijk
+          role: co-chair
+      organizing:
+        - name: Benoît Macq
+          role: chair
+        - name: Peter Schelkens
+          role: co-chair
+        - name: Christophe De Vleeschouwer
+          role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 2011-01-14
+        deliverable: paper
+        reference: https://www.icip2011.org/uploads/Main/ICIP2011%20-%20Call%20for%20Papers.pdf#page=1
+      - milestone: notification
+        at: 2011-04-15
+        reference: https://www.icip2011.org/uploads/Main/ICIP2011%20-%20Call%20for%20Papers.pdf#page=1
+      - milestone: camera-ready
+        at: 2011-05-06
+        reference: https://www.icip2011.org/uploads/Main/ICIP2011%20-%20Call%20for%20Papers.pdf#page=1
+      - milestone: submission
+        at: 2011-01-14
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://www.icip2011.org/uploads/Main/ICIP2011%20-%20Call%20for%20Papers.pdf#page=1
+      - milestone: submission
+        at: 2010-11-19
+        deliverable: proposal
+        label: Special session proposals
+        reference: https://www.icip2011.org/uploads/Main/ICIP2011%20-%20Call%20for%20Papers.pdf#page=1
   2012:
     when:
       start: 2012-09-30
@@ -326,6 +634,22 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://www2.securecms.com/ICIP2013/
+      - type: cfp
+        url: https://signalprocessingsociety.org/index.php/our-story/news-updates/2013/09/signal-processing-conferences
+    deadlines:
+      - milestone: submission
+        at: 2013-02-05
+        deliverable: paper
+        reference: https://signalprocessingsociety.org/index.php/our-story/news-updates/2013/09/signal-processing-conferences
+      - milestone: submission
+        at: 2013-02-06
+        deliverable: proposal
+        label: Tutorial and special session proposals
+        reference: https://signalprocessingsociety.org/index.php/our-story/news-updates/2013/09/signal-processing-conferences
+      - milestone: registration
+        at: 2013-06-06
+        tier: early
+        reference: https://signalprocessingsociety.org/index.php/our-story/news-updates/2013/09/signal-processing-conferences
   2014:
     when:
       start: 2014-10-27
@@ -417,6 +741,168 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://www.2016.ieeeicip.org/
+      - type: source
+        url: https://www2.securecms.com/ICIP2016/TechProgramCommittee.asp
+        label: Program committee roster
+      - type: source
+        url: https://www2.securecms.com/ICIP2016/Committee.asp
+        label: Organizing committee
+      - type: source
+        url: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+        label: Important dates
+      - type: source
+        url: https://www2.securecms.com/ICIP2016/
+        label: Registration deadlines
+    committees:
+      program:
+        - name: Fernando Pereira
+          role: co-chair
+        - name: Gaurav Sharma
+          role: co-chair
+        - name: Anne Aaron
+        - name: Aydin Alatan
+        - name: John Apostolopoulos
+        - name: João Ascenso
+        - name: Nikolaos Boulgouris
+        - name: Patrick Bouthemy
+        - name: Jianfei Cai
+        - name: Patrizio Campisi
+        - name: Andrea Cavallaro
+        - name: Müjdat Çetin
+        - name: Stanley Chan
+        - name: Gene Cheung
+        - name: Sen-ching Cheung
+        - name: Oliver Cossairt
+        - name: Scott Daly
+        - name: Petros Daras
+        - name: Ajay Divakaran
+        - name: Pier Luigi Dragotti
+        - name: Frederic Dufaux
+        - name: Jana Ehmann
+        - name: Kjersti Engan
+        - name: Lu Fang
+        - name: Anil Fernando
+        - name: Dinei Florencio
+        - name: Alessandro Foi
+        - name: James Fowler
+        - name: Theo Gevers
+        - name: Justin Haldar
+        - name: Gang Hua
+        - name: Ebroul Izquierdo
+        - name: Matthias Kirchner
+        - name: Hemantha Kodikara Arachchi
+        - name: Anil Kokaram
+        - name: Lisimachos Kondi
+        - name: Chaker Larabi
+        - name: Patrick Le Callet
+        - name: Sanghoon Lee
+        - name: Xin Li
+        - name: Zhengguo Li
+        - name: Zhu Li
+        - name: Chia-Wen Lin
+        - name: Weisi Lin
+        - name: Yebin Liu
+        - name: Robert Loce
+        - name: Alexander Loui
+        - name: Yue Lu
+        - name: Enrico Magli
+        - name: Rafal Mantiuk
+        - name: John McCann
+        - name: Tao Mei
+        - name: Gloria Menegaz
+        - name: Debargha Mukherjee
+        - name: Fernando Pérez-González
+        - name: Fatih Porikli
+        - name: Majid Rabbani
+        - name: Amy Reibman
+        - name: Alessandro Rizzi
+        - name: Arun Ross
+        - name: Luis Salgado
+        - name: Walter Scheirer
+        - name: Peter Schelkens
+        - name: Aljosa Smolic
+        - name: Hamid Soltanian-Zadeh
+        - name: Gowri Srinivasa
+        - name: Sabine Süsstrunk
+        - name: Qi Tian
+        - name: Ivana Tosic
+        - name: Namrata Vaswani
+        - name: Gang Wang
+        - name: Zhou Wang
+        - name: Stefan Winkler
+        - name: Dong Xu
+        - name: Jong Chul Ye
+        - name: Xiao-Ping (Steven) Zhang
+        - name: Ce Zhu
+      organizing:
+        - name: Lina Karam
+          role: chair
+        - name: Aggelos Katsaggelos
+          role: vice-chair
+    deadlines:
+      - milestone: submission
+        at: 2016-02-01
+        deliverable: paper
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+        previous:
+          - at: 2016-01-25
+            reason: extended
+      - milestone: notification
+        at: 2016-05-06
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+        previous:
+          - at: 2016-04-30
+            reason: extended
+      - milestone: camera-ready
+        at: 2016-05-16
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+        previous:
+          - at: 2016-05-15
+            reason: extended
+      - milestone: submission
+        at: 2015-11-16
+        deliverable: proposal
+        label: Tutorial and special session proposals
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+      - milestone: notification
+        at: 2016-01-18
+        deliverable: proposal
+        label: Tutorial and special session proposals
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+        previous:
+          - at: 2015-12-18
+            reason: extended
+      - milestone: submission
+        at: 2015-10-31
+        deliverable: proposal
+        label: Challenge special sessions
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+      - milestone: submission
+        at: 2016-03-31
+        label: Visual Innovation Award nominations
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+      - milestone: registration
+        at: 2016-05-30
+        tier: regular
+        label: Author registration
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+      - milestone: submission
+        at: 2016-06-15
+        deliverable: demo
+        label: Visual Technology Showcase
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+      - milestone: notification
+        at: 2016-06-30
+        label: Visual Technology Showcase
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+      - milestone: registration
+        at: 2016-07-31
+        tier: early
+        reference: https://www2.securecms.com/ICIP2016/ImportantDates.asp
+      - milestone: registration
+        at: 2016-09-15
+        tier: regular
+        reference: https://www2.securecms.com/ICIP2016/
   2017:
     when:
       start: 2017-09-17
@@ -475,6 +961,51 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://signalprocessingsociety.org/events/icip-2018-2018-ieee-international-conference-image-processing
+      - type: source
+        url: https://signalprocessingsociety.org/our-story/news-updates/2017/12/call-papers-icip-2018
+        label: Program chairs
+    committees:
+      program:
+        - name: Nikolaos Boulgouris
+          role: co-chair
+        - name: Lisimachos P. Kondi
+          role: co-chair
+      organizing:
+        - name: Christophoros Nikou
+          role: co-chair
+        - name: Kostas Plataniotis
+          role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 2017-11-15
+        deliverable: proposal
+        label: Special session proposals
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2017/12/call-papers-icip-2018
+      - milestone: notification
+        at: 2017-12-15
+        deliverable: proposal
+        label: Special session proposals
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2017/12/call-papers-icip-2018
+      - milestone: submission
+        at: 2017-12-15
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2017/12/call-papers-icip-2018
+      - milestone: notification
+        at: 2018-01-15
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2017/12/call-papers-icip-2018
+      - milestone: submission
+        at: 2018-02-07
+        deliverable: paper
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2017/12/call-papers-icip-2018
+      - milestone: notification
+        at: 2018-04-30
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2017/12/call-papers-icip-2018
+      - milestone: camera-ready
+        at: 2018-05-31
+        reference: https://signalprocessingsociety.org/our-story/news-updates/2017/12/call-papers-icip-2018
   2019:
     when:
       start: 2019-09-22
@@ -620,6 +1151,25 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://2022.ieeeicip.org/
+      - type: cfp
+        url: https://signalprocessingsociety.org/events/icip-2022-2022-ieee-international-conference-image-processing
+      - type: cfp
+        url: https://signalprocessingsociety.org/community-involvement/vip-cup-2022-icip-2022
+      - type: cfp
+        url: https://signalprocessingsociety.org/community-involvement/5-micc-icip-2022
+    deadlines:
+      - milestone: submission
+        at: 2022-02-16
+        deliverable: paper
+        reference: https://signalprocessingsociety.org/events/icip-2022-2022-ieee-international-conference-image-processing
+      - milestone: submission
+        at: 2022-08-08
+        label: Video and Image Processing Cup
+        reference: https://signalprocessingsociety.org/community-involvement/vip-cup-2022-icip-2022
+      - milestone: submission
+        at: 2022-08-12
+        label: Multimedia Information Cover Challenge
+        reference: https://signalprocessingsociety.org/community-involvement/5-micc-icip-2022
   2023:
     when:
       start: 2023-10-08

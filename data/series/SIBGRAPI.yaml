@@ -201,6 +201,9 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-1997.pdf
         label: Society meeting minutes
+      - type: source
+        url: https://www.visgraf.impa.br/sibgrapi97/cfp-english.html
+        label: Program committee roster
     counts:
       submissions:
         overall:
@@ -219,6 +222,30 @@ editions:
       program:
         - name: Luiz Henrique de Figueiredo
           role: chair
+        - name: Arnaldo de Albuquerque Araújo
+        - name: Carla Maria Dal Sasso Freitas
+        - name: Díbio Leandro Borges
+        - name: Eduardo Toledo Santos
+        - name: José Ricardo Torreão
+        - name: Luciano da Fontoura Costa
+        - name: Luciano Vieira Dutra
+        - name: Luiz Fernando Martha
+        - name: Luiz Velho
+        - name: Marco Antônio Casanova
+        - name: Neucimar Jerônimo Leite
+        - name: Rafael Dueire Lins
+        - name: Shin Ting Wu
+    deadlines:
+      - milestone: submission
+        at: 1997-05-27
+        deliverable: paper
+        reference: https://www.visgraf.impa.br/sibgrapi97/cfp-english.html
+      - milestone: notification
+        at: 1997-07-14
+        reference: https://www.visgraf.impa.br/sibgrapi97/cfp-english.html
+      - milestone: camera-ready
+        at: 1997-08-01
+        reference: https://www.visgraf.impa.br/sibgrapi97/cfp-english.html
   1998:
     title: International Symposium on Computer Graphics, Image Processing and Vision
     location: Rio de Janeiro, Brazil
@@ -232,10 +259,41 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-1998.pdf
         label: Society meeting minutes
+      - type: cfp
+        url: https://www.netlib.org/na-digest-html/98/v98n13.html
     committees:
       program:
         - name: Luciano da Fontoura Costa
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1998-04-24
+        deliverable: paper
+        reference: https://www.netlib.org/na-digest-html/98/v98n13.html
+      - milestone: submission
+        at: 1998-04-24
+        deliverable: paper
+        label: Short papers
+        reference: https://www.netlib.org/na-digest-html/98/v98n13.html
+      - milestone: submission
+        at: 1998-05-10
+        deliverable: proposal
+        label: Panel proposals
+        reference: https://www.netlib.org/na-digest-html/98/v98n13.html
+      - milestone: notification
+        at: 1998-06-05
+        label: Initial paper decision
+        reference: https://www.netlib.org/na-digest-html/98/v98n13.html
+      - milestone: submission
+        at: 1998-06-10
+        deliverable: rebuttal
+        reference: https://www.netlib.org/na-digest-html/98/v98n13.html
+      - milestone: notification
+        at: 1998-06-26
+        reference: https://www.netlib.org/na-digest-html/98/v98n13.html
+      - milestone: camera-ready
+        at: 1998-07-06
+        reference: https://www.netlib.org/na-digest-html/98/v98n13.html
   1999:
     title: Brazilian Symposium on Computer Graphics and Image Processing
     location: Campinas, Brazil
@@ -380,12 +438,143 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2002.pdf
         label: Society meeting minutes
+      - type: source
+        url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2002-January/000544.html
+        label: Program committee roster
+      - type: cfp
+        url: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
     committees:
       program:
+        - name: Luiz Marcos Gonçalves
+          role: co-chair
         - name: Soraia Raupp Musse
-          role: chair
-        - name: Luciano Marcos Gonçalves
-          role: chair
+          role: co-chair
+        - name: Adolfo Bauschpiess
+        - name: Alejandro C. Frery
+        - name: Alexander A. Pasko
+        - name: Andre Bataiola
+        - name: Antonio Oliveira
+        - name: Arnaldo de Albuquerque Araújo
+        - name: Carla dal Sasso Freitas
+        - name: Cosimo Distante
+        - name: Dana Ballard
+        - name: Daniel Rueckert
+        - name: Daniel Thalmann
+        - name: David Marshall
+        - name: Dibio Leandro Borges
+        - name: Edmond C. Prakash
+        - name: Edward M. Riseman
+        - name: Emanuele Trucco
+        - name: Gabriella Sanniti di Baja
+        - name: Hans Peter Seidel
+        - name: Helio Pedrini
+        - name: Joaquim A. Jorge
+        - name: João Marques de Carvalho
+        - name: Jorge Stolfi
+        - name: Luiz Fernando Martha
+        - name: Luiz Henrique de Figueiredo
+        - name: Marcelo Zuffo
+        - name: Marcelo Walter
+        - name: Maria Andreia Rodrigues
+        - name: Maria Cristina Ferreira de Oliveira
+        - name: Maria de Fatima Faria
+        - name: Mario Montenegro Campos
+        - name: Marshall Bern
+        - name: Michel Couprie
+        - name: Michel Devy
+        - name: Miguel Encarnação
+        - name: Nelson D. A. Mascarenhas
+        - name: Nina Amenta
+        - name: Oscar H. Bustos
+        - name: Paulo Pagliosa
+        - name: Phillip Willis
+        - name: Ricardo Farias
+        - name: Ricardo Barandela
+        - name: Roberto Lotufo
+        - name: Roberto Marcondes
+        - name: Rui Bastos
+        - name: Stephane Donikian
+        - name: Sven Loncaric
+        - name: Shin-Ting Wu
+        - name: Xavier Pueyo
+        - name: Václav Skala
+    deadlines:
+      - milestone: submission
+        at: 2002-05-03
+        deliverable: paper
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+        previous:
+          - at: 2002-04-29
+            reason: extended
+      - milestone: notification
+        at: 2002-06-22
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: camera-ready
+        at: 2002-07-26
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: submission
+        at: 2002-06-01
+        deliverable: proposal
+        label: Panel proposals
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: notification
+        at: 2002-07-20
+        label: Panel proposals
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: camera-ready
+        at: 2002-07-31
+        label: Panel proposals
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: submission
+        at: 2002-06-29
+        deliverable: poster
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: notification
+        at: 2002-07-19
+        deliverable: poster
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: camera-ready
+        at: 2002-07-26
+        deliverable: poster
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: submission
+        at: 2002-05-17
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: notification
+        at: 2002-06-17
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: camera-ready
+        at: 2002-07-19
+        label: Tutorial proposals
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: submission
+        at: 2002-07-15
+        label: Cover artwork
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: notification
+        at: 2002-07-20
+        label: Cover artwork
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: submission
+        at: 2002-07-19
+        deliverable: video
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: notification
+        at: 2002-09-20
+        deliverable: video
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: submission
+        at: 2002-07-29
+        label: Forum of Dissertations and Theses
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - milestone: notification
+        at: 2002-08-29
+        label: Forum of Dissertations and Theses
+        reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
   2003:
     title: Brazilian Symposium on Computer Graphics and Image Processing
     location: São Carlos, Brazil
@@ -399,6 +588,8 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2003.pdf
         label: Society meeting minutes
+      - type: cfp
+        url: https://groups.google.com/g/comp.ai.vision/c/S7d5Nj6M4m4
     counts:
       submissions:
         overall:
@@ -416,6 +607,17 @@ editions:
           Undergraduate research:
             submitted: 27
             accepted: 16
+    committees:
+      program:
+        - name: Maria Cristina Ferreira de Oliveira
+          role: co-chair
+        - name: Roberto Marcondes Cesar Jr.
+          role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 2003-07-30
+        deliverable: video
+        reference: https://groups.google.com/g/comp.ai.vision/c/S7d5Nj6M4m4
   2004:
     title: Brazilian Symposium on Computer Graphics and Image Processing
     location: Curitiba, Brazil
@@ -455,6 +657,11 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2005.pdf
         label: Society meeting minutes
+      - type: source
+        url: https://natalnet.br/sibgrapi2005/ProgramaSIBGRAPI2005.pdf
+        label: Program committee roster
+      - type: cfp
+        url: https://natalnet.br/sibgrapi2005/frontCoverImages.htm
     counts:
       submissions:
         overall:
@@ -462,6 +669,80 @@ editions:
           accepted: 48
         notes:
           - Main full papers.
+    committees:
+      program:
+        - name: Alejandro C. Frery
+          role: co-chair
+        - name: Maria Andréia Formico Rodrigues
+          role: co-chair
+        - name: Alexandre Falcão
+        - name: Ana Lúcia Candeias
+        - name: André Guedes
+        - name: Antonio Alberto Fernandes de Oliveira
+        - name: Aparecido Nilceu Marana
+        - name: Bruno Motta de Carvalho
+        - name: Carla Freitas
+        - name: Cláudio Silva
+        - name: Corina Freitas
+        - name: Christoph Gierull
+        - name: Craig Gotsman
+        - name: Daniel Cohen-Or
+        - name: Daniel Rueckert
+        - name: Daniela Ushizima
+        - name: David Zeltzer
+        - name: Dibio Borges
+        - name: Farid Mitri
+        - name: Fátima Medeiros
+        - name: Gerald Banon
+        - name: Glauber Silva
+        - name: Haim Levkowitz
+        - name: Hélio Pedrini
+        - name: Helder Araújo
+        - name: Hélio Lopes
+        - name: Jing Hua
+        - name: Joaquim Jorge
+        - name: João Comba
+        - name: Jorge Stolfi
+        - name: José Ricardo de Almeida Torreão
+        - name: Kim Boyer
+        - name: Luciana Nedel
+        - name: Luciano Costa
+        - name: Luiz Marcos Garcia Gonçalves
+        - name: Luiz Henrique de Figueiredo
+        - name: Manuel Oliveira Neto
+        - name: Maria Magdalena Lucini
+        - name: Marcelo Gattass
+        - name: Marcelo Walter
+        - name: Márcio lobo Netto
+        - name: Maria Cristina de Oliveira
+        - name: Marta Fairen
+        - name: Marta Mejail
+        - name: Meenakshisundaram Gopi
+        - name: Michel Couprie
+        - name: Nelson Mascarenhas
+        - name: Neucimar Leite
+        - name: Nivando Bezerra
+        - name: Oscar Bustos
+        - name: Rafael Lins
+        - name: Ramesh Raskar
+        - name: Reinaldo Bianchi
+        - name: Ricardo Farias
+        - name: Richard Parent
+        - name: Roberto Cesar Jr.
+        - name: Robson Lemos
+        - name: Saturnino Leguizamón
+        - name: Shigao Chen
+        - name: Sidnei Sant’Anna
+        - name: Soraia Musse
+        - name: Stephane Donikian
+        - name: Tania Sausen
+        - name: Vaclav Skala
+        - name: Wu Shin-Ting
+    deadlines:
+      - milestone: submission
+        at: 2005-06-08
+        label: Cover artwork
+        reference: https://natalnet.br/sibgrapi2005/frontCoverImages.htm
   2006:
     title: Brazilian Symposium on Computer Graphics and Image Processing
     location: Manaus, Brazil
@@ -542,6 +823,9 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2009.pdf
         label: Society meeting minutes
+      - type: source
+        url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/5/
+        label: Program chairs
     counts:
       submissions:
         overall:
@@ -565,6 +849,44 @@ editions:
           Video festival:
             submitted: 37
             accepted: 15
+          Computer graphics full papers:
+            submitted: 38
+            accepted: 16
+          Image processing, computer vision, and pattern recognition full papers:
+            submitted: 70
+            accepted: 28
+          Workshop of Theses and Dissertations:
+            submitted: 25
+            accepted: 16
+          Workshop of Undergraduate Works:
+            submitted: 23
+            accepted: 18
+    committees:
+      program:
+        - name: Luis Gustavo Nonato
+          role: co-chair
+        - name: Jacob Scharcanski
+          role: co-chair
+      organizing:
+        - name: Thomas Lewiner
+          role: co-chair
+        - name: Esteban Clua
+          role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 2009-05-25
+        deliverable: paper
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/5/
+      - milestone: notification
+        at: 2009-06-23
+        label: Reviews available
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/5/
+      - milestone: notification
+        at: 2009-06-30
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/5/
+      - milestone: camera-ready
+        at: 2009-07-12
+        reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/5/
   2010:
     location: Gramado, Brazil
     when:
@@ -584,6 +906,10 @@ editions:
           accepted: 50
         notes:
           - Main full papers.
+      registrations:
+        total: 208
+        byAudience:
+          student: 139
   2011:
     location: Maceió, Brazil
     when:
@@ -819,6 +1145,8 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2016.pdf
         label: Society meeting minutes
+      - type: cfp
+        url: https://fei.edu.br/~cet/SIBGRAPI2016-TWFPA-CFP.pdf
     counts:
       submissions:
         overall:
@@ -836,6 +1164,29 @@ editions:
       program:
         - name: William Robson Schwartz
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2016-08-15
+        deliverable: paper
+        label: Face Processing Applications workshop
+        reference: https://fei.edu.br/~cet/SIBGRAPI2016-TWFPA-CFP.pdf
+        previous:
+          - at: 2016-08-01
+            reason: extended
+      - milestone: notification
+        at: 2016-09-02
+        label: Face Processing Applications workshop
+        reference: https://fei.edu.br/~cet/SIBGRAPI2016-TWFPA-CFP.pdf
+        previous:
+          - at: 2016-08-26
+            reason: extended
+      - milestone: camera-ready
+        at: 2016-09-09
+        label: Face Processing Applications workshop
+        reference: https://fei.edu.br/~cet/SIBGRAPI2016-TWFPA-CFP.pdf
+        previous:
+          - at: 2016-09-02
+            reason: extended
   2017:
     location: Niterói, Brazil
     when:
@@ -1009,6 +1360,9 @@ editions:
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2021.pdf
         label: Society meeting minutes
+      - type: source
+        url: https://sites2.icmc.usp.br/apneto/pub/SIBGRAPI2021-foreword.pdf
+        label: Conference statistics
     notes:
       - Originally planned for Gramado, Brazil.
     counts:
@@ -1025,6 +1379,9 @@ editions:
           GRSL:
             submitted: 7
             accepted: 3
+          Computers & Graphics journal track:
+            submitted: 33
+            accepted: 8
   2022:
     location: Natal, Brazil
     when:

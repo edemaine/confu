@@ -32,6 +32,15 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1989.html
         label: Proceedings catalog
+      - type: source
+        url: https://www.ieee-ras.org/images/publications/Newsletters/1989June.pdf#page=8
+        label: Program chairs
+    committees:
+      program:
+        - name: Tamio Arai
+          role: co-chair
+        - name: Vladimir Lumelsky
+          role: co-chair
   1990:
     when:
       start: 1990-07-03
@@ -59,6 +68,13 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1991.html
         label: Proceedings catalog
+      - type: cfp
+        url: https://www.ieee-ras.org/images/newsletters/1991/RAS_Newsletter_Winter_1991_volume_5_number1.pdf#page=24
+    deadlines:
+      - milestone: submission
+        at: 1991-03-31
+        deliverable: extended-abstract
+        reference: https://www.ieee-ras.org/images/newsletters/1991/RAS_Newsletter_Winter_1991_volume_5_number1.pdf#page=24
   1992:
     when:
       start: 1992-07-07
@@ -74,13 +90,35 @@ editions:
     when:
       start: 1993-07-26
       end: 1993-07-30
-    location: Tokyo, Japan
+    location: Pacific Convention Plaza Yokohama, Yokohama, Japan
     links:
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/4461/proceeding
       - type: source
         url: https://dblp.org/db/conf/iros/iros1993.html
         label: Proceedings catalog
+      - type: source
+        url: https://www.ieee-ras.org/images/publications/Newsletters/1992July.pdf#page=26
+        label: Program chairs
+      - type: source
+        url: https://www.jstage.jst.go.jp/article/jjsai/7/6/7_1121/_pdf/-char/ja#page=2
+        label: Venue and call for papers
+    committees:
+      program:
+        - name: Masatsugu Kidode
+          role: co-chair
+        - name: Tomomasa Sato
+          role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 1992-12-01
+        deliverable: paper
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1992July.pdf#page=26
+      - milestone: submission
+        at: 1992-12-01
+        deliverable: paper
+        label: Short papers
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1992July.pdf#page=26
   1994:
     when:
       start: 1994-09-12
@@ -108,6 +146,28 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1995.html
         label: Proceedings catalog
+      - type: source
+        url: https://conferences.visionbib.com/1995/iros-8-95-call.html
+        label: Program chairs
+    committees:
+      program:
+        - name: Oussama Khatib
+          role: co-chair
+        - name: Kazuhiro Kosuge
+          role: co-chair
+        - name: Paolo Dario
+          role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 1994-12-15
+        deliverable: paper
+        reference: https://conferences.visionbib.com/1995/iros-8-95-call.html
+      - milestone: notification
+        at: 1995-03-15
+        reference: https://conferences.visionbib.com/1995/iros-8-95-call.html
+      - milestone: camera-ready
+        at: 1995-05-01
+        reference: https://conferences.visionbib.com/1995/iros-8-95-call.html
   1996:
     when:
       start: 1996-11-04
@@ -130,6 +190,37 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1997.html
         label: Proceedings catalog
+      - type: source
+        url: https://webdoc.gwdg.de/ebook/aw/1999/webcrawler/mailing-lists/robots/1766.html
+        label: Program chairs
+    committees:
+      program:
+        - name: Georges Giralt
+          role: co-chair
+        - name: Toshio Fukuda
+          role: co-chair
+        - name: Martial Hebert
+          role: co-chair
+    deadlines:
+      - milestone: submission
+        at: 1996-12-01
+        deliverable: proposal
+        label: Tutorials, workshops, and organized sessions
+        reference: https://webdoc.gwdg.de/ebook/aw/1999/webcrawler/mailing-lists/robots/1766.html
+      - milestone: submission
+        at: 1997-01-01
+        deliverable: paper
+        reference: https://webdoc.gwdg.de/ebook/aw/1999/webcrawler/mailing-lists/robots/1766.html
+      - milestone: submission
+        at: 1997-01-01
+        deliverable: video
+        reference: https://webdoc.gwdg.de/ebook/aw/1999/webcrawler/mailing-lists/robots/1766.html
+      - milestone: notification
+        at: 1997-04-01
+        reference: https://webdoc.gwdg.de/ebook/aw/1999/webcrawler/mailing-lists/robots/1766.html
+      - milestone: camera-ready
+        at: 1997-06-01
+        reference: https://webdoc.gwdg.de/ebook/aw/1999/webcrawler/mailing-lists/robots/1766.html
   1998:
     when:
       start: 1998-10-13
@@ -733,6 +824,15 @@ editions:
         label: Historical archive
       - type: website
         url: https://www.iros2020.org/
+      - type: source
+        url: https://www.ieee-ras.org/images/AdCom_Meeting_Minutes/30_October_2020_Approved_minutes.pdf#page=2
+        label: Conference statistics
+      - type: cfp
+        url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.pdf#page=1
+      - type: cfp
+        url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/finalSubmissions073120.html
+      - type: cfp
+        url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.html
     committees:
       organizing:
         - name: Paul Oh
@@ -742,6 +842,54 @@ editions:
           role: chair
     notes:
       - The IEEE RAS archive lists the scheduled conference week. Online material remained available through January 24, 2021.
+    counts:
+      registrations:
+        total: 20000
+    deadlines:
+      - milestone: submission
+        at: 2020-03-01T23:59:00-08:00
+        deliverable: paper
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.pdf#page=1
+      - milestone: submission
+        at: 2020-02-24T23:59:00-08:00
+        deliverable: paper
+        label: Robotics and Automation Letters with conference option
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.pdf#page=1
+      - milestone: submission
+        at: 2020-02-15T23:59:00-08:00
+        deliverable: proposal
+        label: Forums and competitions
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.pdf#page=1
+      - milestone: notification
+        at: 2020-02-29
+        deliverable: proposal
+        label: Forums and competitions
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.pdf#page=1
+      - milestone: notification
+        at: 2020-04-23
+        deliverable: proposal
+        label: Workshop and tutorial proposals
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.pdf#page=1
+      - milestone: notification
+        at: 2020-06-30
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.pdf#page=1
+      - milestone: submission
+        at: 2020-03-15T23:59:00-08:00
+        deliverable: proposal
+        label: Workshop and tutorial proposals
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.pdf#page=1
+      - milestone: camera-ready
+        at: 2020-07-31T23:59:59-08:00
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/finalSubmissions073120.html
+      - milestone: registration
+        at: 2020-07-31T23:59:59-08:00
+        tier: regular
+        label: Author registration
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/finalSubmissions073120.html
+      - milestone: submission
+        at: 2020-03-05
+        deliverable: video
+        reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.html
   2021:
     when:
       start: 2021-09-27
@@ -847,6 +995,36 @@ editions:
         at: 2022-10-11T23:59:00-08:00
         tier: regular
         reference: https://iros2022.org/registrationvisa/registration/
+      - milestone: submission
+        at: 2022-01-21
+        deliverable: proposal
+        label: Special session proposals
+        reference: https://iros2022.org/
+      - milestone: notification
+        at: 2022-01-31
+        label: Special session papers
+        reference: https://iros2022.org/
+    counts:
+      submissions:
+        overall:
+          submitted: 3579
+          accepted: 1716
+        by-track:
+          Regular papers:
+            submitted: 2288
+          Robotics and Automation Letters with conference option:
+            submitted: 1291
+          Late-breaking results posters:
+            submitted: 128
+            accepted: 124
+          Workshop and tutorial proposals:
+            submitted: 80
+            accepted: 43
+        breakdown:
+          - label: Papers in the final program
+            count: 1765
+          - label: Invited journal papers in the final program
+            count: 49
   2023:
     when:
       start: 2023-10-01

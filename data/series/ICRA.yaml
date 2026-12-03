@@ -108,6 +108,8 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: cfp
+        url: https://www.ieee-ras.org/images/newsletters/1987/RAS_Newsletter_Fall_1987_vol1_number2.pdf#page=2
     committees:
       organizing:
         - name: T. Pavlidis
@@ -115,6 +117,10 @@ editions:
       program:
         - name: R. B. Kelley
           role: chair
+    deadlines:
+      - milestone: camera-ready
+        at: 1988-01-15
+        reference: https://www.ieee-ras.org/images/newsletters/1987/RAS_Newsletter_Fall_1987_vol1_number2.pdf#page=2
   1989:
     when:
       start: 1989-05-14
@@ -150,6 +156,8 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: cfp
+        url: https://www.ieee-ras.org/images/publications/Newsletters/1989June.pdf#page=2
     committees:
       organizing:
         - name: Richard A. Volz
@@ -157,6 +165,14 @@ editions:
       program:
         - name: Antti Koivo
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1989-10-16
+        deliverable: paper
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1989June.pdf#page=2
+      - milestone: notification
+        at: 1990-01-15
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1989June.pdf#page=2
   1991:
     when:
       start: 1991-04-09
@@ -171,6 +187,11 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: cfp
+        url: https://www.ieee-ras.org/images/publications/Newsletters/1990Summer.pdf#page=2
+      - type: source
+        url: https://www.ieee-ras.org/images/newsletters/1991/RAS_Newsletter_Winter_1991_volume_5_number1.pdf#page=20
+        label: Registration deadlines
     committees:
       organizing:
         - name: T.C. (Steve) Hsia
@@ -178,6 +199,19 @@ editions:
       program:
         - name: T. J. Tarn
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1990-09-16
+        deliverable: proposal
+        label: Invited sessions
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1990Summer.pdf#page=2
+      - milestone: notification
+        at: 1991-01-03
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1990Summer.pdf#page=2
+      - milestone: registration
+        at: 1991-03-24
+        tier: early
+        reference: https://www.ieee-ras.org/images/newsletters/1991/RAS_Newsletter_Winter_1991_volume_5_number1.pdf#page=20
   1992:
     when:
       start: 1992-05-12
@@ -192,6 +226,15 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: source
+        url: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=7
+        label: Conference statistics
+      - type: source
+        url: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=8
+        label: Program committee roster
+      - type: source
+        url: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=17
+        label: Registration deadlines
     committees:
       organizing:
         - name: Giuseppe Menga
@@ -199,6 +242,72 @@ editions:
       program:
         - name: Georges Giralt
           role: chair
+        - name: Hirochika Inoue
+          role: vice-chair
+        - name: Stanley B. Gershwin
+          role: vice-chair
+        - name: A. K. Bejczy
+        - name: J. D. Boissonnat
+        - name: R. C. Bolles
+        - name: J. M. Brady
+        - name: J. A. Buzacott
+        - name: R. Chatila
+        - name: P. Dario
+        - name: L. G. Feinstein
+        - name: W. A. Gruver
+        - name: V. Hayward
+        - name: G. Hirzinger
+        - name: Y. C. Ho
+        - name: J. M. Hollerbach
+        - name: Y. Ito
+        - name: R. A. Jarvis
+        - name: T. Kanade
+        - name: R. B. Kelley
+        - name: W. Khalil
+        - name: O. Khatib
+        - name: P. K. Shoals
+        - name: G. Kovacs
+        - name: B. H. Lee
+        - name: G. Lefranc
+        - name: T. Lozano-Perez
+        - name: V. J. Lumelsky
+        - name: F. Nicolo
+        - name: D. E. Okhotsimsky
+        - name: S. P. Patarinski
+        - name: R. P. Paul
+        - name: A. Pugh
+        - name: M. Raibert
+        - name: U. Rembold
+        - name: A. Rovetta
+        - name: S. Sastry
+        - name: R. D. Seacraft
+        - name: Y. Shirai
+        - name: M. Silva
+        - name: K. Takase
+        - name: R. H. Taylor
+        - name: H. Van Brussel
+        - name: M. Vidyasagar
+        - name: D. E. Whitney
+        - name: D. Williams
+        - name: D. Yaw
+        - name: T. Yoshikawa
+        - name: B. Zhang
+    counts:
+      submissions:
+        overall:
+          submitted: 940
+          accepted: 432
+        acceptedAs:
+          regular: 423
+          poster: 9
+    deadlines:
+      - milestone: hotel
+        at: 1992-03-31
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=8
+      - milestone: registration
+        at: 1992-04-20
+        tier: early
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=17
   1993:
     links:
       - type: proceedings
@@ -206,6 +315,13 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: source
+        url: https://www.ieee-ras.org/images/newsletters/1993/RAS_Newsletter_august_1993_volume_7_number_3.pdf#page=12
+        label: Conference statistics
+      - type: cfp
+        url: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=2
+      - type: cfp
+        url: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=31
     when:
       start: 1993-05-02
       end: 1993-05-06
@@ -217,6 +333,33 @@ editions:
       program:
         - name: John Luh
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented
+            count: 448
+        notes:
+          - The conference report lists over 650 registrants.
+    deadlines:
+      - milestone: submission
+        at: 1992-10-02
+        deliverable: paper
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=2
+      - milestone: submission
+        at: 1992-10-02
+        deliverable: proposal
+        label: Invited sessions
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=2
+      - milestone: notification
+        at: 1993-01-03
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=2
+      - milestone: camera-ready
+        at: 1993-02-03
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=2
+      - milestone: submission
+        at: 1992-10-02
+        deliverable: video
+        reference: https://www.ieee-ras.org/images/publications/Newsletters/1992April.pdf#page=31
   1994:
     links:
       - type: proceedings
@@ -224,6 +367,8 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: cfp
+        url: https://www.ieee-ras.org/images/newsletters/1993/RAS_Newsletter_august_1993_volume_7_number_3.pdf#page=44
     when:
       start: 1994-05-08
       end: 1994-05-13
@@ -235,6 +380,17 @@ editions:
       program:
         - name: Harry Stephanou
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1993-10-01
+        deliverable: paper
+        reference: https://www.ieee-ras.org/images/newsletters/1993/RAS_Newsletter_august_1993_volume_7_number_3.pdf#page=44
+      - milestone: notification
+        at: 1994-01-14
+        reference: https://www.ieee-ras.org/images/newsletters/1993/RAS_Newsletter_august_1993_volume_7_number_3.pdf#page=44
+      - milestone: camera-ready
+        at: 1994-02-15
+        reference: https://www.ieee-ras.org/images/newsletters/1993/RAS_Newsletter_august_1993_volume_7_number_3.pdf#page=44
   1995:
     when:
       start: 1995-05-21
@@ -246,6 +402,9 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: source
+        url: https://groups.google.com/g/comp.robotics/c/Rxwt_bAbhnw/m/STs4zofjdmoJ
+        label: Program chairs
     committees:
       organizing:
         - name: Toshio Fukuda
@@ -253,6 +412,36 @@ editions:
       program:
         - name: Suguru Arimoto
           role: chair
+        - name: Shin’ichi Yuta
+          role: vice-chair
+    deadlines:
+      - milestone: submission
+        at: 1994-10-01
+        deliverable: proposal
+        label: Invited sessions
+        reference: https://groups.google.com/g/comp.robotics/c/Rxwt_bAbhnw/m/STs4zofjdmoJ
+      - milestone: submission
+        at: 1994-09-15
+        deliverable: proposal
+        label: Panel proposals
+        reference: https://groups.google.com/g/comp.robotics/c/Rxwt_bAbhnw/m/STs4zofjdmoJ
+      - milestone: submission
+        at: 1994-09-15
+        deliverable: proposal
+        label: Workshop and tutorial proposals
+        reference: https://groups.google.com/g/comp.robotics/c/Rxwt_bAbhnw/m/STs4zofjdmoJ
+      - milestone: submission
+        at: 1994-10-01
+        label: IMR Fellow Award nominations
+        reference: https://groups.google.com/g/comp.robotics/c/Rxwt_bAbhnw/m/STs4zofjdmoJ
+      - milestone: submission
+        at: 1994-10-01
+        label: Funding applications
+        reference: https://groups.google.com/g/comp.robotics/c/Rxwt_bAbhnw/m/STs4zofjdmoJ
+      - milestone: submission
+        at: 1994-10-01
+        deliverable: video
+        reference: https://groups.google.com/g/comp.robotics/c/Rxwt_bAbhnw/m/STs4zofjdmoJ
   1996:
     when:
       start: 1996-04-22
@@ -267,6 +456,8 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: cfp
+        url: https://groups.google.com/g/comp.robotics/c/Rxwt_bAbhnw/m/STs4zofjdmoJ
     committees:
       organizing:
         - name: Norman Caplan
@@ -274,6 +465,11 @@ editions:
       program:
         - name: C.S. George Lee
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1995-09-15
+        deliverable: paper
+        reference: https://groups.google.com/g/comp.robotics/c/Rxwt_bAbhnw/m/STs4zofjdmoJ
   1997:
     when:
       start: 1997-04-20
@@ -471,6 +667,8 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: cfp
+        url: https://www.mica.edu.vn/perso/Tran-Thi-Thanh-Hai/Pdf/2007_ICRA_Print.pdf
     committees:
       organizing:
         - name: Paolo Dario
@@ -480,6 +678,17 @@ editions:
       program:
         - name: Bruno Siciliano
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 2006-09-15
+        deliverable: abstract
+        reference: https://www.mica.edu.vn/perso/Tran-Thi-Thanh-Hai/Pdf/2007_ICRA_Print.pdf
+      - milestone: notification
+        at: 2006-12-20
+        reference: https://www.mica.edu.vn/perso/Tran-Thi-Thanh-Hai/Pdf/2007_ICRA_Print.pdf
+      - milestone: camera-ready
+        at: 2007-01-20
+        reference: https://www.mica.edu.vn/perso/Tran-Thi-Thanh-Hai/Pdf/2007_ICRA_Print.pdf
   2008:
     when:
       start: 2008-05-19
@@ -491,6 +700,15 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: source
+        url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/recentUpdates.html
+        label: Conference statistics
+      - type: cfp
+        url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/haptics/2010/other_conferences.html
+      - type: cfp
+        url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/workshop-cfp.html
+      - type: cfp
+        url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/video.html
     committees:
       organizing:
         - name: Maja Matarić
@@ -502,6 +720,47 @@ editions:
           role: chair
         - name: Stefan Schaal
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented
+            count: 661
+        notes:
+          - The organizers reported approximately 1,500 submissions across contribution types and over 1,330 attendees.
+    deadlines:
+      - milestone: submission
+        at: 2007-09-14
+        deliverable: paper
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/haptics/2010/other_conferences.html
+      - milestone: notification
+        at: 2007-12-10
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/recentUpdates.html
+      - milestone: submission
+        at: 2008-04-04
+        label: Student travel awards
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/recentUpdates.html
+      - milestone: submission
+        at: 2007-09-14
+        deliverable: proposal
+        label: Workshop and tutorial proposals
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/workshop-cfp.html
+      - milestone: notification
+        at: 2007-11-15
+        deliverable: proposal
+        label: Workshop and tutorial proposals
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/workshop-cfp.html
+      - milestone: submission
+        at: 2008-01-15
+        label: Workshop and tutorial agendas
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/workshop-cfp.html
+      - milestone: camera-ready
+        at: 2008-03-01
+        label: Workshop and tutorial materials
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/workshop-cfp.html
+      - milestone: camera-ready
+        at: 2008-02-11
+        deliverable: video
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2008/video.html
   2009:
     when:
       start: 2009-05-12
@@ -518,6 +777,8 @@ editions:
       - type: source
         url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2009/travel/registration.html
         label: Registration deadlines
+      - type: cfp
+        url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2009/contributions/author.html
     committees:
       organizing:
         - name: Kazuhiro Kosuge
@@ -534,8 +795,11 @@ editions:
         at: 2009-01-07
         reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2009/contributions/author.archive.html
       - milestone: camera-ready
-        at: 2009-02-08
-        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2009/contributions/author.archive.html
+        at: 2009-02-15
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2009/contributions/author.html
+        previous:
+          - at: 2009-02-08
+            reason: extended
       - milestone: registration
         at: 2009-03-24
         tier: early
@@ -596,6 +860,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2012/registration/registration.html
+      - type: source
+        url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2012/index.html
+        label: Conference statistics
     committees:
       organizing:
         - name: Nikos Papanikolopoulos
@@ -607,6 +874,15 @@ editions:
       - milestone: camera-ready
         at: 2012-02-10
         reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2012/registration/registration.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers and videos submitted
+            count: 2067
+          - label: Papers and videos presented
+            count: 836
+      registrations:
+        total: 1735
   2013:
     when:
       start: 2013-05-06
@@ -706,6 +982,11 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/images/ras-resources/ICRA_venues_and_chairs_1984-2017.pdf
         label: Historical archive
+      - type: source
+        url: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+        label: Conference statistics
+      - type: cfp
+        url: https://www.ieee-ras.org/call-for-workshop-tutorial-proposals/
     committees:
       organizing:
         - name: Lynne Parker
@@ -713,6 +994,79 @@ editions:
       program:
         - name: Nancy Amato
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 2275
+        notes:
+          - The organizers reported a 41% acceptance rate for technical papers.
+        by-track:
+          Workshop and tutorial proposals:
+            submitted: 64
+            accepted: 42
+    deadlines:
+      - milestone: submission
+        at: 2014-10-02
+        deliverable: paper
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+        previous:
+          - at: 2014-10-01
+            reason: extended
+      - milestone: notification
+        at: 2015-01-30
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+      - milestone: camera-ready
+        at: 2015-02-27
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+      - milestone: submission
+        at: 2014-10-07
+        deliverable: video
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+        previous:
+          - at: 2014-10-06
+            reason: extended
+      - milestone: submission
+        at: 2014-11-01
+        deliverable: video
+        label: Trailer video clips
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+      - milestone: submission
+        at: 2015-03-30
+        deliverable: abstract
+        label: PhD Forum
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+      - milestone: submission
+        at: 2015-03-31
+        label: Student travel awards
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+      - milestone: submission
+        at: 2015-04-15
+        deliverable: poster
+        label: Late posters
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+      - milestone: submission
+        at: 2014-08-08
+        deliverable: proposal
+        label: Robot Challenge
+        reference: https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2015updated/
+      - milestone: submission
+        at: 2014-10-02T23:59:00-07:00
+        deliverable: proposal
+        label: Workshop and tutorial proposals
+        reference: https://www.ieee-ras.org/call-for-workshop-tutorial-proposals/
+        previous:
+          - at: 2014-10-01T23:59:00-07:00
+            reason: extended
+      - milestone: notification
+        at: 2014-11-11T23:59:00-08:00
+        deliverable: proposal
+        label: Workshop and tutorial proposals
+        reference: https://www.ieee-ras.org/call-for-workshop-tutorial-proposals/
+      - milestone: camera-ready
+        at: 2015-02-27T23:59:00-08:00
+        deliverable: abstract
+        label: Workshop and tutorial abstracts
+        reference: https://www.ieee-ras.org/call-for-workshop-tutorial-proposals/
   2016:
     when:
       start: 2016-05-16

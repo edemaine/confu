@@ -53,7 +53,14 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/2015/03/cmccc1977-frontmatter.pdf#page=4
+        label: Program chairs
     title: Canadian Man-Computer Communications Conference
+    committees:
+      program:
+        - name: Wayne A. Davis
+          role: chair
   1979:
     location: Ottawa, Ontario, Canada
     when:
@@ -73,12 +80,24 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/2015/03/cmccc1981-frontmatter.pdf
+        label: Program committee roster
     title: Canadian Man-Computer Communications Conference
     counts:
       submissions:
         overall:
           submitted: 100
           accepted: 55
+    committees:
+      program:
+        - name: Peter P. Tanner
+          role: chair
+        - name: Kelly Booth
+        - name: Marceli Wein
+        - name: John Beatty
+        - name: Martin Levine
+        - name: Ching Suen
   1982:
     location: Toronto, Ontario, Canada
     when:
@@ -88,12 +107,26 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/2015/03/gi1982-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1982
     counts:
       submissions:
         overall:
           submitted: 100
           accepted: 55
+    committees:
+      program:
+        - name: Bill Buxton
+          role: co-chair
+        - name: Alain Fournier
+          role: co-chair
+        - name: Mark Green
+        - name: R. MacKay
+        - name: Peter P. Tanner
+        - name: John Tsotsos
+        - name: Martin Tuori
   1983:
     location: Edmonton, Alberta, Canada
     when:
@@ -103,7 +136,23 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/2015/03/gi1983-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1983
+    committees:
+      program:
+        - name: Wayne A. Davis
+          role: chair
+        - name: W. W. Armstrong
+        - name: Dave J. Bonham
+        - name: Nicholas Cercone
+        - name: Gunther Schrack
+        - name: Roy C. Snell
+        - name: N. P. Stewart
+        - name: Ching Y. Suen
+        - name: Martin Tuori
+        - name: Marceli Wein
   1984:
     location: Ottawa, Ontario, Canada
     when:
@@ -113,12 +162,25 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: cfp
+        url: https://usenet.trashworldnews.com/?thread=173135
     title: Graphics Interface 1984
     counts:
       submissions:
         overall:
           submitted: 60
           accepted: 36
+    deadlines:
+      - milestone: submission
+        at: 1983-11-15
+        deliverable: abstract
+        reference: https://usenet.trashworldnews.com/?thread=173135
+      - milestone: notification
+        at: 1984-01-01
+        reference: https://usenet.trashworldnews.com/?thread=173135
+      - milestone: camera-ready
+        at: 1984-02-29
+        reference: https://usenet.trashworldnews.com/?thread=173135
   1985:
     location: Montréal, Québec, Canada
     when:
@@ -128,12 +190,45 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: program
+        url: https://usenet.trashworldnews.com/?thread=172833
+        label: Advance registration form
+      - type: source
+        url: https://usenet.trashworldnews.com/?thread=172832
+        label: Accommodation information
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/2015/03/gi1985-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1985
     counts:
       submissions:
         overall:
           submitted: 100
           accepted: 62
+    committees:
+      program:
+        - name: Daniel Thalmann
+          role: chair
+        - name: Bill Buxton
+        - name: Wayne A. Davis
+        - name: Henry Fuchs
+        - name: J. L. Houle
+        - name: Tosiyasu L. Kunii
+        - name: G. Laporte
+        - name: A. Malowany
+        - name: Gunther Schrack
+        - name: Peter P. Tanner
+        - name: Carlo Vandoni
+        - name: Marceli Wein
+        - name: Michael Wozny
+    deadlines:
+      - milestone: registration
+        at: 1985-04-20
+        tier: early
+        reference: https://usenet.trashworldnews.com/?thread=172833
+      - milestone: hotel
+        at: 1985-04-25
+        reference: https://usenet.trashworldnews.com/?thread=172832
   1986:
     location: Vancouver, British Columbia, Canada
     when:
@@ -143,7 +238,27 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/2015/03/gi1986-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1986
+    committees:
+      program:
+        - name: Mark Green
+          role: chair
+        - name: W. W. Armstrong
+        - name: Tom Calvert
+        - name: Wayne A. Davis
+        - name: M. Dubetz
+        - name: Alain Fournier
+        - name: D. R. Hill
+        - name: Stephen MacKay
+        - name: Darwyn Peachey
+        - name: Gunther Schrack
+        - name: G. Singh
+        - name: Peter P. Tanner
+        - name: Martin Tuori
+        - name: Marceli Wein
   1987:
     location: Toronto, Ontario, Canada
     when:
@@ -168,7 +283,31 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/2015/03/gi1988-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1988
+    committees:
+      program:
+        - name: Darwyn R. Peachey
+          role: chair
+        - name: Brian Barsky
+        - name: Franklin Crow
+        - name: Tom Duff
+        - name: Alain Fournier
+        - name: Mark Green
+        - name: Przemysław Prusinkiewicz
+        - name: Peter P. Tanner
+        - name: Daniel Thalmann
+        - name: Colin Ware
+        - name: Marceli Wein
+    counts:
+      submissions:
+        breakdown:
+          - label: Refereed papers in the program
+            count: 28
+          - label: Invited papers
+            count: 4
   1989:
     location: London, Ontario, Canada
     when:
@@ -178,11 +317,30 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/2015/03/gi1989-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1989
     counts:
       submissions:
         overall:
           accepted: 34
+    committees:
+      program:
+        - name: Marceli Wein
+          role: chair
+        - name: Brian Barsky
+        - name: Kellogg S. Booth
+        - name: Franklin Crow
+        - name: Wayne A. Davis
+        - name: Tim Dudley
+        - name: Alain Fournier
+        - name: Mark Green
+        - name: Doris Kochanek
+        - name: Jon Meads
+        - name: Darwyn Peachey
+        - name: Przemysław Prusinkiewicz
+        - name: Colin Ware
   1990:
     location: Halifax, Nova Scotia, Canada
     when:
@@ -192,7 +350,33 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/gi1990-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1990
+    committees:
+      program:
+        - name: Colin Ware
+          role: chair
+        - name: Brian Barsky
+        - name: William B. Cowan
+        - name: Franklin Crow
+        - name: Wayne A. Davis
+        - name: Tim Dudley
+        - name: Alain Fournier
+        - name: A. Frank
+        - name: Mark Green
+        - name: Darwyn Peachey
+        - name: Przemysław Prusinkiewicz
+        - name: Marceli Wein
+        - name: Brian Wyvill
+    counts:
+      submissions:
+        breakdown:
+          - label: Refereed papers in the program
+            count: 33
+          - label: Invited papers
+            count: 3
   1991:
     location: Calgary, Alberta, Canada
     when:
@@ -202,11 +386,67 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://usenet.trashworldnews.com/?thread=456531
+        label: Program chairs
+      - type: program
+        url: https://usenet.trashworldnews.com/?thread=453476
+        label: Preliminary program
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/gi1991-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1991
     counts:
       submissions:
         overall:
           accepted: 33
+    committees:
+      program:
+        - name: Brian Wyvill
+          role: chair
+        - name: Brian Barsky
+        - name: Kellogg S. Booth
+        - name: William B. Cowan
+        - name: Franklin C. Crow
+        - name: Tim Dudley
+        - name: Eugene Fiume
+        - name: David Forsey
+        - name: Alain Fournier
+        - name: Mark Friedell
+        - name: Mark Green
+        - name: Jon Meads
+        - name: Darwyn Peachey
+        - name: Przemysław Prusinkiewicz
+        - name: Colin Ware
+        - name: Marceli Wein
+    deadlines:
+      - milestone: submission
+        at: 1990-10-31
+        deliverable: paper
+        reference: https://usenet.trashworldnews.com/?thread=456531
+      - milestone: submission
+        at: 1990-11-15
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://usenet.trashworldnews.com/?thread=456531
+      - milestone: submission
+        at: 1991-02-01
+        label: Cover artwork
+        reference: https://usenet.trashworldnews.com/?thread=456531
+      - milestone: notification
+        at: 1991-02-01
+        reference: https://usenet.trashworldnews.com/?thread=456531
+      - milestone: camera-ready
+        at: 1991-03-29
+        reference: https://usenet.trashworldnews.com/?thread=456531
+      - milestone: submission
+        at: 1991-05-01
+        label: Electronic Theatre
+        reference: https://usenet.trashworldnews.com/?thread=456531
+      - milestone: registration
+        at: 1991-05-01
+        tier: early
+        reference: https://usenet.trashworldnews.com/?thread=453476
   1992:
     location: Vancouver, British Columbia, Canada
     when:
@@ -216,11 +456,43 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/gi1992-frontmatter.pdf
+        label: Program committee roster
+      - type: source
+        url: https://groups.google.com/g/comp.graphics/c/vYsfPCGKnm4
+        label: Registration deadlines
     title: Graphics Interface 1992
     counts:
       submissions:
         overall:
           accepted: 37
+    committees:
+      program:
+        - name: Eugene Fiume
+          role: co-chair
+        - name: John Amanatides
+          role: co-chair
+        - name: Tony DeRose
+        - name: David Forsey
+        - name: Mark Green
+        - name: Saul Greenberg
+        - name: Przemysław Prusinkiewicz
+        - name: Hans-Peter Seidel
+        - name: Mikio Shinya
+        - name: Demetri Terzopoulos
+        - name: Martin Tuori
+        - name: Colin Ware
+        - name: Marceli Wein
+        - name: Brian Wyvill
+    deadlines:
+      - milestone: registration
+        at: 1992-04-17
+        tier: early
+        reference: https://groups.google.com/g/comp.graphics/c/vYsfPCGKnm4
+      - milestone: hotel
+        at: 1992-04-17
+        reference: https://groups.google.com/g/comp.graphics/c/vYsfPCGKnm4
   1993:
     location: Toronto, Ontario, Canada
     when:
@@ -230,11 +502,30 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/gi1993-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1993
     counts:
       submissions:
         overall:
           accepted: 35
+    committees:
+      program:
+        - name: Tom Calvert
+          role: chair
+        - name: Richard Bartels
+        - name: David Forsey
+        - name: Victor Klassen
+        - name: Doris Kochanek
+        - name: Barry Joe
+        - name: Marilyn Mantei
+        - name: Claudia Morawetz
+        - name: Przemysław Prusinkiewicz
+        - name: Mikio Shinya
+        - name: Kenneth Sloan
+        - name: Colin Ware
+        - name: Marceli Wein
   1994:
     location: Banff, Alberta, Canada
     when:
@@ -244,12 +535,39 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/gi1994-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 1994
     counts:
       submissions:
         overall:
           submitted: 55
           accepted: 28
+        by-track:
+          Full papers:
+            submitted: 55
+            accepted: 24
+        notes:
+          - The conference archive lists 28 overall acceptances. The proceedings chairs specify 24 accepted full papers and three invited papers.
+    committees:
+      program:
+        - name: Barry Joe
+          role: chair
+        - name: John Amanatides
+        - name: Richard Bartels
+        - name: Tom Calvert
+        - name: Sabine Coquillart
+        - name: Eugene Fiume
+        - name: David Forsey
+        - name: Victor Klassen
+        - name: Scott MacKenzie
+        - name: Claudia Morawetz
+        - name: Przemysław Prusinkiewicz
+        - name: Xavier Pueyo
+        - name: Mikio Shinya
+        - name: Kenneth Sloan
+        - name: Colin Ware
   1995:
     location: Québec City, Québec, Canada
     when:
@@ -259,12 +577,53 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://groups.google.com/g/sci.virtual-worlds.apps/c/q0Qz5AcUQRc
+        label: Program committee roster
     title: Graphics Interface 1995
     counts:
       submissions:
         overall:
           submitted: 64
           accepted: 33
+    committees:
+      program:
+        - name: Przemysław Prusinkiewicz
+          role: chair
+        - name: Chandrajit L. Bajaj
+        - name: Richard Bartels
+        - name: Jules Bloomenthal
+        - name: Tom Calvert
+        - name: Alain Fournier
+        - name: Ned Greene
+        - name: Marilyn Mantei
+        - name: Avi Naiman
+        - name: Darwyn Peachey
+        - name: Mikio Shinya
+        - name: Neil Stewart
+        - name: Colin Ware
+        - name: Brian Wyvill
+    deadlines:
+      - milestone: submission
+        at: 1994-10-31
+        deliverable: paper
+        reference: https://groups.google.com/g/sci.virtual-worlds.apps/c/q0Qz5AcUQRc
+      - milestone: submission
+        at: 1994-11-15
+        deliverable: proposal
+        label: Workshop proposals
+        reference: https://groups.google.com/g/sci.virtual-worlds.apps/c/q0Qz5AcUQRc
+      - milestone: notification
+        at: 1995-01-23
+        reference: https://groups.google.com/g/sci.virtual-worlds.apps/c/q0Qz5AcUQRc
+      - milestone: camera-ready
+        at: 1995-03-25
+        reference: https://groups.google.com/g/sci.virtual-worlds.apps/c/q0Qz5AcUQRc
+      - milestone: submission
+        at: 1995-03-31
+        deliverable: video
+        label: Film and video
+        reference: https://groups.google.com/g/sci.virtual-worlds.apps/c/q0Qz5AcUQRc
   1996:
     location: Toronto, Ontario, Canada
     when:
@@ -279,6 +638,8 @@ editions:
         label: Proceedings front matter
       - type: cfp
         url: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/30-IAPR-TC10.pdf#page=7
+      - type: cfp
+        url: https://graphicsinterface.org/wp-content/uploads/gi1995-frontmatter.pdf#page=12
     title: Graphics Interface 1996
     counts:
       submissions:
@@ -308,6 +669,17 @@ editions:
         at: 1995-10-31
         deliverable: paper
         reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/30-IAPR-TC10.pdf#page=7
+      - milestone: notification
+        at: 1996-02-01
+        reference: https://graphicsinterface.org/wp-content/uploads/gi1995-frontmatter.pdf#page=12
+      - milestone: camera-ready
+        at: 1996-03-28
+        reference: https://graphicsinterface.org/wp-content/uploads/gi1995-frontmatter.pdf#page=12
+      - milestone: submission
+        at: 1996-04-01
+        deliverable: video
+        label: Film and video
+        reference: https://graphicsinterface.org/wp-content/uploads/gi1995-frontmatter.pdf#page=12
   1997:
     location: Kelowna, British Columbia, Canada
     when:
@@ -567,6 +939,9 @@ editions:
         label: Society conference archive
       - type: cfp
         url: https://web.archive.org/web/20011212182935/http://www.cs.yorku.ca/~gi2002/CFP.htm
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/gi2002-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 2002
     counts:
       submissions:
@@ -592,6 +967,30 @@ editions:
       - milestone: camera-ready
         at: 2002-03-22
         reference: https://web.archive.org/web/20011212182935/http://www.cs.yorku.ca/~gi2002/CFP.htm
+    committees:
+      program:
+        - name: Wolfgang Stürzlinger
+          role: co-chair
+        - name: Michael D. McCool
+          role: co-chair
+        - name: Ravin Balakrishnan
+        - name: Gladimir Baranoski
+        - name: Thomas Ertl
+        - name: Michael Garland
+        - name: Craig Gotsman
+        - name: Carl Gutwin
+        - name: Christopher Healey
+        - name: Wolfgang Heidrich
+        - name: Jessica Hodgins
+        - name: Ted Kirkpatrick
+        - name: Yoshifumi Kitamura
+        - name: Paul Lalonde
+        - name: Hanspeter Pfister
+        - name: Pierre Poulin
+        - name: Holly Rushmeier
+        - name: Peter-Pike Sloan
+        - name: Thomas Strothotte
+        - name: Michiel van de Panne
   2003:
     location: Halifax, Nova Scotia, Canada
     when:
@@ -898,12 +1297,49 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/gi2009-frontmatter.pdf
+        label: Program committee roster
     title: Graphics Interface 2009
     counts:
       submissions:
         overall:
           submitted: 77
           accepted: 38
+        acceptedAs:
+          regular: 28
+          short: 4
+        notes:
+          - The conference archive lists 38 overall acceptances. The proceedings chairs specify 28 accepted regular papers and four accepted notes.
+    committees:
+      program:
+        - name: Amy Gooch
+          role: co-chair
+        - name: Melanie Tory
+          role: co-chair
+        - name: Xavier Granier
+        - name: Wolfgang Heidrich
+        - name: Bill Kapralos
+        - name: David Mould
+        - name: Christopher Healey
+        - name: Paul Lalonde
+        - name: Lyn Bartram
+        - name: Pourang Irani
+        - name: Colin Swindells
+        - name: Kirstie Hawkey
+        - name: Carl Gutwin
+        - name: Ed Lank
+        - name: Michael Neff
+        - name: Torsten Möller
+        - name: Peter-Pike Sloan
+        - name: Chris Wyman
+        - name: Karan Singh
+        - name: Lichan Hong
+        - name: Joanna McGrenere
+        - name: David Pinelle
+        - name: Brian Wyvill
+        - name: Bob Lewis
+        - name: Victoria Interrante
   2010:
     location: Ottawa, Ontario, Canada
     when:
@@ -1471,6 +1907,9 @@ editions:
         label: Society conference archive
       - type: cfp
         url: https://conferences.graphicsinterface.org/2022/submissions/cfp/
+      - type: source
+        url: https://graphicsinterface.org/wp-content/uploads/gi2022-frontmatter.pdf#page=6
+        label: Program committee roster
     title: Graphics Interface 2022
     deadlines:
       - milestone: submission
@@ -1495,6 +1934,72 @@ editions:
         reference: https://conferences.graphicsinterface.org/2022/submissions/cfp/
         id: notification-round-2
         label: Round 2
+    committees:
+      program:
+        - name: Deborah Fels
+          role: co-chair
+        - name: Sheldon Andrews
+          role: co-chair
+        - name: Aline Normoyle
+        - name: Amira Ghenai
+        - name: Andrea Bunt
+        - name: Andriy Pavlovych
+        - name: Barrett Ens
+        - name: Binh-Son Hua
+        - name: Bochang Moon
+        - name: Carl Gutwin
+        - name: Carrie Demman Epps
+        - name: Charalambos Poullis
+        - name: Charles Perin
+        - name: Chris Joslin
+        - name: Christopher Collins
+        - name: Craig Kaplan
+        - name: Daniel Rea
+        - name: David Labbé
+        - name: David Mould
+        - name: Dingzeyu Li
+        - name: Ed Lank
+        - name: Ehud Sharlin
+        - name: Emily Whiting
+        - name: Enamul Hoque
+        - name: Eric Paquette
+        - name: Evan Hibbard
+        - name: Fateme Rajabiyazdi
+        - name: Florian Golemo
+        - name: Helen Ai He
+        - name: Hsueh-Ti Derek Liu
+        - name: Ibraheem Alhashim
+        - name: Joanna McGrenere
+        - name: Jochen Lang
+        - name: Johann David Wentzel
+        - name: KangKang Yin
+        - name: Karyn Moffatt
+        - name: Manyi Li
+        - name: Maria Shugrina
+        - name: Michaël Gharbi
+        - name: Michael McGuffin
+        - name: Michelle Annett
+        - name: Mikhail Bessmeltsev
+        - name: Miles Macklin
+        - name: Morgan McGuire
+        - name: Nikhita Joshi
+        - name: Nobuyuki Umetani
+        - name: Oliver Schneider
+        - name: Oliver van Kaick
+        - name: Orland Hoeber
+        - name: Parmit Chilana
+        - name: Ryan Goldade
+        - name: Scott Bateman
+        - name: Shital Desai
+        - name: Sidney Fels
+        - name: Somang Nam
+        - name: Tiberiu Popa
+        - name: Torsten Möller
+        - name: Wesley Willett
+        - name: Charlotte Tang
+      organizing:
+        - name: Adrien Gruson
+          role: chair
   2023:
     location: Victoria, British Columbia, Canada
     when:
@@ -1506,6 +2011,9 @@ editions:
         label: Society conference archive
       - type: cfp
         url: https://conferences.graphicsinterface.org/2023/cfp/
+      - type: source
+        url: https://conferences.graphicsinterface.org/2023/committee/
+        label: Program committee roster
     title: Graphics Interface 2023
     deadlines:
       - milestone: submission
@@ -1535,6 +2043,65 @@ editions:
         reference: https://conferences.graphicsinterface.org/2023/cfp/
         id: camera-ready-round-2
         label: Round 2
+    committees:
+      program:
+        - name: Charles Perin
+          role: co-chair
+        - name: KangKang Yin
+          role: co-chair
+        - name: Andrea Bunt
+        - name: Aunnoy Mutasim
+        - name: Barrett Ens
+        - name: Basile Fraboni
+        - name: Bochang Moon
+        - name: Brandon Haworth
+        - name: Carl Gutwin
+        - name: Charis Poullis
+        - name: Charlotte Tang
+        - name: Chris Joslin
+        - name: David Mould
+        - name: Dingzeyu Li
+        - name: Evan Hibbard
+        - name: Fateme Rajabiyazdi
+        - name: Fraser Anderson
+        - name: Hamid Mansoor
+        - name: Hao-Chuan Wang
+        - name: Hsueh-Ti Derek Liu
+        - name: Jian Zhao
+        - name: Joseph LaViola
+        - name: Karyn Moffatt
+        - name: Lei Lan
+        - name: Libin Liu
+        - name: Lionel Reveret
+        - name: Lonni Besançon
+        - name: Lyn Bartram
+        - name: Marcos Serrano
+        - name: Mengyu Chu
+        - name: Michael Brown
+        - name: Michelle Annett
+        - name: Mikhail Bessmeltsev
+        - name: Morgan McGuire
+        - name: Aline Normoyle
+        - name: Oliver Schneider
+        - name: Petros Faloutsos
+        - name: Qiong Zeng
+        - name: Sabrina Lakhdhir
+        - name: Scott Bateman
+        - name: Sheldon Andrews
+        - name: Somang Nam
+        - name: Sunghee Lee
+        - name: Taku Komura
+        - name: Teseo Schneider
+        - name: Tiberiu Popa
+        - name: Torsten Möller
+        - name: Tracy Hammond
+        - name: Wesley Willett
+        - name: Xiyao Wang
+        - name: Zhen Li
+        - name: Zhong Ren
+      organizing:
+        - name: Miguel Nacenta
+          role: chair
   2024:
     location: Halifax, Nova Scotia, Canada
     when:
