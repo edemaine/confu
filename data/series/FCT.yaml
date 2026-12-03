@@ -15,6 +15,25 @@ editions:
       - url: https://dblp.org/rec/conf/fct/1977
         type: source
         label: Bibliographic record
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-37084-0/1
+        label: Proceedings front matter
+    committees:
+      program:
+        - name: Marek Karpiński
+          role: chair
+      organizing:
+        - name: Lothar Budach
+        - name: Jerzy Grzymała-Busse
+        - name: J. H. Hoehnke
+        - name: Marek Karpiński
+        - name: R. Knast
+        - name: Wiktor Marek
+        - name: Zdzisław Pawlak
+        - name: Aleš Pultr
+        - name: Andrzej Salwicki
+        - name: Zbigniew Semadeni
+        - name: Andrzej Wiweger
   1979:
     when:
       start: 1979-09-17
@@ -41,6 +60,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-38765-7/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://ir.cwi.nl/pub/27512/Nr.%202%20(oktober%201980)#page=36
     committees:
       program:
         - name: J. Berstel
@@ -61,6 +82,24 @@ editions:
         - name: A. Pultr
         - name: A. Salomaa
         - name: H. Thiele
+      organizing:
+        - name: János Demetrovics
+          role: secretary
+    counts:
+      submissions:
+        notes:
+          - The proceedings preface reports more than 100 submissions.
+    deadlines:
+      - milestone: submission
+        at: 1981-01-10
+        deliverable: paper
+        reference: https://ir.cwi.nl/pub/27512/Nr.%202%20(oktober%201980)#page=36
+      - milestone: notification
+        at: 1981-03-10
+        reference: https://ir.cwi.nl/pub/27512/Nr.%202%20(oktober%201980)#page=36
+      - milestone: camera-ready
+        at: 1981-05-10
+        reference: https://ir.cwi.nl/pub/27512/Nr.%202%20(oktober%201980)#page=36
   1983:
     when:
       start: 1983-08-21
@@ -123,6 +162,9 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-39636-9/1
         type: source
         label: Proceedings front matter
+      - type: source
+        url: https://ir.cwi.nl/pub/27512/Nr.%2010%20(oktober%201984)#page=41
+        label: Contemporary conference announcement
     counts:
       submissions:
         overall:
@@ -159,6 +201,21 @@ editions:
         - name: C. P. Schnorr
         - name: J. W. Thatcher
         - name: H. Thiele
+      organizing:
+        - name: Lothar Budach
+          role: chair
+          affiliation: Humboldt University of Berlin
+    deadlines:
+      - milestone: submission
+        at: 1985-01-25
+        deliverable: paper
+        reference: https://ir.cwi.nl/pub/27512/Nr.%2010%20(oktober%201984)#page=41
+      - milestone: notification
+        at: 1985-04-12
+        reference: https://ir.cwi.nl/pub/27512/Nr.%2010%20(oktober%201984)#page=41
+      - milestone: camera-ready
+        at: 1985-05-24
+        reference: https://ir.cwi.nl/pub/27512/Nr.%2010%20(oktober%201984)#page=41
   1987:
     when:
       start: 1987-06-22
@@ -273,6 +330,42 @@ editions:
       - milestone: registration
         at: 1995-06-30
         tier: early
+    committees:
+      program:
+        - name: J. Balcázar
+          affiliation: Barcelona
+        - name: R. G. Bukharaev
+          affiliation: Kazan
+        - name: Z. Ésik
+          affiliation: Szeged
+        - name: J. Gruska
+          affiliation: Bratislava
+        - name: T. Hagerup
+          affiliation: Saarbrücken
+        - name: H. Jürgensen
+          affiliation: London, Canada
+        - name: M. Main
+          affiliation: Boulder
+        - name: U. Montanari
+          affiliation: Pisa
+        - name: E.-R. Olderog
+          affiliation: Oldenburg
+        - name: T. Ottmann
+          affiliation: Freiburg
+        - name: G. Păun
+          affiliation: Bucharest
+        - name: H. Reichel
+          affiliation: Dresden
+        - name: A. Slissenko
+          affiliation: Paris
+        - name: J. Tiuryn
+          affiliation: Warsaw
+        - name: P. Vitányi
+          affiliation: Amsterdam
+        - name: I. Wegener
+          affiliation: Dortmund
+        - name: P. Widmayer
+          affiliation: Zürich
   1997:
     when:
       start: 1997-09-01
@@ -287,16 +380,82 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-69529-5/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://ai.stanford.edu/~suresh/theory/conf/cfp-old.html
     counts:
       submissions:
         breakdown:
           - label: revised full papers in the proceedings
             count: 34
+        overall:
+          submitted: 72
+          accepted: 34
+    committees:
+      program:
+        - name: Bogdan S. Chlebus
+          role: co-chair
+          affiliation: Warsaw
+        - name: Gabriel Ciobanu
+          affiliation: Iași
+        - name: Ludwik Czaja
+          role: co-chair
+          affiliation: Warsaw
+        - name: Zoltán Ésik
+          affiliation: Szeged
+        - name: Jifeng He
+          affiliation: Oxford
+        - name: Jozef Gruska
+          affiliation: Bratislava
+        - name: Marek Karpinski
+          affiliation: Bonn and Berkeley
+        - name: Mirosław Kutyłowski
+          affiliation: Paderborn and Wrocław
+        - name: Andrzej Lingas
+          affiliation: Lund
+        - name: Antonio Maggiolo-Schettini
+          affiliation: Pisa
+        - name: Vladimir Nepomniaschy
+          affiliation: Novosibirsk
+        - name: Christos Papadimitriou
+          affiliation: Berkeley
+        - name: José Rolim
+          affiliation: Geneva
+        - name: Andrzej Salwicki
+          affiliation: Pau
+        - name: Paul Spirakis
+          affiliation: Patras
+        - name: Peter Starke
+          affiliation: Berlin
+        - name: Rüdiger Valk
+          affiliation: Hamburg
+        - name: Jan van Leeuwen
+          affiliation: Utrecht
+        - name: Klaus Wagner
+          affiliation: Würzburg
+        - name: Marek Zaionc
+          affiliation: Kraków
+      organizing:
+        - name: Bogdan S. Chlebus
+        - name: Krzysztof Ciebiera
+        - name: Ludwik Czaja
+        - name: Maciej Ślusarek
+        - name: Marek Zaionc
+    deadlines:
+      - milestone: submission
+        at: 1997-03-09
+        deliverable: paper
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-old.html
   1999:
     title: 12th International Symposium on Fundamentals of Computation Theory
     deadlines:
       - milestone: submission
         at: 1999-04-01
+      - milestone: notification
+        at: 1999-05-30
+        reference: https://groups.google.com/g/muc.lists.concurrency/c/sbsJhySU1qo
+      - milestone: camera-ready
+        at: 1999-06-07
+        reference: https://groups.google.com/g/muc.lists.concurrency/c/sbsJhySU1qo
     when:
       start: 1999-08-30
       end: 1999-09-03
@@ -312,6 +471,8 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-48321-2/1
         type: source
         label: Proceedings front matter
+      - type: cfp
+        url: https://groups.google.com/g/muc.lists.concurrency/c/sbsJhySU1qo
     counts:
       submissions:
         overall:
@@ -688,6 +849,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://fct2013.csc.liv.ac.uk/cfp.html
+      - type: source
+        url: https://fct2013.csc.liv.ac.uk/register.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -721,6 +885,10 @@ editions:
         at: 2013-05-31
       - milestone: camera-ready
         at: 2013-06-10
+      - milestone: registration
+        at: 2013-07-15
+        tier: early
+        reference: https://fct2013.csc.liv.ac.uk/register.html
   2015:
     when:
       start: 2015-08-17

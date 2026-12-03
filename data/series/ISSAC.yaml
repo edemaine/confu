@@ -291,8 +291,12 @@ editions:
     title: 14th International Symposium on Symbolic and Algebraic Computation
     location: Portland, Oregon, USA
     when:
-      start: 1989-07-17
-      end: 1989-07-19
+      - start: 1989-07-16
+        end: 1989-07-16
+        label: tutorials
+      - start: 1989-07-17
+        end: 1989-07-19
+        label: conference
     links:
       - type: source
         url: https://issac.hosting.acm.org/past.php
@@ -305,6 +309,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://netlib.org/na-digest-html/88/v88n51.html
+      - type: source
+        url: https://netlib.org/na-digest-html/89/v89n23.html
+        label: Advance program circulated by the conference chair
     counts:
       submissions:
         breakdown:
@@ -312,11 +319,41 @@ editions:
             count: 46
     committees:
       program:
+        - name: Manuel Bronstein
+          affiliation: IBM
+        - name: Bobby F. Caviness
+          affiliation: University of Delaware
+        - name: Patrizia Gianni
+          affiliation: University of Pisa
         - name: Gaston Gonnet
           role: chair
+          affiliation: University of Waterloo
+        - name: Anthony Hearn
+          affiliation: RAND Corporation
+        - name: Tetsuo Ida
+          affiliation: University of Tsukuba
+        - name: Daniel Lazard
+          affiliation: Université Paris
+        - name: Teo Mora
+          affiliation: Università di Genova
+        - name: Franz Winkler
+          affiliation: Johannes Kepler University
       organizing:
         - name: Kamal Abdali
           role: chair
+          affiliation: National Science Foundation
+        - name: Bruce Jensen
+          role: local arrangements chair
+          affiliation: Portland State University
+        - name: Dennis Arnon
+          role: exhibition chair
+          affiliation: Xerox PARC
+        - name: Keith Geddes
+          role: tutorials chair
+          affiliation: University of Waterloo
+        - name: Benton Leong
+          role: publicity chair
+          affiliation: University of Waterloo
     deadlines:
       - milestone: submission
         at: 1989-02-17
@@ -325,6 +362,13 @@ editions:
         at: 1989-03-24
       - milestone: camera-ready
         at: 1989-04-24
+      - milestone: registration
+        at: 1989-06-28
+        tier: early
+        reference: https://netlib.org/na-digest-html/89/v89n23.html
+      - milestone: hotel
+        at: 1989-06-18
+        reference: https://netlib.org/na-digest-html/89/v89n23.html
   1990:
     title: 15th International Symposium on Symbolic and Algebraic Computation
     location: Tokyo, Japan
@@ -371,6 +415,9 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac91.html
         label: Proceedings index
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car9.pdf#page=7
+        label: Contemporary conference report
     counts:
       submissions:
         breakdown:
@@ -387,6 +434,8 @@ editions:
           role: cochair
         - name: Fritz Schwarz
           role: cochair
+    notes:
+      - The contemporary conference report records more than 250 participants, more than 230 submissions, and about 70 accepted papers.
   1992:
     title: 17th International Symposium on Symbolic and Algebraic Computation
     location: Berkeley, California, USA
@@ -412,10 +461,23 @@ editions:
             count: 49
     committees:
       program:
+        - name: Bruce Char
+        - name: Henri Cohen
+        - name: James Davenport
+        - name: Jean Della Dora
+        - name: John Gilbert
+        - name: Lakshman Y. N.
         - name: Daniel Lazard
-          role: cochair
+          role: co-chair
+        - name: Gerhard Michler
+        - name: Michael Monagan
+        - name: Jean-Jacques Risler
+        - name: Horst Simon
+        - name: Stanly Steinberg
         - name: Barry Trager
-          role: cochair
+          role: co-chair
+        - name: Carlo Traverso
+        - name: Richard Zippel
       organizing:
         - name: Erich Kaltofen
           role: chair
@@ -429,6 +491,11 @@ editions:
           part: late
       - milestone: camera-ready
         at: 1992-04-29
+      - milestone: submission
+        at: 1992-01-02
+        deliverable: paper
+        label: Airmail postmark
+        reference: https://netlib.org/na-digest-html/91/v91n46.html
   1993:
     title: 18th International Symposium on Symbolic and Algebraic Computation
     location: Kyiv, Ukraine
@@ -518,8 +585,12 @@ editions:
     title: 21st International Symposium on Symbolic and Algebraic Computation
     location: Zurich, Switzerland
     when:
-      start: 1996-07-24
-      end: 1996-07-26
+      - start: 1996-07-23
+        end: 1996-07-23
+        label: tutorials
+      - start: 1996-07-24
+        end: 1996-07-26
+        label: conference
     links:
       - type: source
         url: https://issac.hosting.acm.org/past.php
@@ -529,6 +600,14 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac96.html
         label: Proceedings index
+      - type: source
+        url: https://netlib.org/na-digest-html/95/v95n42.html
+        label: Call for papers circulated by the program chair
+      - type: source
+        url: https://ftp5.gwdg.de/pub/math/CA-Rundbrief/car19.pdf#page=14
+        label: Contemporary conference report
+      - type: cfp
+        url: https://www.cs.cmu.edu/~andrzej/conf-deadlines.ftp.html
     counts:
       submissions:
         breakdown:
@@ -536,11 +615,28 @@ editions:
             count: 41
     committees:
       program:
+        - name: John Cannon
+          role: vice-chair
         - name: Bobby F. Caviness
           role: chair
+        - name: Marie-Françoise Coste-Roy
+        - name: Keith Geddes
+        - name: Patrizia Gianni
+        - name: Richard Liska
+        - name: Austin Lobo
+        - name: Bud Mishra
+        - name: Marko Petkovšek
+        - name: Felix Ulmer
       organizing:
         - name: Erwin Engeler
           role: chair
+    notes:
+      - The contemporary conference report estimated attendance at 150–200.
+    deadlines:
+      - milestone: submission
+        at: 1996-01-08
+        deliverable: paper
+        reference: https://www.cs.cmu.edu/~andrzej/conf-deadlines.ftp.html
   1997:
     title: 22nd International Symposium on Symbolic and Algebraic Computation
     location: Maui, Hawaii, USA
@@ -842,11 +938,17 @@ editions:
       - type: source
         label: Deadline source
         url: https://www3.risc.jku.at/conferences/issac2004/dates.html
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1005285
+        label: Proceedings front matter
     counts:
       submissions:
         breakdown:
           - label: contributions indexed in the proceedings
             count: 46
+        overall:
+          submitted: 131
+          accepted: 43
     committees:
       program:
         - name: Michael Singer
@@ -885,11 +987,17 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.sigsam.org/issac/2005/dates.html
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1073884
+        label: Proceedings front matter
     counts:
       submissions:
         breakdown:
           - label: contributions indexed in the proceedings
             count: 51
+        overall:
+          submitted: 111
+          accepted: 48
     committees:
       program:
         - name: Peter Paule
@@ -925,11 +1033,16 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20060509015159id_/http://issac2006.dima.unige.it/call2.html
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1145768
+        label: Proceedings front matter
     counts:
       submissions:
         breakdown:
           - label: contributions indexed in the proceedings
             count: 54
+        overall:
+          submitted: 97
     committees:
       program:
         - name: David Saunders
@@ -971,11 +1084,17 @@ editions:
       - type: source
         label: Deadline source
         url: https://netlib.org/na-digest-html/07/v07n22.html
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1277548
+        label: Proceedings front matter
     counts:
       submissions:
         breakdown:
           - label: contributions indexed in the proceedings
             count: 53
+        overall:
+          submitted: 98
+          accepted: 50
     committees:
       program:
         - name: Bernard Mourrain
@@ -1021,11 +1140,21 @@ editions:
       - type: source
         label: Deadline source
         url: https://www3.risc.jku.at/conferences/issac2008/index.php?content=dates
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1390768
+        label: Proceedings front matter
+      - type: source
+        url: https://www3.risc.jku.at/conferences/issac2008/index.php?content=registration
+        label: Registration deadlines
     counts:
       submissions:
         breakdown:
           - label: contributions indexed in the proceedings
             count: 46
+          - label: papers accepted for review
+            count: 99
+        overall:
+          accepted: 40
     committees:
       program:
         - name: Laureano Gonzalez-Vega
@@ -1042,6 +1171,10 @@ editions:
             reason: extended
       - milestone: notification
         at: 2008-03-24
+      - milestone: registration
+        at: 2008-06-20
+        tier: early
+        reference: https://www3.risc.jku.at/conferences/issac2008/index.php?content=registration
   2009:
     title: 34th International Symposium on Symbolic and Algebraic Computation
     location: Seoul, South Korea
@@ -1056,6 +1189,9 @@ editions:
         url: https://dl.acm.org/doi/proceedings/10.1145/1576702
       - type: website
         url: https://issac.hosting.acm.org/2009/
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1576702
+        label: Proceedings front matter
     committees:
       program:
         - name: Erich Kaltofen
@@ -1065,6 +1201,10 @@ editions:
           role: cochair
         - name: Alan Park
           role: cochair
+    counts:
+      submissions:
+        overall:
+          accepted: 47
   2010:
     title: 35th International Symposium on Symbolic and Algebraic Computation
     location: Munich, Germany
@@ -1085,6 +1225,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://issac.hosting.acm.org/2010/important-dates/
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1837934
+        label: Proceedings front matter
     committees:
       program:
         - name: Stephen Watt
@@ -1170,6 +1313,11 @@ editions:
       - milestone: registration
         at: 2010-06-30
         tier: early
+    counts:
+      submissions:
+        overall:
+          submitted: 110
+          accepted: 45
   2011:
     title: 36th International Symposium on Symbolic and Algebraic Computation
     location: San Jose, California, USA
@@ -1196,12 +1344,19 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2011/
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1993886
+        label: Proceedings front matter
+      - type: source
+        url: https://issac.hosting.acm.org/2011/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         notes:
           - Counted from the organizers’ accepted full papers list.
         overall:
           accepted: 44
+          submitted: 83
     committees:
       program:
         - name: Ioannis Z. Emiris
@@ -1287,6 +1442,10 @@ editions:
         at: 2011-03-10
       - milestone: camera-ready
         at: 2011-03-31
+      - milestone: registration
+        at: 2011-05-16
+        tier: early
+        reference: https://issac.hosting.acm.org/2011/registration.html
   2012:
     title: 37th International Symposium on Symbolic and Algebraic Computation
     location: Grenoble, France
@@ -1310,6 +1469,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2012/
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F2442829
+        label: Proceedings front matter
     committees:
       program:
         - name: Mark van Hoeij
@@ -1408,6 +1570,11 @@ editions:
         tracks:
           - Posters
           - Software presentations
+    counts:
+      submissions:
+        overall:
+          submitted: 86
+          accepted: 46
   2013:
     title: 38th International Symposium on Symbolic and Algebraic Computation
     location: Boston, Massachusetts, USA
@@ -1892,6 +2059,11 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2017/
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3087604
+        label: Proceedings front matter
+      - type: cfp
+        url: https://issac.hosting.acm.org/2017/registration.php
     committees:
       program:
         - name: Mohab Safey El Din
@@ -1983,6 +2155,14 @@ editions:
         previous:
           - at: 2017-05-02
             reason: extended
+      - milestone: registration
+        at: 2017-07-23
+        label: Online registration
+        reference: https://issac.hosting.acm.org/2017/registration.php
+    counts:
+      submissions:
+        overall:
+          accepted: 55
   2018:
     title: 43rd International Symposium on Symbolic and Algebraic Computation
     location: New York, New York, USA
@@ -2125,6 +2305,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2019/CallForParticipation.txt
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3326229
+        label: Proceedings front matter
     committees:
       program:
         - name: Manuel Kauers
@@ -2215,6 +2398,10 @@ editions:
       - milestone: registration
         at: 2019-06-15
         tier: early
+    counts:
+      submissions:
+        overall:
+          accepted: 44
   2020:
     title: 45th International Symposium on Symbolic and Algebraic Computation
     location: Online
@@ -2361,6 +2548,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2021/
+      - type: source
+        url: https://issac.hosting.acm.org/2021/calls/final-call-for-participation.txt
+        label: Registration deadlines
     counts:
       submissions:
         notes:
@@ -2458,6 +2648,10 @@ editions:
         reference: https://www.issac-conference.org/2021/
       - milestone: camera-ready
         at: 2021-05-18
+      - milestone: registration
+        at: 2021-06-30
+        tier: early
+        reference: https://issac.hosting.acm.org/2021/calls/final-call-for-participation.txt
   2022:
     title: 47th International Symposium on Symbolic and Algebraic Computation
     location: Lille, France
@@ -2605,6 +2799,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2023/
+      - type: source
+        url: https://issac.hosting.acm.org/2023/registration.php
+        label: Registration deadlines
     counts:
       submissions:
         notes:
@@ -2712,6 +2909,14 @@ editions:
           - at: 2023-05-22
             reason: extended
         reference: https://www.issac-conference.org/2023/
+      - milestone: registration
+        at: 2023-06-04
+        tier: early
+        reference: https://issac.hosting.acm.org/2023/registration.php
+      - milestone: registration
+        at: 2023-06-30
+        tier: late
+        reference: https://issac.hosting.acm.org/2023/registration.php
   2024:
     title: 49th International Symposium on Symbolic and Algebraic Computation
     location: Raleigh, North Carolina, USA
@@ -2733,6 +2938,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2024/
+      - type: source
+        url: https://issac.hosting.acm.org/2024/registration.php
+        label: Registration deadlines
     counts:
       submissions:
         notes:
@@ -2844,6 +3052,14 @@ editions:
         previous:
           - at: 2024-05-21
             reason: extended
+      - milestone: registration
+        at: 2024-07-03
+        tier: early
+        reference: https://issac.hosting.acm.org/2024/registration.php
+      - milestone: registration
+        at: 2024-07-08
+        tier: late
+        reference: https://issac.hosting.acm.org/2024/registration.php
   2025:
     title: 50th International Symposium on Symbolic and Algebraic Computation
     location: Guanajuato, Mexico
@@ -2865,6 +3081,11 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2025/
+      - type: cfp
+        url: https://issac.hosting.acm.org/2025/calls/ISSAC25-CFP-3.txt
+      - type: source
+        url: https://issac.hosting.acm.org/2025/registration.php
+        label: Registration deadlines
     counts:
       submissions:
         notes:
@@ -2964,6 +3185,17 @@ editions:
       - milestone: notification
         at: 2025-05-16
         reference: https://www.issac-conference.org/2025/
+      - milestone: camera-ready
+        at: 2025-05-21
+        reference: https://issac.hosting.acm.org/2025/calls/ISSAC25-CFP-3.txt
+      - milestone: registration
+        at: 2025-07-17
+        tier: early
+        reference: https://issac.hosting.acm.org/2025/registration.php
+      - milestone: registration
+        at: 2025-07-24
+        tier: late
+        reference: https://issac.hosting.acm.org/2025/registration.php
   2026:
     title: 51st International Symposium on Symbolic and Algebraic Computation
     location: Oldenburg, Germany
@@ -2985,6 +3217,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2026/
+      - type: source
+        url: https://issac.hosting.acm.org/2026/registration.php
+        label: Registration deadlines
     counts:
       submissions:
         notes:
@@ -3015,6 +3250,10 @@ editions:
         at: 2026-05-01
       - milestone: camera-ready
         at: 2026-05-08
+      - milestone: registration
+        at: 2026-06-14T23:59:00-12:00
+        tier: regular
+        reference: https://issac.hosting.acm.org/2026/registration.php
     committees:
       program:
         - name: Alin Bostan

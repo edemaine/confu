@@ -299,11 +299,36 @@ editions:
         url: https://usenet.trashworldnews.com/?thread=710930
     committees:
       program:
+        - name: E. Allen Emerson
+          affiliation: University of Texas at Austin
+        - name: Norman Hutchinson
+          affiliation: University of British Columbia
         - name: Richard Ladner
           role: chair
+          affiliation: University of Washington
+        - name: Nancy Lynch
+          affiliation: MIT
+        - name: Yoram Moses
+          affiliation: Weizmann Institute
+        - name: Charles Rackoff
+          affiliation: University of Toronto
+        - name: Michael Saks
+          affiliation: University of California, San Diego
+        - name: Baruch Schieber
+          affiliation: IBM T. J. Watson Research Center
+        - name: William Weihl
+          affiliation: MIT
+        - name: Jeannette Wing
+          affiliation: Carnegie Mellon University
+        - name: Lenore Zuck
+          affiliation: Yale University
       organizing:
-        - name: William Collins
+        - name: Luigi Logrippo
           role: chair
+          affiliation: University of Ottawa
+        - name: William Collins
+          role: local arrangements chair
+          affiliation: Ottawa-Carleton Research Institute
     counts:
       submissions:
         breakdown:
@@ -1110,6 +1135,10 @@ editions:
         previous:
           - at: 2004-05-29
             reason: extended
+      - milestone: registration
+        at: 2004-06-28
+        tier: early
+        reference: http://www.podc.org/podc2004/
     when:
       start: 2004-07-25
       end: 2004-07-28
@@ -1183,6 +1212,9 @@ editions:
       - milestone: registration
         at: 2005-06-13
         tier: early
+      - milestone: hotel
+        at: 2005-06-24
+        reference: http://www.podc.org/podc2005/
     when:
       start: 2005-07-17
       end: 2005-07-20
@@ -1450,6 +1482,14 @@ editions:
         at: 2008-04-18
       - milestone: camera-ready
         at: 2008-05-18
+      - milestone: registration
+        at: 2008-08-01
+        tier: regular
+        reference: http://www.podc.org/podc2008/registration.shtml
+      - milestone: registration
+        at: 2008-08-11
+        tier: late
+        reference: http://www.podc.org/podc2008/registration.shtml
     when:
       start: 2008-08-18
       end: 2008-08-21
@@ -1462,6 +1502,9 @@ editions:
       - url: https://people.csail.mit.edu/idish/sigactNews/DC-col32-Dec08.pdf
         type: source
         label: Conference report
+      - type: source
+        url: http://www.podc.org/podc2008/registration.shtml
+        label: Registration deadlines
     committees:
       program:
         - name: Azer Bestavros
@@ -1536,6 +1579,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.podc.org/podc2009/important_dates.shtml
+      - type: cfp
+        url: https://www.podc.org/podc2009/registration.shtml
     committees:
       program:
         - name: Ittai Abraham
@@ -1609,6 +1654,13 @@ editions:
           - Brief announcements
       - milestone: camera-ready
         at: 2009-05-28
+      - milestone: registration
+        at: 2009-07-12
+        tier: early
+        reference: https://www.podc.org/podc2009/registration.shtml
+      - milestone: hotel
+        at: 2009-06-22
+        reference: https://www.podc.org/podc2009/registration.shtml
   2010:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -1635,6 +1687,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.podc.org/podc2010/important_dates.shtml
+      - type: source
+        url: https://www.podc.org/podc2010/registration.shtml
+        label: Registration deadlines
     committees:
       program:
         - name: Rachid Guerraoui
@@ -1697,6 +1752,13 @@ editions:
         at: 2010-05-26
         tracks:
           - Brief announcements
+      - milestone: registration
+        at: 2010-06-27
+        tier: early
+        reference: https://www.podc.org/podc2010/registration.shtml
+        previous:
+          - at: 2010-06-24
+            reason: extended
   2011:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -1723,6 +1785,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.podc.org/podc2011/important_dates.shtml
+      - type: source
+        url: https://www.podc.org/podc2011/registration.shtml
+        label: Registration deadlines
     committees:
       program:
         - name: Pierre Fraigniaud
@@ -1782,6 +1847,10 @@ editions:
         at: 2011-03-31T23:59:00-10:00
         tracks:
           - Brief announcements
+      - milestone: registration
+        at: 2011-05-16
+        tier: early
+        reference: https://www.podc.org/podc2011/registration.shtml
   2012:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -1808,6 +1877,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.podc.org/podc2012/important_dates.shtml
+      - type: source
+        url: https://www.podc.org/podc2012/registration.shtml
+        label: Registration deadlines
     committees:
       program:
         - name: Alessandro Panconesi
@@ -1865,6 +1937,10 @@ editions:
         at: 2012-05-13T23:59:00-10:00
         tracks:
           - Brief announcements
+      - milestone: registration
+        at: 2012-06-15
+        tier: early
+        reference: https://www.podc.org/podc2012/registration.shtml
   2013:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -1934,6 +2010,10 @@ editions:
         at: 2013-04-20
       - milestone: camera-ready
         at: 2013-05-27
+      - milestone: registration
+        at: 2013-06-21
+        tier: early
+        reference: https://www.podc.org/podc2013/
   2014:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -2032,6 +2112,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.podc.org/podc2015/call-for-papers/
+      - type: source
+        url: https://www.podc.org/podc2015/registration/
+        label: Registration deadlines
     committees:
       program:
         - name: Hagit Attiya
@@ -2097,6 +2180,14 @@ editions:
         at: 2015-04-27
       - milestone: camera-ready
         at: 2015-05-15
+      - milestone: registration
+        at: 2015-06-22
+        tier: early
+        reference: https://www.podc.org/podc2015/registration/
+      - milestone: registration
+        at: 2015-07-13
+        tier: late
+        reference: https://www.podc.org/podc2015/registration/
   2016:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -2117,6 +2208,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.podc.org/podc2016/call-for-papers/
+      - type: source
+        url: https://www.podc.org/podc2016/registration/
+        label: Registration deadlines
     committees:
       program:
         - name: Andrzej Pelc
@@ -2172,6 +2266,14 @@ editions:
         at: 2016-04-29
       - milestone: camera-ready
         at: 2016-05-23
+      - milestone: registration
+        at: 2016-06-27
+        tier: early
+        reference: https://www.podc.org/podc2016/registration/
+      - milestone: registration
+        at: 2016-07-18
+        tier: regular
+        reference: https://www.podc.org/podc2016/registration/
   2017:
     title: ACM Symposium on Principles of Distributed Computing
     when:
@@ -2946,6 +3048,10 @@ editions:
         at: 2025-04-17
       - milestone: camera-ready
         at: 2025-05-05
+      - milestone: registration
+        at: 2025-05-31
+        tier: early
+        reference: https://www.podc.org/podc2025/
   2026:
     title: ACM Symposium on Principles of Distributed Computing
     when:

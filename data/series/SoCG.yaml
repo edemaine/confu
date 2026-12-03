@@ -156,6 +156,8 @@ editions:
       - type: source
         label: Deadline source
         url: https://usenet.trashworldnews.com/?thread=619633
+      - type: cfp
+        url: https://doi.org/10.1145/58395.58397
     counts:
       submissions:
         overall:
@@ -181,6 +183,10 @@ editions:
       - milestone: registration
         at: 1989-05-15
         tier: early
+      - milestone: submission
+        at: 1988-12-15
+        deliverable: paper
+        reference: https://doi.org/10.1145/58395.58397
   1990:
     title: 6th Annual ACM Symposium on Computational Geometry
     when:
@@ -1902,6 +1908,10 @@ editions:
         at: 2011-04-19
         tracks:
           - Videos and multimedia
+      - milestone: registration
+        at: 2011-04-30
+        tier: early
+        reference: http://socg2011.inria.fr/registration.html
     when:
       start: 2011-06-13
       end: 2011-06-15
@@ -1911,6 +1921,9 @@ editions:
         url: http://socg2011.inria.fr/
       - type: cfp
         url: http://socg2011.inria.fr/call-for-video-multimedia.html
+      - type: source
+        url: http://socg2011.inria.fr/registration.html
+        label: Registration deadlines
     committees:
       program:
         - name: Lars Arge
@@ -2253,6 +2266,14 @@ editions:
         deliverable: video
         tracks:
           - Videos and multimedia
+      - milestone: registration
+        at: 2014-05-10
+        tier: early
+        reference: http://www.dais.is.tohoku.ac.jp/~socg2014/
+      - milestone: registration
+        at: 2014-06-07
+        tier: late
+        reference: http://www.dais.is.tohoku.ac.jp/~socg2014/
     when:
       start: 2014-06-08
       end: 2014-06-11
@@ -3418,6 +3439,14 @@ editions:
         previous:
           - at: 2025-04-30T23:59:00-12:00
             reason: extended
+      - milestone: registration
+        at: 2025-04-30
+        tier: early
+        reference: https://socg25.github.io/registration.html
+      - milestone: registration
+        at: 2025-05-31
+        tier: late
+        reference: https://socg25.github.io/registration.html
     when:
       start: 2025-06-23
       end: 2025-06-27
@@ -3440,6 +3469,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://computational-geometry.org/documents/cg-week/2025/5-CGME25-report.pdf
+      - type: source
+        url: https://socg25.github.io/registration.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -3565,6 +3597,14 @@ editions:
         at: 2026-04-10T23:59:00-12:00
         tracks:
           - Media exposition
+      - milestone: registration
+        at: 2026-04-30
+        tier: early
+        reference: https://cgweek26.computational-geometry.org/attend/registration/
+      - milestone: registration
+        at: 2026-05-31
+        label: Online attendance registration
+        reference: https://cgweek26.computational-geometry.org/attend/registration/
     links:
       - type: proceedings
         url: https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-367
@@ -3579,6 +3619,8 @@ editions:
         url: https://socg26.hotcrp.com/
       - type: cfp
         url: https://cgweek26.computational-geometry.org/contribute/media-exposition/
+      - type: cfp
+        url: https://cgweek26.computational-geometry.org/attend/registration/
     counts:
       submissions:
         overall:

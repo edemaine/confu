@@ -19,6 +19,12 @@ editions:
       - type: source
         url: https://cccg.ca/proceedings/1989/Foreword.pdf
         label: Proceedings foreword
+      - type: source
+        url: https://www.ams.org/journals/notices/198902/198902FullIssue.pdf#page=55
+        label: Call for papers in the Notices of the AMS
+      - type: source
+        url: https://doi.org/10.1145/58395.58397
+        label: Earlier conference announcement
     plenary:
       - name: Paul Erdős
       - name: Joseph O’Rourke
@@ -35,6 +41,19 @@ editions:
         - name: Hossam ElGindy
         - name: Godfried Toussaint
         - name: Sue Whitesides
+      organizing:
+        - name: David Avis
+        - name: Luc Devroye
+        - name: Hossam ElGindy
+        - name: Godfried Toussaint
+        - name: Sue Whitesides
+    notes:
+      - The February 1989 announcement asks for abstracts by March 1 and optional full papers for publication consideration at the conference. An earlier announcement listed December 1, 1988 as the paper deadline.
+    deadlines:
+      - milestone: submission
+        at: 1989-03-01
+        deliverable: abstract
+        reference: https://www.ams.org/journals/notices/198902/198902FullIssue.pdf#page=55
   1990:
     title: 2nd Canadian Conference on Computational Geometry
     location: Ottawa, Ontario, Canada
@@ -285,6 +304,8 @@ editions:
       - type: source
         url: https://doi.org/10.1515/9780773591134
         label: Proceedings
+      - type: cfp
+        url: https://ai.stanford.edu/~suresh/theory/conf/cfp-old.html
     counts:
       submissions:
         overall:
@@ -316,6 +337,11 @@ editions:
           role: cochair
         - name: Jorge Urrutia
           affiliation: University of Ottawa
+    deadlines:
+      - milestone: submission
+        at: 1996-04-26
+        deliverable: paper
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-old.html
   1997:
     title: 9th Canadian Conference on Computational Geometry
     location: Kingston, Ontario, Canada
@@ -331,6 +357,8 @@ editions:
       - type: source
         url: https://cccg.ca/proceedings/1997/cccg1997.pdf
         label: Proceedings foreword
+      - type: cfp
+        url: https://ai.stanford.edu/~suresh/theory/conf/cfp-old.html
     counts:
       submissions:
         overall:
@@ -375,6 +403,11 @@ editions:
           affiliation: Queen’s University
         - name: David Rappaport
           affiliation: Queen’s University
+    deadlines:
+      - milestone: submission
+        at: 1997-04-28
+        deliverable: paper
+        reference: https://ai.stanford.edu/~suresh/theory/conf/cfp-old.html
   1998:
     title: 10th Canadian Conference on Computational Geometry
     deadlines:
@@ -431,6 +464,9 @@ editions:
         at: 1999-05-31
       - milestone: camera-ready
         at: 1999-07-07
+      - milestone: hotel
+        at: 1999-07-15
+        reference: https://sarielhp.org/research/CG/compgeom/msg00248.html
     when:
       start: 1999-08-15
       end: 1999-08-18
@@ -600,6 +636,10 @@ editions:
         at: 2002-05-31
       - milestone: camera-ready
         at: 2002-06-28
+      - milestone: registration
+        at: 2002-08-01
+        tier: early
+        reference: https://www.cs.uleth.ca/~wismath/cccg/register.html
     when:
       start: 2002-08-12
       end: 2002-08-14
@@ -616,6 +656,9 @@ editions:
       - type: source
         url: https://www.cs.uleth.ca/~wismath/cccg/pcoc.html
         label: Program committee
+      - type: source
+        url: https://www.cs.uleth.ca/~wismath/cccg/register.html
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -1893,6 +1936,10 @@ editions:
         at: 2017-06-09
       - milestone: camera-ready
         at: 2017-06-30
+      - milestone: registration
+        at: 2017-07-11
+        tier: early
+        reference: http://2017.cccg.ca/
     when:
       start: 2017-07-26
       end: 2017-07-28
@@ -2147,6 +2194,10 @@ editions:
         previous:
           - at: 2020-06-30
             reason: extended
+      - milestone: registration
+        at: 2020-08-04
+        tier: regular
+        reference: https://vga.usask.ca/cccg2020/
     when:
       start: 2020-08-05
       end: 2020-08-07
@@ -2319,6 +2370,9 @@ editions:
         url: https://www.torontomu.ca/canadian-conference-computational-geometry-2022/submission/
       - type: cfp
         url: https://easychair.org/cfp/CCCG2022
+      - type: source
+        url: https://www.torontomu.ca/canadian-conference-computational-geometry-2022/registration/
+        label: Registration deadlines
     counts:
       submissions:
         overall:
@@ -2393,6 +2447,10 @@ editions:
         previous:
           - at: 2022-07-01T23:59:00-12:00
             reason: extended
+      - milestone: registration
+        at: 2022-08-10
+        tier: regular
+        reference: https://www.torontomu.ca/canadian-conference-computational-geometry-2022/registration/
   2023:
     title: 35th Canadian Conference on Computational Geometry
     when:
@@ -2683,6 +2741,10 @@ editions:
             reason: extended
       - milestone: camera-ready
         at: 2026-07-06T23:59:00-12:00
+      - milestone: registration
+        at: 2026-07-23
+        tier: early
+        reference: https://sites.google.com/view/cccg-2026/registration
     when:
       start: 2026-08-12
       end: 2026-08-14
@@ -2703,6 +2765,9 @@ editions:
       - type: proceedings
         url: https://drive.google.com/file/d/1M9pgpm5fKLCY0QVYJPiVnQM--ReVsrVV/view
         label: Tentative proceedings
+      - type: source
+        url: https://sites.google.com/view/cccg-2026/registration
+        label: Registration deadlines
     counts:
       submissions:
         overall:

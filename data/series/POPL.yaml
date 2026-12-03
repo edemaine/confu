@@ -239,6 +239,19 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/popl/popl84.html
         label: Proceedings bibliography
+      - type: cfp
+        url: https://ir.cwi.nl/pub/27512/Nr.%208%20(oktober%201983)#page=35
+    deadlines:
+      - milestone: submission
+        at: 1983-08-12
+        deliverable: extended-abstract
+        reference: https://ir.cwi.nl/pub/27512/Nr.%208%20(oktober%201983)#page=35
+      - milestone: notification
+        at: 1983-09-29
+        reference: https://ir.cwi.nl/pub/27512/Nr.%208%20(oktober%201983)#page=35
+      - milestone: camera-ready
+        at: 1983-11-14
+        reference: https://ir.cwi.nl/pub/27512/Nr.%208%20(oktober%201983)#page=35
   1985:
     location: New Orleans, Louisiana, USA
     when:
@@ -251,6 +264,41 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/popl/popl85.html
         label: Proceedings bibliography
+      - type: source
+        url: https://www.neperos.com/article/s468fibaa61f8521
+        label: Call for papers circulated by the program chair
+    committees:
+      program:
+        - name: Brian K. Reid
+          role: chair
+          affiliation: Stanford University
+        - name: Douglas Comer
+          affiliation: Purdue University
+        - name: Stuart Feldman
+          affiliation: Bell Communications Research
+        - name: Joseph Halpern
+          affiliation: IBM Research
+        - name: David MacQueen
+          affiliation: AT&T Bell Laboratories
+        - name: Michael O'Donnell
+          affiliation: Johns Hopkins University
+        - name: Vaughan Pratt
+          affiliation: Sun Microsystems and Stanford University
+        - name: Guy Steele
+          affiliation: Tartan Laboratories
+        - name: David Wall
+          affiliation: DEC Western Research Laboratory
+    deadlines:
+      - milestone: submission
+        at: 1984-08-03
+        deliverable: extended-abstract
+        reference: https://www.neperos.com/article/s468fibaa61f8521
+      - milestone: notification
+        at: 1984-09-25
+        reference: https://www.neperos.com/article/s468fibaa61f8521
+      - milestone: camera-ready
+        at: 1984-11-09
+        reference: https://www.neperos.com/article/s468fibaa61f8521
   1986:
     location: St. Petersburg Beach, Florida, USA
     title: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
@@ -260,11 +308,17 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/popl/popl86.html
         label: Proceedings bibliography
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F512644
+        label: Proceedings front matter
     counts:
       submissions:
         breakdown:
           - label: abstracts submitted
             count: 165
+    when:
+      start: 1986-01-13
+      end: 1986-01-15
   1987:
     when:
       start: 1987-01-21
@@ -411,6 +465,23 @@ editions:
       - milestone: submission
         at: 1993-07-26
         deliverable: paper
+    committees:
+      program:
+        - name: B. Ballance
+        - name: Gérard Berry
+        - name: Hans-J. Boehm
+          role: chair
+          affiliation: Xerox PARC
+        - name: Luca Cardelli
+        - name: M. Chen
+        - name: R. Farrow
+        - name: John Launchbury
+        - name: Peter Lee
+        - name: Dale Miller
+        - name: William Pugh
+        - name: Vivek Sarkar
+        - name: Carolyn Talcott
+        - name: Kenneth Zadeck
   1995:
     when:
       start: 1995-01-23
@@ -707,6 +778,10 @@ editions:
         at: 2002-09-24
       - milestone: camera-ready
         at: 2002-11-12
+      - milestone: registration
+        at: 2002-12-25
+        tier: early
+        reference: https://www.cs.princeton.edu/~dpw/popl/03/participation.htm
     when:
       start: 2003-01-15
       end: 2003-01-17
@@ -1163,6 +1238,8 @@ editions:
         label: Archived conference website
       - type: cfp
         url: https://cseweb.ucsd.edu/conferences/popl/09/cfp.html
+      - type: cfp
+        url: https://cseweb.ucsd.edu//conferences/popl/09/
     counts:
       submissions:
         overall:
@@ -1232,6 +1309,13 @@ editions:
         at: 2008-10-01
       - milestone: camera-ready
         at: 2008-11-03
+      - milestone: registration
+        at: 2008-12-19
+        tier: early
+        reference: https://cseweb.ucsd.edu//conferences/popl/09/
+      - milestone: hotel
+        at: 2008-12-18
+        reference: https://cseweb.ucsd.edu//conferences/popl/09/
   2010:
     when:
       start: 2010-01-20
@@ -1649,6 +1733,9 @@ editions:
       - milestone: registration
         at: 2013-12-31
         tier: early
+      - milestone: camera-ready
+        at: 2013-11-09
+        reference: https://www.cl.cam.ac.uk/~pes20/popl2014-pc-chair-report.pdf
   2015:
     when:
       start: 2015-01-15
@@ -1742,6 +1829,10 @@ editions:
         at: 2014-09-30
       - milestone: camera-ready
         at: 2014-10-28
+      - milestone: registration
+        at: 2014-12-19
+        tier: early
+        reference: https://popl.mpi-sws.org/2015/
   2016:
     when:
       start: 2016-01-20

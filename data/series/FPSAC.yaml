@@ -226,6 +226,8 @@ editions:
       - type: proceedings
         url: https://www.sciencedirect.com/journal/discrete-mathematics/vol/153/issue/1
         label: Selected papers
+      - type: cfp
+        url: https://www.ams.org/journals/notices/199210/199210FullIssue.pdf#page=135
     committees:
       program:
         - name: Jean-Paul Allouche
@@ -272,6 +274,11 @@ editions:
         - name: Renzo Sprugnoli
           affiliation: Florence, Italy
           role: chair
+    deadlines:
+      - milestone: submission
+        at: 1992-11-15
+        deliverable: extended-abstract
+        reference: https://www.ams.org/journals/notices/199210/199210FullIssue.pdf#page=135
   1994:
     title: 6th International Conference on Formal Power Series and Algebraic Combinatorics
     when:
@@ -1335,6 +1342,12 @@ editions:
         label: Series archive entry
       - type: website
         url: http://www.pims.math.ca/
+      - type: proceedings
+        url: https://fpsac-archive.github.io/FPSAC04/papers.pdf
+        label: Proceedings for presentations
+      - type: proceedings
+        url: https://fpsac-archive.github.io/FPSAC04/posters.pdf
+        label: Proceedings for posters
     committees:
       program:
         - name: Jonathan Borwein
@@ -1391,6 +1404,13 @@ editions:
           affiliation: Canada
         - name: Stephanie van Willigenburg
           affiliation: Canada
+    counts:
+      submissions:
+        breakdown:
+          - label: contributed presentations in the local proceedings
+            count: 26
+          - label: poster abstracts in the local proceedings
+            count: 27
   2005:
     title: 17th International Conference on Formal Power Series and Algebraic Combinatorics
     when:
@@ -1630,6 +1650,8 @@ editions:
         label: Archived website
       - type: proceedings
         url: http://igm.univ-mlv.fr/~fpsac/FPSAC07/fpsac07.html
+      - type: cfp
+        url: https://www.math.ucdavis.edu/~vazirani/Fpsac/support.USA.html
     committees:
       program:
         - name: Bill Chen
@@ -1707,6 +1729,10 @@ editions:
       - milestone: registration
         at: 2007-04-01
         tier: early
+      - milestone: submission
+        at: 2007-03-01
+        label: Funding applications
+        reference: https://www.math.ucdavis.edu/~vazirani/Fpsac/support.USA.html
   2008:
     title: 20th International Conference on Formal Power Series and Algebraic Combinatorics
     when:
@@ -1947,6 +1973,10 @@ editions:
             reason: extended
       - milestone: camera-ready
         at: 2009-05-31
+      - milestone: submission
+        at: 2009-03-01
+        label: Funding applications
+        reference: https://fpsac-archive.github.io/FPSAC09/SITE09/dates.php
   2010:
     title: 22nd International Conference on Formal Power Series and Algebraic Combinatorics
     when:
@@ -2077,6 +2107,17 @@ editions:
         tier: early
       - milestone: camera-ready
         at: 2010-06-15
+      - milestone: submission
+        at: 2010-04-01
+        label: Funding applications
+        reference: https://fpsac-archive.github.io/FPSAC10/SITE2010/deadlines.html
+      - milestone: hotel
+        at: 2010-06-17
+        reference: https://fpsac-archive.github.io/FPSAC10/SITE2010/deadlines.html
+      - milestone: registration
+        at: 2010-06-27
+        label: Tour registration
+        reference: https://fpsac-archive.github.io/FPSAC10/SITE2010/deadlines.html
   2011:
     title: 23rd International Conference on Formal Power Series and Algebraic Combinatorics
     when:
@@ -2463,6 +2504,10 @@ editions:
       - milestone: registration
         at: 2013-04-15
         tier: early
+      - milestone: submission
+        at: 2013-03-15
+        label: Funding applications
+        reference: https://www.irif.fr/~chapuy/Archives/fpsac13/?sec=dates
   2014:
     title: 26th International Conference on Formal Power Series and Algebraic Combinatorics
     when:

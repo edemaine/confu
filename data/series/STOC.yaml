@@ -537,6 +537,7 @@ editions:
       submissions:
         overall:
           submitted: 169
+          accepted: 54
     committees:
       program:
         - name: David S. Johnson
@@ -638,6 +639,7 @@ editions:
       submissions:
         overall:
           submitted: 193
+          accepted: 53
     deadlines:
       - milestone: submission
         at: 1984-11-19
@@ -649,6 +651,19 @@ editions:
       - milestone: registration
         at: 1985-04-22
         tier: early
+    committees:
+      program:
+        - name: Bernard M. Chazelle
+        - name: Stephen A. Cook
+        - name: Harold N. Gabow
+        - name: F. Thomson Leighton
+        - name: Nancy A. Lynch
+        - name: J. Ian Munro
+        - name: Andrew M. Odlyzko
+        - name: Christos H. Papadimitriou
+        - name: Nicholas Pippenger
+          role: chair
+        - name: Pierre L. Wolper
   1986:
     title: 18th Annual ACM Symposium on Theory of Computing
     when:
@@ -711,6 +726,9 @@ editions:
         url: https://acm-stoc.org/stoc1987/stoc87program.pdf
       - type: proceedings
         url: https://dl.acm.org/citation.cfm?id=28395
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F28395
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
@@ -724,6 +742,20 @@ editions:
       - milestone: registration
         at: 1987-04-25
         tier: early
+    committees:
+      program:
+        - name: Alfred V. Aho
+          role: chair
+          affiliation: AT&T Bell Laboratories
+        - name: Manuel Blum
+        - name: Joseph Halpern
+        - name: Ravi Kannan
+        - name: Dexter Kozen
+        - name: Andrea LaPaugh
+        - name: Michael Luby
+        - name: Michael Sipser
+        - name: Christos Papadimitriou
+        - name: Frances Yao
   1988:
     title: 20th Annual ACM Symposium on Theory of Computing
     when:
@@ -741,6 +773,9 @@ editions:
         url: https://dl.acm.org/citation.cfm?id=62212
       - type: cfp
         url: https://acm-stoc.org/stoc1987/stoc87cfp.pdf
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F62212
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
@@ -756,6 +791,20 @@ editions:
         at: 1988-01-07
       - milestone: camera-ready
         at: 1988-02-22
+    committees:
+      program:
+        - name: Richard Cole
+        - name: Herbert Edelsbrunner
+        - name: Ronald Fagin
+        - name: Greg Frederickson
+        - name: Nancy Lynch
+        - name: Andrew Odlyzko
+        - name: John Reif
+        - name: Martin Tompa
+        - name: Jeffrey D. Ullman
+          role: chair
+          affiliation: Stanford University
+        - name: Andrew Yao
   1989:
     title: 21st Annual ACM Symposium on Theory of Computing
     when:
@@ -773,6 +822,9 @@ editions:
         url: https://acm-stoc.org/stoc1989/stoc89program.pdf
       - type: proceedings
         url: https://dl.acm.org/citation.cfm?id=73007
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F73007
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
@@ -790,6 +842,20 @@ editions:
         at: 1989-01-20
       - milestone: camera-ready
         at: 1989-03-06
+    committees:
+      program:
+        - name: Fan Chung
+        - name: Cynthia Dwork
+        - name: Faith Fich
+        - name: Shafi Goldwasser
+        - name: Deborah Joseph
+        - name: Maria Klawe
+        - name: Nancy Lynch
+        - name: Christos H. Papadimitriou
+        - name: Vijaya Ramachandran
+        - name: Éva Tardos
+        - name: Avi Wigderson
+        - name: Frances Yao
   1990:
     title: 22nd Annual ACM Symposium on Theory of Computing
     when:
@@ -1096,6 +1162,12 @@ editions:
       - milestone: registration
         at: 1995-05-01
         tier: early
+      - milestone: notification
+        at: 1995-02-06
+        reference: https://acm-stoc.org/stoc1995/
+      - milestone: camera-ready
+        at: 1995-03-21
+        reference: https://acm-stoc.org/stoc1995/
   1996:
     title: 28th Annual ACM Symposium on Theory of Computing
     when:
@@ -1166,6 +1238,9 @@ editions:
       - milestone: registration
         at: 1997-04-03
         tier: early
+      - milestone: hotel
+        at: 1997-04-03
+        reference: https://acm-stoc.org/stoc1997/
   1998:
     title: 30th Annual ACM Symposium on Theory of Computing
     when:
@@ -1185,6 +1260,8 @@ editions:
         url: https://acm-stoc.org/stoc1998/program.pdf
       - type: proceedings
         url: https://dl.acm.org/citation.cfm?id=276698
+      - type: cfp
+        url: https://acm-stoc.org/stoc1998/#pcchair
     counts:
       submissions:
         overall:
@@ -1194,6 +1271,9 @@ editions:
       - milestone: registration
         at: 1998-04-30
         tier: early
+      - milestone: hotel
+        at: 1998-04-30
+        reference: https://acm-stoc.org/stoc1998/#pcchair
   1999:
     title: 31st Annual ACM Symposium on Theory of Computing
     when:
@@ -1480,6 +1560,9 @@ editions:
         url: https://dl.acm.org/citation.cfm?id=1060590
       - type: cfp
         url: https://www.cs.jhu.edu/~stoc05/call_for_papers.html
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1060590
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
@@ -1487,6 +1570,51 @@ editions:
           accepted: 84
     plenary:
       - name: Lance Fortnow
+    committees:
+      program:
+        - name: Gerth Stølting Brodal
+          affiliation: University of Aarhus
+        - name: Harry Buhrman
+          affiliation: CWI and University of Amsterdam
+        - name: Jin-Yi Cai
+          affiliation: University of Wisconsin–Madison
+        - name: Cynthia Dwork
+          affiliation: Microsoft Research, Silicon Valley
+        - name: Ronald Fagin
+          role: chair
+          affiliation: IBM Almaden Research Center
+        - name: Martin Farach-Colton
+          affiliation: Rutgers University
+        - name: Anupam Gupta
+          affiliation: Carnegie Mellon University
+        - name: Sariel Har-Peled
+          affiliation: University of Illinois Urbana-Champaign
+        - name: Russell Impagliazzo
+          affiliation: University of California, San Diego
+        - name: Kamal Jain
+          affiliation: Microsoft Research, Redmond
+        - name: Adam Tauman Kalai
+          affiliation: Toyota Technological Institute
+        - name: David Karger
+          affiliation: Massachusetts Institute of Technology
+        - name: Claire Kenyon
+          affiliation: Brown University
+        - name: Subhash Khot
+          affiliation: Georgia Institute of Technology
+        - name: Ravi Kumar
+          affiliation: IBM Almaden Research Center
+        - name: Moni Naor
+          affiliation: Weizmann Institute of Science
+        - name: Ryan O'Donnell
+          affiliation: Microsoft Research, Redmond
+        - name: Toniann Pitassi
+          affiliation: University of Toronto
+        - name: Tim Roughgarden
+          affiliation: Stanford University
+        - name: Alistair Sinclair
+          affiliation: University of California, Berkeley
+        - name: Amnon Ta-Shma
+          affiliation: Tel Aviv University
   2006:
     title: 38th ACM Symposium on Theory of Computing
     deadlines:
@@ -1834,6 +1962,53 @@ editions:
             count: 78
         notes:
           - Two selected papers were merged for the conference program.
+    committees:
+      program:
+        - name: Timothy Chan
+          affiliation: University of Waterloo
+        - name: Ken Clarkson
+          affiliation: IBM Almaden Research
+        - name: Constantinos Daskalakis
+          affiliation: Massachusetts Institute of Technology
+        - name: Irit Dinur
+          affiliation: Weizmann Institute of Science
+        - name: Faith Ellen
+          affiliation: University of Toronto
+        - name: Alan Frieze
+          affiliation: Carnegie Mellon University
+        - name: Parikshit Gopalan
+          affiliation: Microsoft Research
+        - name: Piotr Indyk
+          affiliation: Massachusetts Institute of Technology
+        - name: Valentine Kabanets
+          affiliation: Simon Fraser University
+        - name: Yael Tauman Kalai
+          affiliation: Microsoft Research
+        - name: Howard Karloff
+          affiliation: AT&T Labs – Research
+        - name: Robert Kleinberg
+          affiliation: Cornell University
+        - name: Assaf Naor
+          affiliation: New York University
+        - name: Noam Nisan
+          affiliation: Hebrew University
+        - name: Chris Peikert
+          affiliation: Georgia Tech
+        - name: Jaikumar Radhakrishnan
+          affiliation: Tata Institute
+        - name: Oded Regev
+          affiliation: Tel Aviv University
+        - name: Alexander Russell
+          affiliation: University of Connecticut
+        - name: Leonard J. Schulman
+          role: chair
+          affiliation: Caltech
+        - name: Aravind Srinivasan
+          affiliation: University of Maryland
+        - name: Santosh Vempala
+          affiliation: Georgia Tech
+        - name: Andrew Yao
+          affiliation: Tsinghua University
   2011:
     title: 43rd ACM Symposium on Theory of Computing
     deadlines:
@@ -1877,6 +2052,58 @@ editions:
           accepted: 84
         notes:
           - The proceedings contain 84 accepted papers, including one that merged two submissions.
+    committees:
+      program:
+        - name: Ittai Abraham
+          affiliation: Microsoft Research SVC
+        - name: Alexandr Andoni
+          affiliation: Microsoft Research SVC
+        - name: Avrim Blum
+          affiliation: Carnegie Mellon University
+        - name: Allan Borodin
+          affiliation: University of Toronto
+        - name: Kousha Etessami
+          affiliation: University of Edinburgh
+        - name: Lisa Fleischer
+          affiliation: Dartmouth
+        - name: Venkatesan Guruswami
+          affiliation: Carnegie Mellon University
+        - name: David Kempe
+          affiliation: University of Southern California
+        - name: Frédéric Magniez
+          affiliation: CNRS, University of Paris 7
+        - name: Dieter van Melkebeek
+          affiliation: University of Wisconsin–Madison
+        - name: Daniele Micciancio
+          affiliation: University of California, San Diego
+        - name: Moni Naor
+          affiliation: Weizmann Institute of Science
+        - name: Kobbi Nissim
+          affiliation: Microsoft Research and Ben-Gurion University
+        - name: Seth Pettie
+          affiliation: University of Michigan
+        - name: Ronitt Rubinfeld
+          affiliation: Tel Aviv University and MIT
+        - name: Amir Shpilka
+          affiliation: Technion and Microsoft Research New England
+        - name: Ravi Sundaram
+          affiliation: Northeastern University
+        - name: Éva Tardos
+          role: vice-chair
+          affiliation: Cornell University
+        - name: Prasad Tetali
+          affiliation: Georgia Institute of Technology
+        - name: Salil Vadhan
+          role: chair
+          affiliation: Harvard University
+        - name: Kasturi Varadarajan
+          affiliation: University of Iowa
+        - name: Nisheeth Vishnoi
+          affiliation: Microsoft Research India
+        - name: John Watrous
+          affiliation: University of Waterloo
+        - name: Ryan Williams
+          affiliation: IBM Almaden Research Center
   2012:
     title: 44th ACM Symposium on Theory of Computing
     deadlines:
