@@ -214,9 +214,35 @@ editions:
         url: http://newton.kias.re.kr/aqis08/
       - type: website
         url: https://newton.kias.re.kr/aqis08/program.htm
+      - type: cfp
+        url: https://newton.kias.re.kr/aqis08/index.files/slide0001.htm
     when:
       start: 2008-08-25
       end: 2008-08-31
+    deadlines:
+      - milestone: submission
+        at: 2008-05-30
+        deliverable: proposal
+        label: Workshops and tutorials
+        reference: https://newton.kias.re.kr/aqis08/index.files/slide0001.htm
+      - milestone: submission
+        at: 2008-06-29
+        deliverable: abstract
+        label: Talks and posters
+        reference: https://newton.kias.re.kr/aqis08/index.files/slide0001.htm
+      - milestone: notification
+        at: 2008-07-20
+        reference: https://newton.kias.re.kr/aqis08/index.files/slide0001.htm
+      - milestone: camera-ready
+        at: 2008-08-03
+        reference: https://newton.kias.re.kr/aqis08/index.files/slide0001.htm
+      - milestone: registration
+        at: 2008-08-17
+        tier: early
+        reference: https://newton.kias.re.kr/aqis08/index.files/slide0001.htm
+        previous:
+          - at: 2008-08-03
+            reason: extended
   2009:
     location: Nanjing, China
     title: Asian Quantum Information Science Conference
@@ -227,9 +253,29 @@ editions:
         url: http://aqis-conf.org/archives/aqis09/
       - type: website
         url: https://www.iitk.ac.in/dordoldn/data/list_of_publications/2009_2010.pdf#page=81
+      - type: cfp
+        url: https://web.archive.org/web/20090614080829/http://spt.njupt.edu.cn/aqis09/submission.htm
+      - type: source
+        url: https://web.archive.org/web/20090611232306/http://spt.njupt.edu.cn/aqis09/
+        label: Archived conference website
     when:
-      start: 2009-08-21
-      end: 2009-08-27
+      start: 2009-08-26
+      end: 2009-08-29
+    deadlines:
+      - milestone: submission
+        at: 2009-06-14T23:59:00-08:00
+        deliverable: extended-abstract
+        reference: https://web.archive.org/web/20090614080829/http://spt.njupt.edu.cn/aqis09/submission.htm
+      - milestone: notification
+        at: 2009-07-12T23:59:00-08:00
+        reference: https://web.archive.org/web/20090614080829/http://spt.njupt.edu.cn/aqis09/submission.htm
+      - milestone: camera-ready
+        at: 2009-07-31T23:59:00-08:00
+        reference: https://web.archive.org/web/20090614080829/http://spt.njupt.edu.cn/aqis09/submission.htm
+      - milestone: registration
+        at: 2009-08-05T23:59:00-08:00
+        tier: early
+        reference: https://web.archive.org/web/20090611232306/http://spt.njupt.edu.cn/aqis09/
   2010:
     location: Tokyo, Japan
     when:
@@ -241,6 +287,9 @@ editions:
         url: https://aqis-conf.org/archives/aqis10/
       - type: website
         url: https://aqis-conf.org/2025/previous-editions/
+      - type: source
+        url: https://aqis-conf.org/archives/aqis10/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2010-06-14
@@ -255,6 +304,10 @@ editions:
         previous:
           - at: 2010-07-30
             reason: extended
+      - milestone: registration
+        at: 2010-08-20
+        tier: regular
+        reference: https://aqis-conf.org/archives/aqis10/registration.html
   2011:
     location: Busan, South Korea
     title: Asian Quantum Information Science Conference
@@ -698,6 +751,9 @@ editions:
         url: https://aqis-conf.org/2025/previous-editions/
       - type: website
         url: https://aqis-conf.org/2018/committees/
+      - type: source
+        url: https://aqis-conf.org/2018/registration/
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2018-06-09T23:59:00-12:00
@@ -713,6 +769,10 @@ editions:
         at: 2018-07-24T23:59:00-12:00
         reference: https://aqis-conf.org/2018/
         tier: early
+      - milestone: registration
+        at: 2018-08-31T23:59:00+09:00
+        tier: regular
+        reference: https://aqis-conf.org/2018/registration/
     committees:
       program:
         - name: Antonio ACIN
@@ -1038,6 +1098,10 @@ editions:
         at: 2023-08-01T23:59:00-12:00
         reference: https://aqis-conf.org/2023/
         tier: early
+      - milestone: registration
+        at: 2023-07-14T23:59:00-12:00
+        label: Confirm attendance to present
+        reference: https://aqis-conf.org/2023/
     committees:
       program:
         - name: Seung-Woo Lee

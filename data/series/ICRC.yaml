@@ -44,6 +44,17 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/icrc/2017.html
+      - type: cfp
+        url: https://ieeenano.org/2017/call-abstracts-ieee-conference-rebooting-computing/
+    deadlines:
+      - milestone: submission
+        at: 2017-06-02
+        deliverable: abstract
+        reference: https://ieeenano.org/2017/call-abstracts-ieee-conference-rebooting-computing/
+      - milestone: submission
+        at: 2017-06-16
+        deliverable: paper
+        reference: https://ieeenano.org/2017/call-abstracts-ieee-conference-rebooting-computing/
   2018:
     when:
       start: 2018-11-07
@@ -53,6 +64,32 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/icrc/2018.html
+      - type: cfp
+        url: https://ieeenano.org/wp-content/uploads/2018-02-NTC-Newsletter.pdf#page=5
+    deadlines:
+      - milestone: submission-registration
+        at: 2018-04-30T23:00:00-04:00
+        deliverable: abstract
+        reference: https://ieeenano.org/wp-content/uploads/2018-02-NTC-Newsletter.pdf#page=5
+      - milestone: submission
+        at: 2018-05-07T23:00:00-04:00
+        deliverable: paper
+        reference: https://ieeenano.org/wp-content/uploads/2018-02-NTC-Newsletter.pdf#page=5
+      - milestone: notification
+        at: 2018-08-08
+        reference: https://ieeenano.org/wp-content/uploads/2018-02-NTC-Newsletter.pdf#page=5
+      - milestone: camera-ready
+        at: 2018-09-06T23:00:00-04:00
+        reference: https://ieeenano.org/wp-content/uploads/2018-02-NTC-Newsletter.pdf#page=5
+      - milestone: submission
+        at: 2018-08-15T23:00:00-04:00
+        deliverable: abstract
+        label: Poster abstracts
+        reference: https://ieeenano.org/wp-content/uploads/2018-02-NTC-Newsletter.pdf#page=5
+      - milestone: notification
+        at: 2018-09-06
+        deliverable: poster
+        reference: https://ieeenano.org/wp-content/uploads/2018-02-NTC-Newsletter.pdf#page=5
   2019:
     when:
       start: 2019-11-06
@@ -62,6 +99,29 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/icrc/2019.html
+      - type: cfp
+        url: https://lists.iccsa.org/hyperkitty/list/computational.science@lists.iccsa.org/thread/T3LR3KRXTXUASHVI75E63E3LJXNFN6ZF/
+    deadlines:
+      - milestone: submission-registration
+        at: 2019-05-12T23:00:00-04:00
+        deliverable: abstract
+        reference: https://lists.iccsa.org/hyperkitty/list/computational.science@lists.iccsa.org/thread/T3LR3KRXTXUASHVI75E63E3LJXNFN6ZF/
+        previous:
+          - at: 2019-04-29T23:00:00-04:00
+            reason: extended
+      - milestone: submission
+        at: 2019-05-20T23:00:00-04:00
+        deliverable: paper
+        reference: https://lists.iccsa.org/hyperkitty/list/computational.science@lists.iccsa.org/thread/T3LR3KRXTXUASHVI75E63E3LJXNFN6ZF/
+        previous:
+          - at: 2019-05-06T23:00:00-04:00
+            reason: extended
+      - milestone: notification
+        at: 2019-08-07
+        reference: https://lists.iccsa.org/hyperkitty/list/computational.science@lists.iccsa.org/thread/T3LR3KRXTXUASHVI75E63E3LJXNFN6ZF/
+      - milestone: camera-ready
+        at: 2019-09-06
+        reference: https://lists.iccsa.org/hyperkitty/list/computational.science@lists.iccsa.org/thread/T3LR3KRXTXUASHVI75E63E3LJXNFN6ZF/
   2020:
     when:
       start: 2020-12-01
@@ -84,6 +144,11 @@ editions:
         at: 2020-10-16
       - milestone: camera-ready
         at: 2020-10-30
+      - milestone: submission
+        at: 2020-11-20
+        deliverable: video
+        label: Session recordings
+        reference: https://ieeecsc.org/post/announcement/icrc-2020-call-papers
     committees:
       organizing:
         - name: Thomas Conte
@@ -114,6 +179,19 @@ editions:
       - milestone: notification
         at: 2021-10-11
         status: tentative
+      - milestone: submission-registration
+        at: 2021-08-06T23:00:00-04:00
+        deliverable: abstract
+        reference: https://www.sigarch.org/call-contributions/icrc-21/
+      - milestone: camera-ready
+        at: 2021-10-22
+        status: tentative
+        reference: https://www.sigarch.org/call-contributions/icrc-21/
+      - milestone: submission
+        at: 2021-11-13
+        deliverable: video
+        label: Session recordings
+        reference: https://www.sigarch.org/call-contributions/icrc-21/
   2022:
     when:
       start: 2022-12-08
@@ -170,6 +248,9 @@ editions:
       - milestone: registration
         at: 2024-11-24
         tier: early
+      - milestone: hotel
+        at: 2024-11-16
+        reference: https://easychair.org/cfp/icrc2024
     committees:
       program:
         - name: Christopher H. Bennett
@@ -197,6 +278,9 @@ editions:
         at: 2025-11-16
         tier: early
         label: Early registration for presenters
+      - milestone: hotel
+        at: 2025-11-16
+        reference: https://rebootingcomp.github.io/icrc2025/
   2026:
     when:
       start: 2026-12-08

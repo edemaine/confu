@@ -24,6 +24,18 @@ editions:
         label: Organizer’s edition archive
       - type: proceedings
         url: https://dblp.org/db/conf/mobicom/mobicom1995.html
+      - type: source
+        url: https://web.archive.org/web/20020906030657/http://www.sigmobile.org/mobicom/1995/register/form.html
+        label: Registration deadlines
+    deadlines:
+      - milestone: registration
+        at: 1995-10-20
+        tier: early
+        reference: https://web.archive.org/web/20020906030657/http://www.sigmobile.org/mobicom/1995/register/form.html
+      - milestone: registration
+        at: 1995-11-01
+        tier: regular
+        reference: https://web.archive.org/web/20020906030657/http://www.sigmobile.org/mobicom/1995/register/form.html
   1996:
     when:
       start: 1996-11-10
@@ -65,6 +77,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/1997/committee.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/1997/register.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 1997-04-21
@@ -73,6 +88,10 @@ editions:
         at: 1997-06-30
       - milestone: camera-ready
         at: 1997-08-15
+      - milestone: registration
+        at: 1997-08-29
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/1997/register.html
     committees:
       program:
         - name: László Pap
@@ -99,6 +118,9 @@ editions:
         url: https://dblp.org/db/conf/mobicom/mobicom1998.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/1998/papers.html
+      - type: source
+        url: https://www.sigmobile.org/mobicom/1998/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 1998-04-21
@@ -107,6 +129,10 @@ editions:
         at: 1998-07-14
       - milestone: camera-ready
         at: 1998-08-22
+      - milestone: registration
+        at: 1998-09-25
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/1998/registration.html
   1999:
     when:
       start: 1999-08-15
@@ -120,6 +146,40 @@ editions:
         label: Organizer’s edition archive
       - type: proceedings
         url: https://dblp.org/db/conf/mobicom/mobicom1999.html
+      - type: source
+        url: https://www.sigmobile.org/mobicom/1999/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://sigmobile.org/mobicom/1999/cfp.html
+    deadlines:
+      - milestone: registration
+        at: 1999-07-23
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/1999/registration.html
+      - milestone: registration
+        at: 1999-08-01
+        tier: regular
+        reference: https://www.sigmobile.org/mobicom/1999/registration.html
+      - milestone: submission
+        at: 1999-01-15
+        deliverable: paper
+        reference: https://sigmobile.org/mobicom/1999/cfp.html
+      - milestone: notification
+        at: 1999-04-05
+        reference: https://sigmobile.org/mobicom/1999/cfp.html
+      - milestone: camera-ready
+        at: 1999-05-15
+        reference: https://sigmobile.org/mobicom/1999/cfp.html
+      - milestone: submission
+        at: 1999-01-15
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://sigmobile.org/mobicom/1999/cfp.html
+      - milestone: submission
+        at: 1999-01-15
+        deliverable: proposal
+        label: Panel proposals
+        reference: https://sigmobile.org/mobicom/1999/cfp.html
   2000:
     when:
       start: 2000-08-06
@@ -147,6 +207,10 @@ editions:
         at: 2000-04-28
       - milestone: camera-ready
         at: 2000-05-26
+      - milestone: registration
+        at: 2000-07-15
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2000/
   2001:
     when:
       start: 2001-07-16
@@ -162,6 +226,9 @@ editions:
         url: https://dblp.org/db/conf/mobicom/mobicom2001.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2001/paper.html
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2001/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2001-01-22
@@ -170,6 +237,14 @@ editions:
         at: 2001-05-01
       - milestone: camera-ready
         at: 2001-05-15
+      - milestone: registration
+        at: 2001-06-15
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2001/registration.html
+      - milestone: registration
+        at: 2001-07-12
+        tier: late
+        reference: https://www.sigmobile.org/mobicom/2001/registration.html
   2002:
     when:
       start: 2002-09-23
@@ -183,6 +258,42 @@ editions:
         label: Organizer’s edition archive
       - type: proceedings
         url: https://dblp.org/db/conf/mobicom/mobicom2002.html
+    deadlines:
+      - milestone: submission
+        at: 2002-03-08
+        deliverable: paper
+        reference: https://www.sigmobile.org/mobicom/2002/
+      - milestone: notification
+        at: 2002-06-30
+        reference: https://www.sigmobile.org/mobicom/2002/
+      - milestone: camera-ready
+        at: 2002-07-31
+        reference: https://www.sigmobile.org/mobicom/2002/
+      - milestone: submission
+        at: 2002-05-01
+        deliverable: proposal
+        label: Tutorial proposals
+        reference: https://www.sigmobile.org/mobicom/2002/
+      - milestone: submission
+        at: 2002-07-15
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2002/
+      - milestone: notification
+        at: 2002-08-07
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2002/
+      - milestone: submission
+        at: 2002-08-01
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2002/
+      - milestone: notification
+        at: 2002-08-07
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2002/
+      - milestone: registration
+        at: 2002-08-22
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2002/
   2003:
     when:
       start: 2003-09-14
@@ -201,6 +312,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2003/committees.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2003/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2003-03-05
@@ -212,6 +326,10 @@ editions:
         at: 2003-06-16
       - milestone: camera-ready
         at: 2003-07-18
+      - milestone: registration
+        at: 2003-08-28
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2003/registration.html
     committees:
       program:
         - name: Anthony D. Joseph
@@ -238,6 +356,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2004/committees.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2004/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2004-03-08
@@ -249,6 +370,10 @@ editions:
         at: 2004-06-21
       - milestone: camera-ready
         at: 2004-07-25
+      - milestone: registration
+        at: 2004-09-10
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2004/registration.html
     committees:
       program:
         - name: Samir R. Das
@@ -283,9 +408,21 @@ editions:
         at: 2005-03-01
         deliverable: paper
       - milestone: notification
-        at: 2005-05-30
+        at: 2005-06-20
+        reference: https://www.sigmobile.org/mobicom/2005/
+        previous:
+          - at: 2005-05-30
+            reason: rescheduled
       - milestone: camera-ready
         at: 2005-06-24
+      - milestone: registration
+        at: 2005-08-05
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2005/
+      - milestone: registration
+        at: 2005-08-19
+        tier: regular
+        reference: https://www.sigmobile.org/mobicom/2005/
     committees:
       program:
         - name: Tom La Porta
@@ -326,6 +463,14 @@ editions:
         at: 2006-06-16
       - milestone: camera-ready
         at: 2006-07-17
+      - milestone: registration
+        at: 2006-09-03
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2006/
+      - milestone: registration
+        at: 2006-09-14
+        tier: regular
+        reference: https://www.sigmobile.org/mobicom/2006/
     committees:
       program:
         - name: Chiara Petrioli
@@ -371,6 +516,14 @@ editions:
         at: 2007-06-08
       - milestone: camera-ready
         at: 2007-06-29
+      - milestone: registration
+        at: 2007-08-17
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2007/
+      - milestone: registration
+        at: 2007-08-27
+        tier: regular
+        reference: https://www.sigmobile.org/mobicom/2007/
     counts:
       submissions:
         overall:
@@ -391,6 +544,9 @@ editions:
         url: https://dblp.org/db/conf/mobicom/mobicom2008.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2008/cfp.html
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2008/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2008-03-07
@@ -402,6 +558,10 @@ editions:
         at: 2008-06-19
       - milestone: camera-ready
         at: 2008-07-07
+      - milestone: registration
+        at: 2008-09-05
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2008/registration.html
   2009:
     when:
       start: 2009-09-20
@@ -420,6 +580,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2009/committees.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2009/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2009-03-05
@@ -431,6 +594,10 @@ editions:
         at: 2009-06-19
       - milestone: camera-ready
         at: 2009-07-15
+      - milestone: registration
+        at: 2009-08-20T23:59:00-04:00
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2009/registration.html
     committees:
       program:
         - name: Rajive Bagrodia
@@ -457,6 +624,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2010/committees.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2010/registration.html
+        label: Registration deadlines
     relationships:
       - type: concurrent-with
         series: MobiHoc
@@ -472,6 +642,10 @@ editions:
         at: 2010-06-21
       - milestone: camera-ready
         at: 2010-07-15
+      - milestone: registration
+        at: 2010-08-21T23:59:00-04:00
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2010/registration.html
     committees:
       program:
         - name: Suman Banerjee
@@ -495,6 +669,9 @@ editions:
         url: https://dblp.org/db/conf/mobicom/mobicom2011.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2011/cfp.html
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2011/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2011-03-02
@@ -506,6 +683,10 @@ editions:
         at: 2011-06-09
       - milestone: camera-ready
         at: 2011-06-30
+      - milestone: registration
+        at: 2011-08-17T23:59:00-04:00
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2011/registration.html
   2012:
     when:
       start: 2012-08-22
@@ -524,6 +705,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2012/committees.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2012/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2012-03-02
@@ -535,6 +719,10 @@ editions:
         at: 2012-06-06
       - milestone: camera-ready
         at: 2012-07-02
+      - milestone: registration
+        at: 2012-07-27T23:59:00-04:00
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2012/registration.html
     committees:
       program:
         - name: Lili Qiu
@@ -558,6 +746,9 @@ editions:
         url: https://dblp.org/db/conf/mobicom/mobicom2013.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2013/cfp.html
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2013/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2013-03-08
@@ -569,6 +760,13 @@ editions:
         at: 2013-06-09
       - milestone: camera-ready
         at: 2013-07-15
+      - milestone: registration
+        at: 2013-09-04T23:59:00-04:00
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2013/registration.html
+        previous:
+          - at: 2013-08-30T23:59:00-04:00
+            reason: extended
   2014:
     when:
       start: 2014-09-07
@@ -587,6 +785,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2014/committees.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2014/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2014-03-05T17:00:00-05:00
@@ -598,6 +799,10 @@ editions:
         at: 2014-06-06
       - milestone: camera-ready
         at: 2014-06-27
+      - milestone: registration
+        at: 2014-08-22T23:59:00-04:00
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2014/registration.html
     committees:
       program:
         - name: Ashutosh Sabharwal
@@ -624,6 +829,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2015/committees.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2015/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2015-03-04T17:00:00-08:00
@@ -635,6 +843,10 @@ editions:
         at: 2015-06-05
       - milestone: camera-ready
         at: 2015-06-26
+      - milestone: registration
+        at: 2015-08-07
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2015/registration.html
     committees:
       program:
         - name: Sneha Kumar Kasera
@@ -672,6 +884,13 @@ editions:
         at: 2016-06-13
       - milestone: camera-ready
         at: 2016-07-15
+      - milestone: registration
+        at: 2016-08-28
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2016/
+        previous:
+          - at: 2016-08-10
+            reason: extended
     committees:
       program:
         - name: Y. Charlie Hu
@@ -709,6 +928,10 @@ editions:
         at: 2017-06-08
       - milestone: camera-ready
         at: 2017-07-17
+      - milestone: registration
+        at: 2017-09-08
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2017/
     committees:
       program:
         - name: Ben Greenstein
@@ -746,6 +969,13 @@ editions:
         at: 2018-05-24
       - milestone: camera-ready
         at: 2018-07-20
+      - milestone: registration
+        at: 2018-10-05
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2018/
+        previous:
+          - at: 2018-09-28
+            reason: extended
     committees:
       program:
         - name: Kyle Jamieson
@@ -772,6 +1002,8 @@ editions:
       - type: source
         url: https://sigmobile.org/mobicom/2019/registration.php
         label: Registration
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2019/poster-demo.php
     deadlines:
       - milestone: submission
         at: 2018-08-03
@@ -802,11 +1034,25 @@ editions:
         tracks:
           - Second round
       - milestone: registration
-        at: 2019-09-01
+        at: 2019-09-01T23:59:00-08:00
         tier: early
+        reference: https://sigmobile.org/mobicom/2019/registration.php
       - milestone: registration
-        at: 2019-10-20
+        at: 2019-10-20T23:59:00-08:00
         tier: late
+        reference: https://sigmobile.org/mobicom/2019/registration.php
+      - milestone: submission
+        at: 2019-06-15
+        label: Posters and demos
+        reference: https://www.sigmobile.org/mobicom/2019/poster-demo.php
+      - milestone: notification
+        at: 2019-06-24
+        label: Posters and demos
+        reference: https://www.sigmobile.org/mobicom/2019/poster-demo.php
+      - milestone: camera-ready
+        at: 2019-07-01
+        label: Posters and demos
+        reference: https://www.sigmobile.org/mobicom/2019/poster-demo.php
     committees:
       program:
         - name: Aakanksha Chowdhery
@@ -976,6 +1222,10 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2020/accepted.php
         label: Accepted papers
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2020/demo.php
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2020/poster.php
     deadlines:
       - milestone: submission
         at: 2019-08-14
@@ -1005,6 +1255,30 @@ editions:
         at: 2020-06-05
         tracks:
           - Second round
+      - milestone: submission
+        at: 2020-07-13
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2020/demo.php
+      - milestone: notification
+        at: 2020-07-30
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2020/demo.php
+      - milestone: camera-ready
+        at: 2020-08-07
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2020/demo.php
+      - milestone: submission
+        at: 2020-07-15
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2020/poster.php
+      - milestone: notification
+        at: 2020-08-07
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2020/poster.php
+      - milestone: camera-ready
+        at: 2020-08-14
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2020/poster.php
     committees:
       program:
         - name: Aakanksha Chowdhery
@@ -1186,6 +1460,13 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2021/accepted.html
         label: Accepted papers
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2021/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2021/posters_cfp.html
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2021/demos.html
     notes:
       - The 2021 edition was postponed from October 2021, then from February 2022.
     deadlines:
@@ -1217,6 +1498,34 @@ editions:
         at: 2021-06-11
         tracks:
           - Second round
+      - milestone: registration
+        at: 2022-02-28
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2021/registration.html
+      - milestone: submission
+        at: 2021-07-18T23:59:00-12:00
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2021/posters_cfp.html
+      - milestone: notification
+        at: 2021-08-10
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2021/posters_cfp.html
+      - milestone: camera-ready
+        at: 2021-08-14
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2021/posters_cfp.html
+      - milestone: submission
+        at: 2021-12-20T23:59:00-12:00
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2021/demos.html
+      - milestone: notification
+        at: 2021-12-23
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2021/demos.html
+      - milestone: camera-ready
+        at: 2021-12-31
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2021/demos.html
     committees:
       program:
         - name: Omid Abari
@@ -1391,6 +1700,13 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2022/accepted.html
         label: Accepted papers
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2022/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2022/posters_cfp.html
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2022/demos.html
     deadlines:
       - milestone: submission-registration
         at: 2021-08-13T23:59:59-07:00
@@ -1420,6 +1736,50 @@ editions:
         at: 2022-06-10
         tracks:
           - Second round
+      - milestone: registration
+        at: 2022-09-15
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2022/registration.html
+      - milestone: registration
+        at: 2022-10-14
+        tier: regular
+        reference: https://www.sigmobile.org/mobicom/2022/registration.html
+      - milestone: submission
+        at: 2022-07-31T23:59:00-12:00
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2022/posters_cfp.html
+        previous:
+          - at: 2022-07-15T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2022-08-15
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2022/posters_cfp.html
+      - milestone: camera-ready
+        at: 2022-08-22
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2022/posters_cfp.html
+      - milestone: submission
+        at: 2022-07-31T23:59:00-12:00
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2022/demos.html
+        previous:
+          - at: 2022-07-15T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2022-08-07
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2022/demos.html
+        previous:
+          - at: 2022-07-22
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2022-08-19
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2022/demos.html
+        previous:
+          - at: 2022-07-31
+            reason: rescheduled
     committees:
       program:
         - name: Aakanksha Chowdhery
@@ -1633,6 +1993,12 @@ editions:
       - type: source
         url: https://staff.ie.cuhk.edu.hk/~glxing/peer-reviewed-conference-papers/
         label: Author’s submission statistics
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2023/registration.html
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2023/posters_cfp.html
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2023/demos.html
     when:
       start: 2023-10-02
       end: 2023-10-06
@@ -1665,6 +2031,60 @@ editions:
         at: 2023-06-20
         tracks:
           - Second round
+      - milestone: registration
+        at: 2023-09-08
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2023/
+        previous:
+          - at: 2023-08-28
+            reason: extended
+      - milestone: registration
+        at: 2023-09-25
+        tier: early
+        label: Second early-bird tier
+        reference: https://www.sigmobile.org/mobicom/2023/registration.html
+      - milestone: submission
+        at: 2023-07-15T23:59:00-12:00
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2023/posters_cfp.html
+        previous:
+          - at: 2023-07-01T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2023-08-07
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2023/posters_cfp.html
+        previous:
+          - at: 2023-07-31
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2023-08-14
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2023/posters_cfp.html
+        previous:
+          - at: 2023-08-07
+            reason: rescheduled
+      - milestone: submission
+        at: 2023-07-15T23:59:00-12:00
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2023/demos.html
+        previous:
+          - at: 2023-07-01T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2023-08-02
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2023/demos.html
+        previous:
+          - at: 2023-07-31
+            reason: rescheduled
+      - milestone: camera-ready
+        at: 2023-08-08
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2023/demos.html
+        previous:
+          - at: 2023-08-07
+            reason: rescheduled
     committees:
       program:
         - name: Aline Eid
@@ -1881,6 +2301,13 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2024/committee.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2024/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2024/posters_cfp.html
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2024/demos.html
     deadlines:
       - milestone: submission-registration
         at: 2023-08-18T23:59:59-12:00
@@ -1910,6 +2337,38 @@ editions:
         at: 2024-06-21
         tracks:
           - Second round
+      - milestone: registration
+        at: 2024-10-21
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2024/registration.html
+      - milestone: registration
+        at: 2024-11-15
+        tier: regular
+        reference: https://www.sigmobile.org/mobicom/2024/registration.html
+      - milestone: submission
+        at: 2024-08-07T23:59:00-12:00
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2024/posters_cfp.html
+      - milestone: notification
+        at: 2024-09-08
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2024/posters_cfp.html
+      - milestone: camera-ready
+        at: 2024-09-20
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2024/posters_cfp.html
+      - milestone: submission
+        at: 2024-09-06T23:59:00-12:00
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2024/demos.html
+      - milestone: notification
+        at: 2024-09-13
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2024/demos.html
+      - milestone: camera-ready
+        at: 2024-09-20
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2024/demos.html
     committees:
       program:
         - name: Aaron Schulman
@@ -2142,6 +2601,13 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2025/committee.html
         label: Program committee
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2025/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2025/demos.html
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2025/posters_cfp.html
     deadlines:
       - milestone: submission-registration
         at: 2024-08-29T23:59:59-12:00
@@ -2171,6 +2637,56 @@ editions:
         at: 2025-06-24
         tracks:
           - Second round
+      - milestone: registration
+        at: 2025-10-06
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2025/registration.html
+      - milestone: notification
+        at: 2024-10-25
+        label: Early notification
+        tracks:
+          - First round
+        reference: https://www.sigmobile.org/mobicom/2025/
+      - milestone: notification
+        at: 2025-05-10
+        label: Early notification
+        tracks:
+          - Second round
+        reference: https://www.sigmobile.org/mobicom/2025/
+      - milestone: submission
+        at: 2025-08-07T23:59:00-12:00
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2025/demos.html
+        previous:
+          - at: 2025-08-01T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2025-08-21
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2025/demos.html
+      - milestone: camera-ready
+        at: 2025-08-31
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2025/demos.html
+      - milestone: submission
+        at: 2025-08-07T23:59:00-12:00
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2025/posters_cfp.html
+        previous:
+          - at: 2025-08-01T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2025-08-21
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2025/posters_cfp.html
+      - milestone: camera-ready
+        at: 2025-08-31
+        deliverable: poster
+        reference: https://www.sigmobile.org/mobicom/2025/posters_cfp.html
+      - milestone: registration
+        at: 2025-11-04
+        tier: regular
+        reference: https://www.sigmobile.org/mobicom/2025/registration.html
     committees:
       program:
         - name: Akshay Gadre
@@ -2424,6 +2940,11 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2026/accepted.html
         label: Accepted papers
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2026/registration.html
+        label: Registration deadlines
+      - type: cfp
+        url: https://www.sigmobile.org/mobicom/2026/demos_cfp.html
     deadlines:
       - milestone: submission-registration
         at: 2025-08-27T23:59:59-12:00
@@ -2461,6 +2982,56 @@ editions:
         at: 2026-08-31
         tracks:
           - Second round
+      - milestone: registration
+        at: 2026-09-25
+        tier: early
+        reference: https://www.sigmobile.org/mobicom/2026/registration.html
+      - milestone: registration
+        at: 2026-09-14
+        label: Author registration
+        reference: https://www.sigmobile.org/mobicom/2026/registration.html
+      - milestone: notification
+        at: 2025-10-28
+        label: Early rejection
+        tracks:
+          - First round
+        reference: https://www.sigmobile.org/mobicom/2026/cfp.html
+      - milestone: notification
+        at: 2026-05-21
+        label: Early rejection
+        tracks:
+          - Second round
+        reference: https://www.sigmobile.org/mobicom/2026/cfp.html
+      - milestone: submission
+        at: 2025-11-14
+        deliverable: rebuttal
+        label: Author rebuttals
+        tracks:
+          - First round
+        reference: https://www.sigmobile.org/mobicom/2026/cfp.html
+      - milestone: submission
+        at: 2026-06-09
+        deliverable: rebuttal
+        label: Author rebuttals
+        tracks:
+          - Second round
+        reference: https://www.sigmobile.org/mobicom/2026/cfp.html
+      - milestone: registration
+        at: 2026-10-23
+        tier: regular
+        reference: https://www.sigmobile.org/mobicom/2026/registration.html
+      - milestone: submission
+        at: 2026-08-28T23:59:00-12:00
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2026/demos_cfp.html
+      - milestone: notification
+        at: 2026-09-07
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2026/demos_cfp.html
+      - milestone: camera-ready
+        at: 2026-09-14
+        deliverable: demo
+        reference: https://www.sigmobile.org/mobicom/2026/demos_cfp.html
     committees:
       program:
         - name: Ajay Mahimkar
@@ -2768,6 +3339,19 @@ editions:
         at: 2026-11-19
         tracks:
           - First round
+      - milestone: notification
+        at: 2026-10-23
+        label: Early rejection
+        tracks:
+          - First round
+        reference: https://www.sigmobile.org/mobicom/2027/
+      - milestone: submission
+        at: 2026-11-06
+        deliverable: rebuttal
+        label: Author rebuttals
+        tracks:
+          - First round
+        reference: https://www.sigmobile.org/mobicom/2027/
     committees:
       program:
         - name: Ajay Mahimkar

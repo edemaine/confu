@@ -11,6 +11,10 @@ editions:
         at: 1998-12-15
         notes:
           - 300-word abstract
+      - milestone: registration
+        at: 1999-04-30
+        tier: early
+        reference: https://web.archive.org/web/19990831154003/http://www.sc.ehu.es/mathema1/registra.htm
     when:
       start: 1999-06-07
       end: 1999-06-11
@@ -23,6 +27,9 @@ editions:
       - type: source
         url: https://link.springer.com/article/10.1007/s00004-998-0023-z
         label: Conference report
+      - type: source
+        url: https://web.archive.org/web/19990831154003/http://www.sc.ehu.es/mathema1/registra.htm
+        label: Registration deadlines
     notes:
       - Origami is one of the suggested topics
     counts:
@@ -43,6 +50,9 @@ editions:
         url: https://math.albany.edu/isama/2000/conf.html
       - type: program
         url: https://math.albany.edu/isama/2000/prog.html
+      - type: source
+        url: https://web.archive.org/web/20000818140208id_/http://www.math.albany.edu/isama/2000/
+        label: Registration deadlines
     notes:
       - The Albany conference took place in June. The earlier Seattle plan became MOSAIC 2000.
     counts:
@@ -52,6 +62,11 @@ editions:
             count: 24
           - label: scheduled workshops with named presenters
             count: 7
+    deadlines:
+      - milestone: registration
+        at: 2000-06-01
+        tier: early
+        reference: https://web.archive.org/web/20000818140208id_/http://www.math.albany.edu/isama/2000/
   2002:
     title: 3rd Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
     location: Pedagogical University, Freiburg, Germany
@@ -62,9 +77,19 @@ editions:
       - type: source
         url: https://www.mi.sanu.ac.rs/vismath/info.htm
         label: Contemporary conference calendar
+      - type: cfp
+        url: https://web.archive.org/web/20030307081613/http://isama.org/conf/isama02/webpages/isama_english_registration
     when:
       start: 2002-07-22
       end: 2002-07-26
+    deadlines:
+      - milestone: submission
+        at: 2002-05-31
+        deliverable: abstract
+        reference: https://web.archive.org/web/20030307081613/http://isama.org/conf/isama02/webpages/isama_english_registration
+      - milestone: camera-ready
+        at: 2002-07-15
+        reference: https://web.archive.org/web/20030307081613/http://isama.org/conf/isama02/webpages/isama_english_registration
   2003:
     notes:
       - Joint meeting with Bridges, titled Meeting Alhambra.
@@ -80,6 +105,8 @@ editions:
       - type: proceedings
         url: https://archive.bridgesmathart.org/2003/
         label: Joint ISAMA–Bridges proceedings
+      - type: cfp
+        url: https://web.archive.org/web/20030402210244/http://isama.org/conf/isama03/
     relationships:
       - type: concurrent-with
         series: BRIDGES
@@ -89,6 +116,17 @@ editions:
         breakdown:
           - label: contributions in the joint proceedings archive
             count: 95
+    deadlines:
+      - milestone: submission
+        at: 2003-02-01
+        deliverable: paper
+        reference: https://web.archive.org/web/20030402210244/http://isama.org/conf/isama03/
+      - milestone: notification
+        at: 2003-04-01
+        reference: https://web.archive.org/web/20030402210244/http://isama.org/conf/isama03/
+      - milestone: camera-ready
+        at: 2003-05-01
+        reference: https://web.archive.org/web/20030402210244/http://isama.org/conf/isama03/
   2004:
     title: 5th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
     location: DePaul University, Chicago, Illinois, USA
@@ -99,6 +137,26 @@ editions:
       - type: source
         url: https://people.eecs.berkeley.edu/~sequin/ART/conferences.html
         label: Art and mathematics conference calendar
+      - type: cfp
+        url: https://web.archive.org/web/20040330140112/http://facweb.cs.depaul.edu/sluecking/papers.htm
+      - type: source
+        url: https://web.archive.org/web/20040423200234/http://facweb.cs.depaul.edu/sluecking/isama-cti.htm
+        label: Registration deadlines
+    deadlines:
+      - milestone: submission
+        at: 2004-03-15
+        deliverable: paper
+        label: Printed papers
+        reference: https://web.archive.org/web/20040330140112/http://facweb.cs.depaul.edu/sluecking/papers.htm
+      - milestone: submission
+        at: 2004-04-23
+        deliverable: paper
+        label: Digital papers
+        reference: https://web.archive.org/web/20040330140112/http://facweb.cs.depaul.edu/sluecking/papers.htm
+      - milestone: registration
+        at: 2004-04-30
+        tier: early
+        reference: https://web.archive.org/web/20040423200234/http://facweb.cs.depaul.edu/sluecking/isama-cti.htm
   2007:
     title: 6th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
     location: Texas A&M University, College Station, Texas, USA
@@ -108,6 +166,8 @@ editions:
     links:
       - type: proceedings
         url: https://www.yumpu.com/en/document/view/37276652/may-proc-international-society-for-the-arts-mathematics-and-
+      - type: cfp
+        url: https://web.archive.org/web/20070517063116id_/http://archone.tamu.edu/isama07/cfp.html
     committees:
       program:
         - name: Vinod Srinivasan
@@ -126,6 +186,21 @@ editions:
             count: 24
           - label: published workshop contributions
             count: 12
+    deadlines:
+      - milestone: submission
+        at: 2007-02-22
+        deliverable: paper
+        reference: https://web.archive.org/web/20070517063116id_/http://archone.tamu.edu/isama07/cfp.html
+      - milestone: notification
+        at: 2007-03-15
+        reference: https://web.archive.org/web/20070517063116id_/http://archone.tamu.edu/isama07/cfp.html
+      - milestone: camera-ready
+        at: 2007-04-01
+        reference: https://web.archive.org/web/20070517063116id_/http://archone.tamu.edu/isama07/cfp.html
+      - milestone: submission
+        at: 2007-04-01
+        label: Art exhibition and workshop proposals
+        reference: https://web.archive.org/web/20070517063116id_/http://archone.tamu.edu/isama07/cfp.html
   2008:
     title: 7th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
     location: Universitat Politècnica de València, Valencia, Spain
@@ -136,14 +211,25 @@ editions:
       - type: source
         url: https://www.groupoids.org.uk/pdffiles/hyperseeingfull.pdf
         label: Hyperseeing, June 2007
+      - type: cfp
+        url: https://citeseerx.ist.psu.edu/document?doi=4564a3fd5893e3746c58760670b248dbfc72956c&repid=rep1&type=pdf#page=35
     deadlines:
       - milestone: submission
         at: 2008-03-01
         deliverable: paper
+        previous:
+          - at: 2008-02-01
+            reason: extended
       - milestone: notification
         at: 2008-04-01
+        previous:
+          - at: 2008-03-01
+            reason: rescheduled
       - milestone: camera-ready
         at: 2008-05-01
+        previous:
+          - at: 2008-04-01
+            reason: rescheduled
   2009:
     title: 8th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
     location: University at Albany, Albany, New York, USA
@@ -153,6 +239,8 @@ editions:
     links:
       - type: proceedings
         url: https://www.academia.edu/77380605/Proceedings_of_ISAMA_2009_Eighth_Interdisciplinary_Conference_of_The_International_Society_of_the_Arts_Mathematics_and_Architecture_University_at_Albany_Albany_New_York_June_22_25_2009_
+      - type: cfp
+        url: https://web.archive.org/web/20090303055256id_/http://www.isama.org/conf/isama09/
     counts:
       submissions:
         breakdown:
@@ -165,12 +253,28 @@ editions:
         - name: Nathaniel Friedman
         - name: Stephen Luecking
         - name: John Sullivan
+    deadlines:
+      - milestone: submission
+        at: 2009-03-01
+        deliverable: paper
+        reference: https://web.archive.org/web/20090303055256id_/http://www.isama.org/conf/isama09/
+      - milestone: notification
+        at: 2009-04-01
+        label: Revision requests
+        reference: https://web.archive.org/web/20090303055256id_/http://www.isama.org/conf/isama09/
+      - milestone: submission
+        at: 2009-05-01
+        deliverable: revision
+        label: Revised papers
+        reference: https://web.archive.org/web/20090303055256id_/http://www.isama.org/conf/isama09/
   2010:
     title: 9th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
     location: DePaul University, Chicago, Illinois, USA
     links:
       - type: proceedings
         url: https://www.academia.edu/77380563/Proceedings_of_ISAMA_2010_Ninth_Interdisciplinary_Conference_of_the_International_Society_of_the_Arts_Mathematics_and_Architecture
+      - type: cfp
+        url: https://web.archive.org/web/20100612234057/http://www.isama.org/hyperseeing/10/10a.pdf#page=57
     when:
       start: 2010-06-21
       end: 2010-06-25
@@ -187,6 +291,11 @@ editions:
         breakdown:
           - label: published contributions
             count: 24
+    deadlines:
+      - milestone: submission
+        at: 2010-03-01
+        deliverable: paper
+        reference: https://web.archive.org/web/20100612234057/http://www.isama.org/hyperseeing/10/10a.pdf#page=57
   2011:
     title: 10th Interdisciplinary Conference of the International Society of the Arts, Mathematics, and Architecture
     location: Columbia College, Chicago, Illinois, USA
@@ -203,6 +312,8 @@ editions:
       - type: source
         url: https://people.tamu.edu/~ergun/hyperseeing/index.html
         label: Hyperseeing archive
+      - type: cfp
+        url: https://web.archive.org/web/20111002080158/http://www.isama.org/conf/isama11/
     committees:
       program:
         - name: Ergun Akleman
@@ -213,3 +324,8 @@ editions:
           affiliation: University at Albany
     notes:
       - The ISAMA conference series concluded with this edition. Its organizers continued with FASE at Shape Modeling International in 2012.
+    deadlines:
+      - milestone: submission
+        at: 2011-04-15
+        deliverable: paper
+        reference: https://web.archive.org/web/20111002080158/http://www.isama.org/conf/isama11/

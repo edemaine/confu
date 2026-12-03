@@ -121,6 +121,24 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/colognetwente/colognetwente2009.html
+      - type: source
+        url: https://web.archive.org/web/20231207065818/http://www.lix.polytechnique.fr/ctw09/importantdates.php
+        label: Important dates
+    deadlines:
+      - milestone: submission
+        at: 2009-03-15
+        deliverable: extended-abstract
+        reference: https://web.archive.org/web/20231207065818/http://www.lix.polytechnique.fr/ctw09/importantdates.php
+        previous:
+          - at: 2009-03-01
+            reason: extended
+      - milestone: notification
+        at: 2009-04-15
+        reference: https://web.archive.org/web/20231207065818/http://www.lix.polytechnique.fr/ctw09/importantdates.php
+      - milestone: registration
+        at: 2009-04-30
+        tier: early
+        reference: https://web.archive.org/web/20231207065818/http://www.lix.polytechnique.fr/ctw09/importantdates.php
   2010:
     title: 9th Cologne-Twente Workshop on Graphs and Combinatorial Optimization
     when:
@@ -130,6 +148,14 @@ editions:
     links:
       - type: proceedings
         url: https://www.zpr.uni-koeln.de/AFS/conferences/CTW2010/CTW%202010%20Band/Kompilierfertiger%20CTW2010%20Band/CTW2010.pdf
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2010/07/invitation-dam-special-issue-ctw-2010.html
+    deadlines:
+      - milestone: submission
+        at: 2010-09-30
+        deliverable: paper
+        label: Post-conference special issue
+        reference: https://dmatheorynet.blogspot.com/2010/07/invitation-dam-special-issue-ctw-2010.html
   2011:
     title: 10th Cologne-Twente Workshop on Graphs and Combinatorial Optimization
     when:
@@ -177,6 +203,21 @@ editions:
     links:
       - type: proceedings
         url: https://ris.utwente.nl/ws/portalfiles/portal/5296686/CTW2013_Proceedings.pdf
+      - type: cfp
+        url: https://dmatheorynet.blogspot.com/2013/02/dmanet-ctw-2013-deadline-extension.html
+    deadlines:
+      - milestone: submission
+        at: 2013-03-22
+        deliverable: extended-abstract
+        reference: https://dmatheorynet.blogspot.com/2013/02/dmanet-ctw-2013-deadline-extension.html
+        previous:
+          - at: 2013-03-08
+            reason: extended
+          - at: 2013-02-22
+            reason: extended
+      - milestone: notification
+        at: 2013-04-05
+        reference: https://dmatheorynet.blogspot.com/2013/02/dmanet-ctw-2013-deadline-extension.html
   2015:
     title: 13th Cologne-Twente Workshop on Graphs and Combinatorial Optimization
     when:
@@ -186,6 +227,23 @@ editions:
     links:
       - type: source
         url: https://www.marmara.edu.tr/event/ctw-2015
+      - type: cfp
+        url: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/CTW2015
+      - type: cfp
+        url: https://rutcor.rutgers.edu/CfP%20SI%20CTW%202015.pdf#page=1
+    deadlines:
+      - milestone: submission
+        at: 2015-02-15
+        deliverable: extended-abstract
+        reference: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/CTW2015
+      - milestone: notification
+        at: 2015-03-15
+        reference: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/CTW2015
+      - milestone: submission
+        at: 2015-12-31
+        deliverable: paper
+        label: Post-conference special issue
+        reference: https://rutcor.rutgers.edu/CfP%20SI%20CTW%202015.pdf#page=1
   2016:
     title: 14th Cologne-Twente Workshop on Graphs and Combinatorial Optimization
     when:
@@ -198,6 +256,9 @@ editions:
       - type: cfp
         url: https://ctw16.di.unimi.it/
         label: Call for abstracts and important dates
+      - type: source
+        url: https://ctw16.di.unimi.it/registration.php
+        label: Registration deadlines
     committees:
       program:
         - name: Ali Fuat Alkaya
@@ -235,6 +296,10 @@ editions:
       - milestone: notification
         at: 2016-03-29
         deliverable: extended abstract
+      - milestone: registration
+        at: 2016-04-10
+        tier: early
+        reference: https://ctw16.di.unimi.it/registration.php
   2017:
     title: 15th Cologne-Twente Workshop on Graphs and Combinatorial Optimization
     when:
@@ -244,6 +309,26 @@ editions:
     links:
       - type: cfp
         url: https://dmatheorynet.blogspot.com/2016/09/dmanet-ctw-2017.html
+      - type: cfp
+        url: https://rutcor.rutgers.edu/CfP%20CTW%202017.pdf#page=1
+      - type: cfp
+        url: https://dmanetarchives.blogspot.com/2016/
+    deadlines:
+      - milestone: submission
+        at: 2017-12-31
+        deliverable: paper
+        label: Post-conference special issue
+        reference: https://rutcor.rutgers.edu/CfP%20CTW%202017.pdf#page=1
+        previous:
+          - at: 2017-09-29
+            reason: extended
+      - milestone: submission
+        at: 2017-02-17
+        deliverable: extended-abstract
+        reference: https://dmanetarchives.blogspot.com/2016/
+      - milestone: notification
+        at: 2017-03-24
+        reference: https://dmanetarchives.blogspot.com/2016/
   2018:
     title: 16th Cologne-Twente Workshop on Graphs and Combinatorial Optimization
     when:
@@ -253,6 +338,8 @@ editions:
     links:
       - type: proceedings
         url: https://ibn.idsi.md/sites/default/files/imag_file/16th_Cologne-Twente%20Workshop%20on%20Graphs%20and%20Combinatorial%20Optimization%2C%20CTW%202018.pdf
+      - type: cfp
+        url: https://web.archive.org/web/20191022222543/http://ctw18.lipn.univ-paris13.fr/submission.php
     counts:
       submissions:
         overall:
@@ -260,6 +347,24 @@ editions:
           accepted: 57
         notes:
           - Counts refer to contributed talks.
+    deadlines:
+      - milestone: submission
+        at: 2018-02-20
+        deliverable: extended-abstract
+        reference: https://web.archive.org/web/20191022222543/http://ctw18.lipn.univ-paris13.fr/submission.php
+        previous:
+          - at: 2018-02-01
+            reason: extended
+      - milestone: notification
+        at: 2018-04-18
+        reference: https://web.archive.org/web/20191022222543/http://ctw18.lipn.univ-paris13.fr/submission.php
+      - milestone: registration
+        at: 2018-05-20
+        tier: early
+        reference: https://web.archive.org/web/20191022222543/http://ctw18.lipn.univ-paris13.fr/submission.php
+        previous:
+          - at: 2018-05-02
+            reason: extended
   2019:
     title: 17th Cologne-Twente Workshop on Graphs and Combinatorial Optimization
     when:

@@ -53,6 +53,17 @@ editions:
         at: 2003-01-20
       - milestone: camera-ready
         at: 2003-02-07
+      - milestone: registration
+        at: 2003-03-07
+        tier: early
+        reference: https://ipsn.acm.org/2003/call_for_papers.html
+      - milestone: registration
+        at: 2003-04-07
+        tier: regular
+        reference: https://ipsn.acm.org/2003/call_for_papers.html
+      - milestone: hotel
+        at: 2003-04-07
+        reference: https://ipsn.acm.org/2003/call_for_papers.html
   2004:
     when:
       start: 2004-04-26
@@ -206,6 +217,27 @@ editions:
         label: Organizer’s edition archive
       - type: proceedings
         url: https://dblp.org/db/conf/ipsn/ipsn2007.html
+      - type: cfp
+        url: https://www.cse.wustl.edu/~lu/ipsn07.html
+    deadlines:
+      - milestone: notification
+        at: 2007-01-29
+        reference: https://www.cse.wustl.edu/~lu/ipsn07.html
+      - milestone: camera-ready
+        at: 2007-02-23
+        reference: https://www.cse.wustl.edu/~lu/ipsn07.html
+      - milestone: registration
+        at: 2007-04-03
+        tier: early
+        reference: https://www.cse.wustl.edu/~lu/ipsn07.html
+      - milestone: submission-registration
+        at: 2006-11-06T23:59:00-08:00
+        deliverable: abstract
+        reference: https://www.cse.wustl.edu/~lu/ipsn07.html
+      - milestone: submission
+        at: 2006-11-13T23:59:00-08:00
+        deliverable: paper
+        reference: https://www.cse.wustl.edu/~lu/ipsn07.html
   2008:
     when:
       start: 2008-04-22
@@ -219,6 +251,20 @@ editions:
         label: Organizer’s edition archive
       - type: proceedings
         url: https://dblp.org/db/conf/ipsn/ipsn2008.html
+      - type: cfp
+        url: https://ipsn.acm.org/2008/
+    deadlines:
+      - milestone: submission-registration
+        at: 2007-10-26
+        deliverable: abstract
+        reference: https://ipsn.acm.org/2008/
+      - milestone: submission
+        at: 2007-11-02T23:59:00-04:00
+        deliverable: paper
+        reference: https://ipsn.acm.org/2008/
+      - milestone: notification
+        at: 2008-01-28
+        reference: https://ipsn.acm.org/2008/
   2009:
     when:
       start: 2009-04-13
@@ -258,6 +304,9 @@ editions:
         url: https://dblp.org/db/conf/ipsn/ipsn2010.html
       - type: cfp
         url: https://ipsn.acm.org/2010/callForPapers.html
+      - type: source
+        url: https://ipsn.acm.org/2010/registration.html
+        label: Registration deadlines
     deadlines:
       - milestone: submission
         at: 2009-10-23
@@ -269,6 +318,10 @@ editions:
         at: 2010-01-19
       - milestone: camera-ready
         at: 2010-02-19
+      - milestone: registration
+        at: 2010-03-15
+        tier: early
+        reference: https://ipsn.acm.org/2010/registration.html
   2011:
     when:
       start: 2011-04-12
@@ -306,6 +359,34 @@ editions:
         label: Organizer’s edition archive
       - type: proceedings
         url: https://dblp.org/db/conf/ipsn/ipsn2012.html
+      - type: cfp
+        url: https://ipsn.acm.org/2012/
+      - type: cfp
+        url: https://ipsn.acm.org/2012/phdforum.html
+    deadlines:
+      - milestone: submission-registration
+        at: 2011-10-14T23:59:00-07:00
+        deliverable: abstract
+        reference: https://ipsn.acm.org/2012/
+      - milestone: submission
+        at: 2011-10-21T23:59:00-07:00
+        deliverable: paper
+        reference: https://ipsn.acm.org/2012/
+      - milestone: notification
+        at: 2012-01-20
+        reference: https://ipsn.acm.org/2012/
+      - milestone: camera-ready
+        at: 2012-02-29
+        reference: https://ipsn.acm.org/2012/
+      - milestone: submission
+        at: 2012-02-27
+        deliverable: abstract
+        label: PhD Forum
+        reference: https://ipsn.acm.org/2012/phdforum.html
+      - milestone: notification
+        at: 2012-03-05
+        label: PhD Forum
+        reference: https://ipsn.acm.org/2012/phdforum.html
   2013:
     when:
       start: 2013-04-08
@@ -319,6 +400,32 @@ editions:
         label: Organizer’s edition archive
       - type: proceedings
         url: https://dblp.org/db/conf/ipsn/ipsn2013.html
+      - type: cfp
+        url: https://www.mail-archive.com/tinyos-help%40millennium.berkeley.edu/msg42511.html
+      - type: cfp
+        url: https://ipsn.acm.org/2013/phdforum.html
+    deadlines:
+      - milestone: submission
+        at: 2013-02-04
+        label: Posters and demos
+        reference: https://www.mail-archive.com/tinyos-help%40millennium.berkeley.edu/msg42511.html
+      - milestone: notification
+        at: 2013-02-15
+        label: Posters and demos
+        reference: https://www.mail-archive.com/tinyos-help%40millennium.berkeley.edu/msg42511.html
+      - milestone: camera-ready
+        at: 2013-02-22
+        label: Posters and demos
+        reference: https://www.mail-archive.com/tinyos-help%40millennium.berkeley.edu/msg42511.html
+      - milestone: submission
+        at: 2013-02-18T23:59:00-08:00
+        deliverable: abstract
+        label: PhD Forum
+        reference: https://ipsn.acm.org/2013/phdforum.html
+      - milestone: notification
+        at: 2013-02-27T23:59:00-08:00
+        label: PhD Forum
+        reference: https://ipsn.acm.org/2013/phdforum.html
   2014:
     when:
       start: 2014-04-15
@@ -337,6 +444,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2014/organization.html
         label: Program committee
+      - type: source
+        url: https://ipsn.acm.org/2014/
+        label: Registration deadlines
     deadlines:
       - milestone: submission-registration
         at: 2013-10-07
@@ -346,6 +456,10 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2014-01-17
+      - milestone: registration
+        at: 2014-03-07
+        tier: early
+        reference: https://ipsn.acm.org/2014/
     committees:
       program:
         - name: Jie Liu
@@ -372,6 +486,8 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2015/organization.html?v=1
         label: Program committee
+      - type: cfp
+        url: https://ipsn.acm.org/2015/posters.html
     deadlines:
       - milestone: submission-registration
         at: 2014-10-13T23:59:59-07:00
@@ -383,6 +499,18 @@ editions:
         at: 2015-01-17
       - milestone: camera-ready
         at: 2015-02-28
+      - milestone: submission
+        at: 2015-01-30
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2015/posters.html
+      - milestone: notification
+        at: 2015-02-04
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2015/posters.html
+      - milestone: camera-ready
+        at: 2015-02-28T23:59:00-12:00
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2015/posters.html
     committees:
       program:
         - name: Tarek Abdelzaher
@@ -467,6 +595,8 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2016/organization.html?v=1
         label: Program committee
+      - type: cfp
+        url: https://ipsn.acm.org/2016/posters.html
     deadlines:
       - milestone: submission-registration
         at: 2015-10-08T16:00:00+00:00
@@ -476,6 +606,18 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2016-01-19
+      - milestone: submission
+        at: 2016-02-15
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2016/posters.html
+      - milestone: notification
+        at: 2016-02-21
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2016/posters.html
+      - milestone: camera-ready
+        at: 2016-02-25
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2016/posters.html
     committees:
       program:
         - name: David Culler
@@ -618,6 +760,8 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2018/organization.html?v=1
         label: Program committee
+      - type: cfp
+        url: https://ipsn.acm.org/2018/posters.html
     deadlines:
       - milestone: submission-registration
         at: 2017-09-29T23:59:59-12:00
@@ -629,6 +773,18 @@ editions:
         at: 2018-01-15
       - milestone: camera-ready
         at: 2018-02-16
+      - milestone: submission
+        at: 2018-01-22T23:59:00-12:00
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2018/posters.html
+      - milestone: notification
+        at: 2018-02-05
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2018/posters.html
+      - milestone: camera-ready
+        at: 2018-02-16
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2018/posters.html
     committees:
       program:
         - name: Tarek Abdelzaher
@@ -717,6 +873,8 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2019/organization.html?v=1
         label: Program committee
+      - type: cfp
+        url: https://ipsn.acm.org/2019/posters.html
     deadlines:
       - milestone: submission-registration
         at: 2018-10-10T23:59:59-12:00
@@ -728,6 +886,18 @@ editions:
         at: 2019-01-16
       - milestone: camera-ready
         at: 2019-02-15
+      - milestone: submission
+        at: 2019-01-28T23:59:00-12:00
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2019/posters.html
+      - milestone: notification
+        at: 2019-02-08
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2019/posters.html
+      - milestone: camera-ready
+        at: 2019-02-15
+        label: Posters and demos
+        reference: https://ipsn.acm.org/2019/posters.html
     committees:
       program:
         - name: Amy Murphy
@@ -897,6 +1067,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2021/organization.html?v=22
         label: Program committee
+      - type: source
+        url: https://ipsn.acm.org/2021/registration.html
+        label: Registration deadlines
     relationships:
       - type: concurrent-with
         series: IoTDI
@@ -912,6 +1085,10 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2021-01-19T23:59:59-12:00
+      - milestone: registration
+        at: 2021-05-12
+        tier: regular
+        reference: https://ipsn.acm.org/2021/registration.html
     committees:
       program:
         - name: Akhil Mathur
@@ -1000,6 +1177,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2022/organization.html?v=2
         label: Program committee
+      - type: source
+        url: https://ipsn.acm.org/2022/registration.html
+        label: Registration deadlines
     relationships:
       - type: concurrent-with
         series: IoTDI
@@ -1017,6 +1197,10 @@ editions:
         at: 2022-01-17
       - milestone: camera-ready
         at: 2022-03-04
+      - milestone: registration
+        at: 2022-04-08
+        label: Author registration
+        reference: https://ipsn.acm.org/2022/registration.html
     committees:
       program:
         - name: Nova Ahmed
@@ -1241,6 +1425,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2024/organization.html
         label: Program committee
+      - type: source
+        url: https://cps-iot-week2024.ie.cuhk.edu.hk/registration.php
+        label: Registration deadlines
     relationships:
       - type: merged-into
         series: SenSys
@@ -1259,6 +1446,13 @@ editions:
         at: 2024-01-20T23:59:59-12:00
       - milestone: camera-ready
         at: 2024-03-09T23:59:59-12:00
+      - milestone: registration
+        at: 2024-04-15
+        tier: early
+        reference: https://cps-iot-week2024.ie.cuhk.edu.hk/registration.php
+        previous:
+          - at: 2024-04-09
+            reason: extended
     committees:
       program:
         - name: Abdelwahed Khamiss

@@ -44,6 +44,13 @@ editions:
       - milestone: camera-ready
         at: 2001-08-31
         reference: https://conferences.sigcomm.org/imc/2001/cfp.html
+      - milestone: registration
+        at: 2001-10-20
+        tier: regular
+        reference: https://conferences.sigcomm.org/imc/2001/
+      - milestone: hotel
+        at: 2001-10-15
+        reference: https://conferences.sigcomm.org/imc/2001/
   2002:
     when:
       start: 2002-11-06
@@ -478,6 +485,10 @@ editions:
         label: ACM SIGCOMM edition archive
       - type: website
         url: http://www-net.cs.umass.edu/imc2012/
+      - type: cfp
+        url: https://web.archive.org/web/20210426073159/http://www-net.cs.umass.edu/imc2012/cfp.htm
+      - type: cfp
+        url: https://web.archive.org/web/20210426051404/http://www-net.cs.umass.edu/imc2012/stg.htm
     committees:
       organizing:
         - name: Jim Kurose
@@ -493,6 +504,28 @@ editions:
         - name: Alex Snoeren
           affiliation: UCSD
           role: chair
+    deadlines:
+      - milestone: submission-registration
+        at: 2012-05-04T23:59:59-04:00
+        reference: https://web.archive.org/web/20210426073159/http://www-net.cs.umass.edu/imc2012/cfp.htm
+      - milestone: submission
+        at: 2012-05-11T23:59:59-04:00
+        deliverable: paper
+        reference: https://web.archive.org/web/20210426073159/http://www-net.cs.umass.edu/imc2012/cfp.htm
+      - milestone: notification
+        at: 2012-07-27
+        reference: https://web.archive.org/web/20210426073159/http://www-net.cs.umass.edu/imc2012/cfp.htm
+      - milestone: camera-ready
+        at: 2012-09-17
+        reference: https://web.archive.org/web/20210426073159/http://www-net.cs.umass.edu/imc2012/cfp.htm
+      - milestone: submission
+        at: 2012-09-01T23:55:00-07:00
+        label: Student travel awards
+        reference: https://web.archive.org/web/20210426051404/http://www-net.cs.umass.edu/imc2012/stg.htm
+      - milestone: notification
+        at: 2012-09-15
+        label: Student travel awards
+        reference: https://web.archive.org/web/20210426051404/http://www-net.cs.umass.edu/imc2012/stg.htm
   2013:
     when:
       start: 2013-10-23
@@ -511,6 +544,9 @@ editions:
         url: http://conferences.sigcomm.org/imc/2013/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2013/cfp.html
+      - type: source
+        url: http://conferences.sigcomm.org/imc/2013/registration.html
+        label: Registration deadlines
     committees:
       organizing:
         - name: Konstantina Papagiannaki
@@ -537,6 +573,10 @@ editions:
       - milestone: camera-ready
         at: 2013-08-21
         reference: https://conferences.sigcomm.org/imc/2013/cfp.html
+      - milestone: registration
+        at: 2013-10-06
+        tier: early
+        reference: http://conferences.sigcomm.org/imc/2013/registration.html
     counts:
       submissions:
         overall:
@@ -560,6 +600,9 @@ editions:
         url: http://conferences.sigcomm.org/imc/2014/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2014/cfp.html
+      - type: source
+        url: https://conferences2.sigcomm.org/imc/2014/registration.html
+        label: Registration deadlines
     committees:
       program:
         - name: Aditya Akella
@@ -582,6 +625,10 @@ editions:
       - milestone: camera-ready
         at: 2014-09-05
         reference: https://conferences.sigcomm.org/imc/2014/cfp.html
+      - milestone: registration
+        at: 2014-10-01
+        tier: early
+        reference: https://conferences2.sigcomm.org/imc/2014/registration.html
     counts:
       submissions:
         overall:
@@ -605,6 +652,9 @@ editions:
         url: http://conferences2.sigcomm.org/imc/2015/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2015/
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2015/registration.html
+        label: Registration deadlines
     committees:
       organizing:
         - name: Kenjiro Cho
@@ -632,8 +682,22 @@ editions:
         at: 2015-07-24
         reference: https://conferences.sigcomm.org/imc/2015/
       - milestone: camera-ready
-        at: 2015-09-01
-        reference: https://conferences.sigcomm.org/imc/2015/
+        at: 2015-09-06
+        reference: http://conferences2.sigcomm.org/imc/2015/
+        previous:
+          - at: 2015-09-01
+            reason: extended
+      - milestone: registration
+        at: 2015-09-24
+        tier: early
+        reference: https://conferences.sigcomm.org/imc/2015/registration.html
+      - milestone: submission
+        at: 2015-08-28
+        label: Student travel awards
+        reference: http://conferences2.sigcomm.org/imc/2015/
+        previous:
+          - at: 2015-08-21
+            reason: extended
     counts:
       submissions:
         overall:
@@ -759,6 +823,21 @@ editions:
       - milestone: camera-ready
         at: 2016-09-09
         reference: https://conferences.sigcomm.org/imc/2016/
+      - milestone: registration
+        at: 2016-09-30
+        tier: early
+        reference: http://conferences.sigcomm.org/imc/2016/index.html
+      - milestone: submission
+        at: 2016-09-09
+        label: Student travel awards
+        reference: http://conferences.sigcomm.org/imc/2016/index.html
+      - milestone: notification
+        at: 2016-09-24
+        label: Student travel awards
+        reference: http://conferences.sigcomm.org/imc/2016/index.html
+      - milestone: hotel
+        at: 2016-10-14
+        reference: http://conferences.sigcomm.org/imc/2016/index.html
     counts:
       submissions:
         overall:
@@ -782,6 +861,9 @@ editions:
         url: http://conferences.sigcomm.org/imc/2017/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2017/
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2017/registration/
+        label: Registration deadlines
     committees:
       organizing:
         - name: Steve Uhlig
@@ -811,6 +893,10 @@ editions:
       - milestone: camera-ready
         at: 2017-09-29
         reference: https://conferences.sigcomm.org/imc/2017/
+      - milestone: registration
+        at: 2017-10-02
+        tier: early
+        reference: https://conferences.sigcomm.org/imc/2017/registration/
   2018:
     when:
       start: 2018-10-31
@@ -829,6 +915,11 @@ editions:
         url: http://conferences.sigcomm.org/imc/2018
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2018/
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2018/registration/
+        label: Registration deadlines
+      - type: cfp
+        url: http://conferences.sigcomm.org/imc/2018/call-for-posters/
     committees:
       organizing:
         - name: Alan Mislove
@@ -854,6 +945,18 @@ editions:
       - milestone: camera-ready
         at: 2018-09-22
         reference: https://conferences.sigcomm.org/imc/2018/
+      - milestone: registration
+        at: 2018-09-28
+        tier: early
+        reference: https://conferences.sigcomm.org/imc/2018/registration/
+      - milestone: submission
+        at: 2018-09-15T23:59:00-04:00
+        deliverable: poster
+        reference: http://conferences.sigcomm.org/imc/2018/call-for-posters/
+      - milestone: notification
+        at: 2018-09-22
+        deliverable: poster
+        reference: http://conferences.sigcomm.org/imc/2018/call-for-posters/
   2019:
     when:
       start: 2019-10-21
@@ -878,6 +981,11 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3355369
         label: Proceedings preface and committees
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2019/registration/
+        label: Registration deadlines
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2019/call-for-posters/
     committees:
       organizing:
         - name: Anna Sperotto
@@ -987,10 +1095,10 @@ editions:
           affiliation: University of Technology Sydney
     deadlines:
       - milestone: submission-registration
-        at: 2019-05-06
+        at: 2019-05-06T17:00:00-07:00
         reference: https://conferences.sigcomm.org/imc/2019/
       - milestone: submission
-        at: 2019-05-13
+        at: 2019-05-13T17:00:00-07:00
         deliverable: paper
         reference: https://conferences.sigcomm.org/imc/2019/
       - milestone: notification
@@ -999,6 +1107,26 @@ editions:
       - milestone: camera-ready
         at: 2019-09-13
         reference: https://conferences.sigcomm.org/imc/2019/
+      - milestone: registration
+        at: 2019-10-13
+        tier: regular
+        reference: https://conferences.sigcomm.org/imc/2019/registration/
+      - milestone: registration
+        at: 2019-09-25
+        tier: early
+        reference: https://conferences.sigcomm.org/imc/2019/
+      - milestone: submission
+        at: 2019-08-31T17:00:00-07:00
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2019/call-for-posters/
+      - milestone: notification
+        at: 2019-09-23
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2019/call-for-posters/
+      - milestone: camera-ready
+        at: 2019-10-18
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2019/call-for-posters/
     counts:
       submissions:
         overall:
@@ -1152,14 +1280,14 @@ editions:
       - milestone: submission-registration
         at: 2020-05-26T23:59:00-07:00
         previous:
-          - at: 2020-05-19
+          - at: 2020-05-19T23:59:00-07:00
             reason: extended
         reference: https://conferences.sigcomm.org/imc/2020/
       - milestone: submission
         at: 2020-06-02T23:59:00-07:00
         deliverable: paper
         previous:
-          - at: 2020-05-26
+          - at: 2020-05-26T23:59:00-07:00
             reason: extended
         reference: https://conferences.sigcomm.org/imc/2020/
       - milestone: notification
@@ -1168,6 +1296,13 @@ editions:
       - milestone: camera-ready
         at: 2020-09-23
         reference: https://conferences.sigcomm.org/imc/2020/
+      - milestone: notification
+        at: 2020-07-20
+        label: Early rejections
+        reference: https://conferences.sigcomm.org/imc/2020/
+        previous:
+          - at: 2020-07-10
+            reason: rescheduled
     counts:
       submissions:
         overall:
@@ -1194,6 +1329,8 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3487552
         label: Proceedings preface and committees
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2021/cfposters/
     committees:
       organizing:
         - name: Dave Levin
@@ -1347,6 +1484,30 @@ editions:
       - milestone: camera-ready
         at: 2021-09-29
         reference: https://conferences.sigcomm.org/imc/2021/
+      - milestone: registration
+        at: 2021-10-20
+        tier: early
+        reference: https://conferences.sigcomm.org/imc/2021/
+      - milestone: submission
+        at: 2021-09-22T23:59:00-12:00
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2021/cfposters/
+        previous:
+          - at: 2021-09-15T23:59:00-12:00
+            reason: extended
+      - milestone: notification
+        at: 2021-10-15
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2021/cfposters/
+      - milestone: camera-ready
+        at: 2021-10-20
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2021/cfposters/
+      - milestone: notification
+        at: 2021-07-14
+        status: tentative
+        label: Early rejections
+        reference: https://conferences.sigcomm.org/imc/2021/
     counts:
       submissions:
         by-track:
@@ -1380,6 +1541,15 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3517745
         label: Proceedings preface and committees
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2022/registration/
+        label: Registration deadlines
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2022/cfposters/
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2022/travel-grants/
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2022/side-events/
     committees:
       organizing:
         - name: Chadi Barakat
@@ -1541,6 +1711,43 @@ editions:
       - milestone: camera-ready
         at: 2022-09-19
         reference: https://conferences.sigcomm.org/imc/2022/
+      - milestone: registration
+        at: 2022-09-30T23:59:00+01:00
+        tier: early
+        reference: https://conferences.sigcomm.org/imc/2022/registration/
+      - milestone: registration
+        at: 2022-10-15
+        tier: regular
+        reference: https://conferences.sigcomm.org/imc/2022/registration/
+      - milestone: submission
+        at: 2022-08-19T23:59:00-12:00
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2022/cfposters/
+      - milestone: notification
+        at: 2022-09-02
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2022/cfposters/
+      - milestone: camera-ready
+        at: 2022-09-12
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2022/cfposters/
+      - milestone: submission
+        at: 2022-09-12
+        label: Student travel awards
+        reference: https://conferences.sigcomm.org/imc/2022/travel-grants/
+      - milestone: notification
+        at: 2022-09-19
+        label: Student travel awards
+        reference: https://conferences.sigcomm.org/imc/2022/travel-grants/
+      - milestone: notification
+        at: 2022-07-11
+        status: tentative
+        label: Early rejection
+        reference: https://conferences.sigcomm.org/imc/2022/
+      - milestone: registration
+        at: 2022-09-23
+        label: Hackathon registration
+        reference: https://conferences.sigcomm.org/imc/2022/side-events/
     counts:
       submissions:
         by-track:
@@ -1574,6 +1781,10 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3618257
         label: Proceedings preface and committees
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2023/cfposters/
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2023/travel-grants/
     committees:
       organizing:
         - name: Marie-José Monpetit
@@ -1742,6 +1953,61 @@ editions:
       - milestone: notification
         at: 2023-08-18
         reference: https://conferences.sigcomm.org/imc/2023/
+      - milestone: submission
+        at: 2023-07-21T23:59:00-12:00
+        deliverable: poster
+        label: Poster deadline A
+        reference: https://conferences.sigcomm.org/imc/2023/cfposters/
+      - milestone: notification
+        at: 2023-08-18
+        deliverable: poster
+        label: Poster deadline A
+        reference: https://conferences.sigcomm.org/imc/2023/cfposters/
+      - milestone: camera-ready
+        at: 2023-09-21
+        deliverable: poster
+        label: First poster round
+        reference: https://conferences.sigcomm.org/imc/2023/cfposters/
+      - milestone: submission
+        at: 2023-09-07T23:59:00-12:00
+        deliverable: poster
+        label: Poster deadline B
+        reference: https://conferences.sigcomm.org/imc/2023/cfposters/
+      - milestone: notification
+        at: 2023-09-14
+        deliverable: poster
+        label: Poster deadline B
+        reference: https://conferences.sigcomm.org/imc/2023/cfposters/
+      - milestone: camera-ready
+        at: 2023-09-21
+        deliverable: poster
+        label: Second poster round
+        reference: https://conferences.sigcomm.org/imc/2023/cfposters/
+      - milestone: submission
+        at: 2023-09-01
+        label: Student travel awards
+        reference: https://conferences.sigcomm.org/imc/2023/travel-grants/
+      - milestone: notification
+        at: 2023-09-11
+        label: Student travel awards
+        reference: https://conferences.sigcomm.org/imc/2023/travel-grants/
+      - milestone: submission
+        at: 2023-03-21T23:59:00-12:00
+        label: Replicability track expression of interest
+        reference: https://conferences.sigcomm.org/imc/2023/
+      - milestone: notification
+        at: 2023-03-30T23:59:00-12:00
+        label: Replicability track expression of interest
+        reference: https://conferences.sigcomm.org/imc/2023/
+      - milestone: notification
+        at: 2023-07-14
+        status: tentative
+        label: Early rejections
+        reference: https://conferences.sigcomm.org/imc/2023/
+      - milestone: submission
+        at: 2023-10-20T14:00:00+02:00
+        label: Presentation slides
+        reference: https://conferences.sigcomm.org/imc/2023/
     counts:
       submissions:
         overall:
@@ -1768,6 +2034,13 @@ editions:
         url: https://conferences.sigcomm.org/imc/2024/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2024/
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2024/registration/
+        label: Registration deadlines
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2024/cfposters/
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2024/travel-grants/
     committees:
       organizing:
         - name: Narseo Vallina-Rodriguez
@@ -1797,6 +2070,41 @@ editions:
       - milestone: camera-ready
         at: 2024-09-11
         reference: https://conferences.sigcomm.org/imc/2024/
+      - milestone: registration
+        at: 2024-09-01
+        tier: early
+        reference: https://conferences.sigcomm.org/imc/2024/registration/
+      - milestone: registration
+        at: 2024-10-15
+        tier: regular
+        reference: https://conferences.sigcomm.org/imc/2024/registration/
+      - milestone: submission
+        at: 2024-07-12
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2024/cfposters/
+      - milestone: notification
+        at: 2024-08-02
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2024/cfposters/
+      - milestone: camera-ready
+        at: 2024-08-30
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2024/cfposters/
+        previous:
+          - at: 2024-08-23
+            reason: extended
+      - milestone: submission
+        at: 2024-08-14
+        label: Student travel awards
+        reference: https://conferences.sigcomm.org/imc/2024/travel-grants/
+      - milestone: notification
+        at: 2024-08-23
+        label: Student travel awards
+        reference: https://conferences.sigcomm.org/imc/2024/travel-grants/
+      - milestone: notification
+        at: 2024-06-28
+        label: Early rejection
+        reference: https://conferences.sigcomm.org/imc/2024/
   2025:
     when:
       start: 2025-10-28
@@ -1818,6 +2126,13 @@ editions:
       - type: source
         url: https://dl.acm.org/doi/proceedings/10.1145/3730567#acceptance-rates
         label: ACM proceedings acceptance rates
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2025/cfposters/
+      - type: cfp
+        url: https://conferences.sigcomm.org/imc/2025/travel-grants/
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2025/registration/
+        label: Registration deadlines
     committees:
       organizing:
         - name: Paul Barford
@@ -1870,6 +2185,56 @@ editions:
         reference: https://conferences.sigcomm.org/imc/2025/
       - milestone: camera-ready
         at: 2025-09-30
+        tracks:
+          - cycle 2
+        reference: https://conferences.sigcomm.org/imc/2025/
+      - milestone: submission
+        at: 2025-08-20
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2025/cfposters/
+        previous:
+          - at: 2025-08-15
+            reason: extended
+      - milestone: notification
+        at: 2025-09-14
+        deliverable: poster
+        reference: https://conferences.sigcomm.org/imc/2025/cfposters/
+      - milestone: submission
+        at: 2025-08-25T23:59:00-12:00
+        label: Student travel awards
+        reference: https://conferences.sigcomm.org/imc/2025/travel-grants/
+      - milestone: notification
+        at: 2025-09-01
+        label: Student travel awards
+        reference: https://conferences.sigcomm.org/imc/2025/travel-grants/
+      - milestone: registration
+        at: 2025-09-30
+        tier: early
+        reference: https://conferences.sigcomm.org/imc/2025/registration/
+      - milestone: registration
+        at: 2025-10-23
+        tier: regular
+        reference: https://conferences.sigcomm.org/imc/2025/registration/
+      - milestone: notification
+        at: 2025-03-07
+        label: Replicability track expression of interest
+        reference: https://conferences.sigcomm.org/imc/2025/
+      - milestone: notification
+        at: 2025-02-19
+        label: Early rejection
+        tracks:
+          - cycle 1
+        reference: https://conferences.sigcomm.org/imc/2025/
+      - milestone: notification
+        at: 2025-07-10
+        label: Early rejection
+        tracks:
+          - cycle 2
+        reference: https://conferences.sigcomm.org/imc/2025/
+      - milestone: submission
+        at: 2025-06-20
+        deliverable: revision
+        label: One-shot revisions
         tracks:
           - cycle 2
         reference: https://conferences.sigcomm.org/imc/2025/
@@ -1948,6 +2313,37 @@ editions:
         at: 2026-09-01
         tracks:
           - cycle 2
+        reference: https://conferences.sigcomm.org/imc/2026/
+      - milestone: registration
+        at: 2026-09-07
+        tier: early
+        reference: https://conferences.sigcomm.org/imc/2026/
+      - milestone: notification
+        at: 2026-03-02
+        label: Replicability track expression of interest
+        reference: https://conferences.sigcomm.org/imc/2026/
+      - milestone: notification
+        at: 2026-02-03
+        label: Early rejection
+        tracks:
+          - cycle 1
+        reference: https://conferences.sigcomm.org/imc/2026/
+      - milestone: notification
+        at: 2026-06-25
+        label: Early rejection
+        tracks:
+          - cycle 2
+        reference: https://conferences.sigcomm.org/imc/2026/
+      - milestone: submission
+        at: 2026-06-04
+        deliverable: revision
+        label: One-shot revisions
+        tracks:
+          - cycle 2
+        reference: https://conferences.sigcomm.org/imc/2026/
+      - milestone: submission
+        at: 2026-08-24
+        label: Student travel awards
         reference: https://conferences.sigcomm.org/imc/2026/
   2027:
     when:
