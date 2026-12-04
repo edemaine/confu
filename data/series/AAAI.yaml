@@ -19,6 +19,9 @@ editions:
         url: https://aaai.org/conference/aaai/aaai80/
       - type: proceedings
         url: https://aaai.org/proceeding/aaai-01-1980
+      - type: source
+        url: https://dblp.org/db/conf/aaai/aaai80.html
+        label: Source for publication count
     committees:
       organizing:
         - name: Jay M. Tenenbaum
@@ -62,6 +65,11 @@ editions:
           affiliation: SRI International
         - name: David Waltz
           affiliation: University of Illinois
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 95
   1982:
     when:
       start: 1982-08-18
@@ -73,6 +81,9 @@ editions:
         url: https://aaai.org/conference/aaai/aaai82/
       - type: proceedings
         url: https://aaai.org/proceeding/aaai-02-1982
+      - type: source
+        url: https://dblp.org/db/conf/aaai/aaai82.html
+        label: Source for publication count
     committees:
       organizing:
         - name: Jay M. Tenenbaum
@@ -82,6 +93,11 @@ editions:
         - name: David Waltz
           role: chair
           affiliation: University of Illinois
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 104
   1983:
     when:
       start: 1983-08-22
@@ -93,6 +109,9 @@ editions:
         url: https://aaai.org/conference/aaai/aaai83/
       - type: proceedings
         url: https://aaai.org/proceeding/aaai-03-1983
+      - type: source
+        url: https://dblp.org/db/conf/aaai/aaai83.html
+        label: Source for publication count
     committees:
       organizing:
         - name: Jay M. Tenenbaum
@@ -102,6 +121,11 @@ editions:
         - name: Michael R. Genesereth
           role: chair
           affiliation: Stanford University
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 92
   1984:
     when:
       start: 1984-08-06
@@ -113,6 +137,9 @@ editions:
         url: https://aaai.org/conference/aaai/aaai84/
       - type: proceedings
         url: https://aaai.org/proceeding/aaai-04-1984
+      - type: source
+        url: https://dblp.org/db/conf/aaai/aaai84.html
+        label: Source for publication count
     committees:
       organizing:
         - name: Jay M. Tenenbaum
@@ -122,6 +149,11 @@ editions:
         - name: Ronald J. Brachman
           role: chair
           affiliation: Fairchild Camera and Instrument Corporation
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 69
   1986:
     when:
       start: 1986-08-11
@@ -249,6 +281,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-09-1991
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/1991/aaai91call.pdf
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/1991/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 1991-01-30
@@ -262,6 +297,13 @@ editions:
           month: 1991-04
           part: early
         reference: https://new.aaai.org/Conferences/AAAI/1991/aaai91call.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 603
+          accepted: 142
+        notes:
+          - Main technical track.
   1992:
     when:
       start: 1992-07-12
@@ -306,6 +348,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-11-1993
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/1993/aaai93call.pdf
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/1993/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 1993-01-13
@@ -324,6 +369,13 @@ editions:
           month: 1993-04
           part: early
         reference: https://new.aaai.org/Conferences/AAAI/1993/aaai93call.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 524
+          accepted: 126
+        notes:
+          - Main technical track.
   1994:
     when:
       start: 1994-07-31
@@ -418,6 +470,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-14-1997
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/1997/aaai97call.pdf
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/1997/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 1997-01-06
@@ -434,6 +489,13 @@ editions:
       - milestone: camera-ready
         at: 1997-04-02
         reference: https://new.aaai.org/Conferences/AAAI/1997/aaai97call.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 323
+          accepted: 117
+        notes:
+          - Main technical track.
   1998:
     when:
       start: 1998-07-26
@@ -481,6 +543,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-16-1999
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/1999/aaai99call.pdf
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/1999/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: James Hendler
@@ -502,6 +567,13 @@ editions:
       - milestone: camera-ready
         at: 1999-04-06
         reference: https://new.aaai.org/Conferences/AAAI/1999/aaai99call.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 400
+          accepted: 109
+        notes:
+          - Main technical track.
   2000:
     when:
       start: 2000-07-30
@@ -515,6 +587,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-17-2000
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2000/aaai00call.pdf
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2000/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2000-01-18
@@ -531,6 +606,13 @@ editions:
       - milestone: camera-ready
         at: 2000-04-04
         reference: https://new.aaai.org/Conferences/AAAI/2000/aaai00call.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 431
+          accepted: 143
+        notes:
+          - Main technical track.
   2002:
     when:
       start: 2002-07-28
@@ -544,10 +626,16 @@ editions:
         url: https://aaai.org/proceeding/aaai-18-2002
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2002/aaai02call.pdf
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2002/
+        label: Historical conference statistics (CS Conf Stats)
     counts:
       submissions:
         overall:
           accepted: 121
+          submitted: 469
+        notes:
+          - Main technical track.
     deadlines:
       - milestone: submission
         at: 2002-01-22
@@ -622,6 +710,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-20-2005
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2005/aaai05call.pdf
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2005/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2005-03-18
@@ -644,6 +735,13 @@ editions:
       - milestone: camera-ready
         at: 2005-05-10
         reference: https://new.aaai.org/Conferences/AAAI/2005/aaai05call.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 803
+          accepted: 229
+        notes:
+          - Main technical track.
   2006:
     when:
       start: 2006-07-16
@@ -658,6 +756,9 @@ editions:
         url: https://new.aaai.org/Conferences/AAAI/2006/aaai06call.php
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2006/aaai06call.pdf
+      - type: source
+        url: https://cdn.aaai.org/AAAI/2006/AAAI06-390.pdf#page=1
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2006-02-16
@@ -673,6 +774,23 @@ editions:
       - milestone: camera-ready
         at: 2006-04-25
         reference: https://new.aaai.org/Conferences/AAAI/2006/aaai06call.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 774
+          accepted: 236
+        acceptedAs:
+          talk: 171
+          poster: 65
+        notes:
+          - Main technical program.
+        by-track:
+          Nectar:
+            submitted: 60
+            accepted: 35
+          Senior members:
+            submitted: 29
+            accepted: 12
   2007:
     when:
       start: 2007-07-22
@@ -685,6 +803,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-22-2007
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2007/aaai07call.php
+      - type: source
+        url: https://cdn.aaai.org/AAAI/2007/AAAI07-376.pdf#page=1
+        label: Paper statistics
     deadlines:
       - milestone: submission-registration
         at: 2007-02-01
@@ -703,6 +824,20 @@ editions:
       - milestone: camera-ready
         at: 2007-04-24
         reference: https://new.aaai.org/Conferences/AAAI/2007/aaai07call.php
+    counts:
+      submissions:
+        overall:
+          submitted: 923
+          accepted: 251
+        notes:
+          - Main technical program.
+        by-track:
+          Nectar:
+            submitted: 48
+            accepted: 18
+          Senior members:
+            submitted: 5
+            accepted: 2
   2008:
     when:
       start: 2008-07-13
@@ -715,6 +850,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-23-2008
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2008/aaai08.php
+      - type: source
+        url: https://ocs.aaai.org/Papers/AAAI/2008/AAAI08-339.pdf#page=1
+        label: Proceedings preface
     deadlines:
       - milestone: submission-registration
         at: 2008-01-25
@@ -733,6 +871,17 @@ editions:
       - milestone: camera-ready
         at: 2008-04-15
         reference: https://new.aaai.org/Conferences/AAAI/2008/aaai08.php
+    counts:
+      submissions:
+        overall:
+          submitted: 937
+          accepted: 227
+        notes:
+          - Regular papers in the main technical program, including three special tracks. The program also accepted 23 short papers for poster presentation.
+        by-track:
+          Nectar:
+            submitted: 78
+            accepted: 18
   2010:
     when:
       start: 2010-07-11
@@ -745,6 +894,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-24-2010
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2010/aaai10call.php
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2010/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2010-01-18
@@ -767,6 +919,13 @@ editions:
       - milestone: camera-ready
         at: 2010-04-13
         reference: https://new.aaai.org/Conferences/AAAI/2010/aaai10call.php
+    counts:
+      submissions:
+        overall:
+          submitted: 977
+          accepted: 264
+        notes:
+          - Main technical track.
   2011:
     when:
       start: 2011-08-07
@@ -781,6 +940,9 @@ editions:
         url: https://new.aaai.org/Conferences/AAAI/2011/aaai11call.php
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2011/aaai11call.pdf
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2011/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2011-02-03T23:00:00-08:00
@@ -803,6 +965,13 @@ editions:
         at: 2011-04-01
         deliverable: rebuttal
         reference: https://new.aaai.org/Conferences/AAAI/2011/aaai11call.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 990
+          accepted: 242
+        notes:
+          - Main technical track.
   2012:
     when:
       start: 2012-07-22
@@ -815,6 +984,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-26-2012
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2012/aaai12call.php
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2012/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2012-01-20T23:00:00-08:00
@@ -837,6 +1009,13 @@ editions:
       - milestone: camera-ready
         at: 2012-04-17T23:59:00-07:00
         reference: https://new.aaai.org/Conferences/AAAI/2012/aaai12call.php
+    counts:
+      submissions:
+        overall:
+          submitted: 1129
+          accepted: 294
+        notes:
+          - Main technical track.
   2013:
     when:
       start: 2013-07-14
@@ -891,6 +1070,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-28-2014
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2014/aaai14call.php
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2014/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2014-01-31T23:59:00-08:00
@@ -913,6 +1095,13 @@ editions:
       - milestone: camera-ready
         at: 2014-04-22
         reference: https://new.aaai.org/Conferences/AAAI/2014/aaai14call.php
+    counts:
+      submissions:
+        overall:
+          submitted: 1406
+          accepted: 398
+        notes:
+          - Main technical track.
   2015:
     when:
       start: 2015-01-25
@@ -925,6 +1114,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-29-2015
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2015/aaai15call.php
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2015/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2014-09-10
@@ -940,6 +1132,13 @@ editions:
       - milestone: camera-ready
         at: 2014-11-20
         reference: https://new.aaai.org/Conferences/AAAI/2015/aaai15call.php
+    counts:
+      submissions:
+        overall:
+          submitted: 1991
+          accepted: 539
+        notes:
+          - Main technical track.
   2016:
     when:
       start: 2016-02-12
@@ -952,6 +1151,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-30-2016
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2016/aaai16call.php
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2016/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2015-09-10T23:59:00-10:00
@@ -967,6 +1169,13 @@ editions:
       - milestone: camera-ready
         at: 2015-12-01
         reference: https://new.aaai.org/Conferences/AAAI/2016/aaai16call.php
+    counts:
+      submissions:
+        overall:
+          submitted: 2143
+          accepted: 548
+        notes:
+          - Main technical track.
   2017:
     when:
       start: 2017-02-04
@@ -979,6 +1188,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-31-2017
       - type: cfp
         url: https://new.aaai.org/Conferences/AAAI/2017/aaai17call.php
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2017/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Satinder Singh
@@ -1000,6 +1212,13 @@ editions:
       - milestone: camera-ready
         at: 2016-11-28
         reference: https://new.aaai.org/Conferences/AAAI/2017/aaai17call.php
+    counts:
+      submissions:
+        overall:
+          submitted: 2571
+          accepted: 639
+        notes:
+          - Main technical track.
   2018:
     when:
       start: 2018-02-02
@@ -1012,6 +1231,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-32-2018
       - type: cfp
         url: https://pages.mtu.edu/~lebrown/eaai/eaai-18/aaai-18/index.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2018/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Sheila McIlraith
@@ -1040,6 +1262,13 @@ editions:
       - milestone: camera-ready
         at: 2017-11-21
         reference: https://pages.mtu.edu/~lebrown/eaai/eaai-18/aaai-18/index.html
+    counts:
+      submissions:
+        overall:
+          submitted: 3808
+          accepted: 938
+        notes:
+          - Main technical track.
   2019:
     when:
       start: 2019-01-27
@@ -1052,6 +1281,9 @@ editions:
         url: https://aaai.org/proceeding/aaai-33-2019
       - type: cfp
         url: https://pages.mtu.edu/~lebrown/eaai/eaai-19/aaai-19/index.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2019/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Pascal Van Hentenryck
@@ -1080,6 +1312,13 @@ editions:
       - milestone: camera-ready
         at: 2018-11-14
         reference: https://pages.mtu.edu/~lebrown/eaai/eaai-19/aaai-19/index.html
+    counts:
+      submissions:
+        overall:
+          submitted: 7095
+          accepted: 1150
+        notes:
+          - Main technical track.
   2020:
     when:
       start: 2020-02-07
@@ -1093,6 +1332,9 @@ editions:
       - type: source
         url: https://apice.unibo.it/bin/view/Event/Aaai2020
         label: Conference dates and deadlines
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2020/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Vincent Conitzer
@@ -1114,6 +1356,13 @@ editions:
       - milestone: camera-ready
         at: 2019-11-21
         reference: https://apice.unibo.it/bin/view/Event/Aaai2020
+    counts:
+      submissions:
+        overall:
+          submitted: 7737
+          accepted: 1591
+        notes:
+          - Main technical track.
   2021:
     when:
       start: 2021-02-02
@@ -1173,6 +1422,9 @@ editions:
       - type: cfp
         url: https://www.plant-phenotyping.org/index.php?event=36th_AAAI_Conference_on_Artificial_Intelligence&index=580
         label: Main technical track call for papers
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2022/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Vasant Honavar
@@ -1221,6 +1473,13 @@ editions:
         at: 2021-10-04T23:59:00-12:00
         label: NeurIPS fast track supplement
         reference: https://www.plant-phenotyping.org/index.php?event=36th_AAAI_Conference_on_Artificial_Intelligence&index=580
+    counts:
+      submissions:
+        overall:
+          submitted: 9020
+          accepted: 1349
+        notes:
+          - Main technical track.
   2023:
     when:
       start: 2023-02-07
@@ -1234,6 +1493,9 @@ editions:
       - type: cfp
         url: https://aaai-23.aaai.org/aaai23call/
         label: Main technical track call for papers
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2023/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2022-08-08T23:59:00-12:00
@@ -1256,6 +1518,13 @@ editions:
         id: preprint
         label: Conference preprint
         reference: https://aaai-23.aaai.org/aaai23call/
+    counts:
+      submissions:
+        overall:
+          submitted: 8777
+          accepted: 1721
+        notes:
+          - Main technical track.
   2024:
     when:
       start: 2024-02-20
@@ -1272,6 +1541,9 @@ editions:
       - type: source
         url: https://aaai.org/aaai-conference/aaai-24-program-committee/
         label: Program committee
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/aaai/2024/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2023-08-08T23:59:00-12:00
@@ -1292,6 +1564,13 @@ editions:
       - milestone: camera-ready
         at: 2023-12-19T23:59:00-12:00
         reference: https://aaai.org/conference/aaai/aaai-24/
+    counts:
+      submissions:
+        overall:
+          submitted: 9862
+          accepted: 2342
+        notes:
+          - Main technical track.
   2025:
     when:
       start: 2025-02-25

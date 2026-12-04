@@ -15,7 +15,15 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/1991
+      - type: source
+        url: https://dblp.org/db/conf/sma/sma1991.html
+        label: Source for publication count
     acronym: SM
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 58
   1993:
     title: 2nd ACM Symposium on Solid Modeling Foundations and CAD/CAM Applications
     when:
@@ -25,7 +33,15 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/1993
+      - type: source
+        url: https://dblp.org/db/conf/sma/sma1993.html
+        label: Source for publication count
     acronym: SM
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 64
   1995:
     title: 3rd ACM SIGGRAPH Symposium on Solid Modeling and Applications
     when:
@@ -38,12 +54,20 @@ editions:
       - type: program
         url: https://conferences.visionbib.com/1995/solid-model-5-95-info.html
         label: Contemporary announcement and program
+      - type: source
+        url: https://dblp.org/db/conf/sma/sma1995.html
+        label: Source for publication count
     acronym: SM
     deadlines:
       - milestone: registration
         at: 1995-04-07
         tier: early
         reference: https://conferences.visionbib.com/1995/solid-model-5-95-info.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 42
   1997:
     title: 4th ACM Symposium on Solid Modeling and Applications
     when:
@@ -53,7 +77,15 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/1997
+      - type: source
+        url: https://dblp.org/db/conf/sma/sma97.html
+        label: Source for publication count
     acronym: SM
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 35
   1999:
     acronym: SM
     title: 5th ACM Symposium on Solid Modeling and Applications
@@ -77,6 +109,14 @@ editions:
       - type: cfp
         url: https://sarielhp.org/research/CG/compgeom/msg00023.html
         label: Second call for papers
+      - type: source
+        url: https://dblp.org/db/conf/sma/sma1999.html
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 38
   2001:
     title: 6th ACM Symposium on Solid Modeling and Applications
     when:
@@ -86,7 +126,15 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/2001
+      - type: source
+        url: https://dblp.org/db/conf/sma/sma2001.html
+        label: Source for publication count
     acronym: SM
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 44
   2002:
     acronym: SM
     title: 7th ACM Symposium on Solid Modeling and Applications
@@ -111,6 +159,14 @@ editions:
       - type: cfp
         url: https://conferences.mpi-inf.mpg.de/sm02/CfP/CfP_SM02.pdf
         label: Original call for papers
+      - type: source
+        url: https://dblp.org/db/conf/sma/sma2002.html
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 46
   2003:
     acronym: SM
     title: 8th ACM Symposium on Solid Modeling and Applications
@@ -132,6 +188,14 @@ editions:
     links:
       - type: website
         url: http://www.ce.washington.edu/sm03
+      - type: source
+        url: https://dblp.org/db/conf/sma/sma2003.html
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 46
   2004:
     acronym: SM
     title: 9th ACM Symposium on Solid Modeling and Applications
@@ -218,6 +282,9 @@ editions:
         label: Solid Modeling Association conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/2005
+      - type: source
+        url: https://kesen.realtimerendering.com/
+        label: Historical conference statistics (Ke-Sen Huang)
     relationships:
       - type: predecessor
         series: SPM
@@ -240,6 +307,12 @@ editions:
         - name: Nick Patrikalakis
           affiliation: MIT
           role: chair
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 60
+            accepted: 22
   2006:
     title: 11th ACM Symposium on Solid and Physical Modeling
     deadlines:
@@ -267,6 +340,9 @@ editions:
         label: Solid Modeling Association conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/2006
+      - type: source
+        url: https://kesen.realtimerendering.com/
+        label: Historical conference statistics (Ke-Sen Huang)
     committees:
       program:
         - name: Leif Kobbelt
@@ -285,6 +361,12 @@ editions:
         - name: Shimin Hu
           affiliation: Tsinghua University
           role: chair
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 56
+            accepted: 21
   2007:
     title: 12th ACM Symposium on Solid and Physical Modeling
     deadlines:
@@ -312,6 +394,9 @@ editions:
         label: Solid Modeling Association conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/2007
+      - type: source
+        url: https://kesen.realtimerendering.com/
+        label: Historical conference statistics (Ke-Sen Huang)
     specialIssues:
       - Computer Aided Geometric Design; Computer-Aided Design
     plenary:
@@ -339,6 +424,12 @@ editions:
         - name: Jia-Guang Sun
           affiliation: National Natural Foundation of China
           role: chair
+    counts:
+      submissions:
+        by-track:
+          Full papers:
+            submitted: 94
+            accepted: 25
   2008:
     title: 13th ACM Symposium on Solid and Physical Modeling
     deadlines:
@@ -364,6 +455,9 @@ editions:
         label: Solid Modeling Association conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/2008
+      - type: source
+        url: https://kesen.realtimerendering.com/#SPM2008
+        label: Historical conference statistics (Ke-Sen Huang)
     relationships:
       - type: after
         series: SMI
@@ -392,6 +486,13 @@ editions:
         - name: Fumihiko Kimura
           affiliation: The University of Tokyo
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 79
+          accepted: 25
+        notes:
+          - Full papers.
   2009:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -406,6 +507,9 @@ editions:
         label: Solid Modeling Association conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/2009
+      - type: source
+        url: https://dblp.org/db/conf/sma/spm2009.html
+        label: Source for publication count
     committees:
       program:
         - name: Wim Bronsvoort
@@ -461,6 +565,11 @@ editions:
         deliverable: proposal
         label: Minisymposia
         id: minisymposia
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 42
   2010:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -475,6 +584,9 @@ editions:
         label: Solid Modeling Association conference archive
       - type: proceedings
         url: https://dblp.org/rec/conf/sma/2010
+      - type: source
+        url: https://dblp.org/db/conf/sma/spm2010.html
+        label: Source for publication count
     committees:
       program:
         - name: John Keyser
@@ -505,6 +617,11 @@ editions:
         at: 2010-02-01
         reference: https://solidmodeling.org/2010/
         deliverable: abstract
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 26
   2011:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -517,6 +634,9 @@ editions:
       - type: source
         url: https://solidmodeling.org/spm-conferences/
         label: Solid Modeling Association conference archive
+      - type: source
+        url: https://www.sciencedirect.com/journal/computer-aided-design/vol/43/issue/11
+        label: Source for publication count
     committees:
       program:
         - name: Chandrajit Bajaj
@@ -566,6 +686,11 @@ editions:
         deliverable: proposal
         label: Minisymposia
         id: minisymposia
+    counts:
+      submissions:
+        breakdown:
+          - label: papers indexed in the conference’s journal special issue
+            count: 22
   2012:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -584,6 +709,9 @@ editions:
       - type: source
         url: https://www.ams.sunysb.edu/~jsbm/events12.html
         label: Extended abstract deadline
+      - type: source
+        url: https://www.sciencedirect.com/journal/computer-aided-design/vol/45/issue/2
+        label: Source for publication count
     committees:
       program:
         - name: Stefanie Hahmann
@@ -631,6 +759,11 @@ editions:
         reference: https://www.sarielhp.org/research/CG/compgeom/msg01773.html
         id: revision
         label: Revised papers
+    counts:
+      submissions:
+        breakdown:
+          - label: papers indexed in the conference’s journal special issue
+            count: 38
   2013:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -643,6 +776,9 @@ editions:
       - type: source
         url: https://solidmodeling.org/spm-conferences/
         label: Solid Modeling Association conference archive
+      - type: source
+        url: https://dblp.org/db/journals/cad/cad46.html
+        label: Source for publication count
     committees:
       program:
         - name: Kai Hormann
@@ -692,6 +828,11 @@ editions:
         deliverable: proposal
         label: Minisymposia
         id: minisymposia
+    counts:
+      submissions:
+        breakdown:
+          - label: papers indexed in the joint conference’s journal proceedings
+            count: 32
   2014:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -710,6 +851,9 @@ editions:
       - type: source
         url: https://solidmodeling.org/2014/committee.html
         label: Committee roster
+      - type: source
+        url: https://dblp.org/db/journals/cad/cad58.html
+        label: Source for publication count
     committees:
       program:
         - name: Kai Hormann
@@ -762,6 +906,11 @@ editions:
         reference: https://solidmodeling.org/2014/home/home-importantdates.html
         id: revision
         label: Revised papers
+    counts:
+      submissions:
+        breakdown:
+          - label: papers indexed in the conference’s journal special issue
+            count: 28
   2015:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -774,6 +923,9 @@ editions:
       - type: source
         url: https://solidmodeling.org/spm-conferences/
         label: Solid Modeling Association conference archive
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/gd15_program.pdf
+        label: Source for publication count
     committees:
       program:
         - name: Charlie Wang
@@ -833,6 +985,11 @@ editions:
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/gdspm15/index.html
         id: revision
         label: Revised papers
+    counts:
+      submissions:
+        breakdown:
+          - label: full paper presentations listed in the technical program
+            count: 19
   2016:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -847,6 +1004,9 @@ editions:
         label: Solid Modeling Association conference archive
       - type: cfp
         url: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
+      - type: source
+        url: https://dblp.org/db/journals/cad/cad78.html
+        label: Source for publication count
     committees:
       program:
         - name: Mario Botsch
@@ -894,6 +1054,11 @@ editions:
         at: 2016-05-01
         deliverable: poster
         reference: https://www.sarielhp.org/research/CG/compgeom/msg02204.html
+    counts:
+      submissions:
+        breakdown:
+          - label: papers indexed in the conference’s journal special issue
+            count: 19
   2017:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -908,6 +1073,9 @@ editions:
         label: Solid Modeling Association conference archive
       - type: cfp
         url: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+      - type: source
+        url: https://dblp.org/db/journals/cad/cad90.html
+        label: Source for publication count
     committees:
       program:
         - name: Mario Botsch
@@ -961,6 +1129,11 @@ editions:
         at: 2017-05-12T23:59:00Z
         deliverable: poster
         reference: https://web.archive.org/web/20171010090723/https://s3pm.icsi.berkeley.edu/s3pm/spm.html
+    counts:
+      submissions:
+        breakdown:
+          - label: papers indexed in the conference’s journal special issue
+            count: 19
   2018:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -976,6 +1149,9 @@ editions:
       - type: cfp
         url: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
         label: BCAM call and deadlines
+      - type: source
+        url: https://www.ammanu.edu.jo/AdminImages/19814819/Computer%20Aided%20Design%20CAD%20vol.102%202018.pdf#page=2
+        label: Source for publication count
     committees:
       program:
         - name: Jessica Zhang
@@ -1026,6 +1202,11 @@ editions:
         at: 2018-05-01T23:59:00+00:00
         reference: https://www.bcamath.org/en/spm-solid-and-physical-modeling-2018-0
         deliverable: poster
+    counts:
+      submissions:
+        breakdown:
+          - label: research articles listed in the conference’s journal special issue
+            count: 21
   2019:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -1038,6 +1219,9 @@ editions:
       - type: source
         url: https://solidmodeling.org/spm-conferences/
         label: Solid Modeling Association conference archive
+      - type: source
+        url: https://project.inria.fr/spm2019/program/
+        label: Source for publication count
     committees:
       program:
         - name: Pierre Alliez
@@ -1085,6 +1269,11 @@ editions:
       - type: part-of
         series: IGS
         edition: 2019
+    counts:
+      submissions:
+        breakdown:
+          - label: papers identified as Solid and Physical Modeling contributions in the program
+            count: 37
   2020:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -1396,6 +1585,11 @@ editions:
         at: 2021-05-03T23:59:00-04:00
         label: Contributed talks and posters
         reference: https://web.archive.org/web/20210128144805/https://www.siam.org/conferences/cm/submissions-and-deadlines/gdspm21-submissions-deadlines
+    counts:
+      submissions:
+        breakdown:
+          - label: non-cancelled contributed talks listed in the joint program with the Conference on Geometric Design
+            count: 38
   2022:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -1414,6 +1608,9 @@ editions:
       - type: source
         url: https://spm2022.sciencesconf.org/resource/page/id/1.html?lang=en
         label: Organizers and program committee
+      - type: source
+        url: https://spm2022.sciencesconf.org/resource/page/id/6.html?lang=en
+        label: Source for publication count
     committees:
       program:
         - name: Georges-Pierre Bonneau
@@ -1612,6 +1809,11 @@ editions:
       - milestone: registration
         at: 2022-06-20
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: paper presentations in the joint program with Shape Modeling International
+            count: 24
   2023:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -2060,6 +2262,9 @@ editions:
       - type: cfp
         url: https://spmconf2025.github.io/SPM2025/CfP.html
         label: Call for papers and revised dates
+      - type: source
+        url: https://spmsmi2025.github.io/2025/#Program
+        label: Source for publication count
     committees:
       program:
         - name: Yunbo Zhang
@@ -2114,6 +2319,11 @@ editions:
         deliverable: paper
         notes:
           - The call still listed July 30 after changing the final notification date to August 10.
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the symposium sessions, including invited papers
+            count: 44
   2026:
     title: Symposium on Solid and Physical Modeling
     when:
@@ -2129,6 +2339,9 @@ editions:
       - type: cfp
         url: https://spmconf2026.github.io/cfp.html
         label: Call for papers
+      - type: source
+        url: https://spmconf2026.github.io/assets/data/conference-program.csv
+        label: Source for publication count
     committees:
       program:
         - name: Xiaohu Guo
@@ -2320,6 +2533,11 @@ editions:
         previous:
           - at: 2026-05-19
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the symposium’s technical sessions
+            count: 25
   2027:
     title: Symposium on Solid and Physical Modeling
     when:

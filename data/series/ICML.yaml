@@ -18,6 +18,9 @@ editions:
       - type: source
         url: https://api.pageplace.de/preview/DT0400.9781483282855_A23884224/preview-9781483282855_A23884224.pdf
         label: Historical proceedings preface
+      - type: source
+        url: https://openresearch-repository.anu.edu.au/bitstream/1885/26024/4/02_Garcke_Regression_with_the_Optimised_2006.pdf#page=13
+        label: Source for publication count
     notes:
       - The proceedings of the 1987 workshop date the inaugural meeting to July 1980.
     committees:
@@ -25,6 +28,11 @@ editions:
         - name: Jaime Carbonell
         - name: Ryszard S. Michalski
         - name: Tom M. Mitchell
+    counts:
+      submissions:
+        breakdown:
+          - label: research papers in the edited book published in place of workshop proceedings
+            count: 16
   1983:
     when:
       start: 1983-06-22
@@ -38,6 +46,14 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2009/past.html
         label: ICML past editions
+      - type: source
+        url: https://www.mli.gmu.edu/papers/other/ML-83.pdf#page=4
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: papers listed in the workshop proceedings
+            count: 33
   1985:
     when:
       start: 1985-06-24
@@ -51,6 +67,14 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2009/past.html
         label: ICML past editions
+      - type: source
+        url: https://link.springer.com/book/10.1007/978-1-4613-2279-5
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: short papers in the follow-up volume, mostly from workshop participants
+            count: 77
   1987:
     when:
       start: 1987-06-22
@@ -64,6 +88,19 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2009/past.html
         label: ICML past editions
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781483282855_A23884224/preview-9781483282855_A23884224.pdf#page=6
+        label: Paper statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 120
+          accepted: 39
+        acceptedAs:
+          talk: 25
+          poster: 14
+        notes:
+          - The invitational workshop reviewed extended abstracts for presentations.
   1988:
     when:
       start: 1988-06-12
@@ -76,10 +113,14 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/1988/
+        label: Historical conference statistics (CS Conf Stats)
     counts:
       submissions:
         overall:
           accepted: 49
+          submitted: 150
   1989:
     when:
       start: 1989-06-26
@@ -111,10 +152,14 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/1990/
+        label: Historical conference statistics (CS Conf Stats)
     counts:
       submissions:
         overall:
           accepted: 50
+          submitted: 165
   1991:
     title: International Workshop on Machine Learning
     links:
@@ -171,10 +216,14 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/1993/
+        label: Historical conference statistics (CS Conf Stats)
     counts:
       submissions:
         overall:
           accepted: 44
+          submitted: 164
   1994:
     when:
       start: 1994-07-10
@@ -302,10 +351,14 @@ editions:
         label: Historical accepted paper chart
       - type: cfp
         url: https://icml.cc/Conferences/1998/callForPapers.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/1998/
+        label: Historical conference statistics (CS Conf Stats)
     counts:
       submissions:
         overall:
           accepted: 66
+          submitted: 215
     deadlines:
       - milestone: submission-registration
         at: 1998-02-27
@@ -335,10 +388,14 @@ editions:
         label: Historical accepted paper chart
       - type: cfp
         url: https://icml.cc/Conferences/1999/cfp.html
+      - type: source
+        url: https://ijs.si/ijsw/Arhiv%20Novic?action=AttachFile&do=get&target=Novice075.pdf#page=10
+        label: Conference report (Jožef Stefan Institute)
     counts:
       submissions:
         overall:
           accepted: 54
+          submitted: 152
     deadlines:
       - milestone: submission-registration
         at: 1999-01-28
@@ -420,10 +477,14 @@ editions:
         label: Historical accepted paper chart
       - type: cfp
         url: https://www.cs.williams.edu/~andrea/Carla/cfp.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2001/
+        label: Historical conference statistics (CS Conf Stats)
     counts:
       submissions:
         overall:
           accepted: 80
+          submitted: 249
     deadlines:
       - milestone: submission
         at: 2001-01-29
@@ -565,10 +626,14 @@ editions:
         url: https://www.mail-archive.com/ml%40isle.org/msg00041.html
       - type: cfp
         url: https://icml.cc/Conferences/2005/student_scholarship.php.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2005/
+        label: Historical conference statistics (CS Conf Stats)
     counts:
       submissions:
         overall:
           accepted: 134
+          submitted: 491
     deadlines:
       - milestone: submission
         at: 2005-03-08T23:59:59+01:00
@@ -611,10 +676,14 @@ editions:
         label: Historical accepted paper chart
       - type: cfp
         url: https://www-ml.cs.umass.edu/conferences.html
+      - type: source
+        url: https://doi.org/10.1145/1143844.1143865
+        label: Paper statistics
     counts:
       submissions:
         overall:
           accepted: 140
+          submitted: 548
     deadlines:
       - milestone: submission
         at: 2006-01-30
@@ -645,6 +714,9 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: source
+        url: https://doi.org/10.1145/1273496
+        label: Paper statistics
     deadlines:
       - milestone: notification
         at: 2007-04-19
@@ -672,6 +744,7 @@ editions:
       submissions:
         overall:
           accepted: 150
+          submitted: 522
   2008:
     when:
       start: 2008-06-05
@@ -691,6 +764,7 @@ editions:
       submissions:
         overall:
           accepted: 160
+          submitted: 583
     deadlines:
       - milestone: submission
         at: 2008-02-08T20:00:00+00:00
@@ -725,6 +799,9 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2009/dates.html
         label: Important dates
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2009/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: notification
         at: 2009-04-20
@@ -762,6 +839,11 @@ editions:
         at: 2009-05-24
         tier: early
         reference: https://icml.cc/Conferences/2009/dates.html
+    counts:
+      submissions:
+        overall:
+          submitted: 595
+          accepted: 160
   2010:
     when:
       start: 2010-06-21
@@ -774,6 +856,9 @@ editions:
         url: https://icml.cc/Conferences/2010/
       - type: cfp
         url: https://icml.cc/Conferences/2010/dates.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2010/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: notification
         at: 2010-04-16
@@ -800,6 +885,11 @@ editions:
         at: 2010-05-16
         tier: early
         reference: https://icml.cc/Conferences/2010/dates.html
+    counts:
+      submissions:
+        overall:
+          submitted: 594
+          accepted: 152
   2011:
     when:
       start: 2011-06-28
@@ -816,6 +906,9 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2011/dates.php.html
         label: Important dates
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2011/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Lise Getoor
@@ -854,6 +947,11 @@ editions:
         at: 2011-05-24
         tier: early
         reference: https://icml.cc/Conferences/2011/dates.php.html
+    counts:
+      submissions:
+        overall:
+          submitted: 589
+          accepted: 152
   2012:
     when:
       start: 2012-06-26
@@ -869,6 +967,9 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/committee/index.html
         label: Historical archive
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2012/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2012-02-24
@@ -901,6 +1002,11 @@ editions:
           role: chair
         - name: Joelle Pineau
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 890
+          accepted: 242
   2013:
     when:
       start: 2013-06-16
@@ -916,6 +1022,9 @@ editions:
         url: https://icml.cc/Conferences/2013/
       - type: cfp
         url: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2013/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2012-10-01T23:59:00+00:00
@@ -971,6 +1080,10 @@ editions:
         at: 2013-05-08
         label: Cycle III
         reference: https://icml.cc/Conferences/2013/index.html%3Fpage_id=25.html
+    counts:
+      submissions:
+        overall:
+          accepted: 283
   2014:
     when:
       start: 2014-06-21
@@ -989,6 +1102,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://icml.cc/Conferences/2014/index/article/13.htm
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2014/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Eric P. Xing
@@ -1032,6 +1148,11 @@ editions:
         at: 2014-05-12
         label: Cycle II
         reference: https://icml.cc/Conferences/2014/index/article/13.htm
+    counts:
+      submissions:
+        overall:
+          submitted: 1238
+          accepted: 310
   2015:
     when:
       start: 2015-07-06
@@ -1050,6 +1171,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://icml.cc/Conferences/2015/index.html%3Fp=47.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2015/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Francis Bach
@@ -1068,6 +1192,11 @@ editions:
         at: 2015-02-06T23:59:00+00:00
         deliverable: paper
         reference: https://icml.cc/Conferences/2015/index.html%3Fp=47.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1037
+          accepted: 270
   2016:
     when:
       start: 2016-06-19
@@ -1085,6 +1214,9 @@ editions:
         url: https://icml.cc/Conferences/2016/index.html%3Fp=1786.html
       - type: cfp
         url: https://icml.cc/2016/index.html%3Fp%3D47.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2016/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: camera-ready
         at: 2016-05-25T23:59:00+00:00
@@ -1093,6 +1225,11 @@ editions:
         at: 2016-02-05T23:59:00+00:00
         deliverable: paper
         reference: https://icml.cc/2016/index.html%3Fp%3D47.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1320
+          accepted: 322
   2017:
     when:
       start: 2017-08-06
@@ -1111,6 +1248,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://icml.cc/Conferences/2017/Dates
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2017/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Doina Precup
@@ -1136,6 +1276,11 @@ editions:
         at: 2017-06-23T09:59:00+10:00
         tier: early
         reference: https://icml.cc/Conferences/2017/Dates
+    counts:
+      submissions:
+        overall:
+          submitted: 1676
+          accepted: 434
   2018:
     when:
       start: 2018-07-10
@@ -1156,6 +1301,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://icml.cc/Conferences/2018/CallForPapers
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2018/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: notification
         at: 2018-05-12T00:59:00+02:00
@@ -1187,6 +1335,11 @@ editions:
           role: chair
         - name: Andreas Krause
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 2473
+          accepted: 621
   2019:
     when:
       start: 2019-06-09
@@ -1205,6 +1358,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://icml.cc/Conferences/2019/Dates
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2019/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Kamalika Chaudhuri
@@ -1242,6 +1398,11 @@ editions:
         at: 2019-05-29T12:00:00-07:00
         tier: early
         reference: https://icml.cc/Conferences/2019/Dates
+    counts:
+      submissions:
+        overall:
+          submitted: 3424
+          accepted: 774
   2020:
     when:
       start: 2020-07-13
@@ -1260,6 +1421,9 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2020/Committees
         label: Historical archive
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2020/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2020-01-30T23:59:00-12:00
@@ -1305,6 +1469,11 @@ editions:
           role: chair
         - name: Aarti Singh
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 4990
+          accepted: 1088
   2021:
     when:
       start: 2021-07-18
@@ -1323,6 +1492,9 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2021/Committees
         label: Historical archive
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2021/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2021-01-28T23:59:00-12:00
@@ -1372,6 +1544,11 @@ editions:
           role: chair
         - name: Tong Zhang
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 5513
+          accepted: 1184
   2022:
     when:
       start: 2022-07-17
@@ -1390,6 +1567,9 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2022/Committees
         label: Historical archive
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2022/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2022-01-20T23:59:00-12:00
@@ -1444,6 +1624,11 @@ editions:
           role: chair
         - name: Csaba Szepesvári
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 5630
+          accepted: 1235
   2023:
     when:
       start: 2023-07-23
@@ -1462,6 +1647,9 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2023/Committees
         label: Historical archive
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2023/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2023-01-26T19:59:00+00:00
@@ -1516,6 +1704,11 @@ editions:
           role: chair
         - name: Barbara Engelhardt
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 6538
+          accepted: 1827
   2024:
     when:
       start: 2024-07-21
@@ -1537,6 +1730,9 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2024/Committees
         label: Historical archive
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2024/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2024-02-01T23:59:00-12:00
@@ -1573,6 +1769,10 @@ editions:
     counts:
       registrations:
         total: 9095
+      submissions:
+        overall:
+          submitted: 9473
+          accepted: 2609
     committees:
       organizing:
         - name: Ruslan Salakhutdinov

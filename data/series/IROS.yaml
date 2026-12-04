@@ -20,6 +20,11 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1988.html
         label: Proceedings catalog
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 129
   1989:
     when:
       start: 1989-09-04
@@ -41,6 +46,11 @@ editions:
           role: co-chair
         - name: Vladimir Lumelsky
           role: co-chair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 89
   1990:
     when:
       start: 1990-07-03
@@ -56,6 +66,11 @@ editions:
       - type: source
         url: https://tachilab.org/content/files/publication/ic/tachi199007IROS.pdf
         label: Proceedings paper with conference venue
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 139
   1991:
     when:
       start: 1991-11-03
@@ -75,6 +90,11 @@ editions:
         at: 1991-03-31
         deliverable: extended-abstract
         reference: https://www.ieee-ras.org/images/newsletters/1991/RAS_Newsletter_Winter_1991_volume_5_number1.pdf#page=24
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 255
   1992:
     when:
       start: 1992-07-07
@@ -86,6 +106,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1992.html
         label: Proceedings catalog
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/iros/1992/
+        label: Historical conference statistics (CS Conf Stats)
+    counts:
+      submissions:
+        overall:
+          submitted: 366
+          accepted: 244
   1993:
     when:
       start: 1993-07-26
@@ -119,6 +147,11 @@ editions:
         deliverable: paper
         label: Short papers
         reference: https://www.ieee-ras.org/images/publications/Newsletters/1992July.pdf#page=26
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 312
   1994:
     when:
       start: 1994-09-12
@@ -135,6 +168,11 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1994s.html
         label: Proceedings catalog
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 288
   1995:
     when:
       start: 1995-08-05
@@ -168,6 +206,11 @@ editions:
       - milestone: camera-ready
         at: 1995-05-01
         reference: https://conferences.visionbib.com/1995/iros-8-95-call.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 264
   1996:
     when:
       start: 1996-11-04
@@ -179,6 +222,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1996.html
         label: Proceedings catalog
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
+    counts:
+      submissions:
+        overall:
+          submitted: 345
+          accepted: 229
   1997:
     when:
       start: 1997-09-07
@@ -193,6 +244,9 @@ editions:
       - type: source
         url: https://webdoc.gwdg.de/ebook/aw/1999/webcrawler/mailing-lists/robots/1766.html
         label: Program chairs
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       program:
         - name: Georges Giralt
@@ -221,6 +275,11 @@ editions:
       - milestone: camera-ready
         at: 1997-06-01
         reference: https://webdoc.gwdg.de/ebook/aw/1999/webcrawler/mailing-lists/robots/1766.html
+    counts:
+      submissions:
+        overall:
+          submitted: 396
+          accepted: 274
   1998:
     when:
       start: 1998-10-13
@@ -232,6 +291,16 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1998.html
         label: Proceedings catalog
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
+    counts:
+      submissions:
+        overall:
+          submitted: 476
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 318
   1999:
     when:
       start: 1999-10-17
@@ -243,6 +312,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros1999.html
         label: Proceedings catalog
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
+    counts:
+      submissions:
+        overall:
+          submitted: 439
+          accepted: 308
   2000:
     when:
       start: 2000-10-30
@@ -254,6 +331,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros2000.html
         label: Proceedings catalog
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
+    counts:
+      submissions:
+        overall:
+          submitted: 521
+          accepted: 378
   2001:
     when:
       start: 2001-10-29
@@ -265,6 +350,11 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros2001.html
         label: Proceedings catalog
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 379
   2002:
     when:
       start: 2002-09-30
@@ -279,6 +369,9 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/
         label: Historical archive
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/iros/2002/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       organizing:
         - name: Roland Siegwart
@@ -286,6 +379,11 @@ editions:
       program:
         - name: Christian Laugier
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 826
+          accepted: 500
   2003:
     when:
       start: 2003-10-27
@@ -297,6 +395,11 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros2003.html
         label: Proceedings catalog
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 620
   2004:
     when:
       start: 2004-09-28
@@ -308,6 +411,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros2004.html
         label: Proceedings catalog
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
+    counts:
+      submissions:
+        overall:
+          submitted: 1192
+          accepted: 659
   2005:
     when:
       start: 2005-08-02
@@ -327,6 +438,9 @@ editions:
       - type: source
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2005/www.ee.cuhk.edu.hk/_qhmeng/IROS2005/index.html
         label: Registration deadlines
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Max Meng
@@ -349,6 +463,11 @@ editions:
         at: 2005-07-01
         tier: early
         reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2005/www.ee.cuhk.edu.hk/_qhmeng/IROS2005/index.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1204
+          accepted: 663
   2006:
     when:
       start: 2006-10-09
@@ -360,6 +479,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros2006.html
         label: Proceedings catalog
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/iros/2006/
+        label: Historical conference statistics (CS Conf Stats)
+    counts:
+      submissions:
+        overall:
+          submitted: 2167
+          accepted: 971
   2007:
     when:
       start: 2007-10-29
@@ -371,6 +498,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/iros/iros2007.html
         label: Proceedings catalog
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
+    counts:
+      submissions:
+        overall:
+          submitted: 1393
+          accepted: 682
   2008:
     when:
       start: 2008-09-22
@@ -412,6 +547,11 @@ editions:
         at: 2008-08-20
         tier: regular
         reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2008/iros2008.inria.fr/index.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 687
   2009:
     when:
       start: 2009-10-11
@@ -426,6 +566,9 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/
         label: Historical archive
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/iros/2009/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       organizing:
         - name: Ning Xi
@@ -433,6 +576,11 @@ editions:
       program:
         - name: Zhidong Wang
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 1599
+          accepted: 936
   2010:
     when:
       start: 2010-10-18
@@ -447,6 +595,9 @@ editions:
       - type: source
         url: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/
         label: Historical archive
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/iros/2010/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       organizing:
         - name: Ren C. Luo
@@ -454,6 +605,11 @@ editions:
       program:
         - name: Huei-Yung Lin
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 1798
+          accepted: 828
   2011:
     when:
       start: 2011-09-25
@@ -470,6 +626,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2011/IROS/www.iros2011.org/cfp.html
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Oussama Khatib
@@ -488,6 +647,11 @@ editions:
       - milestone: camera-ready
         at: 2011-07-15T23:59:00-07:00
         reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2011/IROS/www.iros2011.org/cfp.html
+    counts:
+      submissions:
+        overall:
+          submitted: 2459
+          accepted: 790
   2012:
     when:
       start: 2012-10-07
@@ -504,6 +668,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2012/www.iros2012.org/site/node/1.html
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Anibal T. de Almeida
@@ -521,6 +688,11 @@ editions:
       - milestone: camera-ready
         at: 2012-07-21
         reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2012/www.iros2012.org/site/node/1.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1825
+          accepted: 806
   2013:
     when:
       start: 2013-11-03
@@ -537,6 +709,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2013/www.iros2013.org/pdf/IROS2013CFP-web.pdf
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Shigeki Sugano
@@ -555,6 +730,11 @@ editions:
       - milestone: camera-ready
         at: 2013-07-31
         reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2013/www.iros2013.org/pdf/IROS2013CFP-web.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 2094
+          accepted: 904
   2014:
     when:
       start: 2014-09-14
@@ -574,6 +754,9 @@ editions:
       - type: source
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2014/www.iros2014.org/registration%2C-travel%2C-local/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Kevin Lynch
@@ -596,6 +779,11 @@ editions:
         at: 2014-09-10
         tier: regular
         reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2014/www.iros2014.org/registration%2C-travel%2C-local/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1616
+          accepted: 755
   2015:
     when:
       start: 2015-09-28
@@ -614,6 +802,9 @@ editions:
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2015/iros2015.informatik.uni-hamburg.de/index.php/contributing/call-for-papers.html
       - type: cfp
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2015/iros2015.informatik.uni-hamburg.de/index.html
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Jianwei Zhang
@@ -647,6 +838,11 @@ editions:
         at: 2015-08-25
         tier: early
         reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2015/iros2015.informatik.uni-hamburg.de/index.html
+    counts:
+      submissions:
+        overall:
+          submitted: 2134
+          accepted: 969
   2016:
     when:
       start: 2016-10-09
@@ -668,6 +864,9 @@ editions:
       - type: source
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2016/iros2016.org/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Il Hong Suh
@@ -690,6 +889,11 @@ editions:
         at: 2016-09-30
         tier: regular
         reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2016/iros2016.org/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1719
+          accepted: 832
   2017:
     when:
       start: 2017-09-24
@@ -708,6 +912,9 @@ editions:
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2017/www.iros2017.org/contributing/call-for-papers.html
       - type: cfp
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2017/www.iros2017.org/contributing/final-paper-submission.html
+      - type: source
+        url: https://ewh.ieee.org/conf/iros/2017/iros2017.org/images/IROS_2017_Digest_LowRes.pdf#page=20
+        label: Paper statistics
     committees:
       organizing:
         - name: Hong Zhang
@@ -734,6 +941,13 @@ editions:
             reason: extended
           - at: 2017-07-22
             reason: extended
+    counts:
+      submissions:
+        overall:
+          submitted: 2164
+          accepted: 970
+        notes:
+          - Includes papers submitted through the journal option.
   2018:
     when:
       start: 2018-10-01
@@ -750,6 +964,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://www.iros2018.org/
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Carlos Balaguer
@@ -772,6 +989,11 @@ editions:
       - milestone: camera-ready
         at: 2018-07-29
         reference: https://www.iros2018.org/
+    counts:
+      submissions:
+        overall:
+          submitted: 2700
+          accepted: 1254
   2019:
     when:
       start: 2019-11-03
@@ -788,6 +1010,9 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://www.iros2019.org/system/files?file=2019-06%2FIROS+2019+Call+for+LBR.pdf
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Dong Sun
@@ -808,6 +1033,11 @@ editions:
         at: 2019-08-20T23:59:00-08:00
         deliverable: poster
         reference: https://www.iros2019.org/system/files?file=2019-06%2FIROS+2019+Call+for+LBR.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 2494
+          accepted: 1108
   2020:
     when:
       start: 2020-10-25
@@ -833,6 +1063,12 @@ editions:
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/finalSubmissions073120.html
       - type: cfp
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.html
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/iros/2020/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       organizing:
         - name: Paul Oh
@@ -845,6 +1081,10 @@ editions:
     counts:
       registrations:
         total: 20000
+      submissions:
+        overall:
+          submitted: 2996
+          accepted: 1420
     deadlines:
       - milestone: submission
         at: 2020-03-01T23:59:00-08:00
@@ -911,6 +1151,9 @@ editions:
       - type: source
         url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2021/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Libor Preucil
@@ -937,6 +1180,13 @@ editions:
         tier: regular
         label: Author registration
         reference: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2021/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 2801
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 1032
   2022:
     when:
       start: 2022-10-23
@@ -1043,6 +1293,9 @@ editions:
         url: https://ieee-iros.org/
       - type: cfp
         url: https://2023.ieee-iros.org/important-dates/
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Jim Schmiedeler
@@ -1072,6 +1325,11 @@ editions:
           - at: 2023-07-31
             reason: rescheduled
         reference: https://2023.ieee-iros.org/important-dates/
+    counts:
+      submissions:
+        overall:
+          submitted: 2760
+          accepted: 1196
   2024:
     when:
       start: 2024-10-14
@@ -1092,6 +1350,9 @@ editions:
         url: https://iros2024-abudhabi.org/assets/Call%20for%20Papers%20-%20IROS%202024.pdf
       - type: cfp
         url: https://www.linkedin.com/posts/iros2024abudhabi_iros-2024-abu-dhabi-activity-7171842472677916676-lilR
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Jorge Dias
@@ -1113,6 +1374,11 @@ editions:
         previous:
           - at: 2024-03-01T23:59:00-08:00
             reason: extended
+    counts:
+      submissions:
+        overall:
+          submitted: 3344
+          accepted: 1587
   2025:
     when:
       start: 2025-10-19
@@ -1133,6 +1399,9 @@ editions:
         url: https://www.iros25.org/CallForPapersv2
       - type: cfp
         url: https://www.iros25.org/FinalSubmissions
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Hesheng Wang
@@ -1156,6 +1425,11 @@ editions:
         tier: regular
         label: Author registration
         reference: https://www.iros25.org/FinalSubmissions
+    counts:
+      submissions:
+        overall:
+          submitted: 4306
+          accepted: 1991
   2026:
     when:
       start: 2026-09-27
@@ -1171,6 +1445,9 @@ editions:
         url: https://2026.ieee-iros.org/about/important-dates/
       - type: cfp
         url: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-conference-paper-review-board/
+      - type: source
+        url: https://staff.aist.go.jp/k.koide/acceptance-rate.html
+        label: Historical conference statistics (Kenji Koide)
     committees:
       organizing:
         - name: Howie Choset
@@ -1195,6 +1472,11 @@ editions:
         at: 2026-03-02
         deliverable: paper
         reference: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-conference-paper-review-board/
+    counts:
+      submissions:
+        overall:
+          submitted: 4348
+          accepted: 1585
   2027:
     when:
       start: 2027-09-27

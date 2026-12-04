@@ -23,6 +23,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://archives.iw3c2.org/www1/ImportantDates.html
+      - type: source
+        url: https://dgraux.github.io/publications/HistoryOfTheWeb_WWW_2022.pdf#page=2
+        label: Source for publication count
     deadlines:
       - milestone: submission
         at: 1994-03-31
@@ -32,6 +35,11 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 1994-04-20
+    counts:
+      submissions:
+        breakdown:
+          - label: articles in the main proceedings bibliography
+            count: 50
   1994-2:
     title: 2nd International World Wide Web Conference
     when:
@@ -51,11 +59,19 @@ editions:
       - type: source
         label: Deadline source
         url: https://archives.iw3c2.org/www2/Agenda/presenter-deadline.html
+      - type: source
+        url: https://dgraux.github.io/publications/HistoryOfTheWeb_WWW_2022.pdf#page=2
+        label: Source for publication count
     deadlines:
       - milestone: camera-ready
         at: 1994-09-30
         notes:
           - Deadline for the electronic copy intended for the conference server.
+    counts:
+      submissions:
+        breakdown:
+          - label: articles in the main proceedings bibliography
+            count: 27
   1995-1:
     title: 3rd International World Wide Web Conference
     deadlines:
@@ -106,6 +122,14 @@ editions:
       - url: https://lists.w3.org/Archives/Public/www-talk/1995Jan/0111.html
         type: cfp
         label: Poster and demonstration call
+      - type: source
+        url: https://dgraux.github.io/publications/HistoryOfTheWeb_WWW_2022.pdf#page=2
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: articles in the main proceedings bibliography
+            count: 38
   1995-2:
     title: 4th International World Wide Web Conference
     when:
@@ -130,6 +154,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://archives.iw3c2.org/www4/Dates.html
+      - type: source
+        url: https://dgraux.github.io/publications/HistoryOfTheWeb_WWW_2022.pdf#page=2
+        label: Source for publication count
     deadlines:
       - milestone: submission
         at: 1995-07-17
@@ -138,6 +165,11 @@ editions:
         at: 1995-09-04
       - milestone: camera-ready
         at: 1995-10-09
+    counts:
+      submissions:
+        breakdown:
+          - label: articles in the main proceedings bibliography
+            count: 58
   1996:
     title: 5th International World Wide Web Conference
     deadlines:
@@ -178,6 +210,14 @@ editions:
       - url: https://archives.iw3c2.org/www5/fich_html/participation.html
         type: source
         label: Registration information
+      - type: source
+        url: https://dgraux.github.io/publications/HistoryOfTheWeb_WWW_2022.pdf#page=2
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: articles in the main proceedings bibliography
+            count: 58
   1997:
     title: 6th International World Wide Web Conference
     deadlines:
@@ -272,6 +312,9 @@ editions:
       - url: https://archives.iw3c2.org/www6/rates.html
         type: source
         label: Registration rates
+      - type: source
+        url: https://dgraux.github.io/publications/HistoryOfTheWeb_WWW_2022.pdf#page=2
+        label: Source for publication count
     committees:
       program:
         - name: Michael Genesereth
@@ -328,6 +371,11 @@ editions:
         - name: Bebo White
         - name: Terry Winograd
         - name: Mary Zurko
+    counts:
+      submissions:
+        breakdown:
+          - label: articles in the main proceedings bibliography
+            count: 62
   1998:
     title: 7th International World Wide Web Conference
     deadlines:
@@ -389,6 +437,14 @@ editions:
       - url: https://archives.iw3c2.org/www7/brochure/webbrochure.html
         type: source
         label: Conference brochure
+      - type: source
+        url: https://dgraux.github.io/publications/HistoryOfTheWeb_WWW_2022.pdf#page=2
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: articles in the main proceedings bibliography
+            count: 54
   1999:
     title: 8th International World Wide Web Conference
     deadlines:
@@ -409,6 +465,14 @@ editions:
       - url: https://archives.iw3c2.org/#www8
         type: source
         label: Series archive
+      - type: source
+        url: https://dgraux.github.io/publications/HistoryOfTheWeb_WWW_2022.pdf#page=2
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: articles in the main proceedings bibliography
+            count: 48
   2000:
     title: 9th International World Wide Web Conference
     deadlines:
@@ -479,6 +543,14 @@ editions:
       - type: source
         url: https://web.archive.org/web/20000229092336id_/www9.org/w9-newreg.html
         label: Archived registration
+      - type: source
+        url: https://www.ra.ethz.ch/CDstore/www9/welcome.html
+        label: Paper statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 280
+          accepted: 57
   2001:
     title: 10th International World Wide Web Conference
     deadlines:
@@ -552,6 +624,16 @@ editions:
       - type: source
         url: https://archives.iw3c2.org/www10/w10-registration-fee.html
         label: Registration fees
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2001/
+        label: Historical conference statistics (CS Conf Stats)
+    counts:
+      submissions:
+        overall:
+          submitted: 392
+          accepted: 78
+        notes:
+          - Main research track.
   2002:
     title: International World Wide Web Conference
     when:
@@ -566,6 +648,9 @@ editions:
         type: website
       - type: cfp
         url: https://archives.iw3c2.org/www2002/cfp.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2002/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2001-11-13
@@ -582,6 +667,13 @@ editions:
           month: 2002-03
         tracks:
           - Developers Day
+    counts:
+      submissions:
+        overall:
+          submitted: 454
+          accepted: 72
+        notes:
+          - Main research track.
   2003:
     title: International World Wide Web Conference
     deadlines:
@@ -616,6 +708,14 @@ editions:
       - type: source
         url: https://archives.iw3c2.org/www2003/poster/submission.html
         label: Final poster submission
+      - type: source
+        url: https://ra.ethz.ch/CDstore/www2003/html/refereed/index.html
+        label: Paper statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 602
+          accepted: 77
   2004:
     title: International World Wide Web Conference
     when:
@@ -631,6 +731,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://archives.iw3c2.org/www2004/dates.html
+      - type: source
+        url: https://archives.iw3c2.org/www2012/about/history/
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2003-11-17T17:00:00-05:00
@@ -639,6 +742,11 @@ editions:
         at: 2004-01-31
       - milestone: camera-ready
         at: 2004-03-01
+    counts:
+      submissions:
+        overall:
+          submitted: 506
+          accepted: 74
   2005:
     title: International World Wide Web Conference
     when:
@@ -654,6 +762,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://archives.iw3c2.org/www2005/date.html
+      - type: source
+        url: https://archives.iw3c2.org/www2005/proceedings/docs/pc_message.pdf#page=1
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2004-11-10T17:00:00-05:00
@@ -668,6 +779,11 @@ editions:
             reason: rescheduled
       - milestone: camera-ready
         at: 2005-02-28
+    counts:
+      submissions:
+        overall:
+          submitted: 550
+          accepted: 77
   2006:
     title: International World Wide Web Conference
     when:
@@ -682,12 +798,20 @@ editions:
         type: website
       - type: cfp
         url: https://lists.w3.org/Archives/Public/public-ws-addressing/2005Jul/0036.html
+      - type: source
+        url: https://archives.iw3c2.org/www2006/proceedings/pcchairsmessage/index.html
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2005-11-04
         deliverable: paper
       - milestone: notification
         at: 2006-01-27
+    counts:
+      submissions:
+        overall:
+          submitted: 667
+          accepted: 75
   2007:
     title: International World Wide Web Conference
     when:
@@ -702,12 +826,22 @@ editions:
         type: website
       - type: cfp
         url: https://archives.iw3c2.org/www2007/cfp-pdf/WWW2007-cfp.pdf
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2007/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2006-11-20
         deliverable: paper
       - milestone: notification
         at: 2007-01-29
+    counts:
+      submissions:
+        overall:
+          submitted: 755
+          accepted: 111
+        notes:
+          - Main research track.
   2008:
     title: International World Wide Web Conference
     when:
@@ -722,12 +856,22 @@ editions:
         type: website
       - type: cfp
         url: https://archives.iw3c2.org/www2008/CFP/index.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2008/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2007-11-01T23:59:00-10:00
         deliverable: paper
       - milestone: notification
         at: 2008-01-15
+    counts:
+      submissions:
+        overall:
+          submitted: 880
+          accepted: 103
+        notes:
+          - Main research track.
   2009:
     title: International World Wide Web Conference
     when:
@@ -743,10 +887,20 @@ editions:
       - type: source
         label: Deadline source
         url: https://archives.iw3c2.org/www2009/submission.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2009/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2008-11-03T23:59:00-10:00
         deliverable: paper
+    counts:
+      submissions:
+        overall:
+          submitted: 823
+          accepted: 105
+        notes:
+          - Main research track.
   2010:
     title: International World Wide Web Conference
     when:
@@ -761,6 +915,9 @@ editions:
         type: website
       - type: cfp
         url: https://archives.iw3c2.org/www2010/www/authors/cfp.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2010/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2009-10-26T21:00:00-07:00
@@ -772,6 +929,13 @@ editions:
         at: 2010-01-21
       - milestone: camera-ready
         at: 2010-02-11
+    counts:
+      submissions:
+        overall:
+          submitted: 754
+          accepted: 91
+        notes:
+          - Main research track.
   2011:
     title: International World Wide Web Conference
     deadlines:
@@ -822,6 +986,16 @@ editions:
       - type: source
         url: https://archives.iw3c2.org/www2011/registration.html
         label: Registration
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2011/
+        label: Historical conference statistics (CS Conf Stats)
+    counts:
+      submissions:
+        overall:
+          submitted: 658
+          accepted: 81
+        notes:
+          - Main research track.
   2012:
     title: International World Wide Web Conference
     when:
@@ -840,6 +1014,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://archives.iw3c2.org/www2012/about/submit/schedule-for-technical-papers/
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2012/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Michael Rabinovich
@@ -857,6 +1034,13 @@ editions:
         at: 2012-01-30
       - milestone: camera-ready
         at: 2012-02-26
+    counts:
+      submissions:
+        overall:
+          submitted: 885
+          accepted: 108
+        notes:
+          - Main research track.
   2013:
     title: International World Wide Web Conference
     when:
@@ -871,6 +1055,9 @@ editions:
         type: website
       - type: cfp
         url: https://archives.iw3c2.org/www2013/authors/call-for-papers/
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2013/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2012-11-19T23:59:00-10:00
@@ -880,6 +1067,13 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2013-02-08
+    counts:
+      submissions:
+        overall:
+          submitted: 831
+          accepted: 125
+        notes:
+          - Main research track.
   2014:
     title: International World Wide Web Conference
     deadlines:
@@ -922,6 +1116,16 @@ editions:
       - type: source
         url: https://archives.iw3c2.org/www2014/registration/
         label: Registration
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2014/
+        label: Historical conference statistics (CS Conf Stats)
+    counts:
+      submissions:
+        overall:
+          submitted: 645
+          accepted: 84
+        notes:
+          - Main research track.
   2015:
     title: International World Wide Web Conference
     when:
@@ -936,6 +1140,9 @@ editions:
         type: website
       - type: cfp
         url: https://archives.iw3c2.org/www2015/call-for-research-papers/
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2015/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2014-11-03T23:59:00-10:00
@@ -947,6 +1154,13 @@ editions:
         at: 2015-01-17
       - milestone: camera-ready
         at: 2015-03-08
+    counts:
+      submissions:
+        overall:
+          submitted: 929
+          accepted: 131
+        notes:
+          - Main research track.
   2016:
     title: International World Wide Web Conference
     when:
@@ -961,6 +1175,9 @@ editions:
         type: website
       - type: cfp
         url: https://archives.iw3c2.org/www2016/calls-for-papers/call-for-research-papers.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2016/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission-registration
         at: 2015-10-10T23:59:00-10:00
@@ -972,6 +1189,13 @@ editions:
         at: 2015-12-15
       - milestone: camera-ready
         at: 2016-01-31
+    counts:
+      submissions:
+        overall:
+          submitted: 727
+          accepted: 115
+        notes:
+          - Main research track.
   2017:
     title: International World Wide Web Conference
     when:
@@ -988,6 +1212,9 @@ editions:
         type: website
       - type: cfp
         url: https://web.archive.org/web/20160928184250id_/http://www.www2017.com.au/call-for-papers/
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2017/
+        label: Historical conference statistics (CS Conf Stats)
     deadlines:
       - milestone: submission
         at: 2016-10-19
@@ -997,6 +1224,13 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2016-12-21
+    counts:
+      submissions:
+        overall:
+          submitted: 966
+          accepted: 164
+        notes:
+          - Main research track.
   2018:
     when:
       start: 2018-04-23
@@ -1018,6 +1252,9 @@ editions:
         label: Program committee chairs
       - type: cfp
         url: https://archives.iw3c2.org/www2018/call-for-papers/research-tracks-cfp/
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/www/2018/
+        label: Historical conference statistics (CS Conf Stats)
     committees:
       program:
         - name: Mounia Lalmas
@@ -1035,6 +1272,13 @@ editions:
         at: 2017-12-22
       - milestone: camera-ready
         at: 2018-02-18
+    counts:
+      submissions:
+        overall:
+          submitted: 1155
+          accepted: 170
+        notes:
+          - Main research track.
   2019:
     when:
       start: 2019-05-13
