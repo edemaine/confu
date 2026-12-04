@@ -88,6 +88,9 @@ editions:
       - type: source
         url: https://categories.org.au/archives/list/categories-list%40categories.org.au/1998/4/?page=2
         label: Workshop dates
+      - type: source
+        url: https://www.vldb.org/dblp/db/journals/tcs/tcs249.html
+        label: Source for publication count
     when:
       start: 1998-07-27
       end: 1998-07-30
@@ -128,6 +131,11 @@ editions:
         - name: Bill Smyth
         - name: Mohan Kumar
         - name: Craig Farrell
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the journal issue of selected workshop contributions
+            count: 8
   1999:
     location: Perth, Western Australia, Australia
     acronym: AWOCA
@@ -156,6 +164,9 @@ editions:
       - type: cfp
         url: https://web.archive.org/web/20001102015744id_/http://www.cs.newcastle.edu.au/~awoca2000/data.html
         label: Archived important dates
+      - type: source
+        url: https://web.archive.org/web/20010522043449id_/http://www.cs.newcastle.edu.au/~awoca2000/preprogram.html
+        label: Source for publication count
     when:
       start: 2000-07-29
       end: 2000-08-01
@@ -205,6 +216,11 @@ editions:
           affiliation: Slovak Technical University, Slovakia
         - name: Bill Smyth
           affiliation: McMaster University, Canada
+    counts:
+      submissions:
+        breakdown:
+          - label: contributed talks in the five numbered workshop sessions of the preliminary program
+            count: 19
   2001:
     location: Bandung, Indonesia
     acronym: AWOCA
@@ -268,6 +284,11 @@ editions:
         at: 2002-05-24
         tier: early
         reference: https://web.archive.org/web/20020208032748id_/http://www.maths.uq.edu.au/~njc/awoca/awoca2002
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the journal issue of selected workshop contributions
+            count: 10
   2003:
     location: Seoul, South Korea
     acronym: AWOCA
@@ -357,6 +378,9 @@ editions:
       - type: source
         url: https://www.math.auckland.ac.nz/~eloz002/cmsa/OldLetters/cmsa-newsletter14.html
         label: Workshop announcement
+      - type: source
+        url: https://web.archive.org/web/20040807133503id_/http://www.maths.unisa.edu.au/~pmanyem/awoca/accept-papers.txt
+        label: Official accepted-paper list
     when:
       start: 2004-07-07
       end: 2004-07-09
@@ -389,6 +413,10 @@ editions:
         - name: Seok-Hee Hong
         - name: Barbara Munday
         - name: Prabhu Manyem
+    counts:
+      submissions:
+        overall:
+          accepted: 30
   2005:
     acronym: AWOCA
     title: 16th Australasian Workshop on Combinatorial Algorithms
@@ -641,6 +669,11 @@ editions:
         at: 2008-07-10
       - milestone: camera-ready
         at: 2008-07-24
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 25
   2009:
     when:
       start: 2009-06-28
@@ -1088,11 +1121,13 @@ editions:
       submissions:
         overall:
           submitted: 68
+          accepted: 32
         breakdown:
           - label: full papers published in the revised proceedings
             count: 32
         notes:
           - The proceedings preface reports 68 submissions. The publisher’s description reports 69.
+          - Contributed talks.
     committees:
       program:
         - name: Jan Kratochvíl
@@ -2088,11 +2123,14 @@ editions:
       submissions:
         overall:
           accepted: 37
+          submitted: 94
         breakdown:
           - label: abstracts submitted
             count: 110
           - label: submissions fully refereed
             count: 94
+        notes:
+          - Of 110 abstract submissions, 94 papers went through full review.
     committees:
       program:
         - name: Florent Foucaud

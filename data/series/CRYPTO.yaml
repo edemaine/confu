@@ -12,6 +12,9 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://sigmod.org/publications/dblp/db/conf/crypto/crypto81.html
+      - type: source
+        url: https://dblp.org/db/conf/crypto/crypto81.html
+        label: Source for publication count
     title: 1st Annual International Cryptology Conference
     when:
       start: 1981-08-24
@@ -20,6 +23,11 @@ editions:
       program:
         - name: Allen Gersho
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 40
   1982:
     location: Santa Barbara, California, USA
     when:
@@ -32,7 +40,15 @@ editions:
       - type: website
         url: https://www.nsa.gov/Portals/75/documents/about/cryptologic-heritage/museum/national-cryptologic-museum-library-catalog.pdf
         label: Proceedings catalog
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-1-4757-0602-4/1
+        label: Source for publication count
     title: 2nd Annual International Cryptology Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: conference papers published in the proceedings
+            count: 34
   1983:
     location: Santa Barbara, California, USA
     when:
@@ -45,7 +61,15 @@ editions:
       - type: website
         url: https://www.nsa.gov/Portals/75/documents/about/cryptologic-heritage/museum/national-cryptologic-museum-library-catalog.pdf
         label: Proceedings catalog
+      - type: source
+        url: https://dblp.org/db/conf/crypto/crypto83.html
+        label: Source for publication count
     title: 3rd Annual International Cryptology Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 29
   1984:
     location: Santa Barbara, California, USA
     when:
@@ -55,7 +79,15 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://dblp.org/db/conf/crypto/crypto84.html
+        label: Source for publication count
     title: 4th Annual International Cryptology Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 40
   1985:
     location: Santa Barbara, California, USA
     when:
@@ -65,7 +97,15 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://dblp.org/db/conf/crypto/crypto85.html
+        label: Source for publication count
     title: 5th Annual International Cryptology Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 44
   1986:
     location: Santa Barbara, California, USA
     links:
@@ -77,10 +117,18 @@ editions:
       - type: website
         url: https://www.academia.edu/181195182/Advances_in_Cryptology_CRYPTO_86
         label: Proceedings title page
+      - type: source
+        url: https://dblp.org/db/conf/crypto/crypto86.html
+        label: Source for publication count
     title: 6th Annual International Cryptology Conference
     when:
       start: 1986-08-11
       end: 1986-08-15
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 36
   1987:
     location: Santa Barbara, California, USA
     when:
@@ -90,7 +138,15 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://dblp.org/db/conf/crypto/crypto87.html
+        label: Source for publication count
     title: 7th Annual International Cryptology Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 43
   1988:
     location: Santa Barbara, California, USA
     when:
@@ -100,7 +156,17 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-0-387-34799-8/1
+        label: Proceedings foreword
     title: 8th Annual International Cryptology Conference
+    counts:
+      submissions:
+        overall:
+          submitted: 61
+          accepted: 35
+        notes:
+          - The committee selected papers from extended abstracts. The proceedings also include invited and rump-session material.
   1989:
     location: Santa Barbara, California, USA
     when:
@@ -110,7 +176,22 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-0-387-34805-6/1
+        label: Proceedings preface
     title: 9th Annual International Cryptology Conference
+    counts:
+      submissions:
+        overall:
+          submitted: 93
+          accepted: 45
+          withdrawn: 1
+        notes:
+          - The submission total includes six late papers. Two pairs of accepted papers were asked to merge.
+        by-track:
+          Rump session:
+            submitted: 26
+            accepted: 17
   1990:
     location: Santa Barbara, California, USA
     when:
@@ -120,7 +201,22 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-38424-3/1
+        label: Proceedings preface
     title: 10th Annual International Cryptology Conference
+    counts:
+      submissions:
+        overall:
+          submitted: 104
+          accepted: 43
+          withdrawn: 1
+        notes:
+          - Two accepted submissions were merged into one presentation.
+        by-track:
+          Rump session:
+            submitted: 22
+            accepted: 12
   1991:
     location: Santa Barbara, California, USA
     when:
@@ -130,7 +226,17 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-46766-3/1
+        label: Proceedings preface
     title: 11th Annual International Cryptology Conference
+    counts:
+      submissions:
+        overall:
+          submitted: 110
+          accepted: 36
+        notes:
+          - The committee reviewed 110 of 115 submissions after excluding two late and three withdrawn submissions.
   1992:
     location: Santa Barbara, California, USA
     when:
@@ -140,7 +246,15 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48071-6/1
+        label: Proceedings preface
     title: 12th Annual International Cryptology Conference
+    counts:
+      submissions:
+        overall:
+          submitted: 135
+          accepted: 38
   1993:
     location: Santa Barbara, California, USA
     when:
@@ -152,7 +266,15 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://link.springer.com/book/10.1007/3-540-48329-2
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48329-8/1
+        label: Proceedings preface
     title: 13th Annual International Cryptology Conference
+    counts:
+      submissions:
+        overall:
+          submitted: 136
+          accepted: 38
   1994:
     location: Santa Barbara, California, USA
     when:
@@ -183,6 +305,12 @@ editions:
         - name: Jennifer Seberry
         - name: Ben Smeets
         - name: Moti Yung
+    counts:
+      submissions:
+        overall:
+          submitted: 114
+          accepted: 38
+          withdrawn: 1
   1995:
     location: Santa Barbara, California, USA
     when:
@@ -194,12 +322,20 @@ editions:
       - type: website
         url: https://www.iacr.org/meetings/crypto/
         label: Conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-44750-4/1
+        label: Proceedings preface
     title: 15th Annual International Cryptology Conference
     deadlines:
       - milestone: registration
         at: 1995-07-14
         tier: early
         reference: https://www.iacr.org/conferences/c95/
+    counts:
+      submissions:
+        overall:
+          submitted: 151
+          accepted: 36
   1996:
     location: Santa Barbara, California, USA
     when:
@@ -306,6 +442,13 @@ editions:
         at: 1997-07-12
         tier: early
         reference: https://www.iacr.org/conferences/c97/index.html
+    counts:
+      submissions:
+        overall:
+          submitted: 160
+          accepted: 36
+        notes:
+          - The final proceedings contain 35 of the accepted papers.
   1998:
     location: Santa Barbara, California, USA
     when:
@@ -451,6 +594,14 @@ editions:
       - type: source
         url: https://www.iacr.org/conferences/crypto2000/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-44598-2/1
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 120
+          accepted: 32
   2001:
     location: Santa Barbara, California, USA
     when:
@@ -464,6 +615,9 @@ editions:
         label: Conference archive
       - type: cfp
         url: https://www.iacr.org/conferences/crypto2001/cfp.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-44647-7/1
+        label: Proceedings preface
     title: 21st Annual International Cryptology Conference
     deadlines:
       - milestone: submission
@@ -475,6 +629,14 @@ editions:
       - milestone: camera-ready
         at: 2001-05-29
         reference: https://www.iacr.org/conferences/crypto2001/cfp.html
+    counts:
+      submissions:
+        overall:
+          submitted: 156
+          accepted: 34
+          withdrawn: 1
+        notes:
+          - One accepted paper was later withdrawn.
   2002:
     title: 22nd Annual IACR Crypto Conference
     deadlines:
@@ -729,6 +891,9 @@ editions:
       - type: source
         url: https://www.iacr.org/conferences/crypto2006/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-37433-6/1
+        label: Proceedings preface
     title: 26th Annual International Cryptology Conference
     deadlines:
       - milestone: submission
@@ -744,6 +909,11 @@ editions:
         at: 2006-07-24
         tier: early
         reference: https://www.iacr.org/conferences/crypto2006/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 220
+          accepted: 34
   2007:
     location: Santa Barbara, California, USA
     when:
@@ -1264,6 +1434,12 @@ editions:
       - milestone: camera-ready
         at: 2013-06-08
         reference: https://www.iacr.org/conferences/crypto2013/cfp-2013.html
+    counts:
+      submissions:
+        overall:
+          accepted: 61
+        notes:
+          - Contributed papers in the conference program.
   2014:
     location: Santa Barbara, California, USA
     when:
@@ -1428,6 +1604,7 @@ editions:
       submissions:
         overall:
           submitted: 266
+          accepted: 74
   2016:
     location: Santa Barbara, California, USA
     when:

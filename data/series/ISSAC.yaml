@@ -20,10 +20,18 @@ editions:
       - type: source
         url: https://www.ams.org/journals/notices/196601/196601FullIssue.pdf
         label: Conference announcement
+      - type: source
+        url: https://dblp.org/db/conf/symsac/symsac1966.html
+        label: Source for publication count
     committees:
       organizing:
         - name: Jean E. Sammet
           role: organizer
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 16
   1971:
     title: ACM Symposium on Symbolic and Algebraic Manipulation
     location: Los Angeles, California, USA
@@ -37,6 +45,9 @@ editions:
       - type: source
         url: https://sigsam.hosting.acm.org/Resources/ConferenceSeries.html
         label: SIGSAM conference archive
+      - type: source
+        url: https://dblp.org/db/conf/symsac/symsac1971.html
+        label: Source for publication count
     committees:
       organizing:
         - name: Jean E. Sammet
@@ -45,6 +56,11 @@ editions:
           role: cochair
         - name: Joel Moses
           role: cochair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 55
   1974:
     title: European Symposium on Symbolic and Algebraic Manipulation
     location: Stockholm, Sweden
@@ -61,10 +77,18 @@ editions:
       - type: source
         url: https://netlib.org/bibnet/journals/macsyma.html
         label: Proceedings reference
+      - type: source
+        url: https://www.netlib.org/tex/bib/sigsam.html
+        label: Source for publication count
     committees:
       organizing:
         - name: Jan A. Van Hulzen
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: papers and abstracts in the symposium proceedings issue
+            count: 20
   1976:
     title: ACM Symposium on Symbolic and Algebraic Computation
     location: Yorktown Heights, New York, USA
@@ -81,12 +105,20 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/symsac/index.html
         label: Proceedings reference
+      - type: source
+        url: https://dblp.org/db/conf/issac/symsac1976.html
+        label: Source for publication count
     committees:
       organizing:
         - name: James H. Griesmer
           role: cochair
         - name: Bobby F. Caviness
           role: cochair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 46
   1979:
     title: European Symposium on Symbolic and Algebraic Manipulation
     location: Marseille, France
@@ -106,6 +138,9 @@ editions:
       - type: source
         url: https://www3.risc.jku.at/research/theorema/Groebner-Bases-Bibliography/details.php?details_id=267
         label: Conference dates
+      - type: source
+        url: https://dblp.org/db/conf/eurosam/eurosam1979.html
+        label: Source for publication count
     committees:
       organizing:
         - name: Anthony C. Hearn
@@ -114,6 +149,11 @@ editions:
           role: cochair
         - name: D. Y. Y. Yun
           role: cochair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 51
   1981:
     title: ACM Symposium on Symbolic and Algebraic Computation
     location: Snowbird, Utah, USA
@@ -127,6 +167,9 @@ editions:
       - type: source
         url: https://sigsam.hosting.acm.org/Resources/ConferenceSeries.html
         label: SIGSAM conference archive
+      - type: source
+        url: https://dblp.org/db/conf/issac/symsac1981.html
+        label: Source for publication count
     committees:
       program:
         - name: Arthur C. Norman
@@ -134,6 +177,11 @@ editions:
       organizing:
         - name: Bobby F. Caviness
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 43
   1982:
     title: European Computer Algebra Conference
     location: Marseille, France
@@ -147,10 +195,18 @@ editions:
       - type: source
         url: https://sigsam.hosting.acm.org/Resources/ConferenceSeries.html
         label: SIGSAM conference archive
+      - type: source
+        url: https://dblp.org/db/conf/eurocal/eurocam1982.html
+        label: Source for publication count
     committees:
       program:
         - name: Jacques Calmet
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 35
   1983:
     title: European Conference on Computer Algebra
     location: Kingston upon Thames, England, UK
@@ -164,10 +220,18 @@ editions:
       - type: source
         url: https://sigsam.hosting.acm.org/Resources/ConferenceSeries.html
         label: SIGSAM conference archive
+      - type: source
+        url: https://dblp.org/db/conf/eurocal/eurocal1983.html
+        label: Source for publication count
     committees:
       program:
         - name: Jan A. Van Hulzen
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 27
   1984:
     title: European Symposium on Symbolic and Algebraic Manipulation
     location: Cambridge, England, UK
@@ -184,6 +248,9 @@ editions:
       - type: source
         url: https://books.google.com/books/about/EUROSAM_84.html?id=uJVjC7ySJiwC
         label: Proceedings reference
+      - type: source
+        url: https://dblp.org/db/conf/eurosam/eurosam1984.html
+        label: Source for publication count
     committees:
       program:
         - name: Maurice Mignotte
@@ -195,6 +262,11 @@ editions:
           role: cochair
         - name: Jan A. Van Hulzen
           role: cochair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 37
   1985:
     title: European Conference on Computer Algebra
     location: Linz, Austria
@@ -208,6 +280,9 @@ editions:
       - type: source
         url: https://sigsam.hosting.acm.org/Resources/ConferenceSeries.html
         label: SIGSAM conference archive
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-39685-7/1
+        label: Proceedings preface
     committees:
       program:
         - name: Bruno Buchberger
@@ -215,6 +290,13 @@ editions:
       organizing:
         - name: Bruno Buchberger
           role: chair
+    counts:
+      submissions:
+        overall:
+          submitted: 90
+          accepted: 38
+        notes:
+          - Full papers. The proceedings also include extended abstracts.
   1986:
     title: ACM Symposium on Symbolic and Algebraic Computation
     location: Waterloo, Ontario, Canada
@@ -231,6 +313,9 @@ editions:
       - type: source
         url: https://magma.maths.usyd.edu.au/group/publications/1985-1994/
         label: Proceedings reference
+      - type: source
+        url: https://dblp.org/db/conf/issac/symsac1986.html
+        label: Source for publication count
     committees:
       program:
         - name: D. Y. Y. Yun
@@ -238,6 +323,11 @@ editions:
       organizing:
         - name: Richard Fateman
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 51
   1987:
     title: European Conference on Computer Algebra
     location: Leipzig, German Democratic Republic
@@ -251,6 +341,9 @@ editions:
       - type: source
         url: https://sigsam.hosting.acm.org/Resources/ConferenceSeries.html
         label: SIGSAM conference archive
+      - type: source
+        url: https://dblp.org/db/conf/eurocal/eurocal1987.html
+        label: Source for publication count
     committees:
       program:
         - name: James H. Davenport
@@ -258,6 +351,11 @@ editions:
       organizing:
         - name: Wolfgang Lassner
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 79
   1988:
     title: 13th International Symposium on Symbolic and Algebraic Computation
     location: Rome, Italy
@@ -273,11 +371,17 @@ editions:
       - type: source
         url: https://www-old.sigmod.org/publications/dblp/db/conf/issac/issac88.html
         label: Proceedings index
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-46153-1/1
+        label: Proceedings preface
     counts:
       submissions:
         breakdown:
           - label: contributions indexed in the proceedings
             count: 51
+        overall:
+          submitted: 128
+          accepted: 47
     committees:
       program:
         - name: Jean Della Dora
@@ -1712,12 +1816,16 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2014/
+      - type: source
+        url: https://doi.org/10.1145/2608628.2627488
+        label: Publisher acceptance statistics
     counts:
       submissions:
         notes:
           - Counted from the organizers’ accepted full papers list.
         overall:
           accepted: 51
+          submitted: 96
     committees:
       program:
         - name: Agnes Szanto
@@ -2064,6 +2172,9 @@ editions:
         label: Proceedings front matter
       - type: cfp
         url: https://issac.hosting.acm.org/2017/registration.php
+      - type: source
+        url: https://perso.lip6.fr/Mohab.Safey/pc_report-issac17.pdf#page=9
+        label: Program committee report
     committees:
       program:
         - name: Mohab Safey El Din
@@ -2163,6 +2274,7 @@ editions:
       submissions:
         overall:
           accepted: 55
+          submitted: 86
   2018:
     title: 43rd International Symposium on Symbolic and Algebraic Computation
     location: New York, New York, USA

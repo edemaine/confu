@@ -56,10 +56,18 @@ editions:
       - type: source
         url: https://dml.cz/handle/10338.dmlcz/141222
         label: Historical account by Jiří Wiedermann
+      - type: source
+        url: https://dml.cz/bitstream/handle/10338.dmlcz/124439/Kybernetika_14-1978-4_7.pdf#page=2
+        label: Source for publication count
     committees:
       program:
         - name: Jozef Gruska
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: lecture series with full texts distributed in the seminar proceedings
+            count: 10
   1978:
     title: SOFSEM Software Seminar
     links:
@@ -158,6 +166,16 @@ editions:
       - type: source
         url: https://dml.cz/handle/10338.dmlcz/141222
         label: Historical account by Jiří Wiedermann
+      - type: source
+        url: https://www.ics.muni.cz/sofsem-setkani-2024/vite-ze
+        label: Organizer’s historical statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 95
+          accepted: 24
+        notes:
+          - Short contributions selected for presentation.
   1988:
     title: SOFSEM Software Seminar
     links:

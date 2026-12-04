@@ -20,10 +20,18 @@ editions:
       - type: source
         url: https://theo.cs.ovgu.de/dcfs2009/text/TenYearsDCFS.pdf
         label: Historical archive
+      - type: source
+        url: https://dblp.org/db/journals/jalc/jalc5.html#v5n3
+        label: Source for publication count
     committees:
       organizing:
         - name: Jürgen Dassow
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the journal issue of selected workshop contributions, including invited lectures
+            count: 14
   2000:
     when:
       start: 2000-07-27
@@ -35,10 +43,18 @@ editions:
       - type: source
         url: https://theo.cs.ovgu.de/dcfs2009/text/TenYearsDCFS.pdf
         label: Historical archive
+      - type: source
+        url: https://dblp.org/db/journals/jalc/jalc6.html#v6n4
+        label: Source for publication count
     committees:
       organizing:
         - name: Helmut Jürgensen
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the journal issue of selected workshop contributions
+            count: 13
   2001:
     when:
       start: 2001-07-20
@@ -49,6 +65,11 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/dcfs/dcfs2001.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 19
   2002:
     when:
       start: 2002-08-21
@@ -58,6 +79,11 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/dcfs/dcfs2002.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 22
   2003:
     when:
       start: 2003-07-12
@@ -69,6 +95,11 @@ editions:
         url: https://dblp.org/db/conf/dcfs/dcfs2003.html
       - type: website
         url: https://www.inf.u-szeged.hu/~dcfs2003/
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 26
   2004:
     when:
       start: 2004-07-26
@@ -78,6 +109,11 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/dcfs/dcfs2004.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 23
   2005:
     when:
       start: 2005-06-30
@@ -89,6 +125,11 @@ editions:
         url: https://dblp.org/db/conf/dcfs/dcfs2005.html
       - type: website
         url: https://dcfs05.di.unimi.it/
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 28
   2006:
     when:
       start: 2006-06-21
@@ -98,6 +139,11 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/dcfs/dcfs2006.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 26
   2007:
     when:
       start: 2007-07-20
@@ -128,6 +174,11 @@ editions:
       - milestone: camera-ready
         at: 2007-05-30
         reference: https://dcfs2007.ics.upjs.sk/files/DCFS07Call.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 16
   2008:
     when:
       start: 2008-07-16
@@ -137,6 +188,11 @@ editions:
     links:
       - type: proceedings
         url: https://dblp.org/db/conf/dcfs/dcfs2008.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 21
   2009:
     when:
       start: 2009-07-06
@@ -151,6 +207,13 @@ editions:
         label: Proceedings catalog
       - type: website
         url: https://theo.cs.ovgu.de/dcfs2009/
+      - type: source
+        url: https://arxiv.org/html/0907.5257
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          accepted: 16
   2010:
     when:
       start: 2010-08-08
@@ -165,6 +228,9 @@ editions:
         label: Proceedings catalog
       - type: cfp
         url: https://www.cs.usask.ca/dcfs2010/callForPapers.pdf
+      - type: source
+        url: https://arxiv.org/html/1008.1270
+        label: Proceedings preface
     deadlines:
       - milestone: submission
         at: 2010-05-09
@@ -176,6 +242,13 @@ editions:
       - milestone: camera-ready
         at: 2010-07-08
         reference: https://www.cs.usask.ca/dcfs2010/callForPapers.pdf
+    counts:
+      submissions:
+        overall:
+          accepted: 19
+        acceptedAs:
+          regular-paper: 16
+          short-paper: 3
   2011:
     when:
       start: 2011-07-25
@@ -355,6 +428,12 @@ editions:
           affiliation: University of Waterloo, Waterloo, Canada
         - name: Bianca Truthe
           affiliation: Otto-von-Guericke-Universität, Magdeburg, Germany
+    counts:
+      submissions:
+        overall:
+          accepted: 22
+        notes:
+          - Contributed papers in the workshop program.
   2014:
     when:
       start: 2014-08-05

@@ -63,6 +63,14 @@ editions:
         label: Conference history
       - type: website
         url: http://www.dia.unisa.it/ICTCS.html
+      - type: source
+        url: https://play.google.com/store/books/details/A_de_Santis_Theoretical_Computer_Science?id=uvAnDwAAQBAJ
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: selected papers in the conference proceedings
+            count: 33
   1998:
     title: 6th Italian Conference on Theoretical Computer Science
     location: Prato, Italy
@@ -78,6 +86,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/19980701000000/http://www.dia.unisa.it/ICTCS98/
+      - type: source
+        url: https://www.biblio.cerist.dz/hrbdonf5214/ouvrages/00000000000000595328000000_2.pdf#page=6
+        label: Proceedings foreword
     deadlines:
       - milestone: submission
         at: 1998-05-15
@@ -86,6 +97,11 @@ editions:
         at: 1998-06-26
       - milestone: camera-ready
         at: 1998-07-10
+    counts:
+      submissions:
+        overall:
+          submitted: 50
+          accepted: 32
   2001:
     title: 7th Italian Conference on Theoretical Computer Science
     deadlines:
@@ -314,6 +330,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20070501000000/http://www.disp.uniroma2.it/ictcs07/cfp.html
+      - type: source
+        url: https://dblp.org/db/conf/ictcs/ictcs2007.html
+        label: Source for publication count
     committees:
       program:
         - name: Marcella Anselmo
@@ -352,6 +371,11 @@ editions:
         reference: https://web.archive.org/web/20070501000000/http://www.disp.uniroma2.it/ictcs07/cfp.html
       - milestone: notification
         at: 2007-05-31
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 20
   2009:
     title: 11th Italian Conference on Theoretical Computer Science
     location: Cremona, Italy
@@ -409,6 +433,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20100601000000/http://www.cs.unicam.it/ictcs2010/imp_dates.html
+      - type: source
+        url: https://www.numdam.org/item/10.1051/ita/2012008.pdf#page=1
+        label: Organizers’ conference and special-issue foreword
     deadlines:
       - milestone: submission-registration
         at: 2010-05-20
@@ -421,6 +448,13 @@ editions:
       - milestone: registration
         at: 2010-08-09
         tier: early
+    counts:
+      submissions:
+        overall:
+          submitted: 38
+          accepted: 34
+        notes:
+          - Contributed talks.
   2012:
     title: 13th Italian Conference on Theoretical Computer Science
     location: Varese, Italy
@@ -439,6 +473,9 @@ editions:
       - type: source
         label: Deadline source
         url: http://ictcs.di.unimi.it/?page=dates
+      - type: source
+        url: http://ictcs.di.unimi.it/?page=accepted
+        label: Official accepted-paper list
     committees:
       program:
         - name: Paolo Massazza
@@ -486,6 +523,10 @@ editions:
       - milestone: registration
         at: 2012-09-15
         tier: late
+    counts:
+      submissions:
+        overall:
+          accepted: 36
   2013:
     title: 14th Italian Conference on Theoretical Computer Science
     location: Palermo, Italy
@@ -501,6 +542,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20130701000000/http://www1.unipa.it/ictcs13/dates.html
+      - type: source
+        url: https://web.archive.org/web/20170420234513id_/http://www1.unipa.it/ictcs13/accepted.html
+        label: Official accepted-paper list
     deadlines:
       - milestone: submission
         at: 2013-05-31
@@ -518,6 +562,10 @@ editions:
       - milestone: registration
         at: 2013-08-31
         tier: late
+    counts:
+      submissions:
+        overall:
+          accepted: 30
   2014:
     title: 15th Italian Conference on Theoretical Computer Science
     location: Perugia, Italy
@@ -649,9 +697,16 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20150601000000/http://ictcs2015.disia.unifi.it/
+      - type: source
+        url: https://dblp.org/db/journals/entcs/entcs322.html
+        label: Source for publication count
     counts:
       registrations:
         total: 50
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the published proceedings volume
+            count: 16
     committees:
       organizing:
         - name: Pierluigi Crescenzi

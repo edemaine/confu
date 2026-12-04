@@ -78,6 +78,11 @@ editions:
       - url: https://dblp.org/rec/conf/spire/1998
         type: source
         label: Bibliographic record
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 14
   1999:
     title: 6th International Symposium on String Processing and Information Retrieval
     deadlines:
@@ -103,6 +108,11 @@ editions:
         url: https://web.archive.org/web/20000104010107/http://algos.inesc.pt/spire99/englishIntro.html
     notes:
       - Proceedings usually published by the IEEE Computer Society Press
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 45
   2000:
     when:
       start: 2000-09-27
@@ -125,6 +135,11 @@ editions:
         at: 2000-05-31
       - milestone: camera-ready
         at: 2000-06-26
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 31
   2001:
     title: 8th International Symposium on String Processing and Information Retrieval
     deadlines:
@@ -147,6 +162,17 @@ editions:
       - url: https://dblp.org/rec/conf/spire/2001
         type: source
         label: Bibliographic record
+      - type: source
+        url: https://users.dcc.uchile.cl/~gnavarro/ps/spire01.2.pdf#page=3
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 33
+          accepted: 25
+        acceptedAs:
+          full-paper: 20
+          poster: 5
   2002:
     title: 9th Symposium on String Processing and Information Retrieval
     deadlines:
@@ -320,6 +346,9 @@ editions:
       submissions:
         overall:
           submitted: 123
+          accepted: 44
+        notes:
+          - The proceedings list 44 contributed papers and short abstracts.
   2005:
     title: 12th Symposium on String Processing and Information Retrieval
     deadlines:
@@ -520,8 +549,11 @@ editions:
       submissions:
         overall:
           submitted: 77
+          accepted: 27
         acceptedAs:
           full: 27
+        notes:
+          - Full papers.
     committees:
       program:
         - name: Nivio Ziviani

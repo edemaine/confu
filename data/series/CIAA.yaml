@@ -24,8 +24,16 @@ editions:
         label: Proceedings history
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/1996.html
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-63174-7
+        label: Source for publication count
     title: International Workshop on Implementing Automata
     acronym: WIA
+    counts:
+      submissions:
+        breakdown:
+          - label: revised full papers in the post-workshop proceedings
+            count: 13
   1997:
     when:
       start: 1997-09-18
@@ -37,8 +45,16 @@ editions:
         label: Proceedings history
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/1997.html
+      - type: source
+        url: https://link.springer.com/book/10.1007/BFb0031375
+        label: Source for publication count
     title: International Workshop on Implementing Automata
     acronym: WIA
+    counts:
+      submissions:
+        breakdown:
+          - label: revised full papers in the post-workshop proceedings
+            count: 21
   1998:
     when:
       start: 1998-09-17
@@ -49,8 +65,16 @@ editions:
         url: https://cse.hkust.edu.hk/derickwood/ciaa-wia/
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/1998.html
+      - type: source
+        url: https://dblp.org/db/conf/wia/wia1998.html
+        label: Source for publication count
     title: International Workshop on Implementing Automata
     acronym: WIA
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 22
   1999:
     when:
       start: 1999-07-17
@@ -61,8 +85,16 @@ editions:
         url: https://cse.hkust.edu.hk/derickwood/ciaa-wia/
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/1999.html
+      - type: source
+        url: https://dblp.org/db/conf/wia/wia1999.html
+        label: Source for publication count
     title: International Workshop on Implementing Automata
     acronym: WIA
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 16
   2000:
     when:
       start: 2000-07-24
@@ -73,6 +105,14 @@ editions:
         url: https://link.springer.com/book/10.1007/3-540-44674-5
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/2000.html
+      - type: source
+        url: https://dblp.org/db/conf/wia/ciaa2000.html
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 35
   2001:
     when:
       start: 2001-07-23
@@ -84,6 +124,14 @@ editions:
         label: Proceedings history
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/2001.html
+      - type: source
+        url: https://dblp.org/db/conf/wia/ciaa2001.html
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 24
   2002:
     when:
       start: 2002-07-03
@@ -95,6 +143,14 @@ editions:
         label: Proceedings history
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/2002.html
+      - type: source
+        url: https://dblp.org/db/conf/wia/ciaa2002.html
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 33
   2003:
     when:
       start: 2003-07-16
@@ -106,6 +162,15 @@ editions:
         label: Proceedings history
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/2003.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45089-4/1
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          accepted: 24
+        notes:
+          - Regular papers.
   2004:
     when:
       start: 2004-07-22
@@ -119,6 +184,9 @@ editions:
         url: https://dblp.org/rec/conf/wia/2004.html
       - type: cfp
         url: https://research.cs.queensu.ca/ciaa2004/ciaa2004cfp.pdf
+      - type: source
+        url: https://dblp.org/db/conf/wia/ciaa2004.html
+        label: Source for publication count
     deadlines:
       - milestone: submission
         at: 2004-04-04
@@ -130,6 +198,11 @@ editions:
       - milestone: camera-ready
         at: 2004-05-31
         reference: https://research.cs.queensu.ca/ciaa2004/ciaa2004cfp.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 41
   2005:
     when:
       start: 2005-06-27
@@ -141,6 +214,17 @@ editions:
         label: Proceedings history
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/2005.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-33097-4/1
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 87
+          accepted: 34
+        acceptedAs:
+          paper: 26
+          poster: 8
   2006:
     when:
       start: 2006-08-21
@@ -152,6 +236,16 @@ editions:
         label: Proceedings history
       - type: proceedings
         url: https://dblp.org/rec/conf/wia/2006.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-37214-1/1
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 76
+          accepted: 22
+        notes:
+          - Regular papers.
   2007:
     when:
       start: 2007-07-16
