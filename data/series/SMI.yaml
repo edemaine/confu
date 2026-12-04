@@ -19,6 +19,9 @@ editions:
         url: http://web-ext.u-aizu.ac.jp/labs/is-bit/SMI97/
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/5024/proceeding
+      - type: source
+        url: https://dblp.org/db/conf/smi/smi1997.html
+        label: Source for publication count
     committees:
       program:
         - name: Alexander Pasko
@@ -86,6 +89,11 @@ editions:
           affiliation: University of Calgary, Canada
         - name: G. Wyvill
           affiliation: University of Otago, New Zealand
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 26
   1999:
     when:
       start: 1999-03-01
@@ -99,6 +107,9 @@ editions:
         url: https://ieeexplore.ieee.org/xpl/conhome/6058/proceeding
       - type: cfp
         url: https://web-ext.u-aizu.ac.jp/labs/is-bit/SMI99/
+      - type: source
+        url: https://dblp.org/db/conf/smi/smi1999.html
+        label: Source for publication count
     committees:
       program:
         - name: Alexander Pasko
@@ -182,6 +193,11 @@ editions:
         at: 1998-10-30
       - milestone: camera-ready
         at: 1998-12-03
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 32
   2001:
     when:
       start: 2001-05-07
@@ -191,6 +207,14 @@ editions:
     links:
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/7349/proceeding
+      - type: source
+        url: https://dblp.org/db/conf/smi/smi2001.html
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 36
   2002:
     when:
       start: 2002-05-17
@@ -203,6 +227,14 @@ editions:
       - type: source
         url: https://smiconf.github.io/SMI/doc/foreword/smi2002.pdf
         label: Conference foreword
+      - type: source
+        url: https://dblp.org/db/conf/smi/smi2002.html
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 45
   2003:
     when:
       start: 2003-05-12
@@ -249,6 +281,9 @@ editions:
         label: Conference foreword
       - type: cfp
         url: https://sarielhp.org/research/CG/compgeom/msg00782.html
+      - type: source
+        url: https://dblp.org/db/conf/smi/smi2004.html
+        label: Source for publication count
     deadlines:
       - milestone: submission
         at: 2003-10-20
@@ -263,6 +298,11 @@ editions:
         at: 2004-01-15
       - milestone: camera-ready
         at: 2004-02-15
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 63
   2005:
     when:
       start: 2005-06-15
@@ -3458,6 +3498,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://smiconf.github.io/2026/
+      - type: source
+        url: https://spmconf2026.github.io/assets/data/conference-program.csv
+        label: Source for publication count
     committees:
       program:
         - name: Valery Adzhiev
@@ -3639,6 +3682,11 @@ editions:
           - Second review
       - milestone: camera-ready
         at: 2026-06-08T23:59:00Z
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed in Shape Modeling International program sessions
+            count: 20
   2027:
     when:
       start: 2027-06-21

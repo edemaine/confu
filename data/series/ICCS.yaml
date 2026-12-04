@@ -34,8 +34,16 @@ editions:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/3-540-45718-6
         label: LNCS 2074
+      - type: source
+        url: https://link.springer.com/conference/iccs-computsci
+        label: Source for publication count
     notes:
       - Includes an International Workshop on Computational Geometry and Applications
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed in the publisher’s proceedings volumes
+            count: 259
   2002:
     title: 2nd International Conference on Computational Science
     deadlines:
@@ -64,6 +72,14 @@ editions:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/3-540-47789-1
         label: LNCS 2331
+      - type: source
+        url: https://link.springer.com/conference/iccs-computsci
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed in the publisher’s proceedings volumes
+            count: 352
   2003:
     when:
       start: 2003-06-02
@@ -84,6 +100,14 @@ editions:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/3-540-44864-8
         label: LNCS 2660
+      - type: source
+        url: https://link.springer.com/conference/iccs-computsci
+        label: Source for publication count
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed in the publisher’s proceedings volumes
+            count: 461
   2004:
     when:
       start: 2004-06-06
@@ -110,6 +134,9 @@ editions:
       - type: source
         url: https://www.iccs-meeting.org/iccs2004/committee.html
         label: Program committee
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-24685-5/1#page=4
+        label: Proceedings preface
     deadlines:
       - milestone: submission
         at: 2003-11-01
@@ -133,6 +160,20 @@ editions:
         label: Participant registration
         tier: early
         reference: https://www.iccs-meeting.org/iccs2004/important-dates.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1023
+          accepted: 562
+        notes:
+          - Main-track acceptances include 117 oral presentations and 117 posters. The workshops accepted 328 papers.
+        by-track:
+          Main track:
+            submitted: 489
+            accepted: 234
+          Workshops:
+            submitted: 534
+            accepted: 328
   2005:
     when:
       start: 2005-05-22
@@ -150,6 +191,19 @@ editions:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/b136575
         label: LNCS 3516
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-32111-8/1
+        label: Proceedings preface
+    counts:
+      submissions:
+        by-track:
+          Main track:
+            submitted: 464
+            accepted: 223
+          Workshops:
+            accepted: 241
+        notes:
+          - Main-track acceptances include 134 full papers and 89 posters. The editors report over 370 workshop submissions.
   2006:
     when:
       start: 2006-05-28
@@ -176,6 +230,9 @@ editions:
       - type: source
         url: https://www.iccs-meeting.org/iccs2006/pc.html
         label: Program committee
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-34380-6/1
+        label: Proceedings preface
     deadlines:
       - milestone: submission
         at: 2005-11-01
@@ -331,6 +388,17 @@ editions:
           affiliation: Chinese Academy of Sciences, China
         - name: E. Zudilova-Seinstra
           affiliation: Universiteit van Amsterdam, The Netherlands
+    counts:
+      submissions:
+        overall:
+          accepted: 627
+        notes:
+          - The editors report over 1,400 submissions. Main-track acceptances include 98 full papers and 29 posters.
+        by-track:
+          Main track:
+            accepted: 127
+          Workshops:
+            accepted: 500
   2007:
     when:
       start: 2007-05-27
@@ -672,6 +740,9 @@ editions:
       - type: source
         url: https://www.iccs-meeting.org/iccs2008/important-dates.html
         label: Important dates
+      - type: source
+        url: https://link.springer.com/conference/iccs-computsci
+        label: Source for publication count
     deadlines:
       - milestone: submission
         at: 2008-01-18
@@ -689,6 +760,11 @@ editions:
         label: Early registration closes
         tier: early
         reference: https://www.iccs-meeting.org/iccs2008/important-dates.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed in the publisher’s proceedings volumes
+            count: 276
   2009:
     when:
       start: 2009-05-25
@@ -1186,6 +1262,11 @@ editions:
           affiliation: University of Amsterdam, The Netherlands
         - name: E.V. Zudilova-Seinstra
           affiliation: University of Amsterdam, The Netherlands
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings articles indexed by Crossref
+            count: 309
   2011:
     when:
       start: 2011-06-01
@@ -1528,6 +1609,11 @@ editions:
           affiliation: High Energy Accelerator Research Organization, KEK, Japan
         - name: N. Zarrabi
           affiliation: University of Amsterdam, The Netherlands
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings articles indexed by Crossref
+            count: 254
   2012:
     when:
       start: 2012-06-04
@@ -1858,6 +1944,11 @@ editions:
           affiliation: University of Nebraska at Omaha
         - name: N. Zarrabi
           affiliation: University of Amsterdam, The Netherlands
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings articles indexed by Crossref
+            count: 225
   2013:
     when:
       start: 2013-06-05
@@ -2242,6 +2333,11 @@ editions:
           affiliation: National Physical Laboratory, UK
         - name: J.H. Youn
           affiliation: University of Nebraska at Omaha, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings articles indexed by Crossref
+            count: 295
   2014:
     when:
       start: 2014-06-10
@@ -2686,6 +2782,9 @@ editions:
       - type: source
         url: https://www.iccs-meeting.org/iccs2015/index.html%3Fp=45.html
         label: Program committee
+      - type: source
+        url: https://pure.uva.nl/ws/files/2537932/162765_preface_for_ICCS_2015.pdf#page=4
+        label: Proceedings preface
     deadlines:
       - milestone: submission
         at: 2014-10-15
@@ -3111,6 +3210,12 @@ editions:
           affiliation: University of Nebraska at Omaha, USA
         - name: Y. Zhang
           affiliation: University of Chicago
+    counts:
+      submissions:
+        by-track:
+          Main track:
+            submitted: 248
+            accepted: 81
   2016:
     when:
       start: 2016-06-06
@@ -3128,6 +3233,9 @@ editions:
       - type: source
         url: https://www.iccs-meeting.org/iccs2016/programme-committee/
         label: Program committee
+      - type: source
+        url: https://pure.uva.nl/ws/files/10002840/Data_through_the_Computational_Lens.pdf#page=4
+        label: Proceedings preface
     deadlines:
       - milestone: submission
         at: 2015-10-16
@@ -3531,6 +3639,16 @@ editions:
           affiliation: New Jersey Institute of Technology
         - name: Andrea Zonca
           affiliation: San Diego Supercomputer Center
+    counts:
+      submissions:
+        overall:
+          accepted: 218
+        notes:
+          - Full-paper acceptances. The editors report nearly 500 submissions across the main track and workshops.
+          - The editors report nearly 200 main-track submissions.
+        by-track:
+          Main track:
+            accepted: 62
   2017:
     when:
       start: 2017-06-12
@@ -3548,6 +3666,9 @@ editions:
       - type: source
         url: https://www.iccs-meeting.org/iccs2017/programme-committee/index.html
         label: Program committee
+      - type: source
+        url: https://pure.uva.nl/ws/files/19492581/Preface_for_ICCS_2017.pdf#page=4
+        label: Proceedings preface
     deadlines:
       - milestone: submission
         at: 2016-11-15
@@ -3930,6 +4051,20 @@ editions:
           affiliation: New Jersey Institute of Technology
         - name: Andrea Zonca
           affiliation: San Diego Supercomputer Center
+    counts:
+      submissions:
+        overall:
+          submitted: 625
+          accepted: 225
+        notes:
+          - Acceptance figures cover full papers.
+        by-track:
+          Main track:
+            submitted: 267
+            accepted: 74
+          Workshops:
+            submitted: 358
+            accepted: 151
   2018:
     when:
       start: 2018-06-11

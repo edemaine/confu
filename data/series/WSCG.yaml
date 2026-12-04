@@ -43,10 +43,18 @@ editions:
       - type: website
         url: http://wscg.zcu.cz/wscg1994/wscg94.htm
         label: Conference record
+      - type: source
+        url: http://wscg.zcu.cz/wscg1994/Abstracts94.htm
+        label: Source for publication count
     title: Winter School of Computer Graphics 1994
     committees:
       organizing:
         - name: Václav Skala
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributions linked in the proceedings archive
+            count: 25
   1995:
     location: Plzeň, Czech Republic
     when:
@@ -65,6 +73,9 @@ editions:
       - type: source
         url: http://wscg.zcu.cz/wscg1995/papers95/IPC.pdf#page=2
         label: Conference statistics
+      - type: source
+        url: http://wscg.zcu.cz/wscg1995/Program.htm
+        label: Source for publication count
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -95,6 +106,9 @@ editions:
       submissions:
         notes:
           - The conference chair reported that nearly 50 papers were selected.
+        breakdown:
+          - label: Contributions with a paper linked in the conference program
+            count: 52
   1996:
     location: Plzeň, Czech Republic
     when:
@@ -144,6 +158,11 @@ editions:
         - name: Danielle Tost
         - name: Philip J. Willis
         - name: Peter Wisskirchen
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributions linked in the proceedings archive
+            count: 52
   1997:
     location: Plzeň, Czech Republic
     when:
@@ -166,6 +185,11 @@ editions:
       - milestone: submission
         at: 1996-10-30
         reference: https://leoalmanac.org/wp-content/uploads/2011/10/LEA-v4-n2.pdf#page=19
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributions linked in the proceedings archive
+            count: 76
   1998:
     location: Plzeň, Czech Republic
     when:
@@ -188,6 +212,11 @@ editions:
       - milestone: submission
         at: 1997-09-30
         reference: https://www.bcs.org/media/5275/interfaces35-summer1997.pdf#page=20
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributions linked in the proceedings archive
+            count: 73
   1999:
     location: Plzeň, Czech Republic
     when:
@@ -242,6 +271,11 @@ editions:
       - milestone: submission
         at: 1998-10-15
         reference: https://sarielhp.org/research/CG/compgeom/msg00043.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Full and short contributions with abstracts linked in the program
+            count: 86
   2000:
     title: 8th International Conference in Central Europe on Computer Graphics, Visualization and Interactive Digital Media
     deadlines:
@@ -1116,6 +1150,11 @@ editions:
       - milestone: notification
         at: 2009-12-10
         reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2009/7/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers and posters listed in the proceedings volumes
+            count: 88
   2011:
     location: Plzeň, Czech Republic
     when:
@@ -1139,6 +1178,11 @@ editions:
         at: 2011-04-14
         deliverable: paper
         reference: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2011/1/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers and posters listed in the proceedings volumes
+            count: 52
   2012:
     location: Plzeň, Czech Republic
     when:
@@ -1187,6 +1231,11 @@ editions:
         previous:
           - at: 2012-05-21
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers and posters listed in the proceedings volumes
+            count: 56
   2013:
     location: Plzeň, Czech Republic
     links:
@@ -1237,6 +1286,11 @@ editions:
         at: 2013-06-02T23:55:00Z
         deliverable: poster
         reference: https://web.archive.org/web/20130513173226/http://www.wscg.cz/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers and posters listed in the proceedings volumes
+            count: 76
   2014:
     location: Plzeň, Czech Republic
     links:
@@ -1268,6 +1322,11 @@ editions:
       - milestone: camera-ready
         at: 2014-05-05T23:55:00Z
         reference: https://web.archive.org/web/20140531031931/http://www.wscg.cz/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers and posters listed in the proceedings volumes
+            count: 83
   2015:
     location: Plzeň, Czech Republic
     when:
@@ -1315,6 +1374,11 @@ editions:
       - milestone: camera-ready
         at: 2015-05-12T23:00:00Z
         reference: https://web.archive.org/web/20150329171309/http://www.wscg.cz/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers and posters listed in the proceedings volumes
+            count: 72
   2016:
     location: Plzeň, Czech Republic
     when:
@@ -1556,6 +1620,9 @@ editions:
         url: https://www.cg.tuwien.ac.at/research/publications/2020/Korpitsch-2020-wscg/wscg-cfp.pdf
       - type: cfp
         url: https://web.archive.org/web/20200501171454/http://www.wscg.cz/
+      - type: source
+        url: http://wscg.zcu.cz/wscg2020/2020-WSCG-Papers-Separated.html
+        label: Source for publication count
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -1594,6 +1661,11 @@ editions:
         previous:
           - at: 2020-01-10
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings and journal entries with DOIs
+            count: 45
   2021:
     location: Online
     when:
@@ -1611,6 +1683,9 @@ editions:
         label: Conference archive
       - type: cfp
         url: https://web.archive.org/web/20210507195339/https://www.wscg.cz/
+      - type: source
+        url: http://wscg.zcu.cz/WSCG2021/2021-WSCG-Papers-Separated.html
+        label: Source for publication count
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -1664,6 +1739,11 @@ editions:
             reason: extended
           - at: 2021-04-30
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings and journal entries with DOIs
+            count: 43
   2022:
     location: Plzeň, Czech Republic
     when:
@@ -1680,6 +1760,9 @@ editions:
         url: https://www.infovis.org/archives/list/infovis%40infovis.org/2021/11/
       - type: cfp
         url: https://web.archive.org/web/20220524123902/https://www.wscg.cz/
+      - type: source
+        url: http://wscg.zcu.cz/WSCG2022/2022-WSCG-Papers-Separated.html
+        label: Source for publication count
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -1744,6 +1827,11 @@ editions:
         previous:
           - at: 2022-04-10
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings and journal entries with DOIs
+            count: 52
   2023:
     location: Plzeň, Czech Republic
     when:
@@ -1760,6 +1848,9 @@ editions:
         url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/latest?count=25&page=17
       - type: cfp
         url: https://web.archive.org/web/20230512021008/https://www.wscg.cz/
+      - type: source
+        url: http://wscg.zcu.cz/WSCG2023/2023-WSCG-Papers-Separated.html
+        label: Source for publication count
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -1818,6 +1909,11 @@ editions:
         previous:
           - at: 2023-05-12
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings and journal entries with DOIs
+            count: 59
   2024:
     location: Plzeň, Czech Republic
     when:
@@ -1834,6 +1930,9 @@ editions:
         url: https://lists.iccsa.org/hyperkitty/list/computational.science%40lists.iccsa.org/2024/2/
       - type: cfp
         url: https://web.archive.org/web/20240518104219/https://www.wscg.cz/
+      - type: source
+        url: http://wscg.zcu.cz/WSCG2024/2024-WSCG-Papers-Separated.html
+        label: Source for publication count
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -1901,6 +2000,11 @@ editions:
         previous:
           - at: 2024-05-10
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings and journal entries with DOIs
+            count: 58
   2025:
     location: Plzeň, Czech Republic
     when:
@@ -1917,6 +2021,9 @@ editions:
         url: https://europa.cgv.tugraz.at/mailman3/hyperkitty/list/general%40eg.org/2025/2/
       - type: cfp
         url: https://web.archive.org/web/20250520040123/https://www.wscg.cz/
+      - type: source
+        url: http://wscg.zcu.cz/WSCG2025/2025-WSCG-Papers-Separated.html
+        label: Source for publication count
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -1967,6 +2074,11 @@ editions:
         at: 2025-01-10
         deliverable: proposal
         reference: https://web.archive.org/web/20250520040123/https://www.wscg.cz/
+    counts:
+      submissions:
+        breakdown:
+          - label: Proceedings and journal entries with DOIs
+            count: 49
   2026:
     location: Plzeň, Czech Republic
     when:
@@ -1986,6 +2098,9 @@ editions:
         url: https://lists.iccsa.org/hyperkitty/list/computational.science%40lists.iccsa.org/latest?count=50
       - type: cfp
         url: https://web.archive.org/web/20260520134330/https://www.wscg.cz/
+      - type: source
+        url: http://wscg.zcu.cz/WSCG2026/2026-WSCG-Papers-Separated.html
+        label: Source for publication count
     title: International Conference in Central Europe on Computer Graphics, Visualization and Computer Vision
     committees:
       organizing:
@@ -2031,6 +2146,11 @@ editions:
         previous:
           - at: 2026-04-30
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed in the conference proceedings
+            count: 32
   2027:
     location: Plzeň, Czech Republic
     when:
