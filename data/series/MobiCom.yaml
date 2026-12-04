@@ -27,6 +27,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20020906030657/http://www.sigmobile.org/mobicom/1995/register/form.html
         label: Registration deadlines
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: registration
         at: 1995-10-20
@@ -36,6 +39,11 @@ editions:
         at: 1995-11-01
         tier: regular
         reference: https://web.archive.org/web/20020906030657/http://www.sigmobile.org/mobicom/1995/register/form.html
+    counts:
+      submissions:
+        overall:
+          submitted: 79
+          accepted: 20
   1996:
     when:
       start: 1996-11-10
@@ -51,6 +59,9 @@ editions:
         url: https://dblp.org/db/conf/mobicom/mobicom1996.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/1996/mobicom96-cfp.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 1996-05-01
@@ -59,6 +70,11 @@ editions:
         at: 1996-07-15
       - milestone: camera-ready
         at: 1996-08-31
+    counts:
+      submissions:
+        overall:
+          submitted: 90
+          accepted: 18
   1997:
     when:
       start: 1997-09-26
@@ -80,6 +96,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/1997/register.html
         label: Registration deadlines
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 1997-04-21
@@ -103,6 +122,11 @@ editions:
         - name: Kazem Sohraby
           role: co-chair
           affiliation: Bell Laboratories
+    counts:
+      submissions:
+        overall:
+          submitted: 101
+          accepted: 26
   1998:
     when:
       start: 1998-10-25
@@ -121,6 +145,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/1998/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 1998-04-21
@@ -133,6 +160,11 @@ editions:
         at: 1998-09-25
         tier: early
         reference: https://www.sigmobile.org/mobicom/1998/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 147
+          accepted: 27
   1999:
     when:
       start: 1999-08-15
@@ -151,6 +183,9 @@ editions:
         label: Registration deadlines
       - type: cfp
         url: https://sigmobile.org/mobicom/1999/cfp.html
+      - type: source
+        url: https://www.sigmobile.org/mobicom/1999/aprog.pdf
+        label: Paper statistics
     deadlines:
       - milestone: registration
         at: 1999-07-23
@@ -180,6 +215,11 @@ editions:
         deliverable: proposal
         label: Panel proposals
         reference: https://sigmobile.org/mobicom/1999/cfp.html
+    counts:
+      submissions:
+        overall:
+          submitted: 170
+          accepted: 28
   2000:
     when:
       start: 2000-08-06
@@ -195,6 +235,9 @@ editions:
         url: https://dblp.org/db/conf/mobicom/mobicom2000.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2000/cfp-flier.pdf
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     relationships:
       - type: concurrent-with
         series: MobiHoc
@@ -211,6 +254,11 @@ editions:
         at: 2000-07-15
         tier: early
         reference: https://www.sigmobile.org/mobicom/2000/
+    counts:
+      submissions:
+        overall:
+          submitted: 226
+          accepted: 28
   2001:
     when:
       start: 2001-07-16
@@ -245,6 +293,13 @@ editions:
         at: 2001-07-12
         tier: late
         reference: https://www.sigmobile.org/mobicom/2001/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 280
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 30
   2002:
     when:
       start: 2002-09-23
@@ -258,6 +313,9 @@ editions:
         label: Organizer’s edition archive
       - type: proceedings
         url: https://dblp.org/db/conf/mobicom/mobicom2002.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 2002-03-08
@@ -294,6 +352,11 @@ editions:
         at: 2002-08-22
         tier: early
         reference: https://www.sigmobile.org/mobicom/2002/
+    counts:
+      submissions:
+        overall:
+          submitted: 364
+          accepted: 26
   2003:
     when:
       start: 2003-09-14
@@ -315,6 +378,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2003/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2003/welcome.html
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2003-03-05
@@ -338,6 +404,11 @@ editions:
         - name: Nitin H. Vaidya
           role: co-chair
           affiliation: University of Illinois at Urbana-Champaign
+    counts:
+      submissions:
+        overall:
+          submitted: 281
+          accepted: 27
   2004:
     when:
       start: 2004-09-26
@@ -359,6 +430,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2004/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2004/welcome.html
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2004-03-08
@@ -382,6 +456,11 @@ editions:
         - name: Ravi Jain
           role: co-chair
           affiliation: DoCoMo USA Labs, USA
+    counts:
+      submissions:
+        overall:
+          submitted: 326
+          accepted: 26
   2005:
     when:
       start: 2005-08-28
@@ -400,6 +479,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2005/committees.html
         label: Program committee
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 2005-02-22
@@ -431,6 +513,11 @@ editions:
         - name: Elizabeth Belding-Royer
           role: co-chair
           affiliation: UC, Santa Barbara, USA
+    counts:
+      submissions:
+        overall:
+          submitted: 224
+          accepted: 23
   2006:
     when:
       start: 2006-09-23
@@ -452,6 +539,9 @@ editions:
       - type: source
         url: https://www.acm.org/binaries/content/assets/sigs/sgb/annual-reports/archives/allsigs06.pdf#page=68
         label: SIGMOBILE annual report
+      - type: source
+        url: https://www.sigmobile.org/about/report2007.html
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2006-03-10
@@ -483,6 +573,7 @@ editions:
       submissions:
         overall:
           accepted: 35
+          submitted: 298
   2007:
     when:
       start: 2007-09-09
@@ -547,6 +638,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2008/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 2008-03-07
@@ -562,6 +656,11 @@ editions:
         at: 2008-09-05
         tier: early
         reference: https://www.sigmobile.org/mobicom/2008/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 264
+          accepted: 31
   2009:
     when:
       start: 2009-09-20
@@ -583,6 +682,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2009/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 2009-03-05
@@ -606,6 +708,11 @@ editions:
         - name: Ramesh Govindan
           role: co-chair
           affiliation: (University of Southern California, USA)
+    counts:
+      submissions:
+        overall:
+          submitted: 282
+          accepted: 30
   2010:
     when:
       start: 2010-09-20
@@ -627,6 +734,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2010/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     relationships:
       - type: concurrent-with
         series: MobiHoc
@@ -654,6 +764,11 @@ editions:
         - name: Dina Katabi
           role: co-chair
           affiliation: (Massachusetts Institute of Technology, USA)
+    counts:
+      submissions:
+        overall:
+          submitted: 233
+          accepted: 33
   2011:
     when:
       start: 2011-09-19
@@ -672,6 +787,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2011/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 2011-03-02
@@ -687,6 +805,11 @@ editions:
         at: 2011-08-17T23:59:00-04:00
         tier: early
         reference: https://www.sigmobile.org/mobicom/2011/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 214
+          accepted: 29
   2012:
     when:
       start: 2012-08-22
@@ -708,6 +831,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2012/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#mobicom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 2012-03-02
@@ -731,6 +857,11 @@ editions:
         - name: Alex C. Snoeren
           role: co-chair
           affiliation: (University of California, San Diego, USA)
+    counts:
+      submissions:
+        overall:
+          submitted: 212
+          accepted: 32
   2013:
     when:
       start: 2013-09-30
@@ -749,6 +880,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2013/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://ygchen1.github.io/conf-stat/
+        label: Historical conference statistics (Yi-Chao Chen)
     deadlines:
       - milestone: submission
         at: 2013-03-08
@@ -767,6 +901,11 @@ editions:
         previous:
           - at: 2013-08-30T23:59:00-04:00
             reason: extended
+    counts:
+      submissions:
+        overall:
+          submitted: 207
+          accepted: 28
   2014:
     when:
       start: 2014-09-07
@@ -788,6 +927,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2014/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://ygchen1.github.io/conf-stat/
+        label: Historical conference statistics (Yi-Chao Chen)
     deadlines:
       - milestone: submission
         at: 2014-03-05T17:00:00-05:00
@@ -811,6 +953,11 @@ editions:
         - name: Prasun Sinha
           role: co-chair
           affiliation: (Ohio State University, USA)
+    counts:
+      submissions:
+        overall:
+          submitted: 220
+          accepted: 36
   2015:
     when:
       start: 2015-09-07
@@ -832,6 +979,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2015/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://ygchen1.github.io/conf-stat/
+        label: Historical conference statistics (Yi-Chao Chen)
     deadlines:
       - milestone: submission
         at: 2015-03-04T17:00:00-08:00
@@ -855,6 +1005,11 @@ editions:
         - name: Heather Zheng
           role: co-chair
           affiliation: (University of California, Santa Barbara, USA)
+    counts:
+      submissions:
+        overall:
+          submitted: 207
+          accepted: 38
   2016:
     when:
       start: 2016-10-03
@@ -873,6 +1028,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2016/committees.php
         label: Program committee
+      - type: source
+        url: https://ygchen1.github.io/conf-stat/
+        label: Historical conference statistics (Yi-Chao Chen)
     deadlines:
       - milestone: submission
         at: 2016-03-08T17:00:00-05:00
@@ -899,6 +1057,11 @@ editions:
         - name: Karthik Sundaresan
           role: co-chair
           affiliation: (NEC Labs Princeton, USA)
+    counts:
+      submissions:
+        overall:
+          submitted: 226
+          accepted: 31
   2017:
     when:
       start: 2017-10-16
@@ -917,6 +1080,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2017/committees.php
         label: Program committee
+      - type: source
+        url: https://ygchen1.github.io/conf-stat/
+        label: Historical conference statistics (Yi-Chao Chen)
     deadlines:
       - milestone: submission
         at: 2017-03-09T17:00:00-05:00
@@ -940,6 +1106,11 @@ editions:
         - name: Kannan Srinivasan
           role: co-chair
           affiliation: (Ohio State University, USA)
+    counts:
+      submissions:
+        overall:
+          submitted: 186
+          accepted: 35
   2018:
     when:
       start: 2018-10-29
@@ -958,6 +1129,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2018/committees.php
         label: Program committee
+      - type: source
+        url: https://mobicom18.hotcrp.com/
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2018-03-06T21:59:00-05:00
@@ -981,6 +1155,11 @@ editions:
         - name: Kyle Jamieson
           role: co-chair
           affiliation: (Princeton University, USA)
+    counts:
+      submissions:
+        overall:
+          submitted: 187
+          accepted: 42
   2019:
     when:
       start: 2019-10-21
@@ -1004,6 +1183,9 @@ editions:
         label: Registration
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2019/poster-demo.php
+      - type: source
+        url: https://mobicom19.hotcrp.com/
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2018-08-03
@@ -1201,6 +1383,11 @@ editions:
         - name: Xinyu Zhang
           role: co-chair
           affiliation: "- University of California, San Diego"
+    counts:
+      submissions:
+        overall:
+          submitted: 290
+          accepted: 55
   2020:
     when:
       start: 2020-09-21
@@ -1226,6 +1413,9 @@ editions:
         url: https://www.sigmobile.org/mobicom/2020/demo.php
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2020/poster.php
+      - type: source
+        url: https://mobicom20.hotcrp.com/
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2019-08-14
@@ -1439,6 +1629,7 @@ editions:
       submissions:
         overall:
           accepted: 62
+          submitted: 384
   2021:
     when:
       start: 2022-03-28
@@ -2308,6 +2499,9 @@ editions:
         url: https://www.sigmobile.org/mobicom/2024/posters_cfp.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2024/demos.html
+      - type: source
+        url: https://mobicom24.hotcrp.com/
+        label: Paper statistics
     deadlines:
       - milestone: submission-registration
         at: 2023-08-18T23:59:59-12:00
@@ -2583,6 +2777,11 @@ editions:
         - name: Deepak Ganesan
           role: co-chair
           affiliation: University of Massachusetts Amherst, USA
+    counts:
+      submissions:
+        overall:
+          submitted: 494
+          accepted: 103
   2025:
     when:
       start: 2025-11-04
@@ -2919,6 +3118,11 @@ editions:
         - name: Ganesh Ananthanarayanan
           role: co-chair
           affiliation: Microsoft Corp.
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 157
   2026:
     when:
       start: 2026-10-26

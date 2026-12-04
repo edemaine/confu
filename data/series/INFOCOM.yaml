@@ -13,7 +13,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ethw/7/79/AR-3526_-_IEEE_Publications_Bulletin_-_Vol_12_-_No_3_-_July_1982.pdf#page=2
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: contributions in the proceedings
+            count: 31
   1983:
     location: San Diego, California, USA
     when:
@@ -23,7 +31,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://dblp.org/db/conf/infocom/infocom83.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 74
   1984:
     location: San Francisco, California, USA
     when:
@@ -33,7 +49,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://dblp.org/db/conf/infocom/infocom84.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 48
   1985:
     location: Washington, District of Columbia, USA
     when:
@@ -73,7 +97,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://dblp.org/db/conf/infocom/infocom1988.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 133
   1989:
     location: Ottawa, Ontario, Canada
     when:
@@ -85,7 +117,15 @@ editions:
         label: Historical conference calendar
       - type: proceedings
         url: https://www.computer.org/csdl/proceedings/1989/infcom/12OmNx3q6UP
+      - type: source
+        url: https://dblp.org/db/conf/infocom/index.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography across all three volumes
+            count: 143
   1990:
     location: San Francisco, California, USA
     when:
@@ -95,7 +135,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://dblp.org/db/conf/infocom/index.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography across all three volumes
+            count: 159
   1991:
     location: Bal Harbour, Florida, USA
     when:
@@ -105,7 +153,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://dblp.org/db/conf/infocom/index.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography across all three volumes
+            count: 167
   1992:
     location: Florence, Italy
     when:
@@ -115,7 +171,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://dblp.org/db/conf/infocom/index.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography across all three volumes
+            count: 176
   1993:
     location: San Francisco, California, USA
     when:
@@ -125,7 +189,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://dblp.org/db/conf/infocom/index.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography across all three volumes
+            count: 166
   1994:
     location: Toronto, Ontario, Canada
     when:
@@ -135,7 +207,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://dblp.org/db/conf/infocom/index.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography across all three volumes
+            count: 175
   1995:
     location: Boston, Massachusetts, USA
     when:
@@ -147,7 +227,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        overall:
+          submitted: 470
+          accepted: 156
   1996:
     location: San Francisco, California, USA
     when:
@@ -162,12 +250,20 @@ editions:
       - type: source
         url: https://gaia.cs.umass.edu/tccc/infocom96/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: registration
         at: 1996-02-23
         tier: early
         reference: https://gaia.cs.umass.edu/tccc/infocom96/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 590
+          accepted: 176
   1997:
     location: Kobe, Japan
     when:
@@ -179,7 +275,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        overall:
+          submitted: 524
+          accepted: 167
   1998:
     location: San Francisco, California, USA
     when:
@@ -191,7 +295,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        overall:
+          submitted: 800
+          accepted: 172
   1999:
     location: New York, New York, USA
     when:
@@ -203,7 +315,15 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        overall:
+          submitted: 600
+          accepted: 184
   2000:
     when:
       start: 2000-03-26
@@ -215,6 +335,9 @@ editions:
         label: Historical conference calendar
       - type: cfp
         url: https://www.isi.edu/websites/tcpsat/list/archive/0846.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission
         at: 1999-07-05T23:59:00-04:00
@@ -226,6 +349,11 @@ editions:
       - milestone: camera-ready
         at: 1999-12-03
         reference: https://www.isi.edu/websites/tcpsat/list/archive/0846.html
+    counts:
+      submissions:
+        overall:
+          submitted: 735
+          accepted: 192
   2001:
     location: Anchorage, Alaska, USA
     when:
@@ -237,6 +365,9 @@ editions:
         label: Historical conference calendar
       - type: cfp
         url: https://www.cs.columbia.edu/~hgs/infocom/2001/cfp2001.pdf
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission
@@ -249,6 +380,11 @@ editions:
       - milestone: camera-ready
         at: 2000-12-31
         reference: https://www.cs.columbia.edu/~hgs/infocom/2001/cfp2001.pdf
+    counts:
+      submissions:
+        overall:
+          submitted: 830
+          accepted: 192
   2002:
     location: New York, New York, USA
     when:
@@ -260,6 +396,9 @@ editions:
         label: Historical conference calendar
       - type: cfp
         url: https://mailarchive.ietf.org/arch/msg/tcpimpl/Lhy7HMY63C4G2kfskGZv1XXMhAI/
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission
@@ -272,6 +411,11 @@ editions:
       - milestone: camera-ready
         at: 2001-12-20
         reference: https://mailarchive.ietf.org/arch/msg/tcpimpl/Lhy7HMY63C4G2kfskGZv1XXMhAI/
+    counts:
+      submissions:
+        overall:
+          submitted: 938
+          accepted: 192
   2003:
     location: San Francisco, California, USA
     when:
@@ -283,6 +427,9 @@ editions:
         label: Historical conference calendar
       - type: cfp
         url: https://mailarchive.ietf.org/arch/msg/tcpsat/m_1NX256ZKrm3-i79iqPKf1ibRU/
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission
@@ -300,6 +447,11 @@ editions:
       - milestone: camera-ready
         at: 2002-12-19
         reference: https://mailarchive.ietf.org/arch/msg/tcpsat/m_1NX256ZKrm3-i79iqPKf1ibRU/
+    counts:
+      submissions:
+        overall:
+          submitted: 1078
+          accepted: 224
   2004:
     location: Hong Kong
     when:
@@ -311,6 +463,9 @@ editions:
         label: Historical conference calendar
       - type: cfp
         url: https://mailarchive.ietf.org/arch/msg/tcpimpl/5NGdld2hulO5CiNBol4u7zWAcLc/
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission
@@ -323,6 +478,11 @@ editions:
       - milestone: camera-ready
         at: 2003-12-19
         reference: https://mailarchive.ietf.org/arch/msg/tcpimpl/5NGdld2hulO5CiNBol4u7zWAcLc/
+    counts:
+      submissions:
+        overall:
+          submitted: 1420
+          accepted: 261
   2005:
     title: 24th Annual Joint Conference of the IEEE Communications Society on Computer Communications
     deadlines:
@@ -355,6 +515,14 @@ editions:
       - type: website
         url: https://www.cs.columbia.edu/~hgs/infocom/list.html
         label: Historical conference calendar
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
+    counts:
+      submissions:
+        overall:
+          submitted: 1419
+          accepted: 244
   2006:
     location: Barcelona, Spain
     when:
@@ -365,6 +533,9 @@ editions:
         url: https://mail.vldb.org/dblp/db/conf/infocom/index.html
       - type: cfp
         url: https://infocom06.ccaba.upc.edu/cfp2006.pdf#page=1
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/infocom/2006/
+        label: Paper statistics
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission
@@ -377,6 +548,11 @@ editions:
       - milestone: camera-ready
         at: 2005-12-18
         reference: https://infocom06.ccaba.upc.edu/cfp2006.pdf#page=1
+    counts:
+      submissions:
+        overall:
+          submitted: 1412
+          accepted: 251
   2007:
     location: Anchorage, Alaska, USA
     when:
@@ -385,7 +561,14 @@ editions:
     links:
       - type: website
         url: https://infocom2007.ieee-infocom.org/
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        overall:
+          accepted: 252
   2008:
     location: Phoenix, Arizona, USA
     when:
@@ -396,6 +579,9 @@ editions:
         url: https://mail.vldb.org/dblp/db/conf/infocom/index.html
       - type: cfp
         url: https://infocom2008.ieee-infocom.org/
+      - type: source
+        url: https://www.slideserve.com/keran/welcome-session-phoenix-az-tue-apr-15-2008
+        label: Paper statistics
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -415,6 +601,10 @@ editions:
         at: 2008-03-16
         tier: early
         reference: https://infocom2008.ieee-infocom.org/
+    counts:
+      submissions:
+        overall:
+          accepted: 236
   2009:
     location: Rio de Janeiro, Brazil
     when:
@@ -425,6 +615,9 @@ editions:
         url: https://infocom2009.ieee-infocom.org/
       - type: cfp
         url: https://web.archive.org/web/20081012140508/http://www.ieee-infocom.org/2009/
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -437,6 +630,11 @@ editions:
       - milestone: notification
         at: 2008-12-22
         reference: https://web.archive.org/web/20081012140508/http://www.ieee-infocom.org/2009/
+    counts:
+      submissions:
+        overall:
+          submitted: 1435
+          accepted: 282
   2010:
     location: San Diego, California, USA
     when:
@@ -447,6 +645,9 @@ editions:
         url: https://dblp.org/db/conf/infocom/index.html
       - type: cfp
         url: https://web.archive.org/web/20091113045925/http://www.ieee-infocom.org/2010/
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -460,6 +661,11 @@ editions:
       - milestone: notification
         at: 2009-11-21
         reference: https://web.archive.org/web/20091113045925/http://www.ieee-infocom.org/2010/
+    counts:
+      submissions:
+        overall:
+          submitted: 1575
+          accepted: 276
   2011:
     location: Shanghai, China
     when:
@@ -470,6 +676,9 @@ editions:
         url: https://infocom2011.ieee-infocom.org/
       - type: cfp
         url: https://web.archive.org/web/20100913063730/http://www.ieee-infocom.org/2011/
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -483,6 +692,11 @@ editions:
       - milestone: notification
         at: 2010-11-21
         reference: https://web.archive.org/web/20100913063730/http://www.ieee-infocom.org/2011/
+    counts:
+      submissions:
+        overall:
+          submitted: 1823
+          accepted: 291
   2012:
     location: Orlando, Florida, USA
     when:
@@ -495,6 +709,9 @@ editions:
         url: https://infocom2012.ieee-infocom.org/
       - type: cfp
         url: https://infocom2012.ieee-infocom.org/registration.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -519,6 +736,11 @@ editions:
         at: 2012-02-25
         tier: early
         reference: https://infocom2012.ieee-infocom.org/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1547
+          accepted: 278
   2013:
     location: Turin, Italy
     when:
@@ -527,7 +749,15 @@ editions:
     links:
       - type: website
         url: https://dblp.org/db/conf/infocom/index.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
+    counts:
+      submissions:
+        overall:
+          submitted: 1613
+          accepted: 280
   2014:
     location: Toronto, Ontario, Canada
     when:
@@ -542,6 +772,9 @@ editions:
         url: https://web.archive.org/web/20140419060809/http://infocom2014.ieee-infocom.org/
       - type: cfp
         url: https://web.archive.org/web/20141210145516/http://infocom2014.ieee-infocom.org/Attendee_Reg_INFO.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -575,6 +808,11 @@ editions:
         at: 2014-02-28
         label: Poster and demo author registration
         reference: https://web.archive.org/web/20141210145516/http://infocom2014.ieee-infocom.org/Attendee_Reg_INFO.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1650
+          accepted: 319
   2015:
     location: Hong Kong
     when:
@@ -585,6 +823,9 @@ editions:
         url: https://infocom2015.ieee-infocom.org/
       - type: cfp
         url: https://infocom2015.ieee-infocom.org/sites/infocom2015.ieee-infocom.org/files/u38/INFOCOM%202015%20CFP.pdf#page=1
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -598,6 +839,11 @@ editions:
       - milestone: notification
         at: 2014-11-17
         reference: https://infocom2015.ieee-infocom.org/sites/infocom2015.ieee-infocom.org/files/u38/INFOCOM%202015%20CFP.pdf#page=1
+    counts:
+      submissions:
+        overall:
+          submitted: 1640
+          accepted: 316
   2016:
     location: San Francisco, California, USA
     when:
@@ -610,6 +856,9 @@ editions:
         url: https://infocom2016.ieee-infocom.org/content/final-camera-ready-paper-submission-main-conference.html
       - type: cfp
         url: https://infocom2016.ieee-infocom.org/attendees/registration.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -637,6 +886,11 @@ editions:
         at: 2016-03-24
         tier: early
         reference: https://infocom2016.ieee-infocom.org/attendees/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1644
+          accepted: 300
   2017:
     location: Atlanta, Georgia, USA
     when:
@@ -649,6 +903,9 @@ editions:
         url: https://infocom2017.ieee-infocom.org/authors/call-for-papers.html
       - type: cfp
         url: https://infocom2017.ieee-infocom.org/attendees/registration.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -680,6 +937,11 @@ editions:
         at: 2017-04-10
         label: Poster and demo author registration
         reference: https://infocom2017.ieee-infocom.org/attendees/registration.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1395
+          accepted: 292
   2018:
     location: Honolulu, Hawaii, USA
     when:
@@ -697,6 +959,9 @@ editions:
         url: https://infocom2018.ieee-infocom.org/authors/final-camera-ready-paper-submission-main-conference.html
       - type: cfp
         url: https://infocom2018.ieee-infocom.org/registration/policies-and-procedures.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -1196,6 +1461,11 @@ editions:
         at: 2018-03-26
         label: Poster and demo author registration
         reference: https://infocom2018.ieee-infocom.org/registration/policies-and-procedures.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1606
+          accepted: 309
   2019:
     location: Paris, France
     when:
@@ -1715,6 +1985,9 @@ editions:
         url: https://infocom2020.ieee-infocom.org/final-paper-submission-instructions-main-conference.html
       - type: cfp
         url: https://infocom2020.ieee-infocom.org/registration/important-information-authors.html
+      - type: source
+        url: https://www.ee.columbia.edu/ee-professor-javad-ghaderi-and-phd-student-christos-tsanikidis-receive-2020-ieee-infocom-best
+        label: Paper statistics
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -1739,6 +2012,11 @@ editions:
         at: 2020-04-13
         label: Poster and demo author registration
         reference: https://infocom2020.ieee-infocom.org/registration/important-information-authors.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1354
+          accepted: 268
   2021:
     location: Online
     when:
@@ -1756,6 +2034,9 @@ editions:
         url: https://infocom2021.ieee-infocom.org/authors/final-paper-submission-instructions-main-conference.html
       - type: cfp
         url: https://infocom2021.ieee-infocom.org/registration/registration-fees.html
+      - type: source
+        url: https://dblp.org/db/conf/infocom/infocom2021.html
+        label: Source for publication count
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -2262,6 +2543,11 @@ editions:
         at: 2021-01-15
         label: Author registration
         reference: https://infocom2021.ieee-infocom.org/registration/registration-fees.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 251
   2022:
     location: Online
     when:
@@ -2279,6 +2565,9 @@ editions:
         url: https://infocom2022.ieee-infocom.org/authors/final-paper-submission-instructions-main-conference.html
       - type: cfp
         url: https://infocom2022.ieee-infocom.org/registration/important-information-authors.html
+      - type: source
+        url: https://experts.colorado.edu/vitas/153246.pdf#page=9
+        label: Paper statistics
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -2766,6 +3055,11 @@ editions:
         at: 2022-03-07
         label: Poster and demo author registration
         reference: https://infocom2022.ieee-infocom.org/registration/important-information-authors.html
+    counts:
+      submissions:
+        overall:
+          submitted: 1129
+          accepted: 255
   2023:
     location: Hoboken, New Jersey, USA
     when:
@@ -4349,6 +4643,9 @@ editions:
       - type: source
         url: https://infocom2026.ieee-infocom.org/registration
         label: Registration deadlines
+      - type: source
+        url: https://www.inu.ac.kr/bbs/inuengl/2801/421574/artclView
+        label: Paper statistics
     title: IEEE International Conference on Computer Communications
     deadlines:
       - milestone: submission-registration
@@ -4369,6 +4666,11 @@ editions:
         at: 2026-04-17
         tier: early
         reference: https://infocom2026.ieee-infocom.org/registration
+    counts:
+      submissions:
+        overall:
+          submitted: 1740
+          accepted: 329
   2027:
     location: Honolulu, Hawaii, USA
     when:

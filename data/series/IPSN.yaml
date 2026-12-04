@@ -25,7 +25,15 @@ editions:
       - type: source
         url: https://ipsn.acm.org/
         label: Organizer’s edition archive
+      - type: source
+        url: https://ipsn.acm.org/2001/agenda.html
+        label: Workshop agenda
     title: Workshop on Collaborative Signal Processing for Sensor Networks
+    counts:
+      submissions:
+        breakdown:
+          - label: talks listed in the workshop’s five technical sessions
+            count: 11
   2003:
     when:
       start: 2003-04-22
@@ -41,6 +49,9 @@ editions:
         url: https://dblp.org/db/conf/ipsn/ipsn2003.html
       - type: cfp
         url: https://ipsn.acm.org/2003/call_for_papers.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-36978-3/1
+        label: Paper statistics
     title: International Symposium on Information Processing in Sensor Networks
     deadlines:
       - milestone: submission
@@ -64,6 +75,14 @@ editions:
       - milestone: hotel
         at: 2003-04-07
         reference: https://ipsn.acm.org/2003/call_for_papers.html
+    counts:
+      submissions:
+        overall:
+          submitted: 73
+          accepted: 44
+        acceptedAs:
+          oral-presentation: 23
+          poster-presentation: 21
   2004:
     when:
       start: 2004-04-26
@@ -79,6 +98,9 @@ editions:
         url: https://dblp.org/db/conf/ipsn/ipsn2004.html
       - type: cfp
         url: https://ipsn.acm.org/2004/call_for_papers.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#ipsn
+        label: Historical conference statistics (University of California, Santa Barbara)
     title: International Symposium on Information Processing in Sensor Networks
     deadlines:
       - milestone: submission
@@ -91,6 +113,13 @@ editions:
         at: 2004-02-09
       - milestone: camera-ready
         at: 2004-02-25
+    counts:
+      submissions:
+        overall:
+          submitted: 145
+          accepted: 25
+        notes:
+          - The acceptance count covers the technical paper program. The source also lists 25 posters.
   2005:
     when:
       start: 2005-04-25
@@ -144,6 +173,11 @@ editions:
         at: 2005-02-25
         tracks:
           - SPOTS
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 69
   2006:
     when:
       start: 2006-04-19
@@ -204,6 +238,11 @@ editions:
         at: 2006-02-17
         tracks:
           - SPOTS
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 62
   2007:
     when:
       start: 2007-04-25
@@ -238,6 +277,11 @@ editions:
         at: 2006-11-13T23:59:00-08:00
         deliverable: paper
         reference: https://www.cse.wustl.edu/~lu/ipsn07.html
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 75
   2008:
     when:
       start: 2008-04-22
@@ -265,6 +309,11 @@ editions:
       - milestone: notification
         at: 2008-01-28
         reference: https://ipsn.acm.org/2008/
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 63
   2009:
     when:
       start: 2009-04-13
@@ -289,6 +338,11 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2009-01-19
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 66
   2010:
     when:
       start: 2010-04-12
@@ -307,6 +361,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2010/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://ygchen1.github.io/conf-stat/
+        label: Historical conference statistics (Yi-Chao Chen)
     deadlines:
       - milestone: submission
         at: 2009-10-23
@@ -322,6 +379,15 @@ editions:
         at: 2010-03-15
         tier: early
         reference: https://ipsn.acm.org/2010/registration.html
+    counts:
+      submissions:
+        by-track:
+          Information Processing:
+            submitted: 117
+            accepted: 20
+          Sensor Platforms, Tools, and Design Methods:
+            submitted: 58
+            accepted: 11
   2011:
     when:
       start: 2011-04-12
@@ -337,6 +403,9 @@ editions:
         url: https://dblp.org/db/conf/ipsn/ipsn2011.html
       - type: cfp
         url: https://ipsn.acm.org/2011/callForPapers.html
+      - type: source
+        url: https://ygchen1.github.io/conf-stat/
+        label: Historical conference statistics (Yi-Chao Chen)
     deadlines:
       - milestone: submission
         at: 2010-10-22
@@ -346,6 +415,15 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2011-01-21
+    counts:
+      submissions:
+        by-track:
+          Information Processing:
+            submitted: 87
+            accepted: 18
+          Sensor Platforms, Tools, and Design Methods:
+            submitted: 35
+            accepted: 9
   2012:
     when:
       start: 2012-04-16
@@ -363,6 +441,9 @@ editions:
         url: https://ipsn.acm.org/2012/
       - type: cfp
         url: https://ipsn.acm.org/2012/phdforum.html
+      - type: source
+        url: https://ygchen1.github.io/conf-stat/
+        label: Historical conference statistics (Yi-Chao Chen)
     deadlines:
       - milestone: submission-registration
         at: 2011-10-14T23:59:00-07:00
@@ -387,6 +468,15 @@ editions:
         at: 2012-03-05
         label: PhD Forum
         reference: https://ipsn.acm.org/2012/phdforum.html
+    counts:
+      submissions:
+        by-track:
+          Information Processing:
+            submitted: 94
+            accepted: 12
+          Sensor Platforms, Tools, and Design Methods:
+            submitted: 53
+            accepted: 10
   2013:
     when:
       start: 2013-04-08
@@ -404,6 +494,9 @@ editions:
         url: https://www.mail-archive.com/tinyos-help%40millennium.berkeley.edu/msg42511.html
       - type: cfp
         url: https://ipsn.acm.org/2013/phdforum.html
+      - type: source
+        url: https://ygchen1.github.io/conf-stat/
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2013-02-04
@@ -426,6 +519,11 @@ editions:
         at: 2013-02-27T23:59:00-08:00
         label: PhD Forum
         reference: https://ipsn.acm.org/2013/phdforum.html
+    counts:
+      submissions:
+        overall:
+          submitted: 115
+          accepted: 24
   2014:
     when:
       start: 2014-04-15
@@ -468,6 +566,11 @@ editions:
         - name: Lin Zhong
           role: co-chair
           affiliation: Rice University
+    counts:
+      submissions:
+        breakdown:
+          - label: authored entries indexed in the proceedings bibliography
+            count: 63
   2015:
     when:
       start: 2015-04-15
@@ -488,6 +591,9 @@ editions:
         label: Program committee
       - type: cfp
         url: https://ipsn.acm.org/2015/posters.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#ipsn
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission-registration
         at: 2014-10-13T23:59:59-07:00
@@ -577,6 +683,11 @@ editions:
           affiliation: Delft University of Technology
         - name: Pei Zhang
           affiliation: Carnegie Mellon University Silicon Valley
+    counts:
+      submissions:
+        overall:
+          submitted: 108
+          accepted: 27
   2016:
     when:
       start: 2016-04-11
@@ -597,6 +708,9 @@ editions:
         label: Program committee
       - type: cfp
         url: https://ipsn.acm.org/2016/posters.html
+      - type: source
+        url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#ipsn
+        label: Historical conference statistics (University of California, Santa Barbara)
     deadlines:
       - milestone: submission-registration
         at: 2015-10-08T16:00:00+00:00
@@ -629,6 +743,13 @@ editions:
         - name: Niki Trigoni
           role: co-chair
           affiliation: University of Oxford
+    counts:
+      submissions:
+        overall:
+          submitted: 117
+          accepted: 21
+        notes:
+          - The acceptance count covers full papers. The source also lists 2 short papers.
   2017:
     when:
       start: 2017-04-18
@@ -647,6 +768,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2017/organization.html
         label: Program committee
+      - type: source
+        url: https://ipsn17.hotcrp.com/
+        label: Paper statistics
     relationships:
       - type: concurrent-with
         series: IoTDI
@@ -742,6 +866,11 @@ editions:
         - name: Guoliang Xing
           role: co-chair
           affiliation: Michigan State University
+    counts:
+      submissions:
+        overall:
+          submitted: 107
+          accepted: 19
   2018:
     when:
       start: 2018-04-11
@@ -762,6 +891,9 @@ editions:
         label: Program committee
       - type: cfp
         url: https://ipsn.acm.org/2018/posters.html
+      - type: source
+        url: https://ipsn18.hotcrp.com/
+        label: Paper statistics
     deadlines:
       - milestone: submission-registration
         at: 2017-09-29T23:59:59-12:00
@@ -855,6 +987,11 @@ editions:
           affiliation: (McMaster University)
         - name: Marco Zuniga
           affiliation: (TU Delft)
+    counts:
+      submissions:
+        overall:
+          submitted: 83
+          accepted: 22
   2019:
     when:
       start: 2019-04-16
@@ -875,6 +1012,9 @@ editions:
         label: Program committee
       - type: cfp
         url: https://ipsn.acm.org/2019/posters.html
+      - type: source
+        url: https://ipsn19.hotcrp.com/
+        label: Paper statistics
     deadlines:
       - milestone: submission-registration
         at: 2018-10-10T23:59:59-12:00
@@ -954,6 +1094,11 @@ editions:
           affiliation: (Tsinghua University, China)
         - name: Yung Hsiang Lu
           affiliation: (Purdue University, USA)
+    counts:
+      submissions:
+        overall:
+          submitted: 91
+          accepted: 25
   2020:
     when:
       start: 2020-04-21
@@ -972,6 +1117,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2020/organization.html?v=1
         label: Program committee
+      - type: source
+        url: https://ipsn2020.hotcrp.com/
+        label: Paper statistics
     relationships:
       - type: concurrent-with
         series: IoTDI
@@ -1049,6 +1197,11 @@ editions:
           affiliation: (Seoul National University, South Korea)
         - name: Yuan He
           affiliation: (Tsinghua University, China)
+    counts:
+      submissions:
+        overall:
+          submitted: 122
+          accepted: 27
   2021:
     when:
       start: 2021-05-18
@@ -1070,6 +1223,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2021/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://ipsn2021.hotcrp.com/
+        label: Paper statistics
     relationships:
       - type: concurrent-with
         series: IoTDI
@@ -1159,6 +1315,11 @@ editions:
           affiliation: Rutgers University, USA
         - name: Yuan He
           affiliation: Tsinghua University, China
+    counts:
+      submissions:
+        overall:
+          submitted: 105
+          accepted: 26
   2022:
     when:
       start: 2022-05-04
@@ -1180,6 +1341,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2022/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://conferences.computer.org/cpsiot/pdfs/IPSN2022-6R1M30NXCSXmbVKUqzz1Of/962400z014/962400z014.pdf#page=1
+        label: Paper statistics
     relationships:
       - type: concurrent-with
         series: IoTDI
@@ -1277,6 +1441,11 @@ editions:
           affiliation: Hong Kong University of Science and Technology
         - name: Rong Zheng
           affiliation: McMaster University
+    counts:
+      submissions:
+        overall:
+          submitted: 126
+          accepted: 38
   2023:
     when:
       start: 2023-05-09
@@ -1295,6 +1464,9 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2023/organization.html
         label: Program committee
+      - type: source
+        url: https://ipsn2023.hotcrp.com/
+        label: Paper statistics
     relationships:
       - type: concurrent-with
         series: IoTDI
@@ -1404,6 +1576,11 @@ editions:
         - name: Wen Hu
           role: co-chair
           affiliation: University of New South Wales and CSIRO
+    counts:
+      submissions:
+        overall:
+          submitted: 83
+          accepted: 22
   2024:
     when:
       start: 2024-05-13
@@ -1428,6 +1605,9 @@ editions:
       - type: source
         url: https://cps-iot-week2024.ie.cuhk.edu.hk/registration.php
         label: Registration deadlines
+      - type: source
+        url: https://ipsn2024.hotcrp.com/
+        label: Paper statistics
     relationships:
       - type: merged-into
         series: SenSys
@@ -1559,3 +1739,8 @@ editions:
         - name: Jeremy Gummeson
           role: co-chair
           affiliation: University of Massachusetts Amherst
+    counts:
+      submissions:
+        overall:
+          submitted: 93
+          accepted: 20
