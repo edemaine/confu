@@ -24,6 +24,11 @@ editions:
         - name: Philippe Flajolet
         - name: Rainer Kemp
         - name: Helmut Prodinger
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentations reported by the organizers
+            count: 30
   1995:
     title: Average-Case Analysis of Algorithms
     location: Schloss Dagstuhl, Wadern, Germany
@@ -37,12 +42,20 @@ editions:
       - type: source
         url: https://www.dagstuhl.de/9527
         label: Conference dates
+      - type: source
+        url: https://drops.dagstuhl.de/storage/15dagstuhl-seminar-reports/1995/DagSemRep.119/DagSemRep.119.pdf#page=5
+        label: Count source
     committees:
       organizing:
         - name: Philippe Flajolet
         - name: Rainer Kemp
         - name: Helmut Prodinger
         - name: Robert Sedgewick
+    counts:
+      submissions:
+        breakdown:
+          - label: Abstracts in the seminar report
+            count: 30
   1997:
     title: Average-Case Analysis of Algorithms
     location: Schloss Dagstuhl, Wadern, Germany
@@ -61,6 +74,11 @@ editions:
         - name: Rainer Kemp
         - name: Hosam M. Mahmoud
         - name: Helmut Prodinger
+    counts:
+      submissions:
+        breakdown:
+          - label: Abstracts in the seminar report
+            count: 28
   1998:
     title: Fourth International Seminar on Average-Case Analysis of Algorithms
     location: Princeton, New Jersey, USA
@@ -74,6 +92,9 @@ editions:
       - type: website
         url: https://archive.dimacs.rutgers.edu/archive/Workshops/AverageCase/announcement.html
         label: Workshop announcement
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/Workshops/AverageCase/program.html
+        label: Count source
     committees:
       organizing:
         - name: Philippe Flajolet
@@ -82,6 +103,11 @@ editions:
         - name: Helmut Prodinger
         - name: Robert Sedgewick
         - name: Wojciech Szpankowski
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 36
   1999:
     title: Analysis of Algorithms 1999
     location: Barcelona, Spain
@@ -111,6 +137,11 @@ editions:
           affiliation: Princeton University
         - name: Wojciech Szpankowski
           affiliation: Purdue University
+    counts:
+      submissions:
+        breakdown:
+          - label: Lectures listed in the host institute’s annual report
+            count: 25
   2000:
     title: Analysis of Algorithms 2000
     location: Krynica Morska, Poland
@@ -124,6 +155,9 @@ editions:
       - type: source
         url: https://www.cs.purdue.edu/homes/spa/gdansk/aofa.html
         label: Conference dates
+      - type: source
+        url: https://www.cs.purdue.edu/homes/spa/gdansk/program
+        label: Count source
     committees:
       organizing:
         - name: Michał Karoński
@@ -131,6 +165,11 @@ editions:
         - name: Andrzej Kusiak
         - name: Ryszard Sobczak
         - name: Józef Woźniak
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 46
   2001:
     title: Analysis of Algorithms 2001
     location: Tatihou, France
@@ -144,6 +183,14 @@ editions:
       - type: source
         url: https://luc.devroye.org/aa.html
         label: Conference dates
+      - type: source
+        url: https://web.archive.org/web/20070213022442/http://www.greyc.unicaen.fr/anciens-evenements/tatihou/abstracts/
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Abstracts listed by the organizers
+            count: 31
   2002:
     title: Analysis of Algorithms 2002
     location: Strobl, Austria
@@ -159,6 +206,12 @@ editions:
         label: Conference dates
       - type: website
         url: http://www.geometrie.tuwien.ac.at/AofA2002/
+      - type: source
+        url: https://www.geometrie.tuwien.ac.at/AofA2002/program.html
+        label: Count source
+      - type: source
+        url: https://www.geometrie.tuwien.ac.at/AofA2002/submissions.html
+        label: Count source
     committees:
       program:
         - name: Michael Drmota
@@ -179,6 +232,15 @@ editions:
         deliverable: paper
         label: Post-conference special issue
         reference: https://www.geometrie.tuwien.ac.at/AofA2002/
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 43
+          - label: Posters in the program
+            count: 14
+          - label: Distinct submitted abstract titles listed by the organizers
+            count: 55
   2003:
     title: Analysis of Algorithms 2003
     location: San Miniato, Italy
@@ -192,6 +254,9 @@ editions:
       - type: source
         url: https://radar.inria.fr/rapportsactivite/RA2003/algo/algo.pdf#page=12
         label: Organizer’s activity report
+      - type: source
+        url: https://web.archive.org/web/20030719020007/http://if.dsi.unifi.it/aofa2003/program.html
+        label: Count source
     when:
       start: 2003-06-22
       end: 2003-06-28
@@ -200,6 +265,13 @@ editions:
         - name: Wojciech Szpankowski
       organizing:
         - name: Philippe Flajolet
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 34
+          - label: Posters in the program
+            count: 11
   2004:
     title: Analysis of Algorithms 2004
     location: MSRI, Berkeley, California, USA
@@ -212,6 +284,14 @@ editions:
         label: Series history
       - type: website
         url: https://www.cs.purdue.edu/homes/spa/aofa04.html
+      - type: source
+        url: https://www.cs.purdue.edu/homes/spa/prog04.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 42
   2005:
     title: Analysis of Algorithms 2005
     deadlines:
@@ -249,6 +329,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20050213000055/http://www.lsi.upc.es/~aofa05/?cmd=important_dates
+      - type: source
+        url: https://dmtcs.episciences.org/browse/volumes/page/19
+        label: Count source
     committees:
       program:
         - name: Luc Devroye
@@ -288,6 +371,11 @@ editions:
       - name: Nicholas Pippenger
       - name: Helmut Prodinger
       - name: Robert Sedgewick
+    counts:
+      submissions:
+        breakdown:
+          - label: Articles in the proceedings
+            count: 39
   2006:
     title: Analysis of Algorithms 2006
     when:
@@ -305,6 +393,9 @@ editions:
       - type: source
         url: https://luc.devroye.org/aofa2006/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://luc.devroye.org/aofa2006/schedule.html
+        label: Count source
     notes:
       - By invitation.
     committees:
@@ -335,6 +426,11 @@ editions:
         at: 2006-04-30
         tier: regular
         reference: https://luc.devroye.org/aofa2006/registration.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 39
   2007:
     title: 2007 International Conference on Analysis of Algorithms
     deadlines:
@@ -362,6 +458,9 @@ editions:
         label: Conference dates
       - type: proceedings
         url: https://dmtcs.episciences.org/volumes/253
+      - type: source
+        url: https://dmtcs.episciences.org/browse/volumes/page/18
+        label: Count source
     committees:
       program:
         - name: Alberto Apostolico
@@ -400,6 +499,11 @@ editions:
       - name: László Lovász
       - name: Madhu Sudan
       - name: Wojciech Szpankowski
+    counts:
+      submissions:
+        breakdown:
+          - label: Articles in the proceedings
+            count: 36
   2008:
     title: Analysis of Algorithms 2008
     location: Maresias, Brazil
@@ -415,12 +519,22 @@ editions:
         label: Archived conference website
       - type: website
         url: https://users.ime.usp.br/~cris/AofA2008/
+      - type: source
+        url: https://users.ime.usp.br/~cris/AofA2008/detailed-program.pdf#page=3
+        label: Count source
     committees:
       organizing:
         - name: Cristina G. Fernandes
         - name: Yoshiharu Kohayakawa
         - name: Carlos Gustavo T. de A. Moreira
         - name: Roberto Imbuzeiro de Oliveira
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks in the program
+            count: 8
+          - label: Short presentations in the program
+            count: 42
   2009:
     title: 20th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Fréjus, France
@@ -433,6 +547,14 @@ editions:
         label: Series history
       - type: website
         url: https://aofa2009.greyc.fr/
+      - type: source
+        url: https://aofa2009.greyc.fr/abstracts.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Titled presentations in the conference booklet
+            count: 33
   2010:
     title: 21st International Meeting on Probabilistic, Combinatorial, and Asymptotic Methods for the Analysis of Algorithms
     deadlines:
@@ -472,6 +594,9 @@ editions:
         url: https://www.dmg.tuwien.ac.at/aofa10/
       - type: cfp
         url: https://dmatheorynet.blogspot.com/2010/01/dmanet-aofa10-third-announcement-and.html
+      - type: source
+        url: https://dmtcs.episciences.org/volumes/258?page=2
+        label: Count source
     plenary:
       - name: Yuliy Baryshnikov
         affiliation: Bell Laboratories
@@ -534,6 +659,11 @@ editions:
           affiliation: Princeton, USA
         - name: Wojciech Szpankowski
           affiliation: Purdue, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented and published
+            count: 41
   2011:
     title: 22nd International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Będlewo, Poland
@@ -546,6 +676,16 @@ editions:
         label: Series history
       - type: website
         url: http://web.archive.org/web/20130415194404/http://aofa2011.im.pwr.wroc.pl/
+      - type: source
+        url: https://pryzmat.pwr.edu.pl/Pryzmat%20PDF/pryzmat248.pdf#page=25
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: One-hour talks reported by the host university
+            count: 8
+          - label: Half-hour presentations reported by the host university
+            count: 35
   2012:
     title: 23rd International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Montréal, Québec, Canada
@@ -568,6 +708,9 @@ editions:
         url: https://dmatheorynet.blogspot.com/2012/01/dmanet-aofa-2012-deadline-feb-1.html
       - type: cfp
         url: https://dmatheorynet.blogspot.com/2011/09/dmanet-first-call-for-papers-aofa-2012.html
+      - type: source
+        url: https://luc.devroye.org/AofA2012-Pr.html
+        label: Count source
     committees:
       program:
         - name: Frédérique Bassino
@@ -631,6 +774,13 @@ editions:
         previous:
           - at: 2012-04-01
             reason: rescheduled
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the program
+            count: 33
+          - label: Invited plenary talks in the program
+            count: 5
   2013:
     title: 24th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Menorca, Spain
@@ -646,10 +796,20 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20220808062636/http://aofa2013.lsi.upc.edu/?cmd=registration
+      - type: source
+        url: https://web.archive.org/web/20220630074901/http://aofa2013.lsi.upc.edu/?cmd=slides
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2013-05-05
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the slides archive
+            count: 39
+          - label: Invited lectures in the slides archive
+            count: 8
   2014:
     title: 25th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Paris, France
@@ -782,6 +942,14 @@ editions:
         label: Series history
       - type: website
         url: https://www.dmg.tuwien.ac.at/aofa15/
+      - type: source
+        url: https://www.dmg.tuwien.ac.at/aofa15/index.php?action=program
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 38
   2016:
     title: 27th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Kraków, Poland
@@ -874,6 +1042,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20170409120000/http://aofa2017.cs.princeton.edu/committees/
         label: Committees
+      - type: source
+        url: https://web.archive.org/web/20170623074538/http://aofa2017.cs.princeton.edu/speakers/
+        label: Count source
     committees:
       steering:
         - name: Robert Sedgewick
@@ -886,6 +1057,11 @@ editions:
       organizing:
         - name: Jérémie Lumbroso
         - name: Robert Sedgewick
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited speakers listed by the organizers
+            count: 8
   2018:
     when:
       start: 2018-06-25
@@ -971,6 +1147,11 @@ editions:
         label: Series history
       - type: website
         url: https://web.archive.org/web/20200215104241/http://aofa2019.gforge.inria.fr/
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited talks with abstracts on the conference site
+            count: 8
   2020:
     when:
       start: 2020-06-15
@@ -1076,6 +1257,9 @@ editions:
         label: Conference committees
       - type: website
         url: https://www.math.aau.at/AofA2021/
+      - type: source
+        url: https://www.math.aau.at/AofA2021/programme/
+        label: Count source
     committees:
       steering:
         - name: Frédérique Bassino
@@ -1097,6 +1281,11 @@ editions:
         deliverable: video
       - milestone: registration
         at: 2021-06-12
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks with abstracts in the conference program
+            count: 19
   2022:
     when:
       start: 2022-06-20
@@ -1198,6 +1387,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20230409120000/https://www3.stat.sinica.edu.tw/AofA2023/
         label: Organizer archive
+      - type: source
+        url: https://web.archive.org/web/20230324122403/https://www3.stat.sinica.edu.tw/AofA2023/#speakers
+        label: Count source
     committees:
       steering:
         - name: Frédérique Bassino
@@ -1213,6 +1405,11 @@ editions:
           affiliation: Academia Sinica
         - name: Guan-Ru Yu
           affiliation: National Kaohsiung Normal University
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote speakers listed by the organizers
+            count: 8
   2024:
     when:
       start: 2024-06-17
@@ -1317,6 +1514,11 @@ editions:
           affiliation: University of Waterloo
         - name: Daniel Panario
           affiliation: Carleton University
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 39
   2026:
     when:
       start: 2026-06-22

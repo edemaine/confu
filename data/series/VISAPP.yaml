@@ -18,6 +18,9 @@ editions:
         label: Revised selected papers
       - type: cfp
         url: https://conferences.visionbib.com/2006/visapp-2-06-call.html
+      - type: source
+        url: https://dblp.org/db/conf/visapp/visapp2006-1.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2005-11-15
@@ -36,6 +39,11 @@ editions:
         at: 2005-12-22
         label: Regular papers author registration
         reference: https://conferences.visionbib.com/2006/visapp-2-06-call.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the first proceedings volume
+            count: 78
   2007:
     title: 2nd International Conference on Computer Vision Theory and Applications
     when:
@@ -71,10 +79,18 @@ editions:
         label: Proceedings archive
       - type: cfp
         url: https://conferences.visionbib.com/2007/visapp-3-07-call.html
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
         edition: 2007
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 152
   2008:
     title: 3rd International Conference on Computer Vision Theory and Applications
     when:
@@ -134,10 +150,18 @@ editions:
         url: https://conferences.visionbib.com/2008/visapp-1-08-call.html
       - type: cfp
         url: https://conferences.visionbib.com/2008/visapp-1-08-call-position.html
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
         edition: 2008
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 201
   2009:
     location: Lisbon, Portugal
     when:
@@ -151,6 +175,9 @@ editions:
         url: https://conferences.visionbib.com/2009/visapp-2-09-call.html
       - type: cfp
         url: https://conferences.visionbib.com/2009/visapp-2-09-position-call.html
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -193,6 +220,11 @@ editions:
         at: 2008-12-02
         label: Position papers and second-round regular papers author registration
         reference: https://conferences.visionbib.com/2009/visapp-2-09-position-call.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 190
   2010:
     location: Angers, France
     when:
@@ -206,6 +238,9 @@ editions:
         url: https://conferences.visionbib.com/2010/visapp-5-10-call.html
       - type: cfp
         url: https://conferences.visionbib.com/2010/visapp-5-10-position.html
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -233,6 +268,11 @@ editions:
         deliverable: paper
         label: Position papers and second-round regular papers
         reference: https://conferences.visionbib.com/2010/visapp-5-10-position.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 170
   2011:
     location: Vilamoura, Portugal
     when:
@@ -246,6 +286,9 @@ editions:
         url: https://conferences.visionbib.com/2011/visapp-3-11-call.html
       - type: cfp
         url: https://conferences.visionbib.com/2011/visapp-3-11-posit.html
+      - type: source
+        url: https://dblp.org/db/conf/visapp/visapp2011.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -285,6 +328,11 @@ editions:
         at: 2011-01-28
         label: Position papers and second-round regular papers author registration
         reference: https://conferences.visionbib.com/2011/visapp-3-11-posit.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 107
   2012:
     location: Rome, Italy
     when:
@@ -918,6 +966,9 @@ editions:
       - type: source
         url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2015
         label: Program committee
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -1268,6 +1319,11 @@ editions:
         - name: Peter Zolliker
         - name: Ju Jia (Jeffrey) Zou
         - name: Tatjana Zrimec
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 255
   2016:
     location: Rome, Italy
     when:
@@ -1282,6 +1338,9 @@ editions:
       - type: source
         url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2016
         label: Program committee
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -1606,6 +1665,11 @@ editions:
         - name: Peter Zolliker
         - name: Ju Jia (Jeffrey) Zou
         - name: Tatjana Zrimec
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 175
   2017:
     location: Porto, Portugal
     when:
@@ -1620,6 +1684,9 @@ editions:
       - type: source
         url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2017
         label: Program committee
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -1944,6 +2011,11 @@ editions:
         - name: Li Zhuo
         - name: Peter Zolliker
         - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 193
   2018:
     location: Funchal, Madeira, Portugal
     when:
@@ -2280,6 +2352,9 @@ editions:
       - type: source
         url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2019
         label: Program committee
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -2591,6 +2666,11 @@ editions:
         - name: Yun Zhu
         - name: Peter Zolliker
         - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 176
   2020:
     location: Valletta, Malta
     when:
@@ -2605,6 +2685,9 @@ editions:
       - type: source
         url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2020
         label: Program committee
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -2963,6 +3046,11 @@ editions:
         - name: Zhigang Zhu
         - name: Peter Zolliker
         - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 201
   2021:
     location: Online
     when:
@@ -2977,6 +3065,9 @@ editions:
       - type: source
         url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2021
         label: Program committee
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -3293,6 +3384,11 @@ editions:
         - name: Jie Zhang
         - name: Zhigang Zhu
         - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 182
   2022:
     location: Online
     when:
@@ -3307,6 +3403,9 @@ editions:
       - type: source
         url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2022
         label: Program committee
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -3583,6 +3682,11 @@ editions:
         - name: Jie Zhang
         - name: Zhigang Zhu
         - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 204
   2023:
     location: Lisbon, Portugal
     when:
@@ -4347,6 +4451,9 @@ editions:
       - type: source
         url: https://visapp.scitevents.org/ProgramCommittee.aspx?y=2025
         label: Program committee
+      - type: source
+        url: https://visapp.scitevents.org/BooksPublishedScitepress.aspx
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -4706,6 +4813,11 @@ editions:
         - name: Zhigang Zhu
         - name: Svitlana Zinger
         - name: Ju Jia (Jeffrey) Zou
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the two computer vision proceedings volumes
+            count: 203
   2026:
     location: Marbella, Spain
     when:
@@ -4722,6 +4834,9 @@ editions:
         label: Program committee
       - type: cfp
         url: https://visapp.scitevents.org/CallForPapers.aspx?y=2026
+      - type: source
+        url: https://dblp.org/db/conf/visapp/index.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-10-22T23:59:00-12:00
@@ -5125,6 +5240,11 @@ editions:
         - name: Min-Ling Zhang
         - name: Jie Zhang
         - name: Zhigang Zhu
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 251
   2027:
     location: Valletta, Malta
     when:

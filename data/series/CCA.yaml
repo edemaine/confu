@@ -15,6 +15,9 @@ editions:
         url: https://cca-net.de/cca95/
       - type: cfp
         url: https://cca-net.de/cca95/cfp.html
+      - type: source
+        url: https://cca-net.de/cca95/proc.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 1995-08-04
@@ -24,6 +27,11 @@ editions:
         at: 1995-08-10
         tier: regular
         reference: https://cca-net.de/cca95/cfp.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed in the workshop report
+            count: 15
   1996:
     title: 2nd Workshop on Computability and Complexity in Analysis
     when:
@@ -33,6 +41,14 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca96/
+      - type: source
+        url: https://dblp.org/db/conf/cca/cca1996.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 12
   1997:
     title: Dagstuhl Seminar on Computability and Complexity in Analysis
     when:
@@ -45,6 +61,9 @@ editions:
       - type: source
         url: https://www.dagstuhl.de/9717
         label: Dagstuhl seminar record
+      - type: source
+        url: https://drops.dagstuhl.de/storage/15dagstuhl-seminar-reports/1997/DagSemRep.176/DagSemRep.176.pdf
+        label: Count source
     committees:
       organizing:
         - name: Ker-I Ko
@@ -53,6 +72,11 @@ editions:
           role: organizer
         - name: Klaus Weihrauch
           role: organizer
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks reported by the organizers
+            count: 33
   1998:
     title: 3rd Workshop on Computability and Complexity in Analysis
     when:
@@ -68,6 +92,11 @@ editions:
       - milestone: submission
         at: 1998-05-25
         reference: https://www.fi.muni.cz/mfcs98/prelim.pdf#page=2
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributions listed in the workshop report
+            count: 14
   1999:
     title: Dagstuhl Seminar on Computability and Complexity in Analysis
     when:
@@ -80,6 +109,9 @@ editions:
       - type: source
         url: https://www.dagstuhl.de/99461
         label: Dagstuhl seminar record
+      - type: source
+        url: https://drops.dagstuhl.de/storage/15dagstuhl-seminar-reports/1999/DagSemRep.259/DagSemRep.259.pdf#page=2
+        label: Count source
     committees:
       organizing:
         - name: Ker-I Ko
@@ -88,6 +120,11 @@ editions:
           role: organizer
         - name: Klaus Weihrauch
           role: organizer
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks reported by the organizers
+            count: 25
   2000:
     title: 4th Workshop on Computability and Complexity in Analysis
     deadlines:
@@ -113,6 +150,9 @@ editions:
         url: http://www.informatik.fernuni-hagen.de/cca/cca2000/
       - type: website
         url: https://cca-net.de/cca2000/
+      - type: source
+        url: https://dblp.org/db/conf/cca/cca2000.html
+        label: Count source
     committees:
       program:
         - name: Ker-I Ko
@@ -134,6 +174,11 @@ editions:
           affiliation: Cincinnati, USA
         - name: Jeff Zucker
           affiliation: McMaster, Canada
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 24
   2001:
     title: Dagstuhl Seminar on Computability and Complexity in Analysis
     when:
@@ -146,6 +191,9 @@ editions:
       - type: source
         url: https://www.dagstuhl.de/01461
         label: Dagstuhl seminar record
+      - type: source
+        url: https://drops.dagstuhl.de/storage/15dagstuhl-seminar-reports/2001/DagSemRep.327/DagSemRep.327.pdf#page=1
+        label: Count source
     committees:
       organizing:
         - name: Vasco Brattka
@@ -156,6 +204,11 @@ editions:
           role: organizer
         - name: Ning Zhong
           role: organizer
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks reported by the organizers
+            count: 39
   2002:
     title: 5th Workshop on Computability and Complexity in Analysis
     when:
@@ -167,6 +220,9 @@ editions:
         url: https://cca-net.de/cca2002/
       - type: cfp
         url: https://web.archive.org/web/20020219081841id_/http://www.informatik.fernuni-hagen.de/cca/cca2002/
+      - type: source
+        url: https://dblp.org/db/conf/cca/cca2002.html
+        label: Count source
     committees:
       program:
         - name: Peter Hertling
@@ -198,6 +254,11 @@ editions:
       - milestone: camera-ready
         at: 2002-06-16
         reference: https://web.archive.org/web/20020219081841id_/http://www.informatik.fernuni-hagen.de/cca/cca2002/
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 19
   2003:
     title: 1st International Conference on Computability and Complexity in Analysis
     when:
@@ -244,6 +305,11 @@ editions:
           affiliation: Kyoto Sangyo, Japan
         - name: Jeffery Zucker
           affiliation: Hamilton, Canada
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks listed by the organizers
+            count: 17
   2004:
     title: 6th International Workshop on Computability and Complexity in Analysis
     when:
@@ -253,6 +319,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2004/
+      - type: source
+        url: https://dblp.org/db/journals/entcs/entcs120.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2004-05-03
@@ -291,6 +360,11 @@ editions:
           affiliation: Cottbus, Germany
         - name: Ning Zhong
           affiliation: Cincinnati, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 19
   2005:
     title: 2nd International Conference on Computability and Complexity in Analysis
     when:
@@ -300,6 +374,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2005/
+      - type: source
+        url: https://dblp.org/db/conf/cca/cca2005.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2005-05-01
@@ -342,6 +419,11 @@ editions:
           affiliation: Cincinnati, USA
         - name: Martin Ziegler
           affiliation: Odense, Denmark
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 29
   2006:
     title: 3rd International Conference on Computability and Complexity in Analysis
     when:
@@ -351,6 +433,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2006/
+      - type: source
+        url: https://dblp.org/db/journals/entcs/entcs167.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2006-08-01
@@ -389,6 +474,11 @@ editions:
         - name: Klaus Weihrauch
           affiliation: Hagen, Germany
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 22
   2007:
     title: 4th International Conference on Computability and Complexity in Analysis
     deadlines:
@@ -416,6 +506,9 @@ editions:
         url: http://cca-net.de/cca2007/
       - type: website
         url: https://cca-net.de/cca2007/
+      - type: source
+        url: https://dblp.org/db/journals/entcs/entcs202.html
+        label: Count source
     relationships:
       - type: after
         series: CiE
@@ -455,6 +548,11 @@ editions:
         - name: Ning Zhong
           affiliation: Cincinnati, USA
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 28
   2008:
     title: 5th International Conference on Computability and Complexity in Analysis
     when:
@@ -464,6 +562,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2008/
+      - type: source
+        url: https://dblp.org/db/journals/entcs/entcs221.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2008-05-26
@@ -508,6 +609,11 @@ editions:
           affiliation: Cincinnati, USA
         - name: Martin Ziegler
           affiliation: Paderborn, Germany
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 25
   2009:
     title: 6th International Conference on Computability and Complexity in Analysis
     when:
@@ -517,6 +623,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2009/
+      - type: source
+        url: https://dblp.org/db/conf/cca/cca2009.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2009-05-18
@@ -554,6 +663,11 @@ editions:
           affiliation: Singapore
         - name: Xizhong Zheng
           affiliation: Glenside, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 30
   2010:
     title: 7th International Conference on Computability and Complexity in Analysis
     when:
@@ -565,6 +679,9 @@ editions:
         url: https://cca-net.de/cca2010/
       - type: proceedings
         url: https://arxiv.org/abs/1006.0551
+      - type: source
+        url: https://arxiv.org/html/1006.0551
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2010-03-15
@@ -610,6 +727,13 @@ editions:
           role: co-chair
         - name: Martin Ziegler
           affiliation: Darmstadt, Germany
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited presentations in the proceedings
+            count: 6
+          - label: Contributed abstracts in the proceedings
+            count: 14
   2011:
     title: 8th International Conference on Computability and Complexity in Analysis
     when:
@@ -619,6 +743,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2011/
+      - type: source
+        url: https://cca-net.de/cca2011/Abstracts.pdf#page=5
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2010-10-15
@@ -648,6 +775,11 @@ editions:
           affiliation: Edinburgh, UK
         - name: Frank Stephan
           affiliation: Singapore
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the joint conference booklet
+            count: 38
   2012:
     title: 9th International Conference on Computability and Complexity in Analysis
     when:
@@ -657,6 +789,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2012/
+      - type: source
+        url: https://cca-net.de/cca2012/booklet.pdf#page=2
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2012-04-01
@@ -686,6 +821,13 @@ editions:
           role: chair
         - name: Ning Zhong
           affiliation: Cincinnati, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed lectures in the program
+            count: 18
+          - label: Invited talks in the program
+            count: 7
   2013:
     title: 10th International Conference on Computability and Complexity in Analysis
     when:
@@ -695,6 +837,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2013/
+      - type: source
+        url: https://cca-net.de/cca2013/programme.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2013-04-01
@@ -732,6 +877,11 @@ editions:
         - name: Ning Zhong
           affiliation: Cincinnati, USA
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 31
   2014:
     title: 11th International Conference on Computability and Complexity in Analysis
     when:
@@ -741,6 +891,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2014/
+      - type: source
+        url: https://duracz.net/jan/publications/cca2014.pdf#page=3
+        label: Proceedings preface
     deadlines:
       - milestone: submission
         at: 2014-04-07
@@ -769,6 +922,12 @@ editions:
           affiliation: Trier, Germany
         - name: Daniel Roy
           affiliation: Cambridge, UK
+    counts:
+      submissions:
+        overall:
+          accepted: 23
+        notes:
+          - The proceedings preface reports 23 contributed works accepted by the program committee.
   2015:
     title: 12th International Conference on Computability and Complexity in Analysis
     when:
@@ -778,6 +937,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2015/
+      - type: source
+        url: https://www.kurims.kyoto-u.ac.jp/~kawamura/cca2015-local/cca2015proceedings.pdf#page=3
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2015-04-10
@@ -808,6 +970,11 @@ editions:
         - name: Martin Ziegler
           affiliation: Darmstadt, Germany
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Extended abstracts accepted for presentation
+            count: 22
   2016:
     title: 13th International Conference on Computability and Complexity in Analysis
     when:
@@ -845,6 +1012,11 @@ editions:
           affiliation: Dortmund, Germany
         - name: Ning Zhong
           affiliation: Cincinnati, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited speakers listed by the organizers
+            count: 5
   2017:
     title: 14th International Conference on Computability and Complexity in Analysis
     when:
@@ -886,6 +1058,11 @@ editions:
           affiliation: Singapore
         - name: Klaus Weihrauch
           affiliation: Hagen, Germany
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited speakers listed by the organizers
+            count: 6
   2018:
     title: 15th International Conference on Computability and Complexity in Analysis
     when:
@@ -895,6 +1072,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2018/
+      - type: source
+        url: https://cca-net.de/cca2018/CCA2018Abstracts.pdf#page=3
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2018-04-13
@@ -928,6 +1108,13 @@ editions:
         - name: Martin Ziegler
           affiliation: Daejeon, Republic of Korea
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited talks in the program
+            count: 8
+          - label: Contributed talks in the program
+            count: 24
   2019:
     title: 16th International Conference on Computability and Complexity in Analysis
     when:
@@ -937,6 +1124,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2019/
+      - type: source
+        url: https://cca-net.de/cca2019/Programme.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2019-03-13
@@ -971,6 +1161,11 @@ editions:
           affiliation: Saclay, France
         - name: Sebastiaan Terwijn
           affiliation: Nijmegen, The Netherlands
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks listed in the program
+            count: 13
   2020:
     title: 17th International Conference on Computability and Complexity in Analysis
     when:
@@ -1012,6 +1207,11 @@ editions:
           affiliation: Cincinnati, USA
     notes:
       - Originally planned for Bologna, Italy. Moved online.
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks in the program
+            count: 21
   2021:
     title: 18th International Conference on Computability and Complexity in Analysis
     when:
@@ -1021,6 +1221,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2021/
+      - type: source
+        url: https://cca-net.de/cca2021/abstracts/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2021-06-01
@@ -1051,6 +1254,11 @@ editions:
           affiliation: University Park, USA
         - name: Martin Ziegler
           affiliation: Daejeon, Republic of Korea
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentation abstracts posted by the organizers
+            count: 20
   2022:
     title: 19th International Conference on Computability and Complexity in Analysis
     when:
@@ -1060,6 +1268,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2022/
+      - type: source
+        url: https://cca-net.de/cca2022/abstracts/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2022-03-21
@@ -1090,6 +1301,11 @@ editions:
           affiliation: Ames, USA
         - name: Svetlana Selivanova
           affiliation: Daejeon, Republic of Korea
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentation abstracts posted by the organizers
+            count: 19
   2023:
     title: 20th International Conference on Computability and Complexity in Analysis
     when:
@@ -1099,6 +1315,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2023/
+      - type: source
+        url: https://cca-net.de/cca2023/abstracts/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2023-08-09
@@ -1128,6 +1347,11 @@ editions:
         - name: Xizhong Zheng
           affiliation: Glenside, USA
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentation abstracts posted by the organizers
+            count: 19
   2024:
     title: 21st International Conference on Computability and Complexity in Analysis
     when:
@@ -1137,6 +1361,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2024/
+      - type: source
+        url: https://cca-net.de/cca2024/abstracts/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2024-05-08
@@ -1163,6 +1390,11 @@ editions:
           affiliation: Kyoto, Japan
         - name: Ning Zhong
           affiliation: Cincinnati, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentation abstracts posted by the organizers
+            count: 17
   2025:
     title: 22nd International Conference on Computability and Complexity in Analysis
     when:
@@ -1172,6 +1404,9 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2025/
+      - type: source
+        url: https://cca-net.de/cca2025/abstracts/booklet.pdf#page=1
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-06-09
@@ -1201,6 +1436,13 @@ editions:
           affiliation: Sendai, Japan
         - name: Martin Ziegler
           affiliation: Daejeon, Republic of Korea
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited lecture abstracts
+            count: 4
+          - label: Contributed talk abstracts
+            count: 13
   2026:
     title: 23rd International Conference on Computability and Complexity in Analysis
     when:
@@ -1210,6 +1452,12 @@ editions:
     links:
       - type: website
         url: https://cca-net.de/cca2026/
+      - type: source
+        url: https://cca-net.de/cca2026/abstracts/CCA-2026-booklet.pdf#page=2
+        label: Count source
+      - type: source
+        url: https://cca-net.de/cca2026/abstracts/CCA-2026-booklet.pdf#page=3
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2026-05-01
@@ -1238,3 +1486,10 @@ editions:
           role: chair
         - name: Ning Zhong
           affiliation: Cincinnati, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited lecture abstracts
+            count: 6
+          - label: Contributed talk abstracts
+            count: 15

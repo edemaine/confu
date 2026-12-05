@@ -526,6 +526,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20160401000000/http://iass2016.jp/dates/dates_en.html
         label: Important dates
+      - type: source
+        url: https://tsys.jp/iass/2016/program/program.html
+        label: Count source
     notes:
       - "Symposium theme: Spatial Structures in the 21st Century."
     deadlines:
@@ -555,6 +558,13 @@ editions:
         at: 2016-07-31
         tier: early
         reference: https://web.archive.org/web/20160401000000/http://iass2016.jp/dates/dates_en.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributions listed in parallel technical sessions
+            count: 379
+          - label: Contributions listed in plenary sessions
+            count: 10
   2017:
     when:
       start: 2017-09-25
@@ -613,6 +623,9 @@ editions:
       - type: source
         url: http://congress.cimne.com/Formandforce2019/frontal/Dates.asp
         label: Important dates
+      - type: source
+        url: https://congress.cimne.com/formandforce2019/frontal/programprint.asp?t=todo
+        label: Count source
     notes:
       - "Symposium theme: IASS 60th Anniversary: Form and Force."
     committees:
@@ -647,6 +660,11 @@ editions:
         tier: regular
         label: Author registration
         reference: http://congress.cimne.com/Formandforce2019/frontal/Dates.asp
+    counts:
+      submissions:
+        breakdown:
+          - label: Unique paper abstracts linked in the joint congress program
+            count: 574
   2021:
     when:
       start: 2021-08-23
@@ -758,6 +776,9 @@ editions:
         label: IASS proceedings archive
       - type: cfp
         url: https://web.archive.org/web/20230401000000/https://www.iass2023.org.au/
+      - type: source
+        url: https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/edf1249e-d431-4a75-b7bd-fcaa136731c8/content#page=3
+        label: Count source
     notes:
       - "Symposium theme: Integration of Design and Fabrication."
     deadlines:
@@ -779,6 +800,11 @@ editions:
         at: 2023-04-30
         deliverable: paper
         reference: https://web.archive.org/web/20230401000000/https://www.iass2023.org.au/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the University of Melbourne proceedings copy
+            count: 246
   2024:
     when:
       start: 2024-08-26
@@ -798,6 +824,9 @@ editions:
       - type: source
         url: https://iass2024.org/web/index.php/scientific-committee/
         label: Scientific committee
+      - type: source
+        url: https://iass2024.org/web/wp-content/uploads/2024/08/IASS2024_Papers-Programme_FULL_V2.2.pdf
+        label: Count source
     notes:
       - "Symposium theme: Redefining the Art of Structural Design."
     deadlines:
@@ -990,6 +1019,11 @@ editions:
         - name: Russell Loveridge
           role: co-chair
           affiliation: NCCR DFAB
+    counts:
+      submissions:
+        breakdown:
+          - label: Unique paper identifiers listed in the symposium program
+            count: 405
   2025:
     when:
       start: 2025-10-27
@@ -1008,6 +1042,9 @@ editions:
         url: https://larepentina.arquitectura.unam.mx/uploads/files/IASS-2025-SYMPOSIUM-MEXICO-CITY-1.pdf
       - type: cfp
         url: https://easychair.org/cfp/IASS2025
+      - type: source
+        url: https://iass2025.unam.mx/wp-content/uploads/2025/10/Full-Day-by-Day-Program-IASS2025-231025.pdf#page=1
+        label: Count source
     notes:
       - "Symposium theme: The Living Past as a Source of Innovation."
       - Pre-conference workshops took place on October 26.
@@ -1134,6 +1171,11 @@ editions:
         - name: Juan Ignacio del Cueto Ruiz Funes
           role: co-chair
           affiliation: UNAM, Mexico
+    counts:
+      submissions:
+        breakdown:
+          - label: Distinct numbered presentations listed in the program
+            count: 235
   2026:
     when:
       start: 2026-09-14
