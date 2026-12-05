@@ -520,6 +520,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: website
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2014
+      - type: source
+        url: https://www.euro-online.org/ecco2014/fileadmin/w00blc/www/ecco-abstracts-a4.pdf#page=33
+        label: Count source
     relationships:
       - type: concurrent-with
         series: CO
@@ -555,6 +558,11 @@ editions:
         - name: Dolores Romero Morales
         - name: Vitaly Strusevich
         - name: Paolo Toth
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the joint conference booklet
+            count: 81
   2015:
     location: Catania, Italy
     title: Conference of the European Chapter on Combinatorial Optimization
@@ -563,6 +571,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: website
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2015
+      - type: source
+        url: https://recipp.ipp.pt/server/api/core/bitstreams/fb8324ca-1229-4259-9ed0-22662cb3bcf9/content
+        label: Count source
     when:
       start: 2015-05-28
       end: 2015-05-30
@@ -595,6 +606,11 @@ editions:
         - name: Alain Hertz
         - name: Silvano Martello
         - name: Paolo Toth
+    counts:
+      submissions:
+        breakdown:
+          - label: Scheduled presentations with an abstract reference in the program
+            count: 79
   2016:
     location: Budapest, Hungary
     title: Conference of the European Chapter on Combinatorial Optimization
@@ -675,6 +691,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: website
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2018
+      - type: source
+        url: https://ecco2018.euro-online.org/download/AbstractBooklet.pdf
+        label: Count source
     relationships:
       - type: concurrent-with
         series: CO
@@ -718,6 +737,11 @@ editions:
         - name: Vitaly Strusevich
         - name: Paolo Toth
         - name: Marino Widmer
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks reported by the joint conference organizers
+            count: 4
   2019:
     location: St. Julian’s, Malta
     when:
@@ -764,6 +788,13 @@ editions:
         - name: Vitaly Strusevich
         - name: Paolo Toth
         - name: Marino Widmer
+    counts:
+      submissions:
+        breakdown:
+          - label: Named contributed presentation slots in the detailed program
+            count: 62
+          - label: Plenary talks in the detailed program
+            count: 3
   2021:
     location: Online
     when:
@@ -777,6 +808,12 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: cfp
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2021
+      - type: source
+        url: https://ecco2021.euro-online.org/en/schedule.html
+        label: Count source
+      - type: source
+        url: https://ecco2021.euro-online.org/en/schedule/friday-june-11-2021.html
+        label: Count source
     notes:
       - The conference was organized by Universidad Rey Juan Carlos in Madrid and held online.
     deadlines:
@@ -801,6 +838,13 @@ editions:
           role: chair
         - name: Paolo Toth
         - name: Van-Dat Cung
+    counts:
+      submissions:
+        breakdown:
+          - label: Thursday presentations with abstracts linked in the program
+            count: 29
+          - label: Friday presentations with abstracts linked in the program
+            count: 35
   2022:
     location: Online
     when:
@@ -814,6 +858,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: cfp
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2022
+      - type: source
+        url: https://ecco2022.euro-online.org/abstract_book.pdf
+        label: Count source
     notes:
       - Organized online after the planned St. Petersburg meeting was moved.
     relationships:
@@ -842,6 +889,11 @@ editions:
           role: chair
         - name: Silvano Martello
         - name: Paolo Toth
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed abstracts in the joint conference booklet
+            count: 97
   2023:
     location: Chania, Greece
     when:
@@ -855,6 +907,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: website
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2023
+      - type: source
+        url: https://ecco2023.euro-online.org/ECCO_2023_BOOK_OF_ABSTRACTS.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2023-04-02
@@ -896,6 +951,13 @@ editions:
         - name: Nikolaos Matsatsinis
           role: chair
         - name: Paolo Toth
+    counts:
+      submissions:
+        breakdown:
+          - label: Oral presentations reported by the organizers
+            count: 68
+          - label: Plenary lectures reported by the organizers
+            count: 3
   2024:
     location: Ghent, Belgium
     when:
@@ -909,6 +971,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: cfp
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2024
+      - type: source
+        url: https://ecco2024.euro-online.org/files/ecco2024_final.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2024-04-18
@@ -949,6 +1014,13 @@ editions:
         - name: Paolo Toth
         - name: Tony Wauters
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in parallel sessions reported by the organizers
+            count: 44
+          - label: Plenary lectures reported by the organizers
+            count: 4
   2025:
     location: Marrakesh, Morocco
     when:
@@ -962,6 +1034,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: cfp
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2025
+      - type: source
+        url: https://ecco2025.sciencesconf.org/data/pages/Papers_abstracts_1.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-03-15
@@ -991,6 +1066,11 @@ editions:
           role: chair
         - name: Paolo Toth
         - name: Greet Vanden Berghe
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the conference booklet
+            count: 45
   2026:
     location: Lisbon, Portugal
     when:
@@ -1008,6 +1088,12 @@ editions:
       - type: source
         url: https://ecco2026.campus.ciencias.ulisboa.pt/node/2
         label: Registration deadlines
+      - type: source
+        url: https://ecco2026.campus.ciencias.ulisboa.pt/sites/ecco2026/files/2026-05/ECCO2026_BookAbstracts.pdf#page=10
+        label: Count source
+      - type: source
+        url: https://ecco2026.campus.ciencias.ulisboa.pt/sites/ecco2026/files/2026-05/ECCO2026_BookAbstracts.pdf#page=7
+        label: Count source
     relationships:
       - type: concurrent-with
         series: CO
@@ -1052,6 +1138,13 @@ editions:
         - name: Pedro Moura
         - name: Rodrigo Marques
         - name: Sofia Henriques
+    counts:
+      submissions:
+        breakdown:
+          - label: Numbered presentation abstracts in the joint conference booklet
+            count: 49
+          - label: Plenary talks in the joint conference booklet
+            count: 4
   2027:
     location: Edinburgh, Scotland, UK
     when:

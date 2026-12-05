@@ -128,6 +128,14 @@ editions:
         url: https://www-sop.inria.fr/mascotte/seminaires/JGA08/
       - type: website
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
+      - type: source
+        url: https://www-sop.inria.fr/mascotte/seminaires/JGA08/programme
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Titled presentations in the program
+            count: 21
   2009:
     location: Montpellier, France
     when:
@@ -141,6 +149,9 @@ editions:
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
       - type: cfp
         url: https://www.lirmm.fr/jga09/index_directory/Main/Dates.html
+      - type: source
+        url: https://www.lirmm.fr/jga09/index_directory/Main/Program.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2009-10-05
@@ -153,6 +164,11 @@ editions:
         at: 2009-10-19
         reference: https://www.lirmm.fr/jga09/index_directory/Main/Dates.html
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Titled presentations listed in the program
+            count: 28
   2010:
     location: Marseille, France
     title: 12th Journées Graphes et Algorithmes
@@ -257,6 +273,14 @@ editions:
         url: https://jga17.labri.fr/wiki/pmwiki.php
       - type: website
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
+      - type: source
+        url: https://jga17.labri.fr/wiki/ProgrammeJGA.pdf#page=4
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the conference booklet
+            count: 30
   2018:
     location: Grenoble, France
     title: 20th Journées Graphes et Algorithmes
@@ -268,6 +292,9 @@ editions:
       - type: website
         url: https://oc.g-scop.grenoble-inp.fr/conf/jga2018/Main/Comites.html
         label: Committees
+      - type: source
+        url: https://oc.g-scop.grenoble-inp.fr/conf/slides/booklet_JGA2018.pdf
+        label: Count source
     when:
       start: 2018-11-14
       end: 2018-11-16
@@ -308,6 +335,11 @@ editions:
         - name: Louis Esperet
         - name: Frédéric Maffray
         - name: Myriam Preissmann
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the conference booklet
+            count: 30
   2019:
     location: Brussels, Belgium
     title: 21st Journées Graphes et Algorithmes
@@ -330,6 +362,9 @@ editions:
         url: https://www-sop.inria.fr/coati/events/JGA2020/
       - type: website
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
+      - type: source
+        url: https://www-sop.inria.fr/coati/events/JGA2020/booklet.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2020-10-16
@@ -342,6 +377,11 @@ editions:
         at: 2020-11-10
         reference: https://www-sop.inria.fr/coati/events/JGA2020/
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the conference booklet
+            count: 40
   2021:
     location: Online
     when:
@@ -358,6 +398,9 @@ editions:
       - type: source
         url: https://jga2021.sciencesconf.org/index/closed.html?lang=fr
         label: Registration deadlines
+      - type: source
+        url: https://jga2021.sciencesconf.org/programe68f.html?lang=fr
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2021-10-15
@@ -367,6 +410,11 @@ editions:
         at: 2021-11-10
         tier: regular
         reference: https://jga2021.sciencesconf.org/index/closed.html?lang=fr
+    counts:
+      submissions:
+        breakdown:
+          - label: Individual presentations listed under sessions in the program
+            count: 37
   2022:
     location: Paris, France
     when:
@@ -378,6 +426,9 @@ editions:
         url: https://jga2022.sciencesconf.org/
       - type: website
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
+      - type: source
+        url: https://jga2022.sciencesconf.org/programe68f.html?lang=fr
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2022-10-07
@@ -387,6 +438,11 @@ editions:
         at: 2022-10-24
         reference: https://jga2022.sciencesconf.org/
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Individual presentations listed under sessions in the program
+            count: 46
   2023:
     location: Villeurbanne, France
     when:
@@ -398,6 +454,9 @@ editions:
         url: https://jga2023.sciencesconf.org/
       - type: website
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
+      - type: source
+        url: https://jga2023.sciencesconf.org/data/pages/Booklet.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2023-09-19
@@ -410,6 +469,11 @@ editions:
         at: 2023-10-20
         reference: https://jga2023.sciencesconf.org/
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the conference booklet
+            count: 47
   2024:
     location: Dijon, France
     when:
@@ -423,6 +487,9 @@ editions:
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
       - type: website
         url: https://jga2024.sciencesconf.org/resource/page/id/2
+      - type: source
+        url: https://jga2024.sciencesconf.org/program
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2024-09-29
@@ -457,6 +524,11 @@ editions:
         - name: Olivier Togni
         - name: Yann Vaxès
         - name: Mathilde Vernet
+    counts:
+      submissions:
+        breakdown:
+          - label: Individual presentations listed under sessions in the program
+            count: 53
   2025:
     location: Paris, France
     when:
@@ -470,6 +542,9 @@ editions:
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
       - type: website
         url: https://www.irif.fr/~jga2025/committee.html
+      - type: source
+        url: https://www.irif.fr/~jga2025/program.html
+        label: Count source
     committees:
       program:
         - name: Pierre Aboulker
@@ -488,6 +563,11 @@ editions:
         - name: Cléophée Robin
         - name: Ioan Todinca
         - name: Olivier Togni
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talk abstracts linked in the conference program
+            count: 50
   2026:
     location: Clermont-Ferrand, France
     when:
@@ -528,3 +608,8 @@ editions:
         - name: Ioan Todinca
         - name: Nicolas Trotignon
         - name: Alexandre Vigny
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the conference booklet
+            count: 61

@@ -23,6 +23,9 @@ editions:
       - type: source
         url: https://cdn.aaai.org/ISMB/1993/ISMB93-000.pdf
         label: Proceedings preface
+      - type: source
+        url: https://dblp.org/db/conf/ismb/ismb1993.html
+        label: Count source
     when:
       start: 1993-07-06
       end: 1993-07-09
@@ -41,6 +44,11 @@ editions:
         at: 1993-06-01
         tier: early
         reference: https://groups.google.com/g/comp.ai/c/plWzqPQqkwo
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 52
   1994:
     when:
       start: 1994-08-14
@@ -56,10 +64,16 @@ editions:
       - type: source
         url: https://cdn.aaai.org/ISMB/1994/ISMB94-000.pdf
         label: Proceedings preface
+      - type: source
+        url: https://dblp.org/db/conf/ismb/ismb1994.html
+        label: Count source
     counts:
       submissions:
         overall:
           submitted: 86
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 47
   1995:
     when:
       start: 1995-07-16
@@ -75,10 +89,16 @@ editions:
       - type: source
         url: https://cdn.aaai.org/ISMB/1995/ISMB95-000.pdf
         label: Proceedings preface
+      - type: source
+        url: https://dblp.org/db/conf/ismb/ismb1995.html
+        label: Count source
     counts:
       submissions:
         overall:
           submitted: 88
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 48
   1996:
     when:
       start: 1996-06-12
@@ -330,6 +350,14 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://dblp.org/db/conf/ismb/ismb2001.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 39
   2002:
     when:
       start: 2002-08-03
@@ -342,6 +370,14 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://dblp.org/db/conf/ismb/ismb2002.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 43
   2003:
     when:
       start: 2003-06-29
@@ -354,6 +390,14 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://dblp.org/db/conf/ismb/ismb2003.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 48
   2004:
     when:
       start: 2004-07-31
@@ -368,6 +412,14 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://dblp.org/db/conf/ismb/ismb2004.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 51
   2005:
     when:
       start: 2005-06-25
@@ -380,6 +432,14 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://dblp.org/db/conf/ismb/ismb2005.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 58
   2006:
     when:
       start: 2006-08-06
@@ -393,6 +453,9 @@ editions:
         url: https://ismb2006.cbi.cnptia.embrapa.br/paper_call.html
       - type: cfp
         url: https://ismb2006.cbi.cnptia.embrapa.br/poster_guide_sched.html
+      - type: source
+        url: https://dblp.org/db/conf/ismb/ismb2006.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2006-03-01
@@ -423,6 +486,11 @@ editions:
         deliverable: poster
         label: Late posters
         reference: https://ismb2006.cbi.cnptia.embrapa.br/poster_guide_sched.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Authored entries indexed in the proceedings bibliography
+            count: 68
   2007:
     when:
       start: 2007-07-21
@@ -434,6 +502,14 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://doi.org/10.1093/bioinformatics/btm285
+        label: Paper statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 417
+          accepted: 66
   2008:
     when:
       start: 2008-07-19
@@ -443,6 +519,16 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://academic.oup.com/bioinformatics/article/24/13/i1/237412
+        label: Paper statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 287
+          accepted: 49
+        notes:
+          - One accepted paper was withdrawn during production.
   2009:
     when:
       start: 2009-06-27
@@ -454,6 +540,16 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://doi.org/10.1093/bioinformatics/btp234
+        label: Paper statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 242
+          accepted: 46
+        notes:
+          - The 46 acceptances were conditional on revision.
   2010:
     when:
       start: 2010-07-09
@@ -463,6 +559,14 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://doi.org/10.1093/bioinformatics/btq238
+        label: Paper statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 235
+          accepted: 48
   2011:
     when:
       start: 2011-07-15
@@ -474,6 +578,14 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3293364/
+        label: Paper statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 258
+          accepted: 48
   2012:
     when:
       start: 2012-07-13
@@ -514,6 +626,9 @@ editions:
         url: https://www.iscb.org/about-iscb/society-communications/announcements/2012-dec15-ismb-eccb-2013-call-for-proceedings-deadlinejan07-2013
       - type: cfp
         url: https://www.iscb.org/about-iscb/society-communications/announcements/2012-oct17-ismbeccb2013-call-special-sessions-proceedings-tech-track
+      - type: source
+        url: https://doi.org/10.1093/bioinformatics/btt282
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2013-01-07
@@ -529,6 +644,11 @@ editions:
         deliverable: proposal
         label: Technology track
         reference: https://www.iscb.org/about-iscb/society-communications/announcements/2012-oct17-ismbeccb2013-call-special-sessions-proceedings-tech-track
+    counts:
+      submissions:
+        overall:
+          submitted: 233
+          accepted: 40
   2014:
     when:
       start: 2014-07-11
@@ -540,11 +660,19 @@ editions:
         label: ISCB conference history
       - type: cfp
         url: https://www.iscb.org/about-iscb/society-communications/announcements/2014-jan10-final-call-proceedings-submissions-ismb2014
+      - type: source
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4058912/
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2014-01-10
         deliverable: paper
         reference: https://www.iscb.org/about-iscb/society-communications/announcements/2014-jan10-final-call-proceedings-submissions-ismb2014
+    counts:
+      submissions:
+        overall:
+          submitted: 191
+          accepted: 37
   2015:
     when:
       start: 2015-07-10
@@ -556,6 +684,14 @@ editions:
       - type: source
         url: https://www.iscb.org/conferences-events/about-ismb
         label: ISCB conference history
+      - type: source
+        url: https://doi.org/10.1093/bioinformatics/btv303
+        label: Paper statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 241
+          accepted: 42
   2016:
     when:
       start: 2016-07-08
@@ -572,6 +708,9 @@ editions:
       - type: source
         url: https://www.iscb.org/ismb2016/key-dates
         label: Key dates
+      - type: source
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4908371/
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2016-01-15
@@ -629,6 +768,11 @@ editions:
         at: 2016-04-25
         label: Late-breaking results
         reference: https://www.iscb.org/ismb2016/key-dates
+    counts:
+      submissions:
+        overall:
+          submitted: 188
+          accepted: 42
   2017:
     when:
       start: 2017-07-21
@@ -647,6 +791,9 @@ editions:
       - type: source
         url: https://www.iscb.org/ismbeccb2017/key-dates
         label: Key dates
+      - type: source
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5870677/
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2017-01-26
@@ -686,6 +833,11 @@ editions:
         deliverable: poster
         label: Late posters
         reference: https://www.iscb.org/ismbeccb2017/key-dates
+    counts:
+      submissions:
+        overall:
+          submitted: 279
+          accepted: 45
   2018:
     when:
       start: 2018-07-06
@@ -828,6 +980,9 @@ editions:
       - type: source
         url: https://www.iscb.org/ismbeccb2019/organizers/conference-chairs
         label: Conference chairs
+      - type: source
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6612803/
+        label: Paper statistics
     deadlines:
       - milestone: submission
         at: 2019-01-28
@@ -954,6 +1109,13 @@ editions:
         - name: Torsten Schwede
           role: co-chair
           affiliation: University of Basel and SIB Swiss Institute of Bioinformatics
+    counts:
+      submissions:
+        overall:
+          submitted: 366
+          accepted: 69
+        notes:
+          - The editors reported that 363 submissions were sent for review.
   2020:
     when:
       start: 2020-07-13
@@ -976,6 +1138,9 @@ editions:
       - type: source
         url: https://www.iscb.org/ismb2020/organizers/conference-chairs
         label: Conference chairs
+      - type: source
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7355308/
+        label: Paper statistics
     notes:
       - The organizers moved the scheduled Montréal meeting online.
     deadlines:
@@ -1101,6 +1266,11 @@ editions:
         - name: Shoshana Wodak
           role: co-chair
           affiliation: VIB-VUB Center for Structural Biology
+    counts:
+      submissions:
+        overall:
+          submitted: 329
+          accepted: 65
   2021:
     when:
       start: 2021-07-25

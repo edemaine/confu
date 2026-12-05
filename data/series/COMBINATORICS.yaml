@@ -13,7 +13,15 @@ editions:
       - type: website
         url: https://combinatorics2022.unibs.it/Previous/
         label: Conference archive
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9780080871899_A23529111/preview-9780080871899_A23529111.pdf#page=6
+        label: Count source
     title: Combinatorics 1981
+    counts:
+      submissions:
+        breakdown:
+          - label: Articles reported in the proceedings preface
+            count: 76
   1982:
     location: La Mendola, Italy
     when:
@@ -152,12 +160,25 @@ editions:
       - type: source
         url: https://web.archive.org/web/20060505070152/http://www.dma.unina.it/~combinatorics2006/ades.html
         label: Registration deadlines
+      - type: source
+        url: https://www.dma.unina.it/~combinatorics2006/listoftalks.pdf#page=2
+        label: Count source
+      - type: source
+        url: https://www.dma.unina.it/~combinatorics2006/listoftalks.pdf#page=3
+        label: Count source
     title: Combinatorics 2006
     deadlines:
       - milestone: registration
         at: 2006-03-31
         tier: early
         reference: https://web.archive.org/web/20060505070152/http://www.dma.unina.it/~combinatorics2006/ades.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited lectures in the official talk list
+            count: 18
+          - label: Contributed talks in the official talk list
+            count: 99
   2008:
     location: Costermano, Italy
     when:
@@ -171,6 +192,9 @@ editions:
         label: Conference archive
       - type: cfp
         url: https://luca-giuzzi.unibs.it/combinatorics08/register/
+      - type: source
+        url: https://luca-giuzzi.unibs.it/combinatorics08/talks/
+        label: Count source
     title: Combinatorics 2008
     deadlines:
       - milestone: registration
@@ -185,6 +209,11 @@ editions:
         at: 2008-06-01
         tier: regular
         reference: https://luca-giuzzi.unibs.it/combinatorics08/register/
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk titles in the organizers’ accepted-talk list
+            count: 122
   2010:
     location: Verbania, Italy
     when:
@@ -208,6 +237,9 @@ editions:
         label: Conference archive
       - type: cfp
         url: https://web.archive.org/web/20130228093806/http://combinatorics.dmi.unipg.it/
+      - type: source
+        url: https://doi.org/10.1016/j.endm.2013.05.001
+        label: Count source
     title: Combinatorics 2012
     deadlines:
       - milestone: submission
@@ -215,6 +247,11 @@ editions:
         deliverable: abstract
         label: Proceedings abstract
         reference: https://web.archive.org/web/20130228093806/http://combinatorics.dmi.unipg.it/
+    counts:
+      submissions:
+        breakdown:
+          - label: Extended abstracts in the proceedings
+            count: 66
   2014:
     location: Gaeta, Italy
     when:
@@ -260,6 +297,9 @@ editions:
       - type: website
         url: https://combinatorics2022.unibs.it/
         label: Conference website
+      - type: source
+        url: https://combinatorics2022.unibs.it/Talks/booklet.pdf
+        label: Count source
     title: Combinatorics 2022
     deadlines:
       - milestone: submission
@@ -277,6 +317,11 @@ editions:
         reference: https://combinatorics2022.unibs.it/
     notes:
       - The 2020 conference was postponed to 2022.
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the conference booklet
+            count: 121
   2024:
     location: Carovigno, Italy
     when:
@@ -287,6 +332,9 @@ editions:
         url: https://sites.google.com/view/combinatorics2024/
       - type: cfp
         url: https://sites.google.com/view/combinatorics2024/registration-news
+      - type: source
+        url: https://drive.usercontent.google.com/download?export=download&id=1b7oJGrNdly0cuEybtC7C4XtDQWdIPpta
+        label: Count source
     title: Combinatorics 2024
     committees:
       program:
@@ -310,6 +358,11 @@ editions:
         at: 2024-05-07
         tier: late
         reference: https://sites.google.com/view/combinatorics2024/registration-news
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the conference booklet
+            count: 141
   2026:
     location: Naples, Italy
     when:
@@ -324,6 +377,9 @@ editions:
       - type: website
         url: https://www.combinatorics2026.unina.it/committees.html
         label: Committees
+      - type: source
+        url: https://www.combinatorics2026.unina.it/Parallel%20Sessions%20COMBINATORICS2026%2029-05.pdf
+        label: Count source
     title: Combinatorics 2026
     deadlines:
       - milestone: submission
@@ -366,3 +422,8 @@ editions:
         - name: Paolo Santonastaso
         - name: Alessia Vallefuoco
         - name: Giuseppe Zampella
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talk slots in the parallel-session program
+            count: 154

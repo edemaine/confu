@@ -209,6 +209,9 @@ editions:
         label: Conference dates
       - type: cfp
         url: https://people.rit.edu/~cvlsma/MCCCC/18/welcome18.html
+      - type: source
+        url: https://people.rit.edu/~cvlsma/MCCCC/18/schedule.html
+        label: Count source
     title: 18th Midwestern Conference on Combinatorics and Combinatorial Computing
     when:
       start: 2004-10-28
@@ -218,6 +221,13 @@ editions:
         at: 2004-10-15
         deliverable: abstract
         reference: https://people.rit.edu/~cvlsma/MCCCC/18/welcome18.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed presentation slots in the program
+            count: 50
+          - label: Invited presentation slots in the program
+            count: 6
   2005:
     location: Rochester, New York, USA
     links:
@@ -229,10 +239,20 @@ editions:
       - type: website
         url: https://dwest.web.illinois.edu/oldmeet/meetlist5.html
         label: Conference dates
+      - type: source
+        url: https://people.rit.edu/~cvlsma/MCCCC/19/schedule.html
+        label: Count source
     title: 19th Midwestern Conference on Combinatorics and Combinatorial Computing
     when:
       start: 2005-10-07
       end: 2005-10-09
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed presentation slots in the program
+            count: 47
+          - label: Invited presentation slots in the program
+            count: 6
   2006:
     location: Wichita, Kansas, USA
     links:
@@ -274,7 +294,15 @@ editions:
       - type: website
         url: https://mcccc.sites.unlv.edu/
         label: Conference archive
+      - type: source
+        url: https://mcccc.sites.unlv.edu/22/abstracts.html
+        label: Count source
     title: 22nd Midwestern Conference on Combinatorics and Combinatorial Computing
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentation abstracts listed by the organizers
+            count: 61
   2009:
     location: Rochester, New York, USA
     links:
@@ -385,7 +413,15 @@ editions:
       - type: website
         url: https://mcccc.sites.unlv.edu/
         label: Conference archive
+      - type: source
+        url: https://mcccc.sites.unlv.edu/28/abstracts.html
+        label: Count source
     title: 28th Midwestern Conference on Combinatorics and Combinatorial Computing
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentation abstracts listed by the organizers
+            count: 73
   2015:
     location: Charleston, South Carolina, USA
     links:
@@ -536,6 +572,9 @@ editions:
       - type: website
         url: https://pages.mtu.edu/~kreher/ABOUTME/BICA/MCCCC34-report.pdf
         label: Conference report
+      - type: source
+        url: https://pages.mtu.edu/~kreher/ABOUTME/BICA/MCCCC34-report.pdf#page=2
+        label: Count source
     title: 34th Midwestern Conference on Combinatorics and Combinatorial Computing
     deadlines:
       - milestone: submission
@@ -553,6 +592,12 @@ editions:
     counts:
       registrations:
         total: 96
+      submissions:
+        breakdown:
+          - label: Contributed talks reported by the organizers
+            count: 48
+          - label: Invited speakers reported by the organizers
+            count: 6
     notes:
       - The program included 48 contributed talks and six invited talks.
   2024:
@@ -579,6 +624,11 @@ editions:
         at: 2024-10-11
         tier: early
         reference: https://sites.google.com/d.umn.edu/mcccc35
+    counts:
+      submissions:
+        breakdown:
+          - label: Scheduled talks listed in the abstract collection
+            count: 26
   2026:
     location: Rochester, New York, USA
     when:
@@ -590,6 +640,9 @@ editions:
       - type: website
         url: https://mcccc.sites.unlv.edu/
         label: Conference archive
+      - type: source
+        url: https://people.rit.edu/axasma/36MCCCC/participants.html
+        label: Count source
     title: 36th Midwestern Conference on Combinatorics and Combinatorial Computing
     deadlines:
       - milestone: submission
@@ -603,3 +656,8 @@ editions:
         - name: Bonnie Jacob
         - name: Shahla Nasserasr
         - name: Brendan Rooney
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts linked in the participant list
+            count: 25

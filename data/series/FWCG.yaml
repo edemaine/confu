@@ -481,12 +481,20 @@ editions:
     links:
       - type: website
         url: https://legacy.slmath.org/workshops/249
+      - type: source
+        url: https://legacy.slmath.org/workshops/249/schedules
+        label: Count source
     committees:
       organizing:
         - name: Pankaj Agarwal
         - name: Herbert Edelsbrunner
         - name: Micha Sharir
         - name: Emo Welzl
+    counts:
+      submissions:
+        breakdown:
+          - label: Research presentations in the workshop schedule
+            count: 27
   2004:
     title: 14th Annual Fall Workshop on Computational Geometry
     deadlines:
@@ -626,6 +634,9 @@ editions:
       submissions:
         notes:
           - The electronic proceedings contain 38 abstracts.
+        breakdown:
+          - label: Abstracts in the electronic proceedings
+            count: 39
   2007:
     title: 17th Annual Fall Workshop on Computational Geometry
     deadlines:
@@ -712,6 +723,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://cs.rpi.edu/fwcg2008/important_dates.html
+      - type: source
+        url: https://cs.rpi.edu/fwcg2008/accepted_abstracts.html
+        label: Count source
     committees:
       program:
         - name: W. Randolph Franklin
@@ -741,6 +755,11 @@ editions:
           affiliation: RPI
         - name: Robin Flatland
           affiliation: Siena
+    counts:
+      submissions:
+        breakdown:
+          - label: Accepted talk abstracts listed by the organizers
+            count: 31
   2009:
     title: 19th Annual Fall Workshop on Computational Geometry
     deadlines:
