@@ -26,6 +26,11 @@ editions:
     when:
       start: 1997-04-06
       end: 1997-04-10
+    counts:
+      submissions:
+        breakdown:
+          - label: Speaking slots with presenters named in the program
+            count: 16
   1999:
     location: Florence, Italy
     when:
@@ -39,6 +44,11 @@ editions:
         url: https://pure.uvt.nl/ws/portalfiles/portal/1251977/call_ICCA_newsletter_vol_21_no_4.pdf
       - type: website
         url: https://boardgamestudies.site/wp-content/uploads/2026/05/1999-BGSC-Florence-abstracts.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: Distinct presentation titles represented in the abstract collection
+            count: 15
   2001:
     location: Fribourg, Switzerland
     title: 4th Board Game Studies Colloquium
@@ -136,6 +146,9 @@ editions:
       - type: website
         url: https://ludicum.org/en/bgsc-xi-lisbon-2008/
         label: Host archive
+      - type: source
+        url: https://ludicum.org/wp-content/uploads/2024/02/bgs08-abstracts.pdf#page=18
+        label: Count source
     committees:
       program:
         - name: Alex de Voogt
@@ -151,6 +164,11 @@ editions:
         - name: Luís Saraiva
         - name: Marta C. Lourenço
     title: 11th Board Game Studies Colloquium
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentation abstracts in the colloquium booklet
+            count: 39
   2009:
     location: Jerusalem, Israel
     title: 12th Board Game Studies Colloquium
@@ -174,9 +192,17 @@ editions:
         url: https://ludicum.org/en/bgsc/
       - type: website
         url: https://boardgamestudies.jeuxsoc.fr/index-fr.php
+      - type: source
+        url: https://boardgameblog.wordpress.com/2010/02/05/programme-of-board-game-studies-xiiith-colloquium/
+        label: Count source
     when:
       start: 2010-04-14
       end: 2010-04-17
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentation titles listed in the circulated program excerpt
+            count: 38
   2011:
     location: Bruges, Belgium
     title: 14th Board Game Studies Colloquium
@@ -187,9 +213,17 @@ editions:
         url: https://ludicum.org/en/bgsc/
       - type: website
         url: https://static1.squarespace.com/static/67e5af988387dd1d93802b38/t/67e89bcebe874132bccc195a/1743297487088/ITRA_2011_Summer.pdf#page=12
+      - type: source
+        url: https://ludicum.org/wp-content/uploads/2024/02/Papers-BGS-Brugge-XIV.pdf
+        label: Count source
     when:
       start: 2011-05-04
       end: 2011-05-07
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentation abstracts in the colloquium collection
+            count: 19
   2012:
     location: Munich, Germany
     title: 15th Board Game Studies Colloquium
@@ -227,9 +261,17 @@ editions:
         url: https://ludicum.org/en/bgsc/
       - type: website
         url: https://ucs.academia.edu/eddieduggan
+      - type: source
+        url: https://www.giochidelloca.it/storia/lisbona_16.pdf#page=3
+        label: Count source
     when:
       start: 2014-05-21
       end: 2014-05-24
+    counts:
+      submissions:
+        breakdown:
+          - label: Articles listed in the colloquium proceedings
+            count: 8
   2015:
     location: La Tour-de-Peilz, Switzerland
     title: 18th Board Game Studies Colloquium
@@ -252,6 +294,11 @@ editions:
     when:
       start: 2016-04-12
       end: 2016-04-16
+    counts:
+      submissions:
+        breakdown:
+          - label: Titled presentations listed in the program
+            count: 35
   2017:
     location: Copenhagen, Denmark
     title: 20th Board Game Studies Colloquium
@@ -319,9 +366,17 @@ editions:
         url: https://ludicum.org/en/bgsc/
       - type: website
         url: https://www.helloephesus.com/news/board-game-studies-colloquium-ephesus/
+      - type: source
+        url: https://www.scribd.com/document/638669570/25th-Board-Game-Studies-Colloquium-2023
+        label: Count source
     when:
       start: 2023-04-11
       end: 2023-04-14
+    counts:
+      submissions:
+        breakdown:
+          - label: Titled presentations listed in the eight technical sessions
+            count: 28
   2024:
     location: Tampere, Finland
     title: 26th Board Game Studies Colloquium
@@ -357,6 +412,9 @@ editions:
         url: https://boardgamestudies.jimdofree.com/
       - type: cfp
         url: https://boardgamestudies.jimdofree.com/call-for-papers/
+      - type: source
+        url: https://boardgamestudies.jimdofree.com/program/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-01-12
@@ -373,6 +431,11 @@ editions:
         at: 2025-04-01
         tier: regular
         reference: https://boardgamestudies.jimdofree.com/call-for-papers/
+    counts:
+      submissions:
+        breakdown:
+          - label: Titled presentations listed in the program
+            count: 45
   2026:
     location: Alicante, Spain
     when:

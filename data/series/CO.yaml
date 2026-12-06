@@ -177,6 +177,9 @@ editions:
         url: https://warwick.ac.uk/fac/cross_fac/dimap/
       - type: website
         url: https://ecco2026.campus.ciencias.ulisboa.pt/
+      - type: source
+        url: https://warwick.ac.uk/fac/soc/wbs/conf/co/co2008/program/accepted/
+        label: Count source
     plenary:
       - name: Moshe Dror
         affiliation: University of Arizona, USA
@@ -184,6 +187,11 @@ editions:
         affiliation: Lancaster University, UK
       - name: Rolf Möhring
         affiliation: Technische Universität Berlin, Germany
+    counts:
+      submissions:
+        breakdown:
+          - label: Accepted presentations listed by the organizers
+            count: 71
   2010:
     location: Málaga, Spain
     title: ECCO–CO 2010 Joint Conference on Combinatorial Optimization
@@ -242,6 +250,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: website
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2014
+      - type: source
+        url: https://www.euro-online.org/ecco2014/fileadmin/w00blc/www/ecco-abstracts-a4.pdf#page=33
+        label: Count source
     when:
       start: 2014-05-01
       end: 2014-05-03
@@ -273,6 +284,11 @@ editions:
         - name: Dolores Romero Morales
         - name: Vitaly Strusevich
         - name: Paolo Toth
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the joint conference booklet
+            count: 81
   2016:
     location: Canterbury, England, UK
     when:
@@ -298,6 +314,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: website
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2018
+      - type: source
+        url: https://ecco2018.euro-online.org/download/AbstractBooklet.pdf
+        label: Count source
     when:
       start: 2018-06-14
       end: 2018-06-16
@@ -337,6 +356,11 @@ editions:
         - name: Vitaly Strusevich
         - name: Paolo Toth
         - name: Marino Widmer
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks reported by the joint conference organizers
+            count: 4
   2022:
     location: Online
     when:
@@ -350,6 +374,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: cfp
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2022
+      - type: source
+        url: https://ecco2022.euro-online.org/abstract_book.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2022-04-30
@@ -372,6 +399,11 @@ editions:
           role: chair
         - name: Silvano Martello
         - name: Paolo Toth
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed abstracts in the joint conference booklet
+            count: 97
   2024:
     location: Southampton, England, UK
     links:
@@ -424,6 +456,12 @@ editions:
       - type: website
         url: https://ecco2026.campus.ciencias.ulisboa.pt/node/1
         label: Committees
+      - type: source
+        url: https://ecco2026.campus.ciencias.ulisboa.pt/sites/ecco2026/files/2026-05/ECCO2026_BookAbstracts.pdf#page=10
+        label: Count source
+      - type: source
+        url: https://ecco2026.campus.ciencias.ulisboa.pt/sites/ecco2026/files/2026-05/ECCO2026_BookAbstracts.pdf#page=7
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2026-03-28
@@ -456,3 +494,10 @@ editions:
         - name: Pedro Moura
         - name: Rodrigo Marques
         - name: Sofia Henriques
+    counts:
+      submissions:
+        breakdown:
+          - label: Numbered presentation abstracts in the joint conference booklet
+            count: 49
+          - label: Plenary talks in the joint conference booklet
+            count: 4

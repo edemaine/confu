@@ -142,6 +142,11 @@ editions:
     when:
       start: 2012-03-28
       end: 2012-04-01
+    counts:
+      submissions:
+        breakdown:
+          - label: Gift exchange abstracts submitted, as reported by the organizers
+            count: 131
   2014:
     title: Gathering 4 Gardner 11
     location: Atlanta, Georgia, USA
@@ -154,9 +159,17 @@ editions:
       - type: source
         url: https://www.gathering4gardner.org/?page_id=325
         label: Gift Exchange book
+      - type: source
+        url: https://www.gathering4gardner.org/g4g11-exchange-book/
+        label: Count source
     when:
       start: 2014-03-20
       end: 2014-03-23
+    counts:
+      submissions:
+        breakdown:
+          - label: Individual resources linked in the gift exchange collection
+            count: 101
   2016:
     title: Gathering 4 Gardner 12
     when:
@@ -175,6 +188,14 @@ editions:
       - type: source
         url: https://www.gathering4gardner.org/?page_id=370
         label: Gift Exchange book
+      - type: source
+        url: https://www.gathering4gardner.org/g4g12-exchange-book/
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Individual resources linked in the gift exchange collection
+            count: 85
   2018:
     title: Gathering 4 Gardner 13
     location: Atlanta, Georgia, USA
@@ -190,9 +211,17 @@ editions:
       - type: source
         url: https://www.gathering4gardner.org/?page_id=3154
         label: Gift Exchange book
+      - type: source
+        url: https://www.gathering4gardner.org/g4g13-exchange-book/
+        label: Count source
     when:
       start: 2018-04-11
       end: 2018-04-15
+    counts:
+      submissions:
+        breakdown:
+          - label: Individual resources linked in the gift exchange collection
+            count: 79
   2022:
     title: Gathering 4 Gardner 14
     location: Atlanta, Georgia, USA
@@ -208,11 +237,21 @@ editions:
       - type: source
         url: https://www.gathering4gardner.org/g4g14-exchange-book/
         label: Gift Exchange book
+      - type: source
+        url: https://www.gathering4gardner.org/g4g14gift/G4G14-EventProgram.pdf#page=3
+        label: Count source
     when:
       start: 2022-04-06
       end: 2022-04-10
     notes:
       - Originally planned for 2020 and rescheduled to 2022.
+    counts:
+      submissions:
+        breakdown:
+          - label: Timed talks in the presentation schedule
+            count: 99
+          - label: Individual resources linked in the gift exchange collection
+            count: 67
   2024:
     title: Gathering 4 Gardner 15
     when:
@@ -228,11 +267,21 @@ editions:
       - type: source
         url: https://www.gathering4gardner.org/g4g15-exchange-book/
         label: Gift Exchange book
+      - type: source
+        url: https://www.gathering4gardner.org/g4g15-program.pdf#page=3
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2023-11-21
         reference: https://www.gathering4gardner.org/g4g15-info/
         tier: early
+    counts:
+      submissions:
+        breakdown:
+          - label: Timed talks in the presentation schedule
+            count: 109
+          - label: Individual resources linked in the gift exchange collection
+            count: 65
   2026:
     title: Gathering 4 Gardner 16
     when:
@@ -248,6 +297,16 @@ editions:
       - type: source
         url: https://www.gathering4gardner.org/g4g16-exchange-book/
         label: Gift Exchange book
+      - type: source
+        url: https://www.gathering4gardner.org/g4g16-program.pdf#page=3
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Timed talks in the presentation schedule
+            count: 127
+          - label: Individual resources linked in the gift exchange collection
+            count: 64
   2028:
     title: Gathering 4 Gardner 17
     when:

@@ -41,6 +41,11 @@ editions:
       - milestone: registration
         at: 2001-07-23
         tier: early
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited presentations in the program
+            count: 8
   2002:
     title: ALGO 2002
     when:
@@ -122,12 +127,19 @@ editions:
         label: Series archive
       - type: website
         url: https://algo06.inf.ethz.ch/
+      - type: source
+        url: https://algo06.inf.ethz.ch/program
+        label: Count source
     counts:
       registrations:
         byAudience:
           invited: 12
           student: 128
           full: 168
+      submissions:
+        breakdown:
+          - label: Plenary talks in the program
+            count: 7
     plenary:
       - name: László Lovász
       - name: Kurt Mehlhorn
@@ -321,10 +333,18 @@ editions:
         label: Registration
       - type: website
         url: https://algo2013.inria.fr/
+      - type: source
+        url: https://algo2013.inria.fr/schedule.shtml
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2013-07-29
         tier: early
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote talks listed across the colocated events
+            count: 7
   2014:
     title: ALGO 2014
     when:
@@ -377,6 +397,9 @@ editions:
       - type: source
         url: http://algo2015.upatras.gr/organizers.html
         label: Local organizing committee
+      - type: source
+        url: https://eatcs.org/beatcs/index.php/beatcs/article/download/394/374#page=2
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2015-07-31T17:00:00+03:00
@@ -393,6 +416,11 @@ editions:
         - name: Andreas Paraskevopoulos
         - name: Christos Zaroliagis
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary and special-event keynote talks reported by the organizers
+            count: 10
   2016:
     title: ALGO 2016
     when:
@@ -408,6 +436,9 @@ editions:
       - type: source
         url: https://conferences.au.dk/algo16/organizing-committee
         label: Local organizing committee
+      - type: source
+        url: https://conferences.au.dk/algo16/keynote-and-tutorial-speakers/
+        label: Count source
     committees:
       organizing:
         - name: Gerth Stølting Brodal
@@ -415,6 +446,11 @@ editions:
         - name: Trine Ji Holmgaard
         - name: Marianne Dammand Iversen
         - name: Katrine Østerlund Rasmussen
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote and tutorial titles listed by the organizers
+            count: 9
   2017:
     title: ALGO 2017
     when:
@@ -433,6 +469,9 @@ editions:
       - type: source
         url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=134.html
         label: Local organizing committee
+      - type: source
+        url: https://algo2017.ac.tuwien.ac.at/index.html%3Fp=671.html
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2017-07-31
@@ -459,6 +498,11 @@ editions:
         - name: Günther Raidl
         - name: Mihaela Rozman
         - name: Stefan Woltran
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote talk titles listed by the organizers
+            count: 7
   2018:
     title: ALGO 2018
     when:
@@ -522,6 +566,9 @@ editions:
       - type: source
         url: http://algo2021.tecnico.ulisboa.pt/index.html#registration
         label: Registration
+      - type: source
+        url: http://algo2021.tecnico.ulisboa.pt/programme.html
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2021-08-18
@@ -540,6 +587,11 @@ editions:
         - name: Ana Teresa Freitas
         - name: Ana Sofia Correia
         - name: Tatiana Rocher
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynotes listed across the colocated events
+            count: 6
   2022:
     title: ALGO 2022
     when:
@@ -557,6 +609,9 @@ editions:
       - type: source
         url: https://algo-conference.org/2022/registration/
         label: Registration
+      - type: source
+        url: https://algo-conference.org/2022/schedule/
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2022-08-14
@@ -571,6 +626,13 @@ editions:
         - name: Timo Kötzing
         - name: Gregor Lagodzinski
         - name: Pascal Lenzner
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries marked as talks across the colocated events
+            count: 91
+          - label: Keynotes listed across the colocated events
+            count: 6
   2023:
     title: ALGO 2023
     when:
@@ -588,6 +650,9 @@ editions:
       - type: source
         url: https://algo-conference.org/2023/registration/
         label: Registration
+      - type: source
+        url: https://algo-conference.org/2023/schedule/
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2023-08-13
@@ -595,6 +660,13 @@ editions:
       - milestone: registration
         at: 2023-08-20
         tier: late
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries marked as talks across the colocated events
+            count: 175
+          - label: Keynotes listed across the colocated events
+            count: 7
   2024:
     title: ALGO 2024
     when:
@@ -612,6 +684,9 @@ editions:
       - type: source
         url: https://algo-conference.org/2024/registration/
         label: Registration
+      - type: source
+        url: https://algo-conference.org/2024/schedule/
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2024-08-12
@@ -631,6 +706,13 @@ editions:
         - name: Matthew Hague
         - name: Reuben Rowe
         - name: Magnus Wahlström
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries marked as talks across the colocated events
+            count: 200
+          - label: Keynotes and invited talks listed across the colocated events
+            count: 10
   2025:
     title: ALGO 2025
     when:
@@ -648,6 +730,9 @@ editions:
       - type: source
         url: https://algo-conference.org/2025/registration/
         label: Registration
+      - type: source
+        url: https://algo-conference.org/2025/schedule/
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2025-08-27
@@ -655,6 +740,13 @@ editions:
       - milestone: registration
         at: 2025-09-03
         tier: late
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries marked as talks across the colocated events
+            count: 168
+          - label: Keynotes and invited talks listed across the colocated events
+            count: 8
   2026:
     title: ALGO 2026
     when:
@@ -685,3 +777,10 @@ editions:
           role: co-chair
         - name: Guido Proietti
           role: co-chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks scheduled across the colocated events
+            count: 257
+          - label: Keynotes scheduled across the colocated events
+            count: 9

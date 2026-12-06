@@ -70,6 +70,9 @@ editions:
         label: Conference archive
       - type: cfp
         url: https://web.archive.org/web/20050206210610/http://www.cs.bme.hu/~jh2005/
+      - type: source
+        url: http://www.cs.bme.hu/~jh2005/jh2005proceedings-with-titlepage.pdf#page=5
+        label: Count source
     title: 4th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     deadlines:
       - milestone: submission
@@ -81,6 +84,11 @@ editions:
       - milestone: camera-ready
         at: 2005-04-18
         reference: https://web.archive.org/web/20050206210610/http://www.cs.bme.hu/~jh2005/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed in the symposium proceedings
+            count: 64
   2007:
     location: Sendai, Japan
     when:
@@ -92,6 +100,9 @@ editions:
       - type: website
         url: http://www.cs.bme.hu/~jh2027/
         label: Conference archive
+      - type: source
+        url: http://www.dais.is.tohoku.ac.jp/~hj07/timetable.pdf
+        label: Count source
     title: 5th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     deadlines:
       - milestone: submission
@@ -118,6 +129,15 @@ editions:
         - name: Takao Nishizeki
         - name: András Recski
         - name: Akiyoshi Shioura
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited talks in the symposium program
+            count: 12
+          - label: Contributed talks in the symposium program
+            count: 28
+          - label: Short talks in the symposium program
+            count: 5
   2009:
     location: Budapest, Hungary
     when:
@@ -129,7 +149,15 @@ editions:
       - type: website
         url: http://www.cs.bme.hu/~jh2027/
         label: Conference archive
+      - type: source
+        url: http://www.cs.bme.hu/~jh2009/talks.pdf
+        label: Count source
     title: 6th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
+    counts:
+      submissions:
+        breakdown:
+          - label: Named talks in the symposium program
+            count: 49
   2011:
     location: Kyoto, Japan
     when:
@@ -141,6 +169,9 @@ editions:
       - type: website
         url: http://www.cs.bme.hu/~jh2027/
         label: Conference archive
+      - type: source
+        url: https://ds.ws.hosei.ac.jp/hj2011/program.pdf
+        label: Count source
     title: 7th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     deadlines:
       - milestone: submission
@@ -163,6 +194,11 @@ editions:
         - name: Satoru Iwata
         - name: Hiroshi Nagamochi
         - name: Kenjiro Takazawa
+    counts:
+      submissions:
+        breakdown:
+          - label: Named talks in the symposium program
+            count: 60
   2013:
     location: Veszprém, Hungary
     when:
@@ -215,6 +251,9 @@ editions:
       - type: website
         url: http://www.cs.bme.hu/~jh2027/
         label: Conference archive
+      - type: source
+        url: http://cs.bme.hu/jh2017/jXaio4T11ygd57.pdf#page=3
+        label: Count source
     title: 10th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     deadlines:
       - milestone: submission
@@ -237,6 +276,11 @@ editions:
         - name: Erika Bérczi-Kovács
         - name: András Recski
         - name: Gábor Wiener
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers and extended abstracts listed in the symposium proceedings
+            count: 65
   2019:
     location: Tokyo, Japan
     when:
@@ -250,6 +294,9 @@ editions:
         label: Conference archive
       - type: cfp
         url: https://www.opt.mist.i.u-tokyo.ac.jp/hj2019/call-for-papers/
+      - type: source
+        url: https://www.opt.mist.i.u-tokyo.ac.jp/hj2019/wp-content/uploads/sites/3/2019/04/program19.pdf
+        label: Count source
     title: 11th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     deadlines:
       - milestone: submission
@@ -282,6 +329,11 @@ editions:
         - name: Tasuku Soma
         - name: Shin-ichi Tanigawa
         - name: Yu Yokoi
+    counts:
+      submissions:
+        breakdown:
+          - label: Named talks in the symposium program
+            count: 66
   2023:
     location: Budapest, Hungary
     when:
@@ -293,6 +345,9 @@ editions:
       - type: website
         url: http://www.cs.bme.hu/~jh2027/
         label: Conference archive
+      - type: source
+        url: http://cs.bme.hu/~jh2023/JH2023program.pdf
+        label: Count source
     title: 12th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     deadlines:
       - milestone: submission
@@ -314,6 +369,11 @@ editions:
         - name: Gyula Y. Katona
         - name: Csaba Király
         - name: Gábor Wiener
+    counts:
+      submissions:
+        breakdown:
+          - label: Named talks in the symposium program
+            count: 73
   2025:
     location: Tokyo, Japan
     links:
@@ -322,6 +382,9 @@ editions:
       - type: website
         url: http://www.cs.bme.hu/~jh2027/
         label: Conference archive
+      - type: source
+        url: https://alg.c.titech.ac.jp/hj2025/#program
+        label: Count source
     title: 13th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     when:
       start: 2025-05-26
@@ -343,6 +406,11 @@ editions:
         - name: Hanna Sumita
         - name: Akihisa Tamura
         - name: Yu Yokoi
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the symposium program
+            count: 74
   2027:
     location: Budapest, Hungary
     when:

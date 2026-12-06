@@ -22,6 +22,11 @@ editions:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-642-57338-5
         label: Developments in Robust Statistics
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the conference proceedings volume
+            count: 36
   2002:
     when:
       start: 2002-07-14
@@ -33,6 +38,14 @@ editions:
       - type: source
         url: https://pims.math.ca/sites/default/files/assets/publication_issue/file/ann_report_00-01.pdf#page=52
         label: Conference announcement
+      - type: source
+        url: https://pims.math.ca/sites/default/files/assets/publication_issue/file/ann_report_02-03.pdf#page=58
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Lectures with videos listed in the host institute report
+            count: 23
   2003:
     deadlines:
       - milestone: submission
@@ -67,6 +80,9 @@ editions:
       - type: source
         url: http://www.stat.jyu.fi/icors2005/dates.htm
         label: Important dates
+      - type: source
+        url: http://www.stat.jyu.fi/icors2005/invited.htm
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2005-03-15
@@ -78,6 +94,11 @@ editions:
         at: 2005-05-15
         tier: late
         reference: http://www.stat.jyu.fi/icors2005/dates.htm
+    counts:
+      submissions:
+        breakdown:
+          - label: Abstracts linked in the conference presentation list
+            count: 76
   2006:
     when:
       start: 2006-07-16
@@ -208,6 +229,9 @@ editions:
       - type: source
         url: https://www.isical.ac.in/~icors2015/kd.html
         label: Important dates
+      - type: source
+        url: https://www.isical.ac.in/~icors2015/prg.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2014-10-20
@@ -217,6 +241,13 @@ editions:
       - milestone: registration
         at: 2014-11-30
         tier: early
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited paper sessions in the program
+            count: 10
+          - label: Contributed paper sessions in the program
+            count: 12
   2016:
     when:
       start: 2016-07-04
@@ -234,6 +265,9 @@ editions:
       - type: source
         url: https://stat.ethz.ch/pipermail/statlist/2016-March/000975.html
         label: Registration deadlines
+      - type: source
+        url: https://icors2016.sciencesconf.org/resource/page/id/14.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2016-03-25
@@ -250,6 +284,11 @@ editions:
         at: 2016-05-20
         tier: early
         reference: https://stat.ethz.ch/pipermail/statlist/2016-March/000975.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Individual abstracts linked in the conference program
+            count: 110
   2017:
     when:
       start: 2017-07-03
@@ -261,6 +300,29 @@ editions:
       - type: source
         url: https://icors2026.ankara.edu.tr/
         label: Organizer’s edition history
+      - type: source
+        url: https://documents.uow.edu.au/content/groups/public/%40web/%40inf/%40math/documents/mm/uow235266.pdf#page=9
+        label: Count source
+      - type: source
+        url: https://documents.uow.edu.au/content/groups/public/%40web/%40inf/%40math/documents/mm/uow235266.pdf#page=15
+        label: Count source
+      - type: source
+        url: https://documents.uow.edu.au/content/groups/public/%40web/%40inf/%40math/documents/mm/uow235266.pdf#page=39
+        label: Count source
+      - type: source
+        url: https://documents.uow.edu.au/content/groups/public/%40web/%40inf/%40math/documents/mm/uow235266.pdf#page=77
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote abstracts in the conference booklet
+            count: 4
+          - label: Invited abstracts in the conference booklet
+            count: 22
+          - label: Contributed abstracts in the conference booklet
+            count: 36
+          - label: Abstracts in the robust survey sampling workshop section
+            count: 13
   2018:
     when:
       start: 2018-07-01
@@ -274,11 +336,24 @@ editions:
         label: Organizer’s edition history
       - type: cfp
         url: https://www.mstnet.hu/naptar/ICORS2018.pdf
+      - type: source
+        url: https://wis.kuleuven.be/statdatascience/robust/events/icors2018/icors-2018-boa.pdf#page=9
+        label: Count source
+      - type: source
+        url: https://wis.kuleuven.be/statdatascience/robust/events/icors2018/icors-2018-boa.pdf#page=116
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2018-03-31
         deliverable: abstract
         reference: https://www.mstnet.hu/naptar/ICORS2018.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: Talk abstracts in the conference booklet
+            count: 73
+          - label: Poster abstracts in the conference booklet
+            count: 11
   2019:
     when:
       start: 2019-05-28
@@ -332,6 +407,9 @@ editions:
       - type: source
         url: http://cstat.tuwien.ac.at/filz/icors2020/importantDates.html
         label: Important dates
+      - type: source
+        url: https://cstat.tuwien.ac.at/filz/icors2020/BOA1crossref.pdf
+        label: Count source
     notes:
       - The meeting was postponed from 2020.
     deadlines:
@@ -352,6 +430,13 @@ editions:
       - milestone: camera-ready
         at: 2021-08-23
         deliverable: abstract
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talk abstracts with a session code in the conference booklet
+            count: 26
+          - label: Invited talk abstracts with a session code in the conference booklet
+            count: 9
   2022:
     when:
       start: 2022-07-05
@@ -390,6 +475,15 @@ editions:
           affiliation: University of Waterloo, Canada
         - name: David Tyler
           affiliation: Rurgers, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote lectures in the official program
+            count: 3
+          - label: Invited talks in the official program
+            count: 30
+          - label: Contributed talks in the official program
+            count: 23
   2023:
     when:
       start: 2023-05-23
@@ -406,6 +500,9 @@ editions:
         label: Scientific committee
       - type: cfp
         url: https://icors2023.sciencesconf.org/resource/page/id/3.html?lang=en
+      - type: source
+        url: https://icors2023.sciencesconf.org/data/ICORS_BoA_2023.pdf#page=13
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2023-02-13
@@ -456,6 +553,13 @@ editions:
           affiliation: University of Parma, Italy
         - name: Matías Salibián-Barrera
           affiliation: University of British Columbia, Canada
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote abstracts marked in the conference booklet
+            count: 3
+          - label: Talk and poster abstracts listed under sessions in the conference booklet
+            count: 78
   2024:
     when:
       start: 2024-07-29
@@ -552,6 +656,9 @@ editions:
       - type: source
         url: https://datascience.maths.unitn.it/icors2025/committees.html
         label: Scientific committee
+      - type: source
+        url: https://datascience.maths.unitn.it/icors2025/program.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-02-10
@@ -605,6 +712,13 @@ editions:
           affiliation: KU Leuven
         - name: Anand Vidyashankar
           affiliation: George Mason University
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited sessions in the program
+            count: 28
+          - label: Contributed sessions in the program
+            count: 11
   2026:
     when:
       start: 2026-07-20
@@ -624,6 +738,9 @@ editions:
       - type: source
         url: https://icors2026.ankara.edu.tr/scientific-committee/
         label: Scientific committee
+      - type: source
+        url: https://icors2026.ankara.edu.tr/wp-content/uploads/sites/469/2026/11/book_of_abstracts_final.pdf#page=2
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2026-06-01
@@ -712,6 +829,17 @@ editions:
           affiliation: Penn State University, Elberly College of Science, Department of Statistics
     notes:
       - The program included talks on robustness in metric spaces and projection depth for spherical data.
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote abstracts listed in the conference booklet
+            count: 6
+          - label: Invited talk abstracts listed in the conference booklet
+            count: 55
+          - label: Contributed talk abstracts listed in the conference booklet
+            count: 36
+          - label: Poster abstracts listed in the conference booklet
+            count: 6
   2027:
     links:
       - type: website
