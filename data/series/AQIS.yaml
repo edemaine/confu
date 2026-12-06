@@ -17,6 +17,9 @@ editions:
         url: https://aqis-conf.org/archives/eqis/
       - type: website
         url: https://aqis-conf.org/2025/previous-editions/
+      - type: source
+        url: https://aqis-conf.org/archives/eqis/ad-program.html
+        label: Advance program and accepted posters
     acronym: EQIS
     deadlines:
       - milestone: submission
@@ -34,6 +37,13 @@ editions:
         at: 2001-08-31
         reference: https://aqis-conf.org/archives/eqis/
         tier: regular
+    counts:
+      submissions:
+        by-track:
+          poster:
+            accepted: 26
+        notes:
+          - The advance program lists 26 accepted posters.
   2002:
     location: Tokyo, Japan
     when:
@@ -45,6 +55,9 @@ editions:
         url: https://aqis-conf.org/archives/eqis02/
       - type: website
         url: https://aqis-conf.org/2025/previous-editions/
+      - type: source
+        url: https://aqis-conf.org/archives/eqis02/program/index.html
+        label: Count source
     acronym: EQIS
     deadlines:
       - milestone: submission
@@ -62,6 +75,13 @@ editions:
         at: 2002-08-31
         reference: https://aqis-conf.org/archives/eqis02/
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the advance program
+            count: 29
+          - label: Posters in the advance program
+            count: 39
   2003:
     location: Kyoto, Japan
     when:
@@ -82,6 +102,13 @@ editions:
         at: 2003-08-09
         reference: https://aqis-conf.org/archives/eqis03/
         tier: early
+    counts:
+      submissions:
+        breakdown:
+          - label: Short communications in the program
+            count: 29
+          - label: Posters in the program
+            count: 46
   2004:
     location: Tokyo, Japan
     when:
@@ -93,6 +120,9 @@ editions:
         url: https://aqis-conf.org/archives/eqis04/
       - type: website
         url: https://aqis-conf.org/2025/previous-editions/
+      - type: source
+        url: https://aqis-conf.org/archives/eqis04/program-EQIS04.html
+        label: Count source
     acronym: EQIS
     deadlines:
       - milestone: submission
@@ -113,6 +143,11 @@ editions:
         at: 2004-08-20
         reference: https://aqis-conf.org/archives/eqis04/
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed oral presentations in the program
+            count: 25
   2005:
     acronym: EQIS
     title: ERATO Conference on Quantum Information Science 2005
@@ -185,6 +220,9 @@ editions:
         url: https://aqis-conf.org/archives/aqis07/
       - type: website
         url: https://aqis-conf.org/2025/previous-editions/
+      - type: source
+        url: https://aqis-conf.org/archives/aqis07/program.htm
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2007-07-01
@@ -204,6 +242,11 @@ editions:
         at: 2007-08-25
         reference: https://aqis-conf.org/archives/aqis07/
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Posters in the conference program
+            count: 58
   2008:
     location: Seoul, South Korea
     title: Asian Quantum Information Science Conference
@@ -216,6 +259,9 @@ editions:
         url: https://newton.kias.re.kr/aqis08/program.htm
       - type: cfp
         url: https://newton.kias.re.kr/aqis08/index.files/slide0001.htm
+      - type: source
+        url: https://aqis-conf.org/archives/aqis08/program.htm
+        label: Count source
     when:
       start: 2008-08-25
       end: 2008-08-31
@@ -243,6 +289,15 @@ editions:
         previous:
           - at: 2008-08-03
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Long talks in the program
+            count: 12
+          - label: Short talks in the program
+            count: 29
+          - label: Posters in the final program
+            count: 43
   2009:
     location: Nanjing, China
     title: Asian Quantum Information Science Conference
@@ -290,6 +345,9 @@ editions:
       - type: source
         url: https://aqis-conf.org/archives/aqis10/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://aqis-conf.org/archives/aqis10/accepted.html
+        label: Organizer’s accepted papers list
     deadlines:
       - milestone: submission
         at: 2010-06-14
@@ -308,6 +366,19 @@ editions:
         at: 2010-08-20
         tier: regular
         reference: https://aqis-conf.org/archives/aqis10/registration.html
+    counts:
+      submissions:
+        overall:
+          accepted: 133
+        notes:
+          - Counts are from the organizer’s accepted papers list.
+        by-track:
+          long-talk:
+            accepted: 12
+          short-talk:
+            accepted: 30
+          poster:
+            accepted: 91
   2011:
     location: Busan, South Korea
     title: Asian Quantum Information Science Conference
@@ -316,6 +387,9 @@ editions:
         url: https://aqis-conf.org/archives/aqis11/
       - type: website
         url: https://aqis-conf.org/2025/previous-editions/
+      - type: source
+        url: https://aqis-conf.org/archives/aqis11/accepted_paper.htm
+        label: Organizer’s accepted papers list
     when:
       start: 2011-08-23
       end: 2011-08-28
@@ -332,6 +406,19 @@ editions:
       - milestone: camera-ready
         at: 2011-08-07
         reference: https://aqis-conf.org/archives/aqis11/
+    counts:
+      submissions:
+        overall:
+          accepted: 95
+        notes:
+          - Counts are from the organizer’s accepted papers list.
+        by-track:
+          long-talk:
+            accepted: 10
+          short-talk:
+            accepted: 30
+          poster:
+            accepted: 55
   2012:
     location: Suzhou, China
     title: Asian Quantum Information Science Conference
@@ -342,6 +429,9 @@ editions:
         url: https://aqis-conf.org/2025/previous-editions/
       - type: website
         url: https://aqis-conf.org/archives/aqis12/images/CFP.pdf
+      - type: source
+        url: https://aqis-conf.org/archives/aqis12/papers.htm
+        label: Organizer’s accepted papers list
     when:
       start: 2012-08-23
       end: 2012-08-26
@@ -360,6 +450,19 @@ editions:
         at: 2012-08-05T23:59:00-08:00
         reference: https://aqis-conf.org/archives/aqis12/
         tier: early
+    counts:
+      submissions:
+        overall:
+          accepted: 100
+        notes:
+          - The accepted-paper list records 12 long talks, 30 short talks, and 58 posters.
+        by-track:
+          long-talk:
+            accepted: 12
+          short-talk:
+            accepted: 30
+          poster:
+            accepted: 58
   2013:
     location: Chennai, India
     title: Asian Quantum Information Science Conference
@@ -401,6 +504,9 @@ editions:
         url: https://aqis-conf.org/2025/previous-editions/
       - type: website
         url: https://aqis-conf.org/2014/committees/
+      - type: source
+        url: https://aqis-conf.org/2014/accepted-papers/
+        label: Organizer’s accepted papers list
     deadlines:
       - milestone: submission
         at: 2014-06-08T23:59:00-12:00
@@ -470,6 +576,19 @@ editions:
         - name: Dong YANG
         - name: Jiangqiang YOU
         - name: Shengyu ZHANG
+    counts:
+      submissions:
+        overall:
+          accepted: 128
+        notes:
+          - Counts are from the organizer’s accepted papers list.
+        by-track:
+          long-talk:
+            accepted: 12
+          short-talk:
+            accepted: 32
+          poster:
+            accepted: 84
   2015:
     location: Seoul, South Korea
     when:
@@ -483,6 +602,9 @@ editions:
         url: https://aqis-conf.org/2025/previous-editions/
       - type: website
         url: https://aqis-conf.org/2015/committees/
+      - type: source
+        url: https://aqis-conf.org/2015/accepted-papers/
+        label: Organizer’s accepted papers list
     notes:
       - A separate satellite workshop took place August 29–30.
     deadlines:
@@ -556,6 +678,19 @@ editions:
         - name: Stephanie Wehner
         - name: Shigeru Yamashita
         - name: Marek Zukowski
+    counts:
+      submissions:
+        overall:
+          accepted: 123
+        notes:
+          - Counts are from the organizer’s accepted papers list.
+        by-track:
+          long-talk:
+            accepted: 12
+          short-talk:
+            accepted: 30
+          poster:
+            accepted: 81
   2016:
     location: Taipei, Taiwan
     when:
@@ -839,6 +974,9 @@ editions:
         url: https://aqis-conf.org/2019/committees/
       - type: cfp
         url: https://aqis-conf.org/2019/submission/
+      - type: source
+        url: https://aqis-conf.org/2019/accepted-papers/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2019-05-25T23:59:00-12:00
@@ -921,6 +1059,15 @@ editions:
         - name: Yanhong Xiao
         - name: Peng Xue
         - name: Naoki Yamamoto
+    counts:
+      submissions:
+        breakdown:
+          - label: Long talks in the accepted papers list
+            count: 12
+          - label: Short talks in the accepted papers list
+            count: 40
+          - label: Posters in the accepted papers list
+            count: 130
   2020:
     location: Online
     when:
@@ -984,6 +1131,9 @@ editions:
         url: https://aqis-conf.org/2025/previous-editions/
       - type: website
         url: https://aqis-conf.org/2021/committees/
+      - type: source
+        url: https://aqis-conf.org/2021/program/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2021-07-14T23:59:00-12:00
@@ -1030,6 +1180,15 @@ editions:
         - name: Nathan Wiebe
         - name: Rebing Wu
         - name: Guoyong Xiang
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed long talks in the program
+            count: 11
+          - label: Contributed short talks in the program
+            count: 58
+          - label: Posters in the program
+            count: 99
   2022:
     location: Online
     when:
@@ -1043,6 +1202,12 @@ editions:
         url: https://aqis-conf.org/2025/previous-editions/
       - type: cfp
         url: https://aqis-conf.org/2022/submission/
+      - type: source
+        url: https://aqis-conf.org/2022/wp-content/uploads/2022/12/PosterListOn17th1.pdf
+        label: Count source
+      - type: source
+        url: https://aqis-conf.org/2022/wp-content/uploads/2022/12/PosterListOn18th2.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2022-12-10T23:59:00-12:00
@@ -1063,6 +1228,13 @@ editions:
           role: chair
         - name: Qiongyi He
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Posters on December 17
+            count: 33
+          - label: Posters on December 18
+            count: 37
   2023:
     location: Seoul, South Korea
     when:
@@ -1306,6 +1478,15 @@ editions:
         url: https://aqis-conf.org/2025/
       - type: website
         url: https://aqis-conf.org/2025/committees/
+      - type: source
+        url: https://aqis-conf.org/2025/wp-content/uploads/2025/07/PosterSession1.pdf
+        label: Count source
+      - type: source
+        url: https://aqis-conf.org/2025/wp-content/uploads/2025/07/PosterSession2.pdf
+        label: Count source
+      - type: source
+        url: https://aqis-conf.org/2025/wp-content/uploads/2025/07/PosterSession3.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-04-25T23:59:00-12:00
@@ -1396,6 +1577,15 @@ editions:
       organizing:
         - name: Giulio Chiribella
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Posters in the August 4 abstract booklet
+            count: 68
+          - label: Posters in the August 5 abstract booklet
+            count: 68
+          - label: Posters in the August 7 abstract booklet
+            count: 67
   2026:
     location: Daejeon, South Korea
     when:
@@ -1406,6 +1596,12 @@ editions:
         url: https://aqis-conf.org/2026/
       - type: website
         url: https://aqis-conf.org/2026/committees/
+      - type: source
+        url: https://aqis-conf.org/2026/wp-content/uploads/2026/08/AQIS_2026_talk_schedule_August_24.pdf
+        label: Count source
+      - type: source
+        url: https://aqis-conf.org/2026/wp-content/uploads/2026/08/AQIS_2026_poster_schedule_20260820.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2026-05-29
@@ -1509,6 +1705,15 @@ editions:
       organizing:
         - name: Eunseong Kim
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Long talks in the program
+            count: 27
+          - label: Regular talks in the program
+            count: 51
+          - label: Scheduled posters, excluding cancellations
+            count: 410
   2027:
     location: Tsukuba, Japan
     when:

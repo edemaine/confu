@@ -425,6 +425,9 @@ editions:
         url: https://pms2022.sciencesconf.org/
       - type: website
         url: https://pms2022.sciencesconf.org/resource/page/id/3.html?lang=en
+      - type: source
+        url: https://pms2022.sciencesconf.org/resource/page/id/11.html
+        label: Organizer’s accepted papers list
     deadlines:
       - milestone: submission
         at: 2021-11-26
@@ -477,6 +480,12 @@ editions:
         - name: Annelies Martens
         - name: Tom Servranckx
         - name: Gaëtane Beernaert
+    counts:
+      submissions:
+        overall:
+          accepted: 42
+        notes:
+          - Counts are for extended abstracts.
   2024:
     location: Bern, Switzerland
     when:
@@ -578,6 +587,9 @@ editions:
         url: https://pms2026.sciencesconf.org/resource/page/id/2
       - type: website
         url: https://pms2026.sciencesconf.org/resource/page/id/4
+      - type: source
+        url: https://pms2026.sciencesconf.org/data/book_pms2026_en.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-12-15
@@ -633,3 +645,8 @@ editions:
         - name: Mario Vanhoucke
         - name: Jan Węglarz
         - name: Jürgen Zimmermann
+    counts:
+      submissions:
+        breakdown:
+          - label: Extended abstracts in the workshop book
+            count: 61

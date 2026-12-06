@@ -69,6 +69,14 @@ editions:
     links:
       - type: website
         url: https://www.globaloptimization.org/conferences/past-conferences/
+      - type: source
+        url: https://www.hpca.ual.es/~leo/gow/2005-VII-GOW.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Extended abstracts in the proceedings
+            count: 46
   2007:
     location: Mykonos, Greece
     when:
@@ -219,7 +227,15 @@ editions:
     links:
       - type: website
         url: http://www.hpca.ual.es/~MAGO14
+      - type: source
+        url: https://www.hpca.ual.es/~MAGO14/MAGO14-Proceedings.pdf
+        label: Count source
     acronym: MAGO
+    counts:
+      submissions:
+        breakdown:
+          - label: Extended abstracts in the proceedings
+            count: 40
   2016:
     location: Braga, Portugal
     when:
@@ -228,6 +244,14 @@ editions:
     links:
       - type: website
         url: http://apolo.dps.uminho.pt/gow16/
+      - type: source
+        url: https://www.academia.edu/100765931/Proceedings_of_the_XIII_Global_Optimization_Workshop_GOW16
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Extended abstracts in the proceedings
+            count: 47
   2018:
     location: Leiden, Netherlands
     when:
@@ -266,6 +290,11 @@ editions:
         - name: Iryna Yevseyeva
           role: special track organizer
           affiliation: De Montfort University, Leicester, UK
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in the contributed presentation sessions
+            count: 56
   2022:
     location: Szeged, Hungary
     when:
@@ -279,6 +308,9 @@ editions:
       - type: cfp
         url: https://www.inf.u-szeged.hu/hugo/node/27
         label: Journal of Global Optimization special issue
+      - type: source
+        url: https://www.inf.u-szeged.hu/hugo/program
+        label: Count source
     acronym: HUGO
     notes:
       - Held in hybrid format after postponement from 2020.
@@ -312,6 +344,11 @@ editions:
     specialIssues:
       - Mathematical Programming, Series B
       - Journal of Global Optimization
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed presentations in the posted program
+            count: 47
   2025:
     location: Stockholm, Sweden
     when:
@@ -320,6 +357,9 @@ editions:
     links:
       - type: website
         url: https://sites.google.com/view/stogo25/
+      - type: source
+        url: https://sites.google.com/view/stogo25/main-page/workshop-schedule
+        label: Count source
     acronym: STOGO
     deadlines:
       - milestone: submission
@@ -349,6 +389,11 @@ editions:
         - name: Johanna Skåntorp
         - name: Erik Tamm
         - name: Shudian Zhao
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentations in the workshop speaker list
+            count: 44
   2027:
     location: Saint-Martin-d’Hères, France
     when:

@@ -110,6 +110,14 @@ editions:
       - type: source
         url: https://maa.org/mathfest-programs-archive/
         label: MAA program archive
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf2002-abstracts.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Numbered entries in the abstract book
+            count: 121
   2003:
     when:
       start: 2003-07-30
@@ -121,6 +129,9 @@ editions:
         label: MAA program archive
       - type: cfp
         url: https://personal.math.ubc.ca/~cayf/September02NL.html
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf2003-abstracts.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2002-10-07
@@ -132,6 +143,11 @@ editions:
         deliverable: proposal
         label: Contributed paper session proposals
         reference: https://personal.math.ubc.ca/~cayf/September02NL.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Numbered entries in the abstract book
+            count: 115
   2004:
     when:
       start: 2004-08-11
@@ -155,12 +171,20 @@ editions:
         label: Conference program
       - type: cfp
         url: https://old.maa.org/sites/default/files/pdf/pubs/apr04.pdf#page=26
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf2005-abstracts.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2004-10-12
         deliverable: proposal
         label: Contributed paper session proposals
         reference: https://old.maa.org/sites/default/files/pdf/pubs/apr04.pdf#page=26
+    counts:
+      submissions:
+        breakdown:
+          - label: Parts of the General Contributed Paper Session
+            count: 6
   2006:
     when:
       start: 2006-08-10
@@ -175,6 +199,9 @@ editions:
         label: Conference program
       - type: cfp
         url: https://www.mddcvasection.org/newsletters/spring2006.pdf
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf2006-studentbook.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2006-05-23
@@ -187,6 +214,13 @@ editions:
         deliverable: abstract
         label: Student paper sessions
         reference: https://www.mddcvasection.org/newsletters/spring2006.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 7
+          - label: Pi Mu Epsilon student paper sessions
+            count: 6
   2007:
     when:
       start: 2007-08-03
@@ -199,6 +233,16 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/mf2007-program.pdf
         label: Conference program
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf2007-studentbook-1.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 12
+          - label: Pi Mu Epsilon student paper sessions
+            count: 8
   2008:
     when:
       start: 2008-07-31
@@ -211,6 +255,16 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/mf2008-program.pdf
         label: Conference program
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf2008-studentbook.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 18
+          - label: Pi Mu Epsilon student paper sessions
+            count: 7
   2009:
     when:
       start: 2009-08-06
@@ -223,6 +277,16 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/mf2009-program.pdf
         label: Conference program
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf2009-studentbook.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 11
+          - label: Pi Mu Epsilon student paper sessions
+            count: 9
   2010:
     when:
       start: 2010-08-05
@@ -235,6 +299,16 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/mf2010-program.pdf
         label: Conference program
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf2010-studentbook.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 22
+          - label: Pi Mu Epsilon student paper sessions
+            count: 8
   2011:
     when:
       start: 2011-08-04
@@ -249,11 +323,19 @@ editions:
         label: Conference program
       - type: cfp
         url: https://www.mddcvasection.org/newsletters/spring2011.pdf
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf_student_program2011.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2011-04-30
         deliverable: abstract
         reference: https://www.mddcvasection.org/newsletters/spring2011.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: Pi Mu Epsilon student paper sessions
+            count: 8
   2012:
     when:
       start: 2012-08-02
@@ -268,12 +350,20 @@ editions:
         label: Conference program
       - type: cfp
         url: https://maa.org/maa-mathfest-archive/
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/mf2012_student_abstracts.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2012-06-08
         deliverable: abstract
         label: Student paper sessions
         reference: https://maa.org/maa-mathfest-archive/
+    counts:
+      submissions:
+        breakdown:
+          - label: Pi Mu Epsilon student paper sessions
+            count: 6
   2013:
     when:
       start: 2013-07-31
@@ -289,11 +379,19 @@ editions:
       - type: source
         url: https://iubmath.wordpress.com/2013/06/
         label: Registration deadlines
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/MathFest-2013-Student-Abstract-Books.pdf
+        label: Count source
     deadlines:
       - milestone: registration
         at: 2013-06-14
         tier: early
         reference: https://iubmath.wordpress.com/2013/06/
+    counts:
+      submissions:
+        breakdown:
+          - label: Pi Mu Epsilon student paper sessions
+            count: 6
   2014:
     when:
       start: 2014-08-06
@@ -308,11 +406,19 @@ editions:
         label: Conference program
       - type: cfp
         url: https://iubmath.wordpress.com/2014/04/
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/Pi-Mu-Epsilon-Program-2014.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2014-04-30
         deliverable: abstract
         reference: https://iubmath.wordpress.com/2014/04/
+    counts:
+      submissions:
+        breakdown:
+          - label: Pi Mu Epsilon student paper sessions
+            count: 11
   2015:
     when:
       start: 2015-08-05
@@ -325,8 +431,18 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/MF15-Program.pdf
         label: Conference program
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/MathFestStudentAbstracts2015.pdf
+        label: Count source
     notes:
       - This edition celebrated the centennial of the Mathematical Association of America.
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 22
+          - label: Pi Mu Epsilon student paper sessions
+            count: 12
   2016:
     when:
       start: 2016-08-03
@@ -339,12 +455,22 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/MAAMathFestProgram2016.pdf
         label: Conference program
+      - type: source
+        url: https://drive.usercontent.google.com/download?id=1WOCMlslLFxsDL3aHu6qR9e9-QeeJ0khP&export=download
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2016-05-01
         deliverable: abstract
         label: Contributed papers and posters
         reference: https://iubmath.wordpress.com/2016/04/
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 16
+          - label: Pi Mu Epsilon student paper sessions
+            count: 11
   2017:
     when:
       start: 2017-07-26
@@ -359,12 +485,22 @@ editions:
         label: Conference program
       - type: cfp
         url: https://sites.google.com/a/umich.edu/math-reu/conferences
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/Mathfest-studentabstracts17.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2017-06-02
         deliverable: abstract
         label: Student paper sessions
         reference: https://sites.google.com/a/umich.edu/math-reu/conferences
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 26
+          - label: Pi Mu Epsilon student paper sessions
+            count: 11
   2018:
     when:
       start: 2018-08-01
@@ -377,6 +513,16 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/MathFestProgram2018.pdf
         label: Conference program
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/Mathfest-program18.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 20
+          - label: Pi Mu Epsilon student paper sessions
+            count: 11
   2019:
     when:
       start: 2019-07-31
@@ -389,6 +535,16 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/WebProgram071919.pdf
         label: Conference program
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/StudentAbstractBooklet.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Mathematical Association of America student paper sessions
+            count: 20
+          - label: Pi Mu Epsilon student paper sessions
+            count: 8
   2020:
     location: Philadelphia, Pennsylvania, USA
     links:
@@ -409,6 +565,14 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/02/AbstractBook2021A.pdf
         label: Conference program
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/StudentAbstractBook2021B.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Undergraduate student presentation abstracts
+            count: 86
   2022:
     when:
       start: 2022-08-03
@@ -424,10 +588,16 @@ editions:
       - type: source
         url: https://2022report.maa.org/what-we-do
         label: MAA annual report
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/StudentPosterAbstracts.pdf
+        label: Count source
     counts:
       submissions:
         overall:
           submitted: 418
+        breakdown:
+          - label: Listed undergraduate posters in the abstract book
+            count: 76
     notes:
       - The submission count refers to abstracts.
   2023:
@@ -445,6 +615,9 @@ editions:
       - type: source
         url: https://ilasic.org/ilas-net-archive-2023/
         label: Registration deadlines
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/02/2023-tampta.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2023-04-30T23:59:00-04:00
@@ -459,6 +632,11 @@ editions:
         at: 2023-06-30
         tier: regular
         reference: https://ilasic.org/ilas-net-archive-2023/
+    counts:
+      submissions:
+        breakdown:
+          - label: Listed undergraduate posters in the abstract book
+            count: 100
   2024:
     when:
       start: 2024-08-07
@@ -471,6 +649,14 @@ editions:
       - type: program
         url: https://maa.org/wp-content/uploads/2025/08/2024MathFestProgramFINALedited.pdf
         label: Conference program
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/08/MF2024StudentAbstractsWeb.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Listed undergraduate posters in the abstract book
+            count: 81
   2025:
     when:
       start: 2025-08-06
@@ -485,6 +671,9 @@ editions:
         label: Conference program
       - type: cfp
         url: https://maa.org/wp-content/uploads/2024/12/MAA-MathFest-2025-Panel-Poster-Town-Hall-Workshop-Proposal-Instructions-A.pdf#page=1
+      - type: source
+        url: https://maa.org/wp-content/uploads/2025/07/MAA-MathFest-2025-Student-Poster-Session-Abstract-Book.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2024-10-15
@@ -501,6 +690,11 @@ editions:
         deliverable: proposal
         label: Panels, town halls, workshops, and poster sessions
         reference: https://maa.org/wp-content/uploads/2024/12/MAA-MathFest-2025-Panel-Poster-Town-Hall-Workshop-Proposal-Instructions-A.pdf#page=1
+    counts:
+      submissions:
+        breakdown:
+          - label: Listed undergraduate posters in the abstract book
+            count: 76
   2026:
     when:
       start: 2026-08-05
@@ -515,11 +709,19 @@ editions:
       - type: source
         url: https://maa.org/wp-content/uploads/2025/08/MAA-MathFest-2026-Contributed-Paper-Session-Proposal-Guidelines-and-Instructions.pdf
         label: Contributed paper session guidelines
+      - type: source
+        url: https://maa.org/wp-content/uploads/2026/08/ResearchInMotionAbstractListings20260818.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2026-04-15
         deliverable: abstract
         reference: https://maa.org/wp-content/uploads/2025/08/MAA-MathFest-2026-Contributed-Paper-Session-Proposal-Guidelines-and-Instructions.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: Listed undergraduate posters in the abstract book
+            count: 94
   2027:
     when:
       start: 2027-08-04
