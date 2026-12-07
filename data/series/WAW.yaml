@@ -24,6 +24,9 @@ editions:
       - type: source
         url: https://ieee-focs.org/focs2002/waw/waw-cfp.html
         label: Conference call for papers and program committee
+      - type: source
+        url: https://ieee-focs.org/focs2002/waw/waw-program.html
+        label: Count source
     committees:
       program:
         - name: Bela Bollobas
@@ -67,6 +70,13 @@ editions:
       - milestone: camera-ready
         at: 2002-11-01
         deliverable: presentation
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the preliminary program
+            count: 9
+          - label: Invited talks in the preliminary program
+            count: 3
   2003:
     title: 2nd Workshop on Algorithms and Models for the Web-Graph
     when:
@@ -76,6 +86,9 @@ editions:
     links:
       - type: website
         url: https://web.archive.org/web/20050305090306/http://www.almaden.ibm.com/cs/people/ravi/waw2003/waw2003-cfp.html
+      - type: source
+        url: https://web.archive.org/web/20030616090645/http://www.almaden.ibm.com/cs/people/ravi/waw2003/waw2003-program.html
+        label: Count source
     committees:
       program:
         - name: Lada Adamic
@@ -121,6 +134,13 @@ editions:
       - type: concurrent-with
         series: WWW
         edition: 2003
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the workshop program
+            count: 8
+          - label: Invited talks in the workshop program
+            count: 3
   2004:
     when:
       start: 2004-10-16
@@ -260,6 +280,9 @@ editions:
           accepted: 18
         notes:
           - The proceedings contained 13 full papers and five short papers.
+        acceptedAs:
+          regular: 13
+          short: 5
     committees:
       program:
         - name: Dimitris Achlioptas
@@ -349,6 +372,7 @@ editions:
       submissions:
         overall:
           accepted: 14
+          invited: 2
     committees:
       program:
         - name: Paolo Boldi
@@ -867,6 +891,7 @@ editions:
       submissions:
         overall:
           accepted: 13
+          submitted: 14
     committees:
       program:
         - name: Konstantin Avratchenkov
@@ -949,6 +974,7 @@ editions:
       submissions:
         overall:
           accepted: 7
+          submitted: 14
     committees:
       program:
         - name: Konstantin Avratchenkov
@@ -1111,6 +1137,7 @@ editions:
       submissions:
         overall:
           accepted: 9
+          submitted: 13
     committees:
       program:
         - name: Konstantin Avratchenkov
@@ -1193,6 +1220,7 @@ editions:
       submissions:
         overall:
           accepted: 12
+          submitted: 19
     committees:
       program:
         - name: Konstantin Avratchenkov
@@ -1285,6 +1313,7 @@ editions:
       submissions:
         overall:
           accepted: 12
+          submitted: 21
     committees:
       program:
         - name: Konstantin Avratchenkov
@@ -1371,6 +1400,7 @@ editions:
       submissions:
         overall:
           accepted: 12
+          submitted: 19
     committees:
       program:
         - name: Konstantin Avratchenkov
@@ -1467,6 +1497,7 @@ editions:
       submissions:
         overall:
           accepted: 13
+          submitted: 20
     committees:
       program:
         - name: Konstantin Avratchenkov
@@ -1571,6 +1602,8 @@ editions:
       submissions:
         overall:
           accepted: 7
+          submitted: 10
+          invited: 5
     committees:
       program:
         - name: Konstantin Avratchenkov

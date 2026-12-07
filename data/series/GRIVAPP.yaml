@@ -31,6 +31,9 @@ editions:
         label: Program committee
       - type: cfp
         url: https://grivapp.scitevents.org/CallForPapers.aspx?y=2026
+      - type: source
+        url: https://dblp.org/db/conf/grivapp/grivapp2026.html
+        label: Count source
     relationships:
       - type: concurrent-with
         series: VISAPP
@@ -323,6 +326,11 @@ editions:
         - name: Enes Yigitbas
         - name: Florence Zara
         - name: Maria van Zeller
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 49
   2027:
     location: Valletta, Malta
     when:

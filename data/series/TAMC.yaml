@@ -29,12 +29,20 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20050601000000/http://gcl.iscas.ac.cn/conferences/ACCL05/ACCL05.htm#dates
+      - type: source
+        url: https://web.archive.org/web/20051023085535/http://gcl.iscas.ac.cn/conferences/ACCL05/ACCL05.htm
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2005-03-17
         deliverable: abstract
       - milestone: registration
         at: 2005-05-17
+    counts:
+      submissions:
+        breakdown:
+          - label: Speakers listed for invited talks and tutorials
+            count: 25
   2006:
     title: 3rd Annual Conference on Theory and Applications of Models of Computation
     deadlines:

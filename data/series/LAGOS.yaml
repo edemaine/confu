@@ -36,6 +36,9 @@ editions:
         label: Program committee
       - type: cfp
         url: http://www.dii.uchile.cl/~lacga04/submissions.html
+      - type: source
+        url: https://www.dii.uchile.cl/~lacga04/program.html
+        label: Count source
     acronym: LACGA
     title: Latin American Conference on Combinatorics, Graphs and Applications
     relationships:
@@ -80,6 +83,13 @@ editions:
       - milestone: camera-ready
         at: 2004-06-30
         deliverable: abstract
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed papers scheduled in the program
+            count: 35
+          - label: Plenary talks scheduled in the program
+            count: 18
   2007:
     when:
       start: 2007-11-25

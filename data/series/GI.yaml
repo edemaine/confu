@@ -14,6 +14,11 @@ editions:
         url: https://graphicsinterface.org/proceedings/cmccc1969/
         label: Inaugural conference history
     title: Canadian Man-Computer Communications Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote talks documented in the conference archive
+            count: 1
   1971:
     location: Ottawa, Ontario, Canada
     when:
@@ -23,7 +28,15 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/proceedings/cmccc1971/
+        label: Count source
     title: Canadian Man-Computer Communications Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented, as reported by the organizers
+            count: 15
   1973:
     location: Ottawa, Ontario, Canada
     when:
@@ -33,7 +46,15 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/proceedings/cmccc1973/
+        label: Count source
     title: Canadian Man-Computer Communications Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented, as reported by the organizers
+            count: 35
   1975:
     location: Ottawa, Ontario, Canada
     when:
@@ -43,7 +64,15 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/proceedings/cmccc1975/
+        label: Count source
     title: Canadian Man-Computer Communications Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented, as reported by the organizers
+            count: 24
   1977:
     location: Calgary, Alberta, Canada
     when:
@@ -56,11 +85,19 @@ editions:
       - type: source
         url: https://graphicsinterface.org/wp-content/uploads/2015/03/cmccc1977-frontmatter.pdf#page=4
         label: Program chairs
+      - type: source
+        url: https://graphicsinterface.org/proceedings/cmccc1977/
+        label: Count source
     title: Canadian Man-Computer Communications Conference
     committees:
       program:
         - name: Wayne A. Davis
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented, as reported by the organizers
+            count: 23
   1979:
     location: Ottawa, Ontario, Canada
     when:
@@ -70,7 +107,17 @@ editions:
       - type: website
         url: https://graphicsinterface.org/past-conferences/
         label: Society conference archive
+      - type: source
+        url: https://graphicsinterface.org/proceedings/cmccc1979/
+        label: Count source
     title: Canadian Man-Computer Communications Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented, as reported by the organizers
+            count: 24
+          - label: Presented papers withdrawn from the proceedings
+            count: 2
   1981:
     location: Waterloo, Ontario, Canada
     when:
@@ -139,6 +186,9 @@ editions:
       - type: source
         url: https://graphicsinterface.org/wp-content/uploads/2015/03/gi1983-frontmatter.pdf
         label: Program committee roster
+      - type: source
+        url: https://graphicsinterface.org/proceedings/gi1983/
+        label: Conference archive
     title: Graphics Interface 1983
     committees:
       program:
@@ -153,6 +203,10 @@ editions:
         - name: Ching Y. Suen
         - name: Martin Tuori
         - name: Marceli Wein
+    counts:
+      submissions:
+        overall:
+          accepted: 56
   1984:
     location: Ottawa, Ontario, Canada
     when:
@@ -241,6 +295,9 @@ editions:
       - type: source
         url: https://graphicsinterface.org/wp-content/uploads/2015/03/gi1986-frontmatter.pdf
         label: Program committee roster
+      - type: source
+        url: https://graphicsinterface.org/proceedings/gi1986/
+        label: Count source
     title: Graphics Interface 1986
     committees:
       program:
@@ -259,6 +316,11 @@ editions:
         - name: Peter P. Tanner
         - name: Martin Tuori
         - name: Marceli Wein
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented at the joint Graphics Interface and Vision Interface meeting
+            count: 46
   1987:
     location: Toronto, Ontario, Canada
     when:
@@ -1726,6 +1788,9 @@ editions:
         label: Society conference archive
       - type: cfp
         url: https://conferences.graphicsinterface.org/2018/submissions/cfp/
+      - type: source
+        url: https://dblp.org/db/conf/graphicsinterface/graphicsinterface2018.html
+        label: Count source
     title: Graphics Interface 2018
     deadlines:
       - milestone: submission
@@ -1738,6 +1803,11 @@ editions:
       - milestone: camera-ready
         at: 2018-03-19T23:59:00-05:00
         reference: https://conferences.graphicsinterface.org/2018/submissions/cfp/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 32
   2019:
     location: Kingston, Ontario, Canada
     when:
@@ -1864,6 +1934,9 @@ editions:
       - type: source
         url: https://graphicsinterface.org/wp-content/uploads/gi2021-frontmatter.pdf
         label: Proceedings front matter
+      - type: source
+        url: https://dblp.org/db/conf/graphicsinterface/graphicsinterface2021.html
+        label: Count source
     title: Graphics Interface 2021
     deadlines:
       - milestone: submission
@@ -1896,6 +1969,11 @@ editions:
           role: chair
         - name: Ahmed Sabbir Arif
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 36
   2022:
     location: Montréal, Québec, Canada
     when:
@@ -1910,6 +1988,9 @@ editions:
       - type: source
         url: https://graphicsinterface.org/wp-content/uploads/gi2022-frontmatter.pdf#page=6
         label: Program committee roster
+      - type: source
+        url: https://dblp.org/db/conf/graphicsinterface/graphicsinterface2022.html
+        label: Count source
     title: Graphics Interface 2022
     deadlines:
       - milestone: submission
@@ -2000,6 +2081,11 @@ editions:
       organizing:
         - name: Adrien Gruson
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 27
   2023:
     location: Victoria, British Columbia, Canada
     when:
@@ -2014,6 +2100,9 @@ editions:
       - type: source
         url: https://conferences.graphicsinterface.org/2023/committee/
         label: Program committee roster
+      - type: source
+        url: https://conferences.graphicsinterface.org/2023/program-2/
+        label: Count source
     title: Graphics Interface 2023
     deadlines:
       - milestone: submission
@@ -2102,6 +2191,11 @@ editions:
       organizing:
         - name: Miguel Nacenta
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers scheduled in the five paper sessions
+            count: 26
   2024:
     location: Halifax, Nova Scotia, Canada
     when:
@@ -2113,6 +2207,9 @@ editions:
         label: Society conference archive
       - type: cfp
         url: https://conferences.graphicsinterface.org/2024/cfp/
+      - type: source
+        url: https://dblp.org/db/conf/graphicsinterface/graphicsinterface2024.html
+        label: Count source
     title: Graphics Interface 2024
     deadlines:
       - milestone: submission
@@ -2147,6 +2244,11 @@ editions:
         reference: https://conferences.graphicsinterface.org/2024/cfp/
         id: camera-ready-round-2
         label: Round 2
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 37
   2025:
     location: Kelowna, British Columbia, Canada
     when:
@@ -2158,6 +2260,9 @@ editions:
       - type: website
         url: https://conferences.graphicsinterface.org/2025/committee/
         label: Committee
+      - type: source
+        url: https://dblp.org/db/conf/graphicsinterface/graphicsinterface2025.html
+        label: Count source
     title: Graphics Interface 2025
     deadlines:
       - milestone: submission
@@ -2198,6 +2303,11 @@ editions:
       organizing:
         - name: Khalad Hasan
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 32
   2026:
     location: Waterloo, Ontario, Canada
     when:
@@ -2211,6 +2321,9 @@ editions:
       - type: website
         url: https://conferences.graphicsinterface.org/2026/committee/
         label: Committee
+      - type: source
+        url: https://dblp.org/db/conf/graphicsinterface/graphicsinterface2026.html
+        label: Count source
     title: Graphics Interface 2026
     deadlines:
       - milestone: submission
@@ -2251,6 +2364,11 @@ editions:
       organizing:
         - name: Daniel Vogel
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 55
   2027:
     location: Winnipeg, Manitoba, Canada
     when:

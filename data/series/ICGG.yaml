@@ -26,6 +26,9 @@ editions:
       - type: source
         url: https://www.heldermann-verlag.de/jgg/jgg20/j20h2crof.pdf
         label: Society history by Frank M. Croft
+      - type: source
+        url: https://www.graphicscience.jp/icgg/files/13_file.pdf
+        label: Count source
     when:
       start: 1978-06-14
       end: 1978-06-18
@@ -37,6 +40,11 @@ editions:
           role: chair
         - name: Jack Brown
         - name: Steve M. Slaby
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented (approximate)
+            count: 20
   1984:
     title: 2nd International Conference on Engineering and Computer Graphics
     location: Beijing, China
@@ -61,6 +69,11 @@ editions:
           role: chair
     notes:
       - A participant’s history reports 82 conference papers presented.
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented, as reported by the conference historian
+            count: 82
   1988:
     title: 3rd International Conference on Engineering Graphics and Descriptive Geometry
     location: Vienna, Austria
@@ -73,6 +86,9 @@ editions:
       - type: source
         url: https://www.heldermann-verlag.de/jgg/jgg20/j20h2crof.pdf
         label: Society history by Frank M. Croft
+      - type: source
+        url: https://www.graphicscience.jp/icgg/files/13_file.pdf
+        label: Count source
     when:
       start: 1988-07-11
       end: 1988-07-16
@@ -82,6 +98,11 @@ editions:
           role: chair
         - name: Hellmuth Stachel
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented (approximate)
+            count: 98
   1990:
     title: 4th International Conference on Engineering Computer Graphics and Descriptive Geometry
     location: Miami, Florida, USA
@@ -94,6 +115,9 @@ editions:
       - type: source
         url: https://www.heldermann-verlag.de/jgg/jgg20/j20h2crof.pdf
         label: Society history by Frank M. Croft
+      - type: source
+        url: https://www.graphicscience.jp/icgg/files/14_file.pdf
+        label: Count source
     acronym: ICECGDG
     when:
       start: 1990-06-11
@@ -105,6 +129,13 @@ editions:
       organizing:
         - name: Oktay Ural
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the proceedings
+            count: 92
+          - label: Invited plenary talks
+            count: 3
   1992:
     title: 5th International Conference on Engineering Computer Graphics and Descriptive Geometry
     location: Melbourne, Victoria, Australia
@@ -123,6 +154,9 @@ editions:
       - type: source
         url: https://www.graphicscience.jp/icgg/files/25_file.pdf
         label: Contemporary conference report
+      - type: source
+        url: https://www.graphicscience.jp/about/7_list_detail.html
+        label: Count source
     acronym: ICECGDG
     when:
       start: 1992-08-17
@@ -134,6 +168,13 @@ editions:
         - name: Larry Goss
           role: chair
         - name: Paul Brown
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the report’s plenary program
+            count: 7
+          - label: Papers presented by the Japanese delegation
+            count: 23
   1994:
     title: 6th International Conference on Engineering Computer Graphics and Descriptive Geometry
     location: Tokyo, Japan
@@ -146,10 +187,18 @@ editions:
       - type: source
         url: https://f-rep.org/frep/publications
         label: Dates in proceedings citation
+      - type: source
+        url: https://www.graphicscience.jp/icgg/files/15_file.pdf#page=2
+        label: Organizers’ conference report
     acronym: ICECGDG
     when:
       start: 1994-08-19
       end: 1994-08-23
+    counts:
+      submissions:
+        overall:
+          accepted: 157
+          invited: 4
   1996:
     title: 7th International Conference on Engineering Computer Graphics and Descriptive Geometry
     location: Kraków, Poland
@@ -162,7 +211,15 @@ editions:
       - type: source
         url: https://www.icgg2024.jp/html/program/download/icgg2024-Cocchiarella-Opening.pdf
         label: Society history presentation
+      - type: source
+        url: https://www.graphicscience.jp/about/7_list_detail.html
+        label: Count source
     acronym: ICECGDG
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented by the Japanese delegation
+            count: 28
   1998:
     title: 8th International Conference on Engineering Computer Graphics and Descriptive Geometry
     location: Austin, Texas, USA
@@ -175,10 +232,18 @@ editions:
       - type: source
         url: https://www.ams.sunysb.edu/~jsbm/events98.html
         label: Contemporary conference listing
+      - type: source
+        url: https://www.graphicscience.jp/icgg/files/17_file.pdf
+        label: Count source
     acronym: ICECGDG
     when:
       start: 1998-07-31
       end: 1998-08-03
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentations reported by the Japanese society
+            count: 117
   2000:
     title: 9th International Conference on Geometry and Graphics
     location: Johannesburg, South Africa
@@ -188,6 +253,16 @@ editions:
     links:
       - type: website
         url: https://isgg.net/isgg-conference-series/
+      - type: source
+        url: https://www.graphicscience.jp/about/7_list_detail.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented
+            count: 73
+          - label: Invited talks
+            count: 4
   2002:
     title: 10th International Conference on Geometry and Graphics
     location: Kyiv, Ukraine
@@ -197,6 +272,16 @@ editions:
     links:
       - type: website
         url: https://isgg.net/isgg-conference-series/
+      - type: source
+        url: https://www.graphicscience.jp/about/7_list_detail.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented
+            count: 94
+          - label: Invited talks
+            count: 4
   2004:
     title: 11th International Conference on Geometry and Graphics
     location: Guangzhou, Guangdong, China
@@ -231,10 +316,16 @@ editions:
       - type: source
         url: https://www.graphicscience.jp/_files/icgg/icgg.pdf#page=1
         label: Conference statistics
+      - type: source
+        url: https://www.graphicscience.jp/_files/icgg/icgg.pdf
+        label: Count source
     counts:
       submissions:
         notes:
           - The society reported about 90 scheduled presentations, with fewer delivered because of airline disruptions.
+        breakdown:
+          - label: Presentations scheduled (approximate)
+            count: 90
       registrations:
         total: 90
   2008:
@@ -369,6 +460,9 @@ editions:
         url: https://isgg.net/isgg-conference-series/
       - type: cfp
         url: https://www.graphicscience.jp/journal_data/files/141_file.pdf#page=43
+      - type: source
+        url: https://www.graphicscience.jp/journal_data/files/144_file.pdf#page=23
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2014-01-13
@@ -388,6 +482,13 @@ editions:
         at: 2014-07-11
         tier: regular
         reference: https://www.graphicscience.jp/journal_data/files/141_file.pdf#page=43
+    counts:
+      submissions:
+        breakdown:
+          - label: Full-paper talks in the parallel sessions
+            count: 147
+          - label: Poster presentations
+            count: 15
   2016:
     title: 17th International Conference on Geometry and Graphics
     location: Beijing, China
@@ -582,6 +683,9 @@ editions:
       submissions:
         notes:
           - The preface reports over 280 scientific contributions submitted for review, and about 80% published in the proceedings.
+        breakdown:
+          - label: Papers listed in the proceedings
+            count: 221
   2021:
     title: 19th International Conference on Geometry and Graphics
     location: Online
@@ -976,6 +1080,12 @@ editions:
       - type: proceedings
         url: https://link.springer.com/book/9783032378804
         label: Proceedings, volume 3
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-38310-5/1
+        label: Proceedings preface
+      - type: source
+        url: https://matematika.hr/2026/09/odrzana-22-medunarodna-konferencija-o-geometriji-i-grafici-icgg-2026/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2026-02-26
@@ -1161,6 +1271,18 @@ editions:
         - name: Neda Lovričević
         - name: Željka Milin Šipuš
         - name: Marija Šimić Horvath
+    counts:
+      submissions:
+        overall:
+          submitted: 148
+          accepted: 123
+        breakdown:
+          - label: Oral presentations reported after the conference
+            count: 111
+          - label: Poster presentations reported after the conference
+            count: 11
+          - label: Plenary lectures reported after the conference
+            count: 4
   2028:
     title: 23th International Conference on Geometry and Graphics
     location: Vancouver, British Columbia, Canada

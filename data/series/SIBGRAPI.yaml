@@ -261,6 +261,9 @@ editions:
         label: Society meeting minutes
       - type: cfp
         url: https://www.netlib.org/na-digest-html/98/v98n13.html
+      - type: source
+        url: https://dblp.org/db/conf/sibgrapi/sibgrapi1998.html
+        label: Count source
     committees:
       program:
         - name: Luciano da Fontoura Costa
@@ -294,6 +297,11 @@ editions:
       - milestone: camera-ready
         at: 1998-07-06
         reference: https://www.netlib.org/na-digest-html/98/v98n13.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 63
   1999:
     title: Brazilian Symposium on Computer Graphics and Image Processing
     location: Campinas, Brazil
@@ -443,6 +451,9 @@ editions:
         label: Program committee roster
       - type: cfp
         url: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+      - type: source
+        url: https://dblp.org/db/conf/sibgrapi/sibgrapi2002.html
+        label: Count source
     committees:
       program:
         - name: Luiz Marcos Gonçalves
@@ -575,6 +586,11 @@ editions:
         at: 2002-08-29
         label: Forum of Dissertations and Theses
         reference: https://conferences.visionbib.com/2002/sibgrapi-10-02-call.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 87
   2003:
     title: Brazilian Symposium on Computer Graphics and Image Processing
     location: São Carlos, Brazil
@@ -775,6 +791,14 @@ editions:
       - type: proceedings
         url: https://dblp.dagstuhl.de/db/conf/sibgrapi/sibgrapi2007.html
         label: Proceedings bibliography
+      - type: source
+        url: https://dblp.org/db/conf/sibgrapi/sibgrapi2007.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 40
   2008:
     title: Brazilian Symposium on Computer Graphics and Image Processing
     location: Campo Grande, Brazil
@@ -1393,6 +1417,9 @@ editions:
         label: Proceedings bibliography
       - type: website
         url: https://natalnet.br/sibgrapi2022/
+      - type: source
+        url: https://dblp.org/db/conf/sibgrapi/sibgrapi2022.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2022-07-17
@@ -1410,6 +1437,11 @@ editions:
         previous:
           - at: 2022-09-04
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 53
   2023:
     location: Rio Grande, Rio Grande do Sul, Brazil
     when:
@@ -1609,6 +1641,9 @@ editions:
       - type: cfp
         url: https://sibgrapi.sbc.org.br/2026/#tracks
         label: Track calls and deadlines
+      - type: source
+        url: https://whova.com/embedded/event/13Kdkn7Kj6Kg2TwdSoMFGU1kN%40PE7xTOfzqyW03Dsno%3D/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2026-08-31
@@ -1661,6 +1696,25 @@ editions:
         - name: Fábio Augusto Menocci Cappabianco
           track: GRSL
           role: guest editor
+    counts:
+      submissions:
+        breakdown:
+          - label: Oral papers scheduled in the main technical track
+            count: 78
+          - label: Posters scheduled in the main technical track
+            count: 27
+          - label: Papers scheduled in the Computers & Graphics track
+            count: 5
+          - label: Papers scheduled in the Geoscience and Remote Sensing Letters track
+            count: 7
+          - label: Presentations scheduled in the Workshop of Industrial Applications
+            count: 11
+          - label: Presentations scheduled in the Workshop of Theses and Dissertations
+            count: 5
+          - label: Presentations scheduled in the Workshop of Works in Progress
+            count: 29
+          - label: Presentations scheduled in the Workshop of Undergraduate Works
+            count: 46
 links:
   - type: website
     url: https://sibgrapi.sbc.org.br/

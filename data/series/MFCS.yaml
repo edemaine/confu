@@ -33,6 +33,9 @@ editions:
       - type: source
         url: https://bcpw.bg.pw.edu.pl/Content/1710/download/
         label: Contemporaneous conference report
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/mfcs/mfcs73.html
+        label: Count source
     committees:
       program:
         - name: J. Becvar
@@ -46,6 +49,11 @@ editions:
           role: chair
     notes:
       - A contemporaneous conference report records more than 150 participants.
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 50
   1974:
     title: 3rd International Symposium on Mathematical Foundations of Computer Science
     when:
