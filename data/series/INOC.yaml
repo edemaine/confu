@@ -20,6 +20,10 @@ editions:
     committees:
       organizing:
         - name: Walid Ben-Ameur
+    counts:
+      submissions:
+        overall:
+          submitted: 165
   2005:
     title: 2nd International Network Optimization Conference
     when:
@@ -249,6 +253,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20130216065334id_/http://eventos.ull.es/inoc2013/important-dates/
+      - type: source
+        url: https://www.sciencedirect.com/journal/electronic-notes-in-discrete-mathematics/vol/41/suppl/C
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2012-12-10
@@ -269,6 +276,11 @@ editions:
         deliverable: paper
         tracks:
           - Journal special issue
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the Electronic Notes in Discrete Mathematics proceedings
+            count: 70
   2015:
     title: 7th International Network Optimization Conference
     when:
@@ -285,6 +297,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://mailman.euro-online.org/hyperkitty/list/enog%40mail.euro-online.org/thread/FEWJNHOMTEMY4PS7CZ4ZQ6FL4CFYFFMU/
+      - type: source
+        url: https://www.sciencedirect.com/journal/electronic-notes-in-discrete-mathematics/vol/52/suppl/C
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2014-12-15
@@ -340,6 +355,11 @@ editions:
         - name: S. van Hoesel
         - name: S. Voß
         - name: H. Yaman
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the Electronic Notes in Discrete Mathematics proceedings
+            count: 47
   2017:
     title: 8th International Network Optimization Conference
     when:
@@ -367,6 +387,12 @@ editions:
       - type: source
         url: https://ciencias.ulisboa.pt/sites/default/files/poster_inoc2017.pdf
         label: Conference poster
+      - type: source
+        url: http://inoc2017.fc.ul.pt/uploads/1/5/1/4/15140734/program.pdf
+        label: Count source
+      - type: source
+        url: https://www.sciencedirect.com/journal/electronic-notes-in-discrete-mathematics/vol/64/suppl/C
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2016-11-15
@@ -406,6 +432,13 @@ editions:
         - name: Paula Moura
           affiliation: Universidade de Lisboa
           role: cochair
+    counts:
+      submissions:
+        breakdown:
+          - label: Parallel sessions in the conference program
+            count: 26
+          - label: Papers in the Electronic Notes in Discrete Mathematics proceedings
+            count: 37
   2019:
     title: 9th International Network Optimization Conference
     when:

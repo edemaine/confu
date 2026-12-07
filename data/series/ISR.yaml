@@ -231,6 +231,16 @@ editions:
       - type: source
         url: https://ci.nii.ac.jp/author/DA00451859
         label: Conference record
+      - type: source
+        url: https://publications.gc.ca/collections/collection_2026/isde-ised/c12-57/C12-57-1984-12-eng.pdf#page=6
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Abstracts submitted for the proceedings
+            count: 270
+          - label: Technical papers selected for the proceedings
+            count: 60
   1985:
     when:
       start: 1985-09-11
@@ -341,6 +351,14 @@ editions:
       - type: source
         url: https://ci.nii.ac.jp/author/DA00451859
         label: Conference record
+      - type: source
+        url: https://groups.google.com/g/comp.robotics/c/b7xj_2OxzPg
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed across the technical sessions
+            count: 117
   1994:
     when:
       start: 1994-04-25
@@ -408,11 +426,19 @@ editions:
         label: Conference record
       - type: cfp
         url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C8F7DE131AB31F5815617168D16835C6/S0263574797000830a.pdf/div-class-title-news-from-the-international-federation-of-robotics-for-span-class-italic-robotica-span-div.pdf
+      - type: source
+        url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C0B7F7091BF8A61AE270E46F93586BFC/S0263574798000915a.pdf/div-class-title-news-from-the-international-federation-of-robotics-for-robotica-div.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 1997-10-28
         deliverable: abstract
         reference: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C8F7DE131AB31F5815617168D16835C6/S0263574797000830a.pdf/div-class-title-news-from-the-international-federation-of-robotics-for-span-class-italic-robotica-span-div.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: Specialist one-day sessions reported by the federation
+            count: 4
   1999:
     when:
       start: 1999-10-27
@@ -565,11 +591,19 @@ editions:
         label: Conference record
       - type: cfp
         url: https://www.automate.org/robotics/news/isr-robotik-2010
+      - type: source
+        url: https://dblp.org/db/conf/isr/isr2010.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2009-11-13
         deliverable: abstract
         reference: https://www.automate.org/robotics/news/isr-robotik-2010
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the joint proceedings
+            count: 192
   2011:
     when:
       start: 2011-03-21
@@ -616,6 +650,14 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/isr/2013.html
         label: Conference record
+      - type: source
+        url: https://dblp.org/db/conf/isr/isr2013.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 152
   2014:
     when:
       start: 2014-06-02
@@ -655,11 +697,19 @@ editions:
         label: Conference record
       - type: cfp
         url: https://www.vde.com/resource/blob/839620/abfdd7b26e30f99c897864f92792f06f/itg-news--2016-1-download-akkordeon-data.pdf#page=24
+      - type: source
+        url: https://www.proceedings.com/content/030/030901webtoc.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2016-01-18
         deliverable: abstract
         reference: https://www.vde.com/resource/blob/839620/abfdd7b26e30f99c897864f92792f06f/itg-news--2016-1-download-akkordeon-data.pdf#page=24
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the proceedings table of contents
+            count: 99
   2017-americas:
     when:
       start: 2017-04-03
@@ -774,6 +824,9 @@ editions:
         label: Conference record
       - type: cfp
         url: https://ifr.org/downloads/press/isr-2018---call-for-papers-data.pdf
+      - type: source
+        url: https://www.proceedings.com/content/041/041045webtoc.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2018-01-08
@@ -786,6 +839,11 @@ editions:
       - milestone: camera-ready
         at: 2018-03-30
         reference: https://ifr.org/downloads/press/isr-2018---call-for-papers-data.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the proceedings table of contents
+            count: 82
   2019:
     when:
       start: 2019-04-08
@@ -808,6 +866,9 @@ editions:
         label: Conference record
       - type: cfp
         url: https://ifr.org/downloads/press2018/Call_for_Papers_ISR_2020_Munich.pdf
+      - type: source
+        url: https://www.home-of-welding.com/storage/media/documents/5149/program-download-data.pdf
+        label: Count source
     notes:
       - The organizers postponed the meeting from June 17–18 in Munich and held it online in December.
     deadlines:
@@ -826,6 +887,13 @@ editions:
       organizing:
         - name: Alexander Verl
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynotes announced by the organizers
+            count: 5
+          - label: Individually scheduled presentation listings
+            count: 42
   2021:
     location: Yekaterinburg, Russia
     title: 53rd International Symposium on Robotics
@@ -845,6 +913,14 @@ editions:
       - type: source
         url: https://ifr.org/ifr-press-releases/news/iera-award-isr-and-roundtable
         label: Conference record
+      - type: source
+        url: https://web.archive.org/web/20221208071856id_/https://www.vde-verlag.de/buecher/ivz/9783800758913_INHALT_01.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the proceedings table of contents
+            count: 51
   2023-americas:
     when:
       start: 2023-05-22
@@ -898,6 +974,9 @@ editions:
       - type: cfp
         url: https://ifr.org/img/uploads/ISR_2025_Call_for_Presentation_-_new_deadline.pdf
         label: Call for presentations
+      - type: source
+        url: https://www.venturesquare.net/1012370/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-06-01
@@ -908,6 +987,11 @@ editions:
         deliverable: presentation
         label: Final presentation
         reference: https://ifr.org/img/uploads/ISR_2025_Call_for_Presentation_-_new_deadline.pdf
+    counts:
+      submissions:
+        breakdown:
+          - label: Sessions announced for the joint robotics symposium and business conference
+            count: 40
   2026:
     when:
       start: 2026-06-22

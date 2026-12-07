@@ -21,6 +21,9 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_1998/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_1998/talks.csv
+        label: Count source
     title: 1st Workshop on Quantum Information Processing
     committees:
       program:
@@ -68,6 +71,11 @@ editions:
         at: 1998-01-02
         tier: regular
         reference: https://web.archive.org/web/20100422225206/http://www.brics.dk:80/Activities/98/aqip/
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 27
   1999:
     location: Chicago, Illinois, USA
     when:
@@ -85,6 +93,9 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_1999/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_1999/talks.csv
+        label: Count source
     title: 2nd Workshop on Quantum Information Processing
     year: 1998
     committees:
@@ -117,6 +128,11 @@ editions:
           affiliation: DePaul University
         - name: Geri Kupiec
           affiliation: DePaul University
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 25
   2000:
     location: Montréal, Québec, Canada
     when:
@@ -134,6 +150,9 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2000/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2000/talks.csv
+        label: Count source
     title: 3rd Workshop on Quantum Information Processing
     year: 1999
     committees:
@@ -142,6 +161,11 @@ editions:
           affiliation: Universite de Montreal
         - name: Richard Cleve
           affiliation: University of Calgary
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 28
   2001:
     title: 4th Workshop on Quantum Information Processing
     when:
@@ -170,6 +194,9 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2001/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2001/talks.csv
+        label: Count source
     committees:
       organizing:
         - name: Harry Buhrman
@@ -178,6 +205,11 @@ editions:
           affiliation: CWI
         - name: Ronald de Wolf
           affiliation: CWI
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 28
   2002:
     location: Yorktown Heights, New York, USA
     when:
@@ -195,6 +227,9 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2002/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2002/talks.csv
+        label: Count source
     title: 5th Workshop on Quantum Information Processing
     committees:
       organizing:
@@ -204,6 +239,11 @@ editions:
         - name: David DiVincenzo
           affiliation: IBM Watson Research Center
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 20
   2003:
     location: Berkeley, California, USA
     when:
@@ -218,8 +258,16 @@ editions:
       - type: website
         url: https://qip.iaqi.org/2003/
         label: Organizer site mirror
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2003/talks.csv
+        label: Count source
     title: 6th Conference on Quantum Information Processing
     year: 2002
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 35
   2004:
     location: Waterloo, Ontario, Canada
     when:
@@ -237,6 +285,9 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2004/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2004/talks.csv
+        label: Count source
     title: 7th Conference on Quantum Information Processing
     committees:
       program:
@@ -267,6 +318,11 @@ editions:
         - name: Rita Schwander
         - name: Karen Wiatowski
         - name: Lena Yost
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 33
   2005:
     location: Cambridge, Massachusetts, USA
     when:
@@ -284,6 +340,9 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2005/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2005/talks.csv
+        label: Count source
     title: 8th Conference on Quantum Information Processing
     committees:
       organizing:
@@ -294,6 +353,11 @@ editions:
           affiliation: MIT
         - name: Peter Shor
           affiliation: MIT
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 33
   2006:
     location: Paris, France
     when:
@@ -311,6 +375,12 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2006/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2006/talks.csv
+        label: Count source
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2006/posters.csv
+        label: Count source
     title: 9th Conference on Quantum Information Processing
     committees:
       program:
@@ -370,6 +440,13 @@ editions:
         at: 2005-12-15
         tier: regular
         reference: http://web.archive.org/web/20051016054631/http://www.lri.fr/qip06/
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 40
+          - label: Posters listed in the International Association for Quantum Information archive
+            count: 60
   2007:
     location: Brisbane, Queensland, Australia
     when:
@@ -387,6 +464,9 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2007/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2007/talks.csv
+        label: Count source
     title: 10th Conference on Quantum Information Processing
     committees:
       program:
@@ -402,6 +482,11 @@ editions:
         at: 2006-12-12
         deliverable: talk
         reference: https://qip.iaqi.org/2007/
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 38
   2008:
     location: New Delhi, India
     when:
@@ -419,6 +504,12 @@ editions:
       - type: website
         url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2008/committees.csv
         label: Committee roster
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2008/talks.csv
+        label: Count source
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2008/posters.csv
+        label: Count source
     title: 11th Conference on Quantum Information Processing
     year: 2007
     committees:
@@ -477,6 +568,13 @@ editions:
         at: 2007-11-15
         tier: early
         reference: https://qip.iaqi.org/2008/
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 42
+          - label: Posters listed in the International Association for Quantum Information archive
+            count: 36
   2009:
     location: Santa Fe, New Mexico, USA
     when:
@@ -497,6 +595,12 @@ editions:
       - type: source
         url: https://qip.iaqi.org/2009/dates.html
         label: Important dates
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2009/talks.csv
+        label: Count source
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2009/posters.csv
+        label: Count source
     title: 12th Conference on Quantum Information Processing
     committees:
       organizing:
@@ -566,6 +670,13 @@ editions:
         at: 2008-12-28
         tier: regular
         reference: https://qip.iaqi.org/2009/dates.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 39
+          - label: Posters listed in the International Association for Quantum Information archive
+            count: 77
   2010:
     location: Zurich, Switzerland
     when:
@@ -776,6 +887,12 @@ editions:
         label: Committee roster
       - type: cfp
         url: http://web.archive.org/web/20161008094837/http://www.crm.umontreal.ca/QIP2012/callforpapers_e.php
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2012/talks.csv
+        label: Count source
+      - type: source
+        url: https://github.com/IAQI/QuantumDB/blob/main/data/conferences/qip_2012/posters.csv
+        label: Count source
     title: 15th Conference on Quantum Information Processing
     year: 2011
     committees:
@@ -859,6 +976,13 @@ editions:
         deliverable: poster
         label: Poster deadline B
         reference: http://web.archive.org/web/20161008094837/http://www.crm.umontreal.ca/QIP2012/callforpapers_e.php
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the International Association for Quantum Information archive
+            count: 44
+          - label: Posters listed in the International Association for Quantum Information archive
+            count: 128
   2013:
     location: Beijing, China
     when:

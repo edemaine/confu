@@ -199,6 +199,9 @@ editions:
       - type: source
         url: https://personales.unican.es/santosf/CVO.pdf#page=21
         label: Organizing committee coordinator’s CV
+      - type: source
+        url: https://dblp.org/db/conf/egc/egc2005.html
+        label: Count source
     plenary:
       - name: Prosenjit K. Bose
         affiliation: Carleton University
@@ -219,6 +222,11 @@ editions:
           affiliation: Universidad de Cantabria
         - name: David Orden
           affiliation: Universidad de Alcalá de Henares
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributions indexed in the proceedings
+            count: 121
   2007:
     title: 12th Encuentros de Geometría Computacional
     when:
@@ -267,6 +275,9 @@ editions:
       - type: cfp
         url: https://www.infor.uva.es/egc07/fechas.html
         label: Updated important dates
+      - type: source
+        url: https://web.archive.org/web/20091221144214id_/http://www.infor.uva.es/egc07/descargas/programa.pdf
+        label: Count source
     plenary:
       - name: Stefan Langerman
         affiliation: Université libre de Bruxelles
@@ -284,6 +295,13 @@ editions:
           affiliation: Universidad de Alcalá
         - name: Belén Palop
           affiliation: Universidad de Valladolid
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the program
+            count: 30
+          - label: Invited talks in the program
+            count: 3
   2009:
     title: 13th Encuentros de Geometría Computacional
     deadlines:
@@ -316,6 +334,16 @@ editions:
       - type: cfp
         url: https://www.sarielhp.org/research/CG/compgeom/msg01422.html
         label: Call for papers
+      - type: source
+        url: https://web.archive.org/web/20100331122932id_/http://metodosestadisticos.unizar.es/~egc09/index_archivos/Estadisticas%20para%20pagina%20web.pdf
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed presentations
+            count: 29
+          - label: Invited speakers
+            count: 5
   2011:
     title: 14th Spanish Meeting on Computational Geometry
     deadlines:

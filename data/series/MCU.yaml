@@ -23,6 +23,12 @@ editions:
         label: Proceedings catalog
       - type: cfp
         url: https://www.ifip.org/images/stories/ifip/public/Newsletter/1983to2003/1997-sep.pdf#page=12
+      - type: source
+        url: https://dblp.org/db/conf/mcu/mcu1998-1.html
+        label: Count source
+      - type: source
+        url: https://dblp.org/db/conf/mcu/mcu1998-2.html
+        label: Count source
     title: 2nd International Conference on Machines, Computations and Universality
     when:
       start: 1998-03-23
@@ -32,6 +38,13 @@ editions:
         at: 1997-09-30
         deliverable: paper
         reference: https://www.ifip.org/images/stories/ifip/public/Newsletter/1983to2003/1997-sep.pdf#page=12
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings, volume 1
+            count: 11
+          - label: Papers indexed in the proceedings, volume 2
+            count: 15
   2001:
     location: Chișinău, Moldova
     when:
@@ -42,6 +55,9 @@ editions:
         url: https://www-old.sigmod.org/publications/dblp/db/conf/mcu/index.html
       - type: cfp
         url: https://categories.org.au/archives/list/categories-list%40categories.org.au/thread/7VO43WJ5DY6OWBNUZETTDAWGXZ2WE5FI/
+      - type: source
+        url: https://dblp.org/db/conf/mcu/mcu2001.html
+        label: Count source
     title: 3rd International Conference on Machines, Computations and Universality
     deadlines:
       - milestone: submission
@@ -57,6 +73,11 @@ editions:
       - milestone: camera-ready
         at: 2001-02-15
         reference: https://categories.org.au/archives/list/categories-list%40categories.org.au/thread/7VO43WJ5DY6OWBNUZETTDAWGXZ2WE5FI/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 22
   2004:
     location: Saint Petersburg, Russia
     when:
@@ -66,6 +87,11 @@ editions:
       - type: proceedings
         url: https://link.springer.com/book/10.1007/b106980
     title: 4th International Conference on Machines, Computations and Universality
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 26
   2007:
     when:
       start: 2007-09-10
@@ -86,6 +112,9 @@ editions:
         url: https://link.springer.com/book/10.1007/978-3-540-74593-8
       - type: cfp
         url: https://www.illc.uva.nl/NewsandEvents/Archives/2007/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-74593-8/1
+        label: Count source
     fees:
       registration:
         currency: EUR
@@ -103,6 +132,11 @@ editions:
             tier: late
             audience: student
     title: 5th International Conference on Machines, Computations and Universality
+    counts:
+      submissions:
+        breakdown:
+          - label: Regular papers in the proceedings
+            count: 18
   2013:
     location: Zurich, Switzerland
     when:
@@ -113,6 +147,9 @@ editions:
         url: https://arxiv.org/abs/1309.0094
       - type: cfp
         url: https://dmatheorynet.blogspot.com/2013/03/dmanet-submission-deadline-extension_28.html
+      - type: source
+        url: https://cgi.cse.unsw.edu.au/~eptcs/content.cgi?MCU2013
+        label: Count source
     title: 6th International Conference on Machines, Computations and Universality
     deadlines:
       - milestone: submission
@@ -128,6 +165,15 @@ editions:
       - milestone: camera-ready
         at: 2013-06-14
         reference: https://dmatheorynet.blogspot.com/2013/03/dmanet-submission-deadline-extension_28.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited talks in the proceedings
+            count: 5
+          - label: Informal presentations in the proceedings
+            count: 6
+          - label: Contributed papers in the proceedings
+            count: 11
   2015:
     location: Famagusta, Cyprus
     when:
@@ -324,6 +370,11 @@ editions:
             submitted: 10
           short-talk:
             submitted: 3
+          Revised proceedings:
+            submitted: 14
+            accepted: 8
+        notes:
+          - The publisher reports 8 reviewed full papers and one invited paper in the revised proceedings.
     committees:
       program:
         - name: Péter Battyányi
@@ -418,3 +469,8 @@ editions:
         - name: KG Subramanian
         - name: György Vaszil
         - name: Tomoyuki Yamakami
+    counts:
+      submissions:
+        breakdown:
+          - label: Confirmed contributed presentations
+            count: 18

@@ -40,6 +40,9 @@ editions:
       - type: source
         url: https://canadam.ca/
         label: Series website
+      - type: source
+        url: https://www.crmath.ca/rapports/en/CRMannual2006-07.pdf
+        label: Count source
     committees:
       program:
         - name: Bill Cook
@@ -80,6 +83,15 @@ editions:
           - amount: "170"
             tier: late
             audience: student
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited minisymposia talks
+            count: 51
+          - label: Contributed minisymposia talks
+            count: 62
+          - label: Contributed talks
+            count: 71
   2009:
     title: 2nd Canadian Discrete and Algorithmic Mathematics Conference
     when:
@@ -95,6 +107,9 @@ editions:
       - type: program
         url: https://canadam.org/archives/2009/programme_e.html
         label: Conference program
+      - type: source
+        url: https://www.crmath.ca/rapports/en/CRMannual2008-09.pdf#page=32
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2008-12-08
@@ -170,6 +185,15 @@ editions:
         - name: Gena Hahn
           affiliation: Montréal
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary lectures
+            count: 8
+          - label: Talks in invited minisymposia
+            count: 47
+          - label: Talks in contributed minisymposia
+            count: 75
   2011:
     title: 3rd Canadian Discrete and Algorithmic Mathematics Conference
     when:
@@ -188,6 +212,15 @@ editions:
       - type: program
         url: https://canadam.org/archives/2011/program/
         label: Conference program
+      - type: source
+        url: https://canadam.org/archives/2011/program/schedule_contributed_talk/
+        label: Count source
+      - type: source
+        url: https://canadam.org/archives/2011/program/schedule_invited_mini/
+        label: Count source
+      - type: source
+        url: https://canadam.org/archives/2011/program/schedule_contributed_mini/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2011-01-29
@@ -271,6 +304,15 @@ editions:
           affiliation: Victoria
         - name: Jacobus Swarts
           affiliation: Vancouver Island University
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talk sessions in the schedule
+            count: 17
+          - label: Invited minisymposia in the schedule
+            count: 8
+          - label: Contributed minisymposia in the schedule
+            count: 25
   2013:
     title: 4th Canadian Discrete and Algorithmic Mathematics Conference
     when:
@@ -289,6 +331,15 @@ editions:
       - type: program
         url: https://canadam.org/archives/2013/program/
         label: Conference program
+      - type: source
+        url: https://canadam.org/archives/2013/program/schedule_contributed_talk/
+        label: Count source
+      - type: source
+        url: https://canadam.org/archives/2013/program/schedule_invited_mini/
+        label: Count source
+      - type: source
+        url: https://canadam.org/archives/2013/program/schedule_contributed_mini/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2013-02-10
@@ -364,6 +415,15 @@ editions:
           affiliation: Memorial
         - name: Ryan Tifenbach
           affiliation: Memorial
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talk sessions in the schedule
+            count: 16
+          - label: Invited minisymposia in the schedule
+            count: 9
+          - label: Contributed minisymposia in the schedule
+            count: 28
   2015:
     title: 5th Canadian Discrete and Algorithmic Mathematics Conference
     when:
@@ -382,6 +442,15 @@ editions:
       - type: program
         url: https://canadam.org/archives/2015/program/
         label: Conference program
+      - type: source
+        url: https://canadam.org/archives/2015/program/schedule_contributed_talk/
+        label: Count source
+      - type: source
+        url: https://canadam.org/archives/2015/program/schedule_invited_mini/
+        label: Count source
+      - type: source
+        url: https://canadam.org/archives/2015/program/schedule_contributed_mini/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2015-02-15
@@ -452,6 +521,15 @@ editions:
         - name: Chris Soteros
           affiliation: Saskatchewan
           role: cochair
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talk sessions in the schedule
+            count: 10
+          - label: Invited minisymposia in the schedule
+            count: 9
+          - label: Contributed minisymposia in the schedule
+            count: 16
   2017:
     title: 6th Canadian Discrete and Algorithmic Mathematics Conference
     topics:
@@ -477,6 +555,15 @@ editions:
       - type: program
         url: https://canadam.org/archives/2017/program/CanaDAM_2017_Program.pdf
         label: Conference program
+      - type: source
+        url: https://canadam.org/archives/2017/program/schedule_contributed_talk/
+        label: Count source
+      - type: source
+        url: https://canadam.org/archives/2017/program/schedule_invited_mini/
+        label: Count source
+      - type: source
+        url: https://canadam.org/archives/2017/program/schedule_contributed_mini/
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2017-03-01
@@ -560,6 +647,15 @@ editions:
           affiliation: Ryerson
         - name: Pawel Pralat
           affiliation: Ryerson
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talk sessions in the schedule
+            count: 18
+          - label: Invited minisymposia in the schedule
+            count: 10
+          - label: Contributed minisymposia in the schedule
+            count: 23
   2019:
     title: 7th Canadian Discrete and Algorithmic Mathematics Conference
     topics:
@@ -797,6 +893,13 @@ editions:
         at: 2023-05-25
         tier: regular
         reference: https://canadam.org/archives/2023/deadlines.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited minisymposia in the program
+            count: 11
+          - label: Contributed minisymposia in the program
+            count: 13
   2025:
     title: 10th Canadian Discrete and Algorithmic Mathematics Conference
     topics:

@@ -26,6 +26,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20160613030541/http://www.architecturalgeometry.org/aag08/dates.html
+      - type: source
+        url: https://web.archive.org/web/20231207030748id_/http://www.architecturalgeometry.org/aag08/aag08_program.pdf
+        label: Count source
     committees:
       program:
         - name: Pierre Alliez
@@ -72,6 +75,13 @@ editions:
         deliverable: abstract
       - milestone: notification
         at: 2008-07-01
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks listed in the program
+            count: 14
+          - label: Posters listed in the program
+            count: 20
   2010:
     title: 2nd Advances in Architectural Geometry
     when:
@@ -86,6 +96,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20100427070140/http://www.architecturalgeometry.at/aag10/dates.php
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-7091-0309-8/1
+        label: Publisher’s proceedings preface
     deadlines:
       - milestone: submission
         at: 2010-05-22
@@ -97,6 +110,14 @@ editions:
         at: 2010-07-02
       - milestone: camera-ready
         at: 2010-07-16
+    counts:
+      submissions:
+        by-track:
+          Proceedings papers:
+            submitted: 59
+            accepted: 15
+        notes:
+          - The proceedings preface gives the number of submissions selected for the volume.
   2012:
     title: 3rd Advances in Architectural Geometry
     when:
@@ -112,6 +133,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20120404123315/http://aag12.architecturalgeometry.at/?page_id=8
+      - type: source
+        url: https://link.springer.com/book/10.1007/978-3-7091-1251-9
+        label: Count source
     deadlines:
       - milestone: submission-registration
         at: 2012-05-07
@@ -141,6 +165,11 @@ editions:
         at: 2012-07-30
         tracks:
           - Posters
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 26
   2014:
     title: 4th Advances in Architectural Geometry
     when:
@@ -155,6 +184,9 @@ editions:
       - type: source
         url: https://www.architecturalgeometry.org/aag14/?page_id=45
         label: Committee members
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-11418-7/1
+        label: Publisher’s proceedings preface
     committees:
       program:
         - name: Robert Aish
@@ -272,6 +304,14 @@ editions:
           affiliation: KAUST and ASU
         - name: Rene Ziegler
           affiliation: Waagner Biro
+    counts:
+      submissions:
+        by-track:
+          Proceedings papers:
+            submitted: 65
+            accepted: 24
+        notes:
+          - The proceedings preface reports the peer-reviewed paper track separately from workshop proposals and posters.
   2016:
     title: 5th Advances in Architectural Geometry
     when:
@@ -539,6 +579,9 @@ editions:
         label: Rescheduled dates
       - type: cfp
         url: https://www.aag2020.com/call-for-contributions
+      - type: source
+        url: https://www.aag2020.com/programme
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2020-04-10
@@ -556,6 +599,11 @@ editions:
         at: 2020-05-29
     notes:
       - The symposium took place April 28–29, 2021, following two days of workshops.
+    counts:
+      submissions:
+        breakdown:
+          - label: Numbered papers in the program
+            count: 27
   2023:
     title: 8th Advances in Architectural Geometry
     when:
