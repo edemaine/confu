@@ -26,6 +26,9 @@ editions:
         label: Conference schedule
       - type: cfp
         url: https://web.archive.org/web/20160416232504/http://computationalfabrication.pages.ist.ac.at/posters/
+      - type: source
+        url: https://web.archive.org/web/20160416232504id_/http://computationalfabrication.pages.ist.ac.at/posters/
+        label: Count source
     committees:
       organizing:
         - name: Wojciech Matusik
@@ -45,6 +48,15 @@ editions:
         at: 2016-03-31
         tracks:
           - Posters
+    counts:
+      submissions:
+        breakdown:
+          - label: Posters and demos listed for presentation
+            count: 24
+          - label: Research talks scheduled
+            count: 9
+          - label: Industry talks scheduled
+            count: 2
   2017:
     title: 1st Annual ACM Symposium on Computational Fabrication
     when:

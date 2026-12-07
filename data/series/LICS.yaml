@@ -21,6 +21,12 @@ editions:
       - type: source
         url: https://lics.siglog.org/archive/pc.html#1986
         label: Committee archive
+      - type: source
+        url: https://lics.siglog.org/archive/1986/index.html#papers
+        label: Count source
+      - type: source
+        url: https://lics.siglog.org/archive/1986/index.html#invited
+        label: Count source
     committees:
       program:
         - name: R. Boyer
@@ -40,6 +46,13 @@ editions:
         - name: D. Scott
         - name: M. Vardi
         - name: R. Waldinger
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed papers listed in the conference archive
+            count: 39
+          - label: Invited papers listed in the conference archive
+            count: 3
   1987:
     when:
       start: 1987-06-22
@@ -59,6 +72,12 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.ams.org/journals/notices/198611/198611FullIssue.pdf#page=76
+      - type: source
+        url: https://lics.siglog.org/archive/1987/index.html#papers
+        label: Count source
+      - type: source
+        url: https://lics.siglog.org/archive/1987/index.html#invited
+        label: Count source
     committees:
       program:
         - name: David Gries
@@ -83,6 +102,13 @@ editions:
       - milestone: submission
         at: 1986-12-09
         deliverable: paper
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed papers listed in the conference archive
+            count: 34
+          - label: Invited papers listed in the conference archive
+            count: 3
   1988:
     when:
       start: 1988-07-05
@@ -1055,11 +1081,22 @@ editions:
       - type: source
         label: Deadline source
         url: https://lics.siglog.org/lics03/
+      - type: source
+        url: https://lics.siglog.org/lics03/accepted03.txt
+        label: Official accepted papers announcement
+      - type: source
+        url: https://lics.siglog.org/lics03/short-accepted03.txt
+        label: Count source
     counts:
       submissions:
         breakdown:
           - label: authored proceedings contributions
             count: 40
+          - label: Short presentations accepted
+            count: 14
+        overall:
+          submitted: 122
+          accepted: 34
     committees:
       program:
         - name: Michael Benedikt

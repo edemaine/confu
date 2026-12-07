@@ -16,6 +16,14 @@ editions:
       - type: source
         url: https://www.vldb.org/dblp/db/conf/wdag/index.html
         label: DISC and WDAG bibliography
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9780773573475_A23656412/preview-9780773573475_A23656412.pdf#page=12
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Research contributions published in the workshop proceedings
+            count: 12
   1987:
     acronym: WDAG
     title: International Workshop on Distributed Algorithms on Graphs
@@ -2152,15 +2160,24 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.disc-conference.org/wp/mirrors/disc2021/call-for-papers/index.html
+      - type: source
+        url: https://www.disc-conference.org/wp/mirrors/disc2021/accepted-papers-2021/index.html
+        label: Conference accepted papers list
+      - type: source
+        url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol209-disc2021/LIPIcs.DISC.2021.0/LIPIcs.DISC.2021.0.pdf
+        label: Count source
     counts:
       submissions:
         overall:
           submitted: 135
+          accepted: 61
         breakdown:
           - label: regular papers published
             count: 40
           - label: brief announcements published
             count: 21
+          - label: Keynote talks with abstracts in the proceedings
+            count: 2
     committees:
       program:
         - name: Seth Gilbert

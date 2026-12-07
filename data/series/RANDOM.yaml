@@ -163,14 +163,17 @@ editions:
       - milestone: camera-ready
         at: 2000-05-07
     when:
-      start: 2000-07-15
-      end: 2000-07-15
+      start: 2000-07-14
+      end: 2000-07-14
     location: Geneva, Switzerland
     links:
       - type: website
         url: http://sigact.acm.org/~rand2000/RANDOM2000.html
       - type: website
         url: http://cui.unige.ch/~icalp/workshop/random/pagedegarde.html
+      - type: source
+        url: https://web.archive.org/web/20010817104103id_/http://cui.unige.ch/~icalp/workshop/random/program.html
+        label: Count source
     committees:
       program:
         - name: Yossi Azar
@@ -195,6 +198,11 @@ editions:
       - type: sibling
         series: ICALP
         edition: 2000
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the workshop program
+            count: 7
   2001:
     title: 5th International Workshop on Randomization and Approximation Techniques in Computer Science
     deadlines:

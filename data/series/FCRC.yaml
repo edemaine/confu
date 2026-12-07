@@ -14,6 +14,14 @@ editions:
       - type: website
         url: https://archive.cra.org/CRN/issues/9301.pdf
         label: Conference announcement
+      - type: source
+        url: https://archive.cra.org/CRN/issues/9301.pdf#page=12
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary speakers named in the advance announcement
+            count: 4
   1996:
     title: 1996 Federated Computing Research Conference
     when:
@@ -23,6 +31,9 @@ editions:
     links:
       - type: website
         url: http://www.acm.org/conferences/fcrc/
+      - type: source
+        url: https://acm-stoc.org/stoc1996/program96.pdf#page=2
+        label: Count source
     relationships:
       - type: part-of
         series: CAREERS
@@ -86,6 +97,13 @@ editions:
         series: NIM
         edition: 1996
         direction: incoming
+    counts:
+      submissions:
+        breakdown:
+          - label: Morning plenary talks scheduled
+            count: 5
+          - label: Conference-wide panel scheduled
+            count: 1
   1999:
     title: 1999 Federated Computing Research Conference
     when:
@@ -95,6 +113,9 @@ editions:
     links:
       - type: website
         url: http://www.acm.org/fcrc/fcrc99/index.html
+      - type: source
+        url: https://web.archive.org/web/20030630175203id_/http://www.acm.org/fcrc/fcrc99/index.html#plenary
+        label: Count source
     relationships:
       - type: part-of
         series: CRAW
@@ -141,6 +162,11 @@ editions:
         series: LCTES
         edition: 1999
         direction: incoming
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks scheduled, including the Turing Award lecture
+            count: 5
   2003:
     title: 2003 Federated Computing Research Conference
     when:
@@ -150,6 +176,9 @@ editions:
     links:
       - type: website
         url: http://www.acm.org/fcrc/fcrc2003.html
+      - type: source
+        url: https://web.archive.org/web/20070108190052id_/http://www.acm.org/fcrc/plenary.htm
+        label: Count source
     plenary:
       - name: Michael Rabin
       - name: Michael Flynn
@@ -212,11 +241,18 @@ editions:
         series: SOFTVIS
         edition: 2003
         direction: incoming
+    counts:
+      submissions:
+        breakdown:
+          - label: Morning plenary talks listed in the conference schedule
+            count: 5
+          - label: Turing Award lecture scheduled
+            count: 1
   2007:
     title: 2007 Federated Computing Research Conference
     when:
-      start: 2007-06-11
-      end: 2007-06-13
+      start: 2007-06-08
+      end: 2007-06-16
     location: San Diego, California, USA
     deadlines:
       - milestone: hotel
@@ -227,6 +263,9 @@ editions:
     links:
       - type: website
         url: http://www.acm.org/fcrc/index2007.html
+      - type: source
+        url: https://web.archive.org/web/20081113040539id_/http://www.acm.org/fcrc/fcrctimeline.pdf
+        label: Count source
     plenary:
       - name: Chuck Moore
       - name: David Culler and Deborah Estrin
@@ -291,6 +330,15 @@ editions:
         series: SSRE
         edition: 2007
         direction: incoming
+    counts:
+      submissions:
+        breakdown:
+          - label: Morning plenary talks scheduled
+            count: 5
+          - label: Computing Community Consortium evening talks scheduled
+            count: 4
+          - label: Turing Award lecture scheduled
+            count: 1
   2011:
     when:
       start: 2011-06-04
@@ -299,6 +347,16 @@ editions:
     links:
       - type: website
         url: http://www.acm.org/fcrc/
+      - type: source
+        url: https://web.archive.org/web/20110823065032id_/http://www.acm.org/fcrc/plenary_2011.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Morning plenary talks scheduled
+            count: 5
+          - label: Turing Award lecture scheduled
+            count: 1
   2015:
     location: Portland, Oregon, USA
     when:
@@ -308,7 +366,15 @@ editions:
       - type: website
         url: https://www.sigada.org/ada_letters/August2014.pdf
         label: ACM announcement
+      - type: source
+        url: https://sigmodrecord.org/publications/sigmodRecord/1503/entire-issue.pdf#page=57
+        label: Count source
     title: 2015 Federated Computing Research Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks and Turing Award lecture announced in SIGMOD Record
+            count: 6
   2019:
     location: Phoenix, Arizona, USA
     when:
@@ -318,7 +384,20 @@ editions:
       - type: website
         url: https://www.acm.org/binaries/content/assets/press-releases/2019/january/acm-2019-conferences.pdf
         label: ACM announcement
+      - type: source
+        url: https://fcrc.acm.org/binaries/content/assets/sigs/fcrc/fcrc-2019/fcrc-2019-program.pdf
+        label: Count source
+      - type: source
+        url: https://www.acm.org/binaries/content/assets/press-releases/2019/june/fcrc-2019.pdf
+        label: Count source
     title: 2019 Federated Computing Research Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks scheduled
+            count: 3
+          - label: Turing Award lecture session scheduled
+            count: 1
   2023:
     location: Orlando, Florida, USA
     when:
@@ -330,7 +409,20 @@ editions:
       - type: website
         url: https://www.acm.org/binaries/content/assets/sigs/conference-planning-guide/march-23-25-conf-rpt-by-region.pdf
         label: ACM announcement
+      - type: source
+        url: https://www.podc.org/podc2023/schedule/
+        label: Count source
+      - type: source
+        url: https://www.sigmetrics.org/sigmetrics2023/program.html
+        label: Count source
     title: 2023 Federated Computing Research Conference
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks scheduled
+            count: 5
+          - label: Conference-wide plenary panel scheduled
+            count: 1
   2027:
     location: Atlanta, Georgia, USA
     links:

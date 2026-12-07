@@ -20,6 +20,9 @@ editions:
       - type: source
         url: https://api.pageplace.de/preview/DT0400.9781439870044_A23986324/preview-9781439870044_A23986324.pdf#page=10
         label: Origami 3 preface
+      - type: source
+        url: https://toyo.repo.nii.ac.jp/record/14118/files/%E7%94%B2%E7%AC%AC502%E5%8F%B7_%E6%9C%AC%E6%96%87.pdf#page=12
+        label: Count source
     committees:
       organizing:
         - name: Humiaki Huzita
@@ -29,6 +32,8 @@ editions:
         breakdown:
           - label: talks at the meeting
             count: 17
+          - label: Papers tallied in the published proceedings
+            count: 28
   1994:
     title: 2nd International Meeting of Origami Science and Scientific Origami
     location: Seian University of Art and Design, Otsu, Shiga, Japan
@@ -47,6 +52,9 @@ editions:
       - type: source
         url: https://api.pageplace.de/preview/DT0400.9781439870044_A23986324/preview-9781439870044_A23986324.pdf#page=10
         label: Organizing committee source
+      - type: source
+        url: https://abcdocz.com/doc/691056/origami-science-andamp
+        label: Count source
     committees:
       organizing:
         - name: Koryo Miura
@@ -55,6 +63,11 @@ editions:
         - name: Tomoko Fuse
         - name: Toshikazu Kawasaki
         - name: Jun Maekawa
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the published proceedings
+            count: 52
   2001:
     title: 3rd International Meeting on Origami in Science, Mathematics, and Education
     deadlines:
@@ -121,11 +134,18 @@ editions:
         label: Proceedings editor’s publication note
       - type: cfp
         url: https://web.archive.org/web/20060603054546/http://langorigami.com/science/4osme/4osme.php4
+      - type: source
+        url: https://langorigami.com/article/4osme/
+        label: Count source
     counts:
       submissions:
         breakdown:
           - label: published papers
             count: 46
+          - label: Plenary talks scheduled
+            count: 2
+          - label: Contributed talks scheduled
+            count: 70
     committees:
       program:
         - name: Robert J. Lang
@@ -263,11 +283,21 @@ editions:
       - type: source
         label: Deadline source
         url: https://origami.jp/archives/6osme/index.html
+      - type: source
+        url: https://origami.jp/archives/6osme/program/6OSME-Abstracts2014.pdf#page=4
+        label: Program and abstracts preface
     counts:
       registrations:
         total: 262
         byAudience:
           student: 52
+      submissions:
+        overall:
+          submitted: 168
+          accepted: 137
+          invited: 2
+        acceptedAs:
+          poster: 12
     committees:
       organizing:
         - name: Ichiro Hagiwara
@@ -472,6 +502,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20240620184920/http://www.impactengineering.org/8OSME/
+      - type: source
+        url: https://web.archive.org/web/20240806143922id_/http://www.impactengineering.org/8OSME/data/upload/image/20240714/1720968624874784.pdf#page=3
+        label: Conference program welcome message
     year: 2024
     plenary:
       - name: Tomoko Fuse
@@ -485,6 +518,13 @@ editions:
         breakdown:
           - label: published papers
             count: 128
+          - label: Keynote speakers listed in the conference program
+            count: 6
+        by-track:
+          Abstracts:
+            submitted: 191
+          Full papers:
+            submitted: 127
     committees:
       organizing:
         - name: Guoxing Lu

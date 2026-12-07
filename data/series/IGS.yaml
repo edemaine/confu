@@ -19,6 +19,9 @@ editions:
         url: https://igs2016.mi.fu-berlin.de/
       - type: program
         url: https://igs2016.mi.fu-berlin.de/IGS2016_conference-program.pdf
+      - type: source
+        url: https://igs2016.mi.fu-berlin.de/program.html
+        label: Count source
     notes:
       - The program combines the three partner conferences. The separately registered summer school preceded the summit.
     committees:
@@ -32,6 +35,13 @@ editions:
         - name: Jarek Rossignac
         - name: Michela Spagnuolo
         - name: Wenping Wang
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited lectures in the main summit program
+            count: 3
+          - label: Public lectures scheduled at Urania Berlin
+            count: 3
   2019:
     title: 2nd International Geometry Summit
     location: Simon Fraser University, Vancouver, British Columbia, Canada
@@ -93,6 +103,9 @@ editions:
       - type: source
         url: https://igs2023.imati.cnr.it/registration.html
         label: Registration dates
+      - type: source
+        url: https://igs2023.imati.cnr.it/doc/IGS2023_Poster_Collection.pdf#page=4
+        label: Joint poster proceedings preface
     committees:
       organizing:
         - name: Michela Spagnuolo
@@ -129,6 +142,12 @@ editions:
         reference: https://igs2023.imati.cnr.it/registration.html
         tier: regular
         label: Author registration
+    counts:
+      submissions:
+        overall:
+          accepted: 19
+        acceptedAs:
+          Joint posters: 19
   2027:
     title: 4th International Geometry Summit
     location: Suntec Singapore Convention & Exhibition Centre, Singapore

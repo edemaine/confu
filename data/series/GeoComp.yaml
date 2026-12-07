@@ -46,6 +46,10 @@ editions:
         breakdown:
           - label: Posters presented
             count: 15
+          - label: Keynote talks in the conference program
+            count: 5
+          - label: Regular talks in the conference program
+            count: 18
   2026:
     location: CIRM, Marseille, France
     when:
@@ -59,6 +63,9 @@ editions:
       - type: program
         url: https://geocomp2026.sciencesconf.org/resource/page/id/2
         label: Poster titles and abstracts
+      - type: source
+        url: https://geocomp2026.sciencesconf.org/resource/page/id/1
+        label: Count source
     committees:
       organizing:
         - name: Jacques-Olivier Lachaud
@@ -74,3 +81,10 @@ editions:
         - name: Éric Colin de Verdière
         - name: Jörg Peters
         - name: Isabelle Sivignon
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed in the scientific program
+            count: 27
+          - label: Posters listed across the two poster sessions
+            count: 19
