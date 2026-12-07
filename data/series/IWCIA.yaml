@@ -13,7 +13,15 @@ editions:
       - type: proceedings
         url: https://play.google.com/store/books/details/A_Saoudi_Parallel_Image_Processing?id=L7HsCgAAQBAJ
         label: Published conference proceedings
+      - type: source
+        url: https://www.worldscientific.com/toc/ijprai/06/02n03
+        label: Count source
     title: 1st International Conference on Parallel Image Analysis
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop special issue
+            count: 16
   1992:
     location: Ube, Japan
     when:
@@ -23,14 +31,34 @@ editions:
       - type: website
         url: https://isaim2024.cs.ou.edu/iwcia.html
         label: Workshop history
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-56346-6
+        label: Count source
     title: 2nd International Conference on Parallel Image Analysis
+    counts:
+      submissions:
+        breakdown:
+          - label: Refereed communications in the proceedings
+            count: 20
+          - label: Invited papers in the proceedings
+            count: 3
+          - label: Tutorial summaries in the proceedings
+            count: 1
   1994:
     location: Washington, District of Columbia, USA
     links:
       - type: website
         url: https://isaim2024.cs.ou.edu/iwcia.html
         label: Workshop history
+      - type: source
+        url: https://doi.org/10.1142/9789812797742
+        label: Count source
     title: 3rd International Workshop on Combinatorial Image Analysis
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the published workshop volume
+            count: 13
   1995:
     location: Lyon, France
     links:
@@ -39,6 +67,9 @@ editions:
         label: Workshop history
       - type: cfp
         url: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/30-IAPR-TC10.pdf#page=7
+      - type: source
+        url: https://www.worldscientific.com/toc/ijprai/11/07
+        label: Count source
     title: 4th International Workshop on Combinatorial Image Analysis
     when:
       start: 1995-12-07
@@ -53,6 +84,11 @@ editions:
       - milestone: camera-ready
         at: 1995-11-01
         reference: https://iapr-tc10.univ-lr.fr/wp-content/uploads/2020/07/30-IAPR-TC10.pdf#page=7
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop special issue
+            count: 8
   1997:
     location: Hiroshima, Japan
     links:
@@ -62,6 +98,9 @@ editions:
       - type: website
         url: https://iapr.org/docs/newsletters/1997-Vol-19-No-1.pdf#page=9
         label: IAPR workshop calendar
+      - type: source
+        url: https://web.archive.org/web/20000918214543/http://kelp.ke.sys.hiroshima-u.ac.jp/iwpia/program.html
+        label: Count source
     title: 5th International Workshop on Combinatorial Image Analysis
     when:
       start: 1997-09-29
@@ -74,6 +113,13 @@ editions:
       - milestone: camera-ready
         at: 1997-08-01
         reference: https://iapr.org/docs/newsletters/1997-Vol-19-No-1.pdf#page=9
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the workshop program
+            count: 21
+          - label: Invited talks in the workshop program
+            count: 3
   1999:
     location: Chennai, India
     links:
@@ -83,10 +129,18 @@ editions:
       - type: website
         url: https://pksaha.lab.uiowa.edu/sites/pksaha.lab.uiowa.edu/files/2023-09/SahaCVUIowa.pdf#page=22
         label: Presenter’s bibliography
+      - type: source
+        url: https://www.worldscientific.com/toc/ijprai/14/04
+        label: Count source
     title: 6th International Workshop on Combinatorial Image Analysis
     when:
       start: 1999-01-15
       end: 1999-01-16
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the workshop special issue
+            count: 8
   2000:
     title: "7th International Workshop on Combinatorial Image Analysis: Theory and Applications"
     deadlines:
@@ -131,6 +185,9 @@ editions:
         label: Workshop history
       - type: cfp
         url: https://sarielhp.org/research/CG/compgeom/msg00664.html
+      - type: source
+        url: https://dblp.org/db/journals/endm/endm12.html
+        label: Count source
     title: 9th International Workshop on Combinatorial Image Analysis
     when:
       start: 2003-05-14
@@ -167,6 +224,11 @@ editions:
         - name: Rani Siromoney
         - name: Patrick S.P. Wang
         - name: Gerhard Woeginger
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the published proceedings
+            count: 32
   2004:
     location: Auckland, New Zealand
     links:
@@ -1290,6 +1352,14 @@ editions:
           affiliation: CINVESTAV-IPN, Mexico
         - name: Jinhui Xu
           affiliation: SUNY University at Buffalo, USA
+    counts:
+      submissions:
+        by-track:
+          Joint proceedings:
+            submitted: 25
+            accepted: 14
+        notes:
+          - The volume covers both the workshop and the International Symposium on Artificial Intelligence and Mathematics.
   2025:
     location: Szeged, Hungary
     when:

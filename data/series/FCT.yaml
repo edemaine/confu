@@ -18,6 +18,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-37084-0/1
         label: Proceedings front matter
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-08442-8
+        label: Count source
     committees:
       program:
         - name: Marek Karpiński
@@ -34,6 +37,11 @@ editions:
         - name: Andrzej Salwicki
         - name: Zbigniew Semadeni
         - name: Andrzej Wiweger
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 63
   1979:
     when:
       start: 1979-09-17
@@ -46,6 +54,11 @@ editions:
       - url: https://dblp.org/rec/conf/fct/1979
         type: source
         label: Bibliographic record
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 50
   1981:
     when:
       start: 1981-08-24
@@ -62,6 +75,9 @@ editions:
         label: Proceedings front matter
       - type: cfp
         url: https://ir.cwi.nl/pub/27512/Nr.%202%20(oktober%201980)#page=36
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-10854-8
+        label: Count source
     committees:
       program:
         - name: J. Berstel
@@ -89,6 +105,9 @@ editions:
       submissions:
         notes:
           - The proceedings preface reports more than 100 submissions.
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 50
     deadlines:
       - milestone: submission
         at: 1981-01-10
@@ -165,10 +184,16 @@ editions:
       - type: source
         url: https://ir.cwi.nl/pub/27512/Nr.%2010%20(oktober%201984)#page=41
         label: Contemporary conference announcement
+      - type: source
+        url: https://link.springer.com/book/10.1007/BFb0028784
+        label: Count source
     counts:
       submissions:
         overall:
           submitted: 114
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 53
     committees:
       program:
         - name: K. R. Apt
@@ -230,10 +255,16 @@ editions:
       - url: https://link.springer.com/content/pdf/bfm:978-3-540-48138-6/1
         type: source
         label: Proceedings front matter
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-18740-5
+        label: Count source
     counts:
       submissions:
         overall:
           submitted: 195
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 110
   1989:
     when:
       start: 1989-08-21
@@ -245,6 +276,14 @@ editions:
       - url: https://dblp.org/rec/conf/fct/1989
         type: source
         label: Bibliographic record
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-51498-8
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 47
   1991:
     when:
       start: 1991-09-09

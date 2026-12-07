@@ -38,6 +38,11 @@ editions:
     when:
       start: 1988-03-24
       end: 1988-03-25
+    counts:
+      submissions:
+        breakdown:
+          - label: Abstracts in the workshop booklet
+            count: 20
   1989:
     title: 5th European Workshop on Computational Geometry
     location: Freiburg, Germany
@@ -80,9 +85,17 @@ editions:
       - type: website
         url: http://eurocg.org/
         label: Series website
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-46459-4/1
+        label: Count source
     when:
       start: 1991-03-21
       end: 1991-03-22
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributions presented at the workshop
+            count: 25
   1992:
     title: 8th European Workshop on Computational Geometry
     when:
@@ -262,6 +275,14 @@ editions:
         label: Series website
       - type: website
         url: https://web.archive.org/web/19980125135516/https://www-info1.informatik.uni-wuerzburg.de/CG97/
+      - type: source
+        url: https://www.eurocg.org/www-info1.informatik.uni-wuerzburg.de/CG97/prg.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in the program
+            count: 23
   1998:
     title: 14th European Workshop on Computational Geometry
     deadlines:
@@ -283,6 +304,14 @@ editions:
       - url: https://www.ams.sunysb.edu/~jsbm/events98.html
         type: source
         label: Conference announcement in Joe Mitchell's event list
+      - type: source
+        url: https://dccg.upc.edu/html/events/cg98/cg98.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in the program
+            count: 37
   1999:
     title: 15th European Workshop on Computational Geometry
     deadlines:
@@ -305,6 +334,14 @@ editions:
         label: Series website
       - type: website
         url: https://web.archive.org/web/20060524063009/http://geometry.poly.edu/cg99/
+      - type: source
+        url: https://www.eurocg.org/CG99.AP.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers on the accepted list
+            count: 42
   2000:
     title: 16th European Workshop on Computational Geometry
     deadlines:
@@ -324,6 +361,14 @@ editions:
         label: Series website
       - type: website
         url: https://web.archive.org/web/20010517234446/http://www.cs.bgu.ac.il/~cg2000/
+      - type: source
+        url: https://www.eurocg.org/www.cs.bgu.ac.il/~cg2000/CGProgram.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in the program
+            count: 37
   2001:
     title: 17th European Workshop on Computational Geometry
     deadlines:
@@ -348,6 +393,14 @@ editions:
         label: Series website
       - type: website
         url: http://eurocg.org/cg01/www
+      - type: source
+        url: https://www.eurocg.org/cg01/www/program.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in the preliminary program
+            count: 47
   2002:
     title: 18th European Workshop on Computational Geometry
     deadlines:
@@ -838,6 +891,11 @@ editions:
       submissions:
         overall:
           submitted: 85
+        breakdown:
+          - label: Contributed abstracts in the workshop booklet
+            count: 68
+          - label: Invited abstracts in the workshop booklet
+            count: 3
   2011:
     title: 27th European Workshop on Computational Geometry
     deadlines:

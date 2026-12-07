@@ -19,6 +19,14 @@ editions:
     links:
       - type: website
         url: http://www-mat.upc.es/limda/comb01/
+      - type: source
+        url: https://dblp.org/db/journals/endm/endm10.html
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the published proceedings
+            count: 70
   2003:
     deadlines:
       - milestone: submission
@@ -45,6 +53,9 @@ editions:
       - type: proceedings
         url: https://iti.mff.cuni.cz/series/2003.html
         label: Conference abstracts
+      - type: source
+        url: https://dblp.org/db/journals/endm/endm17.html
+        label: Count source
     committees:
       program:
         - name: Martin Aigner
@@ -88,6 +99,13 @@ editions:
         - name: Hana Polišenská
         - name: Aleš Pultr
         - name: Pavel Valtr
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the published proceedings
+            count: 55
+          - label: Talks in the program
+            count: 95
   2005:
     deadlines:
       - milestone: submission
@@ -267,6 +285,13 @@ editions:
       - milestone: registration
         at: 2009-06-29
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited talk abstracts
+            count: 9
+          - label: Abstracts in the contributed sessions
+            count: 111
   2011:
     title: 6th European Conference on Combinatorics, Graph Theory and Applications
     when:
@@ -403,6 +428,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-88-7642-475-5/1
         label: Proceedings front matter
+      - type: source
+        url: https://link.springer.com/book/10.1007/978-88-7642-475-5
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2013-03-15
@@ -415,6 +443,11 @@ editions:
       - milestone: registration
         at: 2013-07-01
         tier: early
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 104
   2015:
     title: 8th European Conference on Combinatorics, Graph Theory and Applications
     when:
@@ -944,6 +977,9 @@ editions:
         label: Conference committees
       - type: website
         url: https://eurocomb25.renyi.hu/
+      - type: source
+        url: https://users.mta.renyi.hu/en/news/eurocomb25-record-number-participants-are-coming-conference
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-03-23
@@ -1021,6 +1057,13 @@ editions:
         - name: Attila Sali
           role: cochair
         - name: Gábor Simonyi
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks announced by the organizers
+            count: 10
+          - label: Presentations announced (reported as more than this figure)
+            count: 150
   2027:
     title: 14th European Conference on Combinatorics, Graph Theory and Applications
     when:
