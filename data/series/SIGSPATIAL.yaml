@@ -244,6 +244,9 @@ editions:
         label: Proceedings index
       - type: cfp
         url: https://groups.google.com/g/comp.infosystems.www.users/c/yyR9YxwxSOQ
+      - type: source
+        url: https://dblp.org/db/conf/gis/gis94.html
+        label: Count source
     committees:
       program:
         - name: M. Egenhofer
@@ -281,6 +284,11 @@ editions:
         - name: K. Vadaparty
         - name: Y. Yesha
         - name: G. Zurfluh
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the published proceedings
+            count: 2
   1995:
     title: 3rd ACM Workshop on Advances in Geographic Information Systems
     when:
@@ -295,6 +303,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://omnisterra.com/botany/cp/list/cp95alld/1820.htm
+      - type: source
+        url: https://dblp.org/db/conf/gis/gis95.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 1995-08-04
@@ -303,6 +314,11 @@ editions:
         at: 1995-09-29
       - milestone: camera-ready
         at: 1995-10-27
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the published proceedings
+            count: 16
   1996:
     title: 4th ACM Workshop on Advances in Geographic Information Systems
     when:

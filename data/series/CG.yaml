@@ -348,6 +348,14 @@ editions:
     links:
       - type: website
         url: http://cgw2007.icga.org/
+      - type: source
+        url: https://dke.maastrichtuniversity.nl/m.winands/documents/CGW2007Proceedings.pdf#page=3
+        label: Proceedings preface
+    counts:
+      submissions:
+        overall:
+          submitted: 24
+          accepted: 22
   2008:
     when:
       start: 2008-09-29
@@ -755,6 +763,9 @@ editions:
       - type: source
         url: https://doi.org/10.3233/ICG-190089
         label: ICGA Journal editorial
+      - type: source
+        url: https://journals.sagepub.com/doi/pdf/10.3233/ICG-190088
+        label: Count source
     committees:
       program:
         - name: Tong-Ying Juan
@@ -779,6 +790,15 @@ editions:
         tier: early
       - milestone: camera-ready
         at: 2018-05-15
+    counts:
+      submissions:
+        breakdown:
+          - label: Oral papers presented on July 9
+            count: 9
+          - label: Oral papers presented on July 10
+            count: 11
+          - label: Poster papers published in the September issue
+            count: 1
   2020:
     title: Computers and Games 2020 (cancelled)
     links:
@@ -1092,3 +1112,10 @@ editions:
         at: 2026-06-01T23:59:00-12:00
       - milestone: camera-ready
         at: 2026-08-10T23:59:00-12:00
+    counts:
+      submissions:
+        breakdown:
+          - label: Paper talks in the conference program
+            count: 16
+          - label: Keynotes in the conference program
+            count: 2

@@ -24,6 +24,9 @@ editions:
         url: https://www.cs.le.ac.uk/events/RC2009/
       - type: cfp
         url: https://www.cs.le.ac.uk/events/RC2009/
+      - type: source
+        url: https://www.cs.le.ac.uk/events/RC2009/ScientificProgrammeSlides.html
+        label: Count source
     deadlines:
       - milestone: submission-registration
         at: 2009-01-07
@@ -38,6 +41,15 @@ editions:
       - milestone: camera-ready
         at: 2009-02-27
         reference: https://www.cs.le.ac.uk/events/RC2009/
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the workshop program
+            count: 5
+          - label: Invited talks and tutorials in the workshop program
+            count: 4
+          - label: Contributions in the selected proceedings
+            count: 6
   2010:
     when:
       start: 2010-07-02
@@ -52,6 +64,12 @@ editions:
         label: Historical archive
       - type: cfp
         url: https://web.archive.org/web/20110209062850/http://www.reversible-computation.org/2010/index91b1.html?call_for_papers
+      - type: source
+        url: https://web.archive.org/web/20110209062732/http://www.reversible-computation.org:80/2010/indexa9c4.html?program
+        label: Count source
+      - type: source
+        url: https://www.oldcitypublishing.com/journals/mvlsc-home/mvlsc-issue-contents/mvlsc-volume-18-number-1-2012/
+        label: Count source
     committees:
       program:
         - name: Rolf Drechsler
@@ -67,6 +85,13 @@ editions:
       - milestone: camera-ready
         at: 2010-06-06
         reference: https://web.archive.org/web/20110209062850/http://www.reversible-computation.org/2010/index91b1.html?call_for_papers
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentations in the workshop program
+            count: 18
+          - label: Papers in the selected journal issue
+            count: 7
   2011:
     when:
       start: 2011-07-04
@@ -1429,6 +1454,9 @@ editions:
       - type: source
         url: https://reversible-computation.github.io/2026/committees/
         label: Conference committees
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-032-30839-9/1
+        label: Proceedings preface
     deadlines:
       - milestone: submission-registration
         at: 2026-02-21
@@ -1494,6 +1522,16 @@ editions:
           affiliation: University of Tsukuba
         - name: Shoji Yuen
           affiliation: Nagoya daigaku
+    counts:
+      submissions:
+        overall:
+          submitted: 38
+          accepted: 17
+          invited: 2
+        acceptedAs:
+          full papers: 13
+          work-in-progress papers: 3
+          tool demonstration papers: 1
   2027:
     when:
       start: 2027-07-08

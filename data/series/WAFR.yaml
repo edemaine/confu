@@ -21,6 +21,9 @@ editions:
       - type: source
         url: https://archive.parasollab.web.illinois.edu/events/wafr/wafr1996/committee.html
         label: Archived program committee
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781439864524_A38906346/preview-9781439864524_A38906346.pdf
+        label: Proceedings foreword
     committees:
       program:
         - name: A. Bicchi
@@ -41,6 +44,15 @@ editions:
         - name: J.-P. Laumond
         - name: M. Overmars
     year: 1996
+    counts:
+      submissions:
+        overall:
+          submitted: 27
+        breakdown:
+          - label: Papers in the published proceedings
+            count: 31
+          - label: Invited speakers listed in the proceedings foreword
+            count: 12
   1998:
     title: 3rd International Workshop on the Algorithmic Foundations of Robotics
     deadlines:
@@ -450,6 +462,11 @@ editions:
     when:
       start: 1994-02-17
       end: 1994-02-19
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers presented, as reported by the organizers
+            count: 37
   2010:
     title: 9th International Workshop on the Algorithmic Foundations of Robotics
     when:

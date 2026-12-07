@@ -24,6 +24,15 @@ editions:
       - type: source
         url: https://www.fsttcs.org.in/archives/
         label: Conference archive
+      - type: source
+        url: https://www.fsttcs.org.in/archives/1981/papers.php
+        label: Conference statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 60
+          accepted: 30
+          invited: 1
   1982:
     title: 2nd Conference on Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -34,6 +43,15 @@ editions:
       - type: source
         url: https://www.fsttcs.org.in/archives/
         label: Conference archive
+      - type: source
+        url: https://www.fsttcs.org.in/archives/1982/papers.php
+        label: Conference statistics
+    counts:
+      submissions:
+        overall:
+          submitted: 51
+          accepted: 22
+          invited: 3
   1983:
     title: 3rd Conference on Foundations of Software Technology and Theoretical Computer Science
     deadlines:
@@ -54,6 +72,9 @@ editions:
       - type: source
         url: https://hoanganhduc.github.io/misc/1008908.fm.pdf#page=17
         label: Call for papers in SIGACT News
+      - type: source
+        url: https://www.fsttcs.org.in/archives/1983/papers.php
+        label: Conference statistics
     committees:
       program:
         - name: M. Joseph
@@ -68,6 +89,12 @@ editions:
           affiliation: NCSDCT, Bombay
         - name: R. Siromoney
           affiliation: Madras Christian College
+    counts:
+      submissions:
+        overall:
+          submitted: 60
+          accepted: 27
+          invited: 3
   1984:
     title: 4th Annual Conference on the Foundations of Software Technology and Theoretical Computer Science
     when:
@@ -83,10 +110,16 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-39087-9/1
         label: Proceedings front matter
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-13883-8
+        label: Count source
     counts:
       submissions:
         overall:
           submitted: 58
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 30
     committees:
       program:
         - name: M. Joseph

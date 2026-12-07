@@ -25,12 +25,20 @@ editions:
       - type: source
         url: https://www.asiagraphics.org/GMPConferences
         label: AsiaGraphics conference archive
+      - type: source
+        url: https://dblp.org/db/conf/gmp/gmp2000.html
+        label: Count source
     committees:
       program:
         - name: Ralph Martin
           role: chair
         - name: Wenping Wang
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the published proceedings
+            count: 39
   2002:
     location: Wako, Saitama, Japan
     when:
@@ -45,6 +53,9 @@ editions:
       - type: source
         url: https://www.asiagraphics.org/GMPConferences
         label: AsiaGraphics conference archive
+      - type: source
+        url: https://dblp.org/db/conf/gmp/gmp2002.html
+        label: Count source
     committees:
       program:
         - name: Ralph Martin
@@ -56,6 +67,11 @@ editions:
           role: chair
         - name: Akitake Makinouchi
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the published proceedings
+            count: 25
   2004:
     location: Beijing, China
     when:

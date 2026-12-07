@@ -33,7 +33,15 @@ editions:
       - type: source
         url: https://www.cl.cam.ac.uk/events/diag2000/dates.html
         label: Important dates
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-44590-0
+        label: Count source
     title: 1st International Conference on the Theory and Application of Diagrams
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries in the published proceedings
+            count: 46
   2002:
     location: Pine Mountain, Georgia, USA
     when:
@@ -133,6 +141,9 @@ editions:
         label: Series history
       - type: cfp
         url: https://listser1000v.linguistlist.org/issues/14/14-2402.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-25931-2/1
+        label: Proceedings preface
     title: 3rd International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -213,6 +224,18 @@ editions:
       - milestone: camera-ready
         at: 2003-12-15
         reference: https://listser1000v.linguistlist.org/issues/14/14-2402.html
+    counts:
+      submissions:
+        by-track:
+          long-paper:
+            submitted: 53
+            accepted: 18
+          poster:
+            submitted: 33
+        acceptedAs:
+          poster: 42
+        notes:
+          - The 42 scheduled posters included some submissions originally made as full papers.
   2006:
     location: Stanford, California, USA
     when:
@@ -227,6 +250,9 @@ editions:
       - type: source
         url: https://diagrams-conference.org/2006/dates.shtml
         label: Important dates
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-35624-0/1
+        label: Proceedings preface
     title: 4th International Conference on the Theory and Application of Diagrams
     committees:
       program:
@@ -310,6 +336,14 @@ editions:
         at: 2006-05-14
         tier: early
         reference: https://diagrams-conference.org/2006/dates.shtml
+    counts:
+      submissions:
+        acceptedAs:
+          long-paper: 13
+          short-paper: 9
+          poster: 13
+        notes:
+          - The preface groups 22 accepted extended abstracts, nine selected for short talks.
   2008:
     location: Herrsching am Ammersee, Germany
     when:
