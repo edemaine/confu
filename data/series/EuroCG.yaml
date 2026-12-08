@@ -865,6 +865,9 @@ editions:
       - type: program
         url: https://www.computational-geometry.org/abstracts/eurocg/2010.pdf
         label: Booklet of abstracts
+      - type: source
+        url: https://www.eurocg.org/2010/proceedings.pdf#page=3
+        label: Proceedings preface and contents
     plenary:
       - name: Timothy M. Chan
         affiliation: U Waterloo
@@ -891,11 +894,15 @@ editions:
       submissions:
         overall:
           submitted: 85
+          accepted: 68
+          invited: 3
         breakdown:
           - label: Contributed abstracts in the workshop booklet
             count: 68
           - label: Invited abstracts in the workshop booklet
             count: 3
+        notes:
+          - The editors identify the contributed abstracts and invited lectures separately.
   2011:
     title: 27th European Workshop on Computational Geometry
     deadlines:

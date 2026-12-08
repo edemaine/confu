@@ -524,11 +524,15 @@ editions:
       - type: source
         url: https://groups.google.com/g/comp.graphics/c/vYsfPCGKnm4
         label: Registration deadlines
+      - type: proceedings
+        url: https://graphicsinterface.org/proceedings/gi1992/
+        label: Program and proceedings
     title: Graphics Interface 1992
     counts:
       submissions:
         overall:
-          accepted: 37
+          accepted: 34
+          invited: 3
     committees:
       program:
         - name: Eugene Fiume
@@ -2324,6 +2328,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/graphicsinterface/graphicsinterface2026.html
         label: Count source
+      - type: source
+        url: https://conferences.graphicsinterface.org/2026/posters-and-demonstrations/
+        label: Count source
     title: Graphics Interface 2026
     deadlines:
       - milestone: submission
@@ -2369,6 +2376,10 @@ editions:
         breakdown:
           - label: Papers indexed in the proceedings
             count: 55
+          - label: posters in the conference program
+            count: 28
+          - label: demonstrations in the conference program
+            count: 12
   2027:
     location: Winnipeg, Manitoba, Canada
     when:

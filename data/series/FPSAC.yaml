@@ -167,13 +167,25 @@ editions:
       - type: proceedings
         url: https://fpsac-archive.github.io/FPSAC92/toc_posters.pdf
         label: Proceedings preface
+      - type: source
+        url: https://fpsac-archive.github.io/FPSAC92/proceedings.pdf#page=3
+        label: Proceedings foreword
     counts:
       submissions:
         overall:
           submitted: 71
+          accepted: 44
+          invited: 9
         breakdown:
           - label: articles indexed in the associated proceedings issue
             count: 31
+          - label: software demonstrations in the workshop program
+            count: 2
+        acceptedAs:
+          talk: 31
+          poster: 13
+        notes:
+          - The editors report 31 contributed talks and 13 poster presentations.
     committees:
       program:
         - name: Maylis Delest
@@ -3758,13 +3770,21 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20220301000000/http://math.iisc.ac.in/fpsac2022/
+      - type: source
+        url: https://math.iisc.ac.in/fpsac2022/#schedule
+        label: Count source
     counts:
       submissions:
         overall:
           submitted: 136
+          accepted: 86
         breakdown:
           - label: extended abstracts in the proceedings
             count: 87
+          - label: software demonstrations in the program
+            count: 1
+        notes:
+          - Counts cover the contributed talks and posters. The proceedings also include one software demonstration.
     committees:
       program:
         - name: Svante Linusson
@@ -4094,6 +4114,7 @@ editions:
           - Counted from the proceedings.
         overall:
           accepted: 106
+          submitted: 225
     committees:
       program:
         - name: Marni Mishna
