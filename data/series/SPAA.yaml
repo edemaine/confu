@@ -351,6 +351,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/spaa/spaa98.html
         label: Source for publication count
+      - type: source
+        url: https://spaa.acm.org/1998/acceptpaper.html
+        label: Conference acceptance list
     committees:
       program:
         - name: Phillip B. Gibbons
@@ -372,6 +375,10 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 34
+        overall:
+          accepted: 30
+        notes:
+          - Counted from the organizers’ acceptance list.
   1999:
     title: 11th Annual ACM Symposium on Parallel Algorithms and Architectures
     deadlines:
@@ -939,6 +946,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/spaa/spaa2009.html
         label: Source for publication count
+      - type: source
+        url: https://spaa.acm.org/2009/program.html
+        label: Conference acceptance list
     committees:
       program:
         - name: Michael Bender
@@ -987,6 +997,11 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 48
+        by-track:
+          regular:
+            accepted: 35
+          brief-announcement:
+            accepted: 8
   2010:
     title: 22nd ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -1018,6 +1033,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/spaa/spaa2010.html
         label: Source for publication count
+      - type: source
+        url: https://www.cs.jhu.edu/~spaa/2010/program.html
+        label: Conference acceptance list
     committees:
       program:
         - name: Cynthia Phillips
@@ -1067,6 +1085,11 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 48
+        by-track:
+          regular:
+            accepted: 35
+          brief-announcement:
+            accepted: 10
   2011:
     title: 23rd ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -1130,6 +1153,12 @@ editions:
             count: 35
           - label: brief announcements accepted
             count: 15
+        by-track:
+          regular:
+            submitted: 116
+            accepted: 35
+        notes:
+          - The acceptance rate is for regular papers.
   2012:
     title: ACM Symposium on Parallelism in Algorithms and Architectures
     when:
@@ -1772,6 +1801,12 @@ editions:
         acceptedAs:
           regular: 41
           brief-announcement: 27
+        by-track:
+          Regular-paper selection:
+            submitted: 127
+            accepted: 41
+        notes:
+          - The acceptance rate is for regular papers.
     deadlines:
       - milestone: submission
         at: 2020-02-08
@@ -1806,6 +1841,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://spaa.acm.org/2021/call_for_papers.html
+      - type: source
+        url: https://cris.tau.ac.il/en/publications/proceedings-of-the-33rd-acm-symposium-on-parallelism-in-algorithm/
+        label: Program chairs’ report
     committees:
       program:
         - name: Yossi Azar
@@ -1841,6 +1879,12 @@ editions:
         acceptedAs:
           regular: 35
           brief-announcement: 13
+        by-track:
+          Regular-paper selection:
+            submitted: 96
+            accepted: 35
+        notes:
+          - The acceptance rate is for regular papers.
     deadlines:
       - milestone: submission
         at: 2021-02-08

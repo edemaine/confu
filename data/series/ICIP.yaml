@@ -1204,6 +1204,9 @@ editions:
       - type: source
         url: https://2020.ieeeicip.org/general/organizing-committee/index.html
         label: Conference committees
+      - type: source
+        url: https://2020.ieeeicip.org/list-of-accepted-papers/index.html
+        label: Conference acceptance list
     deadlines:
       - milestone: submission
         at: 2020-02-07
@@ -1236,6 +1239,10 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 698
+        overall:
+          accepted: 703
+        notes:
+          - Counted by distinct paper numbers on the organizers’ acceptance list.
   2021:
     when:
       start: 2021-09-19

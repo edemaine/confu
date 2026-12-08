@@ -162,11 +162,18 @@ editions:
       - url: https://sirocco.hiit.fi/
         type: source
         label: Series website
+      - type: source
+        url: https://web.archive.org/web/20060511220303id_/http://w3.dm.univaq.it/sirocco/
+        label: Count source
     counts:
       submissions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 21
+          - label: contributed presentations in the conference program
+            count: 21
+          - label: invited talks in the conference program
+            count: 3
   2001:
     title: 8th Colloquium on Structural Information and Communication Complexity
     deadlines:
@@ -237,11 +244,18 @@ editions:
       - url: https://sirocco.hiit.fi/
         type: source
         label: Series website
+      - type: source
+        url: https://web.archive.org/web/20021017221221id_/http://www.cti.gr/sirocco2002/accepted-papers.html
+        label: Conference acceptance list
     counts:
       submissions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 21
+        overall:
+          accepted: 21
+        notes:
+          - Counted from the organizers’ acceptance list.
   2003:
     title: 10th Colloquium on Structural Information and Communication Complexity
     deadlines:

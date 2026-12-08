@@ -1147,6 +1147,10 @@ editions:
             count: 54
         overall:
           submitted: 97
+          accepted: 48
+          invited: 3
+        notes:
+          - The foreword gives submissions and the table of contents identifies the selected full papers.
     committees:
       program:
         - name: David Saunders
@@ -1259,6 +1263,12 @@ editions:
             count: 99
         overall:
           accepted: 40
+        by-track:
+          Reviewed papers:
+            submitted: 99
+            accepted: 40
+        notes:
+          - The foreword gives the number of papers accepted for review.
     committees:
       program:
         - name: Laureano Gonzalez-Vega
@@ -2420,6 +2430,9 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3326229
         label: Proceedings front matter
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car65.pdf#page=34
+        label: Count source
     committees:
       program:
         - name: Manuel Kauers
@@ -2514,6 +2527,11 @@ editions:
       submissions:
         overall:
           accepted: 44
+        breakdown:
+          - label: posters presented
+            count: 16
+          - label: software demonstrations presented
+            count: 8
   2020:
     title: 45th International Symposium on Symbolic and Algebraic Computation
     location: Online
@@ -2663,12 +2681,16 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2021/calls/final-call-for-participation.txt
         label: Registration deadlines
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car69.pdf#page=28
+        label: Computeralgebra-Rundbrief conference report
     counts:
       submissions:
         notes:
           - Counted from the organizers’ accepted full papers list.
         overall:
           accepted: 43
+          submitted: 70
     committees:
       program:
         - name: George Labahn
@@ -2787,12 +2809,20 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2022/
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car71.pdf#page=37
+        label: Count source
     counts:
       submissions:
         notes:
           - Counted from the organizers’ accepted full papers list.
         overall:
           accepted: 53
+        breakdown:
+          - label: posters presented
+            count: 17
+          - label: software demonstrations presented
+            count: 5
     committees:
       program:
         - name: Lihong Zhi
@@ -2914,12 +2944,16 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2023/registration.php
         label: Registration deadlines
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car73.pdf#page=36
+        label: Computeralgebra-Rundbrief conference report
     counts:
       submissions:
         notes:
           - Counted from the organizers’ accepted full papers list.
         overall:
           accepted: 56
+          submitted: 103
     committees:
       program:
         - name: Elias Tsigaridas
@@ -3053,12 +3087,16 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2024/registration.php
         label: Registration deadlines
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car75.pdf#page=23
+        label: Computeralgebra-Rundbrief conference report
     counts:
       submissions:
         notes:
           - Counted from the organizers’ accepted full papers list.
         overall:
           accepted: 49
+          submitted: 84
     committees:
       program:
         - name: Wen-shin Lee
@@ -3198,12 +3236,20 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2025/registration.php
         label: Registration deadlines
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car77.pdf#page=31
+        label: Count source
     counts:
       submissions:
         notes:
           - Counted from the organizers’ accepted full papers list.
         overall:
           accepted: 41
+        breakdown:
+          - label: posters presented
+            count: 19
+          - label: software demonstrations presented
+            count: 7
     committees:
       program:
         - name: Sonia Pérez Díaz
