@@ -22,11 +22,16 @@ editions:
       - type: source
         url: https://narchives.dimacs.rutgers.edu/Workshops/DNA/index.html
         label: Workshop website and program
+      - type: source
+        url: https://archive.dimacs.rutgers.edu/Workshops/DNA3/CFP.html
+        label: Organizer’s workshop history
     counts:
       submissions:
         breakdown:
           - label: chapters in the DIMACS proceedings
             count: 9
+        overall:
+          invited: 8
     committees:
       organizing:
         - name: Richard J. Lipton
@@ -289,11 +294,22 @@ editions:
         label: Proceedings front matter
       - type: cfp
         url: https://web.archive.org/web/20010405232935/http://www.cas.usf.edu/dna7/papers.htm
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48017-4/1#page=5
+        label: Proceedings preface
     counts:
       submissions:
         breakdown:
           - label: papers listed in the proceedings
             count: 36
+          - label: papers presented and published from the main abstract submissions
+            count: 26
+          - label: additional poster papers selected for the proceedings
+            count: 9
+        overall:
+          submitted: 44
+        notes:
+          - The submission total counts abstracts received by the program committee.
     committees:
       program:
         - name: Junghuei Chen
@@ -444,6 +460,9 @@ editions:
       - type: source
         url: https://ndl.ethernet.edu.et/bitstream/123456789/42521/1/62.G.%20Goos%2C%20J.%20Hartmanis.pdf#page=6
         label: Proceedings preface with event dates and registration count
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-24628-2/1#page=5
+        label: Proceedings preface
     counts:
       submissions:
         by-track:
@@ -451,11 +470,14 @@ editions:
             submitted: 48
           One-page abstracts:
             submitted: 12
+          Oral presentation selection:
+            submitted: 60
+            accepted: 32
         breakdown:
-          - label: oral presentations selected
-            count: 32
           - label: papers listed in the proceedings
             count: 22
+        notes:
+          - The selection covers both the full-paper and abstract submission tracks.
       registrations:
         total: 106
     committees:
@@ -515,15 +537,26 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-31844-6/1
         label: Proceedings front matter
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-31844-6/1#page=4
+        label: Proceedings preface
     counts:
       submissions:
         breakdown:
-          - label: oral presentations selected
-            count: 30
           - label: papers listed in the proceedings
             count: 39
         overall:
           submitted: 94
+        by-track:
+          Oral presentation selection:
+            submitted: 94
+            accepted: 30
+          Full papers:
+            submitted: 67
+          One-page abstracts:
+            submitted: 27
+        notes:
+          - The selection covers both the full-paper and abstract submission tracks.
     committees:
       program:
         - name: Alessandra Carbone
@@ -553,6 +586,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-34165-9/1
         label: Proceedings front matter
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-34165-9/1#page=4
+        label: Count source
     counts:
       submissions:
         breakdown:
@@ -560,6 +596,8 @@ editions:
             count: 23
           - label: papers listed in the proceedings
             count: 34
+          - label: papers presented as posters
+            count: 47
         overall:
           submitted: 79
     committees:
@@ -664,6 +702,9 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-540-68423-7/1
         label: Proceedings front matter
+      - type: source
+        url: https://www1.udel.edu/chem/chen/news-v2-i1.pdf#page=2
+        label: Meeting report
     counts:
       submissions:
         breakdown:
@@ -671,6 +712,12 @@ editions:
             count: 34
         overall:
           submitted: 72
+          accepted: 60
+        acceptedAs:
+          full paper: 36
+          abstract: 24
+        notes:
+          - The acceptance total covers 36 full papers and 24 abstracts.
     committees:
       steering:
         - name: Lila Kari
@@ -772,6 +819,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20060902142126/http://dna13.memphis.edu/important_dates.php
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-77962-9/1#page=4
+        label: Proceedings preface
     counts:
       submissions:
         breakdown:
@@ -779,6 +829,13 @@ editions:
             count: 30
         overall:
           submitted: 62
+          accepted: 49
+        acceptedAs:
+          oral: 24
+          full-paper poster: 15
+          poster abstract: 10
+        notes:
+          - The preface describes the submission count as approximate.
     committees:
       program:
         - name: Alessandra Carbone
@@ -989,6 +1046,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20100611200153/http://dna15.uark.edu/?q=node/1
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-10604-0/1#page=4
+        label: Proceedings preface
     counts:
       submissions:
         breakdown:
@@ -998,6 +1058,10 @@ editions:
             count: 16
         overall:
           submitted: 38
+          accepted: 30
+        acceptedAs:
+          oral: 20
+          poster: 10
     committees:
       steering:
         - name: Natasha Jonoska
@@ -1120,6 +1184,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20110814200855/http://dna16.ust.hk/dates.htm
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-18305-8/1#page=4
+        label: Count source
     counts:
       submissions:
         overall:
@@ -1134,6 +1201,8 @@ editions:
             count: 23
           - label: papers listed in the proceedings
             count: 16
+          - label: posters in the conference program
+            count: 31
       registrations:
         total: 85
     plenary:
@@ -1280,6 +1349,9 @@ editions:
         label: Proceedings front matter
       - type: cfp
         url: http://dna17.caltech.edu/call.php
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-23638-9/1#page=4
+        label: Proceedings preface
     committees:
       program:
         - name: Luca Cardelli
@@ -1399,6 +1471,12 @@ editions:
             count: 17
         overall:
           submitted: 45
+        by-track:
+          Oral presentation selection:
+            submitted: 45
+            accepted: 23
+        notes:
+          - The submission total covers papers considered for oral presentation. A separate poster-only track also existed.
   2012:
     title: 18th International Conference on DNA Computing and Molecular Programming
     when:
@@ -1415,6 +1493,9 @@ editions:
         label: Proceedings front matter
       - type: cfp
         url: https://web.archive.org/web/20120424011115/http://dna18.au.dk/dna18/submissions/
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-32208-2/1#page=4
+        label: Proceedings preface
     committees:
       organizing:
         - name: Kurt Gothelf
@@ -1520,6 +1601,12 @@ editions:
             count: 11
         overall:
           submitted: 37
+        by-track:
+          Oral presentation selection:
+            submitted: 37
+            accepted: 22
+        notes:
+          - The submission total covers papers considered for oral presentation. A separate poster-only track also existed.
     deadlines:
       - milestone: submission
         at: 2012-04-15T23:59:00-04:00

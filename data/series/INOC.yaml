@@ -168,6 +168,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20090225154745id_/http://www.di.unipi.it/INOC2009/dates.html
+      - type: source
+        url: https://web.archive.org/web/20090427163359id_/http://www.di.unipi.it/INOC2009/programme.html
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2008-11-18
@@ -192,6 +195,13 @@ editions:
         deliverable: paper
         tracks:
           - Journal special issue
+    counts:
+      submissions:
+        breakdown:
+          - label: contributed talks in the final program
+            count: 106
+          - label: plenary talks in the final program
+            count: 4
   2011:
     title: 5th International Network Optimization Conference
     when:
@@ -215,6 +225,8 @@ editions:
         breakdown:
           - label: papers listed in the proceedings
             count: 73
+          - label: revised full papers in the proceedings
+            count: 65
     committees:
       organizing:
         - name: Julia Pahl
@@ -719,13 +731,15 @@ editions:
       - type: source
         label: Deadline source
         url: https://inoc2024.sciencesconf.org/data/pages/Networks_SI_Call_for_Papers_INOC2024.pdf
+      - type: source
+        url: https://openproceedings.org/2024/conf/inoc/Frontmatter.pdf#page=3
+        label: Proceedings preface
     counts:
       submissions:
-        breakdown:
-          - label: full papers submitted
-            count: 23
-          - label: full papers selected for publication
-            count: 13
+        by-track:
+          Full research papers:
+            submitted: 23
+            accepted: 13
     committees:
       program:
         - name: Adam Ouorou

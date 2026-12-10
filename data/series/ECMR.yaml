@@ -28,6 +28,9 @@ editions:
         label: Proceedings record
       - type: cfp
         url: https://www.polytechforum.com/robotics/cfp-2nd-european-conference-on-mobile-robots-44861-.htm
+      - type: source
+        url: https://dblp.org/db/journals/ras/ras54.html#v54n9
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2005-04-18
@@ -43,6 +46,11 @@ editions:
         at: 2005-06-30
         tier: early
         reference: https://www.polytechforum.com/robotics/cfp-2nd-european-conference-on-mobile-robots-44861-.htm
+    counts:
+      submissions:
+        breakdown:
+          - label: conference papers expanded for the journal special issue
+            count: 6
   2007:
     when:
       start: 2007-09-19
@@ -156,6 +164,9 @@ editions:
         url: https://dblp.org/db/conf/ecmr/ecmr2011.html
       - type: cfp
         url: https://web.archive.org/web/20191112215558id_/http://130.243.105.49/Agora/ECMR2011/
+      - type: source
+        url: https://doi.org/10.1016/j.robot.2013.01.005
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2011-04-22
@@ -176,6 +187,8 @@ editions:
         breakdown:
           - label: Papers indexed in the proceedings
             count: 51
+          - label: conference papers expanded for the journal special issue
+            count: 9
   2013:
     when:
       start: 2013-09-25
@@ -1024,6 +1037,9 @@ editions:
         label: Organizers and program committee
       - type: cfp
         url: https://ecmr2025.dei.unipd.it/call-for-late-breaking-results/
+      - type: source
+        url: https://ecmr2025.dei.unipd.it/wp-content/uploads/2025/08/ecmr2025_printable_program.pdf
+        label: Count source
     deadlines:
       - milestone: submission
         at: 2025-05-04T23:59:00-12:00
@@ -1285,6 +1301,10 @@ editions:
         breakdown:
           - label: Papers indexed in the proceedings
             count: 92
+          - label: contributed papers scheduled for oral presentation
+            count: 45
+          - label: contributed papers scheduled for poster presentation
+            count: 48
   2027:
     when:
       start: 2027-08-31
