@@ -969,6 +969,12 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/visapp/index.html
         label: Count source
+      - type: source
+        url: https://www.itn.liu.se/~andke01/pubs/CCIS598-front-matter.pdf#page=5
+        label: Preface to the revised selected papers
+      - type: source
+        url: https://visapp.scitevents.org/Abstract.aspx?idEvent=XjUKuhKUi8k%3D
+        label: Count source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -1324,6 +1330,10 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 255
+          - label: full papers in the organizer’s abstract list
+            count: 44
+        overall:
+          submitted: 345
   2016:
     location: Rome, Italy
     when:
@@ -1341,6 +1351,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/visapp/index.html
         label: Count source
+      - type: source
+        url: https://quelknas.myqnapcloud.com/uploads/PAPERS/VISAPP16/visigrapp16.pdf#page=3
+        label: Proceedings preface
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -1670,6 +1683,9 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 175
+        by-track:
+          Full papers:
+            accepted: 50
   2017:
     location: Porto, Portugal
     when:
@@ -1687,6 +1703,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/visapp/index.html
         label: Count source
+      - type: source
+        url: https://webspace.science.uu.nl/~telea001/uploads/PAPERS/VISAPP17/foreword.pdf#page=1
+        label: Proceedings preface
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -2016,6 +2035,9 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 193
+        by-track:
+          Full papers:
+            accepted: 61
   2018:
     location: Funchal, Madeira, Portugal
     when:
@@ -2688,6 +2710,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/visapp/index.html
         label: Count source
+      - type: source
+        url: https://www.itn.liu.se/~andke01/pubs/IVAPP20-frontmatter.pdf#page=10
+        label: Proceedings preface
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -3051,6 +3076,9 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 201
+        by-track:
+          Full papers:
+            accepted: 46
   2021:
     location: Online
     when:
@@ -3068,6 +3096,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/visapp/index.html
         label: Count source
+      - type: source
+        url: https://iapr.org/docs/newsletters/2021-Vol-43-No-3.pdf#page=29
+        label: Conference chairs’ report
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -3389,6 +3420,13 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 182
+        overall:
+          submitted: 239
+          accepted: 189
+        acceptedAs:
+          full paper: 56
+          short paper: 81
+          poster: 52
   2022:
     location: Online
     when:
@@ -3406,6 +3444,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/visapp/index.html
         label: Count source
+      - type: source
+        url: https://iapr.org/docs/newsletters/2022-Vol-44-No-3.pdf#page=20
+        label: Conference chairs’ report
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -3687,6 +3728,13 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 204
+        overall:
+          submitted: 275
+          accepted: 208
+        acceptedAs:
+          full paper: 63
+          short paper: 97
+          poster: 48
   2023:
     location: Lisbon, Portugal
     when:
@@ -3704,6 +3752,9 @@ editions:
       - type: source
         url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=dZxWEqCRwPI=&t=1
         label: Proceedings preface
+      - type: source
+        url: https://iapr.org/docs/newsletters/2023-Vol-45-No-3.pdf#page=29
+        label: Conference chairs’ report
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -4042,6 +4093,13 @@ editions:
         breakdown:
           - label: Full papers selected for oral presentation
             count: 54
+        overall:
+          submitted: 284
+          accepted: 226
+        acceptedAs:
+          full paper: 54
+          short paper: 102
+          poster: 70
   2024:
     location: Rome, Italy
     when:
@@ -4059,6 +4117,9 @@ editions:
       - type: source
         url: https://www.scitepress.org/ProceedingsDetails.aspx?ID=jnbiMXla7+s=&t=1
         label: Proceedings preface
+      - type: source
+        url: https://iapr.org/docs/newsletters/2024-Vol-46-No-4.pdf#page=23
+        label: Conference chairs’ report
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -4437,6 +4498,13 @@ editions:
         breakdown:
           - label: Full papers selected for oral presentation
             count: 64
+        overall:
+          submitted: 316
+          accepted: 264
+        acceptedAs:
+          full paper: 64
+          short paper: 124
+          poster: 76
   2025:
     location: Porto, Portugal
     when:
@@ -4454,6 +4522,9 @@ editions:
       - type: source
         url: https://visapp.scitevents.org/BooksPublishedScitepress.aspx
         label: Count source
+      - type: source
+        url: https://iapr.org/docs/newsletters/2025-Vol-47-No-3.pdf#page=30
+        label: Conference report
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -4818,6 +4889,12 @@ editions:
         breakdown:
           - label: Authored entries indexed in the two computer vision proceedings volumes
             count: 203
+          - label: oral paper presentations reported by the conference
+            count: 152
+          - label: poster presentations reported by the conference
+            count: 57
+        overall:
+          submitted: 262
   2026:
     location: Marbella, Spain
     when:
@@ -4837,6 +4914,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/visapp/index.html
         label: Count source
+      - type: source
+        url: https://iapr.org/docs/newsletters/2026-Vol-48-No-3.pdf#page=31
+        label: Conference report
     deadlines:
       - milestone: submission
         at: 2025-10-22T23:59:00-12:00
@@ -5245,6 +5325,12 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 251
+          - label: oral paper presentations reported by the conference
+            count: 185
+          - label: poster presentations reported by the conference
+            count: 70
+        overall:
+          submitted: 326
   2027:
     location: Valletta, Malta
     when:

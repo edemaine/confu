@@ -564,11 +564,17 @@ editions:
       - type: source
         url: https://sites.cs.ucsb.edu/~almeroth/conf/stats/#infocom
         label: Historical conference statistics (University of California, Santa Barbara)
+      - type: source
+        url: https://monet.cs.illinois.edu/publications/
+        label: University of Illinois research group’s paper record
     title: IEEE International Conference on Computer Communications
     counts:
       submissions:
         overall:
           accepted: 252
+          submitted: 1400
+        notes:
+          - The acceptance count covers the main conference.
   2008:
     location: Phoenix, Arizona, USA
     when:
@@ -605,6 +611,15 @@ editions:
       submissions:
         overall:
           accepted: 236
+        by-track:
+          Reviewed for the main conference:
+            submitted: 1152
+            accepted: 236
+        notes:
+          - The reviewed count excludes post-submission withdrawals.
+        breakdown:
+          - label: papers accepted for the mini-conference
+            count: 75
   2009:
     location: Rio de Janeiro, Brazil
     when:
@@ -2037,6 +2052,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/infocom/infocom2021.html
         label: Source for publication count
+      - type: source
+        url: https://openaccept.org/c/net/infocom/2021/
+        label: Main-track statistics compiled by OpenAccept
     title: IEEE International Conference on Computer Communications
     committees:
       program:
@@ -2548,6 +2566,9 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 251
+        overall:
+          submitted: 1271
+          accepted: 251
   2022:
     location: Online
     when:

@@ -214,6 +214,14 @@ editions:
       - type: source
         url: https://dml.cz/handle/10338.dmlcz/141222
         label: Historical account by Jiří Wiedermann
+      - type: source
+        url: https://www.ics.muni.cz/sofsem-setkani-2024/vite-ze
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: invited speakers reported in the conference retrospective
+            count: 18
   1993:
     title: SOFSEM Software Seminar
     links:
@@ -226,6 +234,14 @@ editions:
       - type: source
         url: https://dml.cz/handle/10338.dmlcz/141222
         label: Historical account by Jiří Wiedermann
+      - type: source
+        url: https://linguistlist.org/issues/5/1084/
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: invited lecture series in the announced program
+            count: 17
   1995:
     when:
       start: 1995-11-23
@@ -2136,6 +2152,7 @@ editions:
       submissions:
         overall:
           accepted: 34
+          submitted: 41
   2018:
     when:
       start: 2018-01-29
@@ -3254,9 +3271,12 @@ editions:
       submissions:
         overall:
           accepted: 33
+          submitted: 81
         breakdown:
           - label: Abstract submissions
             count: 89
+        notes:
+          - The preface separately reports the number of abstract submissions.
     deadlines:
       - milestone: submission
         at: 2023-08-28T23:59:00-12:00

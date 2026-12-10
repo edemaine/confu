@@ -25,11 +25,20 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/cig/cig2005.html
         label: Proceedings bibliography
+      - type: source
+        url: https://ii.tudelft.nl/bnvki/wp-content/uploads/2017/03/22.2.pdf#page=14
+        label: Conference report in the Dutch-Belgian AI newsletter
     counts:
       submissions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 38
+        overall:
+          submitted: 54
+          accepted: 38
+        acceptedAs:
+          talk: 28
+          poster: 10
   2006:
     title: IEEE Symposium on Computational Intelligence and Games
     location: Incline Village, Nevada, USA
@@ -222,6 +231,9 @@ editions:
       - type: cfp
         url: https://cilab.gist.ac.kr/cig2011/?page_id=90
         label: Official archived call
+      - type: source
+        url: https://www.academia.edu/112647534/2011_IEEE_Conference_on_Computational_Intelligence_and_Games_Conference_Reports_
+        label: Conference report by the organizers
     deadlines:
       - milestone: submission
         at: 2011-05-02
@@ -238,6 +250,12 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 49
+        overall:
+          submitted: 75
+          accepted: 45
+        acceptedAs:
+          regular: 41
+          competition: 4
   2012:
     title: IEEE Conference on Computational Intelligence and Games
     location: Granada, Spain
@@ -763,6 +781,9 @@ editions:
       - type: cfp
         url: https://ieee-cog.org/2020/
         label: Call and important dates
+      - type: source
+        url: https://ieee-cog.org/2020/file/welcome_message.pdf
+        label: Organizer’s welcome message
     deadlines:
       - milestone: submission
         at: 2020-03-30T23:59:00-12:00
@@ -865,6 +886,21 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 120
+        overall:
+          submitted: 295
+          accepted: 120
+        notes:
+          - The overall count includes full, short, vision, competition, and demonstration papers.
+        by-track:
+          Full papers:
+            submitted: 183
+            accepted: 73
+        acceptedAs:
+          full: 73
+          short: 34
+          vision: 3
+          competition: 4
+          demo: 6
   2021:
     location: Online
     when:
@@ -1114,6 +1150,9 @@ editions:
         url: https://cog2025.inesc-id.pt/accepted-papers/
       - type: proceedings
         url: https://ieeexplore.ieee.org/xpl/conhome/11113832/proceeding
+      - type: source
+        url: https://journalsworld.com/conference/2027-ieee-conference-on-games-cog-2027/
+        label: Series statistics cited in the conference profile
     deadlines:
       - milestone: submission
         at: 2025-03-15
@@ -1183,6 +1222,10 @@ editions:
         acceptedAs:
           Full Papers: 66
           Auxiliary Papers: 67
+        by-track:
+          Full papers:
+            submitted: 181
+            accepted: 66
   2026:
     location: Madrid, Spain
     when:
@@ -1203,6 +1246,9 @@ editions:
       - type: source
         url: https://www.cog2026.org/committee
         label: Program committee
+      - type: source
+        url: https://www.linkedin.com/posts/elifsurer_ieeecog-ieeecog2026-multiagent-activity-7456012627882934272-R3bv
+        label: Acceptance notification quoted by an author
     deadlines:
       - milestone: submission
         at: 2026-03-17
@@ -1261,9 +1307,14 @@ editions:
           accepted: 155
         notes:
           - Counted 88 regular papers and 67 auxiliary papers in the organizer’s acceptance list.
+          - The acceptance notification reports 89 initial regular-paper acceptances.
         acceptedAs:
           Regular: 88
           Auxiliary: 67
+        by-track:
+          Regular paper notifications:
+            submitted: 239
+            accepted: 89
     committees:
       program:
         - name: Diego Pérez-Liébana

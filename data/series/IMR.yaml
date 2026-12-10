@@ -517,6 +517,9 @@ editions:
             count: 32
         overall:
           submitted: 42
+          accepted: 32
+        notes:
+          - Counts cover the papers reviewed for the proceedings.
     committees:
       organizing:
         - name: Philippe Pébay
@@ -565,6 +568,9 @@ editions:
             count: 32
         overall:
           submitted: 41
+          accepted: 32
+        notes:
+          - Counts cover the papers reviewed for the proceedings.
     committees:
       organizing:
         - name: David Marcum
@@ -803,6 +809,9 @@ editions:
             count: 48
         overall:
           submitted: 54
+          accepted: 34
+        notes:
+          - Counts cover the papers reviewed for the proceedings.
     committees:
       organizing:
         - name: William Roshan Quadros
@@ -867,6 +876,9 @@ editions:
             count: 34
         overall:
           submitted: 57
+          accepted: 34
+        notes:
+          - Counts cover the papers reviewed for the proceedings.
     committees:
       organizing:
         - name: Xiangmin (Jim) Jiao
@@ -941,6 +953,9 @@ editions:
             count: 32
         overall:
           submitted: 43
+          accepted: 32
+        notes:
+          - Counts cover the papers reviewed for the proceedings.
     committees:
       organizing:
         - name: Josep Sarrate
@@ -1631,6 +1646,11 @@ editions:
         breakdown:
           - label: papers listed in the archive
             count: 13
+        overall:
+          submitted: 20
+          accepted: 13
+        notes:
+          - Counts cover full papers reviewed for the proceedings.
     committees:
       organizing:
         - name: Jessica Zhang
@@ -1717,11 +1737,18 @@ editions:
       - type: source
         url: https://meshingroundtable.com/imr34/registration/
         label: Registration deadlines
+      - type: source
+        url: https://epubs.siam.org/doi/pdf/10.1137/1.9781611979138.fm
+        label: Proceedings preface and contents
     counts:
       submissions:
         breakdown:
           - label: papers listed in the archive
             count: 23
+        overall:
+          accepted: 23
+        notes:
+          - The proceedings contain the accepted full papers presented at the workshop.
     committees:
       organizing:
         - name: Rao Garimella
