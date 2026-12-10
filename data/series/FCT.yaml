@@ -258,6 +258,9 @@ editions:
       - type: source
         url: https://link.springer.com/book/10.1007/3-540-18740-5
         label: Count source
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-48138-6/1#page=6
+        label: Proceedings preface and referee report
     counts:
       submissions:
         overall:
@@ -265,6 +268,12 @@ editions:
         breakdown:
           - label: Entries in the published proceedings
             count: 110
+        by-track:
+          Submissions handled by Lothar Budach:
+            submitted: 28
+            accepted: 14
+        notes:
+          - The program committee report gives a separate tally for papers received by Lothar Budach on the committee’s behalf.
   1989:
     when:
       start: 1989-08-21

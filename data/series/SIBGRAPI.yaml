@@ -794,11 +794,38 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/sibgrapi/sibgrapi2007.html
         label: Count source
+      - type: source
+        url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2007.pdf#page=1
+        label: Society meeting minutes
+      - type: source
+        url: https://sibgrapi.sbc.org.br/wp-content/uploads/2021/12/CE-GRAPI-2007.pdf#page=2
+        label: Society meeting minutes
     counts:
       submissions:
         breakdown:
           - label: Papers indexed in the proceedings
             count: 40
+        overall:
+          submitted: 120
+          accepted: 40
+        notes:
+          - Main full papers.
+        by-track:
+          Posters:
+            submitted: 50
+            accepted: 36
+          Video festival:
+            submitted: 27
+            accepted: 22
+          Tutorial proposals:
+            submitted: 17
+            accepted: 6
+          Theses and dissertations:
+            submitted: 27
+            accepted: 26
+          Undergraduate research:
+            submitted: 40
+            accepted: 39
   2008:
     title: Brazilian Symposium on Computer Graphics and Image Processing
     location: Campo Grande, Brazil
@@ -1420,6 +1447,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/sibgrapi/sibgrapi2022.html
         label: Count source
+      - type: source
+        url: https://sibgrapi.sbc.org.br/wp-content/uploads/2023/01/CE-GRAPI-2022.pdf#page=3
+        label: Society meeting minutes
     deadlines:
       - milestone: submission
         at: 2022-07-17
@@ -1442,6 +1472,36 @@ editions:
         breakdown:
           - label: Papers indexed in the proceedings
             count: 53
+        overall:
+          submitted: 93
+          accepted: 48
+        notes:
+          - Main full papers.
+        by-track:
+          Computers & Graphics:
+            submitted: 13
+            accepted: 4
+          GRSL:
+            submitted: 16
+            accepted: 5
+          Tutorial proposals:
+            submitted: 7
+            accepted: 5
+          Undergraduate research:
+            submitted: 10
+            accepted: 8
+          Works in progress:
+            submitted: 8
+            accepted: 6
+          Theses and dissertations:
+            submitted: 10
+            accepted: 10
+          Industrial applications:
+            submitted: 3
+            accepted: 2
+          Thematic workshop:
+            submitted: 4
+            accepted: 3
   2023:
     location: Rio Grande, Rio Grande do Sul, Brazil
     when:
@@ -1455,6 +1515,12 @@ editions:
         url: https://sibgrapi.sbc.org.br/2023/
       - type: source
         url: https://sibgrapi.sbc.org.br/wp-content/uploads/2023/11/CE-GRAPI-2023-1.pdf
+        label: Society meeting minutes
+      - type: source
+        url: https://sibgrapi.sbc.org.br/wp-content/uploads/2023/11/CE-GRAPI-2023-1.pdf#page=2
+        label: Society meeting minutes
+      - type: source
+        url: https://sibgrapi.sbc.org.br/wp-content/uploads/2023/11/CE-GRAPI-2023-1.pdf#page=3
         label: Society meeting minutes
     deadlines:
       - milestone: submission
@@ -1496,6 +1562,21 @@ editions:
           GRSL:
             submitted: 9
             accepted: 2
+          Tutorial proposals:
+            submitted: 8
+            accepted: 4
+          Undergraduate research:
+            submitted: 13
+            accepted: 11
+          Works in progress:
+            submitted: 12
+            accepted: 10
+          Theses and dissertations:
+            submitted: 14
+            accepted: 13
+          Industrial applications:
+            submitted: 1
+            accepted: 1
     committees:
       program:
         - name: Thales Sehn Körting

@@ -72,6 +72,16 @@ editions:
         label: Proceedings catalog
       - type: proceedings
         url: https://documat.unirioja.es/congreso/edicion/2748
+      - type: source
+        url: https://documat.unirioja.es/servlet/libro?codigo=8987
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: contributed papers indexed in the proceedings
+            count: 36
+          - label: lectures indexed in the proceedings
+            count: 7
   1997:
     title: 7th Encuentros de Geometría Computacional
     location: Madrid, Spain
@@ -97,9 +107,17 @@ editions:
       - type: source
         url: https://www.ubu.es/sites/default/files/articles/files/cv_cu_2023_4.pdf#page=77
         label: Organizing committee member’s CV
+      - type: source
+        url: https://dialnet.unirioja.es/servlet/libro?codigo=8344
+        label: Count source
     committees:
       organizing:
         - name: Jorge Badenas Carpio
+    counts:
+      submissions:
+        breakdown:
+          - label: papers indexed in the proceedings
+            count: 43
   2001:
     title: 9th Encuentros de Geometría Computacional
     location: Universitat de Girona, Girona, Spain

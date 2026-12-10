@@ -331,8 +331,16 @@ editions:
         label: IASS symposium history
       - type: source
         url: https://news-sv.aij.or.jp/kouzou/s12/new.html
+      - type: source
+        url: https://www.upv.es/entidades/SG/infoweb/sg/info/U0563938.pdf#page=378
+        label: Count source
     notes:
       - "Symposium theme: IASS 50th Anniversary: Evolutions and Trends in Design, Analysis and Construction of Shell and Spatial Structures."
+    counts:
+      submissions:
+        breakdown:
+          - label: symposium contributions deposited in the university repository
+            count: 276
   2010:
     when:
       start: 2010-11-08
@@ -405,8 +413,30 @@ editions:
       - type: proceedings
         url: https://iass-structures.org/Proceedings-Info
         label: IASS proceedings archive
+      - type: source
+        url: https://iass-structures.org/Annual-TAC-Reports
+        label: Count source
     notes:
       - "Symposium theme: Beyond the Limit of Man."
+    counts:
+      submissions:
+        breakdown:
+          - label: papers in the cooling and solar updraft towers sessions
+            count: 19
+          - label: papers in the Pier Luigi Nervi sessions
+            count: 14
+          - label: papers in the tension and membrane structures sessions
+            count: 35
+          - label: papers in the metal spatial structures sessions
+            count: 31
+          - label: papers in the timber spatial structures sessions
+            count: 10
+          - label: papers in the computational methods sessions
+            count: 23
+          - label: papers in the structural morphology sessions
+            count: 55
+          - label: papers in the environmentally compatible structures sessions
+            count: 10
   2014:
     when:
       start: 2014-09-15
@@ -682,6 +712,9 @@ editions:
       - type: source
         url: https://research.tue.nl/files/182511228/INSPIRING_THE_NEXT_GENERATION_LQ.pdf#page=4
         label: Conference abstract book
+      - type: source
+        url: https://doi.org/10.15126/900337
+        label: Count source
     notes:
       - "Symposium theme: IASS 2020/21 - 7th ICSS: Inspiring the Next Generation."
       - The University of Surrey hosted the meeting online after the planned 2020 symposium was deferred.
@@ -692,6 +725,10 @@ editions:
         breakdown:
           - label: Full papers entered for the Hangai Prize
             count: 46
+          - label: abstracts submitted to the joint conference
+            count: 468
+          - label: papers in the joint conference proceedings
+            count: 330
     committees:
       program:
         - name: Alireza Behnejad
@@ -715,6 +752,12 @@ editions:
         url: https://www.aconf.org/conf_179327/news/4507.html
       - type: cfp
         url: https://iass2022.aconf.org/news/4580.html
+      - type: source
+        url: https://file.aconf.org/conf/hk/2021/08/179327/files/IASS_APCS_2022-Programme.pdf#page=5
+        label: Count source
+      - type: source
+        url: https://iass-structures.org/Annual-TAC-Reports
+        label: Count source
     notes:
       - "Symposium theme: IASS-APCS 2022: Innovation-Sustainability-Legacy."
       - The Beijing organizers held the symposium online, jointly with the Asia-Pacific Conference on Spatial Structures.
@@ -760,6 +803,15 @@ editions:
         at: 2022-07-15
         tier: early
         reference: https://iass2022.aconf.org/news/4580.html
+    counts:
+      submissions:
+        breakdown:
+          - label: conference papers reported for the joint symposium
+            count: 364
+          - label: parallel-session presentations reported for the joint symposium
+            count: 275
+          - label: full papers reviewed by the working groups
+            count: 244
   2023:
     when:
       start: 2023-07-10
