@@ -16,12 +16,16 @@ editions:
       - type: source
         label: Deadline source
         url: https://archive.illc.uva.nl/CiE/CiE2005/index.php%3Fpage=2.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-32266-5/1
+        label: Proceedings preface
     counts:
       submissions:
         notes:
           - Contributed talks accepted for presentation. Publication acceptance was 47.2% of submitted papers.
         overall:
           accepted: 62
+          invited: 35
     committees:
       program:
         - name: K. Ambos-Spies
@@ -74,12 +78,20 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20060201000000/http://www.cs.swan.ac.uk/cie06/give-page.php?9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-35468-0/1
+        label: Proceedings preface
     counts:
       submissions:
         notes:
           - Contributed papers published, excluding 30 invited contributions.
+          - The submission count is derived from the number of published contributed papers and the preface’s reported 39.7% publication rate.
         overall:
           accepted: 31
+          submitted: 78
+        breakdown:
+          - label: invited contributions in the proceedings
+            count: 30
     committees:
       program:
         - name: Samson Abramsky
@@ -170,6 +182,9 @@ editions:
         url: http://www.mat.unisi.it/newsito/cie07.html
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-540-73001-9
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-73001-9/1
+        label: Proceedings preface and contents
     relationships:
       - type: before
         series: CCA
@@ -177,9 +192,13 @@ editions:
     counts:
       submissions:
         notes:
-          - Contributed papers published, excluding 36 invited contributions.
+          - The preface reports a 29.9% publication rate for contributed papers. The contents list 86 papers, including 36 invited contributions, which gives 50 contributed papers and implies 167 submissions.
         overall:
-          accepted: 51
+          submitted: 167
+          accepted: 50
+        breakdown:
+          - label: invited contributions in the proceedings
+            count: 36
     committees:
       program:
         - name: Manindra Agrawal
@@ -270,13 +289,20 @@ editions:
         url: http://www.cs.swan.ac.uk/cie08/
       - type: proceedings
         url: https://link.springer.com/book/10.1007/978-3-540-69407-6
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-69407-6/1
+        label: Count source
     title: "Computability in Europe 2008: Logic and Theory of Algorithms"
     counts:
       submissions:
         notes:
           - Contributed papers published, excluding 25 invited contributions.
+          - The preface reports that 33% of the submitted contributed papers were included in the proceedings.
         overall:
           accepted: 36
+        breakdown:
+          - label: invited contributions in the proceedings
+            count: 25
     committees:
       program:
         - name: Luigia Aiello
@@ -357,12 +383,19 @@ editions:
       - type: source
         label: Deadline source
         url: https://lics.siglog.org/newsletters/119.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-03073-4/1
+        label: Count source
     counts:
       submissions:
         notes:
           - Contributed papers published, excluding 17 invited contributions.
         overall:
+          submitted: 100
           accepted: 34
+        breakdown:
+          - label: invited contributions in the proceedings
+            count: 17
     committees:
       program:
         - name: Klaus Ambos-Spies
@@ -447,12 +480,19 @@ editions:
       - type: source
         label: Deadline source
         url: https://lics.siglog.org/newsletters/125.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-13962-8/1
+        label: Count source
     counts:
       submissions:
         notes:
           - Contributed papers published, excluding 20 invited contributions.
+          - The preface reports that 31% of the submitted contributed papers were included in the proceedings.
         overall:
           accepted: 28
+        breakdown:
+          - label: invited contributions in the proceedings
+            count: 20
     committees:
       program:
         - name: Klaus Ambos-Spies
@@ -539,12 +579,19 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20110201000000/http://cie2011.fmi.uni-sofia.bg/?q=node/20
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-21875-0/1
+        label: Count source
     counts:
       submissions:
         notes:
           - Contributed papers published, excluding 11 invited contributions.
+          - The preface reports that under 40% of the submitted contributed papers were included in the proceedings.
         overall:
           accepted: 22
+        breakdown:
+          - label: invited contributions in the proceedings
+            count: 11
     committees:
       program:
         - name: Selim Akl

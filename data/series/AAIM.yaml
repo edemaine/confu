@@ -655,11 +655,11 @@ editions:
         url: https://www.ccf.org.cn/c/2011-01-26/649327.shtml
     counts:
       submissions:
-        breakdown:
-          - label: joint FAW–AAIM submissions
-            count: 92
-          - label: joint FAW–AAIM acceptances
-            count: 35
+        by-track:
+          Joint conference with Frontiers of Algorithmics:
+            submitted: 92
+            accepted: 35
+            invited: 4
     committees:
       organizing:
         - name: John Hopcroft
@@ -769,11 +769,11 @@ editions:
         url: https://dmatheorynet.blogspot.com/2012/01/dmanet-faw-aaim-2012-deadline-extension.html?m=0
     counts:
       submissions:
-        breakdown:
-          - label: joint FAW–AAIM submissions
-            count: 81
-          - label: joint FAW–AAIM acceptances
-            count: 33
+        by-track:
+          Joint conference with Frontiers of Algorithmics:
+            submitted: 81
+            accepted: 33
+            invited: 2
     committees:
       organizing:
         - name: John Hopcroft
@@ -868,11 +868,11 @@ editions:
         url: https://web.archive.org/web/20130301000000/http://www.dlmu.edu.cn/faw-aaim2013/
     counts:
       submissions:
-        breakdown:
-          - label: joint FAW–AAIM submissions
-            count: 60
-          - label: joint FAW–AAIM acceptances
-            count: 33
+        by-track:
+          Joint conference with Frontiers of Algorithmics:
+            submitted: 60
+            accepted: 33
+            invited: 2
     committees:
       organizing:
         - name: John Hopcroft
@@ -1308,6 +1308,8 @@ editions:
         breakdown:
           - label: papers listed in the Springer proceedings
             count: 31
+        overall:
+          invited: 2
     committees:
       program:
         - name: Zhipeng Cai
@@ -1365,9 +1367,13 @@ editions:
         url: https://web.archive.org/web/20200601000000/http://sjxy.zjnu.edu.cn/AAIM2020/list.htm
     counts:
       submissions:
-        breakdown:
-          - label: papers listed in the Springer proceedings
-            count: 56
+        overall:
+          submitted: 76
+          accepted: 56
+          invited: 2
+        acceptedAs:
+          full: 39
+          short: 17
     committees:
       organizing:
         - name: Wei Li
@@ -1466,9 +1472,10 @@ editions:
         url: https://theory.utdallas.edu/AAIM2021/cfp.html
     counts:
       submissions:
-        breakdown:
-          - label: papers listed in the Springer proceedings
-            count: 38
+        overall:
+          submitted: 62
+          accepted: 38
+          invited: 2
     committees:
       organizing:
         - name: Ding-Zhu Du
@@ -2096,12 +2103,20 @@ editions:
       - type: source
         label: Deadline source
         url: https://theory.utdallas.edu/AAIM2026/cfp.html
+      - type: source
+        url: https://theory.utdallas.edu/AAIM2026/program.html
+        label: Official conference program
     counts:
       submissions:
         notes:
-          - Counted from the organizers’ accepted-papers list.
+          - The organizers’ accepted-papers list names 51 papers. The publisher reports that 52 full papers were selected from 111 submissions for the proceedings.
         overall:
           accepted: 51
+          invited: 3
+        by-track:
+          Full papers selected for the proceedings:
+            submitted: 111
+            accepted: 52
     deadlines:
       - milestone: submission
         at: 2026-04-05T23:59:00-05:00

@@ -131,6 +131,23 @@ editions:
     links:
       - type: program
         url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/AN1984.pdf
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/AN1984.pdf#page=2
+        label: Count source
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/AN1984.pdf#page=18
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited presentations listed in the printed program
+            count: 12
+          - label: Minisymposium sessions listed in the printed program
+            count: 20
+          - label: Contributed sessions listed in the printed program
+            count: 26
+          - label: Poster sessions listed in the printed program
+            count: 3
   1985-fall:
     when:
       start: 1985-10-28
@@ -354,6 +371,9 @@ editions:
     links:
       - type: program
         url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/AN1993.pdf
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/AN1993.pdf#page=8
+        label: Count source
     committees:
       organizing:
         - name: Gregory A. Kriegsmann
@@ -366,6 +386,13 @@ editions:
         - name: Linda R. Petzold
         - name: William T. Trotter
         - name: Benjamin S. White
+    counts:
+      submissions:
+        breakdown:
+          - label: Minisymposium sessions listed in the printed program
+            count: 68
+          - label: Contributed sessions listed in the printed program
+            count: 39
   1994:
     when:
       start: 1994-07-25
@@ -406,6 +433,12 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/an95/reg.htm
         label: Registration deadlines
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/an95/overview.htm
+        label: Count source
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/an95/poster.htm
+        label: Count source
     deadlines:
       - milestone: registration
         at: 1995-10-09
@@ -415,6 +448,17 @@ editions:
         at: 1995-10-09
         tier: regular
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/an95/reg.htm
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited presentations listed in the archived program subject index
+            count: 8
+          - label: Minisymposium sessions listed in the archived program subject index
+            count: 50
+          - label: Contributed sessions listed in the archived program subject index
+            count: 47
+          - label: Poster presentations listed in the program
+            count: 32
   1996:
     when:
       start: 1996-07-22
@@ -455,6 +499,19 @@ editions:
         at: 1997-06-30
         tier: early
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited presentations listed in the program
+            count: 12
+          - label: Minisymposium sessions listed in the program
+            count: 90
+          - label: Contributed sessions listed in the program
+            count: 31
+    links:
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/an97/glance.htm
+        label: Count source
   1998:
     title: 1998 SIAM Annual Meeting
     when:
@@ -546,6 +603,18 @@ editions:
         label: Archived conference website
       - type: cfp
         url: https://netlib.org/na-digest-html/00/v00n06.html
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/an00/program.htm
+        label: Count source
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited presentations listed in the program
+            count: 11
+          - label: Minisymposium sessions listed in the program
+            count: 70
+          - label: Contributed sessions listed in the program
+            count: 22
   2001:
     when:
       start: 2001-07-09

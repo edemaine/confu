@@ -862,6 +862,12 @@ editions:
       - type: source
         label: Deadline source
         url: https://cc.ee.ntu.edu.tw/~dlt2012/Important_Dates.html
+      - type: source
+        url: https://link.springer.com/book/10.1007/978-3-642-31653-1
+        label: Proceedings overview
+      - type: source
+        url: http://cc.ee.ntu.edu.tw/~dlt2012/Conference_program.pdf
+        label: Count source
     counts:
       submissions:
         acceptedAs:
@@ -869,6 +875,10 @@ editions:
           short: 4
         overall:
           accepted: 38
+          invited: 4
+        breakdown:
+          - label: Memorial presentation in the conference program
+            count: 1
     committees:
       program:
         - name: Marie-Pierre Béal

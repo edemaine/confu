@@ -515,12 +515,18 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F800076
         label: Proceedings front matter
+      - type: source
+        url: https://acm-stoc.org/stoc1981/stoc81program.pdf#page=2
+        label: Official conference program
     counts:
       registrations:
         total: 259
       submissions:
         overall:
           submitted: 115
+          accepted: 43
+        notes:
+          - The proceedings foreword reports 115 extended abstracts submitted, and the official program reports 43 papers selected for presentation.
     committees:
       program:
         - name: Ronald L. Rivest
@@ -1118,6 +1124,9 @@ editions:
         url: https://acm-stoc.org/stoc1993/stoc93program.txt
       - type: proceedings
         url: https://dl.acm.org/citation.cfm?id=167088
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/stoc/1993/
+        label: Conference statistics compilation
     counts:
       registrations:
         total: 470
@@ -1125,6 +1134,9 @@ editions:
         breakdown:
           - label: papers scheduled in the conference program
             count: 85
+        overall:
+          submitted: 227
+          accepted: 85
     committees:
       program:
         - name: Alok Aggarwal

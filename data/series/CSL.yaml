@@ -121,8 +121,11 @@ editions:
         breakdown:
           - label: talks presented including invited
             count: 45
-          - label: papers in the proceedings
-            count: 28
+        by-track:
+          Publication after the workshop:
+            accepted: 28
+        notes:
+          - The editors reviewed papers for publication after their presentation at the workshop.
       registrations:
         total: 74
   1990:
@@ -142,13 +145,16 @@ editions:
         label: Proceedings front matter
     counts:
       submissions:
-        overall:
-          submitted: 89
         breakdown:
           - label: talks presented including invited
             count: 35
-          - label: papers in the proceedings
-            count: 24
+        by-track:
+          Presentation at the workshop:
+            submitted: 89
+          Publication after the workshop:
+            accepted: 24
+        notes:
+          - The editors reviewed papers for publication after their presentation at the workshop.
   1991:
     title: 5th Workshop on Computer Science Logic
     when:
@@ -163,13 +169,16 @@ editions:
         label: Proceedings front matter
     counts:
       submissions:
-        overall:
-          submitted: 101
         breakdown:
           - label: talks presented including invited
             count: 43
-          - label: papers in the proceedings
-            count: 33
+        by-track:
+          Presentation at the workshop:
+            submitted: 101
+          Publication after the workshop:
+            accepted: 33
+        notes:
+          - The editors reviewed papers for publication after their presentation at the workshop.
   1992:
     title: 1st EACSL Annual Conference on Computer Science Logic
     when:
