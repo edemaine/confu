@@ -64,8 +64,21 @@ editions:
       - url: https://www.ieee-security.org/CFP/past-conferences-1997.html
         type: source
         label: CLEI 1997 announcement
+      - type: source
+        url: https://books.google.com/books?id=rPT0AwAAQBAJ&pg=PP8
+        label: Proceedings preface
     notes:
       - The workshop was part of the CLEI 1997 meeting, announced for November 12–14.
+    counts:
+      submissions:
+        overall:
+          accepted: 13
+          invited: 4
+        notes:
+          - The preface counts the contributed papers presented at the workshop.
+        breakdown:
+          - label: tutorials presented at the workshop
+            count: 1
   1998:
     when:
       start: 1998-09-09
@@ -113,6 +126,10 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 45
+          - label: invited talks announced for the symposium
+            count: 3
+          - label: tutorials announced for the symposium
+            count: 1
   2000:
     when:
       start: 2000-09-27
@@ -127,6 +144,9 @@ editions:
         label: Bibliographic record
       - type: cfp
         url: https://web.archive.org/web/20010306083642/http://rosalia.dc.fi.udc.es/spire2000/cfp.html
+      - type: source
+        url: https://users.dcc.uchile.cl/~rbaeza/cv/invited.html
+        label: Organizer’s bibliography
     deadlines:
       - milestone: submission
         at: 2000-04-20
@@ -140,6 +160,8 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 31
+          - label: invited papers identified in the organizer’s bibliography
+            count: 1
   2001:
     title: 8th International Symposium on String Processing and Information Retrieval
     deadlines:

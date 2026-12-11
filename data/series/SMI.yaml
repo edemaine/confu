@@ -22,6 +22,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/smi/smi1997.html
         label: Source for publication count
+      - type: source
+        url: https://web-ext.u-aizu.ac.jp/labs/is-bit/SMI97/prog.html
+        label: Final conference program
     committees:
       program:
         - name: Alexander Pasko
@@ -94,6 +97,10 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 26
+          - label: tutorials scheduled in the final program
+            count: 2
+        overall:
+          invited: 10
   1999:
     when:
       start: 1999-03-01
@@ -110,6 +117,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/smi/smi1999.html
         label: Source for publication count
+      - type: source
+        url: https://web-ext.u-aizu.ac.jp/labs/is-bit/SMI99/prog.html
+        label: Final conference program
     committees:
       program:
         - name: Alexander Pasko
@@ -198,6 +208,8 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 32
+          - label: tutorials scheduled in the final program
+            count: 2
   2001:
     when:
       start: 2001-05-07
@@ -235,6 +247,8 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 45
+          - label: conference papers in the Graphical Models special issue
+            count: 3
   2003:
     when:
       start: 2003-05-12
@@ -284,6 +298,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/smi/smi2004.html
         label: Source for publication count
+      - type: source
+        url: https://doi.org/10.1016/j.gmod.2005.09.002
+        label: Special issue preface
     deadlines:
       - milestone: submission
         at: 2003-10-20
@@ -303,6 +320,8 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 63
+          - label: extended conference papers in the Graphical Models special issue
+            count: 4
   2005:
     when:
       start: 2005-06-15

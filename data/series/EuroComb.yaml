@@ -106,6 +106,8 @@ editions:
             count: 55
           - label: Talks in the program
             count: 95
+        overall:
+          invited: 10
   2005:
     deadlines:
       - milestone: submission
@@ -126,11 +128,16 @@ editions:
       - type: proceedings
         url: https://dmtcs.episciences.org/browse/volumes/page/19
         label: DMTCS proceedings volume AE
+      - type: source
+        url: https://doi.org/10.1016/j.disc.2007.09.029
+        label: Special issue preface
     counts:
       submissions:
         breakdown:
           - label: published extended abstracts
             count: 77
+        overall:
+          invited: 10
   2007:
     deadlines:
       - milestone: submission
@@ -431,6 +438,9 @@ editions:
       - type: source
         url: https://link.springer.com/book/10.1007/978-88-7642-475-5
         label: Count source
+      - type: source
+        url: https://hdl.handle.net/20.500.14243/304461
+        label: Special issue editors’ institutional record
     deadlines:
       - milestone: submission
         at: 2013-03-15
@@ -448,6 +458,8 @@ editions:
         breakdown:
           - label: Entries in the published proceedings
             count: 104
+          - label: contributions solicited for the journal special issue
+            count: 19
   2015:
     title: 8th European Conference on Combinatorics, Graph Theory and Applications
     when:
@@ -567,6 +579,12 @@ editions:
       submissions:
         overall:
           accepted: 141
+          invited: 9
+        breakdown:
+          - label: contributed talks in the announced program
+            count: 140
+          - label: prize lectures in the announced program
+            count: 2
     deadlines:
       - milestone: submission
         at: 2017-03-15
@@ -980,6 +998,9 @@ editions:
       - type: source
         url: https://users.mta.renyi.hu/en/news/eurocomb25-record-number-participants-are-coming-conference
         label: Count source
+      - type: source
+        url: https://kam.mff.cuni.cz/~honza/EUROCOMB%2725_analytics.pdf#page=2
+        label: Program committee submission statistics
     deadlines:
       - milestone: submission
         at: 2025-03-23
@@ -1064,6 +1085,12 @@ editions:
             count: 10
           - label: Presentations announced (reported as more than this figure)
             count: 150
+        overall:
+          submitted: 212
+          accepted: 179
+        acceptedAs:
+          talks: 152
+          posters: 27
   2027:
     title: 14th European Conference on Combinatorics, Graph Theory and Applications
     when:

@@ -32,6 +32,7 @@ editions:
       submissions:
         overall:
           accepted: 63
+          invited: 2
   2007:
     when:
       start: 2007-08-01
@@ -318,6 +319,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20100617182554/http://staff.vbi.vt.edu/maleq/wasa2010/reg.html
         label: Registration deadlines
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-14654-1/1#page=4
+        label: Proceedings preface
     title: International Conference on Wireless Algorithms, Systems, and Applications
     committees:
       program:
@@ -398,6 +402,9 @@ editions:
         acceptedAs:
           regular: 19
           short: 10
+        breakdown:
+          - label: co-located workshop papers in the proceedings
+            count: 18
     deadlines:
       - milestone: submission
         at: 2010-04-18
@@ -2287,6 +2294,9 @@ editions:
         label: Proceedings preface
       - type: cfp
         url: http://www.wasa-conference.org/WASA2021/
+      - type: source
+        url: https://link.springer.com/book/10.1007/978-3-030-86137-7
+        label: Publisher’s overview of all three proceedings volumes
     title: International Conference on Wireless Algorithms, Systems, and Applications
     committees:
       program:
@@ -2514,13 +2524,17 @@ editions:
       submissions:
         overall:
           submitted: 315
+          accepted: 160
         acceptedAs:
-          full: 97
+          full: 103
+          short: 57
         breakdown:
-          - label: Workshop papers
+          - label: full papers in the conference program according to the editors’ preface
+            count: 97
+          - label: workshop papers in the conference program according to the editors’ preface
             count: 63
         notes:
-          - The preface reports 97 full papers and 63 workshop papers in the program. It gives a single submission total.
+          - The publisher classifies the 160 papers in the three proceedings volumes as 103 full papers and 57 short papers.
     deadlines:
       - milestone: submission
         at: 2021-04-10
@@ -3289,6 +3303,9 @@ editions:
       - type: source
         url: http://www.wasa-conference.org/WASA2026/main_technical_program.html
         label: Count source
+      - type: source
+        url: https://www.academicbooks.dk/content/wireless-artificial-intelligent-computing-systems-and-applications-12
+        label: Publisher’s description reproduced by a bookseller
     deadlines:
       - milestone: submission
         at: 2026-04-10T23:59:00-12:00
@@ -3318,3 +3335,10 @@ editions:
             count: 120
           - label: Keynotes listed in the main technical program
             count: 7
+        overall:
+          submitted: 502
+          accepted: 140
+        acceptedAs:
+          full: 140
+        notes:
+          - The proceedings description covers all three volumes. The conference schedule lists 120 papers in the main technical program.

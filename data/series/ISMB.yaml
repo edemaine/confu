@@ -26,6 +26,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ismb/ismb1993.html
         label: Count source
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     when:
       start: 1993-07-06
       end: 1993-07-09
@@ -49,6 +52,9 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 52
+        overall:
+          submitted: 69
+          accepted: 52
   1994:
     when:
       start: 1994-08-14
@@ -67,13 +73,19 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ismb/ismb1994.html
         label: Count source
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     counts:
       submissions:
         overall:
           submitted: 86
+          accepted: 47
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 47
+          - label: tutorial proposals accepted
+            count: 9
   1995:
     when:
       start: 1995-07-16
@@ -92,13 +104,21 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ismb/ismb1995.html
         label: Count source
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     counts:
       submissions:
         overall:
           submitted: 88
+          accepted: 48
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 48
+        by-track:
+          tutorial-proposals:
+            submitted: 23
+            accepted: 8
   1996:
     when:
       start: 1996-06-12
@@ -332,12 +352,17 @@ editions:
       - type: source
         url: https://cdn.aaai.org/ISMB/2000/ISMB00-000.pdf
         label: Proceedings preface
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     notes:
       - The proceedings preface reports more than 140 submitted papers and 41 selected for oral presentation.
     counts:
       submissions:
         overall:
           accepted: 41
+          submitted: 141
+          invited: 7
   2001:
     when:
       start: 2001-07-21
@@ -353,11 +378,17 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ismb/ismb2001.html
         label: Count source
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     counts:
       submissions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 39
+        overall:
+          submitted: 180
+          accepted: 38
   2002:
     when:
       start: 2002-08-03
@@ -373,11 +404,19 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ismb/ismb2002.html
         label: Count source
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     counts:
       submissions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 43
+        overall:
+          submitted: 207
+          accepted: 42
+        notes:
+          - The organizing society’s retrospective gives 207 paper submissions. The 2006 conference’s history page lists 297.
   2003:
     when:
       start: 2003-06-29
@@ -393,11 +432,19 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ismb/ismb2003.html
         label: Count source
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     counts:
       submissions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 48
+        overall:
+          submitted: 341
+          accepted: 48
+        notes:
+          - The organizing society’s retrospective gives 341 paper submissions. The 2006 conference’s history page lists 342.
   2004:
     when:
       start: 2004-07-31
@@ -415,11 +462,17 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ismb/ismb2004.html
         label: Count source
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     counts:
       submissions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 51
+        overall:
+          submitted: 492
+          accepted: 67
   2005:
     when:
       start: 2005-06-25
@@ -435,11 +488,17 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ismb/ismb2005.html
         label: Count source
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     counts:
       submissions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 58
+        overall:
+          submitted: 428
+          accepted: 56
   2006:
     when:
       start: 2006-08-06
@@ -456,6 +515,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ismb/ismb2006.html
         label: Count source
+      - type: source
+        url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371%2Fjournal.pcbi.1002679&type=printable#page=4
+        label: Organizing society’s historical paper statistics
     deadlines:
       - milestone: submission
         at: 2006-03-01
@@ -491,6 +553,9 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 68
+        overall:
+          submitted: 404
+          accepted: 67
   2007:
     when:
       start: 2007-07-21

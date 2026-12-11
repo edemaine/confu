@@ -19,11 +19,16 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icalp/icalp72.html
         label: Count source
+      - type: source
+        url: https://icalp2022.irif.fr/wp-content/uploads/2022/06/poster3.pdf#page=1
+        label: Conference anniversary exhibit and original program
     counts:
       submissions:
         breakdown:
           - label: Papers indexed in the proceedings
             count: 49
+        overall:
+          accepted: 45
   1974:
     title: International Colloquium on Automata, Languages, and Programming
     when:
@@ -99,6 +104,8 @@ editions:
         breakdown:
           - label: Entries in the published proceedings
             count: 43
+        overall:
+          invited: 1
     committees:
       program:
         - name: Alfred V. Aho
@@ -133,6 +140,10 @@ editions:
         breakdown:
           - label: Entries in the published proceedings
             count: 37
+        overall:
+          accepted: 37
+        notes:
+          - The preface reports over 90 submissions and identifies the papers in the book as the papers selected and presented at the colloquium.
   1979:
     title: 6th International Colloquium on Automata, Languages, and Programming
     when:
@@ -183,11 +194,17 @@ editions:
       - type: source
         url: https://link.springer.com/book/10.1007/3-540-10003-2
         label: Count source
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-39337-5/1
+        label: Proceedings preface and contents
     counts:
       submissions:
         breakdown:
           - label: Entries in the published proceedings
             count: 53
+        overall:
+          submitted: 169
+          invited: 3
   1981:
     title: 8th International Colloquium on Automata, Languages, and Programming
     when:

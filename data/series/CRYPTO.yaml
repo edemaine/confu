@@ -141,12 +141,19 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/crypto/crypto87.html
         label: Source for publication count
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/crypto/1987/
+        label: Conference statistics compilation
     title: 7th Annual International Cryptology Conference
     counts:
       submissions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 43
+          - label: papers on the regular program
+            count: 36
+        notes:
+          - The proceedings preface says two regular-program papers were published without being presented at the meeting.
   1988:
     location: Santa Barbara, California, USA
     when:
@@ -1372,6 +1379,12 @@ editions:
         url: https://www.iacr.org/conferences/crypto2013/
       - type: cfp
         url: https://www.iacr.org/conferences/crypto2013/cfp-2013.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/crypto/2013/
+        label: Conference statistics compilation
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-40041-4/1#page=4
+        label: Proceedings preface
     title: 33rd Annual International Cryptology Conference
     committees:
       program:
@@ -1438,6 +1451,8 @@ editions:
       submissions:
         overall:
           accepted: 61
+          submitted: 227
+          invited: 2
         notes:
           - Contributed papers in the conference program.
   2014:

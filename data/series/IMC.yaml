@@ -305,6 +305,9 @@ editions:
         url: http://conferences.sigcomm.org/imc/2007/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2007/cfp.html
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2007/program.html
+        label: Official technical program
     committees:
       program:
         - name: Constantine Dovrolis
@@ -332,6 +335,8 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 39
+          - label: invited papers identified in the technical program
+            count: 1
   2008:
     when:
       start: 2008-10-20
@@ -347,6 +352,9 @@ editions:
         url: http://conferences.sigcomm.org/imc/2008/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2008/cfp.html
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2008/program.html
+        label: Official technical program
     committees:
       program:
         - name: Konstantina Papagiannaki
@@ -374,6 +382,8 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 32
+        overall:
+          invited: 1
   2009:
     when:
       start: 2009-11-04
@@ -389,6 +399,9 @@ editions:
         url: http://conferences.sigcomm.org/imc/2009/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2009/cfp.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/imc/2009/
+        label: Conference statistics compilation
     committees:
       program:
         - name: Anja Feldmann
@@ -416,6 +429,16 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 41
+        overall:
+          submitted: 183
+          accepted: 41
+        by-track:
+          long-papers:
+            submitted: 115
+            accepted: 27
+          short-papers:
+            submitted: 68
+            accepted: 14
   2010:
     when:
       start: 2010-11-01
@@ -431,6 +454,9 @@ editions:
         url: http://conferences.sigcomm.org/imc/2010/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2010/cfp.htm
+      - type: source
+        url: https://calhoun.nps.edu/server/api/core/bitstreams/97c6f944-87a2-4d36-b2b5-9de830dcfcd4/content#page=4
+        label: Study of the conference review records
     committees:
       program:
         - name: Mark Allman
@@ -452,6 +478,12 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 47
+        overall:
+          submitted: 211
+          accepted: 47
+        acceptedAs:
+          long: 24
+          short: 23
   2011:
     when:
       start: 2011-11-02
@@ -470,6 +502,9 @@ editions:
         url: http://conferences.sigcomm.org/imc/2011/
       - type: cfp
         url: https://conferences.sigcomm.org/imc/2011/cfp.htm
+      - type: source
+        url: https://conferences.sigcomm.org/imc/2011/docs/welcome.pdf#page=1
+        label: Proceedings foreword
     committees:
       program:
         - name: Patrick Thiran
@@ -494,6 +529,16 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 42
+        overall:
+          submitted: 221
+          accepted: 42
+        by-track:
+          long-papers:
+            submitted: 111
+            accepted: 28
+          short-papers:
+            submitted: 110
+            accepted: 14
   2012:
     when:
       start: 2012-11-14
@@ -899,6 +944,9 @@ editions:
       - type: source
         url: https://conferences.sigcomm.org/imc/2017/registration/
         label: Registration deadlines
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/imc/2017/
+        label: Conference statistics compilation
     committees:
       organizing:
         - name: Steve Uhlig
@@ -937,6 +985,16 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 42
+        overall:
+          submitted: 179
+          accepted: 42
+        by-track:
+          long-papers:
+            submitted: 100
+            accepted: 28
+          short-papers:
+            submitted: 79
+            accepted: 14
   2018:
     when:
       start: 2018-10-31
@@ -2094,6 +2152,9 @@ editions:
       - type: source
         url: https://conferences.sigcomm.org/imc/2024/accepted-papers/
         label: Accepted papers
+      - type: source
+        url: https://imc2024.hotcrp.com/
+        label: Conference submission system
     committees:
       organizing:
         - name: Narseo Vallina-Rodriguez
@@ -2162,6 +2223,7 @@ editions:
       submissions:
         overall:
           accepted: 55
+          submitted: 253
         notes:
           - Papers on the conference’s accepted-paper list.
   2025:
