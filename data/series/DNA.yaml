@@ -302,14 +302,17 @@ editions:
         breakdown:
           - label: papers listed in the proceedings
             count: 36
-          - label: papers presented and published from the main abstract submissions
-            count: 26
           - label: additional poster papers selected for the proceedings
             count: 9
+          - label: tutorials
+            count: 4
         overall:
           submitted: 44
+          accepted: 26
+          invited: 4
         notes:
           - The submission total counts abstracts received by the program committee.
+          - The 26 acceptances cover papers presented and published from the main abstract submissions.
     committees:
       program:
         - name: Junghuei Chen
@@ -600,6 +603,10 @@ editions:
             count: 47
         overall:
           submitted: 79
+          accepted: 70
+          invited: 5
+        notes:
+          - The acceptance total covers oral and poster presentations.
     committees:
       program:
         - name: Niles A. Pierce
@@ -914,12 +921,16 @@ editions:
     counts:
       submissions:
         breakdown:
-          - label: oral presentations
-            count: 25
           - label: papers listed in the proceedings
             count: 15
         overall:
           submitted: 59
+        by-track:
+          oral presentation selection:
+            submitted: 59
+            accepted: 25
+        notes:
+          - The oral presentation rate uses the full submission pool.
     committees:
       program:
         - name: Ashish Goel
@@ -1191,18 +1202,24 @@ editions:
       submissions:
         overall:
           submitted: 59
+          invited: 6
         by-track:
           a:
             accepted: 12
           b:
             accepted: 11
+          oral presentation selection:
+            submitted: 59
+            accepted: 23
         breakdown:
-          - label: oral presentations
-            count: 23
           - label: papers listed in the proceedings
             count: 16
           - label: posters in the conference program
             count: 31
+          - label: tutorials
+            count: 3
+        notes:
+          - The oral presentation rate uses the full submission pool.
       registrations:
         total: 85
     plenary:

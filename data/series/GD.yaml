@@ -143,6 +143,9 @@ editions:
       - type: source
         url: https://link.springer.com/book/10.1007/BFb0021783
         label: Proceedings publisher
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-49351-8/1
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
@@ -153,15 +156,16 @@ editions:
             accepted: 40
           demos:
             accepted: 12
-        acceptedAs:
-          poster: 8
         breakdown:
           - label: Papers in proceedings
             count: 40
           - label: Demonstrations in proceedings
             count: 12
+          - label: displays in the poster gallery
+            count: 8
         notes:
           - The publisher reports 40 papers and 12 system demonstrations selected from the 88 submissions.
+          - Six submissions were entered in both the paper and demonstration categories.
       registrations:
         total: 127
     committees:

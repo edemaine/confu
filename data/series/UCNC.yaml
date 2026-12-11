@@ -40,6 +40,8 @@ editions:
             count: 21
           - label: poster presentations in the programme
             count: 7
+        overall:
+          invited: 7
     deadlines:
       - milestone: submission
         at: 1997-07-15
@@ -106,11 +108,20 @@ editions:
       - type: source
         url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/umc2k/programme.pdf
         label: Conference programme
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-1-4471-0313-4/1
+        label: Proceedings preface
     counts:
       submissions:
         breakdown:
           - label: contributed talks in the programme
             count: 16
+        overall:
+          submitted: 26
+          accepted: 11
+          invited: 10
+        notes:
+          - The proceedings preface reports the program committee selections. The conference program lists 16 contributed talk slots.
   2002:
     acronym: UMC
     title: 3rd International Conference on Unconventional Models of Computation
@@ -2348,6 +2359,9 @@ editions:
       - type: source
         url: https://ucnc2026.units.it/program.html
         label: Conference programme
+      - type: source
+        url: https://www.galaxus.ch/en/s18/product/unconventional-computation-and-natural-computation-english-paperback-enrico-formenti-luca-manzoni-re-79178211
+        label: Publisher’s description reproduced by a bookseller
     counts:
       submissions:
         breakdown:
@@ -2357,6 +2371,15 @@ editions:
             count: 2
           - label: late-breaking abstracts and posters in the programme
             count: 6
+        overall:
+          submitted: 32
+          accepted: 18
+          invited: 5
+        acceptedAs:
+          full: 16
+          short: 2
+        notes:
+          - The proceedings figures cover full and short papers. The program lists late-breaking abstracts and posters separately.
     deadlines:
       - milestone: submission
         at: 2026-03-27

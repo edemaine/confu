@@ -84,6 +84,9 @@ editions:
       submissions:
         overall:
           accepted: 13
+        breakdown:
+          - label: tutorials
+            count: 2
     deadlines:
       - milestone: submission
         at: 2015-06-29T23:59:00-12:00
@@ -168,6 +171,9 @@ editions:
       submissions:
         overall:
           accepted: 11
+        breakdown:
+          - label: tutorials
+            count: 1
     deadlines:
       - milestone: submission
         at: 2016-07-04
@@ -269,6 +275,7 @@ editions:
       submissions:
         overall:
           accepted: 9
+          invited: 1
   2018:
     when:
       start: 2018-08-20
@@ -335,6 +342,7 @@ editions:
       submissions:
         overall:
           accepted: 11
+          invited: 1
     deadlines:
       - milestone: submission
         at: 2018-06-30
@@ -422,6 +430,10 @@ editions:
       submissions:
         overall:
           accepted: 7
+          invited: 1
+        breakdown:
+          - label: tutorials
+            count: 1
   2020:
     title: International Symposium on Algorithmic Aspects of Cloud Computing 2020 (cancelled)
     notes:
@@ -560,9 +572,12 @@ editions:
       submissions:
         overall:
           accepted: 5
+          invited: 1
         breakdown:
           - label: Accepted brief announcements
             count: 1
+          - label: tutorials
+            count: 3
   2022:
     when:
       start: 2022-09-06
@@ -583,6 +598,9 @@ editions:
       - type: source
         url: https://algo-conference.org/2022/registration/
         label: Registration deadlines
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-031-94677-6/1
+        label: Proceedings front matter
     relationships:
       - type: part-of
         series: ALGO
@@ -628,6 +646,11 @@ editions:
       submissions:
         overall:
           accepted: 6
+        breakdown:
+          - label: accepted papers published in the 2024 volume
+            count: 1
+        notes:
+          - The 2022 preface reports six original research papers. The 2024 volume also contains a 2022 paper omitted from the earlier proceedings.
   2023:
     when:
       start: 2023-09-05
@@ -787,6 +810,7 @@ editions:
       submissions:
         overall:
           accepted: 10
+          invited: 1
         acceptedAs:
           full: 9
           short: 1

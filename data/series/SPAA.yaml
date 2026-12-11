@@ -667,10 +667,18 @@ editions:
       - url: https://spaa.acm.org/2004/index.html
         type: source
         label: Program committee
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1007912
+        label: Proceedings front matter
     counts:
       submissions:
         overall:
           accepted: 35
+        breakdown:
+          - label: brief communications selected for the SPAA Revue
+            count: 5
+        notes:
+          - The acceptance total covers regular technical presentations.
     committees:
       program:
         - name: Micah Adler
@@ -949,6 +957,9 @@ editions:
       - type: source
         url: https://spaa.acm.org/2009/program.html
         label: Conference acceptance list
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1583991
+        label: Proceedings front matter
     committees:
       program:
         - name: Michael Bender
@@ -993,15 +1004,23 @@ editions:
     counts:
       submissions:
         overall:
-          submitted: 114
+          submitted: 129
+          accepted: 43
+          invited: 2
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 48
+          - label: invited presentations in the industrial applications session
+            count: 3
         by-track:
           regular:
             accepted: 35
+            submitted: 114
           brief-announcement:
             accepted: 8
+            submitted: 15
+        notes:
+          - The two keynotes and the industry session were shared with the Symposium on Principles of Distributed Computing.
   2010:
     title: 22nd ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -1036,6 +1055,9 @@ editions:
       - type: source
         url: https://www.cs.jhu.edu/~spaa/2010/program.html
         label: Conference acceptance list
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F1810479
+        label: Proceedings front matter
     committees:
       program:
         - name: Cynthia Phillips
@@ -1081,7 +1103,9 @@ editions:
     counts:
       submissions:
         overall:
-          submitted: 108
+          submitted: 110
+          accepted: 45
+          invited: 2
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 48
@@ -1090,6 +1114,8 @@ editions:
             accepted: 35
           brief-announcement:
             accepted: 10
+        notes:
+          - The chairs report 110 initial submissions. After the first day, 108 remained, including 104 long and four short submissions.
   2011:
     title: 23rd ACM Symposium on Parallelism in Algorithms and Architectures
     deadlines:
@@ -1479,6 +1505,9 @@ editions:
         acceptedAs:
           regular: 38
           brief-announcement: 14
+        overall:
+          accepted: 52
+          invited: 2
     deadlines:
       - milestone: submission
         at: 2016-02-05T23:59:00-10:00

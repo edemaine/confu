@@ -118,11 +118,16 @@ editions:
       - type: source
         url: https://dblp.org/rec/conf/alt/1991
         label: Bibliographic record
+      - type: source
+        url: https://www.jstage.jst.go.jp/article/jjsai/6/5/6_b015/_pdf/-char/ja
+        label: Workshop announcement
     counts:
       submissions:
         breakdown:
           - label: contributed papers in the proceedings
             count: 25
+        overall:
+          invited: 3
   1992:
     title: 3rd International Workshop on Algorithmic Learning Theory
     when:
@@ -2923,10 +2928,14 @@ editions:
       - type: source
         label: Deadline source
         url: https://algorithmiclearningtheory.org/alt2026/call-for-papers/
+      - type: source
+        url: https://algorithmiclearningtheory.org/alt2026/plenary-speakers/
+        label: Official plenary program
     counts:
       submissions:
         overall:
           accepted: 69
+          invited: 4
     committees:
       program:
         - name: Matus Telgarsky
