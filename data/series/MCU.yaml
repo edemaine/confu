@@ -12,7 +12,17 @@ editions:
     links:
       - type: website
         url: https://www.lip6.fr/Ahmed.Alharbi/IBP/Litp.1996.31.html
+      - type: source
+        url: https://dblp.dagstuhl.de/db/journals/tcs/tcs168.html
+        label: Special issue table of contents
     title: 1st International Conference on Machines, Computations and Universality
+    counts:
+      submissions:
+        breakdown:
+          - label: speakers reported in the proceedings abstract
+            count: 19
+          - label: research articles in the post-conference journal special issue
+            count: 12
   1998:
     location: Metz, France
     links:
@@ -58,6 +68,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/mcu/mcu2001.html
         label: Count source
+      - type: source
+        url: https://www.foyles.co.uk/book/machines-computations-and-universality/maurice-margenstern/9783540421214
+        label: Publisher’s description reproduced by a bookseller
     title: 3rd International Conference on Machines, Computations and Universality
     deadlines:
       - milestone: submission
@@ -78,6 +91,11 @@ editions:
         breakdown:
           - label: Papers indexed in the proceedings
             count: 22
+        overall:
+          accepted: 13
+          invited: 9
+        notes:
+          - The proceedings description identifies 13 refereed papers and nine invited papers.
   2004:
     location: Saint Petersburg, Russia
     when:
@@ -92,6 +110,8 @@ editions:
         breakdown:
           - label: Entries in the published proceedings
             count: 26
+        overall:
+          invited: 5
   2007:
     when:
       start: 2007-09-10

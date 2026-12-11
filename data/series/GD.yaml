@@ -140,10 +140,14 @@ editions:
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=1027
       - type: proceedings
         url: https://doi.org/10.1007/BFb0021783
+      - type: source
+        url: https://link.springer.com/book/10.1007/BFb0021783
+        label: Proceedings publisher
     counts:
       submissions:
         overall:
           submitted: 88
+          accepted: 52
         by-track:
           papers:
             accepted: 40
@@ -156,6 +160,8 @@ editions:
             count: 40
           - label: Demonstrations in proceedings
             count: 12
+        notes:
+          - The publisher reports 40 papers and 12 system demonstrations selected from the 88 submissions.
       registrations:
         total: 127
     committees:
@@ -260,10 +266,14 @@ editions:
       - url: https://mozart.diei.unipg.it/gd/gd97/
         type: source
         label: Archived symposium site
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-63938-1
+        label: Proceedings publisher
     counts:
       submissions:
         overall:
           submitted: 80
+          accepted: 43
         by-track:
           papers:
             accepted: 33
@@ -274,6 +284,8 @@ editions:
             count: 33
           - label: Demonstrations in proceedings
             count: 10
+        notes:
+          - The publisher reports 33 papers and 10 system demonstrations selected from the 80 submissions.
       registrations:
         breakdown:
           - label: approximate
@@ -686,14 +698,21 @@ editions:
         url: http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3383
       - type: proceedings
         url: https://doi.org/10.1007/b105810
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-31843-9/1
+        label: Proceedings preface
     counts:
       submissions:
         overall:
           submitted: 86
+          accepted: 51
+          invited: 2
         acceptedAs:
           long: 39
           short: 12
           poster: 4
+        notes:
+          - The preface counts the long and short papers against regular submissions. Four posters were also displayed.
       registrations:
         total: 94
     committees:

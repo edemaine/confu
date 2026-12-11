@@ -29,6 +29,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20231207030748id_/http://www.architecturalgeometry.org/aag08/aag08_program.pdf
         label: Count source
+      - type: source
+        url: https://axelkilian.com/newscreens/ag/aag08proceedings-papers_and_poster_abstracts.pdf#page=4
+        label: Proceedings preface
     committees:
       program:
         - name: Pierre Alliez
@@ -82,6 +85,12 @@ editions:
             count: 14
           - label: Posters listed in the program
             count: 20
+        overall:
+          submitted: 56
+          accepted: 14
+          invited: 5
+        notes:
+          - The preface reports 14 papers accepted for oral presentation. Posters are listed separately in the program.
   2010:
     title: 2nd Advances in Architectural Geometry
     when:
@@ -136,6 +145,9 @@ editions:
       - type: source
         url: https://link.springer.com/book/10.1007/978-3-7091-1251-9
         label: Count source
+      - type: source
+        url: https://www.architecturalgeometry.org/aag12/wp-content/uploads/2012/09/Program_AAG_2012_Final.pdf
+        label: Official conference program
     deadlines:
       - milestone: submission-registration
         at: 2012-05-07
@@ -170,6 +182,8 @@ editions:
         breakdown:
           - label: Entries in the published proceedings
             count: 26
+        overall:
+          invited: 4
   2014:
     title: 4th Advances in Architectural Geometry
     when:
@@ -335,6 +349,7 @@ editions:
             count: 12
         overall:
           accepted: 22
+          invited: 5
     committees:
       program:
         - name: Sigrid Adriaenssens
@@ -389,6 +404,7 @@ editions:
           - Counted the technical papers in the published proceedings.
         overall:
           accepted: 18
+          invited: 8
     committees:
       program:
         - name: Axel Kilian
@@ -604,6 +620,12 @@ editions:
         breakdown:
           - label: Numbered papers in the program
             count: 27
+          - label: long paper presentations scheduled
+            count: 20
+          - label: short paper presentations scheduled
+            count: 7
+        overall:
+          invited: 7
   2023:
     title: 8th Advances in Architectural Geometry
     when:
@@ -631,6 +653,7 @@ editions:
           - Counted the technical papers in the published proceedings.
         overall:
           accepted: 34
+          invited: 7
     committees:
       program:
         - name: Laurent Hauswirth
@@ -721,6 +744,7 @@ editions:
           - Counted the full papers in the published symposium program.
         overall:
           accepted: 29
+          invited: 5
     committees:
       program:
         - name: Konstantinos Gavriil
