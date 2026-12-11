@@ -187,6 +187,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/wia/ciaa2004.html
         label: Source for publication count
+      - type: source
+        url: https://research.cs.queensu.ca/ciaa2004/ciaa2004_report.pdf
+        label: Organizers’ conference report
     deadlines:
       - milestone: submission
         at: 2004-04-04
@@ -203,6 +206,13 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 41
+        overall:
+          submitted: 62
+          accepted: 39
+          invited: 2
+        acceptedAs:
+          regular-papers: 25
+          poster: 14
   2005:
     when:
       start: 2005-06-27

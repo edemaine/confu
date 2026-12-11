@@ -41,11 +41,16 @@ editions:
       - type: source
         url: https://www.sigops.org/s/conferences/sosp/2015/archive/index.csv
         label: Source for publication count
+      - type: source
+        url: https://sigops.org/s/conferences/sosp/2015/archive/1969-Princeton/00-frontmatter.pdf#page=3
+        label: Proceedings foreword
     counts:
       submissions:
         breakdown:
           - label: papers listed in the proceedings archive
             count: 24
+          - label: invited dinner address recorded in the proceedings foreword
+            count: 1
   1971:
     when:
       start: 1971-10-18

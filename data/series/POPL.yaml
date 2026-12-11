@@ -91,10 +91,14 @@ editions:
       - type: source
         url: https://dl.acm.org/doi/10.1145/512950.512951
         label: ACM proceedings article
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/popl/1977/
+        label: Conference statistics compilation
     counts:
       submissions:
         overall:
           accepted: 25
+          submitted: 105
     committees:
       program:
         - name: Ravi Sethi
@@ -326,11 +330,16 @@ editions:
       - type: source
         url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F512644
         label: Proceedings front matter
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/popl/1986/
+        label: Conference statistics compilation
     counts:
       submissions:
-        breakdown:
-          - label: abstracts submitted
-            count: 165
+        overall:
+          submitted: 165
+          accepted: 30
+        notes:
+          - The submission count is for abstracts.
     when:
       start: 1986-01-13
       end: 1986-01-15
@@ -400,11 +409,17 @@ editions:
       - type: source
         url: https://groups.google.com/g/comp.lang.sigplan/c/bu47T5dXTHQ
         label: Advance program
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/popl/1990/
+        label: Conference statistics compilation
     counts:
       submissions:
         breakdown:
           - label: Papers indexed in the proceedings
             count: 31
+        overall:
+          submitted: 185
+          accepted: 31
   1991:
     when:
       start: 1991-01-21

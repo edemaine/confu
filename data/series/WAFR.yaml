@@ -758,11 +758,25 @@ editions:
       - type: source
         url: https://link.springer.com/content/pdf/bfm:978-3-030-43089-4/1
         label: Proceedings front matter
+      - type: source
+        url: https://utdirect.utexas.edu/apps/student/coursedocs/courses/nlogon/download/14693314/#page=12
+        label: Author’s conference statistics
+      - type: source
+        url: https://journals.sagepub.com/doi/10.1177/0278364919827656
+        label: Special issue editorial
     counts:
       submissions:
         breakdown:
           - label: papers in the proceedings
             count: 58
+          - label: papers accepted without conditions in the initial decision
+            count: 27
+          - label: papers presented during the workshop
+            count: 58
+          - label: extended papers in the journal special issue
+            count: 15
+        overall:
+          submitted: 110
     committees:
       program:
         - name: Pankaj Agarwal

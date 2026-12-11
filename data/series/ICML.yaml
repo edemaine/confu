@@ -133,10 +133,17 @@ editions:
       - type: source
         url: https://icml.cc/Conferences/2012/files/example_paper.pdf
         label: Historical accepted paper chart
+      - type: source
+        url: https://api.pageplace.de/preview/DT0400.9781483297408_A23889430/preview-9781483297408_A23889430.pdf#page=10
+        label: Proceedings preface
     counts:
       submissions:
         overall:
           accepted: 128
+          invited: 3
+        breakdown:
+          - label: papers presented during the workshop
+            count: 130
   1990:
     when:
       start: 1990-06-21
@@ -513,10 +520,18 @@ editions:
         url: https://icml.cc/Conferences/2002/icml-ins.pdf
       - type: cfp
         url: https://icml.cc/Conferences/2002/cfp_2002.html
+      - type: source
+        url: https://csconfstats.xoveexu.com/conferences/icml/2002/
+        label: Conference statistics compilation
     counts:
       submissions:
         overall:
           accepted: 87
+        breakdown:
+          - label: research paper submissions reported in the conference statistics compilation
+            count: 261
+          - label: research paper acceptances reported in the conference statistics compilation
+            count: 86
     deadlines:
       - milestone: camera-ready
         at: 2002-04-19
@@ -548,10 +563,25 @@ editions:
         label: Historical accepted paper chart
       - type: cfp
         url: https://icml.cc/Conferences/2003/CFP.html
+      - type: source
+        url: https://web.archive.org/web/20060213111217id_/http://www.aaai.org/Press/Proceedings/icml03.php
+        label: Archived proceedings publisher’s report
     counts:
       submissions:
         overall:
-          accepted: 116
+          submitted: 371
+          accepted: 119
+        notes:
+          - >-
+            The proceedings publisher reports 119 final acceptances. The conference’s historical chart
+            lists 116.
+        breakdown:
+          - label: papers accepted outright in the initial decision
+            count: 96
+          - label: papers conditionally accepted in the initial decision
+            count: 27
+          - label: conditionally accepted papers given final approval
+            count: 23
     deadlines:
       - milestone: submission
         at: 2003-02-21

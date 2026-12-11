@@ -51,6 +51,14 @@ editions:
       - type: source
         url: https://eatcs.org/index.php/italian-chapter-conf
         label: Conference history
+      - type: source
+        url: https://books.google.com/books?id=2kJBDwAAQBAJ&pg=PR5&vq=submitted
+        label: Proceedings foreword
+    counts:
+      submissions:
+        overall:
+          submitted: 69
+          accepted: 33
   1995:
     title: 5th Italian Conference on Theoretical Computer Science
     location: Ravello, Italy
@@ -333,6 +341,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/ictcs/ictcs2007.html
         label: Source for publication count
+      - type: source
+        url: https://books.google.com/books?id=YeqPLXT2UjUC&pg=PR5&vq=received
+        label: Proceedings preface
     committees:
       program:
         - name: Marcella Anselmo
@@ -373,6 +384,9 @@ editions:
         at: 2007-05-31
     counts:
       submissions:
+        overall:
+          submitted: 34
+          accepted: 15
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 20
@@ -397,11 +411,15 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20090701000000/http://www.cremona.polimi.it/ictcs09/imp_dates.html
+      - type: source
+        url: https://doi.org/10.1051/ita/2011014
+        label: Special issue foreword
     counts:
       submissions:
         overall:
           submitted: 40
           accepted: 34
+          invited: 3
         notes:
           - Abstracts selected for presentation. The meeting did not publish formal proceedings.
     deadlines:
@@ -707,6 +725,8 @@ editions:
         breakdown:
           - label: authored entries indexed in the published proceedings volume
             count: 16
+          - label: research award talks described in the conference report
+            count: 2
     committees:
       organizing:
         - name: Pierluigi Crescenzi
