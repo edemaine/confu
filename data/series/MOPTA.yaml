@@ -151,6 +151,9 @@ editions:
       - type: source
         url: https://web.archive.org/web/20060709023944id_/http://www.stats.uwaterloo.ca/stats_navigation/Mopta/important_dates.shtml
         label: Important dates
+      - type: source
+        url: https://www.crmath.ca/rapports/en/CRMannual2006-07.pdf#page=31
+        label: Centre de recherches mathématiques annual report
     when:
       start: 2006-07-24
       end: 2006-07-26
@@ -167,6 +170,11 @@ editions:
         at: 2006-06-04
         tier: early
         reference: https://web.archive.org/web/20060709023944id_/http://www.stats.uwaterloo.ca/stats_navigation/Mopta/important_dates.shtml
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary and invited speakers reported after the meeting
+            count: 7
   2007:
     location: Hamilton, Ontario, Canada
     links:
@@ -219,6 +227,9 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2009/?page_id=633
       - type: website
         url: https://netlib.org/na-digest-html/08/v08n19.html
+      - type: source
+        url: https://www.math.uwaterloo.ca/~hwolkowi/images.d/MOPTAPosters08.pdf
+        label: Conference poster archived by an organizer
     when:
       start: 2008-08-18
       end: 2008-08-20
@@ -234,6 +245,11 @@ editions:
       program:
         - name: Miguel Anjos
           role: chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary speakers advertised on the conference poster
+            count: 7
   2009:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -244,6 +260,9 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2009/
       - type: website
         url: https://coral.ise.lehigh.edu/mopta2009/?page_id=633
+      - type: source
+        url: https://coral.ise.lehigh.edu/mopta2009/?page_id=417
+        label: Official conference program
     deadlines:
       - milestone: submission
         at: 2009-06-06
@@ -261,6 +280,13 @@ editions:
         - name: Jitamitra Desai
         - name: Imre Pólik
         - name: Ted K. Ralphs
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks in the program
+            count: 6
+          - label: Talks in the parallel technical sessions
+            count: 44
   2010:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -271,6 +297,9 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2010/
       - type: website
         url: https://coral.ise.lehigh.edu/mopta2027/past-moptas/
+      - type: source
+        url: https://coral.ise.lehigh.edu/mopta2010/files/uploads/2010/program/mopta2010booklet.pdf#page=2
+        label: Official conference program
     deadlines:
       - milestone: submission
         at: 2010-06-16
@@ -288,6 +317,11 @@ editions:
         - name: Pietro Belotti
         - name: Larry Snyder
         - name: Frank Curtis
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks in the program
+            count: 6
   2011:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -300,6 +334,9 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2027/past-moptas/
       - type: cfp
         url: https://coral.ise.lehigh.edu/mopta2011/?page_id=81
+      - type: source
+        url: https://coral.ise.lehigh.edu/mopta2011/files/2011/MOPTA2011_program.pdf#page=3
+        label: Official conference program
     committees:
       organizing:
         - name: Katya Scheinberg
@@ -319,6 +356,13 @@ editions:
         at: 2011-07-22
         reference: https://coral.ise.lehigh.edu/mopta2011/?page_id=81
         tier: early
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks in the program
+            count: 8
+          - label: Talks in the parallel technical sessions
+            count: 47
   2012:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -329,6 +373,9 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2012/
       - type: website
         url: https://coral.ise.lehigh.edu/mopta2027/past-moptas/
+      - type: source
+        url: https://coral.ise.lehigh.edu/mopta2012/files/program/program.pdf#page=3
+        label: Official conference program
     deadlines:
       - milestone: submission
         at: 2012-05-21
@@ -338,6 +385,11 @@ editions:
         at: 2012-05-31
         label: Modeling competition
         reference: https://coral.ise.lehigh.edu/mopta2012/
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks in the program
+            count: 9
   2013:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -348,6 +400,9 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2013/
       - type: website
         url: https://coral.ise.lehigh.edu/mopta2027/past-moptas/
+      - type: source
+        url: https://coral.ise.lehigh.edu/mopta2013/files/program/booklet.pdf#page=6
+        label: Official conference program
     deadlines:
       - milestone: submission
         at: 2013-06-14
@@ -361,6 +416,11 @@ editions:
         at: 2013-06-14
         label: Modeling competition
         reference: https://coral.ise.lehigh.edu/mopta2013/
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks in the program
+            count: 6
   2014:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -371,6 +431,9 @@ editions:
         url: https://coral.ise.lehigh.edu/mopta2014/
       - type: website
         url: https://coral.ise.lehigh.edu/mopta2027/past-moptas/
+      - type: source
+        url: https://coral.ise.lehigh.edu/mopta2014/files/program/MOPTA2014_program.pdf#page=3
+        label: Official conference program
     deadlines:
       - milestone: submission
         at: 2014-06-13
@@ -388,6 +451,11 @@ editions:
         at: 2014-06-13
         label: Modeling competition
         reference: https://coral.ise.lehigh.edu/mopta2014/
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks in the program
+            count: 8
   2015:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -631,6 +699,9 @@ editions:
         url: https://iccopt2022.lehigh.edu/registration-and-deadlines/
       - type: cfp
         url: https://coral.ise.lehigh.edu/iccopt2022/files/2021/12/AIMMS-MOPTA-2022-Competition.pdf#page=3
+      - type: source
+        url: https://iccopt2022.lehigh.edu/files/program/ICCOPT2022_Program.pdf#page=11
+        label: Official conference program
     notes:
       - Held jointly with the Seventh International Conference on Continuous Optimization. The summer school took place July 23–24.
     committees:
@@ -696,6 +767,15 @@ editions:
         at: 2022-05-15T23:59:00-04:00
         label: Modeling competition
         reference: https://coral.ise.lehigh.edu/iccopt2022/files/2021/12/AIMMS-MOPTA-2022-Competition.pdf#page=3
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks scheduled in the joint program
+            count: 3
+          - label: Semi-plenary talks scheduled in the joint program
+            count: 6
+        notes:
+          - The program covers the joint meeting with the International Conference on Continuous Optimization.
   2023:
     location: Bethlehem, Pennsylvania, USA
     when:
@@ -706,6 +786,9 @@ editions:
         url: https://coral.ise.lehigh.edu/~mopta2023/
       - type: website
         url: https://coral.ise.lehigh.edu/mopta2027/past-moptas/
+      - type: source
+        url: https://coral.ise.lehigh.edu/~mopta2023/pdf/MOPTA2023_AbstractBook-8-13-2023.pdf#page=3
+        label: Conference book of abstracts
     deadlines:
       - milestone: submission
         at: 2023-05-29
@@ -727,6 +810,15 @@ editions:
         at: 2023-05-31T23:59:00-04:00
         label: Modeling competition
         reference: https://coral.ise.lehigh.edu/~mopta2023/
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary speakers reported in the program book
+            count: 7
+          - label: Technical talks reported in the program book
+            count: 96
+          - label: Participants in the poster session and competition
+            count: 8
   2024:
     location: Bethlehem, Pennsylvania, USA
     when:

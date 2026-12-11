@@ -314,10 +314,18 @@ editions:
       - type: website
         url: https://nps.edu/web/faculty-rgera/conferences
         label: Conference dates
+      - type: source
+        url: https://combinatorialpress.com/jcmcc/vol78/
+        label: Journal special issue table of contents
     title: 23rd Midwestern Conference on Combinatorics and Combinatorial Computing
     when:
       start: 2009-10-03
       end: 2009-10-04
+    counts:
+      submissions:
+        breakdown:
+          - label: Selected conference papers published in the journal special issue
+            count: 27
   2010:
     location: Normal, Illinois, USA
     links:
@@ -329,10 +337,18 @@ editions:
       - type: website
         url: https://dwest.web.illinois.edu/oldmeet/meetlist10.html
         label: Conference dates
+      - type: source
+        url: https://combinatorialpress.com/jcmcc/vol82/
+        label: Journal special issue table of contents
     title: 24th Midwestern Conference on Combinatorics and Combinatorial Computing
     when:
       start: 2010-09-10
       end: 2010-09-12
+    counts:
+      submissions:
+        breakdown:
+          - label: Selected conference papers published in the journal special issue
+            count: 19
   2011:
     location: Las Vegas, Nevada, USA
     when:
@@ -344,7 +360,17 @@ editions:
       - type: website
         url: https://mcccc.sites.unlv.edu/
         label: Conference archive
+      - type: source
+        url: https://mcccc.sites.unlv.edu/25/program.html
+        label: Official conference program
     title: 25th Midwestern Conference on Combinatorics and Combinatorial Computing
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited and keynote talks in the program
+            count: 4
+          - label: Contributed talks in the program
+            count: 44
   2012:
     location: Cedar City, Utah, USA
     links:
@@ -456,6 +482,9 @@ editions:
       - type: website
         url: https://about.illinoisstate.edu/mcccc30/
         label: Conference dates
+      - type: source
+        url: https://about.illinoisstate.edu/mcccc30/schedule/
+        label: Official conference program
     title: 30th Midwestern Conference on Combinatorics and Combinatorial Computing
     when:
       start: 2016-10-14
@@ -474,6 +503,13 @@ editions:
         deliverable: paper
         label: Proceedings submission
         reference: https://about.illinoisstate.edu/mcccc30/
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited and keynote talks in the program
+            count: 5
+          - label: Contributed talks in the program
+            count: 62
   2017:
     location: Carrollton, Georgia, USA
     links:

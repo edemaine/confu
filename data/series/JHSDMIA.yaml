@@ -210,6 +210,9 @@ editions:
       - type: website
         url: http://www.cs.bme.hu/~jh2027/
         label: Conference archive
+      - type: source
+        url: https://publicatio.bibl.u-szeged.hu/5940/2/2340311_tartalomjegyzek_u.pdf#page=3
+        label: Proceedings table of contents
     title: 8th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     deadlines:
       - milestone: submission
@@ -227,6 +230,11 @@ editions:
       - milestone: camera-ready
         at: 2013-04-15
         reference: http://www.cs.bme.hu/jh2013/
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers listed in the symposium proceedings
+            count: 62
   2015:
     location: Fukuoka, Japan
     links:
@@ -236,10 +244,18 @@ editions:
       - type: website
         url: https://real.mtak.hu/221127/1/HJ2025_proceedings_szeszler.pdf
         label: Historical edition dates
+      - type: source
+        url: https://tcs.inf.kyushu-u.ac.jp/hj2015/
+        label: Official symposium site
     title: 9th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications
     when:
       start: 2015-06-02
       end: 2015-06-05
+    counts:
+      submissions:
+        breakdown:
+          - label: Named invited speakers on the symposium site
+            count: 5
   2017:
     location: Budapest, Hungary
     when:

@@ -206,6 +206,9 @@ editions:
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
       - type: cfp
         url: https://jga12.isima.fr/index17e7.html?n=Main.Dates
+      - type: source
+        url: https://jga12.isima.fr/indexcc47.html?n=Main.Programme
+        label: Official conference program
     deadlines:
       - milestone: submission
         at: 2012-09-22
@@ -218,6 +221,13 @@ editions:
         at: 2012-09-15
         reference: https://jga12.isima.fr/index17e7.html?n=Main.Dates
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited talks in the program
+            count: 3
+          - label: Contributed talks in the program
+            count: 34
   2013:
     location: Orsay, France
     title: 15th Journées Graphes et Algorithmes
@@ -248,9 +258,19 @@ editions:
         url: https://gtgraphes.labri.fr/pmwiki/pmwiki.php/Manifestations/Manifestations
       - type: website
         url: https://www.univ-orleans.fr/lifo/evenements/JGA2015/
+      - type: source
+        url: https://www.univ-orleans.fr/lifo/evenements/JGA2015/programme.html
+        label: Official conference program
     when:
       start: 2015-11-04
       end: 2015-11-06
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited talks in the program
+            count: 3
+          - label: Contributed talks in the program
+            count: 32
   2016:
     location: Paris, France
     title: 18th Journées Graphes et Algorithmes
