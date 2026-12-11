@@ -803,11 +803,15 @@ editions:
       - type: source
         label: Deadline source
         url: https://dmatheorynet.blogspot.com/2012/11/call-for-papers-10th-annual-conference.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-38236-9/1
+        label: Proceedings preface
     counts:
       submissions:
         overall:
           submitted: 70
           accepted: 31
+          invited: 2
     committees:
       organizing:
         - name: Francis Chin
@@ -1014,11 +1018,15 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.comp.nus.edu.sg/~fstephan/tamc2015/tamc2015.html
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-319-17142-5/1
+        label: Proceedings preface
     counts:
       submissions:
         overall:
           submitted: 78
           accepted: 35
+          invited: 3
     committees:
       program:
         - name: Ajith Abraham
@@ -1365,9 +1373,11 @@ editions:
         url: https://dmatheorynet.blogspot.com/2018/09/tamc-2019-call-for-papers.html?m=0
     counts:
       submissions:
-        breakdown:
-          - label: papers in the proceedings
-            count: 43
+        overall:
+          submitted: 60
+          accepted: 43
+        notes:
+          - The acceptance count covers revised full papers selected for the proceedings.
     committees:
       program:
         - name: Junzo Watada

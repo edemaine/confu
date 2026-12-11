@@ -85,6 +85,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icrc/icrc2018.html
         label: Count source
+      - type: source
+        url: https://www.proceedings.com/content/047/047732webtoc.pdf#page=3
+        label: Proceedings table of contents
     deadlines:
       - milestone: submission-registration
         at: 2018-04-30T23:00:00-04:00
@@ -114,6 +117,8 @@ editions:
         breakdown:
           - label: Research entries indexed in the proceedings bibliography
             count: 31
+          - label: plenary abstracts in the proceedings
+            count: 1
   2019:
     when:
       start: 2019-11-06
@@ -168,6 +173,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icrc/icrc2020.html
         label: Count source
+      - type: source
+        url: https://ieeexplore.ieee.org/document/9325372/
+        label: Message from the program chairs
     deadlines:
       - milestone: submission
         at: 2020-08-07T23:00:00-04:00
@@ -201,6 +209,12 @@ editions:
         breakdown:
           - label: Research entries indexed in the proceedings bibliography
             count: 18
+        overall:
+          submitted: 36
+          accepted: 18
+        acceptedAs:
+          regular: 15
+          short: 3
   2021:
     when:
       start: 2021-11-30
@@ -214,6 +228,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/icrc/icrc2021.html
         label: Count source
+      - type: source
+        url: https://ieeexplore.ieee.org/document/9743194/
+        label: Message from the program chairs
     title: IEEE International Conference on Rebooting Computing
     deadlines:
       - milestone: submission
@@ -240,6 +257,15 @@ editions:
         breakdown:
           - label: Research entries indexed in the proceedings bibliography
             count: 17
+        overall:
+          submitted: 39
+          accepted: 24
+        acceptedAs:
+          regular: 11
+          short: 7
+          abstract: 6
+        notes:
+          - The acceptance total includes papers and abstracts selected for presentation.
   2022:
     when:
       start: 2022-12-08

@@ -632,11 +632,9 @@ editions:
       - name: Marjorie Senechal
     counts:
       submissions:
-        notes:
-          - The electronic proceedings contain 38 abstracts.
         breakdown:
           - label: Abstracts in the electronic proceedings
-            count: 39
+            count: 38
   2007:
     title: 17th Annual Fall Workshop on Computational Geometry
     deadlines:
@@ -784,6 +782,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.cs.tufts.edu/research/geometry/FWCG09/dates.html
+      - type: source
+        url: https://www.cs.tufts.edu/research/geometry/FWCG09/FWCG09-proceedings.pdf#page=3
+        label: Proceedings preface
     committees:
       program:
         - name: Esther M. Arkin
@@ -822,6 +823,10 @@ editions:
           - Contributed presentations listed in the program.
         overall:
           accepted: 35
+          invited: 5
+        breakdown:
+          - label: lectures on the separate tutorial day
+            count: 8
   2010:
     title: 20th Annual Fall Workshop on Computational Geometry
     deadlines:
@@ -1190,6 +1195,15 @@ editions:
           affiliation: University of Connecticut
         - name: Jinhui Xu
           affiliation: University at Buffalo
+    counts:
+      submissions:
+        overall:
+          invited: 2
+        breakdown:
+          - label: slots for contributed presentations in the program
+            count: 33
+        notes:
+          - One slot lists two contributed works.
   2018:
     title: 28th Annual Fall Workshop on Computational Geometry
     when:

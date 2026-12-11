@@ -277,6 +277,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobicom/2001/registration.html
         label: Registration deadlines
+      - type: source
+        url: https://www.sigmobile.org/mobicom/2001/conference_program.html
+        label: Official conference program
     deadlines:
       - milestone: submission
         at: 2001-01-22
@@ -297,9 +300,12 @@ editions:
       submissions:
         overall:
           submitted: 280
+          accepted: 30
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 30
+        notes:
+          - The general chair reports total submissions. The acceptance count comes from the linked papers in the official technical program.
   2002:
     when:
       start: 2002-09-23
@@ -1658,6 +1664,9 @@ editions:
         url: https://www.sigmobile.org/mobicom/2021/posters_cfp.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2021/demos.html
+      - type: source
+        url: https://nems.cs.nycu.edu.tw/publications
+        label: Acceptance figures reported by an author’s research group
     notes:
       - The 2021 edition was postponed from October 2021, then from February 2022.
     deadlines:
@@ -1870,6 +1879,11 @@ editions:
             accepted: 19
           Second round:
             accepted: 41
+          Reported research paper statistics:
+            submitted: 297
+            accepted: 59
+        notes:
+          - The organizers’ two acceptance lists contain 60 entries in total. An author’s research group reports 59 of 297.
   2022:
     when:
       start: 2022-10-17
@@ -1898,6 +1912,9 @@ editions:
         url: https://www.sigmobile.org/mobicom/2022/posters_cfp.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2022/demos.html
+      - type: source
+        url: https://vlsi.rice.edu/award/
+        label: Acceptance figures reported by the best paper authors’ research group
     deadlines:
       - milestone: submission-registration
         at: 2021-08-13T23:59:59-07:00
@@ -2163,6 +2180,7 @@ editions:
       submissions:
         overall:
           accepted: 56
+          submitted: 317
   2023:
     location: Madrid, Spain
     links:
@@ -2807,6 +2825,9 @@ editions:
         url: https://www.sigmobile.org/mobicom/2025/demos.html
       - type: cfp
         url: https://www.sigmobile.org/mobicom/2025/posters_cfp.html
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3680207
+        label: Proceedings preface
     deadlines:
       - milestone: submission-registration
         at: 2024-08-29T23:59:59-12:00
@@ -3123,6 +3144,16 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 157
+          - label: journal-track presentations
+            count: 2
+          - label: tutorials
+            count: 1
+        overall:
+          submitted: 587
+          accepted: 76
+          invited: 2
+        notes:
+          - The acceptance figures cover both rounds of regular conference papers.
   2026:
     when:
       start: 2026-10-26
