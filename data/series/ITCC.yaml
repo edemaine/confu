@@ -23,8 +23,19 @@ editions:
     links:
       - type: website
         url: http://www.cs.colostate.edu/~srimani/itcc2000/cfp.html
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/6805/proceeding
+        label: IEEE proceedings
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/itcc/itcc2000.html
+        label: Archived contents of the proceedings
     notes:
       - The Proceedings will be published by IEEE Computer Society. A special issue of an international journal is being planned consisting of selected papers from this symposium. Authors of selected papers will be invited to submit an extended version for the journal.
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 85
   2001:
     deadlines:
       - milestone: submission
@@ -40,3 +51,105 @@ editions:
     links:
       - type: website
         url: http://www.cs.clemson.edu/~srimani/itcc2001/cfp.html
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/7336/proceeding
+        label: IEEE proceedings
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/itcc/itcc2001.html
+        label: Archived contents of the proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 118
+  2002:
+    when:
+      start: 2002-04-08
+      end: 2002-04-10
+    location: Las Vegas, Nevada, USA
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/7847/proceeding
+        label: IEEE proceedings
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/itcc/itcc2002.html
+        label: Archived contents of the proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 91
+  2003:
+    when:
+      start: 2003-04-28
+      end: 2003-04-30
+    location: Las Vegas, Nevada, USA
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/conhome/8532/proceeding
+        label: IEEE proceedings
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/itcc/itcc2003.html
+        label: Archived contents of the proceedings
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in the proceedings
+            count: 131
+  2004:
+    when:
+      start: 2004-04-05
+      end: 2004-04-07
+    location: Las Vegas, Nevada, USA
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=28682
+        label: IEEE proceedings, volume 1
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=28683
+        label: IEEE proceedings, volume 2
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/itcc/itcc2004-1.html
+        label: Archived contents, volume 1
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/itcc/itcc2004-2.html
+        label: Archived contents, volume 2
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in proceedings volume 1
+            count: 144
+          - label: Papers indexed in proceedings volume 2
+            count: 159
+  2005:
+    when:
+      start: 2005-04-04
+      end: 2005-04-06
+    location: Las Vegas, Nevada, USA
+    links:
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=30835
+        label: IEEE proceedings, volume 1
+      - type: proceedings
+        url: https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=30769
+        label: IEEE proceedings, volume 2
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/itcc/itcc2005-1.html
+        label: Archived contents, volume 1
+      - type: source
+        url: https://www-old.sigmod.org/publications/dblp/db/conf/itcc/itcc2005-2.html
+        label: Archived contents, volume 2
+      - type: source
+        url: https://doi.org/10.1109/ITCC.2005.159
+        label: General chair’s message
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers indexed in proceedings volume 1
+            count: 136
+          - label: Papers indexed in proceedings volume 2
+            count: 155
+links:
+  - type: source
+    url: https://dblp.org/db/conf/itcc/index.html
+    label: Bibliography and contents
