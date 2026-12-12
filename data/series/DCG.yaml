@@ -1,15 +1,54 @@
 id: DCG
 acronym: DCG
-title: Discrete and Computational Geometry--Twenty Years Later
+title: Discrete and Computational Geometry Conferences
 topics:
   - geometry
 editions:
   1986:
     title: Discrete and Computational Geometry
-    location: Santa Cruz, California, USA
+    location: University of California, Santa Cruz, California, USA
+    when:
+      start: 1986-07-20
+      end: 1986-07-26
+    links:
+      - type: source
+        url: https://www.ams.org/journals/notices/198511/198511FullIssue.pdf#page=75
+        label: Joint Summer Research Conferences announcement
+    committees:
+      organizing:
+        - name: Jacob E. Goodman
+          role: cochair
+        - name: Richard Pollack
+          role: cochair
   1996:
-    title: Discrete and Computational Geometry--Ten Years Later
+    title: "Discrete and Computational Geometry: Ten Years Later"
     location: Mount Holyoke College, South Hadley, Massachusetts, USA
+    when:
+      start: 1996-07-14
+      end: 1996-07-18
+    links:
+      - type: program
+        url: https://jeffe.cs.illinois.edu/compgeom/files/jsrc2.html
+        label: Organizers’ program
+      - type: proceedings
+        url: https://doi.org/10.1090/conm/223
+        label: Advances in Discrete and Computational Geometry
+    committees:
+      organizing:
+        - name: Jacob E. Goodman
+          role: cochair
+        - name: Richard Pollack
+          role: cochair
+        - name: Bernard Chazelle
+        - name: Joseph O’Rourke
+        - name: János Pach
+    notes:
+      - July 13 and 19 were arrival and departure days. The talk count uses distinct titles in the announced program, including demonstrations.
+    counts:
+      submissions:
+        breakdown:
+          - label: Distinct scheduled talks and demonstrations
+            count: 33
   2006:
     when:
       start: 2006-06-18
@@ -18,3 +57,48 @@ editions:
     links:
       - type: website
         url: http://www.ams.org/meetings/src-goodman.html
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg01132.html
+        label: Organizers’ announcement
+      - type: source
+        url: https://link.springer.com/journal/454/volumes-and-issues/39-1
+        label: Anniversary special issue
+      - type: proceedings
+        url: https://doi.org/10.1090/conm/453
+        label: Surveys on Discrete and Computational Geometry
+    title: "Discrete and Computational Geometry: Twenty Years Later"
+    committees:
+      organizing:
+        - name: Jacob E. Goodman
+        - name: János Pach
+        - name: Richard Pollack
+    counts:
+      submissions:
+        breakdown:
+          - label: Research papers in the journal anniversary issue
+            count: 28
+  2016:
+    title: "A New Era of Discrete and Computational Geometry: 30 Years Later"
+    when:
+      start: 2016-06-26
+      end: 2016-07-01
+    location: Monte Verità, Ascona, Switzerland
+    links:
+      - type: source
+        url: https://ti.inf.ethz.ch/ew/report/2016.html
+        label: Organizers and dates
+      - type: source
+        url: https://link.springer.com/article/10.1007/s00454-016-9790-6
+        label: Journal editors’ history of the conferences
+    committees:
+      organizing:
+        - name: Pankaj K. Agarwal
+        - name: Kenneth L. Clarkson
+        - name: Herbert Edelsbrunner
+        - name: János Pach
+        - name: Emo Welzl
+        - name: Günter M. Ziegler
+links:
+  - type: source
+    url: https://link.springer.com/article/10.1007/s00454-016-9790-6
+    label: Journal editors’ history of the conferences

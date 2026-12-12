@@ -1,17 +1,196 @@
 id: Intuitive Geometry
 acronym: Intuitive Geometry
-title: János Bolyai Mathematical Society Conference on Intuitive Geometry
+title: Conference on Intuitive Geometry
 topics:
   - geometry
 editions:
+  1975:
+    title: Colloquium on Intuitive Geometry
+    when:
+      start: 1975-06-02
+      end: 1975-06-07
+    location: Tihany, Hungary
+    links:
+      - type: source
+        url: https://www.oemg.ac.at/IMN/imn111.pdf#page=9
+        label: Contemporary event announcement
+    committees:
+      organizing:
+        - name: László Fejes Tóth
+          role: chair
+  1985:
+    title: International Conference on Intuitive Geometry
+    when:
+      start: 1985-05-12
+      end: 1985-05-18
+    location: Siófok, Hungary
+    links:
+      - type: cfp
+        url: https://www-iri.upc.es/people/ros/StructuralTopology/WholeIssues/st10-ocr.pdf#page=70
+      - type: proceedings
+        url: https://old.renyi.hu/bolyai_archivum/48-content.PDF
+        label: Proceedings contents
+    committees:
+      organizing:
+        - name: Károly Böröczky
+          role: chair
+        - name: Gábor Fejes Tóth
+          role: secretary
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the proceedings
+            count: 46
+  1991:
+    title: International Conference on Intuitive Geometry
+    when:
+      start: 1991-09-02
+      end: 1991-09-07
+    location: Szeged, Hungary
+    links:
+      - type: source
+        url: https://wwwuser.gwdguser.de/~sub/ebene_2/neuerwl/neu_91/i.htm
+        label: Conference dates and library record
+      - type: proceedings
+        url: https://old.renyi.hu/bolyai_archivum/63-content.PDF
+        label: Proceedings contents
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers in the proceedings
+            count: 41
+  1995:
+    when:
+      start: 1995-09-03
+      end: 1995-09-08
+    location: Budapest, Hungary
+    links:
+      - type: source
+        url: https://bam.inmabb-conicet.gob.ar/cgi-bin/koha/opac-detail.pl?biblionumber=113
+        label: Proceedings catalog and dates
+      - type: proceedings
+        url: https://old.renyi.hu/bolyai_archivum/BJMT-6-content.PDF
+        label: Proceedings contents
+    counts:
+      submissions:
+        breakdown:
+          - label: Research papers in the proceedings
+            count: 20
+          - label: Surveys in the proceedings
+            count: 8
   2000:
     deadlines:
-      - milestone: submission
+      - milestone: registration
         at: 2000-01-31
-        notes:
-          - registration form
-          - ideally
+      - milestone: submission
+        at: 2000-04-28
+        deliverable: abstract
+        reference: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2000-April/000263.html
     when:
       start: 2000-06-05
       end: 2000-06-09
-    location: Balatonföldvár, Hungary
+    location: Hotel Jogar, Balatonföldvár, Hungary
+    title: 5th Conference on Intuitive Geometry
+    links:
+      - type: cfp
+        url: https://www-sop.inria.fr/websites/compgeom/mailing-lists/compgeom-announce/2000-April/000263.html
+        label: Organizers’ announcement
+    committees:
+      organizing:
+        - name: Imre Bárány
+        - name: Károly Böröczky
+        - name: Károly J. Böröczky
+          role: secretary
+        - name: Gábor Fejes Tóth
+        - name: János Pach
+  2007:
+    title: Intuitive Geometry Workshop and Intuitive Geometry Day
+    when:
+      - start: 2007-08-31
+        end: 2007-09-02
+        label: Banff workshop
+      - start: 2007-09-03
+        end: 2007-09-03
+        label: Intuitive Geometry Day in Calgary
+    location: Banff, Alberta, Canada; Calgary, Alberta, Canada
+    links:
+      - type: website
+        url: https://www.birs.ca/workshops/2007/07w2144/
+      - type: source
+        url: https://media.pims.math.ca/newsletter/2008/newsletter.11.1.pdf#page=29
+        label: Series history and report on the 2007 meetings
+    notes:
+      - The University of Calgary hosted the final day. The report gives 30 participants and counts talks across both venues.
+    committees:
+      organizing:
+        - name: Ted Bisztriczky
+        - name: Gábor Fejes Tóth
+        - name: Ferenc Fodor
+        - name: Włodzimierz Kuperberg
+    counts:
+      submissions:
+        breakdown:
+          - label: Research talks across the two meetings
+            count: 24
+  2008:
+    title: Intuitive Geometry, in Memoriam László Fejes Tóth
+    when:
+      start: 2008-06-30
+      end: 2008-07-04
+    location: Alfréd Rényi Institute of Mathematics, Budapest, Hungary
+    links:
+      - type: program
+        url: https://www.renyi.hu/~carlos/intuitprogram.html
+        label: Scientific program
+      - type: source
+        url: https://doctorat.unibuc.ro/wp-content/uploads/2025/12/cv-Adrian-Dumitrescu.pdf#page=28
+        label: Conference and associated workshop dates
+      - type: source
+        url: https://www.renyi.hu/~carlos/carlosCV.pdf#page=4
+        label: Organizer’s meeting record
+      - type: source
+        url: https://www.renyi.hu/~carlos/intuitspeakers.pdf
+        label: Conference talk abstracts
+    committees:
+      organizing:
+        - name: Imre Bárány
+        - name: Károly Böröczky
+        - name: Károly J. Böröczky
+        - name: Aladár Heppes
+        - name: János Pach
+    notes:
+      - The associated Discrete and Convex Geometry Workshop ran July 4–6.
+    counts:
+      submissions:
+        breakdown:
+          - label: Scheduled talks in the Intuitive Geometry program
+            count: 21
+  2015:
+    title: Intuitive Geometry, László Fejes Tóth Centennial
+    when:
+      start: 2015-06-22
+      end: 2015-06-28
+    location: Alfréd Rényi Institute of Mathematics, Budapest, Hungary
+    links:
+      - type: source
+        url: https://mta.hu/iii-osztaly/nemzetkozi-geometriai-konferencia-a-renyiben-105631
+        label: Hungarian Academy of Sciences report
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-57413-3
+        label: New Trends in Intuitive Geometry
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-662-57413-3/1
+        label: Editors’ preface
+    notes:
+      - The editors’ preface gives the June 22–28 span and reports more than 100 participants. The Hungarian Academy of Sciences reports the main conference on June 22–26.
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary lectures
+            count: 20
+          - label: Invited surveys in the companion volume
+            count: 17
+links:
+  - type: source
+    url: https://media.pims.math.ca/newsletter/2008/newsletter.11.1.pdf#page=29
+    label: Series history and report on the 2007 meetings

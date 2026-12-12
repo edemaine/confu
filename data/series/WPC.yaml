@@ -16,3 +16,134 @@ editions:
     links:
       - type: website
         url: http://www.imsc.ernet.in/tcsweb/workshop.html
+      - type: source
+        url: https://eccc.weizmann.ac.il/report/2001/023/download/#page=34
+        label: Event dates and organizers in research acknowledgement
+    title: 1st International Workshop on Parameterized Complexity
+    committees:
+      organizing:
+        - name: Michael R. Fellows
+        - name: Venkatesh Raman
+  2001-bellairs:
+    title: International Workshop on Fixed Parameter Tractability in Graph Drawing
+    year: 2001
+    when:
+      start: 2001-02-09
+      end: 2001-02-16
+    location: Bellairs Research Institute, Holetown, Barbados
+    links:
+      - type: source
+        url: https://www.nzdr.ru/data/media/biblio/kolxoz/Cs/CsLn/Graph%20Drawing%2C%209%20conf.%28LNCS2265%2C%20Springer%2C%202002%29%28ISBN%203540433090%29%28536s%29.pdf#page=14
+        label: Workshop dates and organizer in research acknowledgement
+    committees:
+      organizing:
+        - name: Sue Whitesides
+  2001-dagstuhl:
+    title: Dagstuhl Seminar on Parameterized Complexity
+    year: 2001
+    when:
+      start: 2001-07-29
+      end: 2001-08-03
+    location: Schloss Dagstuhl, Wadern, Germany
+    links:
+      - type: website
+        url: https://www.dagstuhl.de/01311
+      - type: proceedings
+        url: https://drops.dagstuhl.de/entities/document/10.4230/DagSemRep.316
+        label: Dagstuhl seminar report
+    committees:
+      organizing:
+        - name: Rodney G. Downey
+        - name: Michael R. Fellows
+        - name: Rolf Niedermeier
+        - name: Peter Rossmanith
+    notes:
+      - The seminar report records 49 participants and an open problems session in addition to the lectures.
+    counts:
+      submissions:
+        breakdown:
+          - label: Lectures
+            count: 25
+  2002:
+    when:
+      start: 2002-12-10
+      end: 2002-12-11
+    location: Indian Institute of Technology Kanpur, Kanpur, India
+    links:
+      - type: source
+        url: https://link.springer.com/book/10.1007/3-540-36206-1
+        label: Host conference proceedings preface
+    committees:
+      organizing:
+        - name: Michael R. Fellows
+        - name: Venkatesh Raman
+    relationships:
+      - type: before
+        series: FSTTCS
+        edition: 2002
+  2003-dagstuhl:
+    title: Dagstuhl Seminar on Fixed Parameter Algorithms
+    year: 2003
+    when:
+      start: 2003-07-27
+      end: 2003-08-01
+    location: Schloss Dagstuhl, Wadern, Germany
+    links:
+      - type: website
+        url: https://www.dagstuhl.de/03311
+      - type: source
+        url: https://drops.dagstuhl.de/storage/21dagstuhl-news/DagNews.2003/DagNews.2003.pdf#page=13
+        label: Dagstuhl workshop report
+      - type: proceedings
+        url: https://drops.dagstuhl.de/storage/15dagstuhl-seminar-reports/2003/DagSemRep.388/DagSemRep.388.pdf
+        label: Dagstuhl seminar report
+    committees:
+      organizing:
+        - name: Michael R. Fellows
+        - name: Michael T. Hallett
+        - name: Rolf Niedermeier
+        - name: Naomi Nishimura
+  2003-ottawa:
+    title: Workshop and Tutorial on Fixed Parameter Tractability
+    year: 2003
+    when:
+      start: 2003-08-02
+      end: 2003-08-02
+    location: Carleton University, Ottawa, Ontario, Canada
+    links:
+      - type: source
+        url: https://sarielhp.org/research/CG/compgeom/msg00758.html
+        label: Host conference call for participation
+    committees:
+      organizing:
+        - name: Michael R. Fellows
+          role: lead
+    relationships:
+      - type: after
+        series: WADS
+        edition: 2003
+  2004-bellairs:
+    title: International Workshop on Fixed Parameter Tractability in Geometry and Games
+    year: 2004
+    when:
+      start: 2004-02-07
+      end: 2004-02-13
+    location: Bellairs Research Institute, Holetown, Barbados
+    links:
+      - type: source
+        url: https://users.monash.edu.au/~davidwo/papers/papers/ReallyStraight-Nonplanar.pdf#page=1
+        label: Workshop dates and organizer in research acknowledgement
+    committees:
+      organizing:
+        - name: Sue Whitesides
+    relationships:
+      - type: successor
+        series: IPEC
+        edition: 2004
+        label: First International Workshop on Parameterized and Exact Computation
+notes:
+  - The first International Workshop on Parameterized and Exact Computation in 2004 identifies these independently hosted workshops as predecessors.
+links:
+  - type: source
+    url: https://search.worldcat.org/title/56533545
+    label: History in the first International Workshop on Parameterized and Exact Computation proceedings

@@ -23,6 +23,9 @@ editions:
     links:
       - type: website
         url: http://www.madalgo.au.dk/socg2009/Html/Sattelite%20Events/Workshop_Massive_Data.html
+      - type: program
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/socg2009/Html/Sattelite%20Events/Workshop_Massive_Data_Program.html
+        label: Workshop program
     committees:
       program:
         - name: Pankaj Agarwal
@@ -87,9 +90,14 @@ editions:
         - name: Dorthe Haagen Nielsen
           affiliation: CS, Aarhus
     relationships:
-      - type: before
+      - type: after
         series: SoCG
         edition: 2009
+    counts:
+      submissions:
+        breakdown:
+          - label: Scheduled research presentations
+            count: 15
   2010:
     title: 2nd Workshop on Massive Data Algorithmics
     deadlines:
@@ -109,6 +117,12 @@ editions:
     links:
       - type: website
         url: http://www.madalgo.au.dk/massive2010
+      - type: program
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/Massive2010/Program_MASSIVE_2010.html
+        label: Workshop program
+      - type: cfp
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/Massive2010/Call_For_Papers_2010.html
+        label: Archived organizers’ call
     committees:
       program:
         - name: Pankaj Agarwal
@@ -162,6 +176,227 @@ editions:
         - name: Valerio Pascucci
           affiliation: Utah
     relationships:
-      - type: before
+      - type: after
         series: SoCG
         edition: 2010
+    counts:
+      submissions:
+        breakdown:
+          - label: Scheduled research presentations
+            count: 14
+  2011:
+    title: 3rd Workshop on Massive Data Algorithmics
+    when:
+      start: 2011-06-16
+      end: 2011-06-16
+    location: Malesherbes Center, Paris, France
+    deadlines:
+      - milestone: submission
+        at: 2011-04-27
+      - milestone: notification
+        at: 2011-05-09
+      - milestone: registration
+        at: 2011-05-30
+        tier: early
+      - milestone: camera-ready
+        at: 2011-05-30
+    links:
+      - type: cfp
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/MASSIVE_2011/Call_For_Papers_2011.html
+      - type: program
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/MASSIVE_2011/Program_MASSIVE_2011.html
+    relationships:
+      - type: after
+        series: SoCG
+        edition: 2011
+    counts:
+      submissions:
+        breakdown:
+          - label: Scheduled research presentations
+            count: 14
+  2012:
+    title: 4th Workshop on Massive Data Algorithmics
+    when:
+      start: 2012-09-13
+      end: 2012-09-13
+    location: Ljubljana, Slovenia
+    deadlines:
+      - milestone: submission
+        at: 2012-07-20
+      - milestone: notification
+        at: 2012-08-06
+      - milestone: camera-ready
+        at: 2012-08-27
+    links:
+      - type: cfp
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/MASSIVE_2012/Call_For_Papers_2012.html
+      - type: program
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/MASSIVE_2012/Program_MASSIVE_2012.html
+      - type: accepted-papers
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/MASSIVE_2012/Accepted%20papers%202012.html
+        label: Accepted abstracts
+    relationships:
+      - type: after
+        series: ESA
+        edition: 2012
+    counts:
+      submissions:
+        overall:
+          accepted: 12
+  2013:
+    title: 5th Workshop on Massive Data Algorithmics
+    when:
+      start: 2013-09-05
+      end: 2013-09-05
+    location: Sophia-Antipolis, France
+    deadlines:
+      - milestone: submission
+        at: 2013-07-26
+      - milestone: notification
+        at: 2013-08-12
+      - milestone: camera-ready
+        at: 2013-08-23
+    links:
+      - type: cfp
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/MASSIVE_2013/Call_For_Papers_2013.html
+      - type: program
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/MASSIVE_2013/Program_MASSIVE_2013.html
+      - type: accepted-papers
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/MASSIVE_2013/Accepted%20papers%202013.html
+        label: Accepted abstracts
+    relationships:
+      - type: after
+        series: ESA
+        edition: 2013
+    counts:
+      submissions:
+        overall:
+          accepted: 10
+  2014:
+    title: 6th Workshop on Massive Data Algorithmics
+    when:
+      start: 2014-09-11
+      end: 2014-09-11
+    location: Wrocław, Poland
+    deadlines:
+      - milestone: submission
+        at: 2014-07-14
+      - milestone: notification
+        at: 2014-07-28
+      - milestone: registration
+        at: 2014-07-31
+        tier: early
+    links:
+      - type: cfp
+        url: https://cs.au.dk/~gerth/madalgo/old-madalgo.au.dk/html_sider/2_5_Events/MASSIVE_2014/Call_For_Papers_2014.html
+      - type: accepted-papers
+        url: https://algo2014.ii.uni.wroc.pl/massive/accepted.html
+        label: Accepted abstracts
+      - type: source
+        url: https://cs.au.dk/fileadmin/madalgo/AArsrapporter/2014_MADALGO_annual_report.pdf#page=8
+        label: Organizer’s report
+      - type: program
+        url: https://algo2014.ii.uni.wroc.pl/schedule.html
+        label: ALGO schedule
+    relationships:
+      - type: after
+        series: ESA
+        edition: 2014
+    committees:
+      program:
+        - name: Nodari Sitchinava
+          role: chair
+      organizing:
+        - name: Lars Arge
+        - name: Gerth Stølting Brodal
+        - name: Peyman Afshani
+        - name: Trine Ji Holmgaard
+    counts:
+      submissions:
+        overall:
+          accepted: 9
+  2015:
+    title: 7th Workshop on Massive Data Algorithmics
+    when:
+      start: 2015-09-17
+      end: 2015-09-17
+    location: University of Patras, Patras, Greece
+    deadlines:
+      - milestone: submission
+        at: 2015-07-14T23:00:00Z
+      - milestone: notification
+        at: 2015-07-24
+      - milestone: camera-ready
+        at: 2015-08-11
+    links:
+      - type: cfp
+        url: https://sarielhp.org/research/CG/compgeom/msg02131.html
+      - type: program
+        url: http://algo2015.upatras.gr/detailed-program.html
+        label: ALGO program
+    relationships:
+      - type: after
+        series: ESA
+        edition: 2015
+    counts:
+      submissions:
+        breakdown:
+          - label: Scheduled research presentations
+            count: 10
+    committees:
+      program:
+        - name: Kasper Green Larsen
+          role: chair
+      organizing:
+        - name: Lars Arge
+        - name: Gerth Stølting Brodal
+        - name: Peyman Afshani
+        - name: Trine Ji Holmgaard
+        - name: Kasper Green Larsen
+  2016:
+    title: 8th Workshop on Massive Data Algorithms
+    when:
+      start: 2016-08-23
+      end: 2016-08-23
+    location: Aarhus University, Aarhus, Denmark
+    deadlines:
+      - milestone: submission
+        at: 2016-07-25T23:00:00Z
+        reference: https://conferences.au.dk/algo16/massive
+        previous:
+          - at: 2016-07-15T23:00:00Z
+      - milestone: notification
+        at: 2016-07-30
+        reference: https://conferences.au.dk/algo16/massive
+        previous:
+          - at: 2016-07-25
+      - milestone: camera-ready
+        at: 2016-08-10
+    links:
+      - type: website
+        url: https://conferences.au.dk/algo16/massive
+      - type: program
+        url: https://users-cs.au.dk/gerth/algo2016/tuesday
+        label: ALGO program
+      - type: cfp
+        url: https://dmanetarchives.blogspot.com/2016/06/
+        label: Original call and committee listing
+    relationships:
+      - type: concurrent-with
+        series: ESA
+        edition: 2016
+    counts:
+      submissions:
+        breakdown:
+          - label: Scheduled research presentations
+            count: 10
+    committees:
+      program:
+        - name: Ke Yi
+          role: chair
+      organizing:
+        - name: Lars Arge
+        - name: Gerth Stølting Brodal
+        - name: Peyman Afshani
+        - name: Kasper Green Larsen
+        - name: Trine Ji Holmgaard

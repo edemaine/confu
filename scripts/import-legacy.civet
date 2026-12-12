@@ -386,6 +386,8 @@ relationshipCorrections := new Map([
   // https://sarielhp.org/research/CG/compgeom/msg00497.html
   ['WAE 2001', {field: 'successor', from: 'ESA 2002', to: 'ESA 2002',
     type: 'merged-into', label: 'Became the Engineering and Applications track'}]
+  // The catalog excludes the CGAL User Workshop.
+  ['SoCG 2002', {field: 'before', from: 'CGAL 2002', to: null}]
 ])
 
 convertFields := (edition, label, fields, reportField) ->
@@ -476,7 +478,7 @@ excludedSeries := new Set([
   'AMS-SPRING-EASTERN', 'CASPT', 'STATMECH', 'SYMMETRY', 'TAI', 'TCV', 'VIEW',
   'DIMACS INTRINSIC', 'GEOM UNCERTAINTY', 'MOSAIC', 'ODSA', 'PGT', 'REALWORLD', 'WDAS', 'WRSO',
   'CATS', 'ISVD', 'MATHINFO', 'GTD', 'CGDAY', 'DUTCHCG', 'CCG', 'JGA', 'ICCM',
-  'HPOPT', 'RWCA', 'MMICS', 'ORDAL'
+  'HPOPT', 'RWCA', 'MMICS', 'ORDAL', 'CGAL'
 ])
 
 // Confirmed from the edition titles, numbering, and legacy cross-links. A
@@ -747,6 +749,8 @@ convertCatalog := (records) ->
     for {name, value, line} of record.fields when relationshipFields.includes(name)
       for originalItem of splitItems(value)
         fix := correction?.field === name && correction.from === originalItem ? correction : undefined
+        if fix?.to === null
+          continue
         item := fix?.to ?? originalItem
         type := fix?.type ?? (name === 'parent' || name === 'child' ? 'part-of' : name === 'during' ? 'concurrent-with' : name)
         targets := sourceByLabel.get(item)
