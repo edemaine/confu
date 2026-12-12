@@ -127,6 +127,9 @@ editions:
       - type: source
         url: https://conferences.computer.org/iotDI/prev/2017/dates.htm
         label: Important dates
+      - type: source
+        url: https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3054977
+        label: Proceedings message from the program co-chairs
     relationships:
       - type: concurrent-with
         series: IPSN
@@ -140,6 +143,14 @@ editions:
         deliverable: paper
       - milestone: notification
         at: 2017-01-15
+    counts:
+      submissions:
+        overall:
+          submitted: 52
+          accepted: 23
+        acceptedAs:
+          full papers: 15
+          short papers: 8
   2018:
     when:
       start: 2018-04-17
@@ -153,6 +164,9 @@ editions:
       - type: source
         url: https://conferences.computer.org/iotDI/prev/2018/com.html
         label: Program committee
+      - type: source
+        url: https://iotdi18.hotcrp.com/
+        label: Official HotCRP submission statistics
     deadlines:
       - milestone: submission
         at: 2017-10-06T23:59:59-12:00
@@ -171,6 +185,13 @@ editions:
       - milestone: registration
         at: 2018-03-16
         tier: early
+    counts:
+      submissions:
+        overall:
+          submitted: 89
+          accepted: 25
+        notes:
+          - Counts are from the conference paper submission site.
   2019:
     when:
       start: 2019-04-15
@@ -181,6 +202,9 @@ editions:
         url: https://dblp.org/rec/conf/iotdi/2019.html
       - type: website
         url: https://conferences.computer.org/iotDI/prev/2019/
+      - type: source
+        url: https://iotdi19.hotcrp.com/
+        label: Official HotCRP submission statistics
     deadlines:
       - milestone: submission
         at: 2018-10-10T23:59:59-12:00
@@ -192,6 +216,13 @@ editions:
         at: 2019-01-18T23:59:59-12:00
       - milestone: camera-ready
         at: 2019-02-15T23:59:59-12:00
+    counts:
+      submissions:
+        overall:
+          submitted: 71
+          accepted: 25
+        notes:
+          - Counts are from the conference paper submission site.
   2020:
     when:
       start: 2020-04-21
@@ -207,6 +238,9 @@ editions:
       - type: source
         url: https://conferences.computer.org/iotDI/2020/committee.html
         label: Program committee
+      - type: source
+        url: https://iotdi2020.hotcrp.com/
+        label: Official HotCRP submission statistics
     notes:
       - Moved online from Sydney, Australia.
     relationships:
@@ -316,6 +350,13 @@ editions:
           affiliation: City University of Hong Kong, HK
         - name: Mi Zhang
           affiliation: Michigan State University, USA
+    counts:
+      submissions:
+        overall:
+          submitted: 68
+          accepted: 24
+        notes:
+          - Counts are from the conference paper submission site.
   2021:
     when:
       start: 2021-05-18
@@ -331,6 +372,9 @@ editions:
       - type: source
         url: https://conferences.computer.org/iotDI/2021/committee.html
         label: Program committee
+      - type: source
+        url: https://iotdi2021.hotcrp.com/
+        label: Official HotCRP submission statistics
     notes:
       - Moved online from Charlottesville, Virginia.
     relationships:
@@ -428,6 +472,13 @@ editions:
           affiliation: Hong Kong Polytechnic University, HK
         - name: Yunxin Liu
           affiliation: Microsoft Research Asia, China
+    counts:
+      submissions:
+        overall:
+          submitted: 74
+          accepted: 19
+        notes:
+          - Counts are from the conference paper submission site.
   2022:
     when:
       start: 2022-05-04
@@ -443,6 +494,9 @@ editions:
       - type: source
         url: https://conferences.computer.org/iotDI/2022/committee.html
         label: Program committee
+      - type: source
+        url: https://www.proceedings.com/content/064/064444webtoc.pdf#page=3
+        label: Proceedings table of contents
     notes:
       - Moved online from Milan, Italy.
     relationships:
@@ -554,6 +608,15 @@ editions:
           affiliation: University of California Merced, USA
         - name: Philip Lundrigan
           affiliation: Brigham Young University, USA
+    counts:
+      submissions:
+        breakdown:
+          - label: Technical papers in the proceedings
+            count: 12
+          - label: Poster abstracts in the proceedings
+            count: 3
+          - label: Demo abstracts in the proceedings
+            count: 4
   2023:
     when:
       start: 2023-05-09
@@ -569,6 +632,9 @@ editions:
       - type: source
         url: https://conferences.computer.org/iotDI/2023/committee.html
         label: Program committee
+      - type: source
+        url: https://iotdi23.hotcrp.com/
+        label: Official HotCRP submission statistics
     relationships:
       - type: concurrent-with
         series: IPSN
@@ -668,6 +734,13 @@ editions:
           affiliation: The Hong Kong Polytechnic University, Hong Kong
         - name: Pengfei Zhou
           affiliation: University of Pittsburgh, USA
+    counts:
+      submissions:
+        overall:
+          submitted: 109
+          accepted: 33
+        notes:
+          - Counts are from the conference paper submission site.
   2024:
     when:
       start: 2024-05-13
@@ -686,6 +759,9 @@ editions:
       - type: source
         url: https://conferences.computer.org/iotDI/2024/committee.html
         label: Program committee
+      - type: source
+        url: https://www.proceedings.com/content/075/075148webtoc.pdf#page=3
+        label: Proceedings table of contents
     relationships:
       - type: merged-into
         series: SenSys
@@ -791,3 +867,12 @@ editions:
           affiliation: Delft University of Technology
         - name: Yuanqing Zheng
           affiliation: The Hong Kong Polytechnic University, Hong Kong
+    counts:
+      submissions:
+        breakdown:
+          - label: Technical papers in the proceedings
+            count: 18
+          - label: Poster abstracts in the proceedings
+            count: 1
+          - label: Demo abstracts in the proceedings
+            count: 8

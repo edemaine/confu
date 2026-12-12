@@ -41,10 +41,17 @@ editions:
     links:
       - type: website
         url: http://www.brics.dk/aracne2001/
+      - type: source
+        url: https://www.cs.au.dk/~gerth/algo2001/aracne2001/aracne2001accepted.html
+        label: Official accepted papers list
     relationships:
       - type: after
         series: ALGO
         edition: 2001
+    counts:
+      submissions:
+        overall:
+          accepted: 7
   2002:
     title: 3rd Workshop on Approximation and Randomization Algorithms in Communication NEtworks
     deadlines:

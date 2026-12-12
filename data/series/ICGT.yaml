@@ -22,6 +22,36 @@ editions:
     links:
       - type: proceedings
         url: https://www.sciencedirect.com/science/book/9780444865120
+  1990:
+    title: 4th International Colloquium on Graph Theory and Combinatorics
+    when:
+      start: 1990-07-09
+      end: 1990-07-13
+    location: Marseille, France
+    notes:
+      - Held at the Centre International de Rencontres Mathématiques in Luminy.
+    links:
+      - type: source
+        url: https://conferences.cirm-math.fr/wp-content/uploads/2022/09/Rencontres-1981-2002.pdf#page=24
+        label: Host institution’s meeting archive
+      - type: source
+        url: https://www.epfl.ch/schools/sb/research/math/archive/wp-content/uploads/2025/04/Rapport-1990.pdf#page=79
+        label: EPFL annual report
+  1995:
+    title: 5th International Colloquium on Graph Theory and Combinatorics
+    when:
+      start: 1995-09-04
+      end: 1995-09-08
+    location: Marseille, France
+    notes:
+      - Held in Luminy.
+    links:
+      - type: source
+        url: https://ems.press/content/serial-issue-files/13570?nt=1#page=28
+        label: European Mathematical Society conference calendar
+      - type: source
+        url: https://rutcor.rutgers.edu/~gurvich/publist.pdf#page=10
+        label: Participant’s publications
   2000:
     title: 6th International Conference on Graph Theory
     deadlines:
@@ -51,6 +81,14 @@ editions:
     links:
       - type: website
         url: http://www-sop.inria.fr/mascotte/ICGT05/
+      - type: source
+        url: https://www-sop.inria.fr/mascotte/ICGT05/programm.htm
+        label: Organizers’ provisional program
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talk slots in the provisional schedule
+            count: 102
   2010:
     title: 8th French Combinatorial Conference
     when:
@@ -90,6 +128,9 @@ editions:
       - type: source
         url: https://oc.g-scop.grenoble-inp.fr/conf/icgt2014/Main/Committees.html
         label: Scientific and organizing committees
+      - type: source
+        url: https://oc.g-scop.grenoble-inp.fr/conf/icgt2014/booklet.pdf
+        label: Official book of abstracts
     deadlines:
       - milestone: registration
         at: 2014-04-30
@@ -158,6 +199,13 @@ editions:
         - name: Andras Sebo
         - name: Matej Stehlik
         - name: Zoltan Szigeti
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the book’s index
+            count: 182
+          - label: Invited talks in the book’s index
+            count: 9
   2018:
     title: 10th International Colloquium on Graph Theory and Combinatorics
     when:
@@ -191,6 +239,9 @@ editions:
       - type: program
         url: https://www.lirmm.fr/~sau/ICGT2022/ICGT_2022_booklet.pdf
         label: Program and booklet of abstracts
+      - type: source
+        url: https://www.lirmm.fr/~sau/ICGT2022/ICGT_2022_booklet.pdf#page=3
+        label: Official schedule and book of abstracts
     deadlines:
       - milestone: submission
         at: 2022-04-01T23:59:00-12:00
@@ -285,6 +336,13 @@ editions:
           affiliation: LIS
         - name: Mathias Weller
           affiliation: LIGM
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed papers scheduled for presentation
+            count: 75
+          - label: Invited talks in the final schedule
+            count: 9
   1986:
     title: Colloque international Théorie des graphes et combinatoire
     location: Marseille, France
