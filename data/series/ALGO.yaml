@@ -309,6 +309,9 @@ editions:
       - type: source
         url: https://algo12.fri.uni-lj.si/index.html@file=organisers.html
         label: Local organizing committee
+      - type: source
+        url: https://algo12.fri.uni-lj.si/index.html@file=videos.html
+        label: Official plenary video archive
     committees:
       organizing:
         - name: Andrej Brodnik
@@ -318,6 +321,11 @@ editions:
         - name: Jurij Mihelič
         - name: Uroš Čibej
         - name: Andrej Tolič
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary presentations in the video archive
+            count: 8
   2013:
     title: ALGO 2013
     when:
@@ -365,6 +373,9 @@ editions:
       - type: source
         url: https://algo2014.ii.uni.wroc.pl/organizers.html
         label: Local organizing committee
+      - type: source
+        url: https://algo2014.ii.uni.wroc.pl/invited.html
+        label: Official conference program
     deadlines:
       - milestone: registration
         at: 2014-07-31
@@ -379,6 +390,13 @@ editions:
         - name: Krzysztof Loryś
         - name: Leszek Pacholski
           role: co-chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited plenary talks across the colocated events
+            count: 7
+          - label: Invited tutorials across the colocated events
+            count: 2
   2015:
     title: ALGO 2015
     when:
@@ -520,6 +538,9 @@ editions:
       - type: source
         url: https://algo2018.hiit.fi/registration/
         label: Registration
+      - type: source
+        url: https://algo2018.hiit.fi/program/
+        label: Official conference program
     deadlines:
       - milestone: registration
         at: 2018-07-30
@@ -527,6 +548,15 @@ editions:
       - milestone: registration
         at: 2018-08-24
         tier: late
+    counts:
+      submissions:
+        breakdown:
+          - label: ALGO keynote talks in the detailed program
+            count: 5
+          - label: Colocated talks explicitly labeled as invited in the detailed program
+            count: 3
+          - label: International Symposium on Parameterized and Exact Computation tutorials in the program
+            count: 1
   2019:
     title: ALGO 2019
     when:

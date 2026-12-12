@@ -723,6 +723,9 @@ editions:
       - type: source
         url: https://www.euro-online.org/media_site/reports/EURO25_Report.pdf
         label: Conference report
+      - type: source
+        url: https://www.euro-online.org/media_site/reports/EURO25_Report.pdf#page=9
+        label: Official conference report
     notes:
       - "Conference theme: OR Connecting Sciences."
     counts:
@@ -732,6 +735,8 @@ editions:
         breakdown:
           - label: Papers reported by EURO
             count: 2000
+          - label: Presentations included in the book of abstracts
+            count: 1918
     committees:
       program:
         - name: Marielle Christiansen
@@ -1052,6 +1057,9 @@ editions:
       - type: source
         url: https://www.euro-online.org/media_site/reports/EURO30_Report.pdf
         label: Conference report
+      - type: source
+        url: https://www.euro-online.org/media_site/reports/EURO30_Report.pdf#page=12
+        label: Conference report, submission process
     counts:
       registrations:
         total: 2431
@@ -1059,6 +1067,11 @@ editions:
         breakdown:
           - label: Papers reported by EURO
             count: 2041
+        overall:
+          submitted: 2562
+          accepted: 2539
+        notes:
+          - Counts are for abstracts. The accepted figure subtracts 23 review rejections from 2,562 submissions, before withdrawals and removals for nonregistration.
     committees:
       program:
         - name: Luis Gouveia

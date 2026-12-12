@@ -109,6 +109,12 @@ editions:
         url: https://www.informs.org/Meetings-Conferences/INFORMS-Conference-Calendar/Past-Events/CO-2004
       - type: website
         url: https://ecco2026.campus.ciencias.ulisboa.pt/
+      - type: source
+        url: https://www.lancaster.ac.uk/staff/letchfoa/other-publications/2008-DAM-editorial.pdf#page=1
+        label: Conference special-issue preface by the organizers
+      - type: source
+        url: https://vldb.org/dblp/db/journals/dam/dam156.html
+        label: Discrete Applied Mathematics special issue table of contents
     deadlines:
       - milestone: submission
         at: 2003-11-17
@@ -130,6 +136,15 @@ editions:
         - name: Chris Potts
         - name: Alistair Clark
         - name: Vitaly Strusevich
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited plenary speakers
+            count: 4
+          - label: Selected conference papers in the Discrete Applied Mathematics special issue
+            count: 8
+        notes:
+          - The special-issue editors report more than 75 papers presented at the symposium.
   2006:
     location: Porto, Portugal
     title: ECCO–CO 2006 Joint Conference on Combinatorial Optimization
@@ -200,6 +215,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: website
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2010
+      - type: source
+        url: https://cris.unibo.it/handle/11585/146359
+        label: Joint conference special-issue editorial
     when:
       start: 2010-05-27
       end: 2010-05-29
@@ -224,6 +242,11 @@ editions:
         previous:
           - at: 2010-03-26
             reason: extended
+    counts:
+      submissions:
+        breakdown:
+          - label: Selected papers accepted for the Annals of Operations Research special issue
+            count: 14
   2012:
     location: Oxford, England, UK
     when:
@@ -416,6 +439,9 @@ editions:
       - type: website
         url: https://generic.wordpress.soton.ac.uk/co2024/organising-committee/
         label: Programme committee
+      - type: source
+        url: https://generic.wordpress.soton.ac.uk/co2024/plenary-speakers/
+        label: Official conference program
     when:
       start: 2024-06-26
       end: 2024-06-28
@@ -442,6 +468,11 @@ editions:
         - name: Carlos Lamas-Fernandez
         - name: Antonio Martinez-Sykora
         - name: Ailsa Muskett
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary speakers listed by the organizers
+            count: 3
   2026:
     location: Lisbon, Portugal
     when:

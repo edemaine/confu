@@ -109,6 +109,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/gd95/organize.htm
         label: Organizing committee
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/gd95/overview.htm
+        label: Official conference program
     deadlines:
       - milestone: submission
         at: 1995-05-08
@@ -135,6 +138,19 @@ editions:
         - name: Thomas Sederberg
         - name: Hans-Peter Seidel
         - name: Andrew Worsey
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited presentations listed in the preliminary program
+            count: 7
+          - label: Minisymposia listed in the preliminary program
+            count: 10
+          - label: Focus sessions listed in the preliminary program
+            count: 10
+          - label: Contributed sessions listed in the preliminary program
+            count: 8
+          - label: Poster sessions listed in the preliminary program
+            count: 1
   1997:
     title: SIAM Conference on Geometric Design
     links:
@@ -144,6 +160,9 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/archives.php.html#GD
       - type: website
         url: https://www.netlib.org/na-digest-html/97/v97n32.html
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/gd97/message.htm
+        label: Conference organizers’ program overview
     location: Nashville, Tennessee, USA
     when:
       start: 1997-11-03
@@ -153,6 +172,19 @@ editions:
         at: 1997-10-20
         reference: https://wwwarchive.z13.web.core.windows.net/meetings/gd97/gd97home.htm
         tier: regular
+    counts:
+      submissions:
+        breakdown:
+          - label: Invited presentations
+            count: 8
+          - label: Minisymposia
+            count: 9
+          - label: Focus sessions
+            count: 6
+          - label: Contributed sessions
+            count: 9
+          - label: Poster sessions
+            count: 1
   1999:
     title: 6th SIAM Conference on Geometric Design
     deadlines:
@@ -296,6 +328,9 @@ editions:
         url: https://my.vanderbilt.edu/constructiveapproximation/conferences/
       - type: cfp
         url: https://math.vanderbilt.edu/neamtum/gdc07/deadlines.html
+      - type: source
+        url: https://math.vanderbilt.edu/neamtum/gdc07/longprog3.pdf
+        label: Official conference program
     location: San Antonio, Texas, USA
     when:
       start: 2007-11-05
@@ -329,6 +364,17 @@ editions:
       - milestone: hotel
         at: 2007-10-10
         reference: https://math.vanderbilt.edu/neamtum/gdc07/deadlines.html
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary sessions listed in the program
+            count: 8
+          - label: Contributed sessions listed in the program
+            count: 8
+          - label: Minisymposium sessions listed in the program
+            count: 8
+          - label: Minitutorials listed in the program
+            count: 2
   2009:
     title: SIAM/ACM Joint Conference on Geometric and Solid and Physical Modeling
     links:
@@ -1109,6 +1155,9 @@ editions:
         url: https://www.siam.org/conferences-events/past-event-archive/gd23/
       - type: cfp
         url: https://igs2023.imati.cnr.it/
+      - type: source
+        url: https://igs2023.imati.cnr.it/doc/ProgrammaIGS/IGS2023-PROGRAMME.pdf
+        label: Official conference program
     when:
       start: 2023-07-03
       end: 2023-07-07
@@ -1163,6 +1212,11 @@ editions:
         reference: https://igs2023.imati.cnr.it/
         id: final-paper-decision
         label: Special issue final decision
+    counts:
+      submissions:
+        breakdown:
+          - label: Technical sessions labeled Geometric Design in the joint summit program
+            count: 19
   2025:
     location: Montréal, Québec, Canada
     when:

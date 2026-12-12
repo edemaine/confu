@@ -30,6 +30,14 @@ editions:
       - type: source
         url: https://manuals.plus/m/466538f51c09d49cc192566c65a6b89b4d7da005b67dd1908ee86ed0d8804fcc
         label: Contemporary meeting record
+      - type: source
+        url: https://doi.org/10.1137/1016024
+        label: Society for Industrial and Applied Mathematics meeting report
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers explicitly marked invited in the meeting report
+            count: 13
   1976:
     when:
       start: 1976-06-16
@@ -40,6 +48,14 @@ editions:
       - type: source
         url: https://planet4589.org/space/archive/MartinPfeiffer/SandiaNews51-84/C0673_Lab_News_08-06-76.pdf#page=6
         label: Contemporary meeting record
+      - type: source
+        url: https://doi.org/10.1137/1019067
+        label: Society for Industrial and Applied Mathematics meeting report
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers explicitly marked invited in the meeting report
+            count: 10
   1976-fall:
     when:
       start: 1976-10-18
@@ -50,20 +66,29 @@ editions:
       - type: source
         url: https://www.ams.org/journals/notices/197606/197606FullIssue.pdf#page=42
         label: Contemporary meeting record
+      - type: source
+        url: https://doi.org/10.1137/1019130
+        label: Society for Industrial and Applied Mathematics meeting report
+    counts:
+      submissions:
+        breakdown:
+          - label: Papers explicitly marked invited in the meeting report
+            count: 14
   1977:
-    location: Denver, Colorado, USA
+    location: Philadelphia, Pennsylvania, USA
     title: SIAM National Meeting
     links:
       - type: source
         url: https://doi.org/10.1137/1020065
         label: Contemporary meeting record
-      - type: source
-        url: https://archive.computerhistory.org/resources/access/text/2013/12/102746811-05-01-acc.pdf#page=64
-        label: SIAM oral history
-    committees:
-      organizing:
-        - name: Paul N. Swarztrauber
-          role: co-chair
+    counts:
+      submissions:
+        breakdown:
+          - label: Paper abstracts in the meeting report
+            count: 111
+    when:
+      start: 1977-06-13
+      end: 1977-06-15
   1978:
     when:
       start: 1978-05-24
@@ -84,6 +109,14 @@ editions:
       - type: source
         url: https://www.ams.org/journals/notices/197906/197906FullIssue.pdf#page=36
         label: Contemporary meeting record
+      - type: source
+        url: https://www.ams.org/journals/notices/197902/197902FullIssue.pdf#page=45
+        label: Contemporary meeting announcement
+    counts:
+      submissions:
+        breakdown:
+          - label: Symposia named in the February meeting announcement
+            count: 3
   1980:
     when:
       start: 1980-06-04
@@ -137,6 +170,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/pdf/AN1984.pdf#page=18
         label: Count source
+      - type: source
+        url: https://www.siam.org/publications/siam-news/articles/evolving-and-innovating/
+        label: Retrospective by the Society for Industrial and Applied Mathematics president
     counts:
       submissions:
         breakdown:
@@ -148,6 +184,8 @@ editions:
             count: 26
           - label: Poster sessions listed in the printed program
             count: 3
+          - label: Invited presentations reported in the meeting retrospective
+            count: 10
   1985-fall:
     when:
       start: 1985-10-28
