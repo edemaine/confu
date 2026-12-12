@@ -433,7 +433,11 @@ convertFields := (edition, label, fields, reportField) ->
           catch
             report(item, 'Unconverted website URL')
       when 'note', 'info'
-        (edition.notes ??= []).push(value)
+        note := if label === 'SoCG 2000' && value === 'Colocated with [CT 2000] and [Sharir Fest]'
+          "Colocated with the Computational Geometry Workshop in honor of Micha Sharir's 50th birthday"
+        else
+          value
+        (edition.notes ??= []).push(note)
       when 'plenary'
         (edition.plenary ??= []).push(...people(value))
       when 'pc', 'vc', 'oc', 'sc'
@@ -478,7 +482,8 @@ excludedSeries := new Set([
   'AMS-SPRING-EASTERN', 'CASPT', 'STATMECH', 'SYMMETRY', 'TAI', 'TCV', 'VIEW',
   'DIMACS INTRINSIC', 'GEOM UNCERTAINTY', 'MOSAIC', 'ODSA', 'PGT', 'REALWORLD', 'WDAS', 'WRSO',
   'CATS', 'ISVD', 'MATHINFO', 'GTD', 'CGDAY', 'DUTCHCG', 'CCG', 'JGA', 'ICCM',
-  'HPOPT', 'RWCA', 'MMICS', 'ORDAL', 'CGAL'
+  'HPOPT', 'RWCA', 'MMICS', 'ORDAL', 'CGAL',
+  'ACG', 'TPR', 'COMAL', 'OLA', 'DM-CCG', 'SAIGTC', 'KNOTS', 'DGW', 'CT', 'WCGTC'
 ])
 
 // Confirmed from the edition titles, numbering, and legacy cross-links. A
