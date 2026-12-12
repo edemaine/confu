@@ -90,13 +90,12 @@ export deadlineLabel := ({milestone, deliverable, tier}, {includeDeadline = true
 
 export humanEdition := (edition) -> edition.acronym + (edition.year ? ` ${edition.year}` : '')
 
-export legacyEditionLabel := (edition) -> /^\d{4}$/.test(edition.key) ? `${edition.acronym} ${edition.key}` : undefined
+export legacyEditionLabels := (edition) ->
+  if !/^\d{4}$/.test(edition.key)
+    return []
+  [edition.acronym, ...edition.formerAcronyms ?? []].map((acronym) => `${acronym} ${edition.key}`)
 
 export legacyEditionAnchors := (series) -> Object.fromEntries(series.editions.flatMap((event) =>
-  label := legacyEditionLabel(event)
-  [
-    [event.key.toLowerCase(), event.href]
-    [humanEdition(event).toLowerCase(), event.href]
-    ...(label && label !== humanEdition(event) ? [[label.toLowerCase(), event.href]] : [])
-  ]
+  labels := new Set([event.key, humanEdition(event), ...legacyEditionLabels(event)])
+  [...labels].map((label) => [label.toLowerCase(), event.href])
 ))

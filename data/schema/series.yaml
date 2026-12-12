@@ -261,6 +261,10 @@ definitions:
     additionalProperties: false
     properties:
       acronym: { $ref: "#/definitions/acronym" }
+      formerAcronyms:
+        description: Other acronyms under which this edition was previously cataloged.
+        type: array
+        items: { $ref: "#/definitions/acronym" }
       title: { $ref: "#/definitions/text" }
       year: { $ref: "#/definitions/year" }
       calendarId: { $ref: "#/definitions/text" }

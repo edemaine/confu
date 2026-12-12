@@ -388,6 +388,9 @@ relationshipCorrections := new Map([
     type: 'merged-into', label: 'Became the Engineering and Applications track'}]
   // The catalog excludes the CGAL User Workshop.
   ['SoCG 2002', {field: 'before', from: 'CGAL 2002', to: null}]
+  // The catalog excludes the Workshop on Algorithms for Listing, Counting, and Enumeration.
+  ['SODA 2003', {field: 'before', from: 'ALICE 2003', to: null}]
+  ['ALENEX 2003', {field: 'during', from: 'ALICE 2003', to: null}]
 ])
 
 convertFields := (edition, label, fields, reportField) ->
@@ -483,7 +486,8 @@ excludedSeries := new Set([
   'DIMACS INTRINSIC', 'GEOM UNCERTAINTY', 'MOSAIC', 'ODSA', 'PGT', 'REALWORLD', 'WDAS', 'WRSO',
   'CATS', 'ISVD', 'MATHINFO', 'GTD', 'CGDAY', 'DUTCHCG', 'CCG', 'JGA', 'ICCM',
   'HPOPT', 'RWCA', 'MMICS', 'ORDAL', 'CGAL',
-  'ACG', 'TPR', 'COMAL', 'OLA', 'DM-CCG', 'SAIGTC', 'KNOTS', 'DGW', 'CT', 'WCGTC'
+  'ACG', 'TPR', 'COMAL', 'OLA', 'DM-CCG', 'SAIGTC', 'KNOTS', 'DGW', 'CT', 'WCGTC',
+  'CBGI', 'SCC', 'WAAAPL', 'JIM', 'ALICE', 'DAG', 'MATH', 'SEARCH'
 ])
 
 // Confirmed from the edition titles, numbering, and legacy cross-links. A
@@ -545,6 +549,7 @@ seriesAliases := new Map([
   ['KyotoCGGT', 'jcdcg']
   ['JCCGG', 'jcdcg']
   ['CGGA', 'jcdcg']
+  ['CGTDG', 'jcdcg']
   ['TJJCCGG', 'jcdcg']
   ['JCDCG^2', 'jcdcg']
   ['JCDCG^3', 'jcdcg']

@@ -1,14 +1,36 @@
 id: EDM
 acronym: EDM
-title: Symposium on Discrete Mathematics 2000
+title: Symposium on Discrete Mathematics
 topics:
   - math
+links:
+  - type: website
+    url: https://www.fg-diskrete.mathematik.de/
+    label: German Mathematical Society Discrete Mathematics Group
+notes:
+  - The Discrete Mathematics Group of the German Mathematical Society holds this symposium every two years and awards the Richard Rado Prize at the meeting.
 editions:
+  1998:
+    when:
+      start: 1998-04-24
+      end: 1998-04-25
+    location: Humboldt University of Berlin, Berlin, Germany
+    links:
+      - type: source
+        url: https://ti.inf.ethz.ch/ew/report/1998.html
+        label: Participant's activity report
+      - type: source
+        url: https://doczz.net/doc/5926300/178---%C3%B6sterreichische-mathematische-gesellschaft
+        label: Report on the inaugural Richard Rado Prize
+    committees:
+      organizing:
+        - name: Hans-Jürgen Prömel
+        - name: Martin Aigner
   2000:
     when:
       start: 2000-10-05
       end: 2000-10-06
-    location: University of Technology, Munich, Germany
+    location: Technical University of Munich, Munich, Germany
     deadlines:
       - milestone: registration
         at: 2000-07-31
@@ -16,3 +38,234 @@ editions:
     links:
       - type: website
         url: http://www.ma.tum.de/dm2000/
+      - type: source
+        url: https://idw-online.de/en/news?id=24389
+        label: German Research Foundation announcement
+    committees:
+      organizing:
+        - name: Peter Gritzmann
+  2002:
+    when:
+      start: 2002-10-03
+      end: 2002-10-04
+    location: TU Dresden, Dresden, Germany
+    links:
+      - type: source
+        url: https://idw-online.de/en/news52731
+        label: German Research Foundation announcement
+    committees:
+      organizing:
+        - name: Bernhard Ganter
+  2004:
+    when:
+      start: 2004-10-07
+      end: 2004-10-08
+    location: ETH Zürich, Zürich, Switzerland
+    links:
+      - type: program
+        url: https://ti.inf.ethz.ch/dm/symposium2004.html
+        label: Program and abstracts
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in the program
+            count: 12
+    committees:
+      organizing:
+        - name: Angelika Steger
+  2006:
+    when:
+      start: 2006-04-03
+      end: 2006-04-04
+    location: TU Berlin, Berlin, Germany
+    links:
+      - type: source
+        url: https://ti.inf.ethz.ch/ew/report/2006.html
+        label: Participants' activity report
+      - type: source
+        url: https://page.mi.fu-berlin.de/rhschulz/Fotos/Symposium_Diskrete_2006/
+        label: Symposium photo archive
+    committees:
+      organizing:
+        - name: Günter M. Ziegler
+  2008:
+    when:
+      start: 2008-05-02
+      end: 2008-05-03
+    location: Philipps University of Marburg, Marburg, Germany
+    links:
+      - type: source
+        url: https://www.mathematik.uni-marburg.de/~welker/news.html
+        label: Organizer's archive
+    committees:
+      organizing:
+        - name: Volkmar Welker
+  2010:
+    when:
+      start: 2010-05-14
+      end: 2010-05-15
+    location: Erwin Schrödinger International Institute for Mathematics and Physics, Vienna, Austria
+    links:
+      - type: source
+        url: https://www.esi.ac.at/static/assets/extras/reports/ESI_Report_2010.eb91891274f4.pdf#page=33
+        label: Host's annual report
+    committees:
+      organizing:
+        - name: Christian Krattenthaler
+  2012:
+    when:
+      start: 2012-08-17
+      end: 2012-08-18
+    location: TU Berlin, Berlin, Germany
+    links:
+      - type: source
+        url: https://math.matthiaslenz.eu/oldconferences.html
+        label: Participant's conference archive
+    committees:
+      organizing:
+        - name: Martin Skutella
+        - name: Britta Peis
+  2014:
+    when:
+      start: 2014-05-09
+      end: 2014-05-10
+    location: Goethe University Frankfurt, Campus Westend, Frankfurt am Main, Germany
+    links:
+      - type: source
+        url: https://d-nb.info/1081249757/34#page=23
+        label: Host's announcement
+    committees:
+      organizing:
+        - name: Thorsten Theobald
+        - name: Martina Juhnke-Kubitzke
+  2016:
+    when:
+      start: 2016-07-15
+      end: 2016-07-16
+    location: Zuse Institute Berlin, Berlin, Germany
+    links:
+      - type: website
+        url: https://discretemath.imp.fu-berlin.de/SDM2016/
+      - type: source
+        url: https://www.math-berlin.de/events/workshops-a-special-courses/past-workshops-a-special-courses
+        label: Berlin Mathematical School archive
+    committees:
+      organizing:
+        - name: Tibor Szabó
+        - name: Juanjo Rué
+  2018:
+    when:
+      start: 2018-06-15
+      end: 2018-06-16
+    location: Graz University of Technology, Graz, Austria
+    links:
+      - type: website
+        url: https://www.math.tugraz.at/comb/sdm2018/
+      - type: program
+        url: https://www.math.tugraz.at/comb/sdm2018/Booklet.pdf#page=4
+        label: Program and abstracts
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in the program
+            count: 13
+    plenary:
+      - name: László Babai
+      - name: Amin Coja-Oghlan
+      - name: Ioannis Emiris
+      - name: Penny Haxell
+      - name: Martin Skutella
+    committees:
+      organizing:
+        - name: Mihyun Kang
+  2020:
+    title: Symposium on Discrete Mathematics 2020 (canceled)
+    links:
+      - type: website
+        url: https://www.sdm2020.ovgu.de/
+        label: Host's cancellation notice
+    notes:
+      - The symposium scheduled for July 10–11 at Otto von Guericke University Magdeburg was canceled due to the COVID-19 pandemic. The Richard Rado Prize was awarded in a video conference on June 17.
+  2022:
+    when:
+      start: 2022-09-30
+      end: 2022-10-01
+    location: Hamburg University of Technology, Hamburg, Germany
+    links:
+      - type: source
+        url: https://math.gatech.edu/news/josephine-yu-give-plenary-talk-symposium-discrete-mathematics-and-richard-rado-prize
+        label: Dates and announced speakers
+    counts:
+      submissions:
+        breakdown:
+          - label: Announced plenary and invited speakers
+            count: 15
+    plenary:
+      - name: Friedrich Eisenbrand
+      - name: Ilse Fischer
+      - name: Michael Krivelevich
+      - name: Jesús A. De Loera
+      - name: Josephine Yu
+    committees:
+      organizing:
+        - name: Peter Baasch
+        - name: Dennis Clemens
+        - name: Anusch Taraz
+        - name: Marco Wolkner
+  2024:
+    when:
+      start: 2024-10-11
+      end: 2024-10-12
+    location: TU Berlin, Berlin, Germany
+    links:
+      - type: website
+        url: https://www3.math.tu-berlin.de/combi/dmg/conferences/241011-Symposium%2BDiscrete%2BMathematics.html
+      - type: program
+        url: https://www3.math.tu-berlin.de/combi/dmg/conferences/DM2024_files/booklet.pdf#page=3
+        label: Program and abstracts
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in the program
+            count: 11
+    plenary:
+      - name: Petter Brändén
+      - name: Britta Peis
+      - name: Francisco Santos
+      - name: László Végh
+      - name: Nati Linial
+    committees:
+      organizing:
+        - name: George Balla
+        - name: Michael Joswig
+        - name: Anastasiia Olshevska
+        - name: Lena Weis
+  2026:
+    when:
+      start: 2026-10-09
+      end: 2026-10-10
+    location: University of Vienna, Vienna, Austria
+    links:
+      - type: website
+        url: https://symposiumdiscretemathematics2026.univie.ac.at/
+      - type: program
+        url: https://symposiumdiscretemathematics2026.univie.ac.at/?page_id=15
+      - type: source
+        url: https://www.esi.ac.at/events/e589/
+        label: Host program and talk recordings
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks in the program
+            count: 10
+    plenary:
+      - name: Daniel Kráľ
+      - name: Vincent Pilaud
+      - name: Laura Sanità
+      - name: Jessica Striker
+    committees:
+      organizing:
+        - name: Ilse Fischer
+        - name: Michael Joswig
+        - name: Britta Peis
+        - name: Anusch Taraz

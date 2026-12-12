@@ -1,6 +1,6 @@
 import {createDateIndex, loadSeries} from './catalog-data.civet'
 import {parseCatalogYaml} from './catalog-yaml.civet'
-import {legacyEditionLabel} from './format.civet'
+import {legacyEditionLabels} from './format.civet'
 import {topicName} from './topics.civet'
 import {sitePath} from './site-path.civet'
 
@@ -26,7 +26,7 @@ export legacyRootPaths := ->
     add(item.acronym, item)
     for edition of item.editions
       add(edition.acronym, item)
-      if label := legacyEditionLabel(edition)
+      for label of legacyEditionLabels(edition)
         add(label, item, edition)
     for acronym of item.formerIds ?? []
       add(acronym, item)
