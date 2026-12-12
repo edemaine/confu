@@ -33,6 +33,13 @@ editions:
     links:
       - type: website
         url: http://www.lia.ufc.br/symp2001
+      - type: source
+        url: https://users.ime.usp.br/~pf/GRACO2005/index.html
+        label: Organizer’s symposium history
+    counts:
+      submissions:
+        notes:
+          - The organizers report about 80 submissions.
   2005:
     when:
       start: 2005-04-27
@@ -46,6 +53,12 @@ editions:
       - type: source
         url: https://web.archive.org/web/20050514084131/https:/www.ime.usp.br/graco2005/committees.html
         label: Program committee
+      - type: source
+        url: https://users.ime.usp.br/~pf/GRACO2005/program/index.html
+        label: Official conference program
+      - type: source
+        url: https://users.ime.usp.br/~pf/GRACO2005/index.html
+        label: Organizer’s symposium history
     relationships:
       - type: merged-into
         series: LAGOS
@@ -108,3 +121,8 @@ editions:
           affiliation: UFRJ, Rio de Janeiro
         - name: Valmir C. Barbosa
           affiliation: UFRJ, Rio de Janeiro
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed papers listed in the program
+            count: 53

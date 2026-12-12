@@ -5,6 +5,53 @@ topics:
   - combinatorics
   - theory
 editions:
+  1996:
+    title: 1st Conference of the Centre for Discrete Mathematics and Theoretical Computer Science
+    when:
+      start: 1996-12-09
+      end: 1996-12-13
+    location: Auckland, New Zealand
+    links:
+      - type: website
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/dmtcs96/
+        label: Conference website
+      - type: source
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/dmtcs96/dmtcs96program.html
+        label: Official conference program
+    counts:
+      submissions:
+        breakdown:
+          - label: Contributed talks in the conference program
+            count: 27
+          - label: Invited talks in the conference program
+            count: 8
+  1999:
+    title: 2nd International Conference on Discrete Mathematics and Theoretical Computer Science
+    when:
+      start: 1999-01-18
+      end: 1999-01-21
+    location: Auckland, New Zealand
+    links:
+      - type: cfp
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/dmtcs99/cats99cfp.html
+        label: Joint call for papers
+  2001:
+    title: 3rd International Conference on Discrete Mathematics and Theoretical Computer Science
+    when:
+      start: 2001-07-02
+      end: 2001-07-06
+    location: Constanța, Romania
+    links:
+      - type: source
+        url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/dmtcs01/acceptpapers.html
+        label: Official conference program
+    counts:
+      submissions:
+        breakdown:
+          - label: Named talks in the conference program
+            count: 36
+          - label: Talks marked keynote or invited
+            count: 4
   2003:
     title: 4th International Conference on Discrete Mathematics and Theoretical Computer Science
     deadlines:
@@ -17,3 +64,23 @@ editions:
     links:
       - type: website
         url: http://www.cs.auckland.ac.nz/CDMTCS/conferences/dmtcs03/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-45066-1
+        label: Proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-45066-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 35
+          accepted: 18
+        breakdown:
+          - label: Additional papers from the organizing research centre
+            count: 5
+        notes:
+          - The paper selection figures cover regular contributions.
+links:
+  - type: source
+    url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/docs/pastconf.html
+    label: Organizer’s meeting archive

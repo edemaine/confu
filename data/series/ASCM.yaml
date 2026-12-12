@@ -4,6 +4,34 @@ title: Asian Symposium on Computer Mathematics
 topics:
   - symbolic
 editions:
+  1995:
+    title: 1st Asian Symposium on Computer Mathematics
+    when:
+      start: 1995-08-18
+      end: 1995-08-20
+    location: Beijing, China
+    links:
+      - type: source
+        url: https://mmrc.amss.cas.cn/xz/ASCM/ASCM95/
+        label: First symposium history
+    counts:
+      submissions:
+        notes:
+          - The organizers report more than 20 papers presented and included in the proceedings.
+  1996:
+    title: 2nd Asian Symposium on Computer Mathematics
+    location: Kobe, Japan
+    links:
+      - type: source
+        url: https://www.jssac.org/General/History/Gijiroku/1996.html
+        label: Organizing society’s minutes
+  1998:
+    title: 3rd Asian Symposium on Computer Mathematics
+    location: Lanzhou, China
+    links:
+      - type: source
+        url: https://mmrc.amss.cas.cn/xz/ASCM/ASCM00/
+        label: Organizers’ call for papers
   2000:
     title: 4th Asian Symposium on Computer Mathematics
     deadlines:
@@ -20,3 +48,125 @@ editions:
     links:
       - type: website
         url: http://www.mmrc.iss.ac.cn/~ascm
+      - type: proceedings
+        url: https://www.worldscientific.com/worldscibooks/10.1142/4590
+        label: Proceedings
+      - type: source
+        url: https://mmrc.amss.cas.cn/xz/ASCM/ASCM00/
+        label: Organizers’ call for papers
+  2001:
+    title: 5th Asian Symposium on Computer Mathematics
+    when:
+      start: 2001-09-26
+      end: 2001-09-28
+    location: Matsuyama, Japan
+    links:
+      - type: proceedings
+        url: https://www.worldscientific.com/worldscibooks/10.1142/4821
+        label: Proceedings
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car30.pdf#page=21
+        label: Conference report
+    counts:
+      submissions:
+        overall:
+          submitted: 44
+          accepted: 22
+        acceptedAs:
+          full papers: 19
+          extended abstracts: 3
+  2003:
+    title: 6th Asian Symposium on Computer Mathematics
+    when:
+      start: 2003-04-17
+      end: 2003-04-19
+    location: Beijing, China
+    links:
+      - type: proceedings
+        url: https://www.worldscientific.com/worldscibooks/10.1142/5151
+        label: Proceedings
+  2005:
+    title: 7th Asian Symposium on Computer Mathematics
+    when:
+      start: 2005-12-08
+      end: 2005-12-10
+    location: Seoul, South Korea
+    links:
+      - type: source
+        url: https://wang.cc4cm.org/acti.html
+        label: Participant’s conference record
+  2007:
+    title: 8th Asian Symposium on Computer Mathematics
+    when:
+      start: 2007-12-15
+      end: 2007-12-17
+    location: Singapore, Singapore
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-540-87827-8
+        label: Revised proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-87827-8/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 65
+          accepted: 36
+        acceptedAs:
+          regular papers: 23
+          posters: 13
+  2009:
+    title: 9th Asian Symposium on Computer Mathematics
+    when:
+      start: 2009-12-14
+      end: 2009-12-17
+    location: Fukuoka, Japan
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-43799-5
+        label: Contributed papers and invited talks from 2009 and 2012
+      - type: source
+        url: https://www.imi.kyushu-u.ac.jp/wp-content/uploads/2022/07/vol.22.pdf#page=5
+        label: Joint conference proceedings preface
+    relationships:
+      - type: concurrent-with
+        series: MACIS
+        edition: 2009
+    counts:
+      submissions:
+        by-track:
+          regular sessions:
+            submitted: 39
+            accepted: 26
+        breakdown:
+          - label: Papers in the three organized sessions
+            count: 15
+          - label: Contributed papers in the 2009 section of the revised proceedings
+            count: 13
+        notes:
+          - The joint proceedings preface reports the regular-session selection for the Asian Symposium on Computer Mathematics and lists the organized sessions separately.
+  2012:
+    title: 10th Asian Symposium on Computer Mathematics
+    when:
+      start: 2012-10-26
+      end: 2012-10-28
+    location: Beijing, China
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-43799-5
+        label: Contributed papers and invited talks from 2009 and 2012
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-662-43799-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        breakdown:
+          - label: Plenary talks reported in the proceedings preface
+            count: 3
+          - label: Contributed papers in the 2012 section of the revised proceedings
+            count: 17
+links:
+  - type: source
+    url: https://sigsam.hosting.acm.org/Resources/ConferenceSeries.html#navASCM
+    label: ACM Special Interest Group on Symbolic and Algebraic Manipulation archive

@@ -22,6 +22,27 @@ editions:
         url: http://tcs2000.ito.ecei.tohoku.ac.jp/tcs2000/
       - type: website
         url: http://hagi.is.s.u-tokyo.ac.jp/tcs2000/
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/3-540-44929-9
+        label: Proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-540-44929-4/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 70
+          accepted: 32
+        by-track:
+          algorithms, complexity, and models of computation:
+            submitted: 40
+            accepted: 18
+          logic, semantics, specification, and verification:
+            submitted: 30
+            accepted: 14
+        breakdown:
+          - label: Invited talks in the conference program
+            count: 9
   2002:
     title: 2nd IFIP International Conference on Theoretical Computer Science
     deadlines:
@@ -36,3 +57,172 @@ editions:
     links:
       - type: website
         url: http://www.scs.carleton.ca/~santoro/TCS2002/indexTCS2002.html
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-0-387-35608-2
+        label: Proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-0-387-35608-2/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 121
+          accepted: 45
+        breakdown:
+          - label: Invited talks in the conference program
+            count: 4
+  2004:
+    title: 3rd IFIP International Conference on Theoretical Computer Science
+    when:
+      start: 2004-08-22
+      end: 2004-08-27
+    location: Toulouse, France
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/b98989
+        label: Proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-1-4020-8141-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 147
+          accepted: 46
+        by-track:
+          algorithms, complexity, and models of computation:
+            submitted: 65
+            accepted: 22
+          logic, semantics, specification, and verification:
+            submitted: 82
+            accepted: 24
+        breakdown:
+          - label: Invited talks in the conference program
+            count: 4
+  2006:
+    title: 4th IFIP International Conference on Theoretical Computer Science
+    when:
+      start: 2006-08-23
+      end: 2006-08-24
+    location: Santiago, Chile
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-0-387-34735-6
+        label: Proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-0-387-34735-6/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 44
+          accepted: 16
+        acceptedAs:
+          full papers: 16
+        breakdown:
+          - label: Invited presentations in the conference program
+            count: 6
+  2008:
+    title: 5th IFIP International Conference on Theoretical Computer Science
+    when:
+      start: 2008-09-07
+      end: 2008-09-10
+    location: Milan, Italy
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-0-387-09680-3
+        label: Proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-0-387-09680-3/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 81
+          accepted: 30
+        acceptedAs:
+          full papers: 30
+        by-track:
+          algorithms, complexity, and models of computation:
+            submitted: 36
+            accepted: 14
+          logic, semantics, specification, and verification:
+            submitted: 45
+            accepted: 16
+        breakdown:
+          - label: Invited presentations in the conference program
+            count: 7
+  2010:
+    title: 6th IFIP International Conference on Theoretical Computer Science
+    when:
+      start: 2010-09-20
+      end: 2010-09-23
+    location: Brisbane, Queensland, Australia
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-15240-5
+        label: Proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-15240-5/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 39
+          accepted: 23
+        breakdown:
+          - label: Invited talks in the conference program
+            count: 4
+  2012:
+    title: 7th IFIP International Conference on Theoretical Computer Science
+    when:
+      start: 2012-09-26
+      end: 2012-09-28
+    location: Amsterdam, Netherlands
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-642-33475-7
+        label: Proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-642-33475-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 48
+          accepted: 25
+        breakdown:
+          - label: Invited talks in the conference program
+            count: 3
+  2014:
+    title: 8th IFIP International Conference on Theoretical Computer Science
+    when:
+      start: 2014-09-01
+      end: 2014-09-03
+    location: Rome, Italy
+    links:
+      - type: proceedings
+        url: https://link.springer.com/book/10.1007/978-3-662-44602-7
+        label: Proceedings
+      - type: source
+        url: https://link.springer.com/content/pdf/bfm:978-3-662-44602-7/1
+        label: Proceedings front matter
+    counts:
+      submissions:
+        overall:
+          submitted: 73
+          accepted: 26
+        by-track:
+          algorithms, complexity, and models of computation:
+            submitted: 38
+            accepted: 12
+          logic, semantics, specification, and verification:
+            submitted: 35
+            accepted: 14
+        breakdown:
+          - label: Invited talks in the conference program
+            count: 2
+links:
+  - type: source
+    url: https://dblp.org/db/conf/ifipTCS/index.html
+    label: Proceedings index
