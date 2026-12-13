@@ -2523,13 +2523,18 @@ editions:
           affiliation: University of Trieste, Italy
   2027:
     title: 24th International Conference on Unconventional Computation and Natural Computation
-    location: Durham, England, UK
-    notes:
-      - Announced for July 2027.
+    when:
+      start: 2027-07-19
+      end: 2027-07-23
+    location: Durham University, Durham, England, UK
     links:
       - type: source
         url: https://algorithmscomplexity.webspace.durham.ac.uk/2026/11/25/ucnc-in-durham-in-july-2027/
         label: Host announcement
+      - type: website
+        url: https://ucnc2027.webspace.durham.ac.uk/
+      - type: cfp
+        url: https://www.floc-conference.org/cfp/UCNC2027
     committees:
       organizing:
         - name: David Kutner
@@ -2538,6 +2543,44 @@ editions:
           affiliation: Durham University
         - name: Karl Southern
           affiliation: Durham University
+    deadlines:
+      - milestone: submission
+        at: 2027-03-22
+        deliverable: paper
+        status: tentative
+        tracks:
+          - Regular and short papers
+        reference: https://ucnc2027.webspace.durham.ac.uk/dates/
+      - milestone: notification
+        at: 2027-04-19
+        status: tentative
+        tracks:
+          - Regular and short papers
+        reference: https://ucnc2027.webspace.durham.ac.uk/dates/
+      - milestone: camera-ready
+        at: 2027-05-03
+        status: tentative
+        tracks:
+          - Regular and short papers
+        reference: https://ucnc2027.webspace.durham.ac.uk/dates/
+      - milestone: submission
+        at: 2027-05-13
+        status: tentative
+        tracks:
+          - Posters and late-breaking abstracts
+        reference: https://ucnc2027.webspace.durham.ac.uk/dates/
+      - milestone: notification
+        at: 2027-05-27
+        status: tentative
+        tracks:
+          - Posters and late-breaking abstracts
+        reference: https://ucnc2027.webspace.durham.ac.uk/dates/
+      - milestone: camera-ready
+        at: 2027-06-04
+        status: tentative
+        tracks:
+          - Posters and late-breaking abstracts
+        reference: https://ucnc2027.webspace.durham.ac.uk/dates/
 links:
   - type: source
     url: https://www.cs.auckland.ac.nz/research/groups/CDMTCS/conferences/uc/uc.html

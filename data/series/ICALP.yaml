@@ -6344,6 +6344,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://icalp.uj.edu.pl/track-b/
+      - type: source
+        url: https://eatcs.org/index.php/future-icalps
+        label: Organizer schedule
     committees:
       program:
         - name: Saket Saurabh
@@ -6478,6 +6481,7 @@ editions:
           track: B
     notes:
       - The conference has announced the Track A co-chairs and the Track B committee.
+      - Workshops are scheduled for July 4.
     deadlines:
       - milestone: submission
         at: 2026-09-15T23:59:00-12:00
@@ -6488,3 +6492,19 @@ editions:
         at: 2026-12-08
         tracks:
           - Track B, round 1
+      - milestone: submission
+        at:
+          month: 2027-02
+        deliverable: paper
+        tracks:
+          - Track A
+        status: tentative
+        reference: https://eatcs.org/index.php/future-icalps
+      - milestone: submission
+        at:
+          month: 2027-02
+        deliverable: paper
+        tracks:
+          - Track B, round 2
+        status: tentative
+        reference: https://eatcs.org/index.php/future-icalps
