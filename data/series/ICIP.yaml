@@ -1513,6 +1513,9 @@ editions:
       - type: source
         url: https://2026.ieeeicip.org/list-of-accepted-regular-and-special-session-papers/
         label: Paper statistics
+      - type: accepted-papers
+        url: https://2026.ieeeicip.org/list-of-accepted-one-page-abstracts-and-journal-papers/
+        label: Accepted one-page abstracts and journal presentations
     deadlines:
       - milestone: submission
         at: 2026-02-04
@@ -1551,6 +1554,9 @@ editions:
           accepted: 650
         notes:
           - Regular and special-session papers.
+        breakdown:
+          - label: Entries on the accepted one-page abstracts and journal papers list
+            count: 91
   2027:
     when:
       start: 2027-11-29

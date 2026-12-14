@@ -397,6 +397,8 @@ editions:
       - type: source
         url: https://icrc2026.org/committee/
         label: Conference committees
+      - type: program
+        url: https://icrc2026.org/ICRC_2026_Program.pdf
     deadlines:
       - milestone: submission
         at: 2026-09-15
@@ -479,3 +481,12 @@ editions:
           affiliation: Oak Ridge National Laboratory
         - name: Kenneth Zick
           affiliation: USC Information Sciences Institute
+    counts:
+      submissions:
+        breakdown:
+          - label: Talks listed under npj Unconventional Computing in the main program
+            count: 27
+          - label: Abstract-only talks in the main program
+            count: 16
+          - label: Invited talk and keynote in the main program
+            count: 2

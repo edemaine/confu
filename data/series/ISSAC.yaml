@@ -3380,12 +3380,25 @@ editions:
       - type: source
         url: https://issac.hosting.acm.org/2026/registration.php
         label: Registration deadlines
+      - type: proceedings
+        url: https://doi.org/10.1145/3815436
+      - type: accepted-papers
+        url: https://www.issac-conference.org/2026/posters.php
+        label: Accepted posters
+      - type: accepted-papers
+        url: https://www.issac-conference.org/2026/software.php
+        label: Accepted software presentations
     counts:
       submissions:
         notes:
-          - Counted from the organizers’ accepted full papers list.
+          - The overall count covers full papers.
         overall:
           accepted: 43
+        by-track:
+          posters:
+            accepted: 6
+          software presentations:
+            accepted: 9
     deadlines:
       - milestone: submission
         at: 2026-01-30T23:59:00-12:00
