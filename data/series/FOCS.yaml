@@ -4148,10 +4148,21 @@ editions:
         label: Program committee
       - type: submission
         url: https://focs26.hotcrp.com/
+      - type: source
+        url: https://www.cs.columbia.edu/~rocco/FOCS2026-Business-Meeting.pdf#page=29
+        label: Business meeting submission statistics
     counts:
       submissions:
         overall:
+          submitted: 686
           accepted: 174
+          withdrawn: 13
+        notes:
+          - The program chairs report a 25.85% acceptance rate based on the 673 submissions remaining after withdrawals.
+        by-track:
+          workshop proposals:
+            submitted: 12
+            accepted: 5
     committees:
       program:
         - name: Aaron Roth

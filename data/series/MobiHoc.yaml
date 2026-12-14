@@ -1366,6 +1366,9 @@ editions:
         label: Committee roster
       - type: cfp
         url: https://www.sigmobile.org/mobihoc/2018/camera-ready.html
+      - type: source
+        url: https://mobihoc18.hotcrp.com/
+        label: Submission site statistics
     deadlines:
       - milestone: submission-registration
         at: 2017-12-15T23:59:00-08:00
@@ -1586,6 +1589,9 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 43
+        overall:
+          submitted: 178
+          accepted: 30
   2019:
     when:
       start: 2019-07-02
@@ -2110,6 +2116,9 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2021/accepted-papers.html
         label: Count source
+      - type: proceedings
+        url: https://doi.org/10.1145/3466772
+        label: Proceedings and paper statistics
     deadlines:
       - milestone: submission-registration
         at: 2020-12-12T23:59:00-05:00
@@ -2324,6 +2333,9 @@ editions:
             count: 28
           - label: papers listed on the accepted-paper page
             count: 28
+        overall:
+          submitted: 139
+          accepted: 28
   2022:
     when:
       start: 2022-10-17
@@ -3421,6 +3433,12 @@ editions:
       - type: source
         url: https://www.sigmobile.org/mobihoc/2026/accepted-papers.html
         label: Paper statistics
+      - type: source
+        url: https://mobihoc26posterdemo.hotcrp.com/
+        label: Poster and demo submission site statistics
+      - type: proceedings
+        url: https://doi.org/10.1145/3842721
+        label: Proceedings and paper statistics
     deadlines:
       - milestone: submission-registration
         at: 2026-04-13T23:59:00-12:00
@@ -3707,3 +3725,8 @@ editions:
       submissions:
         overall:
           accepted: 60
+          submitted: 260
+        by-track:
+          posters and demos:
+            submitted: 29
+            accepted: 16

@@ -2394,6 +2394,12 @@ editions:
       - type: source
         url: https://conferences.sigcomm.org/imc/2026/accepted-papers/
         label: Accepted papers
+      - type: source
+        url: https://imc2026-cycle2.hotcrp.com/
+        label: Cycle 2 submission site statistics
+      - type: proceedings
+        url: https://doi.org/10.1145/3777912
+        label: Conference proceedings
     committees:
       organizing:
         - name: Christian Wressnegger
@@ -2489,6 +2495,12 @@ editions:
           accepted: 77
         notes:
           - The organizer’s list contains 23 papers in cycle 1 and 54 in cycle 2.
+        by-track:
+          Cycle 1:
+            accepted: 23
+          Cycle 2:
+            submitted: 300
+            accepted: 54
   2027:
     when:
       start: 2027-10-25
