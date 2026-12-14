@@ -1526,10 +1526,18 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20260209092351id_/https://www.math.fau.edu/combinatorics/abstract-submissions.php
+      - type: source
+        url: https://math.fau.edu/combinatorics/abstracts/index.php
+        label: Conference abstract listings
     deadlines:
       - milestone: submission
         at: 2026-02-02
         deliverable: abstract
+    counts:
+      submissions:
+        breakdown:
+          - label: Distinct abstracts linked in the 2026 conference archive
+            count: 118
   2027:
     title: 58th Southeastern International Conference on Combinatorics, Graph Theory, and Computing
     when:

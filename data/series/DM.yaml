@@ -1542,9 +1542,20 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.siam.org/conferences-events/past-event-archive/dm26/submissions/
+      - type: program
+        url: https://www.siam.org/media/w1vnp1pg/dm26_abstracts.pdf
+        label: Conference abstract book
     counts:
       registrations:
         total: 133
+      submissions:
+        breakdown:
+          - label: Invited lecture abstracts
+            count: 8
+          - label: Contributed presentation abstracts
+            count: 16
+          - label: Minisymposium presentation abstracts
+            count: 75
     deadlines:
       - milestone: submission
         at: 2025-12-22T23:59:00-05:00

@@ -2757,6 +2757,9 @@ editions:
       - type: source
         url: https://recomb.org/proceedings/json/recomb2026.json
         label: Count source
+      - type: accepted-papers
+        url: https://recomb.org/recomb2026/accepted_papers
+        label: Accepted papers
     committees:
       program:
         - name: Rayan Chikhi
@@ -2928,6 +2931,8 @@ editions:
         breakdown:
           - label: Papers listed in the conference proceedings archive
             count: 65
+        overall:
+          accepted: 65
   2027:
     location: Toronto, Ontario, Canada
     when:
