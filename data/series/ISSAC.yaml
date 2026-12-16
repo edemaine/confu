@@ -2309,12 +2309,23 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2018/
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car63.pdf#page=35
+        label: German computer algebra interest group conference report
     counts:
       submissions:
         notes:
           - Counted from the organizers’ accepted full papers list.
         overall:
           accepted: 47
+          invited: 3
+        breakdown:
+          - label: Tutorials reported by the computer algebra interest group
+            count: 3
+          - label: Posters reported by the computer algebra interest group
+            count: 15
+          - label: Software demonstrations reported by the computer algebra interest group
+            count: 3
     committees:
       program:
         - name: Éric Schost

@@ -1012,6 +1012,9 @@ editions:
         label: EURO conference history
       - type: cfp
         url: https://euro2018.euro-online.org/index.html%3Fp%3D3564.html
+      - type: source
+        url: https://www.euro-online.org/media_site/reports/EURO29_Report.pdf#page=29
+        label: Organizers’ final report
     counts:
       registrations:
         total: 2432
@@ -1019,6 +1022,15 @@ editions:
         breakdown:
           - label: Papers reported by EURO
             count: 2043
+          - label: Abstracts rejected according to the organizers
+            count: 7
+          - label: Abstracts withdrawn or removed before the final program
+            count: 585
+        by-track:
+          Abstracts:
+            submitted: 2636
+        notes:
+          - The organizers’ final report estimates about 2,050 presentations.
     committees:
       program:
         - name: Greet Vanden Berghe
