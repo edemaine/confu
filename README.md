@@ -17,6 +17,17 @@ The search box matches event acronyms (including former ones), titles, years, lo
 
 In Timeline or Calendar, open **iCalendar** to download the filtered dates as an `.ics` file. Use the [iCalendar subscriptions page](https://confu.org/ical/) to subscribe to all dates, conferences, or submission deadlines in your calendar app.
 
+## Related sites
+
+Confu is not alone in tracking research conferences. Here are a few other sites and what each does well.
+
+- **[Conferences in Theoretical Computer Science](https://tcs-conf.github.io/)** puts page limits and formatting rules right next to submission deadlines. Organizers can also share tentative dates to avoid scheduling conflicts.
+- **[ConfSearch](https://confsearch.ethz.ch/)** shows on a timeline whether you’ll hear back from one conference before the next submission deadline. Some listings are years out of date. [Samuel Bohl’s 2024 rewrite](https://github.com/samuelbohl/confsearch) is open source.
+- **[Research Conference Deadlines](https://conference-deadlines.github.io/)** shows deadlines in your time zone and offers iCalendar feeds by research area across computer science. Select **Only announced deadlines** to hide conferences whose next deadline is still unknown.
+- **[The Paper Clock](https://trybibby.com/conference-deadlines)** from Bibby is especially useful for AI and machine learning. Its countdowns cover several stages of peer review, including rebuttals and final decisions.
+- **[CSConferences](https://csconferences.org/)** lets you plot submission counts and acceptance rates for several conferences on the same chart. You can follow each figure back to its source.
+- **[dblp](https://dblp.org/db/conf/)** is handy for finding papers from a particular conference. Series pages such as [STOC](https://dblp.org/db/conf/stoc/index.html) link to tables of contents for past editions.
+
 ## Roadmap
 
 - [x] Timeline, monthly calendar, and searchable archive with edition pages.
