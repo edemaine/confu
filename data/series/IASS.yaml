@@ -620,8 +620,16 @@ editions:
       - type: source
         url: https://actech.uminho.pt/publications/conferenceproceedings/
         label: Symposium proceedings citation
+      - type: source
+        url: https://web.archive.org/web/20170915165617id_/http://iass2017.org/frontend/index.php?folder_id=1001
+        label: Archived symposium keynote list
     notes:
       - "Symposium theme: Interfaces - Architecture. Engineering. Science."
+    counts:
+      submissions:
+        breakdown:
+          - label: Keynote speakers listed by the symposium organizers
+            count: 8
   2018:
     when:
       start: 2018-07-16

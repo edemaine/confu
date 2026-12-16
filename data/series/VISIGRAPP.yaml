@@ -988,6 +988,12 @@ editions:
       - type: source
         url: https://visigrapp.scitevents.org/Abstract.aspx?idEvent=XNDtzGco3U8=
         label: Computer Vision Theory and Applications abstract archive
+      - type: source
+        url: https://webspace.science.uu.nl/~telea001/uploads/PAPERS/VISAPP17/foreword.pdf#page=1
+        label: Original joint proceedings foreword
+      - type: source
+        url: https://crossmark.crossref.org/dialog/?doi=10.1007%2F978-3-030-12209-6_14
+        label: Publisher’s peer-review statistics for the revised volume
     deadlines:
       - milestone: submission
         at: 2016-10-20T23:59:00-12:00
@@ -1174,7 +1180,9 @@ editions:
     counts:
       submissions:
         overall:
-          submitted: 402
+          submitted: 400
+          accepted: 285
+          invited: 4
         breakdown:
           - label: Papers in the revised selected volume
             count: 18
@@ -1186,6 +1194,17 @@ editions:
             count: 35
           - label: Paper abstracts listed for Computer Vision Theory and Applications
             count: 189
+        acceptedAs:
+          full papers: 96
+          short papers: 113
+          posters: 76
+        by-track:
+          Revised volume review statistics:
+            submitted: 402
+            accepted: 17
+        notes:
+          - The original proceedings foreword reports 400 submissions and lists 96 full papers, 113 short papers, and 76 posters in the program.
+          - The revised volume contains 18 papers. The publisher’s metadata lists 17 full papers accepted against 402 submissions sent for review.
   2018:
     location: Funchal, Madeira, Portugal
     when:
