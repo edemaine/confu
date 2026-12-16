@@ -1237,13 +1237,18 @@ editions:
         label: EURO conference history
       - type: cfp
         url: https://connect.informs.org/discussion/euro-2024-copenhagen-deadlines-extended?hlmlt=VT
+      - type: source
+        url: https://www.euro-online.org/media_site/reports/EURO33_Report.pdf#page=15
+        label: Organizers’ final report
     counts:
       registrations:
         total: 3026
       submissions:
-        breakdown:
-          - label: Papers reported by EURO
-            count: 2458
+        by-track:
+          Abstracts:
+            accepted: 2458
+        notes:
+          - The organizers’ final report says nearly 3,000 abstracts were received by the deadline.
     committees:
       program:
         - name: Marta Szachniuk
