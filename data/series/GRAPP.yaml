@@ -2502,6 +2502,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/grapp/grapp2021.html
         label: Count source
+      - type: source
+        url: https://grapp.scitevents.org/Abstract.aspx?idEvent=3NSH6bYBlVc=
+        label: Computer graphics abstract archive
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -2742,6 +2745,10 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 38
+          - label: Full papers listed in the conference abstract archive
+            count: 12
+          - label: Short papers listed in the conference abstract archive
+            count: 23
   2022:
     location: Online
     when:

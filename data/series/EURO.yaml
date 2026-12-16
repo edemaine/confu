@@ -1118,13 +1118,18 @@ editions:
       - type: source
         url: https://euro2021.euro-online.org/index.html%3Fp%3D2672.html
         label: Registration deadlines
+      - type: source
+        url: https://www.euro-online.org/media_site/reports/EURO31_Report.pdf#page=12
+        label: Organizers’ final report
     notes:
       - EURO reports 355 in-person and 1,753 online participants.
     counts:
       submissions:
-        breakdown:
-          - label: Papers reported by EURO
-            count: 2190
+        by-track:
+          Abstracts:
+            submitted: 2190
+        notes:
+          - The final report gives the cumulative number of abstracts submitted by the third deadline.
     committees:
       program:
         - name: Rudolf Vetschera
