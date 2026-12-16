@@ -1178,13 +1178,23 @@ editions:
         label: Important dates
       - type: website
         url: https://euro2022.euro-online.org/index.html
+      - type: source
+        url: https://www.euro-online.org/media_site/reports/EURO32_Report.pdf#page=13
+        label: Organizers’ final report
     counts:
       registrations:
         total: 1897
       submissions:
         breakdown:
-          - label: Papers reported by EURO
+          - label: Abstracts rejected according to the organizers
+            count: 20
+          - label: Presentations reported by the organizers
             count: 1490
+        by-track:
+          Abstracts:
+            submitted: 1946
+        notes:
+          - The final report also records withdrawals and removals for nonregistration.
     committees:
       program:
         - name: Dolores Romero Morales
