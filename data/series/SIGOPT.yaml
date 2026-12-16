@@ -96,9 +96,19 @@ editions:
       - type: source
         url: https://www.sigopt2023.b-tu.de/
         label: Conference website
+      - type: source
+        url: https://www.sigopt2023.b-tu.de/sigopt.pdf#page=2
+        label: Program welcome with presentation counts
     when:
       start: 2023-03-14
       end: 2023-03-16
+    counts:
+      submissions:
+        breakdown:
+          - label: Presentations reported in the program welcome
+            count: 48
+          - label: Invited talks reported in the program welcome
+            count: 6
   2025:
     title: International Conference on Mathematical and Algorithmic Optimization
     when:

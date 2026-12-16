@@ -1852,13 +1852,17 @@ editions:
         label: Proceedings front matter
       - type: website
         url: https://conferences.cis.um.edu.mo/ijtcs2023/
+      - type: source
+        url: https://conferences.cis.um.edu.mo/ijtcs2023/IJTCS-FAW_Booklet.pdf#page=4
+        label: Conference booklet preface
     counts:
       submissions:
-        breakdown:
-          - label: joint submissions
-            count: 34
-          - label: joint acceptances
-            count: 21
+        by-track:
+          Joint proceedings tracks:
+            submitted: 34
+            accepted: 21
+        notes:
+          - The program committee reviewed 34 submissions across the three joint conference tracks that accepted submissions and selected 21 full papers.
     committees:
       organizing:
         - name: Chengzhong Xu
