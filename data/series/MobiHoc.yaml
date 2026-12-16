@@ -1877,6 +1877,9 @@ editions:
         label: Committee roster
       - type: cfp
         url: https://www.sigmobile.org/mobihoc/2020/camera-ready.html
+      - url: https://www.sigmobile.org/mobihoc/2020/accepted-papers.html
+        label: Official accepted-paper list
+        type: source
     deadlines:
       - milestone: submission-registration
         at: 2019-12-06
@@ -2089,6 +2092,10 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 45
+        overall:
+          accepted: 30
+        notes:
+          - Counted distinct paper titles on the organizers’ acceptance list.
   2021:
     when:
       start: 2021-07-26

@@ -2232,6 +2232,12 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/grapp/grapp2020.html
         label: Count source
+      - url: https://ivis.itn.liu.se/pubs/docs/IVAPP20-frontmatter.pdf#page=10
+        label: Joint proceedings preface
+        type: source
+      - url: https://grapp.scitevents.org/Abstract.aspx?idEvent=pjGQj8objIo=
+        label: Conference abstract archive
+        type: source
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -2482,6 +2488,11 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 48
+          - label: Entries under Short Papers in the conference abstract archive
+            count: 28
+        by-track:
+          Full papers:
+            accepted: 16
   2021:
     location: Online
     when:
