@@ -574,8 +574,8 @@ editions:
       - type: cfp
         url: https://web.archive.org/web/20210426051404/http://www-net.cs.umass.edu/imc2012/stg.htm
       - type: source
-        url: https://engineering.nyu.edu/faculty/yong-liu?page=1
-        label: University faculty profile
+        url: https://www-net.cs.umass.edu/imc2012/intro_slides.pdf#page=7
+        label: Program co-chairs’ opening slides
     committees:
       organizing:
         - name: Jim Kurose
@@ -618,8 +618,13 @@ editions:
         overall:
           submitted: 183
           accepted: 45
-        notes:
-          - Figures reported by the conference’s best paper award recipient.
+        by-track:
+          Long papers:
+            submitted: 101
+            accepted: 35
+          Short papers:
+            submitted: 82
+            accepted: 10
   2013:
     when:
       start: 2013-10-23
@@ -1035,6 +1040,12 @@ editions:
       - type: source
         url: https://faculty.cc.gatech.edu/~mbailey/cv.pdf#page=7
         label: Author’s curriculum vitae
+      - type: source
+        url: https://conferences2.sigcomm.org/imc/2018/program/
+        label: Official technical program
+      - type: source
+        url: https://software.imdea.org/~juanca/
+        label: Second author’s submission statistics
     committees:
       organizing:
         - name: Alan Mislove
@@ -1078,7 +1089,7 @@ editions:
           submitted: 174
           accepted: 43
         notes:
-          - Figures reported by a proceedings author.
+          - The official technical program contains 43 papers. Two authors of different accepted papers report 174 submissions.
   2019:
     when:
       start: 2019-10-21

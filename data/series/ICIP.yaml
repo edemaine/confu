@@ -1498,8 +1498,8 @@ editions:
         url: https://2025.ieeeicip.org/organizing-committee/
         label: Conference committees
       - type: source
-        url: https://sail.ucmerced.edu/mcarreira-perpinan/cv.pdf#page=2
-        label: Contributor-reported paper statistics
+        url: https://cmsworkshops.com/ICIP2025/papers/accepted_papers.php
+        label: Official accepted-paper list
     deadlines:
       - milestone: submission
         at: 2025-02-05
@@ -1537,12 +1537,10 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 483
-        by-track:
-          reported acceptance statistics:
-            submitted: 1040
-            accepted: 412
         notes:
-          - A contributing author reports 412 acceptances from 1,040 submissions. The source does not specify which submission categories this covers.
+          - Counted distinct paper numbers on the official accepted-paper list.
+        overall:
+          accepted: 492
   2026:
     when:
       start: 2026-09-13
