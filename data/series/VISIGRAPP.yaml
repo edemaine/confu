@@ -796,6 +796,9 @@ editions:
       - type: source
         url: https://visigrapp.scitevents.org/Abstract.aspx?idEvent=9huwpLIrQBQ=
         label: Computer Vision Theory and Applications abstract archive
+      - type: source
+        url: https://webspace.science.uu.nl/~telea001/uploads/PAPERS/VISAPP16/visigrapp16.pdf#page=3
+        label: Official final program foreword
     deadlines:
       - milestone: submission
         at: 2015-09-30T23:59:00-12:00
@@ -946,7 +949,9 @@ editions:
     counts:
       submissions:
         overall:
-          submitted: 338
+          submitted: 349
+          accepted: 229
+          invited: 4
         breakdown:
           - label: Papers in the revised selected volume
             count: 28
@@ -956,6 +961,16 @@ editions:
             count: 24
           - label: Paper abstracts listed for Computer Vision Theory and Applications
             count: 165
+        acceptedAs:
+          full papers: 72
+          short papers: 91
+          posters: 66
+        by-track:
+          Revised volume selection:
+            submitted: 338
+            accepted: 28
+        notes:
+          - The final program foreword reports 349 submissions and lists 72 full papers, 91 short papers, and 66 posters. Springer reports 338 submissions and 28 papers selected for the revised volume.
   2017:
     location: Porto, Portugal
     when:

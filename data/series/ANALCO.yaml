@@ -731,11 +731,16 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://doi.org/10.1137/1.9781611974324
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco16/invited.php.html
+        label: Official invited presentations list
     counts:
       submissions:
         breakdown:
           - label: proceedings items listed by SIAM
             count: 12
+          - label: Plenary speakers listed by the organizers
+            count: 3
     relationships:
       - type: concurrent-with
         series: SODA

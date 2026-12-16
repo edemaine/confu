@@ -2744,13 +2744,21 @@ editions:
         reference: https://icpram.scitevents.org/ImportantInformation.aspx?y=2016
     counts:
       submissions:
-        overall:
-          submitted: 125
         breakdown:
           - label: papers listed in the main conference abstract collection
             count: 85
           - label: full papers in the revised selected volume
             count: 13
+          - label: Full papers in the main conference abstract collection
+            count: 23
+          - label: Short papers in the main conference abstract collection
+            count: 62
+        by-track:
+          Revised volume selection:
+            submitted: 125
+            accepted: 13
+        notes:
+          - Springer reports that 13 papers for the revised volume were selected from 125 initial submissions.
   2017:
     when:
       start: 2017-02-24

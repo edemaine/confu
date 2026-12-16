@@ -619,6 +619,9 @@ editions:
         url: https://ecco.grenoble-inp.fr/
       - type: website
         url: https://ecco.grenoble-inp.fr/index.php?page=3&subpage=2016
+      - type: source
+        url: https://ecco2016.euro-online.org/schedule.html
+        label: Official conference schedule
     when:
       start: 2016-05-26
       end: 2016-05-28
@@ -650,6 +653,13 @@ editions:
         - name: Alain Hertz
         - name: Silvano Martello
         - name: Paolo Toth
+    counts:
+      submissions:
+        overall:
+          invited: 4
+        breakdown:
+          - label: Parallel sessions in the conference schedule
+            count: 28
   2017:
     location: Koper, Slovenia
     title: Conference of the European Chapter on Combinatorial Optimization

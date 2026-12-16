@@ -2061,12 +2061,23 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2016/
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car59.pdf#page=36
+        label: German computer algebra interest group conference report
     counts:
       submissions:
         notes:
           - Counted from the organizers’ accepted full papers list.
         overall:
           accepted: 50
+          invited: 3
+        breakdown:
+          - label: Tutorials reported by the computer algebra interest group
+            count: 3
+          - label: Posters reported by the computer algebra interest group
+            count: 25
+          - label: Software demonstrations reported by the computer algebra interest group
+            count: 9
     committees:
       program:
         - name: Xiao-Shan Gao
