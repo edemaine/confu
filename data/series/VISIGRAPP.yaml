@@ -1405,6 +1405,9 @@ editions:
       - type: source
         url: https://visigrapp.scitevents.org/Abstract.aspx?idEvent=idC416a2aUw=
         label: Computer Vision Theory and Applications abstract archive
+      - type: source
+        url: https://www.itn.liu.se/~andke01/pubs/IVAPP19-frontmatter.pdf#page=10
+        label: Original joint proceedings preface
     deadlines:
       - milestone: submission
         at: 2018-10-22T23:59:00-12:00
@@ -1574,7 +1577,8 @@ editions:
     counts:
       submissions:
         overall:
-          submitted: 395
+          submitted: 396
+          accepted: 269
         breakdown:
           - label: Papers in the revised selected volume
             count: 25
@@ -1586,6 +1590,12 @@ editions:
             count: 36
           - label: Paper abstracts listed for Computer Vision Theory and Applications
             count: 172
+        acceptedAs:
+          full papers: 66
+          short papers: 88
+          posters: 115
+        notes:
+          - The original proceedings preface reports 396 submissions. The revised selected volume reports 395 submissions.
   2020:
     location: Valletta, Malta
     when:
