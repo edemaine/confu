@@ -1002,6 +1002,9 @@ editions:
       - type: source
         label: Deadline source
         url: https://web.archive.org/web/20140928054236/http://fwcg14.cse.uconn.edu/submissions/
+      - type: source
+        url: https://web.archive.org/web/20150105054313id_/http://fwcg14.cse.uconn.edu/program/
+        label: Archived official workshop program
     fees:
       registration:
         rates:
@@ -1025,6 +1028,13 @@ editions:
           affiliation: University of Utah
         - name: Val Pinciu
           affiliation: Southern Connecticut State University
+    counts:
+      submissions:
+        overall:
+          invited: 2
+        breakdown:
+          - label: Contributed talks with abstracts in the workshop program
+            count: 29
   2015:
     title: 25th Annual Fall Workshop on Computational Geometry
     when:

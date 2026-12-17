@@ -1122,11 +1122,21 @@ editions:
         url: http://www.cs.bgu.ac.il/~eurocg14/
       - type: website
         url: https://web.archive.org/web/20150102011249/http://www.cs.bgu.ac.il/~eurocg14/
+      - type: source
+        url: https://erikdemaine.org/events/?prefix=EuroCG
+        label: Legacy conference record
+      - type: source
+        url: https://web.archive.org/web/20140820071857id_/http://www.cs.bgu.ac.il/~eurocg14/program.html
+        label: Archived official conference schedule
     counts:
       submissions:
         overall:
+          submitted: 54
           accepted: 51
           rejected: 3
+          invited: 3
+        notes:
+          - The legacy conference record reports 51 acceptances and three rejections. The official schedule lists 51 contributed and three invited talks.
     plenary:
       - name: Alfred Bruckstein
         affiliation: Technion, Israel

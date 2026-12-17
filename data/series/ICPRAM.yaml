@@ -1677,11 +1677,18 @@ editions:
       submissions:
         overall:
           submitted: 179
+          invited: 4
         breakdown:
-          - label: Papers in the revised selected volume
-            count: 18
-          - label: papers listed in the main conference abstract collection
-            count: 101
+          - label: Full papers in the main conference abstract collection
+            count: 24
+          - label: Short papers in the main conference abstract collection
+            count: 77
+        by-track:
+          Revised volume selection:
+            submitted: 179
+            accepted: 18
+        notes:
+          - The revised volume preface reports 179 original submissions and 18 papers selected for the volume.
   2015:
     when:
       start: 2015-01-10

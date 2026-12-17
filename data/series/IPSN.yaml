@@ -545,6 +545,12 @@ editions:
       - type: source
         url: https://ipsn.acm.org/2014/
         label: Registration deadlines
+      - type: source
+        url: https://ipsn.acm.org/2014/program.html
+        label: Official technical program
+      - type: source
+        url: https://www.cs.ox.ac.uk/news/743-full.html
+        label: Oxford Department of Computer Science acceptance report
     deadlines:
       - milestone: submission-registration
         at: 2013-10-07
@@ -571,6 +577,16 @@ editions:
         breakdown:
           - label: authored entries indexed in the proceedings bibliography
             count: 63
+          - label: Research posters in the official program
+            count: 23
+          - label: Research demonstrations in the official program
+            count: 21
+        by-track:
+          Research papers:
+            submitted: 111
+            accepted: 23
+        notes:
+          - Oxford’s Department of Computer Science reports 111 submissions and 23 full-paper acceptances. The official technical program lists 23 research papers.
   2015:
     when:
       start: 2015-04-15
