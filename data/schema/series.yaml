@@ -14,6 +14,19 @@ properties:
   topics: { $ref: "#/definitions/topicList" }
   notes: { $ref: "#/definitions/textList" }
   links: { $ref: "#/definitions/links" }
+  predictions:
+    anyOf:
+      - const: false
+      - type: object
+        additionalProperties: false
+        properties:
+          frequency:
+            type: string
+            pattern: "^(every year|every ([2-9]|[1-9][0-9]+) years|2 times a year)$"
+          skip:
+            type: array
+            uniqueItems: true
+            items: { $ref: "#/definitions/year" }
   changelog:
     type: array
     items:
@@ -267,6 +280,27 @@ definitions:
         items: { $ref: "#/definitions/acronym" }
       title: { $ref: "#/definitions/text" }
       year: { $ref: "#/definitions/year" }
+      status: { enum: [canceled] }
+      predictions:
+        anyOf:
+          - const: false
+          - type: object
+            additionalProperties: false
+            required: [exclude]
+            properties:
+              exclude:
+                type: array
+                uniqueItems: true
+                items:
+                  enum:
+                    [
+                      conference,
+                      submission,
+                      submission-registration,
+                      notification,
+                      camera-ready,
+                      extension,
+                    ]
       calendarId: { $ref: "#/definitions/text" }
       topics: { $ref: "#/definitions/topicList" }
       location: { $ref: "#/definitions/text" }

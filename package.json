@@ -8,6 +8,9 @@
     "build": "astro build",
     "preview": "astro preview",
     "check:data": "civet scripts/check-data.civet",
+    "predictions": "civet scripts/evaluate-predictions.civet --index",
+    "evaluate:predictions": "civet scripts/evaluate-predictions.civet",
+    "test:predictions": "node --test scripts/predictions.test.mjs",
     "check:format": "prettier --check \"data/**/*.yaml\"",
     "format:data": "prettier --write \"data/**/*.yaml\"",
     "import:legacy": "civet scripts/import-legacy.civet"

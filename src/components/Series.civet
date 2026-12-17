@@ -1,12 +1,37 @@
 "civet solid"
 import {For, Show} from 'solid-js'
 import {dateSpan, humanEdition, legacyEditionAnchors} from '../lib/format.civet'
+import PredictedDate, {PredictedLabel} from './PredictedDate.civet'
 import CalendarLink from './CalendarLink.civet'
 
-export default function Series({series})
+export default function Series({series, predictions})
+  groups := Map.groupBy(predictions, (entry) => entry.editionKey)
   <>
     <Show when={series.formerIds?.length}>
       <p class="former-names muted">Former acronyms · {series.formerIds.join(', ')}</p>
+    </Show>
+    <Show when={groups.size}>
+      <section class="series-predictions" aria-labelledby="predictions-heading">
+        <h2 id="predictions-heading" class="section-heading">Upcoming predictions</h2>
+        <For each={[...groups.values()]}>{(entries) =>
+          event := entries[0]
+          <section class="detail-card">
+            <h3>
+              <Show when={event.predictedEdition} fallback={<a href={event.href}>{humanEdition(event)}</a>}>
+                {humanEdition(event)}{event.editionKey.endsWith('-spring') ? ' · First half' : event.editionKey.endsWith('-fall') ? ' · Second half' : ''}
+              </Show>
+            </h3>
+            <dl class="details-list">
+              <For each={entries}>{(entry) =>
+                <div>
+                  <dt class="detail-label"><PredictedLabel entry={entry} /></dt>
+                  <dd><PredictedDate entry={entry} seriesHref={series.href} /></dd>
+                </div>
+              }</For>
+            </dl>
+          </section>
+        }</For>
+      </section>
     </Show>
     <section aria-labelledby="edition-list-heading" data-legacy-editions={JSON.stringify(legacyEditionAnchors(series))}>
       <h2 id="edition-list-heading" class="section-heading">Events</h2>

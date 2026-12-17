@@ -2,6 +2,7 @@
 import {For, Show} from 'solid-js'
 import {announcedTime, approximateDate, dateOf, deadlineLabel, topicLabel} from '../lib/format.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
+import PredictedDate, {PredictedLabel} from './PredictedDate.civet'
 import CalendarLink from './CalendarLink.civet'
 
 function DeadlineDate({at})
@@ -9,20 +10,29 @@ function DeadlineDate({at})
   label := announcedTime(at)
   date ? <CalendarLink date={date} dateLabel={approximateDate(at) ? label : undefined}>{label}</CalendarLink> : label
 
-export default function EditionDeadlines({deadlines})
+export default function EditionDeadlines({deadlines, predictions, seriesHref})
   now := useDeadlineClock()
   groups := new Map()
-  for deadline of deadlines
+  rows := [...deadlines, ...predictions.map((entry) => ({...entry.deadline, entry}))]
+  for deadline of rows
     deliverable := deadline.deliverable
     if !groups.has(deliverable)
       groups.set(deliverable, [])
     groups.get(deliverable).push(deadline)
-  groupedDeadlines := [...groups.values()].flat()
+  groupedDeadlines := [...groups.values()].flatMap (group) =>
+    if !group.some((d) => d.entry)
+      return group
+    group.sort((a, b) => (dateOf(a.at) ?? '9999').localeCompare(dateOf(b.at) ?? '9999'))
 
   <section class="detail-card" aria-label="Deadlines">
     <h2>Deadlines</h2>
     <dl class="details-list">
       <For each={groupedDeadlines}>{(deadline) =>
+        if deadline.entry
+          return <div>
+            <dt class="detail-label"><PredictedLabel entry={deadline.entry} /></dt>
+            <dd><PredictedDate entry={deadline.entry} seriesHref={seriesHref} /></dd>
+          </div>
         <div>
           <dt class="detail-label">{deadlineLabel(deadline, {includeDeadline: false})}
             <Show when={deadline.tracks?.length}><span>{deadline.tracks.map(topicLabel).join(', ')}</span></Show>

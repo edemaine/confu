@@ -1,0 +1,39 @@
+"civet solid"
+import {createUniqueId, For, Show} from 'solid-js'
+import {calendarDate, deadlineLabel, humanEdition, predictionDate} from '../lib/format.civet'
+
+export function predictionTitle(entry)
+  if entry.prediction.extensionDays
+    return entry.predictedEdition ? 'Predicted edition · Possible extension' : 'Possible extension'
+  entry.predictedEdition ? 'Predicted edition' : 'Predicted date'
+
+export default function PredictionInfo({entry, seriesHref, popoverId})
+  id := popoverId ?? `prediction-${createUniqueId()}`
+  {extensionDays, baseDate, spread, duration} := entry.prediction
+  sources := extensionDays ? entry.prediction.sources.slice(0, 3) : entry.prediction.sources
+  heading := predictionTitle(entry)
+  timing := predictionDate(entry, true)
+  event := humanEdition(entry)
+  kind := entry.deadline ? deadlineLabel(entry.deadline) : 'Conference'
+  evidence := sources.map((s) => extensionDays ? `${s.edition} (+${s.extensionDays} days)` : calendarDate(s.date)).join(', ')
+  summary := `${heading} · ${timing} · Based on ${evidence}`
+  <>
+    <button type="button" class="prediction-badge" attr:popovertarget={id} title={summary} aria-label={`${event} · ${kind} · ${heading}. Show prediction details`}>{heading}</button>
+    <div class="prediction-info" id={id} popover="auto" role="group" aria-label={`Prediction for ${event}`}>
+      <button type="button" class="control" attr:popovertarget={id} attr:popovertargetaction="hide" aria-label="Close prediction details">×</button>
+      <strong>{event} · {kind}</strong>
+      <p>{timing} · {heading}</p>
+      <Show when={entry.predictedEdition}><p>Confu has no announcement for this edition.</p></Show>
+      <Show when={extensionDays} fallback={
+        <p>Confu gives recent dates more weight and adjusts for recurring weekdays. Historical dates varied by {+spread.toFixed(1)} {+spread.toFixed(1) === 1 ? 'day' : 'days'} on average.</p>
+      }>
+        <p>The last three editions extended this deadline. The median extension would add {extensionDays} {extensionDays === 1 ? 'day' : 'days'} to {calendarDate(baseDate ?? entry.date)}. Plan for the original deadline.</p>
+      </Show>
+      <Show when={duration}><p>The latest recorded meeting lasted {duration} {duration === 1 ? 'day' : 'days'}.</p></Show>
+      <strong>Previous editions</strong>
+      <ul><For each={sources}>{(source) =>
+        <li><Show when={seriesHref} fallback={source.edition}><a href={`${seriesHref}${source.edition}/`}>{source.edition}</a></Show> · {calendarDate(source.date)}<Show when={extensionDays}> · +{source.extensionDays} days</Show></li>
+      }</For></ul>
+      <Show when={!seriesHref}><a href={entry.href}>Check {entry.predictedEdition ? 'series' : 'edition'} details</a></Show>
+    </div>
+  </>

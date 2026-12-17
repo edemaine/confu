@@ -22,6 +22,9 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm check:data
+      - run: pnpm test:predictions
       - run: pnpm check:format
       - run: pnpm build
+        if: github.event_name == 'pull_request'
+      - run: node scripts/check-feeds.mjs
         if: github.event_name == 'pull_request'

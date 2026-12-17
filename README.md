@@ -11,11 +11,15 @@ Confu is a rewrite of Erik Demaine’s List of Events. Read more [about Confu](h
 - **[Events](https://confu.org/events/)** lists series alphabetically. Open a series and choose a year for dates, venues, calls for papers, proceedings, committees, and plenary speakers where available. Series pages also show venue maps and plots of paper counts, acceptance rates, and registration counts when the data supports them.
 - The **[Topics guide](https://confu.org/topics/)** explains the topics in the **Topics** filter, with links to matching events and related arXiv categories.
 
+Timeline and Calendar show predictions by default. Dashed labels distinguish a **Predicted date** for a known event, a **Predicted edition** with no announcement in the catalog, and a **Possible extension**. On Timeline, a **?** after the date marks a prediction for a known edition and **??** marks a predicted edition. Select the question mark or the dashed label to see the dates behind the estimate. Use **Show predictions** to hide estimates. Predictions have no countdowns.
+
+Series pages group estimates under **Upcoming predictions**, separate from the Events list. On an edition page, look under **When** and **Deadlines** for missing dates that Confu can estimate. Select the dashed label to open links to the previous editions used for the estimate. Dates include the year because submissions can fall in the preceding year.
+
 The header on each series and edition page links to GitHub. **History** shows changes to the series data file, and hovering over it gives the date of the latest change. **Raw** opens the YAML file. **Edit** opens GitHub’s editor so you can propose a change in a pull request. **Report** opens an issue draft with the series or edition and a link to the page already filled in.
 
 The search box matches event acronyms (including former ones), titles, years, locations, and topics. Check **People** beneath the search box while typing to also search committee members and plenary speakers. This loads a separate index on demand. **Topics** filters events by subject. Search and filter settings can be shared by copying the URL.
 
-In Timeline or Calendar, open **iCalendar** to download the filtered dates as an `.ics` file. Use the [iCalendar subscriptions page](https://confu.org/ical/) to subscribe to all dates, conferences, or submission deadlines in your calendar app.
+In Timeline or Calendar, open **iCalendar** to download the filtered dates as an `.ics` file. Use the [iCalendar subscriptions page](https://confu.org/ical/) to subscribe to all announced dates, conferences, or submission deadlines in your calendar app. Add [Predictions only](https://confu.org/ical/feeds/predictions.ics) as a separate calendar to give estimates their own color. One-time downloads exclude predictions.
 
 ## Related sites
 
@@ -69,6 +73,17 @@ Preserve acronym capitalization, as in `EuroCG`. Every series acronym, edition a
 Run `pnpm format:data` to format the YAML with Prettier and `pnpm check:data` to validate it against the [schemas](data/schema/), check topic slugs against [data/topics.yaml](data/topics.yaml), check calendar IDs, and verify that physical locations can be mapped. If a venue fails location validation, update [data/location-coordinates.yaml](data/location-coordinates.yaml) or record an explicit exception as described in [DESIGN.md](DESIGN.md).
 
 The [CI workflow](.github/workflows/check.yml) checks data and formatting on pull requests and pushes to `main`. Pull requests also build the site. Publishing runs separately and depends on the Pages build.
+
+### Date predictions
+
+Run `pnpm --silent predictions` to inspect the next 18 months of estimates
+as JSON.
+Confu uses three regular edition years to infer a new meeting and two
+comparable observations to fill a missing date. It favors recent dates,
+accounts for recurring weekdays and suppresses highly variable estimates.
+See [Date predictions](DESIGN.md#date-predictions) for precision, recurring
+extensions, schedule overrides and cancellations. Run `pnpm test:predictions`
+for tests and `pnpm evaluate:predictions 2025` for the 2016–2025 backtest.
 
 ## Technology and layout
 

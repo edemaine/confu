@@ -1,3 +1,4 @@
+import {createPredictionIndex} from './predictions.mjs'
 import {createDateIndex, loadSeries} from './catalog-data.civet'
 import {parseCatalogYaml} from './catalog-yaml.civet'
 import {legacyEditionLabels} from './format.civet'
@@ -72,3 +73,11 @@ export archiveIndex := series.map (item) =>
   }
 
 export dateIndex := -> createDateIndex(series)
+export predictionIndex := (today?) -> createPredictionIndex(series, today, Date.now())
+
+// The series URL groups unannounced editions. Known editions have their
+// own URLs. Build the lookup once, outside the per-page rendering loop.
+let predictionsByHref
+export predictionsFor := (event) ->
+  predictionsByHref ??= Map.groupBy(predictionIndex(), (entry) => entry.href)
+  predictionsByHref.get(event.href) ?? []

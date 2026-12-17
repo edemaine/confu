@@ -1,0 +1,21 @@
+"civet solid"
+import {Show} from 'solid-js'
+import {deadlineLabel, topicLabel, predictionDate} from '../lib/format.civet'
+import CalendarLink from './CalendarLink.civet'
+import PredictionInfo from './PredictionInfo.civet'
+
+export function PredictedLabel({entry})
+  {deadline} := entry
+  label := deadline ? deadlineLabel(deadline, {includeDeadline: false}) : 'Conference'
+  <>
+    {label}
+    <Show when={deadline?.label}><span>{deadline.label}</span></Show>
+    <Show when={deadline?.tracks?.length}><span>{deadline.tracks.map(topicLabel).join(', ')}</span></Show>
+  </>
+
+export default function PredictedDate({entry, seriesHref})
+  label := predictionDate(entry, true)
+  <div class="predicted-date">
+    <CalendarLink date={entry.date} end={entry.ends} dateLabel={label}>{label}</CalendarLink>
+    <PredictionInfo entry={entry} seriesHref={seriesHref} />
+  </div>

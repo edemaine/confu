@@ -1,11 +1,12 @@
 "civet solid"
-import {batch, createEffect, createMemo, createSignal, For, onMount, Show, untrack} from 'solid-js'
-import {announcedClock, announcedTime, approximateDate, calendarMonth, compactDateSpan, dateSpan, deadlineLabel, exactTime, humanEdition, localClock, localDateKey, localTime, topicLabel} from '../lib/format.civet'
+import {batch, createEffect, createMemo, createSignal, createUniqueId, For, onMount, Show, untrack} from 'solid-js'
+import {announcedClock, announcedTime, approximateDate, calendarMonth, compactDateSpan, dateSpan, deadlineLabel, exactTime, humanEdition, localClock, localDateKey, localTime, topicLabel, predictionDate} from '../lib/format.civet'
 import {calendarLinkParams, calendarLinkState, monthBounds, overlaps} from '../lib/calendar.civet'
-import {dateHref, matchesTopics, query, queryFromParams, queryReady, selectedDateTypes, selectedTopics, showsDateType, updateUrl} from '../lib/filters.civet'
+import {dateHref, matchesTopics, query, queryFromParams, queryReady, selectedDateTypes, selectedTopics, showsDateType, showPredictions, updatePredictions, updateUrl} from '../lib/filters.civet'
 import {peopleMatchLabel, useEventSearch} from '../lib/search.civet'
 import {sitePath} from '../lib/site-path.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
+import PredictionInfo, {predictionTitle} from './PredictionInfo.civet'
 import MonthCalendar from './MonthCalendar.civet'
 import CalendarLink from './CalendarLink.civet'
 import DateTypePicker from './DateTypePicker.civet'
@@ -32,24 +33,33 @@ function AgendaList(props)
         <ul class="agenda-list">
           <For each={entries}>{(entry) =>
             {deadline} := entry
+            predictionId := entry.prediction && `prediction-${createUniqueId()}`
             approximate := approximateDate(deadline?.at)
-            dateLabel := approximate ? announcedTime(deadline.at) : undefined
+            dateLabel := entry.prediction ? predictionDate(entry) : approximate ? announcedTime(deadline.at, false) : undefined
             kind := deadline ? deadlineLabel(deadline, {includeDeadline: false}) : 'Conference'
-            metadata := deadline ? [deadline.tracks?.map(topicLabel).join(', '), announcedClock(deadline.at)] : [entry.location, entry.span?.label]
+            metadata := deadline ? [entry.prediction && deadline.label, deadline.tracks?.map(topicLabel).join(', '), announcedClock(deadline.at)] : [entry.location, entry.span?.label]
             details := metadata.filter(Boolean).join(' · ')
             localDeadline := exactTime(deadline?.at) && (localDateKey(new Date(deadline.at)) === entry.date ? localClock(deadline.at) : localTime(deadline.at))
-            <li class="agenda-row" data-agenda-key={JSON.stringify([entry.href, entry.date, entry.ends, entry.deadline?.milestone, entry.deadline?.deliverable, entry.deadline?.tracks, entry.span?.label])}>
-              <CalendarLink class="agenda-date" date={entry.date} end={entry.ends} dateLabel={dateLabel}>
-                <Show when={approximate} fallback={<time datetime={entry.date} aria-label={dateSpan({start: entry.date, end: entry.ends})}>{compactDateSpan(entry.date, entry.ends)}</time>}>
-                  {dateLabel}
+            <li class="agenda-row" classList={{predicted: !!entry.prediction}} data-agenda-key={entry.prediction ? entry.uid : JSON.stringify([entry.href, entry.date, entry.ends, entry.deadline?.milestone, entry.deadline?.deliverable, entry.deadline?.tracks, entry.span?.label])}>
+              <div class="agenda-date-cell">
+                <CalendarLink class="agenda-date" date={entry.date} end={entry.ends} dateLabel={approximate ? announcedTime(deadline.at) : dateLabel}>
+                  <Show when={dateLabel} fallback={<time datetime={entry.date} aria-label={dateSpan({start: entry.date, end: entry.ends})}>{compactDateSpan(entry.date, entry.ends)}</time>}>
+                    {dateLabel}
+                  </Show>
+                </CalendarLink>
+                <Show when={entry.prediction}>
+                  <button class="prediction-pill" type="button" attr:popovertarget={predictionId}
+                    title={predictionTitle(entry)} aria-label={`${humanEdition(entry)} · ${kind} · ${predictionTitle(entry)}. Show prediction details`}>
+                    {entry.predictedEdition ? '??' : '?'}
+                  </button>
                 </Show>
-              </CalendarLink>
+              </div>
               <a class="agenda-acronym" href={entry.href}>{humanEdition(entry)}</a>
               <strong class="agenda-kind">{kind}</strong>
               <div class="agenda-detail">
-                <div>{entry.title}</div>
-                <Show when={details || deadline && !approximate}>
-                  <div>{details}<Show when={props.mounted() && localDeadline}>{details ? ' · ' : ''}{localDeadline} your time</Show><Show when={props.mounted() && deadline}><i>{deadlineStatus(deadline.at, props.now())}</i></Show></div>
+                <div><Show when={entry.prediction}><PredictionInfo entry={entry} popoverId={predictionId} /></Show>{entry.title}</div>
+                <Show when={details || deadline && !approximate && !entry.prediction}>
+                  <div>{details}<Show when={props.mounted() && localDeadline}>{details ? ' · ' : ''}{localDeadline} your time</Show><Show when={props.mounted() && deadline && !entry.prediction}><i>{deadlineStatus(deadline.at, props.now())}</i></Show></div>
                 </Show>
                 <Show when={peopleMatchLabel(props.match(entry))}>{(label) => <div>{label()}</div>}</Show>
               </div>
@@ -80,6 +90,11 @@ export default function Agenda(props)
   today := createMemo(() => mounted() ? localDateKey(new Date(now())) : props.today)
   search := useEventSearch(mounted)
   searching := search.active
+  activePrediction := (entry) ->
+    {cutoff, baseDate, baseInstant} := entry.prediction
+    showPredictions() && entry.ends >= today() && (!cutoff || cutoff > today()) &&
+      (baseInstant != null ? baseInstant > now() : !baseDate || baseDate >= today())
+
   upcoming := (entry) ->
     at := entry.deadline?.at
     if approximateDate(at)
@@ -104,7 +119,8 @@ export default function Agenda(props)
       response := await fetch(sitePath('/dates.json'))
       if !response.ok
         throw new Error('Date index unavailable')
-      setHistory(await response.json())
+      all := await response.json()
+      setHistory([...all, ...props.entries.filter((entry) => entry.prediction)])
     catch
       setFailed(true)
     finally
@@ -127,7 +143,7 @@ export default function Agenda(props)
 
   matching := createMemo ->
     (history() ?? props.entries).filter (entry) =>
-      !mounted() || showsDateType(entry.deadline?.milestone ?? entry.kind) && matchesTopics(entry.topics) &&
+      !mounted() || (!entry.prediction || activePrediction(entry)) && showsDateType(entry.deadline?.milestone ?? entry.kind) && matchesTopics(entry.topics) &&
         search.match(entry) !== null
 
   future := createMemo(() => matching().filter(upcoming).sort(byDate))
@@ -197,7 +213,7 @@ export default function Agenda(props)
       setExtraPastMonths(0)
       setFutureLimit(pageSize)
   incomplete := createMemo(() => !history() && (loading() || needsHistory()))
-  exportEntries := -> props.calendar ? monthEntries() : [...pastResults(), ...future()]
+  exportEntries := -> (props.calendar ? monthEntries() : [...pastResults(), ...future()]).filter((entry) => !entry.prediction)
 
   function EntryCount(props)
     <span class="results-count" aria-live="polite" title={props.title}>
@@ -212,6 +228,9 @@ export default function Agenda(props)
       <Show when={failed() && incomplete()}>
         <button class="control" type="button" onClick={loadHistory}>Retry loading history</button>
       </Show>
+      <label class="prediction-toggle" title="Estimate missing dates from previous editions">
+        <input type="checkbox" checked={!mounted() || showPredictions()} onChange={(event) => updatePredictions(event.currentTarget.checked)} /> Show predictions
+      </label>
       <DateTypePicker types={props.dateTypes} mounted={mounted} />
       <CalendarActions entries={exportEntries} disabled={!mounted() || incomplete() || search.pending()} />
     </div>

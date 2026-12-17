@@ -4,6 +4,7 @@ import {dateSpan, formatPercentage, fraction, humanEdition, topicLabel} from '..
 import {isWithdrawalCount, overallReviewCounts} from '../lib/review-counts.civet'
 import {topicHref, topicName} from '../lib/topics.civet'
 import LocationLinks from './LocationLinks.civet'
+import PredictedDate from './PredictedDate.civet'
 import CalendarLink from './CalendarLink.civet'
 
 relationshipLabel := (link) ->
@@ -99,7 +100,7 @@ function ResourceLink({link})
     </Show>
   </div>
 
-export default function Edition({series, edition, relationships, children})
+export default function Edition({series, edition, relationships, meeting, children})
   committees := Object.entries(edition.committees ?? {})
   {submissions, videos, registrations} := edition.counts ?? {}
   registrationFees := edition.fees?.registration
@@ -120,9 +121,10 @@ export default function Edition({series, edition, relationships, children})
         </Show>
       </div>
       <dl class="overview-list">
-        <Show when={edition.dates.length}>
+        <Show when={edition.dates.length || meeting}>
           <dt class="detail-label">When</dt>
           <dd>
+            <Show when={meeting}><PredictedDate entry={meeting} seriesHref={series.href} /></Show>
             <For each={edition.dates}>{(span) =>
               <div><CalendarLink date={span.start} end={span.end}>{dateSpan(span)}</CalendarLink></div>
             }</For>

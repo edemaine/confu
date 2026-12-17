@@ -1,4 +1,4 @@
-import {dateIndex} from './catalog.civet'
+import {dateIndex, predictionIndex} from './catalog.civet'
 import {shiftMonth} from './calendar.civet'
 import {localDateKey} from './format.civet'
 import {serializeCalendar} from './ical.civet'
@@ -10,6 +10,7 @@ export function calendarFeedPaths()
   recent := entries.filter((entry) => entry.ends >= from)
   feed := (name, title, rows) => ({params: {feed: name}, props: {title, rows, stamp: +now}})
   [
+    feed('predictions', 'Predictions only', predictionIndex(localDateKey(now)))
     feed('all', 'All dates', recent)
     feed('conferences', 'Conferences', recent.filter((entry) => entry.kind === 'conferences'))
     feed('submissions', 'Submission deadlines', recent.filter((entry) =>

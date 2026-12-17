@@ -1,0 +1,15 @@
+import {createPredictionIndex} from '../src/lib/predictions.mjs'
+import {readdirSync, readFileSync} from 'node:fs'
+import {loadSeries} from '../src/lib/catalog-data.civet'
+import {parseCatalogYaml} from '../src/lib/catalog-yaml.civet'
+import {evaluate} from './prediction-report.mjs'
+
+files := readdirSync('data/series').filter((file) => file.endsWith('.yaml')).sort()
+records := Object.fromEntries(files.map (file) =>
+  [file, parseCatalogYaml(readFileSync(`data/series/${file}`, 'utf8'))]
+)
+series := loadSeries(records)
+if process.argv[2] === '--index'
+  console.log JSON.stringify(createPredictionIndex(series, process.argv[3]), null, 2)
+else
+  evaluate(series, Number(process.argv[2] ?? new Date().getUTCFullYear() - 1))

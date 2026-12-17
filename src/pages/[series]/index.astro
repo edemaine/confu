@@ -2,7 +2,7 @@
 import Event from '../../layouts/Event.astro';
 import LegacyRedirect from '../../layouts/LegacyRedirect.astro';
 import Series from '../../components/Series.civet';
-import { legacyRootPaths, series } from '../../lib/catalog.civet';
+import { legacyRootPaths, predictionsFor, series } from '../../lib/catalog.civet';
 
 export function getStaticPaths() {
   return [
@@ -15,8 +15,12 @@ export function getStaticPaths() {
 }
 
 const { item, edition, redirect } = Astro.props;
+const predictions = redirect ? [] : [
+  ...item.editions.flatMap(predictionsFor),
+  ...predictionsFor(item),
+].sort((a, b) => a.date.localeCompare(b.date));
 ---
 {redirect ? <LegacyRedirect href={edition?.href ?? item.href} item={item} edition={edition} /> : <Event series={item}>
-  <Series series={item} />
+  <Series series={item} predictions={predictions} />
   <script>import '../../lib/legacy-redirect.civet';</script>
 </Event>}

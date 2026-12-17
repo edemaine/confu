@@ -1,0 +1,461 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { nextEditions } from "../src/lib/recurrence.mjs";
+import { recentRun, selectModels, trial } from "./prediction-windows.mjs";
+import { uncertainty, fallbackTable } from "./prediction-uncertainty.mjs";
+import { createPredictionIndex } from "../src/lib/predictions.mjs";
+import Ajv from "ajv";
+import addFormats from "ajv-formats";
+import { parse } from "yaml";
+import { readFileSync } from "node:fs";
+import {
+  date,
+  shift,
+  estimates,
+  extensionDays,
+  milestones,
+} from "../src/lib/prediction-models.mjs";
+
+function history(years, months = ["04"]) {
+  return new Map(
+    years.map((y) => [
+      y,
+      months.map((m) => ({ dates: [{ start: y + "-" + m + "-01" }] })),
+    ]),
+  );
+}
+test("infer only the next regular cycle", () => {
+  assert.deepEqual(nextEditions(history([2020, 2022, 2024])), [
+    { frequency: "every 2 years", year: 2026, slot: 0 },
+  ]);
+  assert.deepEqual(nextEditions(history([2024, 2022, 2023])), [
+    { frequency: "every year", year: 2025, slot: 0 },
+  ]);
+  for (const years of [
+    [],
+    [2024],
+    [2022, 2024],
+    [2023, 2024],
+    [2021, 2022, 2024],
+  ])
+    assert.deepEqual(nextEditions(history(years)), []);
+});
+test("separate twice-yearly seasons and reject adjacent meetings", () => {
+  const years = [2022, 2023, 2024];
+  assert.deepEqual(
+    nextEditions(history(years, ["09", "03"])),
+    [0, 1].map((slot) => ({ frequency: "2 times a year", year: 2025, slot })),
+  );
+  assert.deepEqual(nextEditions(history(years, ["06", "07"])), []);
+});
+test("preserve local day, leap day boundary and previous-year submissions", () => {
+  assert.equal(shift(date("2024-02-29"), 1), date("2025-02-28"));
+  assert.equal(shift(date("2025-12-02T23:59:00-12:00"), 1), date("2026-12-02"));
+});
+test("move the weighted estimate to a recurring Monday", () => {
+  const days = ["2024-06-03", "2023-06-05", "2022-06-06"].map((s, i) => ({
+    actual: date(s),
+    projected: shift(date(s), i + 1),
+  }));
+  assert.equal(estimates(days).weekday, date("2025-06-02"));
+});
+test("score original and cumulative extension separately", () => {
+  const d = {
+    milestone: "submission",
+    at: "2025-05-15",
+    previous: ["2025-05-08", "2025-05-01"].map((at) => ({
+      at,
+      reason: "extended",
+    })),
+  };
+  const read = (...deadlines) =>
+    milestones({ dates: [], deadlines }).get("paper");
+  assert.deepEqual(read(d, { ...d, tracks: ["other"] }), {
+    at: date("2025-05-01"),
+    extension: 14,
+  });
+  assert.equal(read(d, d), undefined);
+  assert.equal(
+    read({ ...d, previous: [{ at: "2025-05-01", reason: "rescheduled" }] }),
+    undefined,
+  );
+  assert.equal(extensionDays([7, 0, 9]), 8);
+  assert.equal(extensionDays([7, 0, 0]), undefined);
+});
+
+test("select only on earlier years and separate series from milestones", () => {
+  const row = (year, kind, previous, alternative) => ({
+    year,
+    kind,
+    slot: 0,
+    id: "A",
+    errors: { previous, alternative },
+  });
+  const a = row(2019, "paper", 0, 3);
+  const b = row(2019, "conference", 100, 0);
+  const c = row(2020, "paper", 100, 0);
+  selectModels([c, b, a]);
+  assert.equal(a.choices.series, "previous");
+  assert.equal(c.choices.series, "alternative");
+  assert.equal(c.choices.entry, "previous");
+});
+test("cap history by cycles and preserve targets across missing years", () => {
+  const cycles = Array.from({ length: 10 }, (_, i) =>
+    i === 0
+      ? undefined
+      : {
+          year: 2024 - i,
+          values: new Map([["paper", { at: date(2024 - i + "-04-10") }]]),
+        },
+  );
+  const t = trial("A", 0, 2025, "paper", date("2025-04-10"), cycles);
+  assert.equal(t.complete, false);
+  assert.equal(t.errors.previous, 0);
+  assert.equal(t.errors.weighted10, 0);
+});
+
+test("calibration excludes the entire target year and keeps tied scores together", () => {
+  const row = (id, year, error) => ({
+    id,
+    year,
+    slot: 0,
+    spread: 4,
+    errors: { weekday3: error },
+  });
+  const [a, b] = uncertainty(
+    [
+      row("A", 2020, 90),
+      row("B", 2020, 0),
+      row("A", 2019, -7),
+      row("B", 2019, 21),
+    ],
+    "weekday3",
+    2020,
+  );
+  assert.equal(a.past, 7);
+  assert.equal(b.past, 21);
+  assert.equal(a.rank.spread, 0.5);
+  assert.equal(a.probability, 0.5);
+  assert.equal(b.radius, 21);
+});
+test("spread caps historical outliers and is independent of the held-out date", () => {
+  const cycles = [0, 0, 120].map((delta, i) => ({
+    year: 2023 - i,
+    values: new Map([["paper", { at: date(2023 - i + "-05-01") + delta }]]),
+  }));
+  for (const actual of [0, 100])
+    assert.equal(trial("A", 0, 2024, "paper", actual, cycles).spread, 20);
+});
+
+function meeting(year, extra = {}) {
+  return {
+    year: String(year),
+    key: String(year),
+    href: "/X/" + year + "/",
+    dates: [{ start: year + "-06-10", end: year + "-06-12" }],
+    deadlines: [{ milestone: "submission", at: year - 1 + "-12-10" }],
+    ...extra,
+  };
+}
+const regular = () => [meeting(2024), meeting(2025), meeting(2026)];
+function predict(editions, predictions, today = "2026-11-01") {
+  return createPredictionIndex(
+    [{ id: "X", acronym: "X", href: "/X/", editions, predictions }],
+    today,
+  );
+}
+test("new editions use real history, last duration and an inclusive 18-month horizon", () => {
+  const editions = regular();
+  editions[2].dates[0].end = "2026-06-13";
+  const snapshot = structuredClone(editions);
+  const entries = predict(editions);
+  assert.deepEqual(
+    entries.map((e) => e.date),
+    ["2026-12-10", "2027-06-10", "2027-12-10"],
+  );
+  assert.equal(entries[1].ends, "2027-06-13");
+  assert.ok(
+    entries.every(
+      (e) =>
+        e.predictedEdition &&
+        e.href === "/X/" &&
+        e.prediction.sources.every((s) => Number(s.edition) <= 2026),
+    ),
+  );
+  assert.deepEqual(editions, snapshot);
+  assert.equal(
+    predict(editions, undefined, "2026-12-10").at(-1).date,
+    "2028-06-10",
+  );
+  assert.throws(() => predict(editions, undefined, "2026-02-30"));
+});
+test("two observations can fill a known edition without inferring another", () => {
+  const past = [meeting(2022), meeting(2026)];
+  assert.deepEqual(predict(past), []);
+  const next = meeting(2027, { deadlines: [], location: "Paris" });
+  const [entry] = predict([...past, next]);
+  assert.equal(entry.location, "Paris");
+  assert.equal(entry.predictedEdition, false);
+  assert.equal(entry.href, "/X/2027/");
+  assert.equal(entry.deadline.at, "2026-12-10");
+  for (const d of [
+    { status: "postponed" },
+    { status: "tentative", at: "2026-12-20" },
+    { at: { month: "2026-12" } },
+  ]) {
+    next.deadlines = [{ milestone: "submission", ...d }];
+    assert.deepEqual(predict([...past, next]), []);
+  }
+});
+test("skip, cancellation, exclusion, frequency and disabled overrides", () => {
+  assert.deepEqual(predict(regular(), false), []);
+  assert.deepEqual(
+    predict(regular().slice(1), { frequency: "every 2 years" }).map(
+      (e) => e.year,
+    ),
+    [2028],
+  );
+  assert.deepEqual(
+    predict([meeting(2021), meeting(2024)], { frequency: "every 3 years" }).map(
+      (e) => e.year,
+    ),
+    [2027, 2027],
+  );
+  for (const options of [
+    { status: "canceled" },
+    { predictions: false },
+    { predictions: { exclude: ["submission", "conference"] } },
+  ]) {
+    const next = meeting(2027, { ...options, deadlines: [], dates: [] });
+    assert.deepEqual(
+      predict([...regular(), next]).map((e) => e.year),
+      [2028],
+    );
+  }
+  assert.deepEqual(
+    predict(regular(), { skip: [2027] }).map((e) => e.year),
+    [2028],
+  );
+  assert.deepEqual(predict(regular(), undefined, "2030-01-01"), []);
+});
+test("possible extensions require all three and respect an announced original", () => {
+  const past = regular();
+  for (const e of past) {
+    const d = e.deadlines[0];
+    d.previous = [{ at: d.at, reason: "extended" }];
+    d.at = e.year - 1 + "-12-17";
+  }
+  const first = predict(past).filter((e) => e.year === 2027 && e.deadline);
+  assert.deepEqual(
+    first.map((e) => e.date),
+    ["2026-12-10", "2026-12-17"],
+  );
+  assert.equal(first[1].prediction.extensionDays, 7);
+  const target = meeting(2027);
+  target.deadlines[0].at = "2026-12-11";
+  const forTarget = () =>
+    predict([...past, target]).filter((e) => e.year === 2027);
+  assert.deepEqual(
+    forTarget().map((e) => e.date),
+    ["2026-12-18"],
+  );
+  target.predictions = { exclude: ["extension"] };
+  assert.deepEqual(forTarget(), []);
+  delete target.predictions;
+  delete past[0].deadlines[0].previous;
+  assert.deepEqual(forTarget(), []);
+});
+test("separate two seasons, including a partially announced year", () => {
+  const past = regular().flatMap((e) => [
+    e,
+    meeting(e.year, {
+      key: e.key + "-fall",
+      dates: [{ start: e.year + "-11-10" }],
+      deadlines: [],
+    }),
+  ]);
+  const entries = predict([...past, meeting(2027)]);
+  assert.deepEqual(
+    entries.filter((e) => e.year === 2027).map((e) => e.date),
+    ["2027-11-10"],
+  );
+});
+test("track matching preserves a missing track and suppresses duplicate rounds", () => {
+  const past = regular();
+  for (const e of past) {
+    const d = e.deadlines[0];
+    e.deadlines = ["A", "B", "C", "C"].map((track) => ({ ...d, track }));
+  }
+  const target = meeting(2027);
+  target.deadlines[0].tracks = ["A"];
+  const rows = predict([...past, target]).filter((e) => e.year === 2027);
+  assert.deepEqual(
+    rows.map((e) => e.deadline.tracks),
+    [["B"]],
+  );
+});
+test("precision depends on spread, and very variable dates are suppressed", () => {
+  for (const [delta, precision] of [
+    [0, "day"],
+    [12, "part"],
+    [24, "month"],
+    [50, undefined],
+  ]) {
+    const past = regular();
+    past[0].dates[0].start = new Date(
+      Date.parse("2024-06-10") - delta * 86400000,
+    )
+      .toISOString()
+      .slice(0, 10);
+    assert.equal(
+      predict(past).find((e) => e.span)?.prediction.precision,
+      precision,
+    );
+  }
+});
+
+test("catalog schema validates schedule, cancellation and exclusion overrides", () => {
+  const ajv = new Ajv({ strict: true });
+  addFormats(ajv);
+  const validate = ajv.compile(
+    parse(readFileSync("data/schema/series.yaml", "utf8")),
+  );
+  const record = {
+    id: "X",
+    title: "Example",
+    acronym: "X",
+    editions: {
+      2027: { status: "canceled" },
+      2028: { predictions: { exclude: ["conference", "extension"] } },
+    },
+  };
+  for (const frequency of [
+    "every year",
+    "every 2 years",
+    "every 10 years",
+    "2 times a year",
+  ]) {
+    assert.ok(
+      validate({ ...record, predictions: { frequency, skip: [2030] } }),
+      ajv.errorsText(validate.errors),
+    );
+  }
+  for (const predictions of [
+    true,
+    { frequency: "every 0 years" },
+    { skip: [2028, 2028] },
+    { skip: ["2028"] },
+    { unknown: 1 },
+  ]) {
+    assert.equal(validate({ ...record, predictions }), false);
+  }
+  record.editions[2028].predictions.exclude = ["typo"];
+  assert.equal(validate(record), false);
+});
+
+test("erratic extensions do not inherit the precision of a known deadline", () => {
+  const past = regular();
+  for (const e of past) {
+    const d = e.deadlines[0];
+    d.previous = [{ at: d.at, reason: "extended" }];
+    d.at = e.year === "2025" ? "2025-02-18" : e.year - 1 + "-12-17";
+  }
+  const rows = predict([...past, meeting(2027)]);
+  assert.ok(!rows.some((e) => e.year === 2027));
+});
+
+test("stop after a missed meeting, but allow explicit gaps", () => {
+  const past = regular();
+  assert.deepEqual(predict(past, undefined, "2027-06-11"), []);
+  assert.deepEqual(
+    predict(past, { frequency: "every year" }, "2027-06-11"),
+    [],
+  );
+  assert.ok(
+    predict(past, { skip: [2027] }, "2027-06-11").some((e) => e.year === 2028),
+  );
+  assert.ok(
+    predict(
+      [...past, meeting(2027, { status: "canceled" })],
+      undefined,
+      "2027-06-11",
+    ).some((e) => e.year === 2028),
+  );
+});
+test("hide deadlines at 30 days and reserve later milestones for known editions", () => {
+  const past = regular();
+  for (const e of past) {
+    e.deadlines.push(
+      { milestone: "notification", at: e.year + "-02-01" },
+      { milestone: "camera-ready", at: e.year + "-04-01" },
+    );
+  }
+  const milestonesFor = (editions, today) =>
+    predict(editions, undefined, today)
+      .filter((e) => e.year === 2027 && e.deadline)
+      .map((e) => e.deadline.milestone);
+  assert.deepEqual(milestonesFor(past, "2026-11-09"), ["submission"]);
+  assert.deepEqual(milestonesFor(past, "2026-11-10"), []);
+  assert.deepEqual(
+    milestonesFor([...past, meeting(2027, { deadlines: [] })], "2026-11-10"),
+    ["notification", "camera-ready"],
+  );
+});
+test("even a long possible extension expires at the original instant", () => {
+  const past = regular();
+  for (const e of past) {
+    const d = e.deadlines[0];
+    d.previous = [{ at: d.at, reason: "extended" }];
+    d.at = e.year + "-01-20";
+  }
+  const target = meeting(2027);
+  const at = "2026-12-10T23:59:00-12:00";
+  target.deadlines[0].at = at;
+  const hasExtension = (ms) =>
+    createPredictionIndex(
+      [{ id: "X", editions: [...past, target] }],
+      "2026-12-11",
+      ms,
+    ).some((e) => e.year === 2027 && e.prediction.extensionDays);
+  assert.ok(hasExtension(Date.parse(at) - 1));
+  assert.ok(!hasExtension(Date.parse(at)));
+  assert.ok(
+    !predict(past, undefined, "2026-11-10").some(
+      (e) => e.year === 2027 && e.prediction.extensionDays,
+    ),
+  );
+});
+
+test("three-cycle fallback detects a shift and scores the actual month boundary", () => {
+  const cycles = ["02-27", "03-05", "04-01", "06-30", "06-30"].map((md, i) => ({
+    year: 2026 - i,
+    values: new Map([["paper", { at: date(2026 - i + "-" + md) }]]),
+  }));
+  const row = trial("X", 0, 2027, "paper", date("2027-02-28"), cycles);
+  assert.ok(row.spread > 12);
+  assert.equal(row.recentSpread, 11);
+  assert.equal(row.shifted, true);
+  const table = fallbackTable([row], "weekday3");
+  assert.equal(table["three observations"].within14, "100.0");
+  assert.equal(table["three observations"].rightMonth, "0.0");
+  cycles[2] = undefined;
+  const sparse = trial("X", 0, 2027, "paper", date("2027-02-28"), cycles);
+  assert.equal(sparse.shifted, false);
+  assert.equal(
+    fallbackTable([sparse], "weekday3")["three observations"],
+    undefined,
+  );
+});
+
+test("select the longest complete recent run before seeing the target", () => {
+  const run = (...days) =>
+    recentRun(
+      days.map((projected) => (projected == null ? undefined : { projected })),
+    );
+  assert.equal(run(0, 24, 80, 80, 80), 2);
+  assert.equal(run(0, 25, 0, 80, 80), 3);
+  assert.equal(run(0, 90, 90, 90, 90), 5);
+  assert.equal(run(0, 90, 90, 90, 120), 1);
+  assert.equal(run(0, 1, null, 2, 3), 2);
+  assert.equal(run(null, 1, 2, 3), 0);
+});

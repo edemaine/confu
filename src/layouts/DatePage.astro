@@ -1,7 +1,7 @@
 ---
 import Site from './Site.astro';
 import Agenda from '../components/Agenda.civet';
-import { dateIndex } from '../lib/catalog.civet';
+import { dateIndex, predictionIndex } from '../lib/catalog.civet';
 import { calendarYearRange, shiftMonth } from '../lib/calendar.civet';
 import { localDateKey } from '../lib/format.civet';
 
@@ -9,7 +9,7 @@ const { calendar = false } = Astro.props;
 const now = new Date();
 const today = localDateKey(now);
 const from = shiftMonth(today.slice(0, 7), -1) + '-01';
-const index = dateIndex();
+const index = [...dateIndex(), ...predictionIndex(today)];
 const recentEntries = index.filter(entry => entry.ends >= from);
 const dateTypes = [...new Set(index.map(entry => entry.deadline?.milestone ?? entry.kind))];
 const { firstYear, lastYear } = calendarYearRange(index, today);

@@ -1,3 +1,4 @@
+import {createPredictionIndex} from '../src/lib/predictions.mjs'
 import {readdirSync, readFileSync} from 'node:fs'
 import Ajv from 'ajv'
 import addFormats from 'ajv-formats'
@@ -62,6 +63,8 @@ main := ->
   editions := series.flatMap((item) => item.editions)
   validateLocations(editions, makeLocationLookup(coordinates))
   createDateIndex(series)
+  predictions := createPredictionIndex(series)
+  console.log(`Checked ${predictions.length} predicted dates.`)
   console.log(`Checked ${series.length} series and ${editions.length} editions.`)
 
 try

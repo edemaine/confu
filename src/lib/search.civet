@@ -56,9 +56,10 @@ export function useEventSearch(mounted)
     // Multiple date rows can refer to the same edition.
     matches := new Map()
     (edition, series) =>
-      if !matches.has(edition.href)
-        matches.set(edition.href, matchEdition(years, words, edition, series, people?.[edition.href]))
-      matches.get(edition.href)
+      key := edition.predictedEdition ? JSON.stringify([edition.href, edition.editionKey]) : edition.href
+      if !matches.has(key)
+        matches.set(key, matchEdition(years, words, edition, series, people?.[edition.href]))
+      matches.get(key)
   {
     active
     match: (edition, series?) => matcher()(edition, series)

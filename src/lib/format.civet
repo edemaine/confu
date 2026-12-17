@@ -11,12 +11,13 @@ export fraction := (count, total) -> total > 0 && count != null && count >= 0 &&
 utcDate := (date) -> new Date(date + 'T00:00:00Z')
 calendar := new Intl.DateTimeFormat('en', {dateStyle: 'medium', timeZone: 'UTC'})
 shortDate := new Intl.DateTimeFormat('en', {month: 'short', day: 'numeric', timeZone: 'UTC'})
+monthName := new Intl.DateTimeFormat('en', {month: 'long', timeZone: 'UTC'})
 month := new Intl.DateTimeFormat('en', {month: 'long', year: 'numeric', timeZone: 'UTC'})
 local := new Intl.DateTimeFormat('en', {dateStyle: 'medium', timeStyle: 'short'})
 clock := new Intl.DateTimeFormat('en', {timeStyle: 'short'})
 
 export calendarDate := (date) -> calendar.format(utcDate(date))
-export calendarMonth := (date) -> month.format(utcDate(date))
+export calendarMonth := (date, includeYear = true) -> (includeYear ? month : monthName).format(utcDate(date))
 
 formatDateRange := (format, start, end) ->
   range := format.formatRange(utcDate(start), utcDate(end))
@@ -30,6 +31,16 @@ export compactDateSpan := (start, end) ->
   if start.slice(0, 4) !== end.slice(0, 4)
     return dateSpan({start, end})
   start === end ? shortDate.format(utcDate(start)) : formatDateRange(shortDate, start, end)
+
+export function predictionDate(entry, includeYear = false)
+  {date, ends, prediction} := entry
+  if prediction.precision === 'day'
+    return `Around ${includeYear ? dateSpan({start: date, end: ends}) : compactDateSpan(date, ends)}`
+  month := calendarMonth(date, includeYear)
+  if prediction.precision === 'month'
+    return month
+  day := +date.slice(-2)
+  day <= 10 ? `Early ${month}` : day <= 20 ? `Mid-${month}` : `Late ${month}`
 
 export approximateDate := (at) -> typeof at === 'object' && !!at?.month
 
@@ -58,11 +69,11 @@ export announcedClock := (at) ->
   zone := offset === '-12:00' ? 'AoE' : offset === 'Z' ? 'UTC' : `UTC${offset}`
   `${time} ${zone}`
 
-export announcedTime := (at) ->
+export announcedTime := (at, includeYear = true) ->
   if !at
     return 'Date pending'
   if approximateDate(at)
-    label := calendarMonth(at.month + '-01')
+    label := calendarMonth(at.month + '-01', includeYear)
     if at.part === 'mid'
       return `Mid-${label}`
     return at.part ? `${topicLabel(at.part)} ${label}` : label

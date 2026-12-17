@@ -6,4 +6,5 @@ export default function CalendarSubscriptions()
     <a href={sitePath('/ical/feeds/all.ics')}>All dates</a>
     <a href={sitePath('/ical/feeds/conferences.ics')}>Conferences</a>
     <a href={sitePath('/ical/feeds/submissions.ics')}>Submission deadlines</a>
+    <a class="prediction-feed" href={sitePath('/ical/feeds/predictions.ics')}>Predictions only</a>
   </div>

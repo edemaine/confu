@@ -10,6 +10,7 @@
   --muted: #c5b9d3
   --line: #40344e
   --accent: #c9abff
+  --prediction: #ffbb89
   --calendar-submission: #f3e65b
   --plot-submitted: #5eead4
   --plot-yellow: #f3e65b
@@ -29,6 +30,7 @@
   --muted: #625b72
   --line: #ddd8ea
   --accent: #6137b3
+  --prediction: #914000
   --calendar-submission: #766200
   --plot-submitted: #006c67
   --plot-yellow: #766200
@@ -364,6 +366,11 @@ main
   display: grid
   gap: .2rem
 
+.calendar-subscriptions .prediction-feed
+  border-top: 1px dashed var(--line)
+  padding-top: .2rem
+  color: var(--prediction)
+
 .calendar-subscription-options
   display: grid
   gap: .2rem
@@ -475,11 +482,17 @@ main
   background: var(--surface)
 
 .agenda-month > h2
+  position: sticky
+  top: 0
+  z-index: 1
   padding: .3rem .5rem
   border-bottom: 1px solid var(--line)
   background: var(--soft)
   font-size: .94rem
   text-transform: uppercase
+
+.agenda-row :focus-visible
+  scroll-margin-top: 2.5rem
 
 .agenda-month + .agenda-month
   border-top: 1px solid var(--line)
@@ -633,12 +646,12 @@ main
     background: var(--soft)
 
 .agenda-row
-  grid-template-columns: clamp(7rem, 12%, 9rem) clamp(6.5rem, 12%, 9rem) clamp(9rem, 19%, 14rem) minmax(0, 1fr)
+  grid-template-columns: clamp(8rem, 15%, 10.5rem) clamp(6.5rem, 12%, 9rem) clamp(9rem, 19%, 14rem) minmax(0, 1fr)
 
   &:nth-child(even):not(:hover)
     background: color-mix(in srgb, var(--surface), var(--background) 70%)
 
-.agenda-date
+.agenda-date-cell
   justify-self: start
   font-variant-numeric: tabular-nums
 
@@ -664,6 +677,113 @@ main
 .agenda-kind
   font-size: .9rem
   font-weight: 650
+
+.prediction-toggle
+  display: inline-flex
+  align-items: center
+  gap: .3rem
+  cursor: pointer
+  font-size: .88rem
+  accent-color: var(--prediction)
+
+.agenda-row.predicted .agenda-date
+  color: var(--prediction)
+
+.prediction-pill
+  display: inline-flex
+  align-items: center
+  justify-content: center
+  vertical-align: .07em
+  min-width: 1.55em
+  height: 1.55em
+  margin-inline-start: .3rem
+  padding: 0 .38em
+  border-radius: 999px
+  border: 1px solid color-mix(in srgb, var(--prediction) 55%, transparent)
+  color: var(--prediction)
+  background: color-mix(in srgb, var(--prediction) 14%, var(--surface))
+  font: inherit
+  font-size: .8rem
+  font-weight: 750
+  line-height: 1
+  cursor: pointer
+
+  &:hover, &:focus-visible
+    color: var(--surface)
+    background: var(--prediction)
+
+.agenda-detail .prediction-badge
+  display: inline-block
+  margin: 0 .38rem 0 0
+  font-size: .78rem
+
+.calendar-entry.predicted
+  --calendar-entry-accent: var(--prediction)
+  border: 1px dashed var(--prediction)
+
+  &:hover
+    text-decoration: none
+
+  > a
+    display: block
+    color: inherit
+    text-decoration: none
+
+    &:hover
+      text-decoration: underline
+
+  small
+    display: block
+    font-size: .95em
+
+.prediction-badge
+  display: block
+  max-width: 100%
+  margin-block-start: .15rem
+  padding: .08rem .25rem
+  background: color-mix(in srgb, var(--surface), var(--prediction) 9%)
+  color: var(--prediction)
+  border: 1px dashed currentColor
+  border-radius: .25rem
+  font: inherit
+  font-weight: 600
+  font-size: .85em
+  text-align: start
+  cursor: pointer
+  overflow-wrap: anywhere
+
+  &:hover, &:focus-visible
+    text-decoration: underline
+
+.prediction-info
+  box-sizing: border-box
+  width: min(24rem, 92vw)
+  max-height: 85dvh
+  overflow: auto
+  margin: auto
+  padding: 1rem
+  background: var(--surface)
+  color: var(--ink)
+  border: 1px solid var(--prediction)
+  border-radius: .5rem
+  font-size: .92rem
+  font-weight: 400
+  line-height: 1.45
+  text-align: start
+  box-shadow: 0 .5rem 2rem #0003
+
+  &::backdrop
+    background: #17132155
+
+  .control
+    float: right
+    margin-inline-start: .5rem
+
+  p, ul
+    margin-block: .6rem
+
+  ul
+    padding-inline-start: 1.25rem
 
 .empty-state
   padding: .65rem .55rem
@@ -701,6 +821,31 @@ main
 
 .series-row
   grid-template-columns: 1.6fr 1fr
+
+.series-predictions
+  margin-bottom: 1rem
+
+  .detail-card
+    margin-bottom: .45rem
+    border-inline-start: 3px dashed var(--prediction)
+
+  h3
+    margin: 0 0 .3rem
+    font-size: 1rem
+    color: var(--prediction)
+
+.predicted-date
+  display: flex
+  flex-wrap: wrap
+  align-items: baseline
+  gap: .1rem .45rem
+  overflow-wrap: anywhere
+
+  .calendar-link
+    color: var(--prediction)
+
+  .prediction-badge
+    margin: 0
 
 .event-heading
   display: flex
@@ -1276,7 +1421,7 @@ thead
     &:not(.calendar-span) span
       display: block
 
-  .agenda-date
+  .agenda-date-cell
     grid-row: span 2
 
   .agenda-detail

@@ -7,12 +7,14 @@ import {canonicalTopic} from './topics.civet'
 [queryReady, setQueryReady] := createSignal(false)
 [searchPeople, setSearchPeople] := createSignal(false)
 [selectedDateTypes, setSelectedDateTypes] := createSignal(null)
-export {query, queryReady, searchPeople, selectedDateTypes, selectedTopics}
+[showPredictions, setShowPredictions] := createSignal(true)
+export {showPredictions, query, queryReady, searchPeople, selectedDateTypes, selectedTopics}
 
 export queryFromParams := (params) -> params.get('q') ?? params.get('keywords') ?? ''
 
 export function readFilters(knownTopics)
   params := new URLSearchParams(location.search)
+  setShowPredictions(params.get('predictions') !== '0')
   view := params.get('view')
   setSelectedDateTypes(view === null || view === 'all' ? null : view.split(',').filter(Boolean))
   value := queryFromParams(params)
@@ -41,6 +43,10 @@ export function updateSearchPeople(checked)
   setSearchPeople(checked)
   updateUrl({people: checked && query().trim() ? '1' : null})
 
+export function updatePredictions(checked)
+  setShowPredictions(checked)
+  updateUrl({predictions: checked ? null : '0'})
+
 export function updateDateTypes(types)
   setSelectedDateTypes(types)
   updateUrl({view: types?.join(',') ?? null, when: null})
@@ -66,7 +72,12 @@ export function filteredHref(href, values = {})
 
 export function dateHref(href, values = {})
   selected := selectedDateTypes()
-  filteredHref(href, selected === null ? values : {...values, view: selected.join(',')})
+  params := {...values}
+  if selected !== null
+    params.view = selected.join(',')
+  if !showPredictions()
+    params.predictions = '0'
+  filteredHref(href, params)
 
 export function matchesTopics(tags)
   selected := selectedTopics()

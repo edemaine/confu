@@ -1,4 +1,4 @@
-import {announcedTime, approximateDate, deadlineLabel, exactTime, humanEdition, topicLabel} from './format.civet'
+import {announcedTime, approximateDate, deadlineLabel, exactTime, humanEdition, predictionDate, topicLabel} from './format.civet'
 
 calendarOrigin := import.meta.env.SITE
 
@@ -21,21 +21,42 @@ calendarDate := (date) -> date.replaceAll('-', '')
 timestamp := (date) -> date.toISOString().replace(/[-:]|\.\d{3}/g, '')
 nextDay := (date) -> new Date(Date.parse(date + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10)
 
+predictionDescription := (entry) ->
+  {sources, extensionDays, baseDate} := entry.prediction
+  history := if extensionDays
+    sources.slice(0, 3).map((s) => `${s.edition} (+${s.extensionDays} days)`)
+  else
+    sources.map((s) => announcedTime(s.date))
+  [
+    entry.title
+    entry.predictedEdition && 'Confu has no announcement for this edition.'
+    `Estimated timing · ${predictionDate(entry, true)}`
+    extensionDays && `Possible extension of ${extensionDays} days. Plan for the original deadline (${announcedTime(baseDate)}).`
+    `Based on previous editions · ${history.join(', ')}`
+    'Check the official dates before making plans.'
+  ].filter(Boolean).join('\n')
+
 export serializeCalendar := (entries, name, now = new Date()) ->
   stamp := timestamp(now)
   lines := ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//confu//Conference Calendar//EN', 'CALSCALE:GREGORIAN', `X-WR-CALNAME:${escapeText(name)}`]
   for entry of entries
-    {deadline, span} := entry
-    label := deadline ? deadlineLabel(deadline) : span.label
+    {deadline, span, prediction} := entry
+    label := deadline ? deadlineLabel(deadline) : span.label ?? (prediction ? 'Conference' : undefined)
     tracks := deadline?.tracks?.map(topicLabel).join(', ')
     summary := [humanEdition(entry), label, deadline?.label, tracks].filter(Boolean).join(' · ')
-    description := [entry.title, deadline && announcedTime(deadline.at)].filter(Boolean).join('\n')
+    prefix := if prediction
+      prediction.extensionDays ? '[Possible extension] ' : '[Predicted] '
+    else
+      approximateDate(deadline?.at) ? '≈ ' : ''
+    description := prediction ? predictionDescription(entry) : [entry.title, deadline && announcedTime(deadline.at)].filter(Boolean).join('\n')
     lines.push('BEGIN:VEVENT', `UID:${entry.uid}`, `DTSTAMP:${stamp}`)
+    if prediction
+      lines.push('STATUS:TENTATIVE')
     if exactTime(deadline?.at)
       lines.push(`DTSTART:${timestamp(new Date(deadline.at))}`)
     else
       lines.push(`DTSTART;VALUE=DATE:${calendarDate(entry.date)}`, `DTEND;VALUE=DATE:${calendarDate(nextDay(entry.ends))}`)
-    lines.push(`SUMMARY:${approximateDate(deadline?.at) ? '≈ ' : ''}${escapeText(summary)}`, `DESCRIPTION:${escapeText(description)}`, `URL:${new URL(entry.href, calendarOrigin).href}`)
+    lines.push(`SUMMARY:${prefix}${escapeText(summary)}`, `DESCRIPTION:${escapeText(description)}`, `URL:${new URL(entry.href, calendarOrigin).href}`)
     if !deadline && entry.location
       lines.push(`LOCATION:${escapeText(entry.location)}`)
     lines.push('TRANSP:TRANSPARENT', 'END:VEVENT')

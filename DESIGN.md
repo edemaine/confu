@@ -159,9 +159,18 @@ GitHub's per-file commit history serves as the public record of changes. **Histo
 
 Build on approved changes and on a daily GitHub Actions schedule. Put some extra date coverage in the upcoming index and have the browser apply the actual time cutoff. Scheduled GitHub Actions runs can be delayed, and GitHub can disable schedules for public repositories after 60 days of inactivity. [GitHub Actions scheduling](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
-**Download .ics** exports the selected Calendar month or the Timeline results as a one-time import, applying the active filters. **Subscribe** gives a stable URL that a calendar app can fetch repeatedly. The static build publishes three feeds at `/ical/` for all dates, conferences, and submission deadlines (including submission registration). Each feed includes the last 12 months and all future dates.
+**Download .ics** exports the selected Calendar month or the Timeline results as a one-time import, applying the active filters. **Subscribe** gives a stable URL that a calendar app can fetch repeatedly. The static build publishes three announced-date feeds at `/ical/` for all dates, conferences, and submission deadlines (including submission registration). Each feed includes the last 12 months and all future dates.
 
-Calendar UIDs are shared across feeds and downloads. They derive from the series ID, edition key, and a description of the span or milestone. When changing a published series ID or edition key, preserve the original value in `calendarId` on that record. Set an explicit `id` on distinct spans or deadlines with the same description, and keep the calendar identity fields stable when updating dates. [iCalendar UID specification](https://datatracker.ietf.org/doc/html/rfc5545#section-3.8.4.7)
+The separate `/ical/feeds/predictions.ics` subscription contains only the
+next 18 months of estimates. This lets readers color or hide the calendar
+independently. Use transparent, tentative all-day events with a [Predicted]
+or [Possible extension] prefix. Include the approximate timing and historical
+evidence in the description. Keep prediction UIDs separate from announced
+UIDs. When the catalog supplies a date, its estimate disappears on refresh
+and the announced event appears in the applicable original feeds. One-time
+downloads always omit estimates.
+
+Announced calendar UIDs are shared across feeds and downloads. They derive from the series ID, edition key, and a description of the span or milestone. When changing a published series ID or edition key, preserve the original value in `calendarId` on that record. Set an explicit `id` on distinct spans or deadlines with the same description, and keep the calendar identity fields stable when updating dates. [iCalendar UID specification](https://datatracker.ietf.org/doc/html/rfc5545#section-3.8.4.7)
 
 ## Migration and first release
 
@@ -180,6 +189,244 @@ pnpm run import:legacy "/path/to/Events/data/events" "/path/to/new-import-direct
 Replace both paths with your source file and a fresh output directory under an existing parent. The standalone Civet script writes one file per series under the output directory's `series/` subdirectory, with a filesystem-safe name that preserves the series ID's capitalization. It also generates an `import-report.json` alongside `series/` with source line numbers, excluded editions, and old labels mapped to edition IDs. The script applies the confirmed acronym changes and preserves unresolved values under `legacy` in the affected edition. The importer carries over legacy topics as slugs for the later taxonomy audit.
 
 The importer treats explicit standard and daylight abbreviations as fixed offsets. Generic US labels such as ET and PT map to regional time zones and use Temporal to resolve the date's offset. An unfamiliar label or an ambiguous clock change keeps the announced local time, with the original wording in the migration notes for review.
+
+## Date predictions
+
+Run `pnpm --silent predictions 2026-12-17` to inspect the JSON index for an
+18-month window starting on that date. Omit the date to start today (UTC).
+This changes the window only. It uses the current catalog, including facts
+entered after the specified date. Use the historical evaluation below to
+measure accuracy.
+
+`predictionIndex(today)` generates planning estimates separately from
+`dateIndex()`. Timeline and Calendar combine both indexes. Keep estimates
+out of YAML, the archive, statistics, downloads and announced-date feeds. Each row carries a stable prediction UID, a
+`prediction` object with the source editions and precision, and a
+`predictedEdition` flag. An unannounced edition links to its series.
+An announced edition keeps its own link and known location. Never infer a
+location, clock time or time zone.
+
+### Which editions qualify?
+
+- For a new edition, require three distinct edition years with two matching
+  gaps of one or two years. For 2 times a year, require three consecutive
+  years of pairs, one meeting per half-year, four to eight months apart.
+  Treat each half as a separate history. A single announced season can
+  follow three complete pairs.
+- Generate upcoming cycles from the latest edition. Stop when the next
+  expected year has passed or its typical meeting date (median shifted
+  start) has passed without a catalog entry. Explicit skips and canceled
+  editions bridge gaps. A frequency override alone does not.
+  Include dates through the same day 18 months later, clamped to month end.
+  Look one edition year beyond the window for earlier submission dates.
+  Never use predictions as observations.
+- Suppress predicted deadlines within 30 days, including possible
+  extensions. Hide an extension when its base prediction is hidden or
+  the published original deadline passes. For unannounced editions,
+  omit notification and camera-ready estimates.
+- For an announced edition, fill missing dates independently even without
+  a regular schedule. Two comparable prior dates suffice. Published dates,
+  including approximate, tentative, postponed and undated deadlines, take
+  precedence. Skip ambiguous rounds and multiple conference spans.
+- Match deadlines by milestone, deliverable, label and sorted track names.
+  Treat an omitted deliverable as paper for matching. Include paper,
+  abstract and extended abstract submissions, submission registration,
+  notification and camera-ready deadlines. Exclude other deliverables.
+  Suppress deadlines on or after a known or predicted conference start.
+
+### Dates and precision
+
+Shift prior dates by the difference in edition years, preserving the local
+calendar day and any previous-year offset. Map February 29 to February 28
+in ordinary years. For starts use the last six comparable editions, for
+deadlines the last three. Require two usable dates in the window. Take a
+weighted median with weights starting at six or three and decreasing by one
+per observation, newest first. Round midpoint ties up. If at least 60% of
+the dates share a weekday, move to its nearest occurrence. Use the latest
+known inclusive duration. Leave the end unspecified if no duration is known.
+
+Use the original deadline before extensions. If each of the last three
+editions recorded an extension, add a separate possible extension using
+the median total delay, even for a published original deadline. An already
+revised or provisional deadline gets no further estimate. Use the larger
+of the base date spread and the spread of the three delays for extension
+precision, taking a published base date as fixed. Ignore histories
+with other kinds of revisions.
+
+For each predicted date, measure the mean absolute distance from the
+ordinary median of the shifted dates in the last five editions. Cap each
+distance at 60 days. The display precision follows this spread.
+
+| Spread | Precision | Example |
+| --- | --- | --- |
+| Up to 3 days | Day | Around April 3 |
+| Over 3 through 7 days | Part of month | Early April |
+| Over 7 through 12 days | Month | April |
+| Over 12 days | Suppress | |
+
+Keep the internal date for placement. Show a dashed label for each
+predicted date, wholly predicted edition or possible extension. On Timeline,
+place the label before the event title in the details column. A small button
+after the date opens the same explanation. Use `?` for known editions and
+`??` for predicted editions, independently of date precision. Hover for
+a summary or activate the label for source dates and an explanation.
+Omit countdowns. Timeline and Calendar share a Show predictions checkbox,
+enabled by default. Carry `predictions=0` on links between these views
+when disabled. Merge estimates back into the announced date index when
+loading older entries and omit expired predictions from history.
+
+### Series and edition pages
+
+Group upcoming predictions by edition above the series archive. An announced
+edition links to its page. A wholly predicted edition has no page, year tab,
+map marker or plot data. On an announced edition page, show an estimated
+meeting under When and group predicted deadlines with announced deadlines
+by deliverable. Sort groups containing predictions by date. Keep the
+catalog records unchanged and apply countdowns only to announced dates.
+
+Include the year in date labels on these pages. Link each estimate to its
+Calendar placement and each supporting edition to its historical page.
+The Show predictions filter applies to Timeline and Calendar only.
+
+### Catalog overrides
+
+Series settings can specify `every year`, `every 2 years`, another integer
+interval such as `every 3 years`, or `2 times a year`. An explicit schedule
+bypasses only the recurrence test. Use `skip` for whole years without
+creating archive records. Record a documented cancellation on its edition.
+
+```yaml
+predictions:
+  frequency: every 2 years
+  skip: [2030]
+editions:
+  2026:
+    predictions:
+      exclude: [notification, extension]
+  2028:
+    status: canceled
+```
+
+Use `predictions: false` on a series or edition to disable estimates there.
+Edition exclusions accept `conference`, `submission`, `submission-registration`,
+`notification`, `camera-ready` and `extension`. Skipped and canceled editions
+supply no observations. The checks also recognize legacy cancellation titles.
+
+### Historical prediction evaluation
+
+Run `pnpm evaluate:predictions 2025` to hold out edition years 2016–2025.
+Omit the year for the ten most recent complete UTC years. Run
+`pnpm test:predictions` for synthetic cases. This experiment leaves the site
+and calendar feeds unchanged.
+
+Require three distinct edition years with equal gaps to infer a meeting
+every year or every 2 years. With fewer years, do not infer a new edition.
+For a series meeting 2 times a year, require separate first-
+and second-half meetings roughly six months apart for three years. Forecast
+one cycle ahead. Count every forecast against catalog presence, including
+those followed by a gap. Missing records can look like cancellations.
+Exclude canceled titles and explicitly canceled editions. The catalog lacks
+historical snapshots, so this simulates holding out whole editions, without
+reconstructing when each announcement became public.
+
+For date scoring, require the latest forecast to match the year and edition
+count. Use at least two observations in the previous five cycles. Compare
+local calendar dates shifted by edition year, including prior-year deadlines.
+Compare the last observation, median, recency-weighted median (weights 5
+through 1), and weighted median moved to the nearest weekday observed at
+least 60% of the time. Compare offsets from a known conference start against
+the median on the same paired sample. Duration is inclusive. The report
+counts eligible dates as available and dates with sufficient history as scored.
+Errors are absolute days except for the one-sided late rate.
+
+Skip multiple meeting spans, labeled or tracked deadlines, ambiguous rounds,
+approximate or provisional deadlines, and revisions other than explicit
+extensions. Treat unspecified submissions as papers. Score original deadlines
+separately from possible extensions. Test two or three extensions in the last
+three comparable editions and report both thresholds. Extension length is
+the median total delay among extended examples. Timing errors for extensions
+are conditional on a correct prediction that an extension occurred. Missing
+extension history can look like an unchanged deadline.
+
+In the initial 2016–2025 run, weekday adjustment improved conference starts
+within seven days from 51.4% to 56.0%. For paper submissions the previous
+edition did best within seven days (57.2%), while weekday adjustment had
+fewer estimates over a week late (17.6% versus 20.9%). Even after three
+consecutive extensions, only 51 of 74 had another recorded extension.
+Keep the original deadline prominent and label a possible extension separately.
+Mark predicted dates and wholly predicted editions explicitly, with color as
+a secondary cue. Reserve approximate and tentative labels for organizer data.
+
+For duration, the last observed length matched 76.3% of 1,303 editions
+versus 75.9% for the rounded median over up to five cycles. Mean absolute
+errors were 0.343 and 0.318 days respectively. After a one-day increase,
+73 of 124 kept the new duration, 49 shortened and 2 lengthened. Both
+methods were exact 58.9% of the time on that subset.
+
+#### History length and model selection
+
+The final tables compare windows of one to ten cycles on the same eligible
+dates as the five-cycle evaluation. Each window uses available observations
+inside it, falling back to the latest observation if empty. Weights start
+at the window length and decrease by one per observation. The completeMAE
+column restricts mean absolute error to targets with ten observed cycles.
+Within7 and late are percentages. Differences in days use paired errors
+with approximate 95% margins clustered by series. These exploratory margins
+do not adjust for comparing multiple models.
+
+Select the model with the smallest accumulated absolute error before each
+edition year, including backtests before the reporting period. Update scores
+only after predicting the entire year. Compare global scores by milestone
+(pooled), all milestones in a series (series), one milestone in a series
+(entry), its last five scored examples (recent), and entry scores plus five
+observations worth of pooled results (blended). Score each season separately.
+Fall back to pooled results for unseen entries and the previous date when
+no scores exist. This simulates edition order, not actual publication order.
+
+For 2016–2025, five or six cycles worked well for conference starts and
+three for paper deadlines. Per-series and per-entry selection did not
+consistently beat fixed windows. Treat these as candidate defaults for
+future validation. The experiment covers calendar dates, excluding duration
+and extension length, and leaves the recurrence rule unchanged.
+
+#### Predicting uncertainty
+
+The final uncertainty tables use weekday-adjusted forecasts with six cycles
+for starts and three for paper submissions. For each date, measure spread
+over the previous five cycles by shifting available dates to the forecast
+year and averaging their absolute distances from their median. Cap each
+distance at 60 days. Compare this with up to five earlier absolute forecast
+errors capped at 60 days (pooled mean for new entries, initially 14 days)
+and the average of both scores.
+
+Use only the previous ten edition years to rank each score within a date
+type. Keep ties together at their midpoint rank. For the combined score,
+use the 150 closest historical examples including ties, or all if fewer,
+to estimate the chance of landing within 14 days and the 80th percentile
+of absolute error. The interval extends that many days on either side.
+Coverage measures dates retained among eligible forecasts. Interval hits
+measure how often actual dates fall inside the predicted interval.
+
+In 2016–2025, a spread cutoff of 12 days retained 73% of conference starts
+and 74% of paper submissions. Of those, 81% and 82% respectively fell
+within two weeks. This exploratory cutoff was selected on the evaluation
+period. Validate on new editions before interpreting it as a probability.
+
+#### Three-cycle fallback experiment
+
+When five-cycle spread exceeds 12 days, recompute spread over the last
+three cycles. The main comparison requires all three observations and
+keeps the point estimate unchanged. Score the extra month-only forecasts
+separately, counting a hit only in the correct calendar month and year.
+The report also includes a variant with two observations and a schedule
+change subset where both older dates lie at least 30 days on the same
+side of the recent median. These are retrospective comparisons on the
+date evaluation cohort, without simulating announcement availability.
+
+For 2016–2025, the strict fallback added 120 starts and 75 paper deadlines.
+Only 54% and 56% respectively had the right month. About one in five
+additional forecasts missed by over 30 days. Keep the five-cycle rule
+in production pending stronger evidence.
 
 ## Open questions
 

@@ -7,5 +7,6 @@ import { sitePath } from '../../lib/site-path.civet';
   <h1>iCalendar</h1>
   <p>Copy a feed link and add it as a subscription in your calendar app.</p>
   <div class="calendar-feed-list"><CalendarSubscriptions /></div>
-  <p>For a one-time import, use <strong>Download .ics</strong> in the <strong>iCalendar</strong> menu on <a href={sitePath('/')}>Timeline</a> or <a href={sitePath('/calendar/')}>Calendar</a>.</p>
+  <p>The first three feeds contain announced dates only. Add <strong>Predictions only</strong> as a separate calendar to give estimates their own color. It includes predicted meetings, deadlines and possible extensions for the next 18 months. Estimates disappear from this feed when announced dates replace them and your app refreshes.</p>
+  <p>For a one-time import, use <strong>Download .ics</strong> in the <strong>iCalendar</strong> menu on <a href={sitePath('/')}>Timeline</a> or <a href={sitePath('/calendar/')}>Calendar</a>. Downloads exclude predictions.</p>
 </Site>

@@ -22,6 +22,6 @@ export default function CalendarActions(props)
         <CalendarSubscriptions />
         <a href={sitePath('/ical/')}>iCalendar help</a>
       </div>
-      <p class="muted">Copy a subscription link into your calendar app.</p>
+      <p class="muted">Downloads exclude predictions. Subscribe to predictions separately to give them their own color.</p>
     </div>
   </details>
