@@ -908,11 +908,20 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.sigsam.org/issac/2001/call_for_papers.html
+      - type: source
+        url: https://perso.ens-lyon.fr/gilles.villard/BIBLIOGRAPHIE/PDF/prefacejsc2002.pdf#page=1
+        label: Journal special issue preface
     counts:
       submissions:
         breakdown:
           - label: contributions indexed in the proceedings
             count: 47
+        by-track:
+          Journal special issue:
+            submitted: 27
+            accepted: 12
+        notes:
+          - The journal special issue reviewed extended versions after the symposium.
     committees:
       program:
         - name: Gilles Villard

@@ -484,6 +484,9 @@ editions:
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex07/index.html
       - type: cfp
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex07/participation.php.html
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex07/invited.php.html
+        label: Official invited presentations list
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -496,6 +499,8 @@ editions:
         breakdown:
           - label: published papers
             count: 15
+        overall:
+          invited: 1
     committees:
       program:
         - name: David Applegate
@@ -549,6 +554,9 @@ editions:
       - type: source
         url: https://epubs.siam.org/doi/book/10.1137/1.9781611972887
         label: Proceedings table of contents
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex08/invited.php.html
+        label: Official invited presentations list
     committees:
       program:
         - name: Ian Munro
@@ -579,6 +587,8 @@ editions:
         breakdown:
           - label: published papers
             count: 15
+        overall:
+          invited: 1
   2009:
     title: 11th Workshop on Algorithm Engineering and Experiments
     deadlines:
@@ -611,6 +621,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex09/index.php.html
         label: Program committee
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex09/invited.php.html
+        label: Official invited presentations list
     committees:
       program:
         - name: Susanne Albers
@@ -649,6 +662,8 @@ editions:
         breakdown:
           - label: published papers
             count: 16
+        overall:
+          invited: 1
   2010:
     title: 12th Workshop on Algorithm Engineering and Experiments
     deadlines:
@@ -687,6 +702,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex10/accepted.pdf
         label: Workshop acceptance list
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex10/invited.php.html
+        label: Official invited presentations list
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -701,6 +719,7 @@ editions:
             count: 16
         overall:
           accepted: 15
+          invited: 1
         notes:
           - Counted from the workshop acceptance list.
     committees:
@@ -774,6 +793,9 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex11/acceptedalenex11.pdf
         label: Workshop acceptance list
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex11/invited.php.html
+        label: Official invited presentations list
     relationships:
       - type: concurrent-with
         series: ANALCO
@@ -788,6 +810,7 @@ editions:
             count: 16
         overall:
           accepted: 15
+          invited: 1
         notes:
           - Counted from the workshop acceptance list.
     committees:
@@ -911,11 +934,16 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex13/alenex13_accepted.pdf
         label: Workshop acceptance list
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex13/invited.php.html
+        label: Official invited presentations list
     counts:
       submissions:
         breakdown:
           - label: published papers
             count: 15
+          - label: Shared plenary speakers listed by the organizers
+            count: 3
         overall:
           accepted: 15
         notes:

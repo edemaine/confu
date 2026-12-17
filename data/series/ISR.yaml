@@ -236,11 +236,12 @@ editions:
         label: Count source
     counts:
       submissions:
-        breakdown:
-          - label: Abstracts submitted for the proceedings
-            count: 270
-          - label: Technical papers selected for the proceedings
-            count: 60
+        by-track:
+          Proceedings selection from abstracts:
+            submitted: 270
+            accepted: 60
+        notes:
+          - The Canadian CAD/CAM newsletter reports 60 technical papers selected from 270 abstracts.
   1985:
     when:
       start: 1985-09-11

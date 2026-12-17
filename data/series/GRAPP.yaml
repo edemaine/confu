@@ -470,6 +470,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/grapp/grapp2013.html
         label: Count source
+      - type: source
+        url: https://www.itn.liu.se/~andke01/pubs/GRAPP-IVAPP13-frontmatter.pdf#page=12
+        label: Original proceedings foreword
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -621,6 +624,15 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 72
+        overall:
+          submitted: 83
+          accepted: 50
+        acceptedAs:
+          full papers: 21
+          short presentations: 17
+          poster presentations: 12
+        notes:
+          - The original proceedings foreword reports 83 submissions.
   2014:
     location: Lisbon, Portugal
     when:

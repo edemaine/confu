@@ -218,6 +218,26 @@ editions:
       - type: proceedings
         url: https://www.mssanz.org.au/modsim09/
         label: Joint congress proceedings
+      - type: source
+        url: https://www.mssanz.org.au/modsim09/papersbysession.htm
+        label: Official proceedings session index
+      - type: source
+        url: https://www.mssanz.org.au/modsim09/plenary.htm
+        label: Official plenary proceedings list
+      - type: source
+        url: https://www.mssanz.org.au/modsim09/keynote.htm
+        label: Official keynote proceedings list
+    counts:
+      submissions:
+        breakdown:
+          - label: Full papers linked in the proceedings session index
+            count: 623
+          - label: Abstract-only entries linked in the proceedings session index
+            count: 43
+          - label: Entries listed in the plenary proceedings
+            count: 5
+          - label: Entries listed in the keynote proceedings
+            count: 7
   2013:
     title: 19th IMACS World Congress
     when:

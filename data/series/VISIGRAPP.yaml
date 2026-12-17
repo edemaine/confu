@@ -24,9 +24,12 @@ editions:
           submitted: 314
         acceptedAs:
           full papers: 116
-        breakdown:
-          - label: Papers in the revised selected volume
-            count: 27
+        by-track:
+          Revised volume selection:
+            submitted: 314
+            accepted: 27
+        notes:
+          - The revised proceedings give the original submission total and the number of papers selected for the revised volume.
   2007:
     location: Barcelona, Spain
     when:
@@ -47,9 +50,12 @@ editions:
           submitted: 382
         acceptedAs:
           full papers: 78
-        breakdown:
-          - label: Papers in the revised selected volume
-            count: 18
+        by-track:
+          Revised volume selection:
+            submitted: 382
+            accepted: 18
+        notes:
+          - The revised proceedings give the original submission total and the number of papers selected for the revised volume.
     deadlines:
       - milestone: submission
         at: 2006-11-06
@@ -94,9 +100,12 @@ editions:
           submitted: 374
         acceptedAs:
           full papers: 78
-        breakdown:
-          - label: Papers in the revised selected volume
-            count: 20
+        by-track:
+          Revised volume selection:
+            submitted: 374
+            accepted: 20
+        notes:
+          - The revised proceedings give the original submission total and the number of papers selected for the revised volume.
     deadlines:
       - milestone: submission
         at: 2007-09-12
@@ -154,9 +163,12 @@ editions:
           submitted: 422
         acceptedAs:
           full papers: 72
-        breakdown:
-          - label: Papers in the revised selected volume
-            count: 25
+        by-track:
+          Revised volume selection:
+            submitted: 422
+            accepted: 25
+        notes:
+          - The revised proceedings give the original submission total and the number of papers selected for the revised volume.
     deadlines:
       - milestone: submission
         at: 2008-10-01
@@ -219,6 +231,9 @@ editions:
       - type: source
         url: https://visigrapp.scitevents.org/Abstract.aspx?idEvent=VVszVGt4kqs=
         label: Computer Vision Theory and Applications abstract archive
+      - type: source
+        url: https://link.springer.com/book/10.1007/978-3-642-25382-9
+        label: Publisher’s revised proceedings
     relationships:
       - type: part-of
         series: IMAGAPP
@@ -258,6 +273,10 @@ editions:
             count: 12
           - label: Paper abstracts listed for Computer Vision Theory and Applications
             count: 158
+          - label: Revised full papers in the selected volume
+            count: 19
+          - label: Invited papers in the selected volume
+            count: 2
   2011:
     location: Vilamoura, Portugal
     when:
@@ -281,6 +300,9 @@ editions:
       - type: source
         url: https://visigrapp.scitevents.org/Abstract.aspx?idEvent=V4dQSfEFlLY=
         label: Computer Vision Theory and Applications abstract archive
+      - type: source
+        url: https://link.springer.com/book/10.1007/978-3-642-32350-8
+        label: Publisher’s revised proceedings
     deadlines:
       - milestone: submission
         at: 2010-10-19
@@ -311,6 +333,10 @@ editions:
             count: 16
           - label: Paper abstracts listed for Computer Vision Theory and Applications
             count: 103
+          - label: Revised full papers in the selected volume
+            count: 15
+          - label: Invited papers in the selected volume
+            count: 1
   2012:
     location: Rome, Italy
     when:
@@ -333,6 +359,9 @@ editions:
       - type: source
         url: https://visigrapp.scitevents.org/Abstract.aspx?idEvent=EXydnPIFxR4=
         label: Computer Vision Theory and Applications abstract archive
+      - type: source
+        url: https://link.springer.com/book/10.1007/978-3-642-38241-3
+        label: Publisher’s revised proceedings
     deadlines:
       - milestone: submission
         at: 2011-10-11
@@ -373,6 +402,14 @@ editions:
             count: 34
           - label: Paper abstracts listed for Computer Vision Theory and Applications
             count: 172
+        overall:
+          submitted: 483
+        by-track:
+          Revised volume selection:
+            submitted: 483
+            accepted: 28
+        notes:
+          - The revised proceedings give the original submission total and the number of papers selected for the revised volume.
   2013:
     location: Barcelona, Spain
     when:
