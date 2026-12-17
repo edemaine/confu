@@ -1014,15 +1014,20 @@ editions:
       - type: source
         url: https://usenet.trashworldnews.com/?thread=710519
         label: Registration deadlines
+      - type: source
+        url: https://www.acm.org/binaries/content/assets/sigs/sgb/minutes/archives/march-19-20-2005/agenda031905_8.pdf#page=47
+        label: ACM historical paper counts chart
     counts:
       registrations:
         total: 343
         byAudience:
           student: 121
       submissions:
-        breakdown:
-          - label: papers scheduled in the conference program
-            count: 58
+        overall:
+          submitted: 203
+          accepted: 58
+        notes:
+          - The submission and acceptance totals are read from the plotted points in the ACM historical report.
     committees:
       program:
         - name: Joseph Halpern
@@ -1072,13 +1077,18 @@ editions:
         url: https://acm-stoc.org/stoc1992/stoc92program.txt
       - type: proceedings
         url: https://dl.acm.org/citation.cfm?id=129712
+      - type: source
+        url: https://www.acm.org/binaries/content/assets/sigs/sgb/minutes/archives/march-19-20-2005/agenda031905_8.pdf#page=47
+        label: ACM historical paper counts chart
     counts:
       registrations:
         total: 341
       submissions:
-        breakdown:
-          - label: papers scheduled in the conference program
-            count: 72
+        overall:
+          submitted: 194
+          accepted: 72
+        notes:
+          - The submission and acceptance totals are read from the plotted points in the ACM historical report.
     committees:
       program:
         - name: Avi Wigderson
@@ -1180,13 +1190,18 @@ editions:
         url: https://acm-stoc.org/stoc1994/stoc94program.pdf
       - type: proceedings
         url: https://dl.acm.org/citation.cfm?id=195058
+      - type: source
+        url: https://www.acm.org/binaries/content/assets/sigs/sgb/minutes/archives/march-19-20-2005/agenda031905_8.pdf#page=47
+        label: ACM historical paper counts chart
     counts:
       registrations:
         total: 305
       submissions:
-        breakdown:
-          - label: papers scheduled in the conference program
-            count: 82
+        overall:
+          submitted: 241
+          accepted: 82
+        notes:
+          - The submission and acceptance totals are read from the plotted points in the ACM historical report.
     committees:
       program:
         - name: Michael Goodrich
@@ -1238,13 +1253,19 @@ editions:
       - type: source
         label: Deadline source
         url: https://acm-stoc.org/stoc1995/stoc95program.pdf
+      - type: source
+        url: https://www.acm.org/binaries/content/assets/sigs/sgb/minutes/archives/march-19-20-2005/agenda031905_8.pdf#page=47
+        label: ACM historical paper counts chart
     counts:
       registrations:
         total: 268
       submissions:
-        breakdown:
-          - label: papers scheduled in the conference program
-            count: 76
+        overall:
+          submitted: 209
+          accepted: 76
+          invited: 2
+        notes:
+          - The submission and acceptance totals are read from the plotted points in the ACM historical report.
     committees:
       program:
         - name: Allan Borodin
@@ -1463,12 +1484,18 @@ editions:
       - type: source
         label: Deadline source
         url: https://acm-stoc.org/stoc1999/author.txt
+      - type: source
+        url: https://www.acm.org/binaries/content/assets/sigs/sgb/minutes/archives/march-19-20-2005/agenda031905_8.pdf#page=47
+        label: ACM historical paper counts chart
     counts:
       registrations:
         total: 285
       submissions:
         overall:
           accepted: 87
+          submitted: 162
+        notes:
+          - The submission count comes from the ACM historical chart. The contemporaneous conference acceptance list is used for the accepted count because the chart shows a slightly lower value.
     relationships:
       - type: part-of
         series: FCRC
