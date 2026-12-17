@@ -697,6 +697,9 @@ editions:
       - type: source
         url: https://aqis-conf.org/2015/accepted-papers/
         label: Organizer’s accepted papers list
+      - type: source
+        url: https://www.kias.re.kr/files/B0000034/202106/8bcbb1c6d4564b8fbaf9b856e4e3f3d3.pdf#page=81
+        label: Korea Institute for Advanced Study annual report
     notes:
       - A separate satellite workshop took place August 29–30.
     deadlines:
@@ -773,9 +776,11 @@ editions:
     counts:
       submissions:
         overall:
+          submitted: 134
           accepted: 123
+          invited: 8
         notes:
-          - Counts are from the organizer’s accepted papers list.
+          - The host institution reports 134 submissions, including 36 poster-only submissions. The official acceptance list contains 123 papers. The host’s program summary lists 80 posters.
         by-track:
           long-talk:
             accepted: 12
@@ -783,6 +788,11 @@ editions:
             accepted: 30
           poster:
             accepted: 81
+        breakdown:
+          - label: Invited tutorials in the host institution’s report
+            count: 4
+          - label: Posters in the host institution’s program summary
+            count: 80
   2016:
     location: Taipei, Taiwan
     when:

@@ -1065,11 +1065,16 @@ editions:
       - type: source
         url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex15/alenex15_accepted.pdf
         label: Workshop acceptance list
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/alenex15/invited.php.html
+        label: Official invited presentations list
     counts:
       submissions:
         breakdown:
           - label: published papers
             count: 15
+          - label: Shared plenary speakers listed by the organizers, excluding the canceled talk
+            count: 3
         overall:
           accepted: 15
         notes:

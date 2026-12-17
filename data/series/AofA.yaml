@@ -945,11 +945,16 @@ editions:
       - type: source
         url: https://www.dmg.tuwien.ac.at/aofa15/index.php?action=program
         label: Count source
+      - type: source
+        url: https://www.dmg.tuwien.ac.at/aofa15/index.php?action=invitedSpeakers
+        label: Official invited speakers list
     counts:
       submissions:
         breakdown:
           - label: Research talks in the program
             count: 38
+        overall:
+          invited: 8
   2016:
     title: 27th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms
     location: Kraków, Poland

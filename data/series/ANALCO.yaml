@@ -490,11 +490,16 @@ editions:
         label: Conference archive
       - type: proceedings
         url: https://doi.org/10.1137/1.9781611973761
+      - type: source
+        url: https://wwwarchive.z13.web.core.windows.net/meetings/analco15/invited.php.html
+        label: Official invited presentations list
     counts:
       submissions:
         breakdown:
           - label: published proceedings items
             count: 12
+          - label: Shared plenary speakers listed by the organizers, excluding the canceled talk
+            count: 3
     relationships:
       - type: concurrent-with
         series: SODA

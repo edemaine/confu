@@ -688,11 +688,19 @@ editions:
         label: Conference record
       - type: cfp
         url: https://www.automate.org/news/automate-2015-to-host-international-symposium-on-robotics
+      - type: source
+        url: https://www.proceedings.com/content/028/028687webtoc.pdf#page=3
+        label: Joint proceedings table of contents
     deadlines:
       - milestone: submission
         at: 2014-09-30
         deliverable: abstract
         reference: https://www.automate.org/news/automate-2015-to-host-international-symposium-on-robotics
+    counts:
+      submissions:
+        breakdown:
+          - label: Entries in the joint Automate and robotics symposium proceedings
+            count: 58
   2016:
     when:
       start: 2016-06-21

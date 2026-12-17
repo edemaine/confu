@@ -624,6 +624,9 @@ editions:
       - type: source
         url: https://visigrapp.scitevents.org/Abstract.aspx?idEvent=XjUKuhKUi8k=
         label: Computer Vision Theory and Applications abstract archive
+      - type: source
+        url: https://www.itn.liu.se/~andke01/pubs/CCIS598-front-matter.pdf#page=5
+        label: Preface to the revised selected papers
     deadlines:
       - milestone: submission
         at: 2014-10-20T23:59:00-12:00
@@ -763,6 +766,7 @@ editions:
       submissions:
         overall:
           submitted: 529
+          invited: 4
         breakdown:
           - label: Paper abstracts listed for Computer Graphics Theory and Applications
             count: 61
@@ -770,6 +774,12 @@ editions:
             count: 36
           - label: Paper abstracts listed for Computer Vision Theory and Applications
             count: 242
+        by-track:
+          Revised volume selection:
+            submitted: 529
+            accepted: 23
+        notes:
+          - The revised volume preface reports 529 initial submissions and 23 extended full papers selected for the volume. Its conference acceptance rates by presentation type are rounded.
   2016:
     location: Rome, Italy
     when:

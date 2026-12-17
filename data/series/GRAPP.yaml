@@ -838,6 +838,9 @@ editions:
       - type: source
         url: https://dblp.org/db/conf/grapp/grapp2015.html
         label: Count source
+      - type: source
+        url: https://visigrapp.scitevents.org/Abstract.aspx?idEvent=IuiJKRHnF7A=
+        label: Official abstract collection
     relationships:
       - type: part-of
         series: VISIGRAPP
@@ -1064,6 +1067,14 @@ editions:
         breakdown:
           - label: Authored entries indexed in the proceedings bibliography
             count: 60
+          - label: Full papers in the organizer’s abstract collection
+            count: 16
+          - label: Short papers in the organizer’s abstract collection
+            count: 45
+        by-track:
+          Revised volume selection:
+            submitted: 93
+            accepted: 4
   2016:
     location: Rome, Italy
     when:

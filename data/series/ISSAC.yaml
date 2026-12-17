@@ -1947,12 +1947,27 @@ editions:
       - type: source
         label: Deadline source
         url: https://www.issac-conference.org/2015/
+      - type: source
+        url: https://fachgruppe-computeralgebra.de/data/CA-Rundbrief/car57.pdf#page=29
+        label: German computer algebra interest group conference report
+      - type: source
+        url: https://doi.org/10.1145/2850449.2850450
+        label: Conference organizer’s report
     counts:
       submissions:
         notes:
-          - Counted from the organizers’ accepted full papers list.
+          - The German computer algebra interest group reports 74 submissions. The organizers’ accepted-paper list contains 43 papers.
         overall:
+          submitted: 74
           accepted: 43
+          invited: 3
+        breakdown:
+          - label: Tutorials reported by the organizers
+            count: 3
+          - label: Poster presentations reported by the organizers
+            count: 12
+          - label: Software demonstrations reported by the organizers
+            count: 6
     committees:
       program:
         - name: Kazuhiro Yokoyama
