@@ -259,15 +259,29 @@ distance at 60 days. The display precision follows this spread.
 
 | Spread | Precision | Example |
 | --- | --- | --- |
-| Up to 3 days | Day | Around April 3 |
+| Up to 3 days | Day | ≈ April 3 |
 | Over 3 through 7 days | Part of month | Early April |
 | Over 7 through 12 days | Month | April |
-| Over 12 days | Suppress | |
+| Over 12 days | Adaptive history, month only | April |
 
-Keep the internal date for placement. Show a dashed label for each
-predicted date, wholly predicted edition or possible extension. On Timeline,
-place the label before the event title in the details column. A small button
-after the date opens the same explanation. Use `?` for known editions and
+When spread exceeds 12 days, find the longest complete run ending at the
+latest comparable edition with spread at most 12 days. Try five editions
+down to one, since spread need not increase with length. A missing latest
+date prevents fallback. Keep the usual two-observation eligibility check,
+recurrence rules and 30-day deadline cutoff.
+
+For a run of length k, recompute the weighted estimate with weights k
+through one and the usual weekday adjustment. For k = 1 simply shift the
+latest month and day. Show “Very low confidence” for one, “Low confidence”
+for two and “Recent history only” for longer runs. Retain older dates for
+comparison in the popup. Include these planning reminders in the predictions
+feed. Keep the full spread for the separate extension check.
+
+Keep the internal date for placement. On Timeline, show a dashed prediction
+label before the event title in the details column. On Calendar, use a
+dashed left bar and pair the question mark with the prediction label.
+Show the estimated date in the popup instead of repeating it in the day
+cell. In both views, use `?` for known editions and
 `??` for predicted editions, independently of date precision. Hover for
 a summary or activate the label for source dates and an explanation.
 Omit countdowns. Timeline and Calendar share a Show predictions checkbox,
@@ -425,8 +439,9 @@ date evaluation cohort, without simulating announcement availability.
 
 For 2016–2025, the strict fallback added 120 starts and 75 paper deadlines.
 Only 54% and 56% respectively had the right month. About one in five
-additional forecasts missed by over 30 days. Keep the five-cycle rule
-in production pending stronger evidence.
+additional forecasts missed by over 30 days. The adaptive rule above prioritizes
+visibility for planning. The backtest reports the extra forecasts separately
+by run length, including how often they missed by more than a month.
 
 ## Open questions
 

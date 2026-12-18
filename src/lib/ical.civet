@@ -1,4 +1,4 @@
-import {announcedTime, approximateDate, deadlineLabel, exactTime, humanEdition, predictionDate, topicLabel} from './format.civet'
+import {announcedTime, approximateDate, deadlineLabel, exactTime, humanEdition, predictionConfidence, predictionDate, predictionExplanation, topicLabel} from './format.civet'
 
 calendarOrigin := import.meta.env.SITE
 
@@ -31,8 +31,9 @@ predictionDescription := (entry) ->
     entry.title
     entry.predictedEdition && 'Confu has no announcement for this edition.'
     `Estimated timing · ${predictionDate(entry, true)}`
+    predictionExplanation(entry.prediction)
     extensionDays && `Possible extension of ${extensionDays} days. Plan for the original deadline (${announcedTime(baseDate)}).`
-    `Based on previous editions · ${history.join(', ')}`
+    `Previous editions · ${history.join(', ')}`
     'Check the official dates before making plans.'
   ].filter(Boolean).join('\n')
 
@@ -48,6 +49,7 @@ export serializeCalendar := (entries, name, now = new Date()) ->
       prediction.extensionDays ? '[Possible extension] ' : '[Predicted] '
     else
       approximateDate(deadline?.at) ? '≈ ' : ''
+    confidence := prediction && predictionConfidence(prediction)
     description := prediction ? predictionDescription(entry) : [entry.title, deadline && announcedTime(deadline.at)].filter(Boolean).join('\n')
     lines.push('BEGIN:VEVENT', `UID:${entry.uid}`, `DTSTAMP:${stamp}`)
     if prediction
@@ -56,7 +58,7 @@ export serializeCalendar := (entries, name, now = new Date()) ->
       lines.push(`DTSTART:${timestamp(new Date(deadline.at))}`)
     else
       lines.push(`DTSTART;VALUE=DATE:${calendarDate(entry.date)}`, `DTEND;VALUE=DATE:${calendarDate(nextDay(entry.ends))}`)
-    lines.push(`SUMMARY:${prefix}${escapeText(summary)}`, `DESCRIPTION:${escapeText(description)}`, `URL:${new URL(entry.href, calendarOrigin).href}`)
+    lines.push(`SUMMARY:${prefix}${escapeText(confidence ? summary + ' · ' + confidence : summary)}`, `DESCRIPTION:${escapeText(description)}`, `URL:${new URL(entry.href, calendarOrigin).href}`)
     if !deadline && entry.location
       lines.push(`LOCATION:${escapeText(entry.location)}`)
     lines.push('TRANSP:TRANSPARENT', 'END:VEVENT')

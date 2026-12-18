@@ -5,6 +5,7 @@ import {
   estimates,
   historicalSpread,
   median,
+  recentRun,
   shift,
 } from "./prediction-models.mjs";
 
@@ -83,10 +84,18 @@ function project(samples, year, window) {
   const usable = days.slice(0, window).filter(Boolean);
   if (usable.length < 2) return;
   const spread = historicalSpread(days);
-  if (spread > 12) return;
-  const at = estimates(usable, window).weekday;
+  // Keep the full spread for extension eligibility and the original history
+  // for the popup. Only the point estimate uses the shorter run.
+  const recentCount = spread > 12 ? recentRun(days) : undefined;
+  if (recentCount === 0) return;
+  const at = recentCount === 1
+    ? days[0].projected
+    : recentCount
+      ? estimates(days.slice(0, recentCount), recentCount).weekday
+      : estimates(usable, window).weekday;
   return {
     at,
+    recentCount,
     spread,
     precision: precision(spread),
     sources: samples

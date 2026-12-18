@@ -80,7 +80,9 @@ Run `pnpm --silent predictions` to inspect the next 18 months of estimates
 as JSON.
 Confu uses three regular edition years to infer a new meeting and two
 comparable observations to fill a missing date. It favors recent dates,
-accounts for recurring weekdays and suppresses highly variable estimates.
+accounts for recurring weekdays and uses a shorter recent history when
+dates vary widely. These estimates show only the month and flag low
+confidence when based on just one or two editions.
 See [Date predictions](DESIGN.md#date-predictions) for precision, recurring
 extensions, schedule overrides and cancellations. Run `pnpm test:predictions`
 for tests and `pnpm evaluate:predictions 2025` for the 2016–2025 backtest.

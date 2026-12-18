@@ -25,13 +25,16 @@ function AgendaList(props)
       if !months.has(month)
         months.set(month, [])
       months.get(month).push(entry)
-    [...months.values()]
+    months
+  // The deadline clock rebuilds groups every 15 seconds. Key by month so
+  // unchanged rows (including open popovers) stay mounted across ticks.
   <div class="agenda-groups">
-    <For each={groups()}>{(entries) =>
-      <section class="agenda-month" aria-label={calendarMonth(entries[0].date)}>
-        <h2><CalendarLink month={monthOf(entries[0])}>{calendarMonth(entries[0].date)}</CalendarLink></h2>
+    <For each={[...groups().keys()]}>{(month) =>
+      label := calendarMonth(month + '-01')
+      <section class="agenda-month" aria-label={label}>
+        <h2><CalendarLink month={month}>{label}</CalendarLink></h2>
         <ul class="agenda-list">
-          <For each={entries}>{(entry) =>
+          <For each={groups().get(month)}>{(entry) =>
             {deadline} := entry
             predictionId := entry.prediction && `prediction-${createUniqueId()}`
             approximate := approximateDate(deadline?.at)
@@ -197,9 +200,13 @@ export default function Agenda(props)
         row := periods?.querySelector(`[data-agenda-key="${CSS.escape(anchor.dataset.agendaKey)}"]`)
         if row
           window.scrollBy({top: row.getBoundingClientRect().top - position, behavior: 'instant'})
-  monthEntries := createMemo ->
+  monthEntries := createMemo (previous) ->
     {start, end} := monthBounds(month())
-    matching().filter((entry) => overlaps(entry, start, end)).sort(byDate)
+    entries := matching().filter((entry) => overlaps(entry, start, end)).sort(byDate)
+    // Keep multi-day calendar rows mounted when the clock only updates times.
+    if previous?.length === entries.length && entries.every((entry, i) => entry === previous[i])
+      return previous
+    entries
 
   createEffect ->
     if props.calendar || !mounted() || !queryReady()

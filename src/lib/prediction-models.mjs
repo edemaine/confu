@@ -109,3 +109,18 @@ export function historicalSpread(days) {
     projected.length;
   return spread;
 }
+
+// Newest first. A missing observation breaks a run. Check every length
+// because adding another date can bring the average back below the cutoff.
+export function recentRun(days) {
+  for (let k = 5; k >= 1; k--) {
+    const window = days.slice(0, k);
+    if (
+      window.length === k &&
+      window.every(Boolean) &&
+      historicalSpread(window) <= 12
+    )
+      return k;
+  }
+  return 0;
+}

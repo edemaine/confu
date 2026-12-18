@@ -719,7 +719,7 @@ main
 
 .calendar-entry.predicted
   --calendar-entry-accent: var(--prediction)
-  border: 1px dashed var(--prediction)
+  border-inline-start-style: dashed
 
   &:hover
     text-decoration: none
@@ -735,6 +735,32 @@ main
   small
     display: block
     font-size: .95em
+
+.calendar-prediction
+  display: flex
+  align-items: center
+  gap: .25em
+  max-width: 100%
+  margin-block-start: .15rem
+  padding: 0
+  border: 0
+  background: none
+  font: inherit
+  cursor: pointer
+
+  .prediction-pill
+    flex: none
+    margin: 0
+    font-size: .95em
+
+  .prediction-badge
+    margin: 0
+    min-width: 0
+
+  &:hover, &:focus-visible
+    .prediction-pill, .prediction-badge
+      color: var(--surface)
+      background: var(--prediction)
 
 .prediction-badge
   display: block

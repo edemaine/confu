@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { nextEditions } from "../src/lib/recurrence.mjs";
-import { recentRun, selectModels, trial } from "./prediction-windows.mjs";
+import { recentRun } from "../src/lib/prediction-models.mjs";
+import { selectModels, trial } from "./prediction-windows.mjs";
 import { uncertainty, fallbackTable } from "./prediction-uncertainty.mjs";
 import { createPredictionIndex } from "../src/lib/predictions.mjs";
 import Ajv from "ajv";
@@ -294,12 +295,12 @@ test("track matching preserves a missing track and suppresses duplicate rounds",
     [["B"]],
   );
 });
-test("precision depends on spread, and very variable dates are suppressed", () => {
+test("precision depends on spread, and variable dates use month precision", () => {
   for (const [delta, precision] of [
     [0, "day"],
     [12, "part"],
     [24, "month"],
-    [50, undefined],
+    [50, "month"],
   ]) {
     const past = regular();
     past[0].dates[0].start = new Date(
@@ -458,4 +459,34 @@ test("select the longest complete recent run before seeing the target", () => {
   assert.equal(run(0, 90, 90, 90, 120), 1);
   assert.equal(run(0, 1, null, 2, 3), 2);
   assert.equal(run(null, 1, 2, 3), 0);
+});
+
+test("one recent deadline repeats the calendar date without relaxing cadence or cutoff", () => {
+  const past = regular();
+  past[2].deadlines[0].at = "2026-03-05";
+  const deadline = (today) =>
+    predict(past, undefined, today).find((e) => e.deadline && e.year === 2027);
+  const entry = deadline("2027-02-02");
+  assert.equal(entry.date, "2027-03-05");
+  assert.equal(entry.prediction.recentCount, 1);
+  assert.equal(entry.prediction.precision, "month");
+  assert.equal(entry.prediction.sources.length, 3);
+  assert.equal(deadline("2027-02-03"), undefined);
+  assert.deepEqual(predict(past.slice(1)), []);
+  past[2].deadlines = [];
+  past[1].deadlines[0].at = "2025-03-05";
+  assert.equal(deadline("2027-02-02"), undefined);
+});
+
+test("adaptive dates use the longest qualifying run for each field", () => {
+  const past = [meeting(2022), meeting(2023), ...regular()];
+  for (const e of past.slice(-3))
+    e.deadlines[0].at = e.year + "-03-05";
+  for (const e of past.slice(-2))
+    e.dates = [{ start: e.year + "-08-01" }];
+  const entries = predict(past).filter((e) => e.year === 2027);
+  assert.deepEqual(
+    entries.map((e) => [e.date, e.prediction.recentCount, e.prediction.precision]),
+    [["2027-03-05", 3, "month"], ["2027-08-01", 2, "month"]],
+  );
 });

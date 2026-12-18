@@ -21,10 +21,9 @@ function CalendarEntry({entry, continuesBefore, continuesAfter, people})
       <a href={entry.href} title={tooltip()} aria-label={tooltip()}>
         <strong>{humanEdition(entry)}</strong> {label.toLowerCase()}
         <Show when={entry.deadline?.label || entry.deadline?.tracks}><small>{[entry.deadline.label, entry.deadline.tracks?.join(', ')].filter(Boolean).join(' · ')}</small></Show>
-        <small>{timing}</small>
         <Show when={matchedPeople()}>{(label) => <small class="calendar-people muted">{label()}</small>}</Show>
       </a>
-      <PredictionInfo entry={entry} />
+      <PredictionInfo entry={entry} withPill />
     </div>
   <a class={classes} data-milestone={entry.deadline?.milestone} href={entry.href} title={tooltip()} aria-label={tooltip()}>
     <strong>{entry.acronym}</strong> <span>{entry.deadline ? label.toLowerCase() : label}<Show when={approximate}>{' '}<b aria-hidden="true">≈</b></Show></span>

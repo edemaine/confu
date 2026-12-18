@@ -32,10 +32,24 @@ export compactDateSpan := (start, end) ->
     return dateSpan({start, end})
   start === end ? shortDate.format(utcDate(start)) : formatDateRange(shortDate, start, end)
 
+export function predictionConfidence({recentCount})
+  if recentCount === 1
+    return 'Very low confidence'
+  if recentCount === 2
+    return 'Low confidence'
+  if recentCount
+    return 'Recent history only'
+
+export function predictionExplanation({recentCount})
+  if recentCount === 1
+    return 'Dates varied widely. This estimate repeats the most recent date. The actual date could fall in a different month.'
+  if recentCount
+    return `Only the latest ${recentCount} editions were used because older dates varied too much. The actual date could fall in a different month.`
+
 export function predictionDate(entry, includeYear = false)
   {date, ends, prediction} := entry
   if prediction.precision === 'day'
-    return `Around ${includeYear ? dateSpan({start: date, end: ends}) : compactDateSpan(date, ends)}`
+    return `≈ ${includeYear ? dateSpan({start: date, end: ends}) : compactDateSpan(date, ends)}`
   month := calendarMonth(date, includeYear)
   if prediction.precision === 'month'
     return month
