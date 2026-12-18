@@ -46,15 +46,17 @@ export function predictionExplanation({recentCount})
   if recentCount
     return `Only the latest ${recentCount} editions were used because older dates varied too much. The actual date could fall in a different month.`
 
-export function predictionDate(entry, includeYear = false)
-  {date, ends, prediction} := entry
-  if prediction.precision === 'day'
-    return `≈ ${includeYear ? dateSpan({start: date, end: ends}) : compactDateSpan(date, ends)}`
-  month := calendarMonth(date, includeYear)
-  if prediction.precision === 'month'
-    return month
-  day := +date.slice(-2)
-  day <= 10 ? `Early ${month}` : day <= 20 ? `Mid-${month}` : `Late ${month}`
+export function predictionDate({date, ends, prediction}, includeYear = false)
+  dates := includeYear ? dateSpan({start: date, end: ends}) : compactDateSpan(date, ends)
+  weeks := prediction.radiusWeeks
+  `${dates} ± ${weeks} ${weeks === 1 ? 'week' : 'weeks'}`
+
+longDate := new Intl.DateTimeFormat('en', {dateStyle: 'long', timeZone: 'UTC'})
+export function predictionWindow({date, prediction, deadline})
+  center := Date.parse(date)
+  radius := prediction.radiusWeeks * 7 * 86_400_000
+  range := longDate.formatRange(new Date(center - radius), new Date(center + radius))
+  `${deadline ? 'Deadline' : 'Start date'} window · ${range}`
 
 export approximateDate := (at) -> typeof at === 'object' && !!at?.month
 

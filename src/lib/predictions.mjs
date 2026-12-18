@@ -5,6 +5,7 @@ import {
   estimates,
   historicalSpread,
   median,
+  radiusWeeks,
   recentRun,
   shift,
 } from "./prediction-models.mjs";
@@ -73,10 +74,6 @@ function fields(e) {
   return result;
 }
 
-function precision(spread) {
-  return spread <= 3 ? "day" : spread <= 7 ? "part" : "month";
-}
-
 function project(samples, year, window) {
   const days = samples.map(
     (s) => s && { actual: s.at, projected: shift(s.at, year - s.year) },
@@ -97,7 +94,6 @@ function project(samples, year, window) {
     at,
     recentCount,
     spread,
-    precision: precision(spread),
     sources: samples
       .slice(0, Math.max(5, window))
       .filter(Boolean)
@@ -153,6 +149,7 @@ function predict(item, target, year, slot, past, first, last, nowMs) {
       ends,
       prediction: {
         ...metadata,
+        radiusWeeks: radiusWeeks(metadata.spread),
         extensionDays: extension,
         duration,
         cutoff: deadline
@@ -252,7 +249,6 @@ function predict(item, target, year, slot, past, first, last, nowMs) {
         baseDate: iso(base.at),
         baseInstant: current?.instant,
         spread,
-        precision: precision(spread),
       },
       deadline,
       undefined,
@@ -338,11 +334,14 @@ function seriesPredictions(item, first, last, nowMs) {
     // Use a typical start even when the spread prevents displaying a date.
     if (starts.length && median(starts) < first) return results;
   }
-  const limit = Number(iso(last).slice(0, 4)) + 1;
-  if (twice && groups.get(latest).length === 1 && season(editions[0]) != null)
-    visit(latest, undefined, 1 - season(editions[0]));
-  for (let y = next; y <= limit; y += step) {
-    for (const slot of twice ? [0, 1] : [undefined]) visit(y, undefined, slot);
+  // Forecast one unannounced edition per season. A partially announced
+  // year already uses the missing season's slot.
+  if (twice) {
+    const known = groups.get(latest).length === 1 ? season(editions[0]) : undefined;
+    for (const slot of [0, 1])
+      visit(known != null && slot !== known ? latest : next, undefined, slot);
+  } else {
+    visit(next);
   }
   return results;
 }

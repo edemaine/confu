@@ -79,10 +79,13 @@ The [CI workflow](.github/workflows/check.yml) checks data and formatting on pul
 Run `pnpm --silent predictions` to inspect the next 18 months of estimates
 as JSON.
 Confu uses three regular edition years to infer a new meeting and two
-comparable observations to fill a missing date. It favors recent dates,
+comparable observations to fill a missing date. It predicts one unannounced
+edition per series, or one per season for meetings held twice a year.
+It favors recent dates,
 accounts for recurring weekdays and uses a shorter recent history when
-dates vary widely. These estimates show only the month and flag low
-confidence when based on just one or two editions.
+dates vary widely. Predictions show a planning window of ±1, 2, 3 or 6
+weeks. Open the question mark for the date range and prior editions.
+Estimates based on just one or two recent editions flag low confidence.
 See [Date predictions](DESIGN.md#date-predictions) for precision, recurring
 extensions, schedule overrides and cancellations. Run `pnpm test:predictions`
 for tests and `pnpm evaluate:predictions 2025` for the 2016–2025 backtest.

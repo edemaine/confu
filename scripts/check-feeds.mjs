@@ -19,6 +19,8 @@ for (const name of ["all", "conferences", "submissions", "predictions"]) {
       assert.match(block, /^STATUS:TENTATIVE$/m);
       assert.match(block, /^SUMMARY:\[(Predicted|Possible extension)\] /m);
       assert.match(block, /^DTSTART;VALUE=DATE:\d{8}$/m);
+      assert.match(block, /Estimated timing · .* ± (1 week|[236] weeks)\\n/);
+      assert.match(block, /(Deadline|Start date) window · /);
       predicted.add(uid);
     } else {
       assert.doesNotMatch(uid, /@predictions\.confu\.org$/);

@@ -98,6 +98,11 @@ export function deadlineHistory(d) {
   const at = Math.min(final, ...previous.map((p) => date(p.at)));
   return { at, extension: final - at };
 }
+// Planning windows from the historical interval backtest.
+export function radiusWeeks(spread) {
+  return spread <= 3 ? 1 : spread <= 7 ? 2 : spread <= 12 ? 3 : 6;
+}
+
 export function historicalSpread(days) {
   const projected = days
     .slice(0, 5)

@@ -11,5 +11,7 @@ records := Object.fromEntries(files.map (file) =>
 series := loadSeries(records)
 if process.argv[2] === '--index'
   console.log JSON.stringify(createPredictionIndex(series, process.argv[3]), null, 2)
+else if process.argv[2] === '--intervals'
+  console.log JSON.stringify(evaluate(series, Number(process.argv[3] ?? new Date().getUTCFullYear() - 1), true))
 else
   evaluate(series, Number(process.argv[2] ?? new Date().getUTCFullYear() - 1))

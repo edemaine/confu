@@ -1,4 +1,4 @@
-import {announcedTime, approximateDate, deadlineLabel, exactTime, humanEdition, predictionConfidence, predictionDate, predictionExplanation, topicLabel} from './format.civet'
+import {announcedTime, approximateDate, deadlineLabel, exactTime, humanEdition, predictionConfidence, predictionDate, predictionExplanation, predictionWindow, topicLabel} from './format.civet'
 
 calendarOrigin := import.meta.env.SITE
 
@@ -31,6 +31,7 @@ predictionDescription := (entry) ->
     entry.title
     entry.predictedEdition && 'Confu has no announcement for this edition.'
     `Estimated timing · ${predictionDate(entry, true)}`
+    predictionWindow(entry)
     predictionExplanation(entry.prediction)
     extensionDays && `Possible extension of ${extensionDays} days. Plan for the original deadline (${announcedTime(baseDate)}).`
     `Previous editions · ${history.join(', ')}`

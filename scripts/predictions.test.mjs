@@ -1,3 +1,4 @@
+import { interval, intervalReport } from "./prediction-intervals.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { nextEditions } from "../src/lib/recurrence.mjs";
@@ -13,6 +14,7 @@ import {
   date,
   shift,
   estimates,
+  radiusWeeks,
   extensionDays,
   milestones,
 } from "../src/lib/prediction-models.mjs";
@@ -172,7 +174,7 @@ test("new editions use real history, last duration and an inclusive 18-month hor
   const entries = predict(editions);
   assert.deepEqual(
     entries.map((e) => e.date),
-    ["2026-12-10", "2027-06-10", "2027-12-10"],
+    ["2026-12-10", "2027-06-10"],
   );
   assert.equal(entries[1].ends, "2027-06-13");
   assert.ok(
@@ -185,10 +187,21 @@ test("new editions use real history, last duration and an inclusive 18-month hor
   );
   assert.deepEqual(editions, snapshot);
   assert.equal(
-    predict(editions, undefined, "2026-12-10").at(-1).date,
+    predict([...editions, meeting(2027)], undefined, "2026-12-10").at(-1).date,
     "2028-06-10",
   );
+  assert.equal(
+    predict([...editions, meeting(2027)], undefined, "2026-12-09").at(-1).date,
+    "2027-12-10",
+  );
   assert.throws(() => predict(editions, undefined, "2026-02-30"));
+});
+test("announced editions can have missing dates alongside one new edition", () => {
+  const next = meeting(2027, { deadlines: [] });
+  assert.deepEqual(
+    predict([...regular(), next]).map((e) => [e.year, e.predictedEdition]),
+    [[2027, false], [2028, true]],
+  );
 });
 test("two observations can fill a known edition without inferring another", () => {
   const past = [meeting(2022), meeting(2026)];
@@ -275,10 +288,10 @@ test("separate two seasons, including a partially announced year", () => {
       deadlines: [],
     }),
   ]);
-  const entries = predict([...past, meeting(2027)]);
+  const entries = predict([...past, meeting(2027)], undefined, "2027-05-10");
   assert.deepEqual(
-    entries.filter((e) => e.year === 2027).map((e) => e.date),
-    ["2027-11-10"],
+    [...new Set(entries.map((e) => e.editionKey))],
+    ["2027-fall", "2028-spring"],
   );
 });
 test("track matching preserves a missing track and suppresses duplicate rounds", () => {
@@ -295,12 +308,19 @@ test("track matching preserves a missing track and suppresses duplicate rounds",
     [["B"]],
   );
 });
-test("precision depends on spread, and variable dates use month precision", () => {
-  for (const [delta, precision] of [
-    [0, "day"],
-    [12, "part"],
-    [24, "month"],
-    [50, "month"],
+test("planning windows use inclusive spread cutoffs", () => {
+  assert.deepEqual(
+    [0, 3, 3.1, 7, 7.1, 12, 12.1].map(radiusWeeks),
+    [1, 1, 2, 2, 3, 3, 6],
+  );
+});
+
+test("predicted starts include a planning window in weeks", () => {
+  for (const [delta, weeks] of [
+    [0, 1],
+    [12, 2],
+    [24, 3],
+    [50, 6],
   ]) {
     const past = regular();
     past[0].dates[0].start = new Date(
@@ -309,8 +329,8 @@ test("precision depends on spread, and variable dates use month precision", () =
       .toISOString()
       .slice(0, 10);
     assert.equal(
-      predict(past).find((e) => e.span)?.prediction.precision,
-      precision,
+      predict(past).find((e) => e.span)?.prediction.radiusWeeks,
+      weeks,
     );
   }
 });
@@ -469,7 +489,7 @@ test("one recent deadline repeats the calendar date without relaxing cadence or 
   const entry = deadline("2027-02-02");
   assert.equal(entry.date, "2027-03-05");
   assert.equal(entry.prediction.recentCount, 1);
-  assert.equal(entry.prediction.precision, "month");
+  assert.equal(entry.prediction.radiusWeeks, 6);
   assert.equal(entry.prediction.sources.length, 3);
   assert.equal(deadline("2027-02-03"), undefined);
   assert.deepEqual(predict(past.slice(1)), []);
@@ -480,13 +500,53 @@ test("one recent deadline repeats the calendar date without relaxing cadence or 
 
 test("adaptive dates use the longest qualifying run for each field", () => {
   const past = [meeting(2022), meeting(2023), ...regular()];
-  for (const e of past.slice(-3))
-    e.deadlines[0].at = e.year + "-03-05";
-  for (const e of past.slice(-2))
-    e.dates = [{ start: e.year + "-08-01" }];
+  for (const e of past.slice(-3)) e.deadlines[0].at = e.year + "-03-05";
+  for (const e of past.slice(-2)) e.dates = [{ start: e.year + "-08-01" }];
   const entries = predict(past).filter((e) => e.year === 2027);
   assert.deepEqual(
-    entries.map((e) => [e.date, e.prediction.recentCount, e.prediction.precision]),
-    [["2027-03-05", 3, "month"], ["2027-08-01", 2, "month"]],
+    entries.map((e) => [
+      e.date,
+      e.prediction.recentCount,
+      e.prediction.radiusWeeks,
+    ]),
+    [
+      ["2027-03-05", 3, 6],
+      ["2027-08-01", 2, 6],
+    ],
   );
+});
+
+test("centered and rounded intervals cross calendar boundaries", () => {
+  assert.deepEqual(interval(date("2027-05-03"), 5), [
+    date("2027-04-28"),
+    date("2027-05-08"),
+  ]);
+  assert.deepEqual(interval(date("2027-05-03"), 5, true), [
+    date("2027-04-21"),
+    date("2027-05-10"),
+  ]);
+  assert.deepEqual(interval(date("2024-02-28"), 3, true), [
+    date("2024-02-21"),
+    date("2024-03-10"),
+  ]);
+  assert.deepEqual(interval(date("2026-12-31"), 1, true), [
+    date("2026-12-21"),
+    date("2027-01-10"),
+  ]);
+});
+
+test("interval scores include endpoints and count earlier deadlines separately", () => {
+  const rows = [5, -5, 6].map((error) => ({
+    year: 2027,
+    kind: "paper",
+    recentCount: 3,
+    spread: 4.6,
+    actual: date("2027-05-03") - error,
+    errors: { weekday3: error },
+  }));
+  const { scores } = intervalReport(rows, 2027).paper.part;
+  assert.deepEqual(scores["±5"], { days: 11, hits: 2, early: 1, late: 0 });
+  assert.equal(scores.legacy.hits, 1);
+  assert.equal(scores["by tier"].days, 29);
+  assert.equal(scores["1× rounded"].hits, 3);
 });

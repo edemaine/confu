@@ -1,6 +1,6 @@
 "civet solid"
 import {createUniqueId, For, Show} from 'solid-js'
-import {calendarDate, deadlineLabel, humanEdition, predictionConfidence, predictionDate, predictionExplanation} from '../lib/format.civet'
+import {calendarDate, deadlineLabel, humanEdition, predictionConfidence, predictionDate, predictionExplanation, predictionWindow} from '../lib/format.civet'
 
 export function predictionTitle(entry)
   if entry.prediction.extensionDays
@@ -29,6 +29,7 @@ export default function PredictionInfo({entry, seriesHref, popoverId, withPill})
       <button type="button" class="control" attr:popovertarget={id} attr:popovertargetaction="hide" aria-label="Close prediction details">×</button>
       <strong>{event} · {kind}</strong>
       <p>{timing} · {heading}</p>
+      <p>{predictionWindow(entry)}</p>
       <Show when={entry.predictedEdition}><p>Confu has no announcement for this edition.</p></Show>
       <Show when={extensionDays} fallback={
         <Show when={entry.prediction.recentCount} fallback={

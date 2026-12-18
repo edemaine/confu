@@ -1,3 +1,4 @@
+import { intervalReport } from "./prediction-intervals.mjs";
 import { reportUncertainty } from "./prediction-uncertainty.mjs";
 import { trial, compare } from "./prediction-windows.mjs";
 import { nextEditions } from "../src/lib/recurrence.mjs";
@@ -13,7 +14,7 @@ const pct = (n, total) => (total ? ((100 * n) / total).toFixed(1) + "%" : "—")
 const order = (a, b) =>
   (a.dates[0]?.start ?? "").localeCompare(b.dates[0]?.start ?? "");
 
-export function evaluate(series, end) {
+export function evaluate(series, end, intervalsOnly = false) {
   if (!Number.isInteger(end) || end < 1900 || end > 9999)
     throw Error("Expected a final edition year");
   const trials = [];
@@ -177,6 +178,7 @@ export function evaluate(series, end) {
       }
     }
   }
+  if (intervalsOnly) return intervalReport(trials, end - 9);
   console.log(
     "Held-out edition years",
     end - 9,

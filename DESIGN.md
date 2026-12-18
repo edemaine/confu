@@ -201,7 +201,7 @@ measure accuracy.
 `predictionIndex(today)` generates planning estimates separately from
 `dateIndex()`. Timeline and Calendar combine both indexes. Keep estimates
 out of YAML, the archive, statistics, downloads and announced-date feeds. Each row carries a stable prediction UID, a
-`prediction` object with the source editions and precision, and a
+`prediction` object with the source editions and interval radius in weeks, and a
 `predictedEdition` flag. An unannounced edition links to its series.
 An announced edition keeps its own link and known location. Never infer a
 location, clock time or time zone.
@@ -213,12 +213,16 @@ location, clock time or time zone.
   years of pairs, one meeting per half-year, four to eight months apart.
   Treat each half as a separate history. A single announced season can
   follow three complete pairs.
-- Generate upcoming cycles from the latest edition. Stop when the next
+- Predict only the next unannounced edition, one per season for series
+  held twice a year. If one season is announced, predict the missing
+  season that year and the announced season's next occurrence.
+  Continue filling missing dates for announced editions. Stop when the next
   expected year has passed or its typical meeting date (median shifted
   start) has passed without a catalog entry. Explicit skips and canceled
   editions bridge gaps. A frequency override alone does not.
   Include dates through the same day 18 months later, clamped to month end.
-  Look one edition year beyond the window for earlier submission dates.
+  Include a submission deadline inside the window even if the next
+  meeting itself falls beyond it.
   Never use predictions as observations.
 - Suppress predicted deadlines within 30 days, including possible
   extensions. Hide an extension when its base prediction is hidden or
@@ -255,14 +259,20 @@ with other kinds of revisions.
 
 For each predicted date, measure the mean absolute distance from the
 ordinary median of the shifted dates in the last five editions. Cap each
-distance at 60 days. The display precision follows this spread.
+distance at 60 days. The planning window follows this spread.
 
-| Spread | Precision | Example |
+| Spread | Radius | Example |
 | --- | --- | --- |
-| Up to 3 days | Day | ≈ April 3 |
-| Over 3 through 7 days | Part of month | Early April |
-| Over 7 through 12 days | Month | April |
-| Over 12 days | Adaptive history, month only | April |
+| Up to 3 days | 1 week | May 3 ± 1 week |
+| Over 3 through 7 days | 2 weeks | May 3 ± 2 weeks |
+| Over 7 through 12 days | 3 weeks | May 3 ± 3 weeks |
+| Over 12 days | 6 weeks | May 3 ± 6 weeks |
+
+Show the estimated date and radius on Timeline and detail pages. In the
+popup and the predictions feed, also show both endpoints, inclusive.
+For a meeting, center the window on the start date and preserve the
+estimated duration. The window changes neither calendar placement nor
+the deadline cutoff. These are planning estimates, not guaranteed limits.
 
 When spread exceeds 12 days, find the longest complete run ending at the
 latest comparable edition with spread at most 12 days. Try five editions
@@ -442,6 +452,25 @@ Only 54% and 56% respectively had the right month. About one in five
 additional forecasts missed by over 30 days. The adaptive rule above prioritizes
 visibility for planning. The backtest reports the extra forecasts separately
 by run length, including how often they missed by more than a month.
+
+#### Date interval backtest
+
+Run `pnpm --silent evaluate:predictions --intervals 2025` for JSON scores
+over 2016–2025. Use the same historical trials, requiring two observations
+in the latest three cycles for deadlines. Choose the point estimate and
+spread tier from prior editions only. Compare alternative labels on the
+same forecasts. This tests date accuracy without simulating publication
+times or the 30-day cutoff.
+
+Each score reports mean inclusive days, hits, and how often the actual date
+fell before or after the window. Treat early, mid and late as days 1–10,
+11–20 and 21–end. Spread multiples round up to whole days with a three-day
+minimum. Rounded phrases expand both endpoints to whole parts of months.
+The trial by tier uses ±7, 14, 21 and 42 days in order of increasing spread.
+The legacy ≈ label has no defined width, so it has no coverage score.
+In the 2016–2025 backtest these windows covered 2,149 of 2,732 deadlines
+and 1,039 of 1,307 conference starts. The widths were chosen on this
+sample. Coverage may differ for future dates and individual series.
 
 ## Open questions
 
