@@ -15,9 +15,12 @@ export function getStaticPaths() {
 }
 
 const { item, edition, redirect } = Astro.props;
-const predictions = redirect ? [] : predictedEditionsFor(item).map(edition => {
+const predictions = redirect ? [] : predictedEditionsFor(item).flatMap(edition => {
   const entries = predictionsFor(edition);
-  return { edition, estimate: entries.find(entry => entry.span) ?? entries[0] };
+  const meeting = entries.find(entry => entry.span);
+  // A deadline-only row can advance to the next estimate between builds.
+  return (meeting ? [meeting] : entries.filter(entry => !entry.prediction.extensionDays))
+    .map(estimate => ({ edition, estimate }));
 });
 ---
 {redirect ? <LegacyRedirect href={edition?.href ?? item.href} item={item} edition={edition} /> : <Event series={item}>

@@ -217,9 +217,10 @@ location, clock time or time zone.
 - Predict only the next unannounced edition, one per season for series
   held twice a year. If one season is announced, predict the missing
   season that year and the announced season's next occurrence.
-  Continue filling missing dates for announced editions. Stop when the next
-  expected year has passed or its typical meeting date (median shifted
-  start) has passed without a catalog entry. Explicit skips and canceled
+  Continue filling missing dates for announced editions. Expire a meeting
+  after its predicted start day, separately for each season. Use the
+  median shifted start to detect a missed meeting only when there is no
+  start estimate. Do not advance past a missed year. Explicit skips and canceled
   editions bridge gaps. A frequency override alone does not.
   Include dates through the same day 18 months later, clamped to month end.
   Include a submission deadline inside the window even if the next
@@ -227,19 +228,45 @@ location, clock time or time zone.
   Never use predictions as observations.
 - Suppress predicted deadlines within 30 days, including possible
   extensions. Hide an extension when its base prediction is hidden or
-  the published original deadline passes. For unannounced editions,
-  omit notification and camera-ready estimates.
+  the published original deadline passes. Recheck cutoffs in the browser
+  on Timeline, Calendar, series and edition pages. Include notification and
+  camera-ready estimates even when the entire edition is predicted.
 - For an announced edition, fill missing dates independently even without
   a regular schedule. Two comparable prior dates suffice. Published dates,
   including approximate, tentative, postponed and undated deadlines, take
   precedence. Skip ambiguous rounds and multiple conference spans.
 - Match deadlines by milestone, deliverable, label and sorted track names.
-  Treat an omitted deliverable as paper for matching. Include paper,
+  Treat an omitted deliverable as paper for matching only. Preserve
+  generic submission labels. Exclude financial aid and travel grants
+  from forecasts and keep published dates visible. Include paper,
   abstract and extended abstract submissions, submission registration,
   notification and camera-ready deadlines. Exclude other deliverables.
   Suppress deadlines on or after a known or predicted conference start.
+  Within the same label and tracks, check registration, abstract, paper,
+  notification and camera-ready dates in that order. Published dates take
+  precedence. Omit a conflicting estimate, preferring earlier stages when
+  both are predicted. Check possible extensions last and require a base.
 
 ### Dates and precision
+
+For notifications, use the announced original submission deadline plus
+the median historical gap. For camera-ready deadlines, prefer an announced
+notification date, then the announced original submission deadline. Require
+two usable pairs among the latest three comparable editions, matching
+deliverable, label and tracks. Ignore negative gaps and round half days up.
+Use original dates before extensions for both ends of historical pairs.
+Skip ambiguous, approximate or provisional anchors. If no anchor qualifies,
+predict the milestone independently from its calendar history. A predicted
+submission or notification never anchors a later milestone. Possible
+extensions still use the separate delay rule below.
+
+Show the anchor and historical date pairs in the popup and predictions
+feed. For relative estimates, apply the spread calculation to the paired
+gaps. Use a two-week minimum for submission to camera-ready estimates.
+In the 2016–2025 comparison, only 161 of 250 low-spread cases fell within
+one week for that pairing. The final windows covered 565 of 718 notifications,
+489 of 593 camera-ready dates from submission and 494 of 597 from notification.
+These are retrospective calibration results on the same sample.
 
 Shift prior dates by the difference in edition years, preserving the local
 calendar day and any previous-year offset. Map February 29 to February 28
@@ -258,7 +285,7 @@ of the base date spread and the spread of the three delays for extension
 precision, taking a published base date as fixed. Ignore histories
 with other kinds of revisions.
 
-For each predicted date, measure the mean absolute distance from the
+For each calendar-based estimate, measure the mean absolute distance from the
 ordinary median of the shifted dates in the last five editions. Cap each
 distance at 60 days. The planning window follows this spread.
 
@@ -484,6 +511,32 @@ The legacy ≈ label has no defined width, so it has no coverage score.
 In the 2016–2025 backtest these windows covered 2,149 of 2,732 deadlines
 and 1,039 of 1,307 conference starts. The widths were chosen on this
 sample. Coverage may differ for future dates and individual series.
+
+#### Relative deadline backtest
+
+Run `pnpm --silent evaluate:predictions --relative 2025` for the 2016–2025
+comparison. For each eligible edition, take the median nonnegative gap
+from at least two paired observations in the three preceding cycles.
+Use original deadlines before extensions. Compare the adaptive calendar
+estimate with adding the gap to either the actual earlier date or its
+independent calendar estimate. Also test averaging each result with the
+calendar estimate. All models in a comparison use the same held-out cases.
+The known-date scenario assumes that date was available. The catalog
+does not record when organizers published it. The experiment scores dates
+before display cutoffs and ordering checks, excluding labeled or tracked rounds.
+
+For 718 notifications, mean absolute error was 13.9 days with calendar
+dates, 7.9 from known paper deadlines and 14.6 from predicted deadlines.
+For 527 camera-ready dates with both comparisons available, error was
+14.8 days with calendar dates, 10.7 from known paper deadlines and 7.6
+from known notifications. Predicted anchors gave 15.8 and 15.6 days.
+
+For extensions, require three consecutive delays with spread at most
+12 days. Of 70 opportunities with a known submission date, 48 recorded
+another extension. The median delay was within three days in 33 of those
+48. Score timing separately from occurrence. The paired timing comparison
+also requires an eligible predicted base date and compares against a
+direct calendar estimate of the extended date.
 
 ## Open questions
 

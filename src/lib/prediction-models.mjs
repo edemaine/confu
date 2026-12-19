@@ -103,6 +103,12 @@ export function radiusWeeks(spread) {
   return spread <= 3 ? 1 : spread <= 7 ? 2 : spread <= 12 ? 3 : 6;
 }
 
+export function relativeWeeks(spread, from, to) {
+  // Submission to final copy spans two stages, even for stable schedules.
+  const minimum = from === "submission" && to === "camera-ready" ? 2 : 1;
+  return Math.max(minimum, radiusWeeks(spread));
+}
+
 export function historicalSpread(days) {
   const projected = days
     .slice(0, 5)
@@ -113,6 +119,20 @@ export function historicalSpread(days) {
     projected.reduce((s, x) => s + Math.min(60, Math.abs(x - center)), 0) /
     projected.length;
   return spread;
+}
+
+// Newest first. Missing pairs count toward the three-edition limit.
+export function relativeInterval(pairs) {
+  const sources = pairs
+    .slice(0, 3)
+    .filter(({ from, to }) => from != null && to != null && to >= from);
+  if (sources.length < 2) return;
+  const gaps = sources.map(({ from, to }) => to - from);
+  return {
+    days: Math.round(median(gaps)),
+    spread: historicalSpread(gaps.map((projected) => ({ projected }))),
+    sources,
+  };
 }
 
 // Newest first. A missing observation breaks a run. Check every length

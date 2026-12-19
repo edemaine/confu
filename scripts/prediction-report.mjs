@@ -1,3 +1,4 @@
+import { relativeTrials, relativeReport } from "./prediction-relative.mjs";
 import { intervalReport } from "./prediction-intervals.mjs";
 import { reportUncertainty } from "./prediction-uncertainty.mjs";
 import { trial, compare } from "./prediction-windows.mjs";
@@ -14,10 +15,11 @@ const pct = (n, total) => (total ? ((100 * n) / total).toFixed(1) + "%" : "—")
 const order = (a, b) =>
   (a.dates[0]?.start ?? "").localeCompare(b.dates[0]?.start ?? "");
 
-export function evaluate(series, end, intervalsOnly = false) {
+export function evaluate(series, end, report) {
   if (!Number.isInteger(end) || end < 1900 || end > 9999)
     throw Error("Expected a final edition year");
   const trials = [];
+  const relative = [];
   const afterIncrease = { shorter: 0, same: 0, longer: 0 };
   const errors = new Map();
   const counts = new Map();
@@ -69,6 +71,11 @@ export function evaluate(series, end, intervalsOnly = false) {
             const prior = history.get(y);
             cycles.push(prior?.length === size ? prior[slot] : undefined);
           }
+        }
+        if (report === "relative") {
+          if (year >= end - 9 && cycles.length)
+            relative.push(...relativeTrials(target, cycles));
+          continue;
         }
         const past = cycles.slice(0, 5).filter(Boolean);
         for (const [kind, value] of target.values) {
@@ -178,7 +185,8 @@ export function evaluate(series, end, intervalsOnly = false) {
       }
     }
   }
-  if (intervalsOnly) return intervalReport(trials, end - 9);
+  if (report === "relative") return relativeReport(relative);
+  if (report === "intervals") return intervalReport(trials, end - 9);
   console.log(
     "Held-out edition years",
     end - 9,

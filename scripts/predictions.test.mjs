@@ -1,3 +1,5 @@
+import { relativeTrials, relativeReport } from "./prediction-relative.mjs";
+import { predictionActive } from "../src/lib/prediction-expiry.mjs";
 import { interval, intervalReport } from "./prediction-intervals.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
@@ -200,7 +202,10 @@ test("announced editions can have missing dates alongside one new edition", () =
   const next = meeting(2027, { deadlines: [] });
   assert.deepEqual(
     predict([...regular(), next]).map((e) => [e.year, e.predictedEdition]),
-    [[2027, false], [2028, true]],
+    [
+      [2027, false],
+      [2028, true],
+    ],
   );
 });
 test("a predicted URL becomes the announced edition URL without changing its history", () => {
@@ -305,10 +310,10 @@ test("separate two seasons, including a partially announced year", () => {
     }),
   ]);
   const entries = predict([...past, meeting(2027)], undefined, "2027-05-10");
-  assert.deepEqual([...new Set(entries.map((e) => e.href))], [
-    "/X/2027-fall/",
-    "/X/2028-spring/",
-  ]);
+  assert.deepEqual(
+    [...new Set(entries.map((e) => e.href))],
+    ["/X/2027-fall/", "/X/2028-spring/"],
+  );
   assert.deepEqual(
     [...new Set(entries.map((e) => e.editionKey))],
     ["2027-fall", "2028-spring"],
@@ -423,7 +428,7 @@ test("stop after a missed meeting, but allow explicit gaps", () => {
     ).some((e) => e.year === 2028),
   );
 });
-test("hide deadlines at 30 days and reserve later milestones for known editions", () => {
+test("predict later milestones independently even after a predicted submission expires", () => {
   const past = regular();
   for (const e of past) {
     e.deadlines.push(
@@ -435,8 +440,19 @@ test("hide deadlines at 30 days and reserve later milestones for known editions"
     predict(editions, undefined, today)
       .filter((e) => e.year === 2027 && e.deadline)
       .map((e) => e.deadline.milestone);
-  assert.deepEqual(milestonesFor(past, "2026-11-09"), ["submission"]);
-  assert.deepEqual(milestonesFor(past, "2026-11-10"), []);
+  assert.deepEqual(milestonesFor(past, "2026-11-09"), [
+    "submission",
+    "notification",
+    "camera-ready",
+  ]);
+  assert.deepEqual(milestonesFor(past, "2026-11-10"), [
+    "notification",
+    "camera-ready",
+  ]);
+  assert.ok(
+    predict(past).every((e) => e.predictedEdition && !e.prediction.relative),
+  );
+  assert.deepEqual(milestonesFor(past, "2027-01-02"), ["camera-ready"]);
   assert.deepEqual(
     milestonesFor([...past, meeting(2027, { deadlines: [] })], "2026-11-10"),
     ["notification", "camera-ready"],
@@ -569,4 +585,227 @@ test("interval scores include endpoints and count earlier deadlines separately",
   assert.equal(scores.legacy.hits, 1);
   assert.equal(scores["by tier"].days, 29);
   assert.equal(scores["1× rounded"].hits, 3);
+});
+
+test("expire shifted meetings by their prediction and each season separately", () => {
+  const past = regular();
+  past[2].dates = [{ start: "2026-11-07" }];
+  assert.equal(predict(past, undefined, "2027-10-24")[0].date, "2027-11-07");
+  assert.deepEqual(predict(past, undefined, "2027-11-08"), []);
+  const pairs = regular().flatMap((e) => [
+    e,
+    meeting(e.year, {
+      key: e.key + "-fall",
+      dates: [{ start: e.year + "-11-10" }],
+      deadlines: [],
+    }),
+  ]);
+  assert.deepEqual(
+    predict(pairs, undefined, "2027-06-11").map((e) => e.date),
+    ["2027-11-10"],
+  );
+});
+
+test("omit aid forecasts without relabeling generic submissions or changing published data", () => {
+  const past = regular();
+  for (const e of past) {
+    for (const milestone of ["submission", "notification"])
+      e.deadlines.push({
+        milestone,
+        label: "Financial aid applications",
+        at: e.year + "-03-01",
+      });
+    e.deadlines.push({
+      milestone: "submission",
+      tracks: ["Financial aid"],
+      at: e.year + "-03-01",
+    });
+  }
+  const snapshot = structuredClone(past);
+  const rows = predict([...past, meeting(2027, { deadlines: [] })]).filter(
+    (e) => e.year === 2027,
+  );
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].deadline.deliverable, undefined);
+  assert.deepEqual(past, snapshot);
+});
+
+test("respect announced dates, prefer earlier stages and keep independent tracks", () => {
+  const past = regular();
+  for (const e of past) {
+    e.deadlines.push(
+      { milestone: "notification", at: e.year + "-03-21" },
+      { milestone: "camera-ready", at: e.year + "-03-03" },
+      { milestone: "camera-ready", tracks: ["B"], at: e.year + "-03-03" },
+    );
+  }
+  const forecasts = (deadlines) =>
+    predict([...past, meeting(2027, { deadlines })])
+      .filter((e) => e.year === 2027)
+      .map((e) => e.deadline.milestone + (e.deadline.tracks ?? ""))
+      .sort();
+  assert.deepEqual(forecasts([]), [
+    "camera-readyB",
+    "notification",
+    "submission",
+  ]);
+  assert.deepEqual(
+    forecasts([{ milestone: "camera-ready", at: "2027-03-02" }]),
+    ["submission"],
+  );
+  assert.deepEqual(
+    forecasts([{ milestone: "notification", at: "2026-12-01" }]),
+    ["camera-ready", "camera-readyB"],
+  );
+});
+
+test("the browser honors cutoff days and exact extension expiration", () => {
+  const instant = Date.parse("2027-01-25T06:00:00Z");
+  const p = {
+    cutoff: "2027-02-01",
+    baseInstant: instant,
+    baseDate: "2027-01-24",
+  };
+  assert.ok(predictionActive(p, "2027-01-25", instant - 1));
+  assert.ok(!predictionActive(p, "2027-01-25", instant));
+  assert.ok(!predictionActive({ cutoff: "2027-02-01" }, "2027-02-01", instant));
+  assert.ok(
+    !predictionActive({ ...p, baseInstant: undefined }, "2027-01-25", instant),
+  );
+});
+
+test("relative forecasts use only prior gaps, and separate known and estimated dates", () => {
+  function edition(year, shift, extra = 7) {
+    const start = date(year + "-02-01") + shift;
+    return {
+      year,
+      values: new Map([
+        ["paper", { at: start, extension: extra }],
+        ["notification", { at: start + 30, extension: 0 }],
+        ["camera-ready", { at: start + 40, extension: 0 }],
+      ]),
+    };
+  }
+  const cycles = [2025, 2024, 2023].map((y) => edition(y, 0));
+  const target = edition(2026, 20);
+  const report = relativeReport(relativeTrials(target, cycles));
+  const notice = report["paper → notification"].models;
+  assert.equal(notice.known.mae, 0);
+  assert.equal(notice.predicted.mae, 20);
+  assert.equal(report["camera-ready shared"].models.knownNotice.mae, 0);
+  assert.equal(report["submission → extended"].models.known.mae, 0);
+  target.values.get("notification").at += 12;
+  assert.equal(
+    relativeReport(relativeTrials(target, cycles))["paper → notification"]
+      .models.known.mae,
+    12,
+  );
+  const noExtension = relativeReport(
+    relativeTrials(edition(2026, 0, 0), cycles),
+  );
+  assert.equal(noExtension.extension.extended, 0);
+  assert.equal(noExtension["submission → extended"], undefined);
+  cycles[1].values.delete("paper");
+  cycles[2].values.delete("paper");
+  assert.equal(
+    relativeReport(relativeTrials(target, cycles))["paper → notification"],
+    undefined,
+  );
+});
+
+function pairedHistory() {
+  return regular().map((e) =>
+    meeting(e.year, {
+      deadlines: [
+        {
+          milestone: "submission",
+          deliverable: "paper",
+          at: e.year + "-03-08",
+          previous: [{ at: e.year + "-03-01", reason: "extended" }],
+        },
+        { milestone: "notification", at: e.year + "-04-01" },
+        { milestone: "camera-ready", at: e.year + "-04-15" },
+      ],
+    }),
+  );
+}
+
+test("use the original submission without chaining a predicted notification", () => {
+  const past = pairedHistory();
+  const target = meeting(2027, {
+    deadlines: [
+      {
+        milestone: "submission",
+        at: "2027-03-20",
+        previous: [{ reason: "extended", at: "2027-03-10" }],
+      },
+    ],
+  });
+  const entries = predict([...past, target]).filter((e) => e.year === 2027);
+  assert.deepEqual(
+    entries.map((e) => [
+      e.date,
+      e.prediction.relative.milestone,
+      e.prediction.relative.days,
+      e.prediction.radiusWeeks,
+    ]),
+    [
+      ["2027-04-10", "submission", 31, 1],
+      ["2027-04-24", "submission", 45, 2],
+    ],
+  );
+  assert.equal(entries[0].prediction.sources[0].from, "2026-03-01");
+  assert.equal(entries[0].prediction.relative.date, "2027-03-10");
+  target.deadlines.push({ milestone: "notification", at: "2027-04-20" });
+  const camera = predict([...past, target]).find((e) => e.year === 2027);
+  assert.equal(camera.date, "2027-05-04");
+  assert.equal(camera.prediction.relative.milestone, "notification");
+  assert.equal(camera.prediction.radiusWeeks, 1);
+  assert.equal(camera.uid, entries[1].uid);
+});
+
+test("require two recent matched pairs and fall back from notification to submission to calendar", () => {
+  const past = pairedHistory();
+  const target = meeting(2027, {
+    deadlines: [
+      { milestone: "submission", at: "2027-03-10" },
+      { milestone: "notification", at: "2027-04-02" },
+    ],
+  });
+  const camera = () =>
+    predict([...past, target]).find(
+      (e) => e.year === 2027 && e.deadline?.milestone === "camera-ready",
+    );
+  past[0].deadlines[1].tracks = ["other"];
+  assert.equal(camera().prediction.sources.length, 2);
+  past[1].deadlines[1].label = "different round";
+  assert.equal(camera().prediction.relative.milestone, "submission");
+  target.deadlines[0].status = "tentative";
+  assert.equal(camera().prediction.relative, undefined);
+  delete target.deadlines[0].status;
+  target.deadlines[0].at = { month: "2027-03" };
+  assert.equal(camera().prediction.relative, undefined);
+  target.deadlines[0].at = "2027-03-10";
+  target.deadlines.push({ ...target.deadlines[0] });
+  assert.equal(camera().prediction.relative, undefined);
+});
+
+test("relative forecasts respect the cutoff, conference start and announced placeholders", () => {
+  const past = pairedHistory();
+  const target = meeting(2027, {
+    deadlines: [{ milestone: "submission", at: "2027-03-10" }],
+  });
+  const rows = (today) =>
+    predict([...past, target], undefined, today).filter((e) => e.year === 2027);
+  assert.deepEqual(
+    rows("2027-03-10").map((e) => e.date),
+    ["2027-04-10", "2027-04-24"],
+  );
+  assert.deepEqual(
+    rows("2027-03-11").map((e) => e.date),
+    ["2027-04-24"],
+  );
+  target.dates = [{ start: "2027-04-24" }];
+  target.deadlines.push({ milestone: "notification", status: "postponed" });
+  assert.deepEqual(rows("2027-03-10"), []);
 });

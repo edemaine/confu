@@ -6,6 +6,7 @@ import {dateHref, matchesTopics, query, queryFromParams, queryReady, selectedDat
 import {peopleMatchLabel, useEventSearch} from '../lib/search.civet'
 import {sitePath} from '../lib/site-path.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
+import {predictionActive} from '../lib/prediction-expiry.mjs'
 import PredictionInfo, {predictionTitle} from './PredictionInfo.civet'
 import MonthCalendar from './MonthCalendar.civet'
 import CalendarLink from './CalendarLink.civet'
@@ -94,9 +95,7 @@ export default function Agenda(props)
   search := useEventSearch(mounted)
   searching := search.active
   activePrediction := (entry) ->
-    {cutoff, baseDate, baseInstant} := entry.prediction
-    showPredictions() && entry.ends >= today() && (!cutoff || cutoff > today()) &&
-      (baseInstant != null ? baseInstant > now() : !baseDate || baseDate >= today())
+    showPredictions() && predictionActive(entry.prediction, today(), now())
 
   upcoming := (entry) ->
     at := entry.deadline?.at

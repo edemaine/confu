@@ -25,6 +25,8 @@ predictionDescription := (entry) ->
   {sources, extensionDays, baseDate} := entry.prediction
   history := if extensionDays
     sources.slice(0, 3).map((s) => `${s.edition} (+${s.extensionDays} days)`)
+  else if entry.prediction.relative
+    sources.map((s) => `${announcedTime(s.from)} → ${announcedTime(s.date)} (${s.days} ${s.days === 1 ? 'day' : 'days'})`)
   else
     sources.map((s) => announcedTime(s.date))
   [

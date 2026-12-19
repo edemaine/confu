@@ -1,7 +1,8 @@
 "civet solid"
-import {For, Show} from 'solid-js'
-import {announcedTime, approximateDate, dateOf, deadlineLabel, topicLabel} from '../lib/format.civet'
+import {createMemo, For, Show} from 'solid-js'
+import {announcedTime, approximateDate, dateOf, deadlineLabel, localDateKey, topicLabel} from '../lib/format.civet'
 import {deadlineStatus, useDeadlineClock} from '../lib/deadline-clock.civet'
+import {predictionActive} from '../lib/prediction-expiry.mjs'
 import PredictedDate, {PredictedLabel} from './PredictedDate.civet'
 import CalendarLink from './CalendarLink.civet'
 
@@ -24,25 +25,34 @@ export default function EditionDeadlines({deadlines, predictions, seriesHref})
       return group
     group.sort((a, b) => (dateOf(a.at) ?? '9999').localeCompare(dateOf(b.at) ?? '9999'))
 
-  <section class="detail-card" aria-label="Deadlines">
-    <h2>Deadlines</h2>
-    <dl class="details-list">
-      <For each={groupedDeadlines}>{(deadline) =>
-        if deadline.entry
-          return <div>
-            <dt class="detail-label"><PredictedLabel entry={deadline.entry} /></dt>
-            <dd><PredictedDate entry={deadline.entry} seriesHref={seriesHref} /></dd>
+  visible := createMemo ->
+    instant := now()
+    if instant == null
+      return groupedDeadlines
+    today := localDateKey(new Date(instant))
+    groupedDeadlines.filter((d) => !d.entry || predictionActive(d.entry.prediction, today, instant))
+
+  <Show when={visible().length}>
+    <section class="detail-card" aria-label="Deadlines">
+      <h2>Deadlines</h2>
+      <dl class="details-list">
+        <For each={visible()}>{(deadline) =>
+          if deadline.entry
+            return <div>
+              <dt class="detail-label"><PredictedLabel entry={deadline.entry} /></dt>
+              <dd><PredictedDate entry={deadline.entry} seriesHref={seriesHref} /></dd>
+            </div>
+          <div>
+            <dt class="detail-label">{deadlineLabel(deadline, {includeDeadline: false})}
+              <Show when={deadline.tracks?.length}><span>{deadline.tracks.map(topicLabel).join(', ')}</span></Show>
+            </dt>
+            <dd>
+              <DeadlineDate at={deadline.at} /><i>{deadlineStatus(deadline.at, now())}</i>
+              <Show when={deadline.status}><span>{topicLabel(deadline.status)}</span></Show>
+              <For each={deadline.previous}>{(previous) => <span>Previously <DeadlineDate at={previous.at} /></span>}</For>
+            </dd>
           </div>
-        <div>
-          <dt class="detail-label">{deadlineLabel(deadline, {includeDeadline: false})}
-            <Show when={deadline.tracks?.length}><span>{deadline.tracks.map(topicLabel).join(', ')}</span></Show>
-          </dt>
-          <dd>
-            <DeadlineDate at={deadline.at} /><i>{deadlineStatus(deadline.at, now())}</i>
-            <Show when={deadline.status}><span>{topicLabel(deadline.status)}</span></Show>
-            <For each={deadline.previous}>{(previous) => <span>Previously <DeadlineDate at={previous.at} /></span>}</For>
-          </dd>
-        </div>
-      }</For>
-    </dl>
-  </section>
+        }</For>
+      </dl>
+    </section>
+  </Show>

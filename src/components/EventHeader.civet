@@ -27,7 +27,7 @@ export default function EventHeader({series, predictions, edition, updatedOn, pa
     <nav class="edition-tabs" aria-label="Event years">
       <a href={series.href} aria-current={edition ? undefined : 'page'} data-astro-prefetch="hover">Overview</a>
       <For each={predictions}>{(item) =>
-        <a class="predicted" href={item.href} title={`${humanEdition(item)} · Predicted edition`} aria-current={item.key === edition?.key ? 'page' : undefined} data-astro-prefetch="hover">{item.key} ??</a>
+        <a class="predicted" data-prediction-cutoff={item.cutoff} href={item.href} title={`${humanEdition(item)} · Predicted edition`} aria-current={item.key === edition?.key ? 'page' : undefined} data-astro-prefetch="hover">{item.key} ??</a>
       }</For>
       <For each={series.editions}>{(item) =>
         <a href={item.href} title={humanEdition(item)} aria-current={item.key === edition?.key ? 'page' : undefined} data-astro-prefetch="hover">{item.key === 'undated' ? 'Undated' : item.key}</a>

@@ -17,6 +17,34 @@ const pageUrl = new URL(edition?.href ?? series.href, Astro.site ?? Astro.url).h
   <EventLocationMap series={series} edition={edition} />
   <EventDateHistory series={series} edition={edition} />
   <EventHistory series={series} edition={edition} />
+  <script>
+    import { localDateKey } from '../lib/format.civet';
+    import { predictionActive } from '../lib/prediction-expiry.mjs';
+
+    // Static tabs, series rows and meeting dates only expire at local midnight.
+    const estimates = document.querySelectorAll<HTMLElement>('[data-prediction-cutoff]');
+    function refresh() {
+      const today = localDateKey();
+      const shown = new Set<string>();
+      for (const node of estimates) {
+        const cutoff = node.dataset.predictionCutoff;
+        if (!predictionActive({ cutoff }, today, Date.now())) {
+          node.remove();
+          continue;
+        }
+        const key = node.dataset.predictionRow;
+        if (key) {
+          node.hidden = shown.has(key);
+          shown.add(key);
+        }
+      }
+    }
+    if (estimates.length) {
+      refresh();
+      document.addEventListener('visibilitychange', refresh);
+      setInterval(refresh, 15_000);
+    }
+  </script>
   <script>import '../lib/plot-tooltip.civet';</script>
   <script>import '../lib/plot-breakdowns.civet';</script>
 </Site>

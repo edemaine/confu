@@ -26,10 +26,15 @@ for (const name of ["all", "conferences", "submissions", "predictions"]) {
       const [series, edition] = url.pathname.split("/").filter(Boolean).slice(-2);
       assert.ok(series && edition, url.href);
       const page = join(root, series, edition, "index.html");
-      if (!pages.has(page)) {
+      const gap = block.match(/median historical gap of \d+ days?/);
+      if (!pages.has(page) || gap) {
         const html = readFileSync(page, "utf8");
         assert.ok(html.includes('id="edition-title"'), url.href);
         assert.ok(html.includes('class="prediction-info"'), url.href);
+        if (gap) {
+          assert.ok(html.includes(gap[0]), url.href);
+          assert.ok(html.includes(" → ") && block.includes(" → "), url.href);
+        }
         pages.add(page);
       }
       predicted.add(uid);

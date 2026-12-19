@@ -40,7 +40,11 @@ export function predictionConfidence({recentCount})
   if recentCount
     return 'Recent history only'
 
-export function predictionExplanation({recentCount})
+export function predictionExplanation({recentCount, relative})
+  if relative
+    {milestone, date, days} := relative
+    anchor := milestone === 'notification' ? 'announced notification date' : 'original submission deadline'
+    return `This estimate adds the median historical gap of ${days} ${days === 1 ? 'day' : 'days'} to the ${anchor} (${calendarDate(date)}).`
   if recentCount === 1
     return 'Dates varied widely. This estimate repeats the most recent date. The actual date could fall in a different month.'
   if recentCount

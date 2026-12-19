@@ -87,9 +87,11 @@ export predictionsFor := (edition) -> predictionsByHref.get(edition.href) ?? []
 // Page-only records stay out of the historical catalog, plots and maps.
 function predictedPages(entries)
   pages := new Map()
-  for entry of entries when entry.predictedEdition && !pages.has(entry.href)
+  for entry of entries when entry.predictedEdition
     {href, seriesHref, editionKey: key, year, acronym, title, topics} := entry
-    pages.set(href, {href, seriesHref, key, year, acronym, title, topics, dates: [], predictedEdition: true})
+    cutoff := entry.prediction.cutoff
+    if !pages.has(href) || pages.get(href).cutoff < cutoff
+      pages.set(href, {href, seriesHref, key, year, acronym, title, topics, dates: [], predictedEdition: true, cutoff})
   Map.groupBy([...pages.values()], (page) => page.seriesHref)
 
 pagesBySeries := predictedPages(snapshot)

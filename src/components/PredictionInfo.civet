@@ -10,14 +10,14 @@ export function predictionTitle(entry)
 
 export default function PredictionInfo({entry, seriesHref, popoverId, withPill})
   id := popoverId ?? `prediction-${createUniqueId()}`
-  {extensionDays, baseDate, spread, duration} := entry.prediction
+  {extensionDays, baseDate, spread, duration, relative} := entry.prediction
   sources := extensionDays ? entry.prediction.sources.slice(0, 3) : entry.prediction.sources
   heading := predictionTitle(entry)
   timing := predictionDate(entry, true)
   event := humanEdition(entry)
   kind := entry.deadline ? deadlineLabel(entry.deadline) : 'Conference'
   evidence := sources.slice(0, entry.prediction.recentCount).map((s) => extensionDays ? `${s.edition} (+${s.extensionDays} days)` : calendarDate(s.date)).join(', ')
-  summary := `${heading} · ${timing} · Based on ${evidence}`
+  summary := `${heading} · ${timing} · ${relative ? predictionExplanation(entry.prediction) : 'Based on ' + evidence}`
   <>
     <button type="button" class={withPill ? 'calendar-prediction' : 'prediction-badge'} attr:popovertarget={id} title={summary} aria-label={`${event} · ${kind} · ${heading}. Show prediction details`}>
       <Show when={withPill} fallback={heading}>
@@ -32,7 +32,7 @@ export default function PredictionInfo({entry, seriesHref, popoverId, withPill})
       <p>{predictionWindow(entry)}</p>
       <Show when={entry.predictedEdition}><p>Confu has no announcement for this edition.</p></Show>
       <Show when={extensionDays} fallback={
-        <Show when={entry.prediction.recentCount} fallback={
+        <Show when={relative || entry.prediction.recentCount} fallback={
           <p>Confu gives recent dates more weight and adjusts for recurring weekdays. Historical dates varied by {+spread.toFixed(1)} {+spread.toFixed(1) === 1 ? 'day' : 'days'} on average.</p>
         }>
           <p>{predictionExplanation(entry.prediction)}</p>
@@ -43,7 +43,12 @@ export default function PredictionInfo({entry, seriesHref, popoverId, withPill})
       <Show when={duration}><p>The latest recorded meeting lasted {duration} {duration === 1 ? 'day' : 'days'}.</p></Show>
       <strong>Previous editions</strong>
       <ul><For each={sources}>{(source) =>
-        <li><Show when={seriesHref} fallback={source.edition}><a href={`${seriesHref}${source.edition}/`}>{source.edition}</a></Show> · {calendarDate(source.date)}<Show when={extensionDays}> · +{source.extensionDays} days</Show></li>
+        <li>
+          <Show when={seriesHref} fallback={source.edition}><a href={`${seriesHref}${source.edition}/`}>{source.edition}</a></Show>
+          {' · '}{relative ? `${calendarDate(source.from)} → ` : ''}{calendarDate(source.date)}
+          <Show when={relative}> · {source.days} {source.days === 1 ? 'day' : 'days'}</Show>
+          <Show when={extensionDays}> · +{source.extensionDays} days</Show>
+        </li>
       }</For></ul>
       <Show when={!seriesHref}><a href={entry.href}>Check edition details</a></Show>
     </div>

@@ -125,8 +125,8 @@ export default function Edition({series, edition, relationships, meeting, childr
       </Show>
       <dl class="overview-list">
         <Show when={edition.dates.length || meeting}>
-          <dt class="detail-label">When</dt>
-          <dd>
+          <dt class="detail-label" data-prediction-cutoff={meeting?.prediction.cutoff}>When</dt>
+          <dd data-prediction-cutoff={meeting?.prediction.cutoff}>
             <Show when={meeting}><PredictedDate entry={meeting} seriesHref={series.href} /></Show>
             <For each={edition.dates}>{(span) =>
               <div><CalendarLink date={span.start} end={span.end}>{dateSpan(span)}</CalendarLink></div>
