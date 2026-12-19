@@ -24,12 +24,14 @@ const season = (e) =>
 const deadlineCutoff = 30;
 const submissions = new Set(["submission", "submission-registration"]);
 
-function fieldKey({ milestone, deliverable, label, tracks }) {
+const tracksOf = (d) => d.tracks ?? (d.track ? [d.track] : []);
+
+function fieldKey(d) {
   return JSON.stringify([
-    milestone,
-    deliverable ?? "paper",
-    label,
-    tracks ?? [],
+    d.milestone,
+    d.deliverable ?? "paper",
+    d.label,
+    [...tracksOf(d)].sort(),
   ]);
 }
 
@@ -59,14 +61,14 @@ function fields(e) {
     )
       continue;
     const { deliverable } = d;
-    const tracks = [...(d.tracks ?? (d.track ? [d.track] : []))].sort();
+    const tracks = [...tracksOf(d)].sort();
     if (
       [label, ...tracks].some((text) =>
         /financial (aid|assistance)|travel grants?/i.test(text),
       )
     )
       continue;
-    const key = fieldKey({ milestone, deliverable, label, tracks });
+    const key = fieldKey(d);
     result.set(key, {
       deadline: {
         milestone,
@@ -320,7 +322,21 @@ function predict(item, target, year, slot, past, first, last, nowMs) {
   return orderedPredictions(entries, target?.deadlines ?? []);
 }
 
-// Compare only the same round and track. Published dates take precedence,
+// A month or part of a month constrains ordering without supplying an anchor.
+function dateBounds(at) {
+  if (!at?.month) {
+    const day = date(at);
+    return [day, day];
+  }
+  const first = date(at.month + "-01");
+  if (at.part === "early") return [first, first + 9];
+  if (at.part === "mid") return [first + 10, first + 19];
+  const next = new Date(first * 86400000);
+  const last = next.setUTCMonth(next.getUTCMonth() + 1, 0) / 86400000;
+  return [at.part === "late" ? first + 20 : first, last];
+}
+
+// Compare only the same round and overlapping tracks. Published dates take precedence,
 // then the original submission, notification, final copy, and optional delay.
 function orderedPredictions(entries, published) {
   const rank = (d) => {
@@ -330,15 +346,16 @@ function orderedPredictions(entries, published) {
     if (d.milestone === "notification") return 3;
     if (d.milestone === "camera-ready") return 4;
   };
-  const scope = (d) =>
-    JSON.stringify([
-      d.label,
-      [...(d.tracks ?? (d.track ? [d.track] : []))].sort(),
-    ]);
+  function overlaps(a, b) {
+    if (a.label !== b.label) return false;
+    const left = tracksOf(a),
+      right = tracksOf(b);
+    return left.length ? left.some((t) => right.includes(t)) : !right.length;
+  }
   const accepted = published.filter(
     (d) =>
       rank(d) != null &&
-      date(d.at) != null &&
+      (d.at?.month || date(d.at) != null) &&
       (!d.deliverable ||
         ["abstract", "paper", "extended abstract"].includes(d.deliverable)),
   );
@@ -349,20 +366,23 @@ function orderedPredictions(entries, published) {
     .sort((a, b) => priority(a) - priority(b));
   for (const entry of candidates) {
     const d = entry.deadline;
+    const day = date(d.at);
     if (
-      accepted.some(
-        (other) =>
-          scope(d) === scope(other) &&
-          (rank(d) - rank(other)) * (date(d.at) - date(other.at)) < 0,
-      )
+      accepted.some((other) => {
+        if (!overlaps(d, other)) return false;
+        const [first, last] = dateBounds(other.at);
+        return (
+          (rank(d) > rank(other) && day < first) ||
+          (rank(d) < rank(other) && day > last)
+        );
+      })
     )
       continue;
     if (
       entry.prediction.extensionDays &&
       !accepted.some(
         (other) =>
-          scope(other) === scope(d) &&
-          rank(other) === rank(d) &&
+          fieldKey(other) === fieldKey(d) &&
           date(other.at) === date(entry.prediction.baseDate),
       )
     )

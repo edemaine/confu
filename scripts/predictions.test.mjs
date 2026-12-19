@@ -659,6 +659,57 @@ test("respect announced dates, prefer earlier stages and keep independent tracks
   );
 });
 
+test("shared notifications constrain overlapping tracks in the same round only", () => {
+  const past = regular();
+  for (const e of past) {
+    e.deadlines = [
+      { track: "A" },
+      { tracks: ["B", "C"] },
+      { tracks: ["D"] },
+      { tracks: ["A"], label: "Second round" },
+    ].map((scope) => ({
+      ...scope,
+      milestone: "camera-ready",
+      at: e.year + "-03-10",
+    }));
+  }
+  const target = meeting(2027, {
+    deadlines: [
+      { milestone: "notification", tracks: ["A", "B"], at: "2027-04-10" },
+    ],
+  });
+  assert.deepEqual(
+    predict([...past, target])
+      .filter((e) => e.year === 2027)
+      .map(({ deadline: d }) => d.label ?? d.tracks.join(","))
+      .sort(),
+    ["D", "Second round"],
+  );
+});
+
+test("approximate announcements rule out only definite ordering conflicts", () => {
+  function kept(milestone, day, at) {
+    const past = regular();
+    for (const e of past) e.deadlines = [{ milestone, at: e.year + "-" + day }];
+    const target = meeting(2027, {
+      deadlines: [{ milestone: "notification", at }],
+    });
+    return predict([...past, target]).some((e) => e.year === 2027);
+  }
+  const april = { month: "2027-04" };
+  assert.equal(kept("camera-ready", "03-10", april), false);
+  assert.equal(kept("camera-ready", "04-01", april), true);
+  assert.equal(kept("submission", "04-30", april), true);
+  assert.equal(kept("submission", "05-01", april), false);
+  assert.equal(kept("submission", "04-11", { ...april, part: "early" }), false);
+  assert.equal(kept("camera-ready", "04-11", { ...april, part: "mid" }), true);
+  assert.equal(kept("submission", "04-21", { ...april, part: "mid" }), false);
+  assert.equal(
+    kept("camera-ready", "04-20", { ...april, part: "late" }),
+    false,
+  );
+});
+
 test("the browser honors cutoff days and exact extension expiration", () => {
   const instant = Date.parse("2027-01-25T06:00:00Z");
   const p = {

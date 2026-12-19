@@ -242,8 +242,11 @@ location, clock time or time zone.
   abstract and extended abstract submissions, submission registration,
   notification and camera-ready deadlines. Exclude other deliverables.
   Suppress deadlines on or after a known or predicted conference start.
-  Within the same label and tracks, check registration, abstract, paper,
-  notification and camera-ready dates in that order. Published dates take
+  Within the same label, compare deadlines that share at least one track
+  or both have no tracks. Check registration, abstract, paper, notification
+  and camera-ready dates in that order. For approximate announcements,
+  reject only definite conflicts with the stated month or part of the month
+  (early 1–10, mid 11–20, late 21 through month end). Published dates take
   precedence. Omit a conflicting estimate, preferring earlier stages when
   both are predicted. Check possible extensions last and require a base.
 
