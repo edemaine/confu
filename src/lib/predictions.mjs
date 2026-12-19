@@ -110,6 +110,10 @@ function predict(item, target, year, slot, past, first, last, nowMs) {
   const exclude = new Set(target?.predictions?.exclude);
   const announced = target?.fields ?? new Map();
   const entries = [];
+  const editionKey =
+    target?.key ?? String(year) + (slot == null ? "" : slot ? "-fall" : "-spring");
+  // An explicit edition key always owns its URL, even with a year override.
+  if (!target && item.editions.some((e) => e.key === editionKey)) return [];
   const shared = {
     seriesName: item.acronym,
     acronym: target?.acronym ?? item.acronym,
@@ -118,10 +122,9 @@ function predict(item, target, year, slot, past, first, last, nowMs) {
     topics: target?.topics ?? item.topics ?? [],
     location: target?.location,
     year,
-    href: target?.href ?? item.href,
-    editionKey:
-      target?.key ??
-      String(year) + (slot == null ? "" : slot ? "-fall" : "-spring"),
+    href: target?.href ?? item.href + editionKey + "/",
+    seriesHref: item.href,
+    editionKey,
     predictedEdition: !target,
   };
   let start = target?.dates.length

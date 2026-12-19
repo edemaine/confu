@@ -202,7 +202,8 @@ measure accuracy.
 `dateIndex()`. Timeline and Calendar combine both indexes. Keep estimates
 out of YAML, the archive, statistics, downloads and announced-date feeds. Each row carries a stable prediction UID, a
 `prediction` object with the source editions and interval radius in weeks, and a
-`predictedEdition` flag. An unannounced edition links to its series.
+`predictedEdition` flag. Timeline, Calendar and the predictions feed link
+directly to the edition page, including for unannounced editions.
 An announced edition keeps its own link and known location. Never infer a
 location, clock time or time zone.
 
@@ -294,23 +295,35 @@ Show the estimated date in the popup instead of repeating it in the day
 cell. In both views, use `?` for known editions and
 `??` for predicted editions, independently of date precision. Hover for
 a summary or activate the label for source dates and an explanation.
-Omit countdowns. Timeline and Calendar share a Show predictions checkbox,
+Omit countdowns. Timeline and Calendar share a Predictions checkbox,
 enabled by default. Carry `predictions=0` on links between these views
 when disabled. Merge estimates back into the announced date index when
 loading older entries and omit expired predictions from history.
 
 ### Series and edition pages
 
-Group upcoming predictions by edition above the series archive. An announced
-edition links to its page. A wholly predicted edition has no page, year tab,
-map marker or plot data. On an announced edition page, show an estimated
+List wholly predicted editions at the top of Events with a dashed left
+bar, prediction label and matching year tab marked `??`. Generate a page
+at the normal edition URL with a prominent prediction notice. Use the
+meeting estimate on the series row, or a labeled deadline if only a
+deadline falls in the window. Keep these generated pages separate from
+the historical catalog so they add no map markers or plot data.
+
+An announced edition with the same key takes over its URL. For expired
+forecasts, reconstruct predictions as of January 1 of the current and
+previous year using the current catalog. Redirect those keys to the
+series overview if they have neither an active prediction nor a catalog
+entry. Other missing URLs retain normal 404 behavior.
+
+Keep estimates for announced editions on their individual pages.
+On each edition page, show an estimated
 meeting under When and group predicted deadlines with announced deadlines
 by deliverable. Sort groups containing predictions by date. Keep the
 catalog records unchanged and apply countdowns only to announced dates.
 
 Include the year in date labels on these pages. Link each estimate to its
 Calendar placement and each supporting edition to its historical page.
-The Show predictions filter applies to Timeline and Calendar only.
+The Predictions filter applies to Timeline and Calendar only.
 
 ### Catalog overrides
 

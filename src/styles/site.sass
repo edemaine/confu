@@ -848,17 +848,19 @@ main
 .series-row
   grid-template-columns: 1.6fr 1fr
 
-.series-predictions
-  margin-bottom: 1rem
+.series-row.predicted
+  border-inline-start: 3px dashed var(--prediction)
 
-  .detail-card
-    margin-bottom: .45rem
-    border-inline-start: 3px dashed var(--prediction)
-
-  h3
-    margin: 0 0 .3rem
-    font-size: 1rem
+  .series-event, .calendar-link
     color: var(--prediction)
+
+.prediction-notice
+  margin: .5rem 0
+  padding: .55rem .75rem
+  border: 1px dashed var(--prediction)
+  border-radius: .35rem
+  color: var(--prediction)
+  background: color-mix(in srgb, var(--prediction) 8%, var(--surface))
 
 .predicted-date
   display: flex
@@ -944,6 +946,13 @@ main
 
     &:focus-visible
       outline-offset: -2px
+
+  a.predicted
+    color: var(--prediction)
+    border-bottom: 2px dashed currentColor
+
+    &:hover, &[aria-current]
+      background: color-mix(in srgb, var(--prediction) 14%, var(--surface))
 
   > a:first-child
     border-inline-end: 1px solid var(--line)

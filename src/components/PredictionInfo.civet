@@ -45,6 +45,6 @@ export default function PredictionInfo({entry, seriesHref, popoverId, withPill})
       <ul><For each={sources}>{(source) =>
         <li><Show when={seriesHref} fallback={source.edition}><a href={`${seriesHref}${source.edition}/`}>{source.edition}</a></Show> · {calendarDate(source.date)}<Show when={extensionDays}> · +{source.extensionDays} days</Show></li>
       }</For></ul>
-      <Show when={!seriesHref}><a href={entry.href}>Check {entry.predictedEdition ? 'series' : 'edition'} details</a></Show>
+      <Show when={!seriesHref}><a href={entry.href}>Check edition details</a></Show>
     </div>
   </>

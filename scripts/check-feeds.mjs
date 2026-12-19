@@ -6,6 +6,7 @@ import { join } from "node:path";
 const root = process.argv[2] ?? "dist";
 const announced = new Set();
 const predicted = new Set();
+const pages = new Set();
 for (const name of ["all", "conferences", "submissions", "predictions"]) {
   const text = readFileSync(join(root, "ical", "feeds", name + ".ics"), "utf8");
   const lines = text.replaceAll("\r\n ", "").split("\r\n");
@@ -21,6 +22,16 @@ for (const name of ["all", "conferences", "submissions", "predictions"]) {
       assert.match(block, /^DTSTART;VALUE=DATE:\d{8}$/m);
       assert.match(block, /Estimated timing · .* ± (1 week|[236] weeks)\\n/);
       assert.match(block, /(Deadline|Start date) window · /);
+      const url = new URL(block.match(/^URL:(.+)$/m)[1]);
+      const [series, edition] = url.pathname.split("/").filter(Boolean).slice(-2);
+      assert.ok(series && edition, url.href);
+      const page = join(root, series, edition, "index.html");
+      if (!pages.has(page)) {
+        const html = readFileSync(page, "utf8");
+        assert.ok(html.includes('id="edition-title"'), url.href);
+        assert.ok(html.includes('class="prediction-info"'), url.href);
+        pages.add(page);
+      }
       predicted.add(uid);
     } else {
       assert.doesNotMatch(uid, /@predictions\.confu\.org$/);
@@ -30,5 +41,5 @@ for (const name of ["all", "conferences", "submissions", "predictions"]) {
   }
 }
 console.log(
-  `Checked ${announced.size} announced dates and ${predicted.size} predictions.`,
+  `Checked ${announced.size} announced dates and ${predicted.size} predictions across ${pages.size} edition pages.`,
 );

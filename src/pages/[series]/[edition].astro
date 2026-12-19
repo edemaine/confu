@@ -3,11 +3,12 @@ import Event from '../../layouts/Event.astro';
 import LegacyRedirect from '../../layouts/LegacyRedirect.astro';
 import Edition from '../../components/Edition.civet';
 import EditionDeadlines from '../../components/EditionDeadlines.civet';
-import { legacyRootPaths, series, relationshipsFor, predictionsFor } from '../../lib/catalog.civet';
+import { expiredPredictionPaths, legacyRootPaths, predictedEditionsFor, series, relationshipsFor, predictionsFor } from '../../lib/catalog.civet';
 
 export function getStaticPaths() {
   return [
-    ...series.flatMap(item => item.editions.map(edition => ({
+    ...expiredPredictionPaths(),
+    ...series.flatMap(item => [...predictedEditionsFor(item), ...item.editions].map(edition => ({
       params: { series: item.slug, edition: edition.key },
       props: { item, edition },
     }))),
@@ -22,7 +23,7 @@ const { item, edition, redirect } = Astro.props;
 const predictions = redirect ? [] : predictionsFor(edition);
 const deadlines = predictions.filter(entry => entry.deadline);
 ---
-{redirect ? <LegacyRedirect href={edition.href} item={item} edition={edition} /> : <Event series={item} edition={edition}>
+{redirect ? <LegacyRedirect href={edition?.href ?? item.href} item={item} edition={edition} /> : <Event series={item} edition={edition}>
   <Edition meeting={predictions.find(entry => entry.span)} series={item} edition={edition} relationships={relationshipsFor(edition)}>
     {(edition.deadlines?.length || deadlines.length) > 0 &&
       <EditionDeadlines deadlines={edition.deadlines ?? []} predictions={deadlines} seriesHref={item.href} client:load />}

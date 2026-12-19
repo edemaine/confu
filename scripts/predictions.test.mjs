@@ -181,7 +181,7 @@ test("new editions use real history, last duration and an inclusive 18-month hor
     entries.every(
       (e) =>
         e.predictedEdition &&
-        e.href === "/X/" &&
+        e.href === "/X/2027/" &&
         e.prediction.sources.every((s) => Number(s.edition) <= 2026),
     ),
   );
@@ -202,6 +202,22 @@ test("announced editions can have missing dates alongside one new edition", () =
     predict([...regular(), next]).map((e) => [e.year, e.predictedEdition]),
     [[2027, false], [2028, true]],
   );
+});
+test("a predicted URL becomes the announced edition URL without changing its history", () => {
+  const past = regular();
+  const [forecast] = predict(past);
+  const announced = meeting(2027, { deadlines: [] });
+  const [filled] = predict([...past, announced]);
+  assert.equal(forecast.href, announced.href);
+  assert.equal(filled.href, forecast.href);
+  assert.equal(filled.predictedEdition, false);
+  assert.equal(filled.uid, forecast.uid);
+  const [prefixed] = createPredictionIndex(
+    [{ id: "X", href: "/confu/X/", editions: past }],
+    "2026-11-01",
+  );
+  assert.equal(prefixed.href, "/confu/X/2027/");
+  assert.equal(prefixed.seriesHref, "/confu/X/");
 });
 test("two observations can fill a known edition without inferring another", () => {
   const past = [meeting(2022), meeting(2026)];
@@ -289,6 +305,10 @@ test("separate two seasons, including a partially announced year", () => {
     }),
   ]);
   const entries = predict([...past, meeting(2027)], undefined, "2027-05-10");
+  assert.deepEqual([...new Set(entries.map((e) => e.href))], [
+    "/X/2027-fall/",
+    "/X/2028-spring/",
+  ]);
   assert.deepEqual(
     [...new Set(entries.map((e) => e.editionKey))],
     ["2027-fall", "2028-spring"],

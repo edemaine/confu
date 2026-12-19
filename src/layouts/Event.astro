@@ -1,5 +1,6 @@
 ---
 import Site from './Site.astro';
+import { predictedEditionsFor } from '../lib/catalog.civet';
 import EventHeader from '../components/EventHeader.civet';
 import EventDateHistory from '../components/EventDateHistory.civet';
 import EventHistory from '../components/EventHistory.civet';
@@ -10,8 +11,8 @@ import { seriesUpdateDates } from '../lib/series-history.civet';
 const {series, edition} = Astro.props;
 const pageUrl = new URL(edition?.href ?? series.href, Astro.site ?? Astro.url).href;
 ---
-<Site title={edition ? humanEdition(edition) : series.acronym}>
-  <EventHeader series={series} edition={edition} updatedOn={seriesUpdateDates.get(series.sourcePath)} pageUrl={pageUrl} />
+<Site title={edition ? humanEdition(edition) + (edition.predictedEdition ? ' · Predicted edition' : '') : series.acronym}>
+  <EventHeader predictions={predictedEditionsFor(series)} series={series} edition={edition} updatedOn={seriesUpdateDates.get(series.sourcePath)} pageUrl={pageUrl} />
   <slot />
   <EventLocationMap series={series} edition={edition} />
   <EventDateHistory series={series} edition={edition} />

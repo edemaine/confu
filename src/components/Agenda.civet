@@ -236,7 +236,7 @@ export default function Agenda(props)
         <button class="control" type="button" onClick={loadHistory}>Retry loading history</button>
       </Show>
       <label class="prediction-toggle" title="Estimate missing dates from previous editions">
-        <input type="checkbox" checked={!mounted() || showPredictions()} onChange={(event) => updatePredictions(event.currentTarget.checked)} /> Show predictions
+        <input type="checkbox" checked={!mounted() || showPredictions()} onChange={(event) => updatePredictions(event.currentTarget.checked)} /> Predictions
       </label>
       <DateTypePicker types={props.dateTypes} mounted={mounted} />
       <CalendarActions entries={exportEntries} disabled={!mounted() || incomplete() || search.pending()} />

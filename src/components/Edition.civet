@@ -120,6 +120,9 @@ export default function Edition({series, edition, relationships, meeting, childr
           </ul>
         </Show>
       </div>
+      <Show when={edition.predictedEdition}>
+        <p class="prediction-notice"><strong>Predicted edition</strong> · Confu has no announcement for this edition. Dates are estimates based on previous editions.</p>
+      </Show>
       <dl class="overview-list">
         <Show when={edition.dates.length || meeting}>
           <dt class="detail-label">When</dt>

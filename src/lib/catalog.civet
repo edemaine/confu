@@ -1,7 +1,7 @@
 import {createPredictionIndex} from './predictions.mjs'
 import {createDateIndex, loadSeries} from './catalog-data.civet'
 import {parseCatalogYaml} from './catalog-yaml.civet'
-import {legacyEditionLabels} from './format.civet'
+import {legacyEditionLabels, localDateKey} from './format.civet'
 import {topicName} from './topics.civet'
 import {sitePath} from './site-path.civet'
 
@@ -73,11 +73,33 @@ export archiveIndex := series.map (item) =>
   }
 
 export dateIndex := -> createDateIndex(series)
-export predictionIndex := (today?) -> createPredictionIndex(series, today, Date.now())
+// All routes and feeds share a single forecast snapshot for this build.
+export predictionIndex := (today = localDateKey()) ->
+  if today === snapshotDay
+    return snapshot
+  createPredictionIndex(series, today, Date.now())
 
-// The series URL groups unannounced editions. Known editions have their
-// own URLs. Build the lookup once, outside the per-page rendering loop.
-let predictionsByHref
-export predictionsFor := (event) ->
-  predictionsByHref ??= Map.groupBy(predictionIndex(), (entry) => entry.href)
-  predictionsByHref.get(event.href) ?? []
+snapshotDay := localDateKey()
+snapshot := createPredictionIndex(series, snapshotDay, Date.now())
+predictionsByHref := Map.groupBy(snapshot, (entry) => entry.href)
+export predictionsFor := (edition) -> predictionsByHref.get(edition.href) ?? []
+
+// Page-only records stay out of the historical catalog, plots and maps.
+function predictedPages(entries)
+  pages := new Map()
+  for entry of entries when entry.predictedEdition && !pages.has(entry.href)
+    {href, seriesHref, editionKey: key, year, acronym, title, topics} := entry
+    pages.set(href, {href, seriesHref, key, year, acronym, title, topics, dates: [], predictedEdition: true})
+  Map.groupBy([...pages.values()], (page) => page.seriesHref)
+
+pagesBySeries := predictedPages(snapshot)
+export predictedEditionsFor := (item) -> pagesBySeries.get(item.href) ?? []
+
+// Recover recently expired URLs on static hosts without a catch-all redirect.
+export expiredPredictionPaths := ->
+  year := Number(snapshotDay.slice(0, 4))
+  past := predictedPages([year, year - 1].flatMap((y) => createPredictionIndex(series, `${y}-01-01`)))
+  series.flatMap (item) =>
+    (past.get(item.href) ?? []).filter((page) =>
+      !predictionsByHref.has(page.href) && !item.editions.some((e) => e.key === page.key))
+      .map((page) => ({params: {series: item.slug, edition: page.key}, props: {item, redirect: true}}))
